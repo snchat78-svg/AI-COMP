@@ -58,22 +58,61 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
           .map((row) => Map<String, dynamic>.from(row)),
     ];
 
-    if (subjects.length != 5 || questions.length != 486) {
+    final catalogueConceptIds = subjects
+        .expand((subject) => (subject['topic_groups'] as List))
+        .expand((group) => (group as Map)['subtopics'] as List)
+        .map((subtopic) => (subtopic as Map)['concept_id'] as String)
+        .toSet();
+    final questionIds = <String>{};
+    final normalisedQuestionStems = <String>{};
+    if (subjects.length != 5 || questions.isEmpty || questions.length > 10000) {
       throw FormatException(
         'राजस्थान library integrity check failed: '
         '${subjects.length} विषय, ${questions.length} प्रश्न मिले।',
       );
     }
-    if (questions.any((item) =>
-        item['language_code'] != 'hi' ||
-        item['verification_status'] != 'NEEDS_REVIEW' ||
-        (item['source_url'] as String? ?? '').isEmpty ||
-        (item['source_evidence'] as String? ?? '').isEmpty)) {
+    if (questions.any((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final conceptId = item['concept_id'] as String? ?? '';
+      final question = (item['question_text'] as String? ?? '').trim();
+      final url = Uri.tryParse(item['source_url'] as String? ?? '');
+      final stem = question.toLowerCase().replaceAll(RegExp(r'\\s+'), ' ');
+      return item['language_code'] != 'hi' ||
+          item['verification_status'] != 'NEEDS_REVIEW' ||
+          id.isEmpty ||
+          conceptId.isEmpty ||
+          !catalogueConceptIds.contains(conceptId) ||
+          question.isEmpty ||
+          url == null ||
+          url.scheme != 'https' ||
+          url.host.isEmpty ||
+          (item['source_evidence'] as String? ?? '').trim().isEmpty ||
+          !questionIds.add(id) ||
+          !normalisedQuestionStems.add(stem);
+    })) {
       throw const FormatException(
         'Offline library में हिंदी, स्रोत-साक्ष्य या review status की जाँच विफल हुई।',
       );
     }
     return OfflineStudyLibraryData(subjects: subjects, questions: questions);
+  }
+
+  static IconData _subjectIcon(String label) {
+    if (label.contains('इतिहास')) return Icons.history_edu_rounded;
+    if (label.contains('भूगोल')) return Icons.public_rounded;
+    if (label.contains('राजव्यवस्था')) return Icons.account_balance_rounded;
+    if (label.contains('कला')) return Icons.palette_rounded;
+    if (label.contains('अर्थव्यवस्था')) return Icons.currency_rupee_rounded;
+    return Icons.menu_book_rounded;
+  }
+
+  static Color _subjectAccent(String label) {
+    if (label.contains('इतिहास')) return const Color(0xFF9A5B28);
+    if (label.contains('भूगोल')) return const Color(0xFF187B62);
+    if (label.contains('राजव्यवस्था')) return const Color(0xFF3155A5);
+    if (label.contains('कला')) return const Color(0xFF8B4AA8);
+    if (label.contains('अर्थव्यवस्था')) return const Color(0xFF087F8C);
+    return const Color(0xFF4338CA);
   }
 
   @override
@@ -204,6 +243,8 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
                 ),
                 itemBuilder: (context, index) {
                   final subject = library.subjects[index];
+                  final subjectLabel = subject['subject_label'] as String;
+                  final accent = _subjectAccent(subjectLabel);
                   final concepts = _subtopics(subject);
                   final questionCount = concepts.fold<int>(
                     0,
@@ -233,7 +274,19 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            const Icon(Icons.menu_book_rounded, color: Color(0xFF4338CA)),
+                            Container(
+                              width: 46,
+                              height: 46,
+                              decoration: BoxDecoration(
+                                color: accent.withOpacity(0.10),
+                                borderRadius: BorderRadius.circular(14),
+                              ),
+                              child: Icon(
+                                _subjectIcon(subjectLabel),
+                                color: accent,
+                                size: 25,
+                              ),
+                            ),
                             Text(
                               subject['subject_label'] as String,
                               maxLines: 2,
