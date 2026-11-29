@@ -16,11 +16,11 @@
 | विषय | Master concepts | Bundled One-Liners |
 |---|---:|---:|
 | राजस्थान इतिहास | 34 | 398 |
-| राजस्थान भूगोल | 32 | 36 |
-| राजस्थान राजव्यवस्था एवं प्रशासन | 21 | 27 |
-| राजस्थान कला एवं संस्कृति | 29 | 9 |
-| राजस्थान अर्थव्यवस्था | 21 | 16 |
-| **कुल** | **137** | **486** |
+| राजस्थान भूगोल | 32 | 40 |
+| राजस्थान राजव्यवस्था एवं प्रशासन | 21 | 29 |
+| राजस्थान कला एवं संस्कृति | 29 | 12 |
+| राजस्थान अर्थव्यवस्था | 21 | 20 |
+| **कुल** | **137** | **499** |
 
 इन 486 candidate rows के लिए:
 - सभी `language_code=hi`, HTTPS source URL और evidence locator रखते हैं।
@@ -65,3 +65,17 @@ Dashboard → **Open Rajasthan Offline Study Library** → विषय → म�
 - APK artifact [15179534142](https://github.com/snchat78-svg/AI-COMP/actions/runs/45958520684/artifacts/15179534142). SHA-256 of APK: `4b0272d1e6603f7c67654b5bf846e3a8fbc3bdc789fca391573b8f3aa2bb389c`. This is release-mode CI APK using debug signing, not production/store signing.
 - APK contents rechecked: 398 History Chapter-2 candidates + 88 cross-subject candidates = 486 unique IDs and zero exact normalized duplicate stems. All Hindi, HTTPS/evidence-backed, NEEDS_REVIEW.
 - Coverage status: 137 catalogue concepts; 32 concepts with candidate questions; 105 concepts with no questions. Keep blanks visible and create parallel important-question batches; do not fabricate fill or claim full coverage.
+
+
+## 2026-11-29 — स्रोतयुक्त समानांतर One-Liner batch
+
+नई शाखा `daily/2026-11-29-rajasthan-parallel-qna` पर 13 हिंदी Q→A candidates जोड़े गए हैं: भूगोल—माही नदी 4; राजव्यवस्था—विधानसभा कार्य-संचालन 2; कला-संस्कृति—पुष्कर मेला 3; अर्थव्यवस्था—खनन 4। सभी मौजूदा stable concept IDs पर हैं, सभी HTTPS source locator सहित `NEEDS_REVIEW` हैं।
+
+- Geography Mahi: Ground Water Department, *Hydrogeological Atlas of Rajasthan — Mahi River Basin* (2013), printed p. 1. Relevant page image was inspected.
+- State Legislature: Rajasthan Legislative Assembly, “Introduction” → “Process for Conduct of the Business”.
+- Pushkar Fair: Rajasthan Tourism Hindi Pushkar page, paragraph “उत्सव और आस्था की नगरी - पुष्कर”.
+- Mining Economy: Rising Rajasthan portal, “Mines and Minerals” → “Rajasthan Landscape” → “Sector Performance”; FY 2023–24 metrics are explicitly date-scoped.
+
+Bundle reconciliation target on this branch: History 398 + parallel candidates 101 = **499** unique candidates across 137 concepts. Exact normalized question stems are regression-tested; no live DB import, independent approval, official syllabus mapping or PYQ status is claimed. Three gaps move from 0 to candidate-present (Mahi River, Pushkar Fair, Mining Economy); total candidate-bearing concepts become 35/137, with 102 still empty. History remains on Chapter 2 and has not skipped ahead to later chapters.
+
+Next action: review source evidence and exact/semantic duplicates for these 13 new candidates, then continue the next highest-priority visible gap without changing phase states.

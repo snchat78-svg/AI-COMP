@@ -1,7 +1,7 @@
 # राजस्थान अर्थव्यवस्था — प्रारम्भिक स्रोत-आधारित One-Liner Q&A
 
 **मुख्य स्रोत:** राजस्थान सरकार, वित्त विभाग, *Economic Review 2025-26* (English PDF; official source).  
-**स्थिति:** 16 हिंदी Q&A • सभी `NEEDS_REVIEW` • 27 नवम्बर 2026  
+**स्थिति:** 20 हिंदी Q&A • सभी `NEEDS_REVIEW` • 29 नवम्बर 2026  
 **समय-सीमा:** जहाँ 2025-26 अग्रिम अनुमान या दिसंबर 2025 तक के आँकड़े हैं, प्रश्न/उत्तर में यह सीमा स्पष्ट रखी गई है। ये AI-लिखित paraphrases हैं, PYQ नहीं।
 
 ## कृषि एवं पशुपालन
@@ -74,11 +74,35 @@
    उत्तर: ₹97,171.66 करोड़।  
    स्रोत-साक्ष्य: Executive Summary, मुद्रित पृ. xvii: Rajasthan exports in 2024-25 amounted to ₹97,171.66 crore under the cited Export Promotion Policy context.
 
+
+## खनिज एवं उद्योग — खनन अर्थव्यवस्था
+
+17. **राजस्थान में कितने प्रमुख और कितने गौण खनिजों का उत्पादन बताया गया है?**  
+   उत्तर: 22 प्रमुख और 36 गौण खनिज।  
+   स्रोत-साक्ष्य: S2 — “Rajasthan Landscape” → “Sector Performance”, पहला बिंदु; यह पोर्टल का उपलब्ध sector snapshot है।
+
+18. **Rajasthan Mineral Policy 2024 के संदर्भ में राजस्थान को किन खनिजों का भारत में एकमात्र उत्पादक बताया गया है?**  
+   उत्तर: सीसा, जस्ता, वोलास्टोनाइट और सेलेनाइट।  
+   स्रोत-साक्ष्य: S2 — “Rajasthan Landscape” → “Sector Performance”, दूसरा बिंदु; स्रोत इसे Rajasthan Mineral Policy 2024 से जोड़ता है।
+
+19. **वित्त वर्ष 2023–24 में राजस्थान को खनिज क्षेत्र से कितना राजस्व प्राप्त हुआ?**  
+   उत्तर: ₹7,491 करोड़।  
+   स्रोत-साक्ष्य: S2 — “Rajasthan Landscape” → “Sector Performance”, FY 2023–24 mineral revenue वाला बिंदु।
+
+20. **वित्त वर्ष 2023–24 में खनिज क्षेत्र का राजस्थान के GSDP में कितना योगदान बताया गया है?**  
+   उत्तर: 3.4 प्रतिशत।  
+   स्रोत-साक्ष्य: S2 — “Rajasthan Landscape” → “Sector Performance”, FY 2023–24 GSDP contribution वाला बिंदु।
+
+
 ## स्रोत रजिस्टर
 
 **S1 — Directorate of Economics & Statistics, Statistics Department, Government of Rajasthan.** *Economic Review 2025-26*.  
 URL: https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/Economicreviewe.pdf  
 प्रयुक्त मुद्रित पृष्ठ: कृषि 2–3; पर्यटन 127–131; ऊर्जा/आधारभूत संरचना 142–143; Executive Summary xvii. PDF के text layer से locators लिए गए; page-image visual review अभी लंबित है।
+
+**S2 — Rising Rajasthan, Government of Rajasthan.** “Mines and Minerals”.  
+URL: https://rising.rajasthan.gov.in/mines-and-minerals  
+प्रयुक्त स्थान: “Rajasthan Landscape” → “Sector Performance”, खनिज संख्या, एकमात्र उत्पादक खनिज तथा FY 2023–24 राजस्व/GSDP योगदान वाले बिंदु। FY-विशिष्ट आँकड़ों को स्थायी/current value के रूप में न दिखाएँ।
 
 ## समीक्षा और अगला कार्य
 
