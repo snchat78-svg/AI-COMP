@@ -40,6 +40,8 @@ def test_question_bank_content_manifest_executes_against_postgres():
     assert payload["topic_count"] >= 0
     assert payload["verified_one_liner_count"] >= 0
     assert payload["review_pending_one_liner_count"] >= 0
+    assert payload["content_delta_revision"] >= 0
+
 
 def test_question_bank_content_delta_executes_against_postgres():
     dsn = os.getenv("AI_COMP_DATABASE_URL", "").strip()
@@ -49,6 +51,40 @@ def test_question_bank_content_delta_executes_against_postgres():
     migrations_dir = Path(__file__).resolve().parents[1] / "database" / "migrations"
     with connect_postgres(dsn) as connection:
         MigrationRunner(migrations_dir).apply(connection)
+
+    from hashlib import sha256
+    from uuid import uuid4
+
+    one_liner_id = f"delta-integration-{uuid4().hex}"
+    content_hash = sha256(one_liner_id.encode("utf-8")).hexdigest()
+    with connect_postgres(dsn) as connection:
+        concept = connection.execute(
+            "SELECT concept_id FROM concepts ORDER BY concept_id LIMIT 1"
+        ).fetchone()
+        if concept is None:
+            pytest.skip("No canonical concepts exist for the delta integration fixture")
+        connection.execute(
+            """
+            INSERT INTO question_bank_one_liners (
+                one_liner_id, concept_id, question_text, answer_text,
+                language_code, source_evidence, verification_status,
+                importance_score, content_hash
+            )
+            VALUES (%s, %s, 'Integration test question?', 'Test answer',
+                    'hi', 'synthetic integration fixture', 'NEEDS_REVIEW',
+                    0.5, %s)
+            """,
+            (one_liner_id, concept[0], content_hash),
+        )
+        assigned = connection.execute(
+            """
+            SELECT content_delta_revision
+            FROM question_bank_one_liners
+            WHERE one_liner_id = %s
+            """,
+            (one_liner_id,),
+        ).fetchone()
+        assert assigned is not None and assigned[0] > 0
 
     app = create_postgres_app(
         dsn=dsn,
@@ -73,6 +109,7 @@ def test_question_bank_content_delta_executes_against_postgres():
         assert item["one_liner_id"]
         assert item["verification_status"]
         assert item["updated_at"]
+        assert item["content_delta_revision"] >= 0
         if item["verification_status"] == "VERIFIED":
             assert item["question_text"]
             assert item["answer_text"]
