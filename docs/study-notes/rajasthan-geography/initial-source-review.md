@@ -2,7 +2,7 @@
 
 **विषय:** राजस्थान भूगोल  
 **स्रोत-अवस्था:** आधिकारिक राजस्थान पर्यावरण विभाग के वेब-पृष्ठ से तैयार प्राथमिक मसौदा  
-**स्थिति:** DRAFTING — सभी 29 प्रश्न NEEDS_REVIEW  
+**स्थिति:** DRAFTING — इस notes file में 33 प्रश्न NEEDS_REVIEW  
 **लेखन नियम:** प्रश्न और उत्तर दोनों हिंदी में; तकनीकी शब्द/नाम यथावत रखे जा सकते हैं।  
 **संबंधित Master Structure:** [विषय–टॉपिक–उपविषय संरचना](../MASTER_SUBJECT_TOPIC_STRUCTURE.md)
 
@@ -38,6 +38,16 @@
 | RGEO-009 | राजस्थान के किस भाग में घग्घर नदी थार की रेत में लुप्त हो जाती है? | राज्य के उत्तरी छोर पर। | `catalog.rajasthan_geography_rivers_and_drainage_inland_drainage` | S1 — “Rajasthan at a Glance”, अनुच्छेद 3 |
 | RGEO-010 | राजस्थान सरकार का “Rajasthan at a Glance” पृष्ठ घग्घर नदी को किस प्राचीन नदी का अवशेष मानता है? | आदिम सरस्वती नदी का अवशेष; यह स्रोत-पृष्ठ का मत है। | `catalog.rajasthan_geography_rivers_and_drainage_inland_drainage` | S1 — “Rajasthan at a Glance”, अनुच्छेद 3; इसे निर्विवाद निष्कर्ष न मानें |
 | RGEO-011 | बनास और चम्बल नदियाँ किस नदी की सहायक नदियाँ बताई गई हैं? | गंगा नदी की। | `catalog.rajasthan_geography_rivers_and_drainage_banas_river; catalog.rajasthan_geography_rivers_and_drainage_chambal_river` | S1 — “Rajasthan at a Glance”, अनुच्छेद 4 |
+
+
+### माही नदी — Mahi River (इसी topic group का अगला उपविषय)
+
+| Draft ID | प्रश्न | उत्तर | स्थायी Concept ID | प्रमाण |
+|---|---|---|---|---|
+| p655_mahi_origin | माही नदी का उद्गम किस पर्वतीय क्षेत्र में बताया गया है? | मध्य प्रदेश के पश्चिमी भाग की माही कांता पहाड़ियों में, विंध्याचल श्रेणी में। | `catalog.rajasthan_geography_rivers_and_drainage_mahi_river` | S3 — Hydrogeological Atlas of Rajasthan, Mahi River Basin (2013), मुद्रित पृ. 1, “Administrative Setup” → “Location” |
+| p655_mahi_entry | माही नदी राजस्थान में किस जिले के किस स्थान के पास प्रवेश करती है? | बांसवाड़ा जिले में चांदनगढ़ के पास। | `catalog.rajasthan_geography_rivers_and_drainage_mahi_river` | S3 — मुद्रित पृ. 1, “Location” |
+| p655_mahi_perennial_tributary | माही नदी की मुख्य सहायक नदियों में कौन-सी नदी बारहमासी बताई गई है? | अनास नदी। | `catalog.rajasthan_geography_rivers_and_drainage_mahi_river` | S3 — मुद्रित पृ. 1, “Location” |
+| p655_mahi_basin_districts | माही नदी बेसिन राजस्थान के किन जिलों के भागों में फैला है? | बांसवाड़ा, चित्तौड़गढ़, डूंगरपुर, प्रतापगढ़ और उदयपुर। | `catalog.rajasthan_geography_rivers_and_drainage_mahi_river` | S3 — मुद्रित पृ. 1, “Location” |
 
 ## 5. पूर्वी मैदान — Eastern Plains
 
@@ -79,6 +89,10 @@
 **S1 — राजस्थान राज्य जैव-विविधता बोर्ड / पर्यावरण विभाग, राजस्थान सरकार।** “Rajasthan at a Glance”.  
 URL: https://environment.rajasthan.gov.in/content/environment/en/rsbb/about-rajasthan/rajasthan-at-a-glance.html  
 सटीक स्थान: “Rajasthan at a Glance” अनुच्छेद 1–5; जाँच के समय पृष्ठ पर अंतिम अद्यतन 18 अगस्त 2026 दर्ज था। वर्षा/तापमान/सिंचाई संबंधी संख्याओं को इसी स्रोत की भाषा और scope में रखें; राज्य के प्रत्येक जिले या हर मौसम पर लागू सामान्य नियम न बनाएँ।
+
+**S3 — Ground Water Department, Rajasthan.** *Hydrogeological Atlas of Rajasthan: Mahi River Basin* (2013).  
+URL: https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Ground%20Water/Pdf/PublicReports/Groundwater_Atlas/Basinwise/Mahi%20River%20basin.pdf  
+प्रयुक्त स्थान: मुद्रित पृ. 1, “Administrative Setup” → “Location”; नदी का उद्गम, राजस्थान में प्रवेश, बारहमासी सहायक नदी और बेसिन-जिलों का विवरण। पृष्ठ की image-level जाँच की गई। आँकड़ों/नामों को इसी 2013 एटलस के scope में रखें।
 
 ## गुणवत्ता और अगला कार्य
 
