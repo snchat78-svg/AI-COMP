@@ -81,7 +81,7 @@ def test_every_candidate_and_cross_reference_resolves_to_the_master_catalogue():
 
 
 def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
         "राजस्थान भूगोल": 45,
@@ -92,7 +92,7 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
 
 
 def test_assembly_candidates_use_their_matching_official_source_pages():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     items = {item["one_liner_id"]: item for item in parallel}
     assert items["RPO-001"]["source_url"].endswith("/Introduction.aspx")
     assert items["RPO-002"]["source_url"].endswith("/HouseTenure.aspx")
@@ -101,7 +101,7 @@ def test_assembly_candidates_use_their_matching_official_source_pages():
 
 
 def test_2026_11_29_batch_is_hierarchical_source_backed_and_review_pending():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     items = {item["one_liner_id"]: item for item in parallel}
     expected = {
         "p655_mahi_origin": ("राजस्थान भूगोल", "नदियाँ एवं अपवाह तंत्र", "माही नदी"),
@@ -130,7 +130,7 @@ def test_2026_11_29_batch_is_hierarchical_source_backed_and_review_pending():
 
 
 def test_2026_11_29_parallel_gap_batch_maps_to_existing_hierarchy_and_trusted_sources():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     items = {item["one_liner_id"]: item for item in parallel}
     expected = {
         "RGEO-030": [
@@ -230,7 +230,7 @@ def test_2026_11_29_parallel_gap_batch_maps_to_existing_hierarchy_and_trusted_so
 
 
 def test_2026_11_29_parallel_batch_uses_topic_specific_source_domains():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     items = {item["one_liner_id"]: item for item in parallel}
     assert "indianwetlands.in" in items["RGEO-030"]["source_url"]
     assert "igprgvs.rajasthan.gov.in" in items["RPO-029"]["source_url"]
