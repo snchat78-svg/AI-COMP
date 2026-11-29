@@ -83,7 +83,7 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
       final conceptId = item['concept_id'] as String? ?? '';
       final question = (item['question_text'] as String? ?? '').trim();
       final url = Uri.tryParse(item['source_url'] as String? ?? '');
-      final stem = question.toLowerCase().replaceAll(RegExp(r'\\s+'), ' ');
+      final stem = question.toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
       return item['language_code'] != 'hi' ||
           item['verification_status'] != 'NEEDS_REVIEW' ||
           id.isEmpty ||
@@ -285,7 +285,7 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
                               width: 46,
                               height: 46,
                               decoration: BoxDecoration(
-                                color: accent.withOpacity(0.10),
+                                color: accent.withValues(alpha: 0.10),
                                 borderRadius: BorderRadius.circular(14),
                               ),
                               child: Icon(
