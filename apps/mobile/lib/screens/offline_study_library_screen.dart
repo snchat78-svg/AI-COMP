@@ -35,13 +35,17 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
     final historyDraftSource = await rootBundle.loadString(
       'assets/question_bank/rajasthan_history_chapter_2_drafts.json',
     );
+    final historyParallelSource = await rootBundle.loadString(
+      'assets/question_bank/rajasthan_history_parallel_drafts.json',
+    );
 
     final catalogueRaw = jsonDecode(catalogueSource);
     final parallelRaw = jsonDecode(parallelDraftSource);
     final historyRaw = jsonDecode(historyDraftSource);
+    final historyParallelRaw = jsonDecode(historyParallelSource);
     if (catalogueRaw is! Map || catalogueRaw['subjects'] is! List ||
         parallelRaw is! Map || parallelRaw['items'] is! List ||
-        historyRaw is! List) {
+        historyRaw is! List || historyParallelRaw is! List) {
       throw const FormatException('राजस्थान offline study data का प्रारूप सही नहीं है।');
     }
 
@@ -51,6 +55,9 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
         .toList(growable: false);
     final questions = <Map<String, dynamic>>[
       ...historyRaw
+          .whereType<Map>()
+          .map((row) => Map<String, dynamic>.from(row)),
+      ...historyParallelRaw
           .whereType<Map>()
           .map((row) => Map<String, dynamic>.from(row)),
       ...(parallelRaw['items'] as List)
