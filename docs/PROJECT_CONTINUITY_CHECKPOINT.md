@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Last updated:** 2026-11-29 (merged `main` checkpoint `d470f4322942dfebd191d7919ecd565bed38c5b2`; proposed PR [#137](https://github.com/snchat78-svg/AI-COMP/pull/137) open at exact head `69531fe23111ab0d0a6cd897c73f0e1cddd35b0f`). Main remains 486 Rajasthan offline Hindi Q&A candidates across 137 concepts; PR branch proposes 499 candidates (History 398; Geography 40; Polity 29; Art & Culture 12; Economy 20). If merged, 35 concepts would have candidates and 102 remain without one. All are review-pending; none is a verified PYQ. Phase states: 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED; Phase 2.2 BLOCKED. No chapter or phase is complete.
+**Last updated:** 2026-11-29 (current `main` checkpoint `71e72d4433259f31dd94467a052401159bd4d139`; PR #137 merged; exact PR head `6d72e8695c50a04ab2af15f25435e3646b601954` passed backend workflow [46240717569](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717569) and Flutter/APK workflow [46240717566](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566); test APK artifact [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924) inspected). Rajasthan offline library contains 5 subjects, 28 main topic groups, 137 concepts and 499 Hindi Q&A candidates. 35/137 concepts have one or more candidates; 102 remain visible content gaps. All 499 remain NEEDS_REVIEW, not VERIFIED/PYQ. Phase states: 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED; Phase 2.2 BLOCKED. No subject, chapter or phase is complete.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1157,3 +1157,13 @@ User instruction: first complete every Rajasthan-related subject and important t
 - The active Rajasthan History parent remains Chapter 2 — “राजस्थान के प्राचीन सभ्यता स्थल”; no later history chapter was started. Other subject lanes advance in parallel under their existing canonical concepts.
 - Live database status remains NOT_QUERIED. Do not import candidates or call them published. Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 BLOCKED; Phase 2.2 BLOCKED.
 - Next: confirm exact-head GitHub Actions, fix failures, then inspect the resulting APK artifact before claiming the 499-candidate bundle is installable.
+
+
+## 2026-11-29 — Current restart point after PR #137
+
+- PR #137 is merged at `71e72d4433259f31dd94467a052401159bd4d139`. Verified test APK artifact is [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924); do not treat its debug signing as store-release acceptance.
+- Offline candidate data: 499 total (History 398; Geography 40; Polity 29; Art & Culture 12; Economy 20). Candidate-bearing concepts 35/137; 102 concepts still have no candidate. All rows are NEEDS_REVIEW and live DB counts remain NOT_QUERIED.
+- Continue the current Phase 6.56 delta/cache work on branch `phase-6-56-content-delta-cache-v2`. This branch ports the existing manifest/delta API and a VERIFIED-only disk cache; it uses commit-ordered database revisions and a statement-level transaction advisory lock rather than timestamp-only cursor overlap. Migration 0035 is a proposed branch change only, not live-applied.
+- The cache must preserve the canonical API importance ordering and must never expose review-pending drafts through the verified content API/cache. Keep the bundled Chapter-2 pending asset separate.
+- Exact-head tests/CI on the new branch have not yet been observed. Open a clean PR and run backend tests/container plus Flutter analysis/client tests/release APK checks. Do not merge until both pass.
+- Phase 6.56 remains IN_PROGRESS; 6.57 remains PLANNED; 6.58 and Phase 2.2 remain BLOCKED. Do not advance phases based on green CI alone.
