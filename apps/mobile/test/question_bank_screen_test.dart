@@ -30,7 +30,7 @@ void main() {
     return http.Response(
       jsonEncode(body),
       status,
-      headers: {'content-type': 'application/json'},
+      headers: {'content-type': 'application/json; charset=utf-8'},
     );
   }
 
@@ -104,7 +104,7 @@ void main() {
     addTearDown(api.close);
 
     await tester.pumpWidget(MaterialApp(
-      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल'),
+      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल', enableContentSync: false),
     ));
     await tester.pumpAndSettle();
 
@@ -177,7 +177,7 @@ void main() {
     addTearDown(api.close);
 
     await tester.pumpWidget(MaterialApp(
-      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल'),
+      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल', enableContentSync: false),
     ));
     await tester.pumpAndSettle();
     await tester.tap(find.text('लूणी नदी'));
@@ -245,6 +245,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: TopicQuestionBankDetailScreen(
         api: api,
+        enableContentSync: false,
         topic: QuestionBankTopic(
           conceptId: 'topic-luni',
           label: 'लूणी नदी',
@@ -289,6 +290,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: QuestionBankScreen(
         api: api,
+        enableContentSync: false,
         subjectId: 'राजस्थान भूगोल',
         examId: 'RSSB_CET_GRADUATION_2026',
       ),
@@ -378,7 +380,7 @@ void main() {
     addTearDown(api.close);
 
     await tester.pumpWidget(MaterialApp(
-      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान इतिहास'),
+      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान इतिहास', enableContentSync: false),
     ));
     await tester.pumpAndSettle();
 
@@ -403,7 +405,7 @@ void main() {
     addTearDown(api.close);
   
     await tester.pumpWidget(MaterialApp(
-      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल'),
+      home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल', enableContentSync: false),
     ));
     await tester.pumpAndSettle();
   
@@ -444,7 +446,7 @@ void main() {
     addTearDown(api.close);
 
     await tester.pumpWidget(MaterialApp(
-      home: QuestionBankScreen(api: api, subjectId: 'Rajasthan Geography'),
+      home: QuestionBankScreen(api: api, subjectId: 'Rajasthan Geography', enableContentSync: false),
     ));
     await tester.pumpAndSettle();
 
@@ -511,6 +513,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: TopicQuestionBankDetailScreen(
         api: api,
+        enableContentSync: false,
         topic: const QuestionBankTopic(
           conceptId: 'catalog.rajasthan_history_ancient_history_kalibangan',
           label: 'कालीबंगा',
@@ -569,6 +572,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: TopicQuestionBankDetailScreen(
         api: api,
+        enableContentSync: false,
         topic: const QuestionBankTopic(
           conceptId: 'catalog.rajasthan_history_ancient_history_kalibangan',
           label: 'कालीबंगा',
