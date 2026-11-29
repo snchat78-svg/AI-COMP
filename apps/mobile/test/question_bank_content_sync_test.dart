@@ -161,11 +161,16 @@ void main() {
         return http.Response(
           jsonEncode(manifest('revision-same')),
           200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
         );
       }
       if (request.url.path.endsWith('/content-delta')) {
         deltaCalls++;
-        return http.Response(jsonEncode(delta([])), 200);
+        return http.Response(
+          jsonEncode(delta([])),
+          200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
+        );
       }
       return http.Response('{}', 404);
     });
@@ -207,6 +212,7 @@ void main() {
         return http.Response(
           jsonEncode(manifest('revision-2')),
           200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
         );
       }
       if (request.url.path.endsWith('/content-delta')) {
@@ -217,6 +223,7 @@ void main() {
             item('old-verified', status: 'NEEDS_REVIEW'),
           ], cursor: 'next-cursor')),
           200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
         );
       }
       return http.Response('{}', 404);
@@ -258,11 +265,16 @@ void main() {
         return http.Response(
           jsonEncode(manifest('revision-2', catalogue: 'new-catalogue')),
           200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
         );
       }
       if (request.url.path.endsWith('/content-delta')) {
         suppliedCursor = request.url.queryParameters['cursor'];
-        return http.Response(jsonEncode(delta([item('fresh-topic')])), 200);
+        return http.Response(
+          jsonEncode(delta([item('fresh-topic')])),
+          200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
+        );
       }
       return http.Response('{}', 404);
     });
@@ -302,12 +314,17 @@ void main() {
       if (request.url.path.endsWith('/content-manifest')) {
         manifestCalls++;
         final revision = manifestCalls == 1 ? 'revision-start' : 'revision-end';
-        return http.Response(jsonEncode(manifest(revision)), 200);
+        return http.Response(
+          jsonEncode(manifest(revision)),
+          200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
+        );
       }
       if (request.url.path.endsWith('/content-delta')) {
         return http.Response(
           jsonEncode(delta([item('candidate-new')], cursor: 'next-cursor')),
           200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
         );
       }
       return http.Response('{}', 404);
@@ -351,7 +368,11 @@ void main() {
     );
     final mock = MockClient((request) async {
       if (request.url.path.endsWith('/content-manifest')) {
-        return http.Response(jsonEncode(manifest('revision-order')), 200);
+        return http.Response(
+          jsonEncode(manifest('revision-order')),
+          200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
+        );
       }
       if (request.url.path.endsWith('/content-delta')) {
         return http.Response(
@@ -361,6 +382,7 @@ void main() {
             item('middle-priority', importance: 0.5),
           ])),
           200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
         );
       }
       return http.Response('{}', 404);
