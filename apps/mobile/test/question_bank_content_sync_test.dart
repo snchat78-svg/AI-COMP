@@ -417,8 +417,8 @@ void main() {
       [
         'highest-priority',
         'z-question',
-        'a-question',
         'middle-priority',
+        'a-question',
         'lower-priority',
       ],
     );
