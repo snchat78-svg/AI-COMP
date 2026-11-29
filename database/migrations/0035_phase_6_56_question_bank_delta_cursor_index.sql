@@ -18,23 +18,19 @@ ALTER TABLE question_bank_one_liners
 CREATE OR REPLACE FUNCTION lock_question_bank_content_delta_revision()
 RETURNS TRIGGER
 LANGUAGE plpgsql
-AS $
-BEGIN
+AS 'BEGIN
     PERFORM pg_advisory_xact_lock(4274500, 6556);
     RETURN NULL;
-END;
-$;
+END';
 
 CREATE OR REPLACE FUNCTION assign_question_bank_content_delta_revision()
 RETURNS TRIGGER
 LANGUAGE plpgsql
-AS $
-BEGIN
+AS 'BEGIN
     NEW.content_delta_revision :=
-        nextval('question_bank_content_delta_revision_seq');
+        nextval(''question_bank_content_delta_revision_seq'');
     RETURN NEW;
-END;
-$;
+END';
 
 DROP TRIGGER IF EXISTS trg_question_bank_content_delta_revision_lock
     ON question_bank_one_liners;
