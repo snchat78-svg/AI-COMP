@@ -144,7 +144,7 @@
 | 1 | लूनी नदी — Luni River | `catalog.rajasthan_geography_rivers_and_drainage_luni_river` | 2 seed Q&A; समीक्षा लंबित |
 | 2 | चम्बल नदी — Chambal River | `catalog.rajasthan_geography_rivers_and_drainage_chambal_river` | 1 साझा Banas–Chambal Q&A; NEEDS_REVIEW |
 | 3 | बनास नदी — Banas River | `catalog.rajasthan_geography_rivers_and_drainage_banas_river` | 1 नया साझा Q&A + 1 seed; NEEDS_REVIEW |
-| 4 | माही नदी — Mahi River | `catalog.rajasthan_geography_rivers_and_drainage_mahi_river` | मसौदा शुरू नहीं |
+| 4 | माही नदी — Mahi River | `catalog.rajasthan_geography_rivers_and_drainage_mahi_river` | 4 Q&A; NEEDS_REVIEW |
 | 5 | साबरमती नदी — Sabarmati River | `catalog.rajasthan_geography_rivers_and_drainage_sabarmati_river` | मसौदा शुरू नहीं |
 | 6 | आंतरिक अपवाह तंत्र — Inland Drainage | `catalog.rajasthan_geography_rivers_and_drainage_inland_drainage` | 4 Ghaggar Q&A; NEEDS_REVIEW |
 
@@ -200,7 +200,7 @@
 |---:|---|---|---|
 | 1 | राज्यपाल — Governor | `catalog.rajasthan_polity_and_administration_state_government_governor` | मसौदा शुरू नहीं |
 | 2 | मुख्यमंत्री एवं मंत्रिपरिषद — Chief Minister and Council of Ministers | `catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers` | मसौदा शुरू नहीं |
-| 3 | राज्य विधानमंडल — State Legislature | `catalog.rajasthan_polity_and_administration_state_government_state_legislature` | 4 Q&A; NEEDS_REVIEW |
+| 3 | राज्य विधानमंडल — State Legislature | `catalog.rajasthan_polity_and_administration_state_government_state_legislature` | 6 Q&A; NEEDS_REVIEW |
 | 4 | राजस्थान उच्च न्यायालय — Rajasthan High Court | `catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court` | 2 Q&A; NEEDS_REVIEW |
 
 #### 2. संवैधानिक एवं वैधानिक निकाय — Constitutional and Statutory Bodies
