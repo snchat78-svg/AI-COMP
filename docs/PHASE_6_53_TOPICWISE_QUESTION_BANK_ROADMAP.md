@@ -648,18 +648,18 @@ PR [#135](https://github.com/snchat78-svg/AI-COMP/pull/135) merged at `706fd541d
 The packaged offline data contains 5 Rajasthan subjects, 28 main topic groups, 137 concept nodes and 486 source-backed Hindi candidates: History 398; Geography 36; Polity & Administration 27; Art & Culture 9; Economy 16. Exact normalized duplicate question-stem count is 0. All 486 remain NEEDS_REVIEW, not verified facts or PYQs. Only 32/137 concepts currently have question candidates; 105 are visible as content gaps. Continue parallel source-backed batches across those uncovered concepts; do not mark full coverage or phase completion until reviewed.
 
 
-## 2026-11-29 — Daily source-backed content increment (PR #137)
 
-PR [#137](https://github.com/snchat78-svg/AI-COMP/pull/137) proposes 13 Hindi Q→A candidates across the four non-history Rajasthan lanes while retaining the current History Chapter 2 parent sequence:
 
-| Existing canonical lane | New candidate rows | Concept / child |
-|---|---:|---|
-| Rajasthan Geography → Rivers and Drainage | 4 | Mahi River |
-| Rajasthan Polity & Administration → State Government | 2 | State Legislature |
-| Rajasthan Art & Culture → Fairs and Festivals | 3 | Pushkar Fair |
-| Rajasthan Economy → Minerals and Industry | 4 | Mining Economy |
-| **Total** | **13** | **4 existing concept IDs** |
+## 2026-11-29 — PR #137 merged; parallel Rajasthan candidate bundle reaches 499
 
-The proposed branch updates the 101-row parallel JSON asset, per-concept coverage CSV, source note files, subject structure, study-notes index, coverage checkpoint and Python integrity tests. Across the branch: 398 History + 101 parallel = **499** candidates; all remain NEEDS_REVIEW. The merged main remains at 486 until PR #137 merges. No official exam-syllabus applicability, live DB publication, independent review, or new APK is claimed before exact-head CI/artifact validation. Phase 6.56 stays IN_PROGRESS; do not start 6.57 or advance the History book sequence prematurely.
+PR [#137](https://github.com/snchat78-svg/AI-COMP/pull/137) merged into `main` at `71e72d4433259f31dd94467a052401159bd4d139`. Its exact PR head `6d72e8695c50a04ab2af15f25435e3646b601954` passed backend workflow [46240717569](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717569) and Flutter/APK workflow [46240717566](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566). The Flutter workflow uploaded test APK artifact [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924), which was downloaded and inspected; it is debug-signed for CI testing, not production/store signed.
 
-Next acceptance step: exact PR-head backend and Flutter/APK CI, fix any failures, then inspect the produced APK contents/hash and update the checkpoint with actual workflow evidence.
+The offline bundle now has 499 unique Hindi Q&A candidates: History 398; Geography 40; Polity & Administration 29; Art & Culture 12; Economy 20. The 137-concept catalogue has candidate rows in 35 concepts and no candidates in 102. All 499 remain NEEDS_REVIEW, not VERIFIED and not PYQ. Live database import, independent review, official exam-syllabus mapping and full coverage remain outstanding.
+
+## 2026-11-29 — Phase 6.56 verified-content delta/cache continuation
+
+Continue Phase 6.56 on clean branch `phase-6-56-content-delta-cache-v2`, based on current main after PR #137. This bounded slice ports the existing authenticated content-manifest/delta API and Flutter local cache. The cache persists only independently VERIFIED one-liners; review-pending/rejected/draft transitions act as tombstones, and the bundled Rajasthan Chapter-2 review-pending asset remains separate.
+
+The timestamp cursor in stale PR #129 could miss a transaction that committed after the saved timestamp but began earlier. The v2 branch switches to a database-assigned monotonic revision with a transaction-scoped advisory lock acquired by a BEFORE STATEMENT trigger, then a row trigger assigns each change revision. Pagination is by `(content_delta_revision, one_liner_id)`. Cached content keeps existing importance-score descending ordering, then ID ascending. The non-destructive migration is `0035_phase_6_56_question_bank_delta_cursor_index.sql`; it has not been applied to the live DB.
+
+Backend cursor/tombstone tests, migration guard, PostgreSQL trigger fixture and Flutter cache-ordering tests are added. Exact-head CI is pending. Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains PLANNED; Phase 6.58 and Phase 2.2 remain BLOCKED. Next: open the clean PR, validate exact-head backend/Flutter CI and inspect the APK artifact. Do not start Phase 6.57.
