@@ -80,3 +80,10 @@ Static reconciliation found 376/376 matching IDs and Q&A values across all three
 The user stated that they have checked the questions. This statement is preserved as a user attestation, not as a completed API review event. The existing independent reviewer route requires the separate server-side review token; each VERIFIED decision must write reviewer identity, source-check time and review note to the append-only audit. Until that endpoint succeeds, all 376 remain NEEDS_REVIEW and the learner VERIFIED count must not be inflated.
 
 The dashboard should show the reconciled 376 pending count by child-site, show verified and pending separately, and show source-check/audit status without treating catalogue counts as topic completion. Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains PLANNED; Phase 6.58 remains BLOCKED.
+
+
+## 2026-11-29 — Authenticated delta/cache follow-on work
+
+A new clean Phase 6.56 continuation branch, `phase-6-56-content-delta-cache-v2`, ports the existing authenticated manifest/delta route and Flutter verified-content cache. It keeps pending Chapter-2 drafts out of the published cache/API. The old timestamp cursor could miss a late-committing transaction; the new cursor uses a database-assigned revision serialized by a transaction-scoped advisory lock acquired before row writes. The cache preserves importance descending ordering.
+
+The branch adds a non-destructive migration 0035, backend cursor/tombstone tests, a PostgreSQL trigger integration fixture and Flutter cache ordering tests. Exact-head CI and release test APK verification are still pending. No live DB migration, real-device authenticated E2E or Phase 6.56 completion is claimed.

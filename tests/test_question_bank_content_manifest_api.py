@@ -35,13 +35,15 @@ def _client(connection=None, identity="learner-1"):
 
 
 def _row(*, topic_count=34, verified_count=0, pending_count=368,
-         catalogue_revision="a" * 32, published_revision="b" * 32):
+         catalogue_revision="a" * 32, published_revision="b" * 32,
+         content_delta_revision=0):
     return (
         topic_count,
         verified_count,
         pending_count,
         catalogue_revision,
         published_revision,
+        content_delta_revision,
     )
 
 
@@ -94,6 +96,7 @@ def test_manifest_returns_stable_revision_and_separate_status_counts():
     assert payload["topic_count"] == 34
     assert payload["verified_one_liner_count"] == 0
     assert payload["review_pending_one_liner_count"] == 368
+    assert payload["content_delta_revision"] == 0
     assert connection.closed is True
 
     query, params = connection.calls[0]
@@ -102,6 +105,7 @@ def test_manifest_returns_stable_revision_and_separate_status_counts():
     assert "FROM question_bank_one_liners" in query
     assert "verification_status = 'VERIFIED'" in query
     assert "verification_status IN ('DRAFT', 'NEEDS_REVIEW')" in query
+    assert "MAX(content_delta_revision)" in query
 
 
 def test_manifest_revision_changes_when_published_question_revision_changes():

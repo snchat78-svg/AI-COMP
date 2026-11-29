@@ -1925,6 +1925,9 @@ def review_topic_one_liner(
     try:
         connection = connection_factory()
         with connection.transaction():
+            # Match the delta trigger's lock order: take the transaction lock
+            # before acquiring a row lock, avoiding review/upsert deadlocks.
+            connection.execute("SELECT pg_advisory_xact_lock(4274500, 6556)")
             existing = connection.execute(
                 """
                 SELECT one_liner_id, concept_id, question_text, answer_text,
