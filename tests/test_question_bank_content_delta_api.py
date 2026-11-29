@@ -126,6 +126,7 @@ def test_content_delta_returns_bounded_records_with_status_and_timestamp():
         "one_liner_id": "q-2",
         "verification_status": "NEEDS_REVIEW",
         "updated_at": timestamp.isoformat(),
+        "content_delta_revision": 1,
     }
     assert payload["items"][0]["updated_at"] == timestamp.isoformat()
     assert payload["items"][0]["content_delta_revision"] == 1
