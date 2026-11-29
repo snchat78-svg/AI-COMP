@@ -149,3 +149,8 @@ S24 (INFLIBNET/e-PG Pathshala, Chapter 27, §4) is now represented for Ojiyana's
 ## 2026-11-27 — five-subject Rajasthan offline snapshot
 
 The offline bundle currently contains 486 Hindi-first, source-attributed candidates across five Rajasthan subjects and 137 canonical concepts: History 398, Geography 36, Polity & Administration 27, Art & Culture 9, Economy 16. Every row remains NEEDS_REVIEW, none is a verified PYQ, live DB import is NOT_QUERIED, and the official syllabus mapping is not accepted. See [parallel coverage checkpoint](study-notes/RAJASTHAN_PARALLEL_COVERAGE_STATUS_2026-11-27.md). The CSV concept ledger remains the detailed count/status authority.
+
+
+## Offline bundle candidate snapshot — 29 November 2026
+
+The merged offline-library baseline was 486 candidates; the proposed daily content branch adds 13 more source-attributed Hindi Q→A candidates. Branch snapshot: **499** candidates across 5 Rajasthan subjects and 137 concepts (History 398; Geography 40; Polity & Administration 29; Art & Culture 12; Economy 20). The ledger remains authoritative for per-concept counts. At this snapshot 35/137 concepts have at least one bundled candidate and 102 have no candidate. All bundled drafts remain NEEDS_REVIEW; a Git/offline asset count does not prove live database rows or independent verification. These candidates are not PYQs.
