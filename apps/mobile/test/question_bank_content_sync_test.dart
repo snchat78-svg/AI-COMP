@@ -24,11 +24,12 @@ void main() {
     String status = 'VERIFIED',
     String concept = 'topic-river',
     double importance = 0.9,
+    String question = 'नदी किस दिशा में बहती है?',
   }) =>
       {
         'one_liner_id': id,
         'concept_id': concept,
-        'question_text': 'नदी किस दिशा में बहती है?',
+        'question_text': question,
         'answer_text': 'दक्षिण-पश्चिम दिशा में।',
         'language_code': 'hi',
         'source_url': 'https://example.gov.in/river',
@@ -380,6 +381,16 @@ void main() {
             item('lower-priority', importance: 0.2),
             item('highest-priority', importance: 0.95),
             item('middle-priority', importance: 0.5),
+            item(
+              'z-question',
+              importance: 0.5,
+              question: 'आहड़-बनास किसलिए प्रसिद्ध है?',
+            ),
+            item(
+              'a-question',
+              importance: 0.5,
+              question: 'लूणी नदी कहाँ गिरती है?',
+            ),
           ])),
           200,
           headers: {'content-type': 'application/json; charset=utf-8'},
@@ -403,7 +414,13 @@ void main() {
 
     expect(
       snapshot.items.map((value) => value.oneLinerId),
-      ['highest-priority', 'middle-priority', 'lower-priority'],
+      [
+        'highest-priority',
+        'z-question',
+        'a-question',
+        'middle-priority',
+        'lower-priority',
+      ],
     );
   });
 
