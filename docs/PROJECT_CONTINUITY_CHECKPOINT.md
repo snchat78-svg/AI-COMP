@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Last updated:** 2026-11-27 (main checkpoint `706fd541d100a0fd8a1b2ccae2886409c14fa449`; PR #135 merged; APK artifact 15179534142 inspected). Phase states: 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED. Rajasthan offline library contains 5 subjects, 137 canonical concepts and 486 review-pending Hindi Q&A candidates. Only 32 concepts currently have candidates; 105 are visible content gaps. No subject, chapter or phase is complete.
+**Last updated:** 2026-11-29 (merged `main` checkpoint `d470f4322942dfebd191d7919ecd565bed38c5b2`; proposed PR [#137](https://github.com/snchat78-svg/AI-COMP/pull/137) open at exact head `69531fe23111ab0d0a6cd897c73f0e1cddd35b0f`). Main remains 486 Rajasthan offline Hindi Q&A candidates across 137 concepts; PR branch proposes 499 candidates (History 398; Geography 40; Polity 29; Art & Culture 12; Economy 20). If merged, 35 concepts would have candidates and 102 remain without one. All are review-pending; none is a verified PYQ. Phase states: 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED; Phase 2.2 BLOCKED. No chapter or phase is complete.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1146,3 +1146,14 @@ User instruction: first complete every Rajasthan-related subject and important t
 - Only 32 concepts currently carry question candidates; 105 are visibly marked “प्रश्न तैयारी में”. Keep filling uncovered concepts in parallel, prioritizing important Rajasthan exam facts and preserving the existing master taxonomy.
 - APK is a CI release-mode test build signed with the configured debug signing key, not Play Store/store-signed. Live database import, independent review, syllabus mapping and authenticated device E2E remain outstanding.
 - Do not recreate the merged offline assets or screen. Continue by taking uncovered concept IDs from the CSV ledger, adding source-backed Hindi drafts in cross-subject batches, and rerunning backend + Flutter/APK CI.
+
+
+## 2026-11-29 — Daily build / PR #137 handoff
+
+- Continue from merged `main` SHA `d470f4322942dfebd191d7919ecd565bed38c5b2`; do not treat PR branch content as merged.
+- Proposed branch `daily/2026-11-29-rajasthan-parallel-qna`, PR [#137](https://github.com/snchat78-svg/AI-COMP/pull/137), tested head to be evaluated: `69531fe23111ab0d0a6cd897c73f0e1cddd35b0f`.
+- Added 13 source-attributed Hindi candidates: Mahi River 4, Rajasthan Assembly procedure 2, Pushkar Fair 3, mining economy 4. Parallel asset grows 88 → 101; proposed bundle grows 486 → 499. All remain NEEDS_REVIEW.
+- Branch integrity test updates 486/88 assertions to 499/101 and validates all 13 new IDs, hierarchy, Hindi language, HTTPS source, evidence and NEEDS_REVIEW state. Exact normalized-stem check remains mandatory.
+- The active Rajasthan History parent remains Chapter 2 — “राजस्थान के प्राचीन सभ्यता स्थल”; no later history chapter was started. Other subject lanes advance in parallel under their existing canonical concepts.
+- Live database status remains NOT_QUERIED. Do not import candidates or call them published. Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 BLOCKED; Phase 2.2 BLOCKED.
+- Next: confirm exact-head GitHub Actions, fix failures, then inspect the resulting APK artifact before claiming the 499-candidate bundle is installable.

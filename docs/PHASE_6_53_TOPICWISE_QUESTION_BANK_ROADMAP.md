@@ -646,3 +646,20 @@ AHB-043–048 add six sourced Hindi-first draft Q&A from INFLIBNET/e-PG Pathshal
 PR [#135](https://github.com/snchat78-svg/AI-COMP/pull/135) merged at `706fd541d100a0fd8a1b2ccae2886409c14fa449`. Exact tested head `38c60a36dc362c0ec475e4cf7277b680c894a14c`: backend workflow [45958520679](https://github.com/snchat78-svg/AI-COMP/actions/runs/45958520679) and Flutter/APK workflow [45958520684](https://github.com/snchat78-svg/AI-COMP/actions/runs/45958520684) succeeded. Artifact [15179534142](https://github.com/snchat78-svg/AI-COMP/actions/runs/45958520684/artifacts/15179534142); extracted APK SHA-256 `4b0272d1e6603f7c67654b5bf846e3a8fbc3bdc789fca391573b8f3aa2bb389c`.
 
 The packaged offline data contains 5 Rajasthan subjects, 28 main topic groups, 137 concept nodes and 486 source-backed Hindi candidates: History 398; Geography 36; Polity & Administration 27; Art & Culture 9; Economy 16. Exact normalized duplicate question-stem count is 0. All 486 remain NEEDS_REVIEW, not verified facts or PYQs. Only 32/137 concepts currently have question candidates; 105 are visible as content gaps. Continue parallel source-backed batches across those uncovered concepts; do not mark full coverage or phase completion until reviewed.
+
+
+## 2026-11-29 — Daily source-backed content increment (PR #137)
+
+PR [#137](https://github.com/snchat78-svg/AI-COMP/pull/137) proposes 13 Hindi Q→A candidates across the four non-history Rajasthan lanes while retaining the current History Chapter 2 parent sequence:
+
+| Existing canonical lane | New candidate rows | Concept / child |
+|---|---:|---|
+| Rajasthan Geography → Rivers and Drainage | 4 | Mahi River |
+| Rajasthan Polity & Administration → State Government | 2 | State Legislature |
+| Rajasthan Art & Culture → Fairs and Festivals | 3 | Pushkar Fair |
+| Rajasthan Economy → Minerals and Industry | 4 | Mining Economy |
+| **Total** | **13** | **4 existing concept IDs** |
+
+The proposed branch updates the 101-row parallel JSON asset, per-concept coverage CSV, source note files, subject structure, study-notes index, coverage checkpoint and Python integrity tests. Across the branch: 398 History + 101 parallel = **499** candidates; all remain NEEDS_REVIEW. The merged main remains at 486 until PR #137 merges. No official exam-syllabus applicability, live DB publication, independent review, or new APK is claimed before exact-head CI/artifact validation. Phase 6.56 stays IN_PROGRESS; do not start 6.57 or advance the History book sequence prematurely.
+
+Next acceptance step: exact PR-head backend and Flutter/APK CI, fix any failures, then inspect the produced APK contents/hash and update the checkpoint with actual workflow evidence.
