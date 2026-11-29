@@ -72,8 +72,10 @@ class _ReviewConnection:
             self.updated_at,
         )
 
-    def execute(self, query, params):
+    def execute(self, query, params=()):
         self.calls.append((query, params))
+        if "pg_advisory_xact_lock(4274500, 6556)" in query:
+            return _Cursor((None,))
         if "SELECT one_liner_id" in query and "FOR UPDATE" in query:
             return _Cursor(self._row() if self.exists else None)
         if "UPDATE question_bank_one_liners" in query:
@@ -225,9 +227,10 @@ def test_independent_reviewer_verifies_pending_item_and_writes_audit(monkeypatch
     assert payload["review"]["source_checked_at"]
     assert connection.status == "VERIFIED"
     assert len(connection.review_entries) == 1
-    assert "FOR UPDATE" in connection.calls[0][0]
-    assert "UPDATE question_bank_one_liners" in connection.calls[1][0]
-    assert "INSERT INTO question_bank_one_liner_reviews" in connection.calls[2][0]
+    assert "pg_advisory_xact_lock(4274500, 6556)" in connection.calls[0][0]
+    assert "FOR UPDATE" in connection.calls[1][0]
+    assert "UPDATE question_bank_one_liners" in connection.calls[2][0]
+    assert "INSERT INTO question_bank_one_liner_reviews" in connection.calls[3][0]
     assert connection.closed
 
 
