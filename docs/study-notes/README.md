@@ -207,3 +207,10 @@ The Flutter implementation adds a dashboard entry to a self-contained offline st
 ## 2026-11-27 — Rajasthan Offline Study Library APK
 
 PR #135 is merged and the offline Flutter library is included in the latest verified CI APK. The dashboard entry opens five Rajasthan subjects without API connectivity and preserves subject → main topic → subtopic navigation. Bundle: 398 Rajasthan History Chapter-2 candidates and 88 parallel candidates across Geography, Polity & Administration, Art & Culture and Economy; 137 concepts and 486 Q&A total. Exact-head backend and Flutter CI passed; artifact ID 15179534142. The APK is debug-signed for testing, not a production/store-signed release. All candidates remain NEEDS_REVIEW; 105 catalogue concepts still have no question candidate and are explicitly marked “प्रश्न तैयारी में”.
+
+
+## 2026-11-29 — Offline bundle update after PR #137
+
+PR #137 merged at `71e72d4433259f31dd94467a052401159bd4d139`. The offline library now bundles **499** source-attributed Hindi-first candidates: History 398, Geography 40, Polity & Administration 29, Art & Culture 12 and Economy 20. The exact-head backend and Flutter tests/APK workflows passed; artifact [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924) was inspected. It is a CI debug-signed release-mode test APK, not store-signed.
+
+The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every bundled item remains NEEDS_REVIEW; do not label any as VERIFIED or PYQ. The source notes, concept ledger and offline asset must stay in parity.
