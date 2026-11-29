@@ -16,16 +16,18 @@ def _normalise(value: str) -> str:
 
 def _bundle():
     history = json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8"))
+    history_parallel = json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8"))
     parallel = json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))
     catalogue = json.loads((ASSETS / "rajasthan_offline_catalogue.json").read_text(encoding="utf-8"))
-    return history, parallel["items"], catalogue
+    return history, history_parallel, parallel["items"], catalogue
 
 
 def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_520_candidates():
-    history, parallel, catalogue = _bundle()
-    assert len(history) == 402
+    history, history_parallel, parallel, catalogue = _bundle()
+    assert len(history) == 398
+    assert len(history_parallel) == 4
     assert len(parallel) == 118
-    assert len(history) + len(parallel) == 520
+    assert len(history) + len(history_parallel) + len(parallel) == 520
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -44,8 +46,8 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_520_candida
 
 
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
-    history, parallel, _ = _bundle()
-    items = [*history, *parallel]
+    history, history_parallel, parallel, _ = _bundle()
+    items = [*history, *history_parallel, *parallel]
     assert len({item["one_liner_id"] for item in items}) == 520
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
@@ -57,15 +59,15 @@ def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending()
 
 
 def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
-    history, parallel, _ = _bundle()
-    items = [*history, *parallel]
+    history, history_parallel, parallel, _ = _bundle()
+    items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
     assert len(stems) == 520
     assert len(stems) == len(set(stems))
 
 
 def test_every_candidate_and_cross_reference_resolves_to_the_master_catalogue():
-    history, parallel, catalogue = _bundle()
+    history, history_parallel, parallel, catalogue = _bundle()
     concepts = {
         subtopic["concept_id"]
         for subject in catalogue["subjects"]
@@ -234,3 +236,23 @@ def test_2026_11_29_parallel_batch_uses_topic_specific_source_domains():
     assert "igprgvs.rajasthan.gov.in" in items["RPO-029"]["source_url"]
     assert "tourism.rajasthan.gov.in" in items["RAC-GAN-001"]["source_url"]
     assert "foundation.rajasthan.gov.in" in items["RECO-018"]["source_url"]
+
+
+
+def test_2026_11_29_history_parallel_batch_uses_major_dynasty_concepts():
+    history, history_parallel, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in history_parallel}
+    expected = {
+        "HIS-GUH-001": "catalog.rajasthan_history_major_dynasties_guhila_and_sisodia",
+        "HIS-GUH-002": "catalog.rajasthan_history_major_dynasties_guhila_and_sisodia",
+        "HIS-CHH-001": "catalog.rajasthan_history_major_dynasties_chauhan",
+        "HIS-CHH-002": "catalog.rajasthan_history_major_dynasties_chauhan",
+    }
+    assert set(items) == set(expected)
+    for item_id, concept_id in expected.items():
+        item = items[item_id]
+        assert item["concept_id"] == concept_id
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert "foundation.rajasthan.gov.in" in item["source_url"]
+        assert item["source_evidence"].strip()
