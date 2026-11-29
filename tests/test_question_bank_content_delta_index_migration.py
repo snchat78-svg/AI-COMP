@@ -20,8 +20,12 @@ def test_question_bank_delta_cursor_has_commit_ordered_revision_and_index():
     assert "CREATE SEQUENCE IF NOT EXISTS question_bank_content_delta_revision_seq" in sql
     assert "pg_advisory_xact_lock(4274500, 6556)" in sql
     assert "nextval('question_bank_content_delta_revision_seq')" in sql
+    assert "CREATE TRIGGER trg_question_bank_content_delta_revision_lock" in sql
+    assert "FOR EACH STATEMENT" in sql
+    assert "EXECUTE FUNCTION lock_question_bank_content_delta_revision()" in sql
     assert "CREATE TRIGGER trg_question_bank_content_delta_revision" in sql
-    assert "BEFORE INSERT OR UPDATE ON question_bank_one_liners" in sql
+    assert "FOR EACH ROW" in sql
+    assert "EXECUTE FUNCTION assign_question_bank_content_delta_revision()" in sql
     assert "ON question_bank_one_liners(content_delta_revision ASC, one_liner_id ASC)" in sql
     assert "DROP TABLE" not in sql
     assert "DELETE FROM question_bank_one_liners" not in sql
