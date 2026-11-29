@@ -44,14 +44,14 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 
-## Parallel Rajasthan subject lanes — 27 November 2026
+## Parallel Rajasthan subject lanes — updated 29 November 2026
 
-- Rajasthan History — Chapter 2: **398** Hindi study drafts (KAL311 + AHB48 + GJ18 + BRT11 + MTS10), all NEEDS_REVIEW.
-- Rajasthan Geography — **36** candidates (29 RGEO notes + 7 existing seed candidates), all NEEDS_REVIEW.
-- Rajasthan Polity & Administration — **27** RPO source-backed Hindi candidates, all NEEDS_REVIEW.
-- Rajasthan Art & Culture — **9** Kalbelia candidates (3 seed + 6 UNESCO-based additions), all NEEDS_REVIEW.
-- Rajasthan Economy — **16** candidates from Rajasthan Economic Review 2025-26, all NEEDS_REVIEW and date-scoped.
-- The offline APK lane packages all five subjects and **137 concepts / 486 Q&A candidates**. This is a first-pass bundle, not full topic coverage: empty concepts remain visible as “प्रश्न तैयारी में”. See [parallel coverage checkpoint](RAJASTHAN_PARALLEL_COVERAGE_STATUS_2026-11-27.md).
+- Rajasthan History — Chapter 2: **398** Hindi drafts (KAL311 + AHB48 + GJ18 + BRT11 + MTS10), all NEEDS_REVIEW; this parent chapter remains the active history topic and is not complete.
+- Rajasthan Geography — **40** candidates: 29 RGEO note rows, 7 earlier source-backed seeds and 4 Mahi River additions. The four new facts use the Ground Water Department's 2013 Mahi River Basin atlas (printed p. 1).
+- Rajasthan Polity & Administration — **29** source-backed Hindi candidates, including 2 additional Rajasthan Assembly procedure questions under the existing State Legislature concept.
+- Rajasthan Art & Culture — **12** candidates: 9 Kalbelia and 3 Pushkar Fair questions from Rajasthan Tourism.
+- Rajasthan Economy — **20** candidates: the earlier 16 plus 4 mining-economy questions from the Rising Rajasthan government portal; FY 2023–24 figures remain date-scoped.
+- The offline bundle now contains **137 concepts / 499 Q&A candidates** (History 398; Geography 40; Polity 29; Art & Culture 12; Economy 20). All 499 remain NEEDS_REVIEW, not VERIFIED/PYQ. Three previously empty concepts now have candidates; **35/137** concepts have at least one candidate and **102** remain visible content gaps. See [parallel coverage checkpoint](RAJASTHAN_PARALLEL_COVERAGE_STATUS_2026-11-27.md), [Pushkar Fair notes](rajasthan-art-culture/pushkar-fair.md) and [State Legislature notes](rajasthan-polity/state-legislature.md).
 
 ## First content slice
 
