@@ -36,6 +36,16 @@ class QuestionBankContentCache {
 
   final SupportDirectoryProvider _directoryProvider;
 
+  static int _compareItems(
+    TopicOneLinerItem left,
+    TopicOneLinerItem right,
+  ) {
+    final byImportance = right.importanceScore.compareTo(left.importanceScore);
+    return byImportance != 0
+        ? byImportance
+        : left.oneLinerId.compareTo(right.oneLinerId);
+  }
+
   Future<File> _file() async {
     final directory = await _directoryProvider();
     return File(
@@ -75,6 +85,7 @@ class QuestionBankContentCache {
       final cursorValue = decoded['cursor'];
       if (cursorValue != null && cursorValue is! String) return null;
 
+      items.sort(_compareItems);
       return QuestionBankContentSnapshot(
         revision: decoded['revision'] as String,
         catalogueRevision: decoded['catalogue_revision'] as String,
@@ -101,12 +112,13 @@ class QuestionBankContentCache {
     )) {
       throw ArgumentError('Only VERIFIED questions may enter the published cache.');
     }
+    final sortedItems = [...snapshot.items]..sort(_compareItems);
     final payload = <String, dynamic>{
       'schema_version': _schemaVersion,
       'revision': snapshot.revision,
       'catalogue_revision': snapshot.catalogueRevision,
       'cursor': snapshot.cursor,
-      'items': snapshot.items.map((item) => item.toJson()).toList(),
+      'items': sortedItems.map((item) => item.toJson()).toList(),
     };
     final encoded = utf8.encode(jsonEncode(payload));
     if (encoded.length > _maximumCacheBytes) {
@@ -218,13 +230,7 @@ class QuestionBankContentSyncService {
       throw StateError('Published question-bank content changed during sync.');
     }
 
-    final items = merged.values.toList()
-      ..sort((left, right) {
-        final byImportance = right.importanceScore.compareTo(left.importanceScore);
-        return byImportance != 0
-            ? byImportance
-            : left.oneLinerId.compareTo(right.oneLinerId);
-      });
+    final items = merged.values.toList()..sort(_compareItems);
     final snapshot = QuestionBankContentSnapshot(
       revision: startingManifest.revision,
       catalogueRevision: startingManifest.catalogueRevision,
