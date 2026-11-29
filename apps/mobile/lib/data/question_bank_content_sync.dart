@@ -230,7 +230,8 @@ class QuestionBankContentSyncService {
       throw StateError('Published question-bank content changed during sync.');
     }
 
-    final items = merged.values.toList()..sort(_compareItems);
+    final items = merged.values.toList()
+      ..sort(QuestionBankContentCache._compareItems);
     final snapshot = QuestionBankContentSnapshot(
       revision: startingManifest.revision,
       catalogueRevision: startingManifest.catalogueRevision,
