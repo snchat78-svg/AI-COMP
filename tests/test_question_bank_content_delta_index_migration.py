@@ -19,7 +19,7 @@ def test_question_bank_delta_cursor_has_commit_ordered_revision_and_index():
     assert "ADD COLUMN IF NOT EXISTS content_delta_revision BIGINT" in sql
     assert "CREATE SEQUENCE IF NOT EXISTS question_bank_content_delta_revision_seq" in sql
     assert "pg_advisory_xact_lock(4274500, 6556)" in sql
-    assert "nextval('question_bank_content_delta_revision_seq')" in sql
+    assert "nextval(''question_bank_content_delta_revision_seq'')" in sql
     assert "CREATE TRIGGER trg_question_bank_content_delta_revision_lock" in sql
     assert "FOR EACH STATEMENT" in sql
     assert "EXECUTE FUNCTION lock_question_bank_content_delta_revision()" in sql
