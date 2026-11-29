@@ -3,7 +3,7 @@
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-11-27
+**Last checkpoint:** 2026-11-29
 
 ## Non-negotiable product goal
 
@@ -156,3 +156,19 @@ The offline bundle currently contains 486 Hindi-first, source-attributed candida
 ## Offline bundle candidate snapshot — 29 November 2026 (merged)
 
 PR #137 is merged into `main`. The latest verified offline bundle contains **499** unique Hindi Q&A candidates across five Rajasthan subjects: History 398, Geography 40, Polity & Administration 29, Art & Culture 12 and Economy 20. The 137-concept catalogue has candidate rows in **35/137** concepts; **102** concepts still have no candidate. Exact normalized question-stem uniqueness is tested, but every item remains NEEDS_REVIEW. Git/offline candidate rows are not live DB publication, independent factual verification, official-syllabus mapping or PYQ evidence.
+
+
+## Offline bundle candidate snapshot — 29 November 2026 (520-row parallel update)
+
+The latest working branch `content/rajasthan-parallel-coverage-ui-fix` contains **520** unique Hindi Q&A candidates across the five Rajasthan offline subjects:
+
+| Subject | Chapter/topic asset counts | Candidates |
+|---|---|---:|
+| Rajasthan History | Chapter 2: 398; parallel Guhil/Chauhan lane: 4 | 402 |
+| Rajasthan Geography | includes Sambhar Lake: 5 | 45 |
+| Rajasthan Polity & Administration | includes Panchayati Raj: 3 | 32 |
+| Rajasthan Art & Culture | includes Gangaur: 5 | 17 |
+| Rajasthan Economy | includes cement industry: 4 | 24 |
+| **Total** |  | **520** |
+
+The 137-concept catalogue has candidates in **39 concepts** and **98 concepts** with no candidate yet. Every new and existing bundle row remains `NEEDS_REVIEW`; none is claimed VERIFIED, a live database publication or an actual PYQ. Live DB counts remain `NOT_QUERIED_LIVE_DB`. The updated app loader validates the live bundle structure, concept references, unique IDs and normalized question stems rather than relying on the stale hard-coded 486 count. See the five new topic note pages linked in [study-notes README](study-notes/README.md).
