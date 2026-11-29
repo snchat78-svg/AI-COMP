@@ -76,7 +76,7 @@ OfflineStudyLibraryData _fixture() {
       'language_code': 'hi',
     },
   ];
-  for (var i = 1; i < 486; i++) {
+  for (var i = 1; i < 520; i++) {
     items.add({
       'one_liner_id': 'fixture-$i',
       'concept_id': 'history.kalibanga',
@@ -95,7 +95,7 @@ Future<void> _pumpLibrary(WidgetTester tester) async {
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 1));
   await tester.pumpAndSettle();
-  expect(find.text('486'), findsOneWidget);
+  expect(find.text('520'), findsOneWidget);
 }
 
 Future<void> _scrollToText(WidgetTester tester, String value) async {
@@ -123,8 +123,25 @@ void main() {
 
     expect(find.text('राजस्थान अध्ययन लाइब्रेरी'), findsOneWidget);
     expect(find.text('137'), findsOneWidget);
+    const subjectIcons = <String, IconData>{
+      'राजस्थान इतिहास': Icons.history_edu_rounded,
+      'राजस्थान भूगोल': Icons.public_rounded,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': Icons.account_balance_rounded,
+      'राजस्थान कला एवं संस्कृति': Icons.palette_rounded,
+      'राजस्थान अर्थव्यवस्था': Icons.currency_rupee_rounded,
+    };
     for (final subject in _subjectDefinitions) {
-      await _scrollToText(tester, subject['subject_label'] as String);
+      final label = subject['subject_label'] as String;
+      await _scrollToText(tester, label);
+      final subjectCard = find.ancestor(
+        of: find.text(label),
+        matching: find.byType(Card),
+      ).first;
+      expect(
+        find.descendant(of: subjectCard, matching: find.byIcon(subjectIcons[label]!)),
+        findsOneWidget,
+        reason: '$label should use its own clear subject icon.',
+      );
     }
   });
 
