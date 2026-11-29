@@ -12,11 +12,15 @@ class QuestionBankScreen extends StatefulWidget {
     required this.api,
     required this.subjectId,
     this.examId,
+    this.enableContentSync = true,
+    this.contentCache,
   });
 
   final AiCompApiClient api;
   final String subjectId;
   final String? examId;
+  final bool enableContentSync;
+  final QuestionBankContentCache? contentCache;
 
   @override
   State<QuestionBankScreen> createState() => _QuestionBankScreenState();
@@ -253,6 +257,8 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                                             builder: (_) => TopicQuestionBankDetailScreen(
                                               api: widget.api,
                                               topic: topic,
+                                              enableContentSync: widget.enableContentSync,
+                                              contentCache: widget.contentCache,
                                             ),
                                           ),
                                         );
@@ -280,10 +286,14 @@ class TopicQuestionBankDetailScreen extends StatefulWidget {
     super.key,
     required this.api,
     required this.topic,
+    this.enableContentSync = true,
+    this.contentCache,
   });
 
   final AiCompApiClient api;
   final QuestionBankTopic topic;
+  final bool enableContentSync;
+  final QuestionBankContentCache? contentCache;
 
   @override
   State<TopicQuestionBankDetailScreen> createState() =>
@@ -347,36 +357,38 @@ class _TopicQuestionBankDetailScreenState
       }
     });
     try {
-      final cache = QuestionBankContentCache();
-      if (reset) {
-        try {
-          await QuestionBankContentSyncService(
-            api: widget.api,
-            cache: cache,
-          ).sync();
-        } catch (_) {
-          // A previously verified cache remains usable when the network is down.
+      if (widget.enableContentSync) {
+        final cache = widget.contentCache ?? QuestionBankContentCache();
+        if (reset) {
+          try {
+            await QuestionBankContentSyncService(
+              api: widget.api,
+              cache: cache,
+            ).sync();
+          } catch (_) {
+            // A previously verified cache remains usable when the network is down.
+          }
         }
-      }
-      final snapshot = await cache.read();
-      if (snapshot != null) {
-        final topicItems = snapshot.items
-            .where((item) => item.conceptId == widget.topic.conceptId)
-            .toList(growable: false);
-        final cachedPage = topicItems
-            .skip(offset)
-            .take(_pageSize)
-            .toList(growable: false);
-        if (!mounted) return;
-        setState(() {
-          _oneLiners = reset ? cachedPage : [..._oneLiners, ...cachedPage];
-          _oneLinerOffset = offset + cachedPage.length;
-          _oneLinersHasMore = _oneLinerOffset < topicItems.length;
-          _oneLinersLoading = false;
-          _oneLinersLoaded = true;
-          _oneLinersError = null;
-        });
-        return;
+        final snapshot = await cache.read();
+        if (snapshot != null) {
+          final topicItems = snapshot.items
+              .where((item) => item.conceptId == widget.topic.conceptId)
+              .toList(growable: false);
+          final cachedPage = topicItems
+              .skip(offset)
+              .take(_pageSize)
+              .toList(growable: false);
+          if (!mounted) return;
+          setState(() {
+            _oneLiners = reset ? cachedPage : [..._oneLiners, ...cachedPage];
+            _oneLinerOffset = offset + cachedPage.length;
+            _oneLinersHasMore = _oneLinerOffset < topicItems.length;
+            _oneLinersLoading = false;
+            _oneLinersLoaded = true;
+            _oneLinersError = null;
+          });
+          return;
+        }
       }
 
       final page = await widget.api.getTopicOneLiners(
