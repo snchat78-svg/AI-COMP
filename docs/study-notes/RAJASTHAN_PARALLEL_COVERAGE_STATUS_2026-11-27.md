@@ -87,3 +87,17 @@ Next action: review source evidence and exact/semantic duplicates for these 13 n
 - Artifact [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924) was downloaded and inspected. This is a CI debug-signed release-mode test APK, not a production/store-signed release.
 - Offline package: 499 unique Q&A candidates (History 398; Geography 40; Polity 29; Art & Culture 12; Economy 20), 137 concepts, 35 concepts with candidates and 102 empty. All remain NEEDS_REVIEW. No live database import or independent review is claimed.
 - Next implementation lane remains Phase 6.56; 6.57 is PLANNED, not started.
+
+
+## 2026-11-29 — parallel gap batch and offline-loader correction
+
+Latest working branch: `content/rajasthan-parallel-coverage-ui-fix` (from main after PR #138).
+
+- Chapter-2 History asset is kept at **398**; four Guhil/Chauhan dynasty candidates are in a new separate History-parallel asset. History overall: 402.
+- Geography: 45; Polity & Administration: 32; Art & Culture: 17; Economy: 24. Total: **520** candidates across the five subjects and 137 concepts.
+- Added topic-specific official-source batches: Sambhar Lake 5; Panchayati Raj 3; Gangaur 5; cement industry 4; major dynasties 4. See the corresponding Markdown note files in `docs/study-notes`.
+- Current asset audit: 520 unique IDs, unique normalized Hindi question stems, valid existing concept IDs, HTTPS source links, evidence locators and `NEEDS_REVIEW` states. Candidate-bearing concepts: **39/137**; still-empty concepts: **98**.
+- Fixed offline library's stale hard-coded 486-item integrity check. It now validates five subjects, non-empty bounded bundle, source URL/evidence, Hindi/review state, existing concept IDs and duplicate IDs/stems. The dashboard no longer displays a stale static “486 Q&A” count.
+- Added distinct subject card icons: History, Geography, Polity, Art & Culture and Economy. Chapter 2 remains a single parent chapter; parallel dynasty questions are not mixed into its 398 child-site rows.
+- The API-backed screen in the screenshot still shows **0 verified / 398 pending** until independent review and controlled database publication occur. Offline Git assets do not alter live verified-count values.
+- APK build/tests for this new 520-row branch are pending; do not call the new build installable until exact-head backend + Flutter/APK CI pass. No live database migration/import or candidate approval was performed.
