@@ -41,8 +41,12 @@ class QuestionBankContentCache {
     TopicOneLinerItem right,
   ) {
     final byImportance = right.importanceScore.compareTo(left.importanceScore);
-    return byImportance != 0
-        ? byImportance
+    if (byImportance != 0) return byImportance;
+    final byQuestion = left.questionText
+        .toLowerCase()
+        .compareTo(right.questionText.toLowerCase());
+    return byQuestion != 0
+        ? byQuestion
         : left.oneLinerId.compareTo(right.oneLinerId);
   }
 
