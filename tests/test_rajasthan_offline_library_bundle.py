@@ -21,11 +21,11 @@ def _bundle():
     return history, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_499_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_520_candidates():
     history, parallel, catalogue = _bundle()
-    assert len(history) == 398
-    assert len(parallel) == 101
-    assert len(history) + len(parallel) == 499
+    assert len(history) == 402
+    assert len(parallel) == 118
+    assert len(history) + len(parallel) == 520
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -46,7 +46,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_499_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, parallel, _ = _bundle()
     items = [*history, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 499
+    assert len({item["one_liner_id"] for item in items}) == 520
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -60,7 +60,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, parallel, _ = _bundle()
     items = [*history, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 499
+    assert len(stems) == 520
     assert len(stems) == len(set(stems))
 
 
@@ -82,10 +82,10 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
-        "राजस्थान भूगोल": 40,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 29,
-        "राजस्थान कला एवं संस्कृति": 12,
-        "राजस्थान अर्थव्यवस्था": 20,
+        "राजस्थान भूगोल": 45,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 32,
+        "राजस्थान कला एवं संस्कृति": 17,
+        "राजस्थान अर्थव्यवस्था": 24,
     }
 
 
@@ -124,3 +124,113 @@ def test_2026_11_29_batch_is_hierarchical_source_backed_and_review_pending():
         assert item["verification_status"] == "NEEDS_REVIEW"
         assert item["source_url"].startswith("https://")
         assert item["source_evidence"].strip()
+
+
+
+def test_2026_11_29_parallel_gap_batch_maps_to_existing_hierarchy_and_trusted_sources():
+    _, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    expected = {
+        "RGEO-030": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-031": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-032": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-033": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-034": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RPO-028": [
+                "राजस्थान राजव्यवस्था एवं प्रशासन",
+                "स्थानीय स्वशासन",
+                "पंचायती राज"
+        ],
+        "RPO-029": [
+                "राजस्थान राजव्यवस्था एवं प्रशासन",
+                "स्थानीय स्वशासन",
+                "पंचायती राज"
+        ],
+        "RPO-030": [
+                "राजस्थान राजव्यवस्था एवं प्रशासन",
+                "स्थानीय स्वशासन",
+                "पंचायती राज"
+        ],
+        "RAC-GAN-001": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-002": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-003": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-004": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-005": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RECO-017": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ],
+        "RECO-018": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ],
+        "RECO-019": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ],
+        "RECO-020": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ]
+}
+    assert len(expected) == 17
+    for item_id, hierarchy in expected.items():
+        item = items[item_id]
+        assert (item["subject"], item["topic"], item["subtopic"]) == tuple(hierarchy)
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["source_url"].startswith("https://")
+        assert item["source_evidence"].strip()
+
+
+def test_2026_11_29_parallel_batch_uses_topic_specific_source_domains():
+    _, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    assert "indianwetlands.in" in items["RGEO-030"]["source_url"]
+    assert "igprgvs.rajasthan.gov.in" in items["RPO-029"]["source_url"]
+    assert "tourism.rajasthan.gov.in" in items["RAC-GAN-001"]["source_url"]
+    assert "foundation.rajasthan.gov.in" in items["RECO-018"]["source_url"]
