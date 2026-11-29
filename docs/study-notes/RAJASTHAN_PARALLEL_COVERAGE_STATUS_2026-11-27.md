@@ -79,3 +79,11 @@ Dashboard → **Open Rajasthan Offline Study Library** → विषय → म�
 Bundle reconciliation target on this branch: History 398 + parallel candidates 101 = **499** unique candidates across 137 concepts. Exact normalized question stems are regression-tested; no live DB import, independent approval, official syllabus mapping or PYQ status is claimed. Three gaps move from 0 to candidate-present (Mahi River, Pushkar Fair, Mining Economy); total candidate-bearing concepts become 35/137, with 102 still empty. History remains on Chapter 2 and has not skipped ahead to later chapters.
 
 Next action: review source evidence and exact/semantic duplicates for these 13 new candidates, then continue the next highest-priority visible gap without changing phase states.
+
+
+## 2026-11-29 — PR #137 merged and exact APK artifact checked
+
+- PR #137 merged to main at `71e72d4433259f31dd94467a052401159bd4d139`. The exact PR head passed backend workflow [46240717569](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717569) and Flutter/APK workflow [46240717566](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566).
+- Artifact [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924) was downloaded and inspected. This is a CI debug-signed release-mode test APK, not a production/store-signed release.
+- Offline package: 499 unique Q&A candidates (History 398; Geography 40; Polity 29; Art & Culture 12; Economy 20), 137 concepts, 35 concepts with candidates and 102 empty. All remain NEEDS_REVIEW. No live database import or independent review is claimed.
+- Next implementation lane remains Phase 6.56; 6.57 is PLANNED, not started.
