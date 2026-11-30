@@ -224,3 +224,12 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - The batch uses the Government of India 2024 Constitution edition, with exact Article 243K/243O/243ZA/243ZG/324 printed-page locators. It does not invent a fixed Commissioner tenure or current Rajasthan election statistics.
 - The Rajasthan SEC “About Us” endpoint timed out during direct retrieval; Rajasthan-specific office-holder/rule/history facts remain excluded pending an accessible official source.
 - All 14 candidates remain NEEDS_REVIEW; no actual PYQ or live DB publication.
+
+
+## 2026-11-30 — Parallel Rajasthan content continuation
+
+- **भूगोल → झीलें, बाँध एवं नहरें → जयसमंद झील:** RGEO-046–RGEO-054, 9 Hindi source-backed Q→A candidates from the Rajasthan Tourism “Jaisamand Lake” page.
+- **कला एवं संस्कृति → लोक नृत्य एवं संगीत → लोक वाद्ययंत्र:** RAC-FI-001–RAC-FI-014, 14 candidates from the Rajasthan Tourism-hosted *Rhythm of the Desert* PDF (PDF pp.3–5).
+- **अर्थव्यवस्था → कृषि एवं पशुपालन → डेयरी सहकारी समितियाँ:** RECO-021–RECO-026, 6 candidates from the Rajasthan Government Gopalan–Dairy Department “तीन स्तरीय संरचना” page.
+- Total increment: 29; all are `NEEDS_REVIEW`, not PYQ. Exact normalized question-stem comparison against the prior 534-item bundle found no repeats.
+- Offline assets after this content increment: **563** total candidates (History 402; Geography 54; Polity 46; Art & Culture 31; Economy 30), 137 canonical concepts. No live DB query/import or exam-specific syllabus approval is implied.

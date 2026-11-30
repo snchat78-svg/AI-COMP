@@ -22,12 +22,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_534_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_563_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 398
     assert len(history_parallel) == 4
-    assert len(parallel) == 132
-    assert len(history) + len(history_parallel) + len(parallel) == 534
+    assert len(parallel) == 161
+    assert len(history) + len(history_parallel) + len(parallel) == 563
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -48,7 +48,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_534_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 534
+    assert len({item["one_liner_id"] for item in items}) == 563
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -62,7 +62,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 534
+    assert len(stems) == 563
     assert len(stems) == len(set(stems))
 
 
@@ -84,10 +84,10 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     _, _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
-        "राजस्थान भूगोल": 45,
+        "राजस्थान भूगोल": 54,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 46,
-        "राजस्थान कला एवं संस्कृति": 17,
-        "राजस्थान अर्थव्यवस्था": 24,
+        "राजस्थान कला एवं संस्कृति": 31,
+        "राजस्थान अर्थव्यवस्था": 30,
     }
 
 
@@ -290,3 +290,36 @@ def test_2026_11_30_state_election_commission_batch_uses_existing_concept_and_of
         assert item["source_url"] == "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf"
         assert locator in item["source_evidence"]
         assert "printed p." in item["source_evidence"]
+
+
+def test_2026_11_30_parallel_gap_batch_covers_three_existing_rajasthan_concepts():
+    _, _, parallel, catalogue = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    expected = {
+        **{f"RGEO-{number:03d}": ("राजस्थान भूगोल", "झीलें, बाँध एवं नहरें", "जयसमंद झील",
+           "catalog.rajasthan_geography_lakes_dams_and_canals_jaisamand_lake", "tourism.rajasthan.gov.in")
+           for number in range(46, 55)},
+        **{f"RAC-FI-{number:03d}": ("राजस्थान कला एवं संस्कृति", "लोक नृत्य एवं संगीत", "लोक वाद्ययंत्र",
+           "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_instruments", "tourism.rajasthan.gov.in")
+           for number in range(1, 15)},
+        **{f"RECO-{number:03d}": ("राजस्थान अर्थव्यवस्था", "कृषि एवं पशुपालन", "डेयरी सहकारी समितियाँ",
+           "catalog.rajasthan_economy_agriculture_and_livestock_dairy_cooperatives", "department.rajasthan.gov.in")
+           for number in range(21, 27)},
+    }
+    concept_ids = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    assert len(expected) == 29
+    assert set(expected).issubset(items)
+    for item_id, (subject, topic, subtopic, concept_id, domain) in expected.items():
+        item = items[item_id]
+        assert (item["subject"], item["topic"], item["subtopic"]) == (subject, topic, subtopic)
+        assert item["concept_id"] == concept_id
+        assert concept_id in concept_ids
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert domain in item["source_url"]
+        assert item["source_evidence"].strip()

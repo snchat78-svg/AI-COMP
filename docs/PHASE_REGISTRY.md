@@ -1,7 +1,7 @@
 # AI-COMP Phase Registry — Single Source of Truth
 **Registry policy:** this is the canonical index for phase identity, status, evidence and next actions. Update it when phases start, change status, merge or validate. Other roadmaps explain details but must not redefine status independently.
 
-**Last verified (phase state):** 2026-11-29 (`main` at `d33b9a216f0d75519a3fda83ab7bdbf9c85f9a61`; PR [#138](https://github.com/snchat78-svg/AI-COMP/pull/138) merged. Exact PR head `923fd487fcd610b6bb78ee1fb1e65e30a3a7db87`: backend workflow [46245551128](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245551128) passed 685 tests and API container build; Flutter workflow [46245551103](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245551103) passed analyze, mobile tests, release APK build, verification and upload. APK artifact [15303906523](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245551103/artifacts/15303906523) was downloaded and inspected; it contains the 499-row bundle and 137 concepts, and is CI debug-signed rather than store-signed. Render deployment `dep-dc5unql9el5s73d24vtg` for the merge SHA is `live`). Phase 2.2 BLOCKED; Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 BLOCKED. Current feature branch `content/rajasthan-parallel-coverage-ui-fix` has a 534-row five-subject candidate bundle: History 402 (Chapter 2 remains 398), Geography 45, Polity 46, Art & Culture 17, Economy 24. Candidates exist in 40/137 concepts; 97 concepts remain empty. All 520 are NEEDS_REVIEW, not VERIFIED/PYQ; live DB publication and independent review remain open.
+**Last verified (phase state):** 2026-11-30 starting main HEAD `bbad7f19f7e421178fdd8db2058c26baf8a96153` (PR #139 merged). The actual bundle at that point had 534 candidates: History 402 (398 Chapter-2 + 4 dynasty), Geography 45, Polity 46, Art & Culture 17, Economy 24. Backend run [46367732954](https://github.com/snchat78-svg/AI-COMP/actions/runs/46367732954) succeeded; Flutter run [46367732921](https://github.com/snchat78-svg/AI-COMP/actions/runs/46367732921) was in progress when checked. Phase 2.2 BLOCKED; 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED. All candidates remain NEEDS_REVIEW; live database and official syllabus mapping are not verified.
 **Repository:** `snchat78-svg/AI-COMP`
 **Persistent content coverage ledger:** [QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md) + [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Restart checkpoint:** [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md)  
@@ -968,3 +968,11 @@ The user has explicitly ordered that **all Rajasthan content must be completed b
 - Exact and semantic duplicate checks: 0 exact normalized stem collisions against the previous 520-item bundle. One token-overlap candidate with RPO-017 was manually reviewed and is a different concept/fact (municipal election control vs municipal finance commission).
 - Rajasthan SEC official “About Us” endpoint timed out; no formation-year, current office-holder, tenure length or live election statistics were added. Live DB remains NOT_QUERIED; no production migration/import, reviewer approval or PYQ claim.
 - Phase state unchanged: Phase 2.2 BLOCKED; Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 BLOCKED. Exact-head CI for this follow-up commit is pending.
+
+
+## 2026-11-30 — Direct-main study-content increment
+
+- Starting main SHA: `bbad7f19f7e421178fdd8db2058c26baf8a96153`; no branch or PR created.
+- Added 29 source-backed Hindi candidates to three existing concept IDs: Jaisamand Lake (9), Folk Instruments (14), Dairy Cooperatives (6). All remain NEEDS_REVIEW.
+- The increment is inside Phase 6.56 and does not satisfy outstanding official syllabus/source/live migration/independent reviewer/mobile E2E exit gates. Phase 6.57 remains PLANNED; Phase 2.2 and Phase 6.58 remain BLOCKED.
+- Exact resulting main commit SHA and backend/Flutter workflow outcomes are to be read from GitHub after the direct-main push; do not infer completion from this note.

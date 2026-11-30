@@ -686,3 +686,18 @@ The Flutter offline loader's former `questions.length == 486` check was a releas
 Added 14 concise Hindi Q→A candidates RSEC-001–RSEC-014 under the existing `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission` concept and the hierarchy Rajasthan Polity & Administration → Constitutional and Statutory Bodies → State Election Commission. The primary source is the Government of India 2024 Constitution edition: Article 243K (printed p.115), 243O (p.117), 243ZA (p.122), 243ZG (p.125) and 324 (p.172). Exact normalized duplicate stems against the prior 520-item bundle: 0; the only token-overlap hit is RPO-017 (State Finance Commission), which asks a different fact and uses a different concept.
 
 The working offline branch total is now 534 candidates (History 402; Geography 45; Polity 46; Art & Culture 17; Economy 24), across 40/137 candidate-bearing concepts; 97 concepts remain empty. All remain NEEDS_REVIEW. The Rajasthan SEC “About Us” page timed out on direct retrieval, so no current Commissioner, local-rule tenure, establishment date or changing election statistics were added. No exam-specific syllabus mapping, independent review, live DB import, VERIFIED content or PYQ is claimed. Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED.
+
+
+## 2026-11-30 — Parallel Rajasthan content increment (direct main)
+
+A single bounded cross-subject batch extends three existing canonical subtopics without changing taxonomy:
+
+| Subject → main topic → subtopic | New IDs | Count | Source |
+|---|---|---:|---|
+| राजस्थान भूगोल → झीलें, बाँध एवं नहरें → जयसमंद झील | RGEO-046–RGEO-054 | 9 | Rajasthan Tourism, “Jaisamand Lake” |
+| राजस्थान कला एवं संस्कृति → लोक नृत्य एवं संगीत → लोक वाद्ययंत्र | RAC-FI-001–RAC-FI-014 | 14 | Rajasthan Tourism, *Rhythm of the Desert*, PDF pp.3–5 |
+| राजस्थान अर्थव्यवस्था → कृषि एवं पशुपालन → डेयरी सहकारी समितियाँ | RECO-021–RECO-026 | 6 | Rajasthan Government Gopalan–Dairy Department, “तीन स्तरीय संरचना” |
+
+**Integrity result before commit:** 29 new IDs; all use existing catalogue concept IDs, Hindi Q→A, HTTPS source and a page/section locator; all `NEEDS_REVIEW`. The normalized question-stem comparison against the 534 pre-existing candidates produced 0 exact repeats. Candidate bundle is 563 total (398 Chapter-2 History + 4 dynasty candidates + 161 parallel candidates). The parallel subject split is Geography 54, Polity 46, Art & Culture 31, Economy 30.
+
+This is a draft-content increase, not syllabus coverage completion. Official exam-profile mapping, independent item review, source page re-check, controlled live database state and mobile authenticated E2E are still open. Keep Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Do not count these Git assets as live database records, VERIFIED questions or PYQs.

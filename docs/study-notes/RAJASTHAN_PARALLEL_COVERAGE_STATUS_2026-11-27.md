@@ -117,3 +117,18 @@ Latest working branch: `content/rajasthan-parallel-coverage-ui-fix` (from main a
 | **कुल** | **137** | **534** |
 
 40/137 concepts में candidates हैं; 97 concepts अभी बिना candidate हैं। 534/534 items Hindi, HTTPS/evidence-located और NEEDS_REVIEW हैं। Live DB counts NOT_QUERIED; no production import, VERIFIED promotion or PYQ claim.
+
+
+## 2026-11-30 — Parallel Rajasthan content increment (direct main)
+
+A single bounded cross-subject batch extends three existing canonical subtopics without changing taxonomy:
+
+| Subject → main topic → subtopic | New IDs | Count | Source |
+|---|---|---:|---|
+| राजस्थान भूगोल → झीलें, बाँध एवं नहरें → जयसमंद झील | RGEO-046–RGEO-054 | 9 | Rajasthan Tourism, “Jaisamand Lake” |
+| राजस्थान कला एवं संस्कृति → लोक नृत्य एवं संगीत → लोक वाद्ययंत्र | RAC-FI-001–RAC-FI-014 | 14 | Rajasthan Tourism, *Rhythm of the Desert*, PDF pp.3–5 |
+| राजस्थान अर्थव्यवस्था → कृषि एवं पशुपालन → डेयरी सहकारी समितियाँ | RECO-021–RECO-026 | 6 | Rajasthan Government Gopalan–Dairy Department, “तीन स्तरीय संरचना” |
+
+**Integrity result before commit:** 29 new IDs; all use existing catalogue concept IDs, Hindi Q→A, HTTPS source and a page/section locator; all `NEEDS_REVIEW`. The normalized question-stem comparison against the 534 pre-existing candidates produced 0 exact repeats. Candidate bundle is 563 total (398 Chapter-2 History + 4 dynasty candidates + 161 parallel candidates). The parallel subject split is Geography 54, Polity 46, Art & Culture 31, Economy 30.
+
+This is a draft-content increase, not syllabus coverage completion. Official exam-profile mapping, independent item review, source page re-check, controlled live database state and mobile authenticated E2E are still open. Keep Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Do not count these Git assets as live database records, VERIFIED questions or PYQs.
