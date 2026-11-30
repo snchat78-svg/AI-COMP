@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Last updated:** 2026-11-30 — starting main HEAD `bbad7f19f7e421178fdd8db2058c26baf8a96153` (PR #139 merged). At that verified head the on-disk offline bundle contained 398 Chapter-2 History + 4 History-dynasty items + 132 parallel candidates = 534 total (History 402; Geography 45; Polity 46; Art & Culture 17; Economy 24). Backend workflow [46367732954](https://github.com/snchat78-svg/AI-COMP/actions/runs/46367732954) passed; Flutter workflow [46367732921](https://github.com/snchat78-svg/AI-COMP/actions/runs/46367732921) was still running when checked. Phase states: 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED, Phase 2.2 BLOCKED. All drafts remain NEEDS_REVIEW; live DB counts were not queried. Per the user's 2026-11-30 instruction, make subsequent changes as direct commits to `main` with an expected-head check; do not create branches or PRs.
+**Last updated:** 2026-11-30 — base main HEAD `7a71c877a040060d3f1937c59a424a65759e010d` verified; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Base offline bundle 563; backend 690 tests/API container passed; Flutter analyze/tests/APK passed. APK artifact 15353354217, ZIP SHA-256 `c1180199b832f4e10d8e53e2adb91b574d06f74dc3ee0daee5b5397ba6681e3d`, APK SHA-256 `82d63b6d54d1bfff1f879374f054e7c3357a1076a2ea6fc1cbd60f3de94c97da`; inspected APK contains 563.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1193,3 +1193,8 @@ User instruction: first complete every Rajasthan-related subject and important t
 ## 2026-11-30 — Direct-main content continuation
 
 From the verified starting main SHA `bbad7f19f7e421178fdd8db2058c26baf8a96153`, added 29 source-backed candidates under three previously empty canonical concepts: Jaisamand Lake (9), Folk Instruments (14), and Dairy Cooperatives (6). Updated the bundle, ledger, source notes, integrity test, study-notes README, registry, roadmap, coverage summary and continuity records in the same mainline increment. This stays within Phase 6.56; Phase 6.57 is not started. No database import, reviewer approval, syllabus mapping, VERIFIED/PYQ promotion or production APK release is claimed. The exact resulting main SHA and its CI runs must be checked on GitHub after this push.
+
+
+## 2026-11-30 — Direct-main Rajasthan content increment 2
+
+Prepared 36 new candidates across five previously empty concepts: Rathore dynasty (6), Pichola–Fateh Sagar (8), Gram Panchayat (8), Beneshwar Fair (6), and Major Irrigation Projects (8). Expected next bundle total 599 (398 History Chapter-2 + 10 History dynasty + 191 parallel). All NEEDS_REVIEW; exact duplicate check found zero repeats. No DB import, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion. New main SHA and CI must be read from GitHub after commit.

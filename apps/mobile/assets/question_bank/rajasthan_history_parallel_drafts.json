@@ -46,5 +46,77 @@
     "source_evidence": "HIS-CHH-002 — S1 — ‘Chauhan Dynasty & Chauhan’s of Shakambhari’ अनुच्छेद; 551 CE वाला कथन — तिथि की स्वतंत्र इतिहास-समीक्षा लंबित।",
     "verification_status": "NEEDS_REVIEW",
     "importance_score": 0.75
+  },
+  {
+    "one_liner_id": "HIS-RAT-001",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_rathore",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान पर्यटन के अनुसार जोधपुर के इतिहास का केंद्र किस राजवंश को बताया गया है?",
+    "answer_text": "राठौड़ वंश को।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/hi/jodhpur.html",
+    "source_evidence": "S1 — जोधपुर परिचय, पहला अनुच्छेद।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-RAT-002",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_rathore",
+    "related_concept_ids": [],
+    "question_text": "जोधपुर नगर की स्थापना का श्रेय किस राठौड़ शासक को दिया जाता है?",
+    "answer_text": "राव जोधा को।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/hi/jodhpur.html",
+    "source_evidence": "S1 — जोधपुर परिचय, पहला अनुच्छेद।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-RAT-003",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_rathore",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान पर्यटन के अनुसार राव जोधा ने जोधपुर की स्थापना किस वर्ष की?",
+    "answer_text": "1459 ईस्वी में।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/hi/jodhpur.html",
+    "source_evidence": "S1 — जोधपुर परिचय, पहला अनुच्छेद।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-RAT-004",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_rathore",
+    "related_concept_ids": [],
+    "question_text": "जोधपुर से पहले मारवाड़ की प्राचीन राजधानी कौन-सी थी?",
+    "answer_text": "मण्डोर।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/hi/jodhpur.html",
+    "source_evidence": "S1 — “मण्डोर” अनुभाग।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-RAT-005",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_rathore",
+    "related_concept_ids": [],
+    "question_text": "राव जोधा की आराध्य देवी कौन थीं?",
+    "answer_text": "चामुंडा माताजी।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/hi/jodhpur.html",
+    "source_evidence": "S1 — “चामुंडा माताजी मंदिर” अनुभाग।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-RAT-006",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_rathore",
+    "related_concept_ids": [],
+    "question_text": "रानीसर झील किस राठौड़ शासक की पत्नी के आदेश पर बनवाई गई थी?",
+    "answer_text": "राव जोधा की पत्नी रानी जसमदे हाड़ी के आदेश पर।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/hi/jodhpur.html",
+    "source_evidence": "S1 — “रानीसर-पद्मसर” अनुभाग।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.82
   }
 ]

@@ -233,3 +233,14 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - **अर्थव्यवस्था → कृषि एवं पशुपालन → डेयरी सहकारी समितियाँ:** RECO-021–RECO-026, 6 candidates from the Rajasthan Government Gopalan–Dairy Department “तीन स्तरीय संरचना” page.
 - Total increment: 29; all are `NEEDS_REVIEW`, not PYQ. Exact normalized question-stem comparison against the prior 534-item bundle found no repeats.
 - Offline assets after this content increment: **563** total candidates (History 402; Geography 54; Polity 46; Art & Culture 31; Economy 30), 137 canonical concepts. No live DB query/import or exam-specific syllabus approval is implied.
+
+
+## 2026-11-30 — Parallel Rajasthan gap batch 2
+
+- [Five-topic source-backed batch notes](RAJASTHAN_PARALLEL_GAP_BATCH_2026-11-30-2.md): 36 Hindi Q&A candidates across five existing concepts.
+- इतिहास → प्रमुख राजवंश → राठौड़ वंश: HIS-RAT-001–006 (6).
+- भूगोल → झीलें, बाँध एवं नहरें → पिछोला एवं फतेह सागर: RGEO-055–062 (8).
+- राजव्यवस्था → स्थानीय स्वशासन → ग्राम पंचायत: RPO-GP-001–008 (8).
+- कला-संस्कृति → मेले एवं त्योहार → बेणेश्वर मेला: RAC-BF-001–006 (6).
+- अर्थव्यवस्था → कृषि एवं पशुपालन → प्रमुख सिंचाई परियोजनाएँ: RECO-027–034 (8).
+- All 36 remain NEEDS_REVIEW. Exact normalized question stems were checked against the 563-candidate prior bundle; no exact repeats. No DB import, syllabus mapping or reviewer approval.

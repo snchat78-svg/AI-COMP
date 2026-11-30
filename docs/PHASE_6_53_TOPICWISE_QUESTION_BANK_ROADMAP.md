@@ -701,3 +701,16 @@ A single bounded cross-subject batch extends three existing canonical subtopics 
 **Integrity result before commit:** 29 new IDs; all use existing catalogue concept IDs, Hindi Q→A, HTTPS source and a page/section locator; all `NEEDS_REVIEW`. The normalized question-stem comparison against the 534 pre-existing candidates produced 0 exact repeats. Candidate bundle is 563 total (398 Chapter-2 History + 4 dynasty candidates + 161 parallel candidates). The parallel subject split is Geography 54, Polity 46, Art & Culture 31, Economy 30.
 
 This is a draft-content increase, not syllabus coverage completion. Official exam-profile mapping, independent item review, source page re-check, controlled live database state and mobile authenticated E2E are still open. Keep Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Do not count these Git assets as live database records, VERIFIED questions or PYQs.
+
+
+## 2026-11-30 — Parallel Rajasthan gap batch 2
+
+- [Five-topic source-backed batch notes](RAJASTHAN_PARALLEL_GAP_BATCH_2026-11-30-2.md): 36 Hindi Q&A candidates across five existing concepts.
+- इतिहास → प्रमुख राजवंश → राठौड़ वंश: HIS-RAT-001–006 (6).
+- भूगोल → झीलें, बाँध एवं नहरें → पिछोला एवं फतेह सागर: RGEO-055–062 (8).
+- राजव्यवस्था → स्थानीय स्वशासन → ग्राम पंचायत: RPO-GP-001–008 (8).
+- कला-संस्कृति → मेले एवं त्योहार → बेणेश्वर मेला: RAC-BF-001–006 (6).
+- अर्थव्यवस्था → कृषि एवं पशुपालन → प्रमुख सिंचाई परियोजनाएँ: RECO-027–034 (8).
+- All 36 remain NEEDS_REVIEW. Exact normalized question stems were checked against the 563-candidate prior bundle; no exact repeats. No DB import, syllabus mapping or reviewer approval.
+
+**Integrity:** 36 candidates; 5 existing concepts; no new taxonomy. The normalized question-stem check found zero exact duplicates against the 563-item baseline. All candidates remain NEEDS_REVIEW. The Panchayat training booklet is dated Dec 2020 and requires current-law amendment review; irrigation project counts are 2025–26 snapshot data. Do not advance Phase 6.57 until Phase 6.56 exit gates are satisfied.

@@ -22,12 +22,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_563_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_599_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 398
-    assert len(history_parallel) == 4
-    assert len(parallel) == 161
-    assert len(history) + len(history_parallel) + len(parallel) == 563
+    assert len(history_parallel) == 10
+    assert len(parallel) == 191
+    assert len(history) + len(history_parallel) + len(parallel) == 599
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -48,7 +48,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_563_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 563
+    assert len({item["one_liner_id"] for item in items}) == 599
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -62,7 +62,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 563
+    assert len(stems) == 599
     assert len(stems) == len(set(stems))
 
 
@@ -84,10 +84,10 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     _, _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
-        "राजस्थान भूगोल": 54,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 46,
-        "राजस्थान कला एवं संस्कृति": 31,
-        "राजस्थान अर्थव्यवस्था": 30,
+        "राजस्थान भूगोल": 62,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 54,
+        "राजस्थान कला एवं संस्कृति": 37,
+        "राजस्थान अर्थव्यवस्था": 38,
     }
 
 
@@ -322,4 +322,50 @@ def test_2026_11_30_parallel_gap_batch_covers_three_existing_rajasthan_concepts(
         assert item["language_code"] == "hi"
         assert item["verification_status"] == "NEEDS_REVIEW"
         assert domain in item["source_url"]
+        assert item["source_evidence"].strip()
+
+
+def test_2026_11_30_parallel_gap_batch_fills_five_existing_rajasthan_concepts():
+    _, history_parallel, parallel, catalogue = _bundle()
+    parallel_items = {item["one_liner_id"]: item for item in parallel}
+    history_items = {item["one_liner_id"]: item for item in history_parallel}
+    concepts = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    expected_parallel = {
+        **{f"RGEO-{number:03d}": ("राजस्थान भूगोल", "झीलें, बाँध एवं नहरें", "पिछोला एवं फतेह सागर",
+           "catalog.rajasthan_geography_lakes_dams_and_canals_pichola_and_fateh_sagar", "tourism.rajasthan.gov.in")
+           for number in range(55, 63)},
+        **{f"RPO-GP-{number:03d}": ("राजस्थान राजव्यवस्था एवं प्रशासन", "स्थानीय स्वशासन", "ग्राम पंचायत",
+           "catalog.rajasthan_polity_and_administration_local_self_government_gram_panchayat", "rajasthan.gov.in")
+           for number in range(1, 9)},
+        **{f"RAC-BF-{number:03d}": ("राजस्थान कला एवं संस्कृति", "मेले एवं त्योहार", "बेणेश्वर मेला",
+           "catalog.rajasthan_art_and_culture_fairs_and_festivals_beneshwar_fair", "tourism.rajasthan.gov.in")
+           for number in range(1, 7)},
+        **{f"RECO-{number:03d}": ("राजस्थान अर्थव्यवस्था", "कृषि एवं पशुपालन", "प्रमुख सिंचाई परियोजनाएँ",
+           "catalog.rajasthan_economy_agriculture_and_livestock_major_irrigation_projects", "finance.rajasthan.gov.in")
+           for number in range(27, 35)},
+    }
+    expected_history = {f"HIS-RAT-{number:03d}" for number in range(1, 7)}
+    assert len(expected_parallel) == 30
+    assert expected_history.issubset(history_items)
+    assert set(expected_parallel).issubset(parallel_items)
+    for item_id, (subject, topic, subtopic, concept_id, domain) in expected_parallel.items():
+        item = parallel_items[item_id]
+        assert (item["subject"], item["topic"], item["subtopic"]) == (subject, topic, subtopic)
+        assert item["concept_id"] == concept_id
+        assert concept_id in concepts
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert domain in item["source_url"]
+        assert item["source_evidence"].strip()
+    for item_id in expected_history:
+        item = history_items[item_id]
+        assert item["concept_id"] == "catalog.rajasthan_history_major_dynasties_rathore"
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert "tourism.rajasthan.gov.in" in item["source_url"]
         assert item["source_evidence"].strip()

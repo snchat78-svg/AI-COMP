@@ -1,7 +1,7 @@
 # AI-COMP Phase Registry — Single Source of Truth
 **Registry policy:** this is the canonical index for phase identity, status, evidence and next actions. Update it when phases start, change status, merge or validate. Other roadmaps explain details but must not redefine status independently.
 
-**Last verified (phase state):** 2026-11-30 starting main HEAD `bbad7f19f7e421178fdd8db2058c26baf8a96153` (PR #139 merged). The actual bundle at that point had 534 candidates: History 402 (398 Chapter-2 + 4 dynasty), Geography 45, Polity 46, Art & Culture 17, Economy 24. Backend run [46367732954](https://github.com/snchat78-svg/AI-COMP/actions/runs/46367732954) succeeded; Flutter run [46367732921](https://github.com/snchat78-svg/AI-COMP/actions/runs/46367732921) was in progress when checked. Phase 2.2 BLOCKED; 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED. All candidates remain NEEDS_REVIEW; live database and official syllabus mapping are not verified.
+**Last verified (phase state):** 2026-11-30 base main HEAD `7a71c877a040060d3f1937c59a424a65759e010d`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. At this base, 563 offline candidates. Backend 690 tests + API container passed; Flutter analyze/tests/release APK/verification/upload passed. Artifact 15353354217 ZIP SHA-256 `c1180199b832f4e10d8e53e2adb91b574d06f74dc3ee0daee5b5397ba6681e3d`; inspected APK SHA-256 `82d63b6d54d1bfff1f879374f054e7c3357a1076a2ea6fc1cbd60f3de94c97da`, containing 563 candidates. New 36-candidate batch is prepared against this base; exact new-main CI pending.
 **Repository:** `snchat78-svg/AI-COMP`
 **Persistent content coverage ledger:** [QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md) + [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Restart checkpoint:** [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md)  
@@ -976,3 +976,8 @@ The user has explicitly ordered that **all Rajasthan content must be completed b
 - Added 29 source-backed Hindi candidates to three existing concept IDs: Jaisamand Lake (9), Folk Instruments (14), Dairy Cooperatives (6). All remain NEEDS_REVIEW.
 - The increment is inside Phase 6.56 and does not satisfy outstanding official syllabus/source/live migration/independent reviewer/mobile E2E exit gates. Phase 6.57 remains PLANNED; Phase 2.2 and Phase 6.58 remain BLOCKED.
 - Exact resulting main commit SHA and backend/Flutter workflow outcomes are to be read from GitHub after the direct-main push; do not infer completion from this note.
+
+
+## 2026-11-30 — Parallel Rajasthan gap batch 2 (direct-main increment)
+
+Five existing concept gaps received 36 new source-backed Hindi candidates: Rathore dynasty 6; Pichola–Fateh Sagar 8; Gram Panchayat 8; Beneshwar Fair 6; Major Irrigation Projects 8. Expected bundle: 599 (History Chapter-2 398 + History-dynasty 10 + parallel 191). All NEEDS_REVIEW. The December 2020 Panchayat booklet requires later-amendment review; irrigation facts are scoped to Economic Review 2025–26; Beneshwar month is a source-level general month. Exact new-main CI is pending. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
