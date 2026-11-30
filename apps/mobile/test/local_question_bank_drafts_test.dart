@@ -39,7 +39,7 @@ void main() {
     expect(coinHoard.questionText, 'बैराठ के ऊपरी मंच पर स्थित मठ में मिले चाँदी के सिक्कों के भंडार में कुल कितने सिक्के थे?');
     expect(coinHoard.answerText, 'कुल 36 सिक्के—8 पंच-चिह्नित और 28 यूनानी व हिंद-यूनानी सिक्के।');
     expect(coinHoard.verificationStatus, 'NEEDS_REVIEW');
-    expect(coinHoard.sourceUrl.startsWith('https://'), isTrue);
+    expect(coinHoard.sourceUrl?.startsWith('https://'), isTrue);
     expect(coinHoard.sourceEvidence.contains('printed p. 21'), isTrue);
   });
 
