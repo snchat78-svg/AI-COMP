@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import csv
 import json
 import unicodedata
 from collections import Counter
@@ -369,3 +370,25 @@ def test_2026_11_30_parallel_gap_batch_fills_five_existing_rajasthan_concepts():
         assert item["verification_status"] == "NEEDS_REVIEW"
         assert "tourism.rajasthan.gov.in" in item["source_url"]
         assert item["source_evidence"].strip()
+
+
+def test_2026_11_30_gap_batch_coverage_ledger_matches_offline_assets():
+    _, history_parallel, parallel, _ = _bundle()
+    expected = {
+        "catalog.rajasthan_history_major_dynasties_rathore": 6,
+        "catalog.rajasthan_geography_lakes_dams_and_canals_pichola_and_fateh_sagar": 8,
+        "catalog.rajasthan_polity_and_administration_local_self_government_gram_panchayat": 8,
+        "catalog.rajasthan_art_and_culture_fairs_and_festivals_beneshwar_fair": 6,
+        "catalog.rajasthan_economy_agriculture_and_livestock_major_irrigation_projects": 8,
+    }
+    counts = Counter(item["concept_id"] for item in [*history_parallel, *parallel])
+    with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(
+        encoding="utf-8", newline=""
+    ) as stream:
+        rows = {row["concept_id"]: row for row in csv.DictReader(stream)}
+    for concept_id, expected_count in expected.items():
+        assert counts[concept_id] == expected_count
+        assert rows[concept_id]["seed_candidates_in_git"] == str(expected_count)
+        assert rows[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+        assert rows[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+        assert rows[concept_id]["exam_syllabus_status"] == "NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS"
