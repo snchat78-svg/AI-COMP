@@ -1,0 +1,50 @@
+[
+  {
+    "one_liner_id": "HIS-GUH-001",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_guhila_and_sisodia",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान फाउंडेशन के ‘Major Dynasties’ पृष्ठ के अनुसार मेवाड़ के गुहिल वंश के संस्थापक कौन थे?",
+    "answer_text": "गुहिल।",
+    "language_code": "hi",
+    "source_url": "https://foundation.rajasthan.gov.in/MajorDynasties.aspx",
+    "source_evidence": "HIS-GUH-001 — S1 — ‘Guhil Dynasty of Mewar’ अनुच्छेद; पृष्ठ पर दिया गया संस्थापक-उल्लेख — स्वतंत्र इतिहास-समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-GUH-002",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_guhila_and_sisodia",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान फाउंडेशन के उसी विवरण में मेवाड़ क्षेत्र का प्रारम्भिक नाम क्या दिया गया है?",
+    "answer_text": "मेधपाट (Medhpath)।",
+    "language_code": "hi",
+    "source_url": "https://foundation.rajasthan.gov.in/MajorDynasties.aspx",
+    "source_evidence": "HIS-GUH-002 — S1 — ‘Guhil Dynasty of Mewar’ अनुच्छेद; ‘Initially, the region was referred to as Medhpath’ — स्वतंत्र इतिहास-समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.75
+  },
+  {
+    "one_liner_id": "HIS-CHH-001",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान फाउंडेशन के अनुसार शाकंभरी चौहान वंश की स्थापना किसने की?",
+    "answer_text": "वासुदेव ने।",
+    "language_code": "hi",
+    "source_url": "https://foundation.rajasthan.gov.in/MajorDynasties.aspx",
+    "source_evidence": "HIS-CHH-001 — S1 — ‘Chauhan Dynasty & Chauhan’s of Shakambhari’ अनुच्छेद; founder का उल्लेख — स्वतंत्र इतिहास-समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-CHH-002",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान फाउंडेशन का ‘Major Dynasties’ पृष्ठ शाकंभरी चौहान वंश की स्थापना किस वर्ष बताता है?",
+    "answer_text": "551 ईस्वी में।",
+    "language_code": "hi",
+    "source_url": "https://foundation.rajasthan.gov.in/MajorDynasties.aspx",
+    "source_evidence": "HIS-CHH-002 — S1 — ‘Chauhan Dynasty & Chauhan’s of Shakambhari’ अनुच्छेद; 551 CE वाला कथन — तिथि की स्वतंत्र इतिहास-समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.75
+  }
+]

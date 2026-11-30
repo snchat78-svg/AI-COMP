@@ -16,16 +16,18 @@ def _normalise(value: str) -> str:
 
 def _bundle():
     history = json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8"))
+    history_parallel = json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8"))
     parallel = json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))
     catalogue = json.loads((ASSETS / "rajasthan_offline_catalogue.json").read_text(encoding="utf-8"))
-    return history, parallel["items"], catalogue
+    return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_499_candidates():
-    history, parallel, catalogue = _bundle()
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_534_candidates():
+    history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 398
-    assert len(parallel) == 101
-    assert len(history) + len(parallel) == 499
+    assert len(history_parallel) == 4
+    assert len(parallel) == 132
+    assert len(history) + len(history_parallel) + len(parallel) == 534
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -44,9 +46,9 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_499_candida
 
 
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
-    history, parallel, _ = _bundle()
-    items = [*history, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 499
+    history, history_parallel, parallel, _ = _bundle()
+    items = [*history, *history_parallel, *parallel]
+    assert len({item["one_liner_id"] for item in items}) == 534
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -57,15 +59,15 @@ def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending()
 
 
 def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
-    history, parallel, _ = _bundle()
-    items = [*history, *parallel]
+    history, history_parallel, parallel, _ = _bundle()
+    items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 499
+    assert len(stems) == 534
     assert len(stems) == len(set(stems))
 
 
 def test_every_candidate_and_cross_reference_resolves_to_the_master_catalogue():
-    history, parallel, catalogue = _bundle()
+    history, history_parallel, parallel, catalogue = _bundle()
     concepts = {
         subtopic["concept_id"]
         for subject in catalogue["subjects"]
@@ -79,18 +81,18 @@ def test_every_candidate_and_cross_reference_resolves_to_the_master_catalogue():
 
 
 def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
-        "राजस्थान भूगोल": 40,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 29,
-        "राजस्थान कला एवं संस्कृति": 12,
-        "राजस्थान अर्थव्यवस्था": 20,
+        "राजस्थान भूगोल": 45,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 46,
+        "राजस्थान कला एवं संस्कृति": 17,
+        "राजस्थान अर्थव्यवस्था": 24,
     }
 
 
 def test_assembly_candidates_use_their_matching_official_source_pages():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     items = {item["one_liner_id"]: item for item in parallel}
     assert items["RPO-001"]["source_url"].endswith("/Introduction.aspx")
     assert items["RPO-002"]["source_url"].endswith("/HouseTenure.aspx")
@@ -99,7 +101,7 @@ def test_assembly_candidates_use_their_matching_official_source_pages():
 
 
 def test_2026_11_29_batch_is_hierarchical_source_backed_and_review_pending():
-    _, parallel, _ = _bundle()
+    _, _, parallel, _ = _bundle()
     items = {item["one_liner_id"]: item for item in parallel}
     expected = {
         "p655_mahi_origin": ("राजस्थान भूगोल", "नदियाँ एवं अपवाह तंत्र", "माही नदी"),
@@ -124,3 +126,167 @@ def test_2026_11_29_batch_is_hierarchical_source_backed_and_review_pending():
         assert item["verification_status"] == "NEEDS_REVIEW"
         assert item["source_url"].startswith("https://")
         assert item["source_evidence"].strip()
+
+
+
+def test_2026_11_29_parallel_gap_batch_maps_to_existing_hierarchy_and_trusted_sources():
+    _, _, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    expected = {
+        "RGEO-030": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-031": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-032": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-033": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RGEO-034": [
+                "राजस्थान भूगोल",
+                "झीलें, बाँध एवं नहरें",
+                "सांभर झील"
+        ],
+        "RPO-028": [
+                "राजस्थान राजव्यवस्था एवं प्रशासन",
+                "स्थानीय स्वशासन",
+                "पंचायती राज"
+        ],
+        "RPO-029": [
+                "राजस्थान राजव्यवस्था एवं प्रशासन",
+                "स्थानीय स्वशासन",
+                "पंचायती राज"
+        ],
+        "RPO-030": [
+                "राजस्थान राजव्यवस्था एवं प्रशासन",
+                "स्थानीय स्वशासन",
+                "पंचायती राज"
+        ],
+        "RAC-GAN-001": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-002": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-003": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-004": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RAC-GAN-005": [
+                "राजस्थान कला एवं संस्कृति",
+                "मेले एवं त्योहार",
+                "गणगौर"
+        ],
+        "RECO-017": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ],
+        "RECO-018": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ],
+        "RECO-019": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ],
+        "RECO-020": [
+                "राजस्थान अर्थव्यवस्था",
+                "खनिज एवं उद्योग",
+                "सीमेंट उद्योग"
+        ]
+}
+    assert len(expected) == 17
+    for item_id, hierarchy in expected.items():
+        item = items[item_id]
+        assert (item["subject"], item["topic"], item["subtopic"]) == tuple(hierarchy)
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["source_url"].startswith("https://")
+        assert item["source_evidence"].strip()
+
+
+def test_2026_11_29_parallel_batch_uses_topic_specific_source_domains():
+    _, _, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    assert "indianwetlands.in" in items["RGEO-030"]["source_url"]
+    assert "igprgvs.rajasthan.gov.in" in items["RPO-029"]["source_url"]
+    assert "tourism.rajasthan.gov.in" in items["RAC-GAN-001"]["source_url"]
+    assert "foundation.rajasthan.gov.in" in items["RECO-018"]["source_url"]
+
+
+
+def test_2026_11_29_history_parallel_batch_uses_major_dynasty_concepts():
+    history, history_parallel, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in history_parallel}
+    expected = {
+        "HIS-GUH-001": "catalog.rajasthan_history_major_dynasties_guhila_and_sisodia",
+        "HIS-GUH-002": "catalog.rajasthan_history_major_dynasties_guhila_and_sisodia",
+        "HIS-CHH-001": "catalog.rajasthan_history_major_dynasties_chauhan",
+        "HIS-CHH-002": "catalog.rajasthan_history_major_dynasties_chauhan",
+    }
+    assert set(items) == set(expected)
+    for item_id, concept_id in expected.items():
+        item = items[item_id]
+        assert item["concept_id"] == concept_id
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert "foundation.rajasthan.gov.in" in item["source_url"]
+        assert item["source_evidence"].strip()
+
+
+def test_2026_11_30_state_election_commission_batch_uses_existing_concept_and_official_constitution():
+    _, _, parallel, catalogue = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    expected_ids = {f"RSEC-{number:03d}" for number in range(1, 15)}
+    assert expected_ids.issubset(items)
+    concept_ids = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    assert "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission" in concept_ids
+    candidates = [item for item in parallel if item["concept_id"] == "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission"]
+    assert len(candidates) == 14
+    expected_locators = {
+        "RSEC-001": "243K(1)", "RSEC-002": "243K(1)", "RSEC-003": "243K(2)",
+        "RSEC-004": "243K(2)", "RSEC-005": "243K(2)", "RSEC-006": "243K(3)",
+        "RSEC-007": "243ZA(1)", "RSEC-008": "243K(4)", "RSEC-009": "243ZA(2)",
+        "RSEC-010": "243O(b)", "RSEC-011": "243ZG(b)", "RSEC-012": "243O(a)",
+        "RSEC-013": "243ZG(a)", "RSEC-014": "324(1)",
+    }
+    for item_id, locator in expected_locators.items():
+        item = items[item_id]
+        assert item["concept_id"] == "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission"
+        assert item["subject"] == "राजस्थान राजव्यवस्था एवं प्रशासन"
+        assert item["topic"] == "संवैधानिक एवं वैधानिक निकाय"
+        assert item["subtopic"] == "राज्य निर्वाचन आयोग"
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["source_url"] == "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf"
+        assert locator in item["source_evidence"]
+        assert "printed p." in item["source_evidence"]

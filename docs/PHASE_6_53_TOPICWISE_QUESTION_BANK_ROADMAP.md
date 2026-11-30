@@ -663,3 +663,26 @@ Continue Phase 6.56 on clean branch `phase-6-56-content-delta-cache-v2`, based o
 The timestamp cursor in stale PR #129 could miss a transaction that committed after the saved timestamp but began earlier. The v2 branch switches to a database-assigned monotonic revision with a transaction-scoped advisory lock acquired by a BEFORE STATEMENT trigger, then a row trigger assigns each change revision. Pagination is by `(content_delta_revision, one_liner_id)`. Cached content preserves the existing API order: importance-score descending, then lowercase question text, then one-liner ID. The reviewer endpoint takes the same transaction advisory lock before its `SELECT ... FOR UPDATE` row lock to avoid a review/upsert lock-order deadlock. The non-destructive migration is `0035_phase_6_56_question_bank_delta_cursor_index.sql`; it has not been applied to the live DB.
 
 Backend cursor/tombstone tests, migration guard, PostgreSQL trigger fixture and Flutter cache-ordering tests are added. Exact-head CI is pending. Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains PLANNED; Phase 6.58 and Phase 2.2 remain BLOCKED. PR [#138](https://github.com/snchat78-svg/AI-COMP/pull/138) is open on clean branch `phase-6-56-content-delta-cache-v2`; latest head `cc852183b8127d402cae608f7b67b5732aa4a17d` has backend run [46245483602](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245483602) and Flutter run [46245483640](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245483640) in progress. Prior Flutter run exposed one incorrect test expectation (not a product ordering mismatch), which was corrected. Next: complete exact-head CI and inspect the test APK artifact if uploaded. Do not start Phase 6.57.
+
+
+## 2026-11-29 — 520-row parallel Rajasthan content and offline library fix
+
+The current feature branch `content/rajasthan-parallel-coverage-ui-fix` continues the Rajasthan-first parallel content lane. It adds 21 candidates while preserving the book/topic hierarchy and the separate Chapter-2 asset:
+
+- History: 398 Chapter-2 candidates + 4 separate Guhil/Chauhan dynasty candidates = 402.
+- Geography: 45 (five new Sambhar Lake items).
+- Polity & Administration: 32 (three new Panchayati Raj items).
+- Art & Culture: 17 (five new Gangaur items).
+- Economy: 24 (four new cement-industry items).
+- Total: **520 unique Q&A candidates** across 137 concepts. The ledger currently has candidate rows in **39** concepts; **98** remain without candidates.
+
+The batch uses official/primary source pages: Rajasthan Foundation (major dynasties and cement industry), Wetlands of India Portal (Sambhar Lake), IGPRGVS Government of Rajasthan (Panchayati Raj) and Rajasthan Tourism (Gangaur). Each candidate records the exact source section and remains `NEEDS_REVIEW`; no candidate is self-approved.
+
+The Flutter offline loader's former `questions.length == 486` check was a release-blocking bug after the content bundle grew. It is replaced by schema/count-bound, HTTPS, concept-reference, ID uniqueness and normalized-stem checks. Five subject cards now have individual icons/accent colours; the dashboard button no longer hardcodes the old “486 Q&A” string. Backend/Flutter tests and a new release test APK are required before merging. Phase 6.56 remains IN_PROGRESS; no move to Phase 6.57 is implied by adding content or a green CI.
+
+
+## 2026-11-30 — Rajasthan State Election Commission Q→A batch
+
+Added 14 concise Hindi Q→A candidates RSEC-001–RSEC-014 under the existing `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission` concept and the hierarchy Rajasthan Polity & Administration → Constitutional and Statutory Bodies → State Election Commission. The primary source is the Government of India 2024 Constitution edition: Article 243K (printed p.115), 243O (p.117), 243ZA (p.122), 243ZG (p.125) and 324 (p.172). Exact normalized duplicate stems against the prior 520-item bundle: 0; the only token-overlap hit is RPO-017 (State Finance Commission), which asks a different fact and uses a different concept.
+
+The working offline branch total is now 534 candidates (History 402; Geography 45; Polity 46; Art & Culture 17; Economy 24), across 40/137 candidate-bearing concepts; 97 concepts remain empty. All remain NEEDS_REVIEW. The Rajasthan SEC “About Us” page timed out on direct retrieval, so no current Commissioner, local-rule tenure, establishment date or changing election statistics were added. No exam-specific syllabus mapping, independent review, live DB import, VERIFIED content or PYQ is claimed. Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED.

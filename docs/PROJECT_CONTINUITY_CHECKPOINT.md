@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Last updated:** 2026-11-29 (current `main` checkpoint `71e72d4433259f31dd94467a052401159bd4d139`; PR #137 merged; exact PR head `6d72e8695c50a04ab2af15f25435e3646b601954` passed backend workflow [46240717569](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717569) and Flutter/APK workflow [46240717566](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566); test APK artifact [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924) inspected). Rajasthan offline library contains 5 subjects, 28 main topic groups, 137 concepts and 499 Hindi Q&A candidates. 35/137 concepts have one or more candidates; 102 remain visible content gaps. All 499 remain NEEDS_REVIEW, not VERIFIED/PYQ. Phase states: 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED; Phase 2.2 BLOCKED. No subject, chapter or phase is complete.
+**Last updated:** 2026-11-29 (`main` at `d33b9a216f0d75519a3fda83ab7bdbf9c85f9a61`; PR #138 merged. Exact PR head `923fd487fcd610b6bb78ee1fb1e65e30a3a7db87`: backend [46245551128](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245551128) passed 685 tests and API container build; Flutter [46245551103](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245551103) passed analyze, mobile tests, release APK build, artifact verification and upload. Artifact [15303906523](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245551103/artifacts/15303906523) inspected; it contains the 499-row bundle and is debug-signed for CI only. Render deploy `dep-dc5unql9el5s73d24vtg` is live). Working content/UI branch `content/rajasthan-parallel-coverage-ui-fix`: 534 Hindi source-attributed candidates across five Rajasthan subjects (History 402 with Chapter 2 still 398; Geography 45; Polity 46; Art & Culture 17; Economy 24). 40/137 concepts have candidates; 97 remain empty. Every candidate is NEEDS_REVIEW; no candidate is VERIFIED or PYQ. Phase states: 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED; Phase 2.2 BLOCKED.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1167,3 +1167,24 @@ User instruction: first complete every Rajasthan-related subject and important t
 - The cache must preserve the canonical API order: importance descending, lowercase question text, then ID; it must never expose review-pending drafts through the verified content API/cache. The reviewer route must acquire the same revision advisory lock before its row-level SELECT FOR UPDATE. Keep the bundled Chapter-2 pending asset separate.
 - Exact-head tests/CI on the new branch have not yet been observed. Open a clean PR and run backend tests/container plus Flutter analysis/client tests/release APK checks. Do not merge until both pass.
 - Phase 6.56 remains IN_PROGRESS; 6.57 remains PLANNED; 6.58 and Phase 2.2 remain BLOCKED. Do not advance phases based on green CI alone.
+
+
+## 2026-11-29 — PR #138 merged; latest 520-row working branch
+
+- Main is `d33b9a216f0d75519a3fda83ab7bdbf9c85f9a61`; PR #138 merged. Its exact PR head passed backend (685 tests + API container) and Flutter analyze/tests/release APK build/verification/upload. APK artifact [15303906523](https://github.com/snchat78-svg/AI-COMP/actions/runs/46245551103/artifacts/15303906523) was inspected: 499 candidates (398 History Chapter 2 + 101 cross-subject), 5 subjects/137 concepts; debug-signed CI test build only.
+- Render API deploy `dep-dc5unql9el5s73d24vtg` is live on main. This hosts the backend REST API; offline study JSON assets remain packaged in the mobile app. No Render-managed PostgreSQL instance is visible in the connected workspace; live DB state is still NOT_QUERIED.
+- Work branch: `content/rajasthan-parallel-coverage-ui-fix`. Offline assets now comprise 398 Chapter-2 History + 4 separate Guhil/Chauhan dynasty items + Geography45 + Polity32 + Culture17 + Economy24 = **520**. Do not mix the four dynasty items into History Chapter 2.
+- The 137-concept catalogue now has candidates in 39 concepts; 98 empty concepts remain. Every item is Hindi/source-attributed and NEEDS_REVIEW. No verified count, PYQ or live DB publication claim.
+- The screenshot’s API-backed subject screen still correctly reports 0 verified while the 398 Chapter-2 drafts remain pending independent review. Offline draft assets do not change the server’s verified_count.
+- The feature branch also removes hardcoded 486 loader/dashboard values and adds subject-specific icons. Tests now guard the 520 asset count, concept mapping, HTTPS/evidence, duplicate stems and subject icons.
+- Next: open a PR from the working branch; require exact-head backend + Flutter/APK CI; inspect the newly built artifact before merge. Phase 6.56 stays IN_PROGRESS; 6.57 stays PLANNED; no DB imports or approvals.
+
+
+## 2026-11-30 — State Election Commission content continuation
+
+- Continued PR [#139](https://github.com/snchat78-svg/AI-COMP/pull/139) on branch `content/rajasthan-parallel-coverage-ui-fix`, based on current main `d33b9a216f0d75519a3fda83ab7bdbf9c85f9a61`; no direct write to main.
+- Added 14 Hindi Constitution-sourced candidates RSEC-001–RSEC-014 under existing concept `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission`. Printed locators: Article 243K p.115; 243O p.117; 243ZA p.122; 243ZG p.125; 324 p.172.
+- Working bundle: 534 unique candidates (History 402; Geography 45; Polity 46; Art & Culture 17; Economy 24), 40/137 candidate-bearing concepts and 97 still empty. All 534 remain NEEDS_REVIEW, not VERIFIED/PYQ.
+- Direct Rajasthan SEC “About Us” retrieval timed out, so no local formation date, current Commissioner, fixed tenure or 2026 election statistics were added.
+- Exact-head backend/Flutter/APK CI for the new follow-up commit is pending; no new APK is claimed until the artifact is downloaded and inspected.
+- Phase states remain: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Live DB remains NOT_QUERIED; no migrations/import or reviewer action performed.

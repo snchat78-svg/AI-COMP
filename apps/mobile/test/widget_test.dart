@@ -11,7 +11,7 @@ void main() {
     expect(find.text('Study library'), findsOneWidget);
     final offlineLibraryButton = find.widgetWithText(
       FilledButton,
-      'Open Rajasthan Offline Study Library · 486 Q&A',
+      'राजस्थान ऑफलाइन अध्ययन लाइब्रेरी खोलें',
     );
     expect(offlineLibraryButton, findsOneWidget);
     expect(tester.widget<FilledButton>(offlineLibraryButton).onPressed, isNotNull);

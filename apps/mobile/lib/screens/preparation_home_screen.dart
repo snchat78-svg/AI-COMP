@@ -811,7 +811,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                           ),
                         ),
                 icon: const Icon(Icons.offline_pin_rounded),
-                label: const Text('Open Rajasthan Offline Study Library · 486 Q&A'),
+                label: const Text('राजस्थान ऑफलाइन अध्ययन लाइब्रेरी खोलें'),
                 style: FilledButton.styleFrom(
                   backgroundColor: const Color(0xFF312E81),
                   foregroundColor: Colors.white,

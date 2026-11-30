@@ -46,12 +46,14 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 ## Parallel Rajasthan subject lanes — updated 29 November 2026
 
-- Rajasthan History — Chapter 2: **398** Hindi drafts (KAL311 + AHB48 + GJ18 + BRT11 + MTS10), all NEEDS_REVIEW; this parent chapter remains the active history topic and is not complete.
-- Rajasthan Geography — **40** candidates: 29 RGEO note rows, 7 earlier source-backed seeds and 4 Mahi River additions. The four new facts use the Ground Water Department's 2013 Mahi River Basin atlas (printed p. 1).
-- Rajasthan Polity & Administration — **29** source-backed Hindi candidates, including 2 additional Rajasthan Assembly procedure questions under the existing State Legislature concept.
-- Rajasthan Art & Culture — **12** candidates: 9 Kalbelia and 3 Pushkar Fair questions from Rajasthan Tourism.
-- Rajasthan Economy — **20** candidates: the earlier 16 plus 4 mining-economy questions from the Rising Rajasthan government portal; FY 2023–24 figures remain date-scoped.
-- The offline bundle now contains **137 concepts / 499 Q&A candidates** (History 398; Geography 40; Polity 29; Art & Culture 12; Economy 20). All 499 remain NEEDS_REVIEW, not VERIFIED/PYQ. Three previously empty concepts now have candidates; **35/137** concepts have at least one candidate and **102** remain visible content gaps. See [parallel coverage checkpoint](RAJASTHAN_PARALLEL_COVERAGE_STATUS_2026-11-27.md), [Pushkar Fair notes](rajasthan-art-culture/pushkar-fair.md) and [State Legislature notes](rajasthan-polity/state-legislature.md).
+- Rajasthan History — Chapter 2: **398** Hindi candidates (KAL311 + AHB48 + GJ18 + BRT11 + MTS10), all `NEEDS_REVIEW`; Chapter 2 remains the active parent topic and is not complete.
+- Rajasthan History — parallel major-dynasty lane: **4** additional candidates under the existing Guhil/Sisodia and Chauhan concepts. These are stored in a separate History asset and must not be mixed into the Chapter-2 child-site bundle.
+- Rajasthan Geography — **45** candidates, including **5 Sambhar Lake** items from Wetlands of India Portal.
+- Rajasthan Polity & Administration — **46** candidates, including **3 Panchayati Raj** items and **14 State Election Commission** constitutional candidates under existing concepts.
+- Rajasthan Art & Culture — **17** candidates, including **5 Gangaur** items from Rajasthan Tourism.
+- Rajasthan Economy — **24** candidates, including **4 cement-industry** items from Rajasthan Foundation.
+- The offline library bundle now contains **137 concepts / 534 Q&A candidates**: History 402 (Chapter 2 = 398; parallel dynasties = 4), Geography 45, Polity 46, Art & Culture 17 and Economy 24. The exact inventory contains candidates in **40/137** concepts; **97** concepts remain visibly empty. Every candidate remains `NEEDS_REVIEW`, not VERIFIED/PYQ. Git/offline drafts do not increase the API's verified count or publish to a live database.
+- Source note files: [Major Dynasties](rajasthan-history/major-dynasties.md), [Sambhar Lake](rajasthan-geography/sambhar-lake.md), [Panchayati Raj](rajasthan-polity/panchayati-raj.md), [Gangaur](rajasthan-art-culture/gangaur.md) and [Cement Industry](rajasthan-economy/cement-industry.md) and [State Election Commission](rajasthan-polity/state-election-commission.md).
 
 ## First content slice
 
@@ -214,3 +216,11 @@ PR #135 is merged and the offline Flutter library is included in the latest veri
 PR #137 merged at `71e72d4433259f31dd94467a052401159bd4d139`. The offline library now bundles **499** source-attributed Hindi-first candidates: History 398, Geography 40, Polity & Administration 29, Art & Culture 12 and Economy 20. The exact-head backend and Flutter tests/APK workflows passed; artifact [15302007924](https://github.com/snchat78-svg/AI-COMP/actions/runs/46240717566/artifacts/15302007924) was inspected. It is a CI debug-signed release-mode test APK, not store-signed.
 
 The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every bundled item remains NEEDS_REVIEW; do not label any as VERIFIED or PYQ. The source notes, concept ledger and offline asset must stay in parity.
+
+
+## 2026-11-30 — State Election Commission constitutional notes
+
+- Rajasthan Polity & Administration now has **46** offline candidates; 14 new items RSEC-001–RSEC-014 sit under the existing `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission` concept.
+- The batch uses the Government of India 2024 Constitution edition, with exact Article 243K/243O/243ZA/243ZG/324 printed-page locators. It does not invent a fixed Commissioner tenure or current Rajasthan election statistics.
+- The Rajasthan SEC “About Us” endpoint timed out during direct retrieval; Rajasthan-specific office-holder/rule/history facts remain excluded pending an accessible official source.
+- All 14 candidates remain NEEDS_REVIEW; no actual PYQ or live DB publication.
