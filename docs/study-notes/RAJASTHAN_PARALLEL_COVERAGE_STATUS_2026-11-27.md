@@ -15,19 +15,19 @@
 
 | विषय | Master concepts | Bundled One-Liners |
 |---|---:|---:|
-| राजस्थान इतिहास | 34 | 398 |
-| राजस्थान भूगोल | 32 | 40 |
-| राजस्थान राजव्यवस्था एवं प्रशासन | 21 | 29 |
-| राजस्थान कला एवं संस्कृति | 29 | 12 |
-| राजस्थान अर्थव्यवस्था | 21 | 20 |
-| **कुल** | **137** | **499** |
+| राजस्थान इतिहास | 34 | 402 (Chapter 2 = 398; parallel dynasties = 4) |
+| राजस्थान भूगोल | 32 | 45 |
+| राजस्थान राजव्यवस्था एवं प्रशासन | 21 | 46 |
+| राजस्थान कला एवं संस्कृति | 29 | 17 |
+| राजस्थान अर्थव्यवस्था | 21 | 24 |
+| **कुल** | **137** | **534** |
 
-इन 486 candidate rows के लिए:
+इन 534 candidate rows के लिए:
 - सभी `language_code=hi`, HTTPS source URL और evidence locator रखते हैं।
 - सभी `NEEDS_REVIEW` हैं; कोई self-approved `VERIFIED` record नहीं बनाया गया।
 - ये AI-authored/paraphrased study notes हैं; वास्तविक PYQ नहीं।
 - तीन offline assets: Chapter-2 history drafts, parallel subject drafts और Rajasthan offline catalogue।
-- exact normalized question-stem audit: 486 IDs unique और 0 exact duplicate stems।
+- exact normalized question-stem audit: 534 IDs unique और 0 exact duplicate stems।
 - राजस्थान भूगोल का RGEO-011 दो canonical concepts (बनास और चंबल) को cross-reference करता है; मूल प्रश्न एक ही बार रखा गया है।
 
 ## विषयवार source batches
@@ -101,3 +101,19 @@ Latest working branch: `content/rajasthan-parallel-coverage-ui-fix` (from main a
 - Added distinct subject card icons: History, Geography, Polity, Art & Culture and Economy. Chapter 2 remains a single parent chapter; parallel dynasty questions are not mixed into its 398 child-site rows.
 - The API-backed screen in the screenshot still shows **0 verified / 398 pending** until independent review and controlled database publication occur. Offline Git assets do not alter live verified-count values.
 - APK build/tests for this new 520-row branch are pending; do not call the new build installable until exact-head backend + Flutter/APK CI pass. No live database migration/import or candidate approval was performed.
+
+
+## 2026-11-30 — State Election Commission constitutional batch
+
+मौजूदा concept `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission` के अंतर्गत RSEC-001–RSEC-014 के 14 हिंदी Q→A candidates जोड़े गए। स्रोत: भारत सरकार का *The Constitution of India* (Second Diglot Edition, 2024), Articles 243K, 243O, 243ZA, 243ZG और 324 के सटीक printed-page locators। सभी NEEDS_REVIEW; Rajasthan-specific SEC rules/current office-holder, official exam mapping और independent review बाकी।
+
+| विषय | Master concepts | Bundled One-Liners |
+|---|---:|---:|
+| राजस्थान इतिहास | 34 | 402 (Chapter 2 = 398; parallel dynasties = 4) |
+| राजस्थान भूगोल | 32 | 45 |
+| राजस्थान राजव्यवस्था एवं प्रशासन | 21 | 46 |
+| राजस्थान कला एवं संस्कृति | 29 | 17 |
+| राजस्थान अर्थव्यवस्था | 21 | 24 |
+| **कुल** | **137** | **534** |
+
+40/137 concepts में candidates हैं; 97 concepts अभी बिना candidate हैं। 534/534 items Hindi, HTTPS/evidence-located और NEEDS_REVIEW हैं। Live DB counts NOT_QUERIED; no production import, VERIFIED promotion or PYQ claim.

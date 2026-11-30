@@ -3,7 +3,7 @@
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-11-29
+**Last checkpoint:** 2026-11-30
 
 ## Non-negotiable product goal
 
@@ -172,3 +172,8 @@ The latest working branch `content/rajasthan-parallel-coverage-ui-fix` contains 
 | **Total** |  | **520** |
 
 The 137-concept catalogue has candidates in **39 concepts** and **98 concepts** with no candidate yet. Every new and existing bundle row remains `NEEDS_REVIEW`; none is claimed VERIFIED, a live database publication or an actual PYQ. Live DB counts remain `NOT_QUERIED_LIVE_DB`. The updated app loader validates the live bundle structure, concept references, unique IDs and normalized question stems rather than relying on the stale hard-coded 486 count. See the five new topic note pages linked in [study-notes README](study-notes/README.md).
+
+
+## 2026-11-30 — State Election Commission candidate snapshot (Git/offline only)
+
+The working five-subject offline branch now contains **534** Hindi Q&A candidates: History 402 (Chapter 2 remains 398; separate dynasty asset 4), Geography 45, Polity & Administration 46, Art & Culture 17 and Economy 24. The catalogue remains 137 concepts; candidate-bearing concepts are 40/137 and 97 have no candidate. All 534 remain NEEDS_REVIEW. The 14 new State Election Commission items use the existing concept `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission` and the official Constitution of India 2024 edition, Articles 243K, 243O, 243ZA, 243ZG and 324. Live DB remains NOT_QUERIED; official exam-syllabus mapping and independent review are not accepted. These are study-note drafts, not actual PYQs.

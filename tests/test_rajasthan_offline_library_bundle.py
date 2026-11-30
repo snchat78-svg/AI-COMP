@@ -22,12 +22,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_520_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_534_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 398
     assert len(history_parallel) == 4
-    assert len(parallel) == 118
-    assert len(history) + len(history_parallel) + len(parallel) == 520
+    assert len(parallel) == 132
+    assert len(history) + len(history_parallel) + len(parallel) == 534
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -48,7 +48,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_520_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 520
+    assert len({item["one_liner_id"] for item in items}) == 534
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -62,7 +62,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 520
+    assert len(stems) == 534
     assert len(stems) == len(set(stems))
 
 
@@ -85,7 +85,7 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
         "राजस्थान भूगोल": 45,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 32,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 46,
         "राजस्थान कला एवं संस्कृति": 17,
         "राजस्थान अर्थव्यवस्था": 24,
     }
@@ -256,3 +256,37 @@ def test_2026_11_29_history_parallel_batch_uses_major_dynasty_concepts():
         assert item["verification_status"] == "NEEDS_REVIEW"
         assert "foundation.rajasthan.gov.in" in item["source_url"]
         assert item["source_evidence"].strip()
+
+
+def test_2026_11_30_state_election_commission_batch_uses_existing_concept_and_official_constitution():
+    _, _, parallel, catalogue = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    expected_ids = {f"RSEC-{number:03d}" for number in range(1, 15)}
+    assert expected_ids.issubset(items)
+    concept_ids = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    assert "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission" in concept_ids
+    candidates = [item for item in parallel if item["concept_id"] == "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission"]
+    assert len(candidates) == 14
+    expected_locators = {
+        "RSEC-001": "243K(1)", "RSEC-002": "243K(1)", "RSEC-003": "243K(2)",
+        "RSEC-004": "243K(2)", "RSEC-005": "243K(2)", "RSEC-006": "243K(3)",
+        "RSEC-007": "243ZA(1)", "RSEC-008": "243K(4)", "RSEC-009": "243ZA(2)",
+        "RSEC-010": "243O(b)", "RSEC-011": "243ZG(b)", "RSEC-012": "243O(a)",
+        "RSEC-013": "243ZG(a)", "RSEC-014": "324(1)",
+    }
+    for item_id, locator in expected_locators.items():
+        item = items[item_id]
+        assert item["concept_id"] == "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission"
+        assert item["subject"] == "राजस्थान राजव्यवस्था एवं प्रशासन"
+        assert item["topic"] == "संवैधानिक एवं वैधानिक निकाय"
+        assert item["subtopic"] == "राज्य निर्वाचन आयोग"
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["source_url"] == "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf"
+        assert locator in item["source_evidence"]
+        assert "printed p." in item["source_evidence"]

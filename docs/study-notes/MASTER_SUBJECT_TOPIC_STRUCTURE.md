@@ -192,7 +192,7 @@
 ### राजस्थान राजव्यवस्था एवं प्रशासन — Rajasthan Polity and Administration
 
 **मुख्य topic groups:** 5 • **उपविषय:** 21  
-**मसौदा:** [27 हिंदी Q&A](rajasthan-polity-administration/initial-source-review.md) — NEEDS_REVIEW; विधानसभा, RPSC, उच्च न्यायालय, पंचायती राज और राज्य वित्त आयोग। शेष विषयों का coverage जारी।
+**मसौदा:** 46 हिंदी Q&A — NEEDS_REVIEW; विधानसभा, RPSC, उच्च न्यायालय, पंचायती राज, राज्य वित्त आयोग और राज्य निर्वाचन आयोग सहित। सभी 21 concepts का coverage अभी अधूरा है।
 
 #### 1. राज्य सरकार — State Government
 
@@ -208,7 +208,7 @@
 | क्रम | उपविषय (हिंदी — मूल नाम) | स्थायी Concept ID | स्थिति |
 |---:|---|---|---|
 | 1 | राजस्थान लोक सेवा आयोग — RPSC | `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_rpsc` | 5 Q&A; NEEDS_REVIEW |
-| 2 | राज्य निर्वाचन आयोग — State Election Commission | `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission` | मसौदा शुरू नहीं |
+| 2 | राज्य निर्वाचन आयोग — State Election Commission | `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission` | 14 Q&A; NEEDS_REVIEW |
 | 3 | राज्य सूचना आयोग — State Information Commission | `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_information_commission` | मसौदा शुरू नहीं |
 | 4 | लोकायुक्त — Lokayukta | `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_lokayukta` | 10 Q&A; NEEDS_REVIEW |
 | 5 | राज्य मानवाधिकार आयोग — State Human Rights Commission | `catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission` | मसौदा शुरू नहीं |
