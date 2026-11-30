@@ -1,3 +1,6 @@
+import 'dart:convert';
+
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 
@@ -39,3 +42,50 @@ void main() {
     );
   });
 }
+
+
+  test('bundled Rajasthan parallel and dynasty candidates are packaged for offline study', () async {
+    final parallelJson = jsonDecode(
+      await rootBundle.loadString('assets/question_bank/rajasthan_parallel_subjects_drafts.json'),
+    ) as Map<String, dynamic>;
+    final parallel = (parallelJson['items'] as List).cast<Map<String, dynamic>>();
+    final historyParallel = (jsonDecode(
+      await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
+    ) as List).cast<Map<String, dynamic>>();
+
+    expect(parallel.length, 191);
+    expect(historyParallel.length, 10);
+    expect(398 + historyParallel.length + parallel.length, 599);
+
+    final subjectCounts = <String, int>{};
+    for (final item in parallel) {
+      final subject = item['subject'] as String;
+      subjectCounts[subject] = (subjectCounts[subject] ?? 0) + 1;
+      expect(item['language_code'], 'hi');
+      expect(item['verification_status'], 'NEEDS_REVIEW');
+      expect((item['source_url'] as String).startsWith('https://'), isTrue);
+      expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
+    }
+    expect(subjectCounts, {
+      'राजस्थान भूगोल': 62,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': 54,
+      'राजस्थान कला एवं संस्कृति': 37,
+      'राजस्थान अर्थव्यवस्था': 38,
+    });
+
+    final historyIds = historyParallel
+        .map((item) => item['one_liner_id'] as String)
+        .toSet();
+    for (var number = 1; number <= 6; number++) {
+      expect(historyIds.contains('HIS-RAT-${number.toString().padLeft(3, '0')}'), isTrue);
+    }
+    expect(
+      historyParallel.every((item) => item['verification_status'] == 'NEEDS_REVIEW'),
+      isTrue,
+    );
+    final allIds = [
+      ...parallel.map((item) => item['one_liner_id'] as String),
+      ...historyIds,
+    ];
+    expect(allIds.toSet().length, allIds.length);
+  });
