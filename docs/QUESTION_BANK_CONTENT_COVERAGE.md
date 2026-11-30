@@ -205,3 +205,8 @@ This is a draft-content increase, not syllabus coverage completion. Official exa
 - All 36 remain NEEDS_REVIEW. Exact normalized question stems were checked against the 563-candidate prior bundle; no exact repeats. No DB import, syllabus mapping or reviewer approval.
 
 This content increment changes draft candidate counts only. `verified_count_live_db` remains `NOT_QUERIED_LIVE_DB`; exam-specific syllabus applicability remains unmapped. No item is VERIFIED or a PYQ.
+
+
+## 2026-11-30 — Bairat coin-hoard draft increment
+
+The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&As after adding BRT-012 on the 36-coin monastery hoard. Chapter 2 has 399 draft candidates and the full Rajasthan offline bundle has 600. BRT-012 cites D. R. Sahni's primary excavation report, printed p.21; its digitized copy is hosted on a third-party site and requires independent expert review. The CSV continues to record `PENDING_INDEPENDENT_REVIEW`, `NOT_QUERIED_LIVE_DB`, and `NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS`. Candidate counts are not verified coverage or live database counts.

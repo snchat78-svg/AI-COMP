@@ -23,12 +23,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_599_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_600_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
-    assert len(history) == 398
+    assert len(history) == 399
     assert len(history_parallel) == 10
     assert len(parallel) == 191
-    assert len(history) + len(history_parallel) + len(parallel) == 599
+    assert len(history) + len(history_parallel) + len(parallel) == 600
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -49,7 +49,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_599_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 599
+    assert len({item["one_liner_id"] for item in items}) == 600
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -63,7 +63,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 599
+    assert len(stems) == 600
     assert len(stems) == len(set(stems))
 
 
@@ -392,3 +392,28 @@ def test_2026_11_30_gap_batch_coverage_ledger_matches_offline_assets():
         assert rows[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert rows[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
         assert rows[concept_id]["exam_syllabus_status"] == "NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS"
+
+
+
+def test_2026_11_30_bairat_coin_hoard_candidate_is_source_located_and_matches_coverage_ledger():
+    history, _, _, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in history}
+    item = items["ch2_BRT-012"]
+    assert item["concept_id"] == "catalog.rajasthan_history_ancient_history_bairat"
+    assert item["question_text"] == "बैराठ के ऊपरी मंच पर स्थित मठ में मिले चाँदी के सिक्कों के भंडार में कुल कितने सिक्के थे?"
+    assert item["answer_text"] == "कुल 36 सिक्के—8 पंच-चिह्नित और 28 यूनानी व हिंद-यूनानी सिक्के।"
+    assert item["language_code"] == "hi"
+    assert item["verification_status"] == "NEEDS_REVIEW"
+    assert item["source_url"].endswith("1910-Archaeological-Remains-And-Excavations-at-Bairat-DR-Sahni-1910.pdf")
+    assert "printed p. 21" in item["source_evidence"]
+    assert "36" in item["source_evidence"] and "8" in item["source_evidence"] and "28" in item["source_evidence"]
+
+    with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(
+        encoding="utf-8", newline=""
+    ) as stream:
+        rows = {row["concept_id"]: row for row in csv.DictReader(stream)}
+    row = rows["catalog.rajasthan_history_ancient_history_bairat"]
+    assert row["seed_candidates_in_git"] == "12"
+    assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+    assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+    assert row["exam_syllabus_status"] == "NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS"

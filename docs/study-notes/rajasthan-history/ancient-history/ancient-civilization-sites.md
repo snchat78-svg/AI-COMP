@@ -13,7 +13,7 @@
 | 1 | कालीबंगा | `catalog.rajasthan_history_ancient_history_kalibangan` | KAL-001–KAL-311; 311 draft Q&A; NEEDS_REVIEW |
 | 2 | आहड़-बनास संस्कृति | `catalog.rajasthan_history_ancient_history_ahar_banas_culture` | AHB-001–AHB-048; 48 draft Q&A; NEEDS_REVIEW |
 | 3 | गणेश्वर-जोधपुरा संस्कृति | `catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture` | GJ-001–GJ-018; 18 draft Q&A; NEEDS_REVIEW |
-| 4 | बैराठ / विराटनगर | `catalog.rajasthan_history_ancient_history_bairat` | BRT-001–BRT-011; 11 draft Q&A; NEEDS_REVIEW |
+| 4 | बैराठ / विराटनगर | `catalog.rajasthan_history_ancient_history_bairat` | BRT-001–BRT-012; 12 draft Q&A; NEEDS_REVIEW |
 | 5 | मत्स्य जनपद | `catalog.rajasthan_history_ancient_history_matsya_janapada` | MTS-001–MTS-010; 10 draft Q&A; NEEDS_REVIEW |
 | 6 | अन्य प्राचीन स्थल / जनपद-संदर्भ | मौजूदा concept ledger के अनुसार | पुस्तक के पृष्ठ 145–149 और चुने हुए exam syllabus से scope की पुष्टि के बाद ही जोड़ें |
 
@@ -846,7 +846,7 @@ The following five additions retain only details that were not already adequatel
 ## उपविषय 4 — बैराठ / विराटनगर
 
 **स्थायी concept ID:** `catalog.rajasthan_history_ancient_history_bairat`  
-**स्थिति:** DRAFTING — 9 महत्त्वपूर्ण हिंदी One-Liners; सभी `NEEDS_REVIEW`।  
+**स्थिति:** DRAFTING — 12 महत्त्वपूर्ण हिंदी One-Liners; सभी `NEEDS_REVIEW`।  
 **मुख्य स्रोत:** ASI, *Inventory of Monuments and Sites of National Importance*, Vol. II, Part 1, Jaipur Circle, entry 107, printed p. 143 (S26); तथा PMML का अशोक-अभिलेख अध्ययन (S27).
 
 ### महत्त्वपूर्ण One-Liner प्रश्नोत्तर
@@ -864,14 +864,16 @@ The following five additions retain only details that were not already adequatel
 | BRT-009 | बैराठ के उत्खनित स्थल को भारतीय पुरातत्व सर्वेक्षण की सूची में किस अधिनियम से जोड़ा गया है? | 1951 के अधिनियम संख्या 71, दिनांक 28 नवम्बर 1951 से। | महत्त्वपूर्ण | S26 — entry 107, printed p. 143 |
 | BRT-010 | कलकत्ता-बैराठ शिलालेख में अशोक ने किनके प्रति अपनी श्रद्धा व्यक्त की और कितने धम्म-विषयक पाठों को बार-बार सुनने की अनुशंसा की? | बुद्ध, धम्म और संघ के प्रति श्रद्धा; सात धम्म-विषयक पाठों को भिक्षुओं और भिक्षुणियों द्वारा बार-बार सुनने-मनन करने की इच्छा, तथा उपासकों और उपासिकाओं के लिए भी वैसा ही निर्देश। | अत्यंत महत्त्वपूर्ण | S27 — Meenakshi Vashisth, “Text and Context: Understanding the Ashokan Inscriptions and the Archaeological Landscape of Bairat”, “Translation” खंड, पंक्तियाँ 126–135; सात पाठों की पहचान पर विद्वानों में जटिलता का उल्लेख पंक्तियाँ 271–273 — स्वतंत्र अभिलेखीय समीक्षा लंबित। |
 | BRT-011 | बैराठ की बिजक-की-पहाड़ी पर 1935–36 के उत्खनन में रायबहादुर दयाराम साहनी को बौद्ध अवशेष कहाँ-कहाँ मिले? | दो धरातलों पर—ऊँचे धरातल पर ईंटों का मठ और निचले धरातल पर ईंटों का मंदिर/पूजास्थल; निचले ढाँचे को वृत्ताकार पवित्र स्थापत्य के रूप में समझा गया। | अत्यंत महत्त्वपूर्ण | S27 — Meenakshi Vashisth, “Text and Context…”, “Archaeological significance of the Bairat Region”, पंक्तियाँ 207–210; निचले ढाँचे की व्याख्या उद्धृत उत्खनन-व्याख्या है — स्वतंत्र योजना/रिपोर्ट जाँच लंबित। |
+| BRT-012 | बैराठ के ऊपरी मंच पर स्थित मठ में मिले चाँदी के सिक्कों के भंडार में कुल कितने सिक्के थे? | कुल 36 सिक्के—8 पंच-चिह्नित और 28 यूनानी व हिंद-यूनानी सिक्के। | अत्यंत महत्त्वपूर्ण | S32 — “Silver Coins”, printed p. 21; 8 punch-marked and 28 Greek/Indo-Greek coins |
 
 ### स्रोत-सावधानी
 
 - **S26:** Archaeological Survey of India, *Inventory of Monuments and Sites of National Importance*, Vol. II, Part 1, Jaipur Circle (2006), entry 107 “Excavated Site (Bairat/Viratnagar)”, printed p. 143: https://ignca.gov.in/Asi_data/88329.pdf
 - **S27:** Prime Ministers’ Museum & Library, Meenakshi Vashisth, “Understanding the Ashokan Inscriptions and the Archaeological Landscape of Bairat”: https://pmml.nic.in/downloadSeries/342
+- **S32:** D. R. Sahni, *Archaeological Remains and Excavations at Bairat*, “Silver Coins”, printed p. 21. Digitized scan: https://www.discoveringbuddha.org/wp-content/uploads/2025/02/1910-Archaeological-Remains-And-Excavations-at-Bairat-DR-Sahni-1910.pdf. यह मूल उत्खनन रिपोर्ट की third-party-hosted scan है; प्राथमिक रिपोर्ट के लेखक/विवरण का स्वतंत्र विशेषज्ञ पुनःपरीक्षण लंबित है।
 - S26 बैराठ को मत्स्यदेश की राजधानी कहता है; इसे ASI inventory का अभिलेखित परिचय मानें, स्वतंत्र रूप से सिद्ध प्राचीन राजधानी का पूर्ण इतिहास नहीं।
 - S26 में बिजक-की-पहाड़ी का स्तूप-मंदिर और मठीय अवशेष दिए हैं। PDF page-image screenshot प्रयास में timeout आया; मूल page/plan image की स्वतंत्र जाँच शेष है।
-- BRT-001–BRT-011 सभी NEEDS_REVIEW हैं; कोई learner VERIFIED या PYQ दावा नहीं।
+- BRT-001–BRT-012 सभी NEEDS_REVIEW हैं; कोई learner VERIFIED या PYQ दावा नहीं।
 
 ## उपविषय 5 — मत्स्य जनपद
 
@@ -909,7 +911,7 @@ The following five additions retain only details that were not already adequatel
 | कालीबंगा | 311 Q&A drafts | primary report page/plate cross-check, unresolved source conflicts, exam mapping और independent review |
 | आहड़-बनास | 48 Q&A drafts | textbook chapter pages 145–149 से subtopic scope confirm; chronology/ pottery/ site facts independent review |
 | गणेश्वर-जोधपुरा | 18 Q&A drafts | मुख्य report page-image check, later-phase/chronology cross-check और independent review |
-| बैराठ / विराटनगर | 11 Q&A drafts | Ashokan inscription context, plan/photo verification और independent review |
+| बैराठ / विराटनगर | 12 Q&A drafts | Ashokan inscription context, plan/photo verification और independent review |
 | मत्स्य जनपद | 10 Q&A drafts | सीमा-विवरण के स्रोत-भेद, पाठ्यपुस्तक/प्राथमिक संदर्भ और independent review |
 | अन्य स्थल | scope confirmation pending | user book chapter 2 और selected official syllabus से ही जोड़ें |
 
@@ -952,3 +954,12 @@ The following five additions retain only details that were not already adequatel
 - PDF page-image retrieval file-size सीमा के कारण सफल नहीं हुई; इसलिए प्रत्येक पृष्ठ/तालिका/चित्र की दृश्य जाँच स्वतंत्र reviewer के लिए लंबित रखी गई है। तिथियों और व्याख्याओं को उनके लेख/स्थल से स्पष्ट रूप से बाँधा गया है।
 - छहों प्रश्न मूल हिंदी में AI द्वारा नए रूप में लिखे गए हैं; किसी को वास्तविक PYQ नहीं कहा गया। सभी `NEEDS_REVIEW` हैं।
 - छह नई पंक्तियाँ SQL migration 0031 और मोबाइल offline JSON में भी जोड़ी गई हैं; app count map और regression-test expectations 382 / AHB 32 के अनुसार updated हैं। Exact parity/CI अभी PR-head validation से गुजरना है; live migration लागू होने का दावा नहीं है।
+
+
+## 2026-11-30 — बैराठ मठ का चाँदी-सिक्का भंडार (BRT-012)
+
+- इसी Chapter-2 के मौजूदा बैराठ उपविषय में BRT-012 जोड़ा गया; कोई नया concept या learner-facing main topic नहीं बनाया।
+- D. R. Sahni की *Archaeological Remains and Excavations at Bairat* की मुद्रित पृ. 21 (डिजिटाइज़्ड scan का PDF page image) में मठ के सिक्का-भंडार का वर्णन जाँचा: कुल 36 चाँदी के सिक्के—8 punch-marked और 28 Greek/Indo-Greek।
+- यह मूल उत्खनन रिपोर्ट की third-party-hosted scan है; ASI की 2006 Jaipur Circle inventory भी Sahni की Bairat excavation report/reprint का संदर्भ देती है। स्वतंत्र समीक्षा लंबित होने के कारण candidate `NEEDS_REVIEW` है।
+- Chapter 2 offline asset: 398 → 399; Bairat: 11 → 12. Whole offline bundle: 599 → 600. Duplicate audit: BRT-012 का normalized exact question stem, पुराने 599 candidates में नहीं मिला।
+- कोई live DB import, reviewer approval, syllabus mapping, VERIFIED/PYQ promotion या Phase transition नहीं।

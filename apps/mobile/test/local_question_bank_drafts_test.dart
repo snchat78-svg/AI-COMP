@@ -12,14 +12,14 @@ void main() {
 
   test('bundled Chapter 2 Hindi drafts include all five child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 398);
-    expect(LocalQuestionBankDrafts.totalCount, 398);
+    expect(items.length, 399);
+    expect(LocalQuestionBankDrafts.totalCount, 399);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 48,
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
-      'catalog.rajasthan_history_ancient_history_bairat': 11,
+      'catalog.rajasthan_history_ancient_history_bairat': 12,
       'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
     };
     for (final entry in expected.entries) {
@@ -30,11 +30,22 @@ void main() {
       expect(childItems.every((item) => item.languageCode == 'hi'), isTrue);
       expect(childItems.every((item) => item.sourceEvidence.isNotEmpty), isTrue);
     }
+    final bairatItems = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_history_ancient_history_bairat',
+    );
+    final coinHoard = bairatItems.singleWhere(
+      (item) => item.oneLinerId == 'ch2_BRT-012',
+    );
+    expect(coinHoard.questionText, 'बैराठ के ऊपरी मंच पर स्थित मठ में मिले चाँदी के सिक्कों के भंडार में कुल कितने सिक्के थे?');
+    expect(coinHoard.answerText, 'कुल 36 सिक्के—8 पंच-चिह्नित और 28 यूनानी व हिंद-यूनानी सिक्के।');
+    expect(coinHoard.verificationStatus, 'NEEDS_REVIEW');
+    expect(coinHoard.sourceUrl.startsWith('https://'), isTrue);
+    expect(coinHoard.sourceEvidence.contains('printed p. 21'), isTrue);
   });
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 398);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 399);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(
       items.firstWhere((item) => item.oneLinerId == 'ch2_KAL-001').questionText,
@@ -53,7 +64,7 @@ void main() {
 
     expect(parallel.length, 191);
     expect(historyParallel.length, 10);
-    expect(398 + historyParallel.length + parallel.length, 599);
+    expect(399 + historyParallel.length + parallel.length, 600);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {

@@ -20,7 +20,7 @@ class LocalQuestionBankDrafts {
     'catalog.rajasthan_history_ancient_history_kalibangan': 311,
     'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 48,
     'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
-    'catalog.rajasthan_history_ancient_history_bairat': 11,
+    'catalog.rajasthan_history_ancient_history_bairat': 12,
     'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
   };
 

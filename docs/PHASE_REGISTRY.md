@@ -1,7 +1,7 @@
 # AI-COMP Phase Registry — Single Source of Truth
 **Registry policy:** this is the canonical index for phase identity, status, evidence and next actions. Update it when phases start, change status, merge or validate. Other roadmaps explain details but must not redefine status independently.
 
-**Last verified (phase state):** 2026-11-30 base main HEAD `7a71c877a040060d3f1937c59a424a65759e010d`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. At this base, 563 offline candidates. Backend 690 tests + API container passed; Flutter analyze/tests/release APK/verification/upload passed. Artifact 15353354217 ZIP SHA-256 `c1180199b832f4e10d8e53e2adb91b574d06f74dc3ee0daee5b5397ba6681e3d`; inspected APK SHA-256 `82d63b6d54d1bfff1f879374f054e7c3357a1076a2ea6fc1cbd60f3de94c97da`, containing 563 candidates. New 36-candidate batch is prepared against this base; exact new-main CI pending.
+**Last verified (phase state):** 2026-11-30 exact main HEAD `41a22301562910a93f37e9beb4c9a3e83ab001ec`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Bundle at this verified HEAD: 599 candidates. Backend run [46371347201](https://github.com/snchat78-svg/AI-COMP/actions/runs/46371347201) passed (692 tests, 14 warnings; API container build passed). Flutter run [46371347211](https://github.com/snchat78-svg/AI-COMP/actions/runs/46371347211) passed analyze, mobile tests, release-mode test APK build, APK verification and upload. Artifact [15354996646](https://github.com/snchat78-svg/AI-COMP/actions/runs/46371347211/artifacts/15354996646), ZIP SHA-256 `01176cef5317e8f918b5fa1e98ff5c97cb3e18e595695db097c3fb7a78ade104`; inspected APK SHA-256 `110b966575f5246425f60702e098d3d89bea0b2713180437aef1d6f30693e529`, containing 599 candidates. APK is debug-signed for testing, not production/store-signed. A BRT-012 content increment is being prepared against this verified base; exact new-main CI pending.
 **Repository:** `snchat78-svg/AI-COMP`
 **Persistent content coverage ledger:** [QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md) + [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Restart checkpoint:** [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md)  
@@ -981,3 +981,12 @@ The user has explicitly ordered that **all Rajasthan content must be completed b
 ## 2026-11-30 — Parallel Rajasthan gap batch 2 (direct-main increment)
 
 Five existing concept gaps received 36 new source-backed Hindi candidates: Rathore dynasty 6; Pichola–Fateh Sagar 8; Gram Panchayat 8; Beneshwar Fair 6; Major Irrigation Projects 8. Expected bundle: 599 (History Chapter-2 398 + History-dynasty 10 + parallel 191). All NEEDS_REVIEW. The December 2020 Panchayat booklet requires later-amendment review; irrigation facts are scoped to Economic Review 2025–26; Beneshwar month is a source-level general month. Exact new-main CI is pending. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+
+## 2026-11-30 — Bairat coin-hoard content continuation (direct-main work)
+
+- Continued the existing Rajasthan History → Chapter 2 → Bairat/Viratnagar child-site; added candidate BRT-012 from D. R. Sahni's original excavation report, “Silver Coins”, printed p.21 (digitized scan hosted by a third party). The reported hoard contains 36 silver coins: 8 punch-marked and 28 Greek/Indo-Greek.
+- Chapter 2 asset 398 → 399; Bairat concept 11 → 12. Overall offline candidate bundle 599 → 600. Normalized exact question-stem audit against the previous 599 candidates: 0 collisions.
+- Source-host caveat and page locator recorded in the canonical notes. The source is a third-party-hosted scan of the primary excavation report; independent expert review remains pending. BRT-012 remains NEEDS_REVIEW.
+- Updated the bundled asset, runtime count, Flutter and Python tests, CSV ledger, study-notes README and continuity docs in one bounded change. No new concept/taxonomy, no live DB import/migration, no syllabus mapping, no reviewer approval and no VERIFIED/PYQ promotion.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; Phase 2.2 and 6.58 BLOCKED. Exact-head CI and APK check for this increment are pending.

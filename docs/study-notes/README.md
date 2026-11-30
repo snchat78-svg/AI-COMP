@@ -244,3 +244,10 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - कला-संस्कृति → मेले एवं त्योहार → बेणेश्वर मेला: RAC-BF-001–006 (6).
 - अर्थव्यवस्था → कृषि एवं पशुपालन → प्रमुख सिंचाई परियोजनाएँ: RECO-027–034 (8).
 - All 36 remain NEEDS_REVIEW. Exact normalized question stems were checked against the 563-candidate prior bundle; no exact repeats. No DB import, syllabus mapping or reviewer approval.
+
+
+## 2026-11-30 — बैराठ मठ का चाँदी-सिक्का भंडार
+
+- Chapter 2 के मौजूदा बैराठ/विराटनगर child-site में **BRT-012** जोड़ा: मठ में मिले 36 चाँदी के सिक्कों में 8 पंच-चिह्नित और 28 यूनानी/हिंद-यूनानी सिक्के। स्रोत D. R. Sahni की मूल उत्खनन रिपोर्ट, मुद्रित पृ.21; उपलब्ध scan third-party host पर है और स्वतंत्र समीक्षा बाकी है।
+- Chapter 2 398 → 399; Bairat 11 → 12; पूरी offline library 599 → 600 candidates. Zero exact normalized question-stem collision against the previous 599.
+- BRT-012 remains `NEEDS_REVIEW`; no DB import, syllabus mapping or PYQ/VERIFIED promotion. Exact-main CI/APK validation pending.

@@ -714,3 +714,14 @@ This is a draft-content increase, not syllabus coverage completion. Official exa
 - All 36 remain NEEDS_REVIEW. Exact normalized question stems were checked against the 563-candidate prior bundle; no exact repeats. No DB import, syllabus mapping or reviewer approval.
 
 **Integrity:** 36 candidates; 5 existing concepts; no new taxonomy. The normalized question-stem check found zero exact duplicates against the 563-item baseline. All candidates remain NEEDS_REVIEW. The Panchayat training booklet is dated Dec 2020 and requires current-law amendment review; irrigation project counts are 2025–26 snapshot data. Do not advance Phase 6.57 until Phase 6.56 exit gates are satisfied.
+
+
+## 2026-11-30 — Chapter 2 Bairat continuation: BRT-012
+
+The existing Bairat/Viratnagar child-site receives one additional high-yield candidate: the coin hoard from the monastery at Bijak-ki-Pahari. D. R. Sahni's *Archaeological Remains and Excavations at Bairat*, “Silver Coins”, printed p.21, records 36 silver coins (8 punch-marked and 28 Greek/Indo-Greek). The original excavation report is available here as a digitized scan hosted outside an official government domain; the ASI Jaipur Circle inventory separately cites Sahni's Bairat excavation report/reprint. Treat the historical claim as source-attributed and still awaiting independent review.
+
+- Chapter 2 candidate count: 398 → 399; Bairat: 11 → 12.
+- Offline bundle: 599 → 600 (399 Chapter-2 + 10 History parallel + 191 parallel-subject drafts).
+- The new normalized question stem had no exact collision against the previous 599 items.
+- BRT-012 and all other bundled candidates remain NEEDS_REVIEW. This is not a PYQ, not live DB content, not official exam-syllabus mapping and not independent approval.
+- Phase 6.56 remains IN_PROGRESS. Do not start Chapter 3, Phase 6.57 or Indian GK; continue Chapter 2's remaining source/scope/review gates.

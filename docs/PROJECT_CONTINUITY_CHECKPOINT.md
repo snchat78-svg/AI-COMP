@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Last updated:** 2026-11-30 — base main HEAD `7a71c877a040060d3f1937c59a424a65759e010d` verified; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Base offline bundle 563; backend 690 tests/API container passed; Flutter analyze/tests/APK passed. APK artifact 15353354217, ZIP SHA-256 `c1180199b832f4e10d8e53e2adb91b574d06f74dc3ee0daee5b5397ba6681e3d`, APK SHA-256 `82d63b6d54d1bfff1f879374f054e7c3357a1076a2ea6fc1cbd60f3de94c97da`; inspected APK contains 563.
+**Last verified code checkpoint:** 2026-11-30 — main HEAD `41a22301562910a93f37e9beb4c9a3e83ab001ec`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Bundle at that verified HEAD: 599. Backend run [46371347201](https://github.com/snchat78-svg/AI-COMP/actions/runs/46371347201): 692 passed/14 warnings + API container. Flutter run [46371347211](https://github.com/snchat78-svg/AI-COMP/actions/runs/46371347211): analyze, mobile tests, release-mode test APK, verify and upload all passed. Artifact [15354996646](https://github.com/snchat78-svg/AI-COMP/actions/runs/46371347211/artifacts/15354996646), ZIP SHA-256 `01176cef5317e8f918b5fa1e98ff5c97cb3e18e595695db097c3fb7a78ade104`; inspected APK SHA-256 `110b966575f5246425f60702e098d3d89bea0b2713180437aef1d6f30693e529`, 599 candidates. Debug-signed test APK, not store-signed. BRT-012 direct-main increment is in progress; its new-head CI/APK is pending.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1198,3 +1198,11 @@ From the verified starting main SHA `bbad7f19f7e421178fdd8db2058c26baf8a96153`, 
 ## 2026-11-30 — Direct-main Rajasthan content increment 2
 
 Prepared 36 new candidates across five previously empty concepts: Rathore dynasty (6), Pichola–Fateh Sagar (8), Gram Panchayat (8), Beneshwar Fair (6), and Major Irrigation Projects (8). Expected next bundle total 599 (398 History Chapter-2 + 10 History dynasty + 191 parallel). All NEEDS_REVIEW; exact duplicate check found zero repeats. No DB import, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion. New main SHA and CI must be read from GitHub after commit.
+
+
+## 2026-11-30 — Current bounded content work: Bairat BRT-012
+
+- Added BRT-012 to the existing Rajasthan History → Chapter 2 → Bairat/Viratnagar concept. The question covers the 36-coin silver hoard from the monastery (8 punch-marked; 28 Greek/Indo-Greek), citing D. R. Sahni, *Archaeological Remains and Excavations at Bairat*, “Silver Coins”, printed p.21. The digitized scan is third-party hosted; independent review is explicitly pending.
+- Chapter 2: 398 → 399; Bairat: 11 → 12; whole offline bundle: 599 → 600. The new question stem was checked against the previous 599 candidates; 0 normalized exact duplicate matches.
+- Asset, runtime count, regression tests, CSV coverage and canonical notes are updated together. BRT-012 is `NEEDS_REVIEW`; live DB remains `NOT_QUERIED`; exam-specific syllabus remains unmapped. No DB import/migration, VERIFIED/PYQ promotion or phase transition.
+- The code checkpoint above is the last fully verified SHA. New exact-main CI and APK acceptance must be recorded after their workflow results arrive; do not call the 600-item bundle released until the new artifact is inspected.
