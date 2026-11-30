@@ -41,8 +41,6 @@ void main() {
       'कालीबंगा राजस्थान के किस जिले में स्थित है?',
     );
   });
-}
-
 
   test('bundled Rajasthan parallel and dynasty candidates are packaged for offline study', () async {
     final parallelJson = jsonDecode(
@@ -89,3 +87,4 @@ void main() {
     ];
     expect(allIds.toSet().length, allIds.length);
   });
+}
