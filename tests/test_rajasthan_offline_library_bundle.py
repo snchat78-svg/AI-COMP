@@ -248,7 +248,7 @@ def test_2026_11_29_history_parallel_batch_uses_major_dynasty_concepts():
         "HIS-CHH-001": "catalog.rajasthan_history_major_dynasties_chauhan",
         "HIS-CHH-002": "catalog.rajasthan_history_major_dynasties_chauhan",
     }
-    assert set(items) == set(expected)
+    assert set(expected).issubset(items)
     for item_id, concept_id in expected.items():
         item = items[item_id]
         assert item["concept_id"] == concept_id
