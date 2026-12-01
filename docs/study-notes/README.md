@@ -44,16 +44,16 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 
-## Parallel Rajasthan subject lanes — updated 29 November 2026
+## Parallel Rajasthan subject lanes — updated 2026-12-01
 
-- Rajasthan History — Chapter 2: **398** Hindi candidates (KAL311 + AHB48 + GJ18 + BRT11 + MTS10), all `NEEDS_REVIEW`; Chapter 2 remains the active parent topic and is not complete.
-- Rajasthan History — parallel major-dynasty lane: **4** additional candidates under the existing Guhil/Sisodia and Chauhan concepts. These are stored in a separate History asset and must not be mixed into the Chapter-2 child-site bundle.
-- Rajasthan Geography — **45** candidates, including **5 Sambhar Lake** items from Wetlands of India Portal.
-- Rajasthan Polity & Administration — **46** candidates, including **3 Panchayati Raj** items and **14 State Election Commission** constitutional candidates under existing concepts.
-- Rajasthan Art & Culture — **17** candidates, including **5 Gangaur** items from Rajasthan Tourism.
-- Rajasthan Economy — **24** candidates, including **4 cement-industry** items from Rajasthan Foundation.
-- The offline library bundle now contains **137 concepts / 534 Q&A candidates**: History 402 (Chapter 2 = 398; parallel dynasties = 4), Geography 45, Polity 46, Art & Culture 17 and Economy 24. The exact inventory contains candidates in **40/137** concepts; **97** concepts remain visibly empty. Every candidate remains `NEEDS_REVIEW`, not VERIFIED/PYQ. Git/offline drafts do not increase the API's verified count or publish to a live database.
-- Source note files: [Major Dynasties](rajasthan-history/major-dynasties.md), [Sambhar Lake](rajasthan-geography/sambhar-lake.md), [Panchayati Raj](rajasthan-polity/panchayati-raj.md), [Gangaur](rajasthan-art-culture/gangaur.md) and [Cement Industry](rajasthan-economy/cement-industry.md) and [State Election Commission](rajasthan-polity/state-election-commission.md).
+- Rajasthan History — Chapter 2: **399** Hindi candidates, all NEEDS_REVIEW; its parent chapter remains in progress. Separate dynasty lane: **22** drafts, including 7 Bhati candidates.
+- Rajasthan Geography — **82** candidates, including 8 South-Eastern Plateau drafts.
+- Rajasthan Polity & Administration — **84** candidates, including 6 Chief Minister/Council drafts; these avoid repeating Article 163 advice, Article 164(1) appointments and Article 167 duties already in Governor notes.
+- Rajasthan Art & Culture — **54** candidates, including 8 Bundi Kajli Teej drafts.
+- Rajasthan Economy — **59** candidates, including 10 dated Handicraft Policy-2022 drafts.
+- Offline library contains **137 concepts / 700 unique candidate Q&A**. Subject totals: History 421 (Chapter 2 399 + parallel 22), Geography 82, Polity 84, Art & Culture 54 and Economy 59. Candidate refs appear in **59/137** concepts; **78** have no candidate refs. CSV reference total 701 due one related-concept link. These are Git/offline drafts, not live DB or verified counts.
+- Source note: [Rajasthan parallel gap batch 4](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-01-4.md). Topic notes: [Major Dynasties](rajasthan-history/major-dynasties.md), [South-Eastern Plateau](rajasthan-geography/south-eastern-plateau.md), [Chief Minister and Council](rajasthan-polity/chief-minister-and-council-of-ministers.md), [Teej](rajasthan-art-culture/teej.md), [Handicraft Industry](rajasthan-economy/handicraft-industry.md).
+- All new records remain NEEDS_REVIEW. No live DB query/import, exam-specific syllabus mapping, independent reviewer approval, VERIFIED/PYQ status or production APK claim.
 
 ## First content slice
 
