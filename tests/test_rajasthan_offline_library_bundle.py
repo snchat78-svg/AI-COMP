@@ -457,7 +457,7 @@ def test_2026_12_01_parallel_batch_maps_to_five_existing_concepts_and_official_s
         assert domain in item["source_url"]
         assert item["source_evidence"].strip()
     assert "Article 213" in parallel_items["RPO-GOV-024"]["source_evidence"]
-    assert "p.144" in parallel_items["RAC-RM-006"]["source_evidence"]
+    assert "पृ.144" in parallel_items["RAC-RM-006"]["source_evidence"]
     assert "Table 5.3" in parallel_items["RECO-TEX-010"]["source_evidence"]
 
 
