@@ -18,7 +18,7 @@
 | 7 | Major Dynasties | Chauhan | `catalog.rajasthan_history_major_dynasties_chauhan` | NOT STARTED |
 | 8 | Major Dynasties | Rathore | `catalog.rajasthan_history_major_dynasties_rathore` | NOT STARTED |
 | 9 | Major Dynasties | Kachwaha | `catalog.rajasthan_history_major_dynasties_kachwaha` | NOT STARTED |
-| 10 | Major Dynasties | Bhati | `catalog.rajasthan_history_major_dynasties_bhati` | NOT STARTED |
+| 10 | Major Dynasties | Bhati | `catalog.rajasthan_history_major_dynasties_bhati` | HIS-BHA-001–007 (7 drafts); all NEEDS_REVIEW |
 | 11 | Major Dynasties | Hada | `catalog.rajasthan_history_major_dynasties_hada` | NOT STARTED |
 | 12 | Medieval Rajasthan | Mewar | `catalog.rajasthan_history_medieval_rajasthan_mewar` | NOT STARTED |
 | 13 | Medieval Rajasthan | Marwar | `catalog.rajasthan_history_medieval_rajasthan_marwar` | NOT STARTED |

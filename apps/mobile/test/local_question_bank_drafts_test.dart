@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 247);
-    expect(historyParallel.length, 15);
-    expect(399 + historyParallel.length + parallel.length, 661);
+    expect(parallel.length, 279);
+    expect(historyParallel.length, 22);
+    expect(399 + historyParallel.length + parallel.length, 700);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -76,10 +76,10 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 74,
-      'राजस्थान राजव्यवस्था एवं प्रशासन': 78,
-      'राजस्थान कला एवं संस्कृति': 46,
-      'राजस्थान अर्थव्यवस्था': 49,
+      'राजस्थान भूगोल': 82,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': 84,
+      'राजस्थान कला एवं संस्कृति': 54,
+      'राजस्थान अर्थव्यवस्था': 59,
     });
 
     final historyIds = historyParallel
@@ -100,5 +100,17 @@ void main() {
       ...historyIds,
     ];
     expect(allIds.toSet().length, allIds.length);
+
+    for (var number = 1; number <= 7; number++) {
+      expect(historyIds.contains('HIS-BHA-${number.toString().padLeft(3, '0')}'), isTrue);
+    }
+    final expectedNewParallelIds = <String>{
+      for (var number = 75; number <= 82; number++) 'RGEO-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 6; number++) 'RPO-CM-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 8; number++) 'RAC-TEE-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 10; number++) 'RECO-HAND-${number.toString().padLeft(3, '0')}',
+    };
+    expect(expectedNewParallelIds.difference(allIds.toSet()), isEmpty);
+
   });
 }

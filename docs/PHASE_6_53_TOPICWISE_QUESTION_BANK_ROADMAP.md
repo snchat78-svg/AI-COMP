@@ -734,3 +734,12 @@ The existing Bairat/Viratnagar child-site receives one additional high-yield can
 - Offline inventory: 661 unique candidates (Chapter 2 399; History-parallel 15; parallel subjects 247). Subject totals: History 414, Geography 74, Polity 78, Art & Culture 46, Economy 49. 54/137 Rajasthan concepts have candidates; 83 remain empty. CSV reference sum 662 includes one existing related-concept reference.
 - Exact normalized duplicate stems against the full previous bundle: 0. All new items remain NEEDS_REVIEW. No live DB import/query, production migration, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release.
 - Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next task: choose the next five source-ready empty concept IDs across the same Rajasthan subjects and add one bounded source-backed batch without changing hierarchy. Do not start Chapter 3 or mark a phase complete.
+
+
+## 2026-12-01 — Parallel Rajasthan gap batch 4
+
+Added 39 source-attributed Hindi candidates across five existing topic concepts: Bhati dynasty (HIS-BHA-001–007), South-Eastern Plateau (RGEO-075–082), Chief Minister/Council (RPO-CM-001–006), Teej (RAC-TEE-001–008), and Handicraft Industry (RECO-HAND-001–010). See [batch source note](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-01-4.md).
+
+The offline bundle is expected to contain 700 unique candidates: Chapter 2=399, History-parallel=22, other parallel subjects=279. All new records remain NEEDS_REVIEW. Exact normalized question stems have 0 collisions. The batch avoids already-covered Governor/Article 163/164(1)/167 facts, explicitly leaves the Hadoti district-list discrepancy unresolved, and dates Handicraft Policy-2022 values as historical; its stated term ended 31 March 2026.
+
+**No phase transition:** 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED, Phase 2.2 BLOCKED. Live DB, official exam-syllabus mapping, independent review, migrations and authentic mobile E2E remain open.

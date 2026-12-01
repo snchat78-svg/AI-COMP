@@ -1,5 +1,7 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
+**2026-12-01 progress note:** 7 Bhati, 8 South-Eastern Plateau and 6 Chief Minister/Council Q&A candidates have been added under existing concepts; all remain NEEDS_REVIEW. The coverage ledger also tracks Teej (8) and Handicraft Industry (10). No taxonomy IDs were added.
+
 **स्थिति:** प्रारम्भिक मास्टर ढाँचा • 10 नवम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
 **चयनित विषय:** राजस्थान इतिहास, राजस्थान भूगोल, राजस्थान राजव्यवस्था एवं प्रशासन, हिंदी, अंग्रेज़ी  
@@ -71,7 +73,7 @@
 | 2 | चौहान वंश — Chauhan | `catalog.rajasthan_history_major_dynasties_chauhan` | मसौदा शुरू नहीं |
 | 3 | राठौड़ वंश — Rathore | `catalog.rajasthan_history_major_dynasties_rathore` | मसौदा शुरू नहीं |
 | 4 | कच्छवाहा वंश — Kachwaha | `catalog.rajasthan_history_major_dynasties_kachwaha` | मसौदा शुरू नहीं |
-| 5 | भाटी वंश — Bhati | `catalog.rajasthan_history_major_dynasties_bhati` | मसौदा शुरू नहीं |
+| 5 | भाटी वंश — Bhati | `catalog.rajasthan_history_major_dynasties_bhati` | 7 Q&A; NEEDS_REVIEW |
 | 6 | हाड़ा वंश — Hada | `catalog.rajasthan_history_major_dynasties_hada` | मसौदा शुरू नहीं |
 
 #### 3. मध्यकालीन राजस्थान — Medieval Rajasthan
@@ -135,7 +137,7 @@
 | 2 | अरावली पर्वतमाला — Aravalli Range | `catalog.rajasthan_geography_location_and_physical_features_aravalli_range` | 1 seed Q&A; समीक्षा लंबित |
 | 3 | थार मरुस्थल — Thar Desert | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | 2 नए + 1 seed Q&A; NEEDS_REVIEW |
 | 4 | पूर्वी मैदान — Eastern Plains | `catalog.rajasthan_geography_location_and_physical_features_eastern_plains` | 1 Q&A; NEEDS_REVIEW |
-| 5 | दक्षिण-पूर्वी पठार — South-Eastern Plateau | `catalog.rajasthan_geography_location_and_physical_features_south_eastern_plateau` | मसौदा शुरू नहीं |
+| 5 | दक्षिण-पूर्वी पठार — South-Eastern Plateau | `catalog.rajasthan_geography_location_and_physical_features_south_eastern_plateau` | 8 Q&A; NEEDS_REVIEW |
 
 #### 2. नदियाँ एवं अपवाह तंत्र — Rivers and Drainage
 
@@ -199,7 +201,7 @@
 | क्रम | उपविषय (हिंदी — मूल नाम) | स्थायी Concept ID | स्थिति |
 |---:|---|---|---|
 | 1 | राज्यपाल — Governor | `catalog.rajasthan_polity_and_administration_state_government_governor` | मसौदा शुरू नहीं |
-| 2 | मुख्यमंत्री एवं मंत्रिपरिषद — Chief Minister and Council of Ministers | `catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers` | मसौदा शुरू नहीं |
+| 2 | मुख्यमंत्री एवं मंत्रिपरिषद — Chief Minister and Council of Ministers | `catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers` | 6 Q&A; NEEDS_REVIEW |
 | 3 | राज्य विधानमंडल — State Legislature | `catalog.rajasthan_polity_and_administration_state_government_state_legislature` | 6 Q&A; NEEDS_REVIEW |
 | 4 | राजस्थान उच्च न्यायालय — Rajasthan High Court | `catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court` | 2 Q&A; NEEDS_REVIEW |
 

@@ -219,3 +219,12 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - 54/137 Rajasthan concepts have candidate references; 83 still have no candidate. CSV reference sum is 662 due one existing related-concept link (RGEO-011); it is not a unique-record count.
 - All 61 remain NEEDS_REVIEW; exact normalized stem collisions against the previous full bundle: 0. Source locators are in the topic notes and batch source note.
 - No live DB query/import, production migration, independent reviewer approval, official exam-specific syllabus mapping or PYQ/VERIFIED promotion.
+
+
+## 2026-12-01 — Parallel Rajasthan gap batch 4
+
+- Added 39 Hindi Q&A candidates to five existing concepts: Bhati dynasty 7, South-Eastern Plateau 8, Chief Minister/Council 6, Teej 8 and Handicraft Industry 10.
+- Updated inventory: 700 unique offline candidates — Chapter 2 399, History-parallel 22, other parallel 279. Subject totals History 421, Geography 82, Polity 84, Art & Culture 54, Economy 59.
+- Candidate refs now appear in 59/137 Rajasthan concepts; 78 concepts still have no candidate refs. CSV reference sum 701 because one existing question has a related-concept link.
+- All 39 remain NEEDS_REVIEW. Normalized exact stem collisions against the full bundle: 0. Hadoti district-list disagreement retained; no disputed consolidated list used. CM appointments/advice facts are not repeated. Handicraft Policy-2022 is dated historical information; the policy's stated term ended 31 March 2026.
+- No live DB query/import, migration, official exam-specific syllabus mapping, independent approval, VERIFIED/PYQ promotion or production APK claim.
