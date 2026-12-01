@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Last verified code checkpoint:** 2026-12-01 — main HEAD `18dbd051ff63e913b38e656a923e56d7b3ecad92`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Bundle at that main HEAD: 600 candidates. Backend run [46373496516](https://github.com/snchat78-svg/AI-COMP/actions/runs/46373496516): 694 passed, 14 warnings; API/container job passed. Flutter run [46373496533](https://github.com/snchat78-svg/AI-COMP/actions/runs/46373496533): analyze, 43 Flutter tests, release-mode test APK build, verify and upload passed. Artifact [15355920889](https://github.com/snchat78-svg/AI-COMP/actions/runs/46373496533/artifacts/15355920889), ZIP SHA-256 `810b13c503303457e83d50c871cb1a146b9632aa81ff96c779f4e0db9dbe11bb`; inspected APK SHA-256 `a7eed97f6f002acbd3c728acf007827b362776ea6a535c41c9b1c6629d77d830`, 54,601,891 bytes; embedded assets parsed as 399 + 10 + 191 = 600. Debug-signed release-mode test APK, not store-signed.
+**Last verified code checkpoint:** 2026-12-01 — main HEAD `6b479803f72396cd5e264c15a94bfcdb0790ad7c`; Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Main offline bundle after PR #140: 661 unique candidates (399 Chapter-2 + 15 History-parallel + 247 parallel-subject drafts). Backend workflow [46575621311](https://github.com/snchat78-svg/AI-COMP/actions/runs/46575621311) passed pytest and API container build. Flutter workflow [46575621398](https://github.com/snchat78-svg/AI-COMP/actions/runs/46575621398) passed analysis, 43 Flutter tests, release-mode test APK build, artifact verification and upload. Artifact [15452219322](https://github.com/snchat78-svg/AI-COMP/actions/runs/46575621398/artifacts/15452219322), ZIP SHA-256 `b5e7e6b05ae438b3dd258328178f0eb232e62f5bf502f2ad91bb191c16078ae1`; Firebase-config distributable gate was skipped, so this is a debug-signed CI test APK, not a production/store-signed release.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1210,8 +1210,17 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 
 ## 2026-12-01 — Current PR #140: Rajasthan parallel gap batch 3
 
-- Base main: `18dbd051ff63e913b38e656a923e56d7b3ecad92`; clean branch: `daily/2026-12-01-rajasthan-gap-batch-3`; initial content commit `378a60047c8f02ba8349d900519c21f3afdfd80b`; PR: https://github.com/snchat78-svg/AI-COMP/pull/140. PR is open and unmerged; merge SHA: none. Exact-head CI for the final documentation/test commit is pending.
+- Base main: `18dbd051ff63e913b38e656a923e56d7b3ecad92`; clean branch: `daily/2026-12-01-rajasthan-gap-batch-3`; initial content commit `378a60047c8f02ba8349d900519c21f3afdfd80b`; PR: https://github.com/snchat78-svg/AI-COMP/pull/140. PR #140 is merged to main at `6b479803f72396cd5e264c15a94bfcdb0790ad7c`. Exact-head CI for the final documentation/test commit is pending.
 - New candidates: 61 across HIS-KAC-001–005, RGEO-063–074, RPO-GOV-001–024, RAC-RM-001–009 and RECO-TEX-001–011. All NEEDS_REVIEW.
 - Expected branch inventory: 661 unique offline candidates (399 Chapter 2 + 15 History-parallel + 247 parallel subjects); subject totals History 414, Geography 74, Polity 78, Art & Culture 46, Economy 49. 54/137 Rajasthan concepts have candidate references; 83 remain empty; CSV reference total 662 includes one related-concept link.
 - Exact normalized stem collisions against the full pre-existing 600-record bundle: 0. No live DB query/import, migration, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release.
 - Existing open PR #129 was not reused: head `e72a5d8f02033913c12b7417912dbab356161871`, 149 commits behind main, mergeable=false. No merge or branch reset was attempted.
+
+
+## 2026-12-01 — Phase 6.56 continuation: Rajasthan parallel gap batch 4
+
+- Existing branch `daily/2026-12-01-rajasthan-gap-batch-3` was fast-forwarded (no force push) from its merged PR #140 commit to main `6b479803f72396cd5e264c15a94bfcdb0790ad7c`.
+- New data commit: `1bd6b122d9614799cc9dcb731343766b2abde3b6`; source notes commit: `8f95b94cd4455d61ffea2cc9de82dc50e5b81982`.
+- Added 39 source-attributed Hindi draft candidates under five existing concepts: HIS-BHA-001–007 (7), RGEO-075–082 (8), RPO-CM-001–006 (6), RAC-TEE-001–008 (8), RECO-HAND-001–010 (10). Source note: `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-01-4.md`.
+- Expected offline inventory: Chapter 2=399, History-parallel=22, parallel-subjects=279, total=700. Subject totals: History 421, Geography 82, Polity 84, Art & Culture 54, Economy 59. Candidate refs exist in 59/137 concepts; 78 remain without candidate refs. Exact normalized question stems: 0 collisions. All 39 candidates remain NEEDS_REVIEW.
+- No live DB query/import, production migration, publication, official exam-syllabus mapping, independent reviewer approval, VERIFIED/PYQ promotion or production APK release. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Exact-head CI for the new PR is pending.
