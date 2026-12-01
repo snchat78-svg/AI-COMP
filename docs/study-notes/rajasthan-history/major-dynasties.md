@@ -23,3 +23,22 @@ URL: https://foundation.rajasthan.gov.in/MajorDynasties.aspx
 - ये प्रश्न राजस्थान फाउंडेशन के परिचयात्मक विवरण का source-attributed paraphrase हैं; स्वतंत्र इतिहास-ग्रंथ/अभिलेख/शिलालेख समीक्षा शेष है।
 - वंश की स्थापना-तिथि, संस्थापक की पहचान और वंशावली के लिए कम-से-कम एक स्वतंत्र अकादमिक/प्राथमिक स्रोत से cross-check आवश्यक है।
 - इन्हें वास्तविक PYQ न कहें; सभी `NEEDS_REVIEW` हैं और learner के verified प्रश्नों में नहीं दिखने चाहिए।
+
+
+## कछवाहा वंश — आमेर और जयपुर
+
+**Concept ID:** catalog.rajasthan_history_major_dynasties_kachwaha  
+**Drafts:** HIS-KAC-001–005; 5 हिंदी Q→A; सभी NEEDS_REVIEW.
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| HIS-KAC-001 | राजस्थान पर्यटन विभाग के अनुसार आमेर किस राजवंश का प्रमुख गढ़ था? | कछवाहा राजवंश का। | S1 Rajasthan Tourism, “Jaipur” → “AMBER PALACE”; S2 Rajasthan Foundation, Jaipur district profile, PDF p.44, “Amber Palace”; स्वतंत्र ऐतिहासिक समीक्षा लंबित। |
+| HIS-KAC-002 | आमेर महल का निर्माण 1592 ई. में किस शासक ने शुरू कराया? | राजा मानसिंह प्रथम ने। | S1 Rajasthan Tourism, “Jaipur” → “AMBER PALACE”; S2 Rajasthan Foundation, Jaipur district profile, PDF p.44, “Amber Palace”; 1592 और Raja Man Singh I का उल्लेख। |
+| HIS-KAC-003 | आमेर महल का निर्माण किस शासक ने पूरा कराया? | मिर्जा राजा जयसिंह ने। | S1 Rajasthan Tourism, “Jaipur” → “AMBER PALACE”; S2 Rajasthan Foundation, Jaipur district profile, PDF p.44, “Amber Palace”; पूर्णता का श्रेय Mirza Raja Jai Singh को। |
+| HIS-KAC-004 | जयपुर नगर की स्थापना किस वर्ष और किस शासक ने की? | 1727 ई. में आमेर के राजा जयसिंह द्वितीय ने। | S1 Rajasthan Tourism, “Jaipur” origin paragraph; स्थापना-वर्ष 1727 और Jai Singh II का स्पष्ट उल्लेख। |
+| HIS-KAC-005 | जयसिंह द्वितीय ने आमेर से राजधानी स्थानांतरित कर जयपुर क्यों बसाया? | तेजी से बढ़ती जनसंख्या और पानी की बढ़ती कमी के कारण। | S1 Rajasthan Tourism, “Jaipur” origin paragraph; rapidly-growing population और increasing water scarcity को कारण बताया गया है। |
+
+**S1 — Rajasthan Tourism:** https://www.tourism.rajasthan.gov.in/jaipur.html — “Jaipur” origin paragraph और “AMBER PALACE”.  
+**S2 — Rajasthan Foundation, Government of Rajasthan:** https://foundation.rajasthan.gov.in/rf/pdf/Jaipur.pdf — Jaipur district profile, PDF p.44, “Amber Palace”.
+
+**सीमा:** ये सरकारी पर्यटन/जिला-परिचय स्रोत हैं, प्राथमिक अभिलेखीय इतिहास नहीं। स्वतंत्र इतिहासकार समीक्षा शेष; वास्तविक PYQ नहीं।

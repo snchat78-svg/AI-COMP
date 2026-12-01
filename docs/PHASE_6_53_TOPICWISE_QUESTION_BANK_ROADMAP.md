@@ -725,3 +725,12 @@ The existing Bairat/Viratnagar child-site receives one additional high-yield can
 - The new normalized question stem had no exact collision against the previous 599 items.
 - BRT-012 and all other bundled candidates remain NEEDS_REVIEW. This is not a PYQ, not live DB content, not official exam-syllabus mapping and not independent approval.
 - Phase 6.56 remains IN_PROGRESS. Do not start Chapter 3, Phase 6.57 or Indian GK; continue Chapter 2's remaining source/scope/review gates.
+
+
+## 2026-12-01 — Rajasthan parallel gap batch 3
+
+- PR: https://github.com/snchat78-svg/AI-COMP/pull/140; branch: `daily/2026-12-01-rajasthan-gap-batch-3`; base main: `18dbd051ff63e913b38e656a923e56d7b3ecad92`.
+- Added 61 source-attributed Hindi candidates across five existing concept IDs: Kachwaha 5, Indira Gandhi Canal 12, Governor 24, Ramdevra Fair 9, Textile Industry 11. See [batch source note](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-01-3.md).
+- Offline inventory: 661 unique candidates (Chapter 2 399; History-parallel 15; parallel subjects 247). Subject totals: History 414, Geography 74, Polity 78, Art & Culture 46, Economy 49. 54/137 Rajasthan concepts have candidates; 83 remain empty. CSV reference sum 662 includes one existing related-concept reference.
+- Exact normalized duplicate stems against the full previous bundle: 0. All new items remain NEEDS_REVIEW. No live DB import/query, production migration, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next task: choose the next five source-ready empty concept IDs across the same Rajasthan subjects and add one bounded source-backed batch without changing hierarchy. Do not start Chapter 3 or mark a phase complete.

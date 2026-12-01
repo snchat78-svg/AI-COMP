@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 191);
-    expect(historyParallel.length, 10);
-    expect(399 + historyParallel.length + parallel.length, 600);
+    expect(parallel.length, 247);
+    expect(historyParallel.length, 15);
+    expect(399 + historyParallel.length + parallel.length, 661);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -76,10 +76,10 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 62,
-      'राजस्थान राजव्यवस्था एवं प्रशासन': 54,
-      'राजस्थान कला एवं संस्कृति': 37,
-      'राजस्थान अर्थव्यवस्था': 38,
+      'राजस्थान भूगोल': 74,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': 78,
+      'राजस्थान कला एवं संस्कृति': 46,
+      'राजस्थान अर्थव्यवस्था': 49,
     });
 
     final historyIds = historyParallel
@@ -87,6 +87,9 @@ void main() {
         .toSet();
     for (var number = 1; number <= 6; number++) {
       expect(historyIds.contains('HIS-RAT-${number.toString().padLeft(3, '0')}'), isTrue);
+    }
+    for (var number = 1; number <= 5; number++) {
+      expect(historyIds.contains('HIS-KAC-${number.toString().padLeft(3, '0')}'), isTrue);
     }
     expect(
       historyParallel.every((item) => item['verification_status'] == 'NEEDS_REVIEW'),

@@ -251,3 +251,12 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - Chapter 2 के मौजूदा बैराठ/विराटनगर child-site में **BRT-012** जोड़ा: मठ में मिले 36 चाँदी के सिक्कों में 8 पंच-चिह्नित और 28 यूनानी/हिंद-यूनानी सिक्के। स्रोत D. R. Sahni की मूल उत्खनन रिपोर्ट, मुद्रित पृ.21; उपलब्ध scan third-party host पर है और स्वतंत्र समीक्षा बाकी है।
 - Chapter 2 398 → 399; Bairat 11 → 12; पूरी offline library 599 → 600 candidates. Zero exact normalized question-stem collision against the previous 599.
 - BRT-012 remains `NEEDS_REVIEW`; no DB import, syllabus mapping or PYQ/VERIFIED promotion. Exact-main CI/APK validation pending.
+
+
+## 2026-12-01 — Parallel Rajasthan gap batch 3
+
+- [Five-topic source note](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-01-3.md): 61 Hindi Q→A candidates across Kachwaha dynasty (5), Indira Gandhi Canal (12), Governor (24), Ramdevra Fair (9) and Textile Industry (11).
+- Topic notes: [Major Dynasties](rajasthan-history/major-dynasties.md), [Indira Gandhi Canal](rajasthan-geography/indira-gandhi-canal.md), [Governor](rajasthan-polity/governor.md), [Ramdevra Fair](rajasthan-art-culture/ramdevra-fair.md), [Textile Industry](rajasthan-economy/textile-industry.md).
+- Offline inventory: 661 unique candidates = Chapter 2 History 399 + History-parallel 15 + parallel subjects 247. Subject totals: History 414, Geography 74, Polity 78, Art & Culture 46, Economy 49.
+- 54/137 Rajasthan concepts have candidate references; 83 remain empty. CSV concept-reference sum is 662 because existing RGEO-011 is cross-referenced to a second concept; unique item count is 661.
+- Exact normalized stem check against the full previous 600-record bundle: 0 collisions. All 61 remain NEEDS_REVIEW. No live DB import/query, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release.

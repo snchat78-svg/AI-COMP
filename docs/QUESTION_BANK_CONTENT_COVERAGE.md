@@ -3,7 +3,7 @@
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-11-30
+**Last checkpoint:** 2026-12-01
 
 ## Non-negotiable product goal
 
@@ -210,3 +210,12 @@ This content increment changes draft candidate counts only. `verified_count_live
 ## 2026-11-30 — Bairat coin-hoard draft increment
 
 The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&As after adding BRT-012 on the 36-coin monastery hoard. Chapter 2 has 399 draft candidates and the full Rajasthan offline bundle has 600. BRT-012 cites D. R. Sahni's primary excavation report, printed p.21; its digitized copy is hosted on a third-party site and requires independent expert review. The CSV continues to record `PENDING_INDEPENDENT_REVIEW`, `NOT_QUERIED_LIVE_DB`, and `NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS`. Candidate counts are not verified coverage or live database counts.
+
+
+## 2026-12-01 — Parallel Rajasthan gap batch 3
+
+- Added 61 Hindi candidates to five existing concepts: HIS-KAC-001–005 (5), RGEO-063–074 (12), RPO-GOV-001–024 (24), RAC-RM-001–009 (9), RECO-TEX-001–011 (11).
+- Offline inventory now has 661 unique candidates: Chapter 2 History 399, History-parallel 15, parallel subjects 247. Subject totals: History 414, Geography 74, Polity 78, Art & Culture 46, Economy 49.
+- 54/137 Rajasthan concepts have candidate references; 83 still have no candidate. CSV reference sum is 662 due one existing related-concept link (RGEO-011); it is not a unique-record count.
+- All 61 remain NEEDS_REVIEW; exact normalized stem collisions against the previous full bundle: 0. Source locators are in the topic notes and batch source note.
+- No live DB query/import, production migration, independent reviewer approval, official exam-specific syllabus mapping or PYQ/VERIFIED promotion.
