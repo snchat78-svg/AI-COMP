@@ -2,7 +2,7 @@
 
 **हाइरार्की:** राजस्थान इतिहास → प्रमुख राजवंश → गुहिल एवं सिसोदिया वंश / चौहान वंश  
 **Concept IDs:** `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia`; `catalog.rajasthan_history_major_dynasties_chauhan`  
-**प्रश्न:** 4 हिंदी one-liners; सभी `NEEDS_REVIEW`।  
+**प्रश्न:** गुहिल/चौहान 4 + कछवाहा 5 + भाटी 7 = 16 हिंदी one-liners; सभी `NEEDS_REVIEW`।  
 **स्रोत-आधार:** राजस्थान सरकार का राजस्थान फाउंडेशन पृष्ठ “Major Dynasties”। यह सरकारी परिचयात्मक स्रोत है; इसे अकेले अंतिम अकादमिक/अभिलेखीय प्रमाण न मानें।
 
 | Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
@@ -42,3 +42,23 @@ URL: https://foundation.rajasthan.gov.in/MajorDynasties.aspx
 **S2 — Rajasthan Foundation, Government of Rajasthan:** https://foundation.rajasthan.gov.in/rf/pdf/Jaipur.pdf — Jaipur district profile, PDF p.44, “Amber Palace”.
 
 **सीमा:** ये सरकारी पर्यटन/जिला-परिचय स्रोत हैं, प्राथमिक अभिलेखीय इतिहास नहीं। स्वतंत्र इतिहासकार समीक्षा शेष; वास्तविक PYQ नहीं।
+
+## भाटी वंश — जैसलमेर
+
+**Concept ID:** `catalog.rajasthan_history_major_dynasties_bhati`  
+**Drafts:** HIS-BHA-001–007; 7 हिंदी Q→A; सभी `NEEDS_REVIEW`.
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| HIS-BHA-001 | जैसलमेर के संस्थापक रावल जैसल किस वंश-परंपरा से संबंधित बताए गए हैं? | यदुवंशी भाटी वंश-परंपरा से। | S2 — Jaisalmer District Environment Plan, “About the District”, मुद्रित पृ.4. |
+| HIS-BHA-002 | जैसलमेर नगर की स्थापना का श्रेय किस शासक को दिया जाता है? | रावल जैसल को। | S1 — Rajasthan Tourism, “Jaisalmer” historical introduction. |
+| HIS-BHA-003 | राजस्थान पर्यटन विभाग जैसलमेर की उत्पत्ति किस शताब्दी से जोड़ता है? | 12वीं शताब्दी से। | S1 — “Jaisalmer traces its inception to the 12th century” अनुच्छेद. |
+| HIS-BHA-004 | राजस्थान पर्यटन विभाग के विवरण के अनुसार लोड़ुरवा का राजसिंहासन रावल जैसल के स्थान पर किसे मिला? | उनके छोटे सौतेले भाई को। | S1 — Rawal Jaisal/Lodurva succession अनुच्छेद. |
+| HIS-BHA-005 | जैसलमेर की नई राजधानी के स्थान से जुड़ी परंपरा में रावल जैसल की भेंट किस साधु से हुई? | साधु ईसुल (Sage Eesul) से। | S1 — Sage Eesul और prophecy अनुच्छेद. |
+| HIS-BHA-006 | राजस्थान पर्यटन विभाग के अनुसार 1156 ई. में रावल जैसल ने क्या किया? | मिट्टी का किला बनवाया, उसका नाम जैसलमेर रखा और उसे राजधानी घोषित किया। | S1 — 1156, mud fort, naming and capital declaration वाला ऐतिहासिक अनुच्छेद. |
+| HIS-BHA-007 | जैसलमेर दुर्ग को राजस्थान पर्यटन विभाग किस अन्य नाम से भी पुकारता है? | सोनार किला (Golden Fort) के नाम से। | S1 — “Jaisalmer” का प्रथम परिचय अनुच्छेद. |
+
+**S1 — Rajasthan Tourism, Government of Rajasthan:** https://www.tourism.rajasthan.gov.in/jaisalmer.html — “Jaisalmer” historical introduction.  
+**S2 — District Environment Plan, Jaisalmer, Government of Rajasthan:** https://www.tourism.rajasthan.gov.in/content/dam/environment/Env/District%20Environment%20Plan/DEP_Jaisalmer.pdf — “About the District”, printed p.4; Yaduvanshi Bhati descent.
+
+**समीक्षा सीमाएँ:** ये सरकारी tourism/district-introduction sources हैं, पूर्ण वंशावली या सभी शासकों का अभिलेखीय इतिहास नहीं। 1156 वाला कथन Rajasthan Tourism के स्रोत के अनुसार है; primary inscriptions/records और स्वतंत्र इतिहासकार समीक्षा शेष। वास्तविक PYQ नहीं।
