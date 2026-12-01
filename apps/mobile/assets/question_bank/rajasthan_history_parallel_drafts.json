@@ -178,5 +178,89 @@
     "source_evidence": "S1 Rajasthan Tourism, “Jaipur” origin paragraph; rapidly-growing population और increasing water scarcity को कारण बताया गया है।",
     "verification_status": "NEEDS_REVIEW",
     "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-BHA-001",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_bhati",
+    "related_concept_ids": [],
+    "question_text": "जैसलमेर के संस्थापक रावल जैसल किस वंश-परंपरा से संबंधित बताए गए हैं?",
+    "answer_text": "यदुवंशी भाटी वंश-परंपरा से。",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/content/dam/environment/Env/District%20Environment%20Plan/DEP_Jaisalmer.pdf",
+    "source_evidence": "S2 — Jaisalmer District Environment Plan, “About the District”, मुद्रित पृ.4, प्रथम अनुच्छेद; Rawal Jaisal को Yaduvanshi Bhati का वंशज बताया गया है।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-BHA-002",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_bhati",
+    "related_concept_ids": [],
+    "question_text": "जैसलमेर नगर की स्थापना का श्रेय किस शासक को दिया जाता है?",
+    "answer_text": "रावल जैसल को।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaisalmer.html",
+    "source_evidence": "S1 — Rajasthan Tourism, “Jaisalmer” → ऐतिहासिक परिचय; नगर की उत्पत्ति और Rawal Jaisal का उल्लेख।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-BHA-003",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_bhati",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान पर्यटन विभाग जैसलमेर की उत्पत्ति किस शताब्दी से जोड़ता है?",
+    "answer_text": "12वीं शताब्दी से।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaisalmer.html",
+    "source_evidence": "S1 — Rajasthan Tourism, “Jaisalmer” → “Jaisalmer traces its inception to the 12th century” वाला अनुच्छेद।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-BHA-004",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_bhati",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान पर्यटन विभाग के विवरण के अनुसार लोड़ुरवा का राजसिंहासन रावल जैसल के स्थान पर किसे मिला?",
+    "answer_text": "उनके छोटे सौतेले भाई को।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaisalmer.html",
+    "source_evidence": "S1 — Rajasthan Tourism, “Jaisalmer” → Rawal Jaisal और Lodurva succession वाला ऐतिहासिक अनुच्छेद।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.82
+  },
+  {
+    "one_liner_id": "HIS-BHA-005",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_bhati",
+    "related_concept_ids": [],
+    "question_text": "जैसलमेर की नई राजधानी के स्थान से जुड़ी परंपरा में रावल जैसल की भेंट किस साधु से हुई?",
+    "answer_text": "साधु ईसुल (Sage Eesul) से।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaisalmer.html",
+    "source_evidence": "S1 — Rajasthan Tourism, “Jaisalmer” → sage Eesul और Krishna prophecy वाला अनुच्छेद।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-BHA-006",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_bhati",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान पर्यटन विभाग के अनुसार 1156 ई. में रावल जैसल ने क्या किया?",
+    "answer_text": "मिट्टी का किला बनवाया, उसका नाम जैसलमेर रखा और उसे अपनी राजधानी घोषित किया।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaisalmer.html",
+    "source_evidence": "S1 — Rajasthan Tourism, “Jaisalmer” → ऐतिहासिक परिचय; 1156 में mud fort, नामकरण और राजधानी घोषित करने का कथन।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-BHA-007",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_bhati",
+    "related_concept_ids": [],
+    "question_text": "जैसलमेर दुर्ग को राजस्थान पर्यटन विभाग किस अन्य नाम से भी पुकारता है?",
+    "answer_text": "सोनार किला (Golden Fort) के नाम से।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaisalmer.html",
+    "source_evidence": "S1 — Rajasthan Tourism, “Jaisalmer” → प्रथम परिचय अनुच्छेद; Jaisalmer Fort को Sonar Qila कहा गया है।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
   }
 ]
