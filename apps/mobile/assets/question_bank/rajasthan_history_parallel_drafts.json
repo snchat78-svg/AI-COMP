@@ -118,5 +118,65 @@
     "source_evidence": "S1 — “रानीसर-पद्मसर” अनुभाग।",
     "verification_status": "NEEDS_REVIEW",
     "importance_score": 0.82
+  },
+  {
+    "one_liner_id": "HIS-KAC-001",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_kachwaha",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान पर्यटन विभाग के अनुसार आमेर किस राजवंश का प्रमुख गढ़ था?",
+    "answer_text": "कछवाहा राजवंश का।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+    "source_evidence": "S1 Rajasthan Tourism, “Jaipur” → “AMBER PALACE”; S2 Rajasthan Foundation, Jaipur district profile, PDF p.44, “Amber Palace”; स्वतंत्र ऐतिहासिक समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KAC-002",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_kachwaha",
+    "related_concept_ids": [],
+    "question_text": "आमेर महल का निर्माण 1592 ई. में किस शासक ने शुरू कराया?",
+    "answer_text": "राजा मानसिंह प्रथम ने।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+    "source_evidence": "S1 Rajasthan Tourism, “Jaipur” → “AMBER PALACE”; S2 Rajasthan Foundation, Jaipur district profile, PDF p.44, “Amber Palace”; 1592 और Raja Man Singh I का उल्लेख।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KAC-003",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_kachwaha",
+    "related_concept_ids": [],
+    "question_text": "आमेर महल का निर्माण किस शासक ने पूरा कराया?",
+    "answer_text": "मिर्जा राजा जयसिंह ने।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+    "source_evidence": "S1 Rajasthan Tourism, “Jaipur” → “AMBER PALACE”; S2 Rajasthan Foundation, Jaipur district profile, PDF p.44, “Amber Palace”; पूर्णता का श्रेय Mirza Raja Jai Singh को।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KAC-004",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_kachwaha",
+    "related_concept_ids": [],
+    "question_text": "जयपुर नगर की स्थापना किस वर्ष और किस शासक ने की?",
+    "answer_text": "1727 ई. में आमेर के राजा जयसिंह द्वितीय ने।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+    "source_evidence": "S1 Rajasthan Tourism, “Jaipur” origin paragraph; स्थापना-वर्ष 1727 और Jai Singh II का स्पष्ट उल्लेख।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KAC-005",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_kachwaha",
+    "related_concept_ids": [],
+    "question_text": "जयसिंह द्वितीय ने आमेर से राजधानी स्थानांतरित कर जयपुर क्यों बसाया?",
+    "answer_text": "तेजी से बढ़ती जनसंख्या और पानी की बढ़ती कमी के कारण।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+    "source_evidence": "S1 Rajasthan Tourism, “Jaipur” origin paragraph; rapidly-growing population और increasing water scarcity को कारण बताया गया है।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
   }
 ]
