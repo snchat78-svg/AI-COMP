@@ -18,7 +18,8 @@
 ## Duplicate audit
 
 - Exact normalized question-stem collisions against the full pre-existing offline bundle (Chapter 2 + History-parallel + parallel subjects): 0.
-- RECO-TEX-010 explicitly asks the “Textiles” row of Table 5.3; RECO-016 asks total State exports. Different scopes/answers, not duplicate.
+- RPO-GOV-003 asks the President's Article 155 warrant for appointing a Governor; RPO-022 concerns appointment of the Lokayukta, so the office and authority differ.
+- RECO-TEX-010 asks only the “Textiles” product value in Table 5.3; RECO-016 asks total State exports. Different scopes/answers, not duplicate.
 - Kachwaha/Amber vs Rathore/Jodhpur founding questions and Ramdevra vs Beneshwar fair questions refer to distinct entities/facts.
 - RGEO-063–074 add project attributes; they do not repeat RGEO-013's basic canal identification or RECO-028's project list.
 
