@@ -43,3 +43,8 @@ URL: https://www.tourism.rajasthan.gov.in/jaisalmer.html
 - 18–20 February 2027 की तारीखें पोर्टल पर 02-12-2026 को दिखीं; यह बदलने योग्य event data है। कार्यक्रम-वार समय/स्थल या अंतिम दिनवार schedule का दावा नहीं।
 - यह केवल मरु महोत्सव का पहला pass है; मेले एवं त्योहार parent topic के अन्य सभी concepts की coverage अभी शेष है।
 - सभी candidates `NEEDS_REVIEW`; actual PYQ नहीं।
+
+
+### 2026-12-02 — official-source text follow-up
+
+Rajasthan Tourism के “Fairs and Festivals” तथा “Jaisalmer” official excerpts में Desert Festival 2027 card 18–20 फरवरी 2027 और सामान्य आयोजन अवधि जनवरी–फरवरी दी गई है। यह 02-12-2026 की बदलने योग्य portal snapshot है; final day-wise programme का दावा नहीं। RAC-DF-001–010 सभी NEEDS_REVIEW रहेंगे।
