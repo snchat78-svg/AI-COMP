@@ -24,8 +24,8 @@
 | RECO-RR-015 | CRIF और अन्य राज्य योजनाओं के अंतर्गत कितने रेल अंडर ब्रिज (RUB) पूरे और कितने प्रगति पर बताए गए? | 14 पूरे और 14 प्रगति पर। | S1 — मुद्रित पृ.155, “Road Infrastructure: Progress and Strategic Initiatives”, CRIF/State schemes bullet. |
 | RECO-RR-016 | जोधपुर रिंग रोड के पैकेज-I और पैकेज-II की संयुक्त लंबाई कितनी बताई गई और उनकी स्थिति क्या थी? | 30 किमी; दोनों पैकेजों का निर्माण पूरा बताया गया। | S1 — मुद्रित पृ.155, “Road Infrastructure: Progress and Strategic Initiatives”, Jodhpur Ring Road Package I and II bullet. |
 | RECO-RR-017 | जयपुर–किशनगढ़–अजमेर–जोधपुर–पचपदरा हाई-स्पीड कॉरिडोर की DPR किस संस्था द्वारा तैयार की जा रही थी? | भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) द्वारा। | S1 — मुद्रित पृ.155, “Road Infrastructure: Progress and Strategic Initiatives”, high-speed corridor DPR bullet. |
-| RECO-RR-018 | Economic Review 2025-26 के अनुसार उत्तर पश्चिम रेलवे में स्वचालित सिग्नलिंग कितने route-km पर लागू थी? | 256 route-km पर; इनमें 82 route-km का काम वर्ष 2025-26 में पूरा हुआ। | S1 — मुद्रित पृ.161, “Technological Advancement & Safety”; 256 route-km and 82 km during 2025-26. |
-| RECO-RR-019 | 25 सितंबर 2025 को शुरू की गई तीन नई रेल सेवाओं के नाम क्या थे? | जोधपुर–दिल्ली कैंट वंदे भारत, बीकानेर–दिल्ली कैंट वंदे भारत और उदयपुर सिटी–चंडीगढ़ सुपरफास्ट। | S1 — मुद्रित पृ.161, “Railway Infrastructural Development”; 25 September 2025 services list. |
+| RECO-RR-018 | Economic Review 2025-26 के अनुसार उत्तर पश्चिम रेलवे में स्वचालित सिग्नलिंग कितने route-km पर लागू थी? | 256 route-km पर; इनमें 82 route-km का काम वर्ष 2025-26 में पूरा हुआ। | S1 — मुद्रित पृ.162, “Technological Advancement & Safety”; 256 route-km and 82 km during 2025-26. |
+| RECO-RR-019 | 25 सितंबर 2025 को शुरू की गई तीन नई रेल सेवाओं के नाम क्या थे? | जोधपुर–दिल्ली कैंट वंदे भारत, बीकानेर–दिल्ली कैंट वंदे भारत और उदयपुर सिटी–चंडीगढ़ सुपरफास्ट। | S1 — मुद्रित पृ.162, “Railway Infrastructural Development”; 25 September 2025 services list. |
 
 ### स्रोत रजिस्टर
 
@@ -34,7 +34,8 @@ URL: https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/Economic
 प्रयुक्त स्थान:
 - मुद्रित पृ.154 — Table 7.8 “Road Length in the State (Up to March, 2025)”, Table 7.9 “Road Length of PWD (Up to March, 2025)” और Figure 7.5 “Road Length of PWD in Rajasthan”.
 - मुद्रित पृ.155 — “Road Infrastructure: Progress and Strategic Initiatives”, CRIF ROB/RUB, Jodhpur Ring Road और NHAI corridor bullets.
-- मुद्रित पृ.161 — “Railways”, “Electrification of Railway Line”, “Railway Infrastructural Development” और “Technological Advancement & Safety”.
+- मुद्रित पृ.161 — “Railways” और “Electrification of Railway Line”.
+- मुद्रित पृ.162 — “Railway Infrastructural Development” और “Technological Advancement & Safety”.
 
 ### डेटा-सावधानी और शेष कवरेज
 
@@ -43,3 +44,8 @@ URL: https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/Economic
 - उसी Economic Review के मुद्रित पृ.155 पर पाँच-वर्षीय सड़क निवेश के लिए ₹10,000 करोड़ और “more than ₹60,000 crore” दोनों कथन हैं; यह आंतरिक स्रोत-विरोध है, इसलिए कोई investment amount candidate नहीं बनाया गया।
 - आगे के स्रोत-पास में district-wise road density, expressway status, railway route-length/zone maps, freight corridors, station redevelopment और latest official budget updates जाँचे जाएँगे।
 - सभी candidates `NEEDS_REVIEW`; syllabus mapping और independent reviewer approval लंबित।
+
+
+### 2026-12-02 — source locator correction and visual-review boundary
+
+Official Economic Review 2025-26 के extracted text में “Railways” और “Electrification of Railway Line” printed p.161 पर हैं; उसके बाद “Railway Infrastructural Development” तथा “Technological Advancement & Safety” printed p.162 पर आते हैं। इसलिए RECO-RR-018 (256/82 route-km automatic signalling) और RECO-RR-019 (25 September 2025 की तीन रेल सेवाएँ) के locators p.162 किए गए; RECO-RR-011–013 p.161 पर ही रहते हैं। PDF के relevant page screenshots retrieval error से नहीं खुल सके; page-image visual QA बाकी है। पृ.155 के ₹10,000 crore बनाम “more than ₹60,000 crore” निवेश के विरोधी कथन candidate से बाहर हैं। RECO-RR-001–019 सभी NEEDS_REVIEW हैं।
