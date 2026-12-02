@@ -20,11 +20,11 @@
 | 9 | Major Dynasties | Kachwaha | `catalog.rajasthan_history_major_dynasties_kachwaha` | NOT STARTED |
 | 10 | Major Dynasties | Bhati | `catalog.rajasthan_history_major_dynasties_bhati` | HIS-BHA-001–007 (7 drafts); all NEEDS_REVIEW |
 | 11 | Major Dynasties | Hada | `catalog.rajasthan_history_major_dynasties_hada` | [HIS-HAD-001–009 (9 drafts)](major-dynasties.md#हाड़ा-वंश); all NEEDS_REVIEW; conquest/partition years disputed |
-| 12 | Medieval Rajasthan | Mewar | `catalog.rajasthan_history_medieval_rajasthan_mewar` | NOT STARTED |
-| 13 | Medieval Rajasthan | Marwar | `catalog.rajasthan_history_medieval_rajasthan_marwar` | NOT STARTED |
-| 14 | Medieval Rajasthan | Amber-Jaipur | `catalog.rajasthan_history_medieval_rajasthan_amber_jaipur` | NOT STARTED |
-| 15 | Medieval Rajasthan | Bikaner | `catalog.rajasthan_history_medieval_rajasthan_bikaner` | NOT STARTED |
-| 16 | Medieval Rajasthan | Jaisalmer | `catalog.rajasthan_history_medieval_rajasthan_jaisalmer` | NOT STARTED |
+| 12 | Medieval Rajasthan | मेवाड़ | `catalog.rajasthan_history_medieval_rajasthan_mewar` | HIS-MEW-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#मेवाड़) |
+| 13 | Medieval Rajasthan | मारवाड़ | `catalog.rajasthan_history_medieval_rajasthan_marwar` | HIS-MAR-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#मारवाड़) |
+| 14 | Medieval Rajasthan | आमेर-जयपुर | `catalog.rajasthan_history_medieval_rajasthan_amber_jaipur` | HIS-AMJ-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#आमेर-जयपुर) |
+| 15 | Medieval Rajasthan | बीकानेर | `catalog.rajasthan_history_medieval_rajasthan_bikaner` | HIS-BIK-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#बीकानेर) |
+| 16 | Medieval Rajasthan | जैसलमेर | `catalog.rajasthan_history_medieval_rajasthan_jaisalmer` | HIS-JAI-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#जैसलमेर) |
 | 17 | Medieval Rajasthan | Bundi and Kota | `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota` | NOT STARTED |
 | 18 | Battles and Treaties | Battle of Khanwa | `catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa` | NOT STARTED |
 | 19 | Battles and Treaties | Battle of Haldighati | `catalog.rajasthan_history_battles_and_treaties_battle_of_haldighati` | NOT STARTED |
