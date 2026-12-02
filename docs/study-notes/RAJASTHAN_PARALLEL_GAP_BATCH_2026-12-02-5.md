@@ -54,7 +54,7 @@ Locator: “DESERT FESTIVAL” heading/paragraph. Used for the usual January–F
 
 **S9 — Finance Department, Government of Rajasthan.** *Economic Review 2025-26*.  
 URL: https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/Economicreviewe.pdf  
-Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “Road Infrastructure: Progress and Strategic Initiatives”; printed p.161, “Railways”, “Railway Infrastructural Development” and “Technological Advancement & Safety”. Road-length figures are explicitly up to March 2025; rail/project facts are report-period snapshots.
+Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “Road Infrastructure: Progress and Strategic Initiatives”; printed p.161, “Railways”; printed p.162, “Railway Infrastructural Development” and “Technological Advancement & Safety”. Road-length figures are explicitly up to March 2025; rail/project facts are report-period snapshots.
 
 ## Source conflicts and exclusions
 
@@ -71,7 +71,7 @@ Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “
 - S1, District & Sessions Court, Bundi: the live “History” page was retrieved; its opening paragraph directly supports the Hada/Chauhan relationship, Hadoti name, 12th-century settlement, several-centuries regional dominance, historical district extent, nominal princely status and 1947 Dominion transition. The page displayed “Last Updated: 01.12.2026”.
 - S5, Rajasthan PHED: the official Sabarmati Basin Atlas PDF's p.3 text was retrieved in the search index. It supports the 4,095.6 km² catchment, four-district basin extent, 3,465.2 km² / 84.6% Udaipur share, Mount Abu–Aravalli origin, south-westerly flow, Wakal/Sel tributaries and 575 mm atlas-computed mean rainfall (not a current-year observation).
 - S6, India Code: the complete official Act file was retrieved at the updated official upload URL above. Sections 10, 13, 33, 34, 51, 54, 55, 79 and 81 and Second Schedule Parts I, II, IV, VI, XII, XIV, XVIII, XIX, XX, XXIV and XXV were checked against their headings/text. This does **not** close the separate latest-amendment and current-rules review gate.
-- S2, S3, S4, S7, S8 and S9 were not independently fetched in this run (page/PDF fetches timed out or returned no indexed result). Their candidates remain NEEDS_REVIEW; no new claim of live source verification is made for them.
+- First-pass retrieval limitation at the time: S2, S3, S4, S7, S8 and S9 were not fetched during that initial check. Their follow-up official-source text retrieval and the remaining PDF visual limitation are documented in the later section below.
 
 **Semantic near-match review (manual review of the highest-overlap templates):**
 
@@ -85,6 +85,22 @@ Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “
 | RECO-RR-009 vs RECO-RR-010 | Both are rural-road measures. | Absolute statewide rural-road length vs share within the PWD-maintained road network; different measures/denominators. |
 
 The automated normalized exact-stem check remains 0 collisions across the 777-item branch bundle. This shortlist review is not a replacement for live DB semantic matching or independent reviewer approval.
+
+
+## 2026-12-02 — second official-source text audit and page-locator correction
+
+**Retrieval method:** Follow-up official-domain search results and extracted text were checked for S2–S4 and S7–S9 after the first-pass direct page fetches timed out. This is source-text corroboration only, not independent reviewer approval.
+
+- **S2 — Rajasthan Tourism, “Bundi”:** the retrieved introductory excerpt explicitly qualifies the Hadoti-capital statement as “Many historians claim” and says Kota separated in 1624. HIS-HAD-006 retains that qualified attribution; HIS-HAD-007 asks only which state separated, not the disputed year.
+- **S3 — District Bundi, “The Foundation Day of Bundi”:** the official page excerpt states 24 June 1242 and shows “Last Updated On: 06 Jul 2026”. This differs from S1's 1241 statement; the year is not promoted into a candidate.
+- **S4 — Rajasthan Tourism, “Kota”:** the excerpt says the independent Kota state was carved out of Bundi in 1631. This differs from S2's 1624 and S1's earlier chronology; no candidate asks for a disputed year.
+- **S7 — Rajasthan Tourism, “Fairs and Festivals”:** the “DESERT FESTIVAL - 2027” card shows Jaisalmer and 18–20 February 2027; its text says Department of Tourism, around January–February and three days, with the listed cultural/camel attractions. RAC-DF-004 remains explicitly as-of 2026-12-02.
+- **S8 — Rajasthan Tourism, “Jaisalmer”:** the “DESERT FESTIVAL” section independently supports the usual January–February timing and the core folk/camel highlights. The published card is a date snapshot, not a final day-wise programme.
+- **S9 — Finance Department, Economic Review 2025-26:** extracted official PDF text corroborates printed p.154 Table 7.8 (total classified road length 335,306 km), Table 7.9 (PWD-maintained 197,051 km) and Figure 7.5 (village roads 74% of the PWD-maintained network); printed p.155 CRIF ROB/RUB counts, Jodhpur Ring Road Packages I–II (30.00 km, completed) and NHAI's high-speed-corridor DPR; printed p.161 “Railways” for NWR, freight commodities and nearly 100% electrification; printed p.162 “Railway Infrastructural Development” and “Technological Advancement & Safety” for the 25 September 2025 train services and automatic signalling 256/82 route-km facts.
+- **Concrete locator correction:** RECO-RR-018 and RECO-RR-019 belong to printed p.162, not p.161. Their source_evidence was corrected in the canonical offline JSON and road/rail topic note. RECO-RR-011–013 remain on printed p.161.
+- **PDF visual gate:** opening the official 26,343,144-byte PDF exposed extracted text and table content, but screenshot rendering of the relevant pages failed with timeout/content-length errors. The PDF page-image/visual QA is therefore still OPEN. No item is promoted or marked VERIFIED on extracted text alone.
+- The two conflicting five-year road-programme investment statements on printed p.155 (₹10,000 crore and more than ₹60,000 crore) were again confirmed in the same official text; that amount remains excluded.
+- No new questions or IDs were added. The 77-item batch, 777 unique offline candidates, 64/137 candidate-bearing concepts and 73 concepts without candidate references are unchanged. All candidates remain NEEDS_REVIEW; no live DB query/import or PYQ promotion occurred.
 
 ## Integrity and publication boundary
 
