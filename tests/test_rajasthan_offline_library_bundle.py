@@ -605,3 +605,25 @@ def test_2026_12_02_parallel_gap_batch_6_adds_five_existing_concepts():
     assert "Section 57" in parallel_items["RPO-ZP-007"]["source_evidence"]
     assert "Section 82(1)" in parallel_items["RPO-ZP-008"]["source_evidence"]
     assert "December 2025" in parallel_items["RECO-COOP-001"]["source_evidence"]
+
+
+def test_2026_12_02_batch5_rail_source_locators_match_printed_page_boundaries():
+    _, _, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+
+    # The general Railways/electrification subsections end on printed p.161;
+    # infrastructure development and technological safety continue on p.162.
+    for item_id in ("RECO-RR-011", "RECO-RR-012", "RECO-RR-013"):
+        assert "मुद्रित पृ.161" in items[item_id]["source_evidence"]
+        assert items[item_id]["verification_status"] == "NEEDS_REVIEW"
+    for item_id in ("RECO-RR-018", "RECO-RR-019"):
+        assert "मुद्रित पृ.162" in items[item_id]["source_evidence"]
+        assert "मुद्रित पृ.161" not in items[item_id]["source_evidence"]
+        assert items[item_id]["verification_status"] == "NEEDS_REVIEW"
+
+    topic_note = (ROOT / "docs" / "study-notes" / "rajasthan-economy" / "road-rail-infrastructure.md").read_text(encoding="utf-8")
+    source_note = (ROOT / "docs" / "study-notes" / "RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-5.md").read_text(encoding="utf-8")
+    assert "RECO-RR-018" in topic_note and "मुद्रित पृ.162" in topic_note
+    assert "RECO-RR-019" in topic_note and "मुद्रित पृ.162" in topic_note
+    assert "PDF visual gate remains OPEN" in source_note
+    assert "26,343,144-byte PDF" in source_note

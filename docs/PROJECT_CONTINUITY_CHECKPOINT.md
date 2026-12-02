@@ -1270,3 +1270,16 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Exact-head backend run on `015457f32eaf8f4491c58ef5d407b5da41a58160` failed four stale inventory assertions: history-parallel 31→39, parallel 347→382, total 777→820 and subject totals. 696 other tests passed.
 - Corrected the Python inventory assertions and semantically reworked all eight RPO-ZP items to remove near-duplicates with existing Panchayat Samiti facts. The new facts cite Act Sections 11/35/47/57/82; all remain NEEDS_REVIEW.
 - Initial batch-6 Flutter analysis and mobile tests passed; exact corrected-head backend and Flutter/APK checks still required.
+
+
+## 2026-12-02 — exact-main restart and rail-locator correction
+
+- Re-read required checkpoint, registry, continuity standard, Phase 6.53–6.58 roadmap, coverage summary/CSV, study-notes README and master Subject/Topic/Subtopic structure. Latest main before this branch: cdfcc9cc8f9f2a96673a964ba508e378b90a2b46. Its parent 06216185bf8d7c639e20da952c99ab9ce6d63f42 contains the corrected 820-count Python integrity assertions and semantically revised Zila Parishad entries; those changes were not replayed.
+- Open PR check: #129 remains stale/non-mergeable (head e72a5d8f02033913c12b7417912dbab356161871; old base 845776cd493838ace5f250cf278cd9588ffa31da). PRs #142 and #143 are merged; no other open PR was present.
+- Batch 6 inventory is 820 unique offline draft candidates, subject totals 438/103/122/70/87; 69/137 concepts have candidates, 68 do not; all candidates NEEDS_REVIEW; live DB NOT_QUERIED.
+- Exact-main backend run 46816166459 on cdfcc9 passed. Exact-main Flutter run 46816166491 was still in progress at last check; do not claim its APK yet. The preceding head 062 backend run 46815948002 passed; its Flutter run 46815947892 was also still in progress at last check.
+- Created clean branch fix/2026-12-02-railway-source-locators from cdfcc9cc8f9f2a96673a964ba508e378b90a2b46. Corrected RECO-RR-018/019 locators to printed p.162 in the offline JSON and Road/Rail topic note; RECO-RR-011–013 remain p.161. Added a deterministic regression test preserving NEEDS_REVIEW.
+- Updated source follow-up for Batch 5 (Bundi and Kota official date conflicts; Desert Festival 2027 18–20 Feb portal snapshot) and disclosed that relevant screenshots for the 26,343,144-byte Economic Review PDF failed; PDF visual QA remains open.
+- No Q&A or concept IDs added by this correction; inventory stays 820. No live DB import/query, production migration, official exam syllabus mapping, independent review, VERIFIED/PYQ promotion, or security/TLS change.
+- Phase status remains 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+- Next task after this PR's exact-head CI/APK verification: select the next five distinct empty Rajasthan concept IDs from the current coverage CSV and continue Phase 6.56; never repeat Batch 5 or Batch 6 concepts.

@@ -60,3 +60,13 @@ Chronological record of bounded development increments. Canonical phase status i
 - Backend CI on `015457f32eaf8f4491c58ef5d407b5da41a58160`: 4 failed tests were stale count expectations; 696 passed. Updated all expected totals to the 820-candidate inventory.
 - Replaced the semantically overlapping Zila Parishad questions with provisions from Sections 11/35/47/57/82. All are still NEEDS_REVIEW; latest legal amendment audit pending.
 - Flutter analysis/mobile tests passed on the first batch-6 commit. Corrected-head CI is pending.
+
+
+## 2026-12-02 — Batch 5 Economic Review rail locator correction (Phase 6.56)
+
+- Restarted from current main cdfcc9cc8f9f2a96673a964ba508e378b90a2b46 after re-reading canonical checkpoint, phase registry, continuity standard, topicwise roadmap, coverage summary/CSV, study-notes README and subject/topic structure.
+- Batch 6's 43 candidates, updated 820-count integrity assertions and Zila Parishad semantic revisions are already on main; no repeat was made. PR #129 remains stale/non-mergeable and was not reused.
+- Corrected RECO-RR-018 and RECO-RR-019 source_evidence from printed p.161 to p.162 in the canonical parallel-subjects JSON and Road/Rail note; RECO-RR-011–013 remain p.161. Added a regression test protecting page boundaries and NEEDS_REVIEW statuses.
+- Follow-up official text evidence for Bundi/Kota date conflicts and Desert Festival 2027 dated card was recorded. Batch 5 source note now distinguishes first-pass retrieval failures from follow-up excerpt checks; Economic Review 26.3 MB PDF screenshot QA remains open.
+- Updated Hada and Desert Festival topic notes, notes README/master structure, CSV next_action for three concepts, coverage summary, phase registry, checkpoint and roadmap. No Q&A/concept IDs added; inventory remains 820, 69/137 concepts candidate-bearing, 68 empty; all NEEDS_REVIEW.
+- Exact current-main backend 46816166459 passed; Flutter 46816166491 was running at last poll. Exact PR-head CI and APK inspection remain required. No DB or production changes; 6.56 remains IN_PROGRESS and later phases remain gated.

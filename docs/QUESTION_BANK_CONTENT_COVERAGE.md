@@ -248,3 +248,11 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - Added 43 candidates to five existing concepts: Haldighati 8, Major Dams 12, Zila Parishad 8, Ghoomar 6 and Cooperatives 9. New offline inventory: 820; subject totals 438/103/122/70/87.
 - Candidate refs 69/137; 68 concepts remain empty; CSV refs 821 due one related reference. Exact normalized collisions against previous 777 candidates and within batch are 0. All new records NEEDS_REVIEW.
 - No live DB import, exam mapping, independent approval, VERIFIED/PYQ promotion or phase transition. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
+
+
+## 2026-12-02 — Batch 5 official-source follow-up and railway page-locator correction
+
+- Current main after Batch 6 contains 820 unique Hindi draft candidates: History 438, Geography 103, Polity 122, Art & Culture 70, Economy 87. Candidate references exist in 69/137 concepts; 68 remain without candidate references. CSV reference sum 821 is due to one related-concept link. Counts are Git/offline inventory, not live DB data.
+- Official Tourism text excerpts show conflicting Bundi dates (1241 vs 24 June 1242) and Kota separation dates (1624 vs 1631); conflicting years remain excluded. The Tourism 2027 Desert Festival card shows 18–20 February as of 02-12-2026.
+- Economic Review 2025-26 locator correction: RECO-RR-018/019 are on printed p.162 (“Technological Advancement & Safety” and “Railway Infrastructural Development”); RECO-RR-011–013 remain on p.161. PDF screenshot rendering failed, so visual page QA remains open.
+- No candidate count or status changed by this source correction. Every draft remains NEEDS_REVIEW; live DB NOT_QUERIED; exam-specific official syllabus mapping and independent reviewer approval remain open.
