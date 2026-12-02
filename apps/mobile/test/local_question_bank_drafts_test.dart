@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 279);
-    expect(historyParallel.length, 22);
-    expect(399 + historyParallel.length + parallel.length, 700);
+    expect(parallel.length, 347);
+    expect(historyParallel.length, 31);
+    expect(399 + historyParallel.length + parallel.length, 777);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -76,10 +76,10 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 82,
-      'राजस्थान राजव्यवस्था एवं प्रशासन': 84,
-      'राजस्थान कला एवं संस्कृति': 54,
-      'राजस्थान अर्थव्यवस्था': 59,
+      'राजस्थान भूगोल': 91,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': 114,
+      'राजस्थान कला एवं संस्कृति': 64,
+      'राजस्थान अर्थव्यवस्था': 78,
     });
 
     final historyIds = historyParallel
@@ -104,11 +104,26 @@ void main() {
     for (var number = 1; number <= 7; number++) {
       expect(historyIds.contains('HIS-BHA-${number.toString().padLeft(3, '0')}'), isTrue);
     }
+    for (var number = 1; number <= 9; number++) {
+      expect(historyIds.contains('HIS-HAD-${number.toString().padLeft(3, '0')}'), isTrue);
+    }
+    expect(
+      historyParallel.every((item) =>
+        item['source_url'] is String &&
+        (item['source_url'] as String).startsWith('https://') &&
+        item['source_evidence'] is String &&
+        (item['source_evidence'] as String).trim().isNotEmpty),
+      isTrue,
+    );
     final expectedNewParallelIds = <String>{
       for (var number = 75; number <= 82; number++) 'RGEO-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 6; number++) 'RPO-CM-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 8; number++) 'RAC-TEE-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 10; number++) 'RECO-HAND-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 9; number++) 'RGEO-SAB-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 30; number++) 'RPO-PS-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 10; number++) 'RAC-DF-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 19; number++) 'RECO-RR-${number.toString().padLeft(3, '0')}',
     };
     expect(expectedNewParallelIds.difference(allIds.toSet()), isEmpty);
 

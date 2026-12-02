@@ -64,7 +64,10 @@ Use the following lenses as applicable (not every lens fits every subject):
 
 ## Current inventory snapshot (from Git, not live DB)
 
-The starter catalogue migration currently defines **340 concept/topic rows across 14 broad subjects**. Candidate seed migration 0022_phase6_55_seed_one_liner_candidates.sql contains **10 pending Hindi candidates across 6 concept IDs**. The remaining **334 catalogue concept IDs have no candidate in that seed migration**. The database has not been queried here, so live counts are recorded as NOT_QUERIED_LIVE_DB; do not interpret that as a measured database count. No seeded candidate is considered verified merely because it exists in Git.
+**Rajasthan offline study library — 2026-12-02 branch snapshot:** 5 subjects, 28 topic groups, 137 canonical concepts and **777 unique Hindi Q&A draft candidates**. Subject totals: History 430 (History asset 399 + History-parallel 31), Geography 91, Polity 114, Art & Culture 64, Economy 78. Candidate references exist in **64/137** concepts; **73** have no candidate reference. The CSV reference total is 778 because one existing item has one related-concept reference. All offline items remain `NEEDS_REVIEW`; live DB is `NOT_QUERIED_LIVE_DB`, exam-specific official syllabus mapping and independent review are pending. This offline library is separate from the broader 340-row/14-subject starter navigation catalogue and the original database seed migration.
+
+
+The broader starter catalogue migration defines **340 concept/topic rows across 14 navigation subjects**. The original candidate seed migration 0022_phase6_55_seed_one_liner_candidates.sql contains **10 pending Hindi candidates across 6 concept IDs**; the remaining **334 catalogue concept IDs have no candidate in that migration**. This historical DB seed count is not the current offline Rajasthan library count above. The database has not been queried here, so live counts are recorded as NOT_QUERIED_LIVE_DB; do not interpret that as a measured database count. No seeded candidate is considered verified merely because it exists in Git.
 
 The 14 starter categories are Rajasthan History, Rajasthan Geography, Rajasthan Polity and Administration, Rajasthan Art and Culture, Rajasthan Economy, Indian History, Indian Geography, Indian Polity, General Science, Hindi, English, Mathematics, Reasoning and Computer Awareness. These are broad navigation groupings only; they must be reconciled to each chosen exam's official syllabus, and extra official syllabus topics must be added to the catalogue/ledger.
 
@@ -88,7 +91,7 @@ The current catalogue row count by subject is:
 | Computer Awareness | 20 |
 | **Total** | **340** |
 
-At five baseline Q&A per concept, the naive full-catalogue baseline would be 1,700 Q&As; the actual applicable target must first be reconciled to each exam's official syllabus. Current candidates are only 10 across 6 concepts (all pending review); 334 concepts have no candidate in the current seed migration.
+At five baseline Q&A per concept, the naive full-catalogue baseline would be 1,700 Q&As; the actual applicable target must first be reconciled to each exam's official syllabus. The original database seed migration has 10 candidates across 6 concepts (all pending review); 334 concepts have no candidate in that migration. The separate offline Rajasthan asset counts are stated in the dated snapshot above.
 
 ## Ledger contract
 
@@ -228,3 +231,13 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - Candidate refs now appear in 59/137 Rajasthan concepts; 78 concepts still have no candidate refs. CSV reference sum 701 because one existing question has a related-concept link.
 - All 39 remain NEEDS_REVIEW. Normalized exact stem collisions against the full bundle: 0. Hadoti district-list disagreement retained; no disputed consolidated list used. CM appointments/advice facts are not repeated. Handicraft Policy-2022 is dated historical information; the policy's stated term ended 31 March 2026.
 - No live DB query/import, migration, official exam-specific syllabus mapping, independent approval, VERIFIED/PYQ promotion or production APK claim.
+
+
+## 2026-12-02 — Parallel Rajasthan gap batch 5 and audit follow-up
+
+- Added 77 Hindi Q&A candidates to five existing concepts: Hada 9, Sabarmati 9, Panchayat Samiti 30, Desert Festival 10 and Road/Rail Infrastructure 19.
+- Offline inventory: 777 unique candidates (History asset 399, History-parallel 31, parallel subjects 347); subject totals History 430, Geography 91, Polity 114, Art & Culture 64, Economy 78.
+- Candidate references: 64/137 concepts; 73 concepts remain without candidate references. CSV reference sum 778 because one existing item is cross-referenced to a second concept; this is not a unique-item count.
+- Replaced the overlapping Hada lineage wording in HIS-HAD-005 with the separately sourced “several centuries” duration fact. Updated all 30 RPO-PS source URLs to the complete official India Code Act file; exact section/schedule locators remain in each item's evidence.
+- Exact normalized stem collisions remain 0. A manual highest-overlap semantic shortlist and decisions are recorded in the batch source note. All 77 remain NEEDS_REVIEW.
+- Live DB remains NOT_QUERIED; no production import/migration, official exam-specific syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or publication.

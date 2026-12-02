@@ -1,9 +1,9 @@
-# राजस्थान इतिहास — प्रमुख राजवंश: गुहिल/सिसोदिया और चौहान
+# राजस्थान इतिहास — प्रमुख राजवंश: गुहिल/सिसोदिया, चौहान और हाड़ा
 
 **हाइरार्की:** राजस्थान इतिहास → प्रमुख राजवंश → गुहिल एवं सिसोदिया वंश / चौहान वंश  
-**Concept IDs:** `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia`; `catalog.rajasthan_history_major_dynasties_chauhan`  
-**प्रश्न:** गुहिल/चौहान 4 + कछवाहा 5 + भाटी 7 = 16 हिंदी one-liners; सभी `NEEDS_REVIEW`।  
-**स्रोत-आधार:** राजस्थान सरकार का राजस्थान फाउंडेशन पृष्ठ “Major Dynasties”। यह सरकारी परिचयात्मक स्रोत है; इसे अकेले अंतिम अकादमिक/अभिलेखीय प्रमाण न मानें।
+**Concept IDs:** `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia`; `catalog.rajasthan_history_major_dynasties_chauhan`; `catalog.rajasthan_history_major_dynasties_hada`  
+**प्रश्न:** गुहिल/चौहान 4 + कछवाहा 5 + भाटी 7 + हाड़ा 9 = 25 हिंदी one-liners; सभी `NEEDS_REVIEW`।  
+**स्रोत-आधार:** राजस्थान फाउंडेशन, राजस्थान पर्यटन विभाग और बूंदी जिला एवं सत्र न्यायालय के सरकारी परिचयात्मक स्रोत। इन्हें अकेले अंतिम अकादमिक/अभिलेखीय प्रमाण न मानें।
 
 | Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
 |---|---|---|---|
@@ -62,3 +62,34 @@ URL: https://foundation.rajasthan.gov.in/MajorDynasties.aspx
 **S2 — District Environment Plan, Jaisalmer, Government of Rajasthan:** https://www.tourism.rajasthan.gov.in/content/dam/environment/Env/District%20Environment%20Plan/DEP_Jaisalmer.pdf — “About the District”, printed p.4; Yaduvanshi Bhati descent.
 
 **समीक्षा सीमाएँ:** ये सरकारी tourism/district-introduction sources हैं, पूर्ण वंशावली या सभी शासकों का अभिलेखीय इतिहास नहीं। 1156 वाला कथन Rajasthan Tourism के स्रोत के अनुसार है; primary inscriptions/records और स्वतंत्र इतिहासकार समीक्षा शेष। वास्तविक PYQ नहीं।
+
+
+## हाड़ा वंश — बूंदी और हाड़ौती
+
+**Concept ID:** `catalog.rajasthan_history_major_dynasties_hada`  
+**Drafts:** HIS-HAD-001–009; 9 हिंदी Q→A; सभी `NEEDS_REVIEW`. HIS-HAD-005 was revised during the 2026-12-02 semantic near-match audit to avoid repeating the Hada/Chauhan identity fact.
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| HIS-HAD-001 | हाड़ा राजपूत किस वंश की शाखा बताए गए हैं? | चौहान वंश की। | S1 — District & Sessions Court, Bundi, “History” → प्रथम अनुच्छेद; Hada Rajputs को Chauhan clan की offshoot शाखा बताया गया है। |
+| HIS-HAD-002 | हाड़ा राजपूतों के नाम पर राजस्थान के किस क्षेत्र का नाम पड़ा? | हाड़ौती क्षेत्र। | S1 — “History” → प्रथम अनुच्छेद; Hadoti नाम Hada Rajputs से व्युत्पन्न बताया गया है। |
+| HIS-HAD-003 | हाड़ा राजपूत हाड़ौती क्षेत्र में किस शताब्दी में बसे बताए गए हैं? | 12वीं शताब्दी में। | S1 — “History” → प्रथम अनुच्छेद; Hadas settled in the region in the 12th century। |
+| HIS-HAD-004 | हाड़ा-शासित बूंदी राज्य में एक समय किन वर्तमान जिलों के क्षेत्र शामिल थे? | बारां, बूंदी, कोटा और झालावाड़। | S1 — “History” → प्रथम अनुच्छेद; present-day districts की सूची। |
+| HIS-HAD-005 | हाड़ा राजपूतों ने हाड़ौती क्षेत्र पर कितने समय तक प्रभुत्व बनाए रखा? | कई शताब्दियों तक। | S1 — District & Sessions Court, Bundi, “History” → opening paragraph; Hadas “dominated the area for several centuries thereafter”. |
+| HIS-HAD-006 | राजस्थान पर्यटन विभाग के विवरण में बूंदी को किस ऐतिहासिक राज्य की राजधानी माना गया है? | हाड़ौती राज्य की राजधानी—यह कई इतिहासकारों का मत बताया गया है। | S2 — “Bundi” → परिचयात्मक इतिहास अनुच्छेद; “Many historians claim” वाला Hadoti Kingdom संदर्भ। |
+| HIS-HAD-007 | बूंदी से अलग होकर किस स्वतंत्र राजपूत रियासत का गठन हुआ? | कोटा। | S2 — Rajasthan Tourism, “Bundi” → परिचयात्मक इतिहास अनुच्छेद; Kota के अलग होकर स्वतंत्र राज्य बनने का उल्लेख। विभाजन-वर्ष स्रोतों में अलग है, इसलिए यहाँ नहीं दिया गया। |
+| HIS-HAD-008 | ब्रिटिश राज के दौरान बूंदी रियासत किस राजनीतिक स्थिति में बनी रही? | नाममात्र रूप से स्वतंत्र रियासत के रूप में। | S1 — “History” → प्रथम अनुच्छेद; Bundi state remained an independent entity nominally during the British Raj. |
+| HIS-HAD-009 | भारत की स्वतंत्रता के बाद 1947 में बूंदी किसका हिस्सा बनी? | भारत के डोमिनियन का; बाद में भारत संघ का हिस्सा बनी। | S1 — “History” → प्रथम अनुच्छेद; after independence in 1947, part of the Dominion of India (later Union of India). |
+
+### स्रोत रजिस्टर
+
+**S1 — District & Sessions Court, Bundi:** https://bundi.dcourts.gov.in/about-department/history/ — “History”, opening paragraph.  
+**S2 — Rajasthan Tourism:** https://www.tourism.rajasthan.gov.in/bundi.html — “Bundi”, introductory historical paragraph.  
+**S3 — District Bundi, Government of Rajasthan:** https://bundi.rajasthan.gov.in/home/district-info-detail/30/28 — “The Foundation Day of Bundi”.  
+**S4 — Rajasthan Tourism:** https://www.tourism.rajasthan.gov.in/kota.html — “Kota”, introductory historical paragraph.
+
+### समीक्षा सीमाएँ
+
+- आधिकारिक स्रोतों में बूंदी-विजय का वर्ष 1241 (Court) बनाम 24 जून 1242 (District Bundi) है।
+- कोटा के अलग राज्य बनने का वर्ष Court page पर 1579, Rajasthan Tourism “Bundi” पर 1624 और “Kota” पर 1631 मिलता है। इसलिए इन विवादित वर्षों को उम्मीदवार प्रश्नों में तथ्य की तरह नहीं पूछा गया।
+- यह हाड़ा वंश/हाड़ौती का पहला source-attributed pass है; शिलालेख, अभिलेखीय इतिहास और स्वतंत्र इतिहासकार समीक्षा शेष है। इसे topic-complete या PYQ न मानें।

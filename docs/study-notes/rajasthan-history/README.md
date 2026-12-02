@@ -10,16 +10,16 @@
 | # | Topic group | Topic / subtopic | Concept ID | Notes status |
 |---:|---|---|---|---|
 | 1 | Book Chapter 2 — Ancient Civilization Sites | [Parent chapter file](ancient-history/ancient-civilization-sites.md) → Kalibangan | `catalog.rajasthan_history_ancient_history_kalibangan` | KAL-001–KAL-311 (311 drafts) under child-site 1; 11 internal study headings; all NEEDS_REVIEW |
-| 2 | Book Chapter 2 — Ancient Civilization Sites | Ahar-Banas Culture | `catalog.rajasthan_history_ancient_history_ahar_banas_culture` | AHB-001–AHB-020 (20 drafts) under child-site 2 in the same parent file; all NEEDS_REVIEW |
+| 2 | Book Chapter 2 — Ancient Civilization Sites | Ahar-Banas Culture | `catalog.rajasthan_history_ancient_history_ahar_banas_culture` | AHB-001–AHB-048 (48 drafts) under child-site 2 in the same parent file; all NEEDS_REVIEW |
 | 3 | Book Chapter 2 — Ancient Civilization Sites | Ganeshwar-Jodhpura Culture | `catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture` | GJ-001–GJ-018 (18 drafts) in same parent file; all NEEDS_REVIEW |
-| 4 | Book Chapter 2 — Ancient Civilization Sites | Bairat / Viratnagar | `catalog.rajasthan_history_ancient_history_bairat` | BRT-001–BRT-009 (9 drafts) in same parent file; all NEEDS_REVIEW |
-| 5 | Ancient History | Matsya Janapada | `catalog.rajasthan_history_ancient_history_matsya_janapada` | NOT STARTED |
+| 4 | Book Chapter 2 — Ancient Civilization Sites | Bairat / Viratnagar | `catalog.rajasthan_history_ancient_history_bairat` | BRT-001–BRT-012 (12 drafts) in same parent file; all NEEDS_REVIEW |
+| 5 | Ancient History | Matsya Janapada | `catalog.rajasthan_history_ancient_history_matsya_janapada` | MTS-001–MTS-010 (10 drafts); all NEEDS_REVIEW |
 | 6 | Major Dynasties | Guhila and Sisodia | `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia` | NOT STARTED |
 | 7 | Major Dynasties | Chauhan | `catalog.rajasthan_history_major_dynasties_chauhan` | NOT STARTED |
 | 8 | Major Dynasties | Rathore | `catalog.rajasthan_history_major_dynasties_rathore` | NOT STARTED |
 | 9 | Major Dynasties | Kachwaha | `catalog.rajasthan_history_major_dynasties_kachwaha` | NOT STARTED |
 | 10 | Major Dynasties | Bhati | `catalog.rajasthan_history_major_dynasties_bhati` | HIS-BHA-001–007 (7 drafts); all NEEDS_REVIEW |
-| 11 | Major Dynasties | Hada | `catalog.rajasthan_history_major_dynasties_hada` | NOT STARTED |
+| 11 | Major Dynasties | Hada | `catalog.rajasthan_history_major_dynasties_hada` | [HIS-HAD-001–009 (9 drafts)](major-dynasties.md#हाड़ा-वंश); all NEEDS_REVIEW; conquest/partition years disputed |
 | 12 | Medieval Rajasthan | Mewar | `catalog.rajasthan_history_medieval_rajasthan_mewar` | NOT STARTED |
 | 13 | Medieval Rajasthan | Marwar | `catalog.rajasthan_history_medieval_rajasthan_marwar` | NOT STARTED |
 | 14 | Medieval Rajasthan | Amber-Jaipur | `catalog.rajasthan_history_medieval_rajasthan_amber_jaipur` | NOT STARTED |
@@ -63,7 +63,7 @@ Only after the notes are reviewed should the app derive practice MCQs and topic 
 
 ## First in-progress main topic — Book Chapter 2
 
-The active parent topic is “राजस्थान के प्राचीन सभ्यता स्थल” (starts p.145; question exercise p.148; next chapter begins p.150). Its canonical notes file is [ancient-civilization-sites.md](ancient-history/ancient-civilization-sites.md). Kalibanga is child-site 1 with KAL-001–KAL-311 (311 AI-authored Hindi drafts and 11 internal study headings); Ahar-Banas is child-site 2 with AHB-001–AHB-020 (20 AI-authored Hindi drafts); Ganeshwar-Jodhpura is child-site 3 with GJ-001–GJ-018 (18 drafts); Bairat/Viratnagar is child-site 4 with BRT-001–BRT-009 (9 drafts). All 358 drafts remain NEEDS_REVIEW. All four share one parent chapter file; existing concept IDs remain unchanged. Further sites still require book-page confirmation. Only after the parent chapter is covered will Book Chapter 3 “राजस्थान का इतिहास–I” begin. KLB-4/KLB-8, cemetery and chronology conflicts, MASI 98/Part I page/plate checks, live DB semantic dedupe, exam mapping, image rights and independent review remain open.
+The active parent topic is “राजस्थान के प्राचीन सभ्यता स्थल” (starts p.145; question exercise p.148; next chapter begins p.150). Its canonical notes file is [ancient-civilization-sites.md](ancient-history/ancient-civilization-sites.md). Kalibanga is child-site 1 with KAL-001–KAL-311 (311 AI-authored Hindi drafts and 11 internal study headings); Ahar-Banas is child-site 2 with AHB-001–AHB-048 (48 AI-authored Hindi drafts); Ganeshwar-Jodhpura is child-site 3 with GJ-001–GJ-018 (18 drafts); Bairat/Viratnagar is child-site 4 with BRT-001–BRT-012 (12 drafts). The four chapter child-sites total 389 drafts, all NEEDS_REVIEW. The separate Matsya Janapada concept has MTS-001–MTS-010 (10 candidates) in the same History offline asset, bringing that asset to 399. All four share one parent chapter file; existing concept IDs remain unchanged. Further sites still require book-page confirmation. Only after the parent chapter is covered will Book Chapter 3 “राजस्थान का इतिहास–I” begin. KLB-4/KLB-8, cemetery and chronology conflicts, MASI 98/Part I page/plate checks, live DB semantic dedupe, exam mapping, image rights and independent review remain open.
 
 
 ## 2026-11-12 — single-topic hierarchy and architecture subtopic continuation

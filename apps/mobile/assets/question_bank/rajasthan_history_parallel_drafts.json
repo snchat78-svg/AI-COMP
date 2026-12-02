@@ -262,5 +262,113 @@
     "source_evidence": "S1 — Rajasthan Tourism, “Jaisalmer” → प्रथम परिचय अनुच्छेद; Jaisalmer Fort को Sonar Qila कहा गया है।",
     "verification_status": "NEEDS_REVIEW",
     "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-HAD-001",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "हाड़ा राजपूत किस वंश की शाखा बताए गए हैं?",
+    "answer_text": "चौहान वंश की।",
+    "language_code": "hi",
+    "source_url": "https://bundi.dcourts.gov.in/about-department/history/",
+    "source_evidence": "S1 — District & Sessions Court, Bundi, “History” → प्रथम अनुच्छेद; Hada Rajputs को Chauhan clan की offshoot शाखा बताया गया है।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-HAD-002",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "हाड़ा राजपूतों के नाम पर राजस्थान के किस क्षेत्र का नाम पड़ा?",
+    "answer_text": "हाड़ौती क्षेत्र।",
+    "language_code": "hi",
+    "source_url": "https://bundi.dcourts.gov.in/about-department/history/",
+    "source_evidence": "S1 — “History” → प्रथम अनुच्छेद; Hadoti नाम Hada Rajputs से व्युत्पन्न बताया गया है।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-HAD-003",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "हाड़ा राजपूत हाड़ौती क्षेत्र में किस शताब्दी में बसे बताए गए हैं?",
+    "answer_text": "12वीं शताब्दी में।",
+    "language_code": "hi",
+    "source_url": "https://bundi.dcourts.gov.in/about-department/history/",
+    "source_evidence": "S1 — “History” → प्रथम अनुच्छेद; Hadas settled in the region in the 12th century।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-HAD-004",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "हाड़ा-शासित बूंदी राज्य में एक समय किन वर्तमान जिलों के क्षेत्र शामिल थे?",
+    "answer_text": "बारां, बूंदी, कोटा और झालावाड़।",
+    "language_code": "hi",
+    "source_url": "https://bundi.dcourts.gov.in/about-department/history/",
+    "source_evidence": "S1 — “History” → प्रथम अनुच्छेद; present-day districts की सूची।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-HAD-005",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "हाड़ा राजपूतों ने हाड़ौती क्षेत्र पर कितने समय तक प्रभुत्व बनाए रखा?",
+    "answer_text": "कई शताब्दियों तक।",
+    "language_code": "hi",
+    "source_url": "https://bundi.dcourts.gov.in/about-department/history/",
+    "source_evidence": "S1 — District & Sessions Court, Bundi, “History” → opening paragraph; Hadas “dominated the area for several centuries thereafter”.",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-HAD-006",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "राजस्थान पर्यटन विभाग के विवरण में बूंदी को किस ऐतिहासिक राज्य की राजधानी माना गया है?",
+    "answer_text": "हाड़ौती राज्य की राजधानी—यह कई इतिहासकारों का मत बताया गया है।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/bundi.html",
+    "source_evidence": "S2 — “Bundi” → परिचयात्मक इतिहास अनुच्छेद; “Many historians claim” वाला Hadoti Kingdom संदर्भ।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-HAD-007",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "बूंदी से अलग होकर किस स्वतंत्र राजपूत रियासत का गठन हुआ?",
+    "answer_text": "कोटा।",
+    "language_code": "hi",
+    "source_url": "https://www.tourism.rajasthan.gov.in/bundi.html",
+    "source_evidence": "S2 — Rajasthan Tourism, “Bundi” → परिचयात्मक इतिहास अनुच्छेद; Kota के अलग होकर स्वतंत्र राज्य बनने का उल्लेख। विभाजन-वर्ष स्रोतों में अलग है, इसलिए यहाँ नहीं दिया गया।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-HAD-008",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "ब्रिटिश राज के दौरान बूंदी रियासत किस राजनीतिक स्थिति में बनी रही?",
+    "answer_text": "नाममात्र रूप से स्वतंत्र रियासत के रूप में।",
+    "language_code": "hi",
+    "source_url": "https://bundi.dcourts.gov.in/about-department/history/",
+    "source_evidence": "S1 — “History” → प्रथम अनुच्छेद; Bundi state remained an independent entity nominally during the British Raj.",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
+  },
+  {
+    "one_liner_id": "HIS-HAD-009",
+    "concept_id": "catalog.rajasthan_history_major_dynasties_hada",
+    "related_concept_ids": [],
+    "question_text": "भारत की स्वतंत्रता के बाद 1947 में बूंदी किसका हिस्सा बनी?",
+    "answer_text": "भारत के डोमिनियन का; बाद में भारत संघ का हिस्सा बनी।",
+    "language_code": "hi",
+    "source_url": "https://bundi.dcourts.gov.in/about-department/history/",
+    "source_evidence": "S1 — “History” → प्रथम अनुच्छेद; after independence in 1947, part of the Dominion of India (later Union of India).",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.85
   }
 ]
