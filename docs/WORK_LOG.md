@@ -78,3 +78,11 @@ Chronological record of bounded development increments. Canonical phase status i
 - Offline inventory 845; History parallel 64; candidate-bearing 74/137; empty 63. Exact normalized duplicates 0 by preflight and regression test; all NEEDS_REVIEW.
 - Backend run 46818276068 and Flutter run 46818276048 were pending when checkpoint was written. Do not reuse earlier APK hashes.
 - Phase 6.56 remains IN_PROGRESS. Next: verify final-main CI and APK; then select next five zero-candidate IDs from CSV.
+
+
+## 2026-12-02 — Batch 7 main-branch CI repair and handoff
+
+- Batch 7 added 25 Hindi candidates under five existing empty concepts (Mewar, Marwar, Amber-Jaipur, Bikaner, Jaisalmer). Current main 290a7dd9e4fd6ee60c98f5f4d5093fb90bee6b3c; no PR/feature branch used for this user-directed increment.
+- CI found and repaired three integrity issues: global duplicate test now unwraps the parallel asset's `items` list; CSV next_action strings were repaired to preserve exactly 10 columns and a regression gate was added; Flutter offline asset test expected 39 but now expects 64 History-parallel drafts and 845 total.
+- Backend exact-head run 46818735290 passed 703 tests (14 warnings) and API container build. Flutter exact-head run 46818735433 passed analysis and 43 tests; APK build/verification/upload pending at handoff.
+- Inventory 845 unique; candidate-bearing concepts 74/137; 63 empty. All drafts NEEDS_REVIEW. No live DB import, production migration, syllabus mapping or independent review.
