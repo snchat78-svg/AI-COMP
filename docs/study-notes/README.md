@@ -277,3 +277,10 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 
 - [Batch 6 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-6.md): 43 Hindi Q→A drafts under five existing concepts: [Haldighati](rajasthan-history/battles-and-treaties.md), [Major Dams](rajasthan-geography/lakes-dams-and-canals.md), [Zila Parishad](rajasthan-polity/panchayati-raj.md), [Ghoomar](rajasthan-art-culture/folk-dance-and-music.md), [Cooperatives](rajasthan-economy/cooperatives.md).
 - Inventory 820; subject totals 438/103/122/70/87; 69/137 concepts have candidates and 68 remain empty. All additions NEEDS_REVIEW; live DB untouched.
+
+
+## 2026-12-02 — Batch 5 official-source follow-up and rail locator correction
+
+- S2–S4 (Bundi/Kota history), S7–S8 (Desert Festival) and S9 (Economic Review) official-source text excerpts were rechecked. Conflicting Bundi/Kota years remain excluded from candidate facts; the 2027 Desert Festival card is recorded as 18–20 February as of 2026-12-02.
+- Economic Review railway locators: RECO-RR-018/019 printed p.162; RECO-RR-011–013 printed p.161. The 26.3 MB PDF page screenshots did not render; visual QA and independent reviewer approval remain open.
+- Batch 6 has already added 43 candidates; current offline draft inventory is 820 unique, with 69/137 concepts candidate-bearing and 68 without candidate references. This is not live DB or verified coverage.
