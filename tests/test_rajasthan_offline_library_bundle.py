@@ -659,3 +659,16 @@ def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts
     stems = [_normalise(item["question_text"]) for item in all_items]
     assert len(stems) == 845
     assert len(stems) == len(set(stems))
+
+
+def test_2026_12_02_batch7_coverage_csv_keeps_exact_ten_columns():
+    coverage_path = ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv"
+    with coverage_path.open(encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(handle)
+        assert len(reader.fieldnames or []) == 10
+        rows = {row["concept_id"]: row for row in reader}
+    for slug in ("mewar", "marwar", "amber_jaipur", "bikaner", "jaisalmer"):
+        concept_id = f"catalog.rajasthan_history_medieval_rajasthan_{slug}"
+        assert rows[concept_id]["seed_candidates_in_git"] == "5"
+        assert rows[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+        assert "NEEDS_REVIEW" in rows[concept_id]["next_action"]
