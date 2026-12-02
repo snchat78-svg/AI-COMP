@@ -1014,5 +1014,5 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 
 - Exact main HEAD at restart: `f66e7a5441b0696eb976ca5eb209e0ba5f140f16`; open PR #129 remains stale/non-mergeable and was not reused.
 - New clean branch: `daily/2026-12-02-rajasthan-gap-batch-5`, based directly on that main SHA. Proposed increment: 77 candidates across five existing concepts; expected bundle 777, subject totals 430/91/114/64/78, 64/137 concepts candidate-bearing and 73 empty. Source note: `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-5.md`.
-- All new candidates NEEDS_REVIEW; no live DB query/import, migration, official syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release. PR and exact branch-head CI are pending.
+- [PR #142](https://github.com/snchat78-svg/AI-COMP/pull/142) is open; initial content commit `6c61af0d42f9d99754065984f79da2757ba6af94`. A continuity-doc follow-up commit will update the branch head; exact final-head CI/APK verification remains pending. All new candidates NEEDS_REVIEW; no live DB query/import, migration, official syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release.
 - Phase status unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.

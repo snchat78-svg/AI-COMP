@@ -1,4 +1,4 @@
-# राजस्थान इतिहास — प्रमुख राजवंश: गुहिल/सिसोदिया और चौहान
+# राजस्थान इतिहास — प्रमुख राजवंश: गुहिल/सिसोदिया, चौहान और हाड़ा
 
 **हाइरार्की:** राजस्थान इतिहास → प्रमुख राजवंश → गुहिल एवं सिसोदिया वंश / चौहान वंश  
 **Concept IDs:** `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia`; `catalog.rajasthan_history_major_dynasties_chauhan`; `catalog.rajasthan_history_major_dynasties_hada`  

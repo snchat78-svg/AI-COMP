@@ -28,7 +28,7 @@
 ### राजस्थान इतिहास — Rajasthan History
 
 **मुख्य topic groups:** 7 • **उपविषय:** 34  
-**वर्तमान मसौदा:** पुस्तक-अध्याय 2 “राजस्थान के प्राचीन सभ्यता स्थल” एक parent topic है। इसके अंदर कालीबंगा (311 KAL drafts), आहड़-बनास (20 AHB drafts), गणेश्वर-जोधपुरा (18 GJ drafts) और बैराठ/विराटनगर (9 BRT drafts) एक ही canonical parent file में हैं; सभी प्रश्न NEEDS_REVIEW हैं। 34 स्थायी catalogue concept IDs बदले नहीं गए हैं।
+**वर्तमान मसौदा:** पुस्तक-अध्याय 2 “राजस्थान के प्राचीन सभ्यता स्थल” एक parent topic है। इसके अंदर कालीबंगा (311 KAL drafts), आहड़-बनास (48 AHB drafts), गणेश्वर-जोधपुरा (18 GJ drafts) और बैराठ/विराटनगर (12 BRT drafts) एक ही canonical parent file में हैं; चार child-sites के 389 drafts NEEDS_REVIEW हैं। Matsya Janapada के 10 candidates उसी History asset में अलग concept हैं; इसलिए History asset total 399 है। Rajasthan offline catalogue में 137 स्थायी concept IDs हैं; IDs बदले नहीं गए हैं।
 
 
 #### पुस्तक-संरचना के अनुसार राजस्थान इतिहास का मुख्य अध्याय क्रम
@@ -74,7 +74,7 @@
 | 3 | राठौड़ वंश — Rathore | `catalog.rajasthan_history_major_dynasties_rathore` | मसौदा शुरू नहीं |
 | 4 | कच्छवाहा वंश — Kachwaha | `catalog.rajasthan_history_major_dynasties_kachwaha` | मसौदा शुरू नहीं |
 | 5 | भाटी वंश — Bhati | `catalog.rajasthan_history_major_dynasties_bhati` | 7 Q&A; NEEDS_REVIEW |
-| 6 | हाड़ा वंश — Hada | `catalog.rajasthan_history_major_dynasties_hada` | मसौदा शुरू नहीं |
+| 6 | हाड़ा वंश — Hada | `catalog.rajasthan_history_major_dynasties_hada` | HIS-HAD-001–009 (9 drafts); all NEEDS_REVIEW |
 
 #### 3. मध्यकालीन राजस्थान — Medieval Rajasthan
 
