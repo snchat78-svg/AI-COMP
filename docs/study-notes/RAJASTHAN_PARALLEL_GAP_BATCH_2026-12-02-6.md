@@ -41,3 +41,6 @@
 - The initial set was compared with existing RPO-GP/RPO-PS questions using token similarity and manual reading. Similar items about corporate-body status, Section 54 delegation, duties/schedules and meeting-official voting were replaced.
 - Replacements now use distinct Zila Parishad provisions: Sections 11 (territorial extent/name), 35(1)(f) (disaster-relief sanction), 35(1)(i) (block inspections), 35(1)(j) (annual CEO work report), 47 (quarterly meetings), 57 (five standing committees) and 82(2) (district-level officers).
 - All eight candidates remain `NEEDS_REVIEW`. The ₹1 lakh ceiling in Section 35(1)(f) must be checked against current amendments/Rules before publication.
+
+
+Additional overlap refinement: RPO-ZP-001 now asks specifically which two area types are excluded from Zila Parishad jurisdiction; RPO-ZP-008 asks about statutory CEO eligibility under Section 82(1), not the general appointment of officers. This removes the remaining high-scoring lexical proximity to the Panchayat Samiti formation and Vikas Adhikari appointment questions.

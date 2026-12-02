@@ -603,5 +603,5 @@ def test_2026_12_02_parallel_gap_batch_6_adds_five_existing_concepts():
     assert "Section 35(1)(j)" in parallel_items["RPO-ZP-005"]["source_evidence"]
     assert "Section 47" in parallel_items["RPO-ZP-006"]["source_evidence"]
     assert "Section 57" in parallel_items["RPO-ZP-007"]["source_evidence"]
-    assert "Section 82(2)" in parallel_items["RPO-ZP-008"]["source_evidence"]
+    assert "Section 82(1)" in parallel_items["RPO-ZP-008"]["source_evidence"]
     assert "December 2025" in parallel_items["RECO-COOP-001"]["source_evidence"]
