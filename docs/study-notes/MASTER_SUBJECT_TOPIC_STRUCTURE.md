@@ -425,3 +425,6 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 
 
 **2026-12-02 — Batch 7:** मध्यकालीन राजस्थान parent topic के पाँच existing child concepts मेवाड़, मारवाड़, आमेर-जयपुर, बीकानेर और जैसलमेर में HIS-MEW/MAR/AMJ/BIK/JAI-001–005 (25 Hindi drafts) जोड़े गए। No taxonomy changes; all NEEDS_REVIEW. Main content commit: a203009975cfeea4692832472b021c39d9b1c790.
+
+
+**2026-12-02 Batch 7:** Existing “मध्यकालीन राजस्थान” topic now has 25 source-attributed draft Q→A under Mewar, Marwar, Amber-Jaipur, Bikaner and Jaisalmer (5 each). No new taxonomy nodes; all NEEDS_REVIEW. Current offline inventory 845; 74/137 concepts candidate-bearing; 63 remain without candidates.
