@@ -769,3 +769,11 @@ The offline bundle is expected to contain 700 unique candidates: Chapter 2=399, 
 ## 2026-12-02 — Rajasthan gap batch 6 (Phase 6.56)
 
 Added 43 source-attributed Hindi Q→A drafts to five existing empty concepts: Haldighati, Major Dams, Zila Parishad, Ghoomar and Cooperatives. Details in [batch 6 source audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-6.md). Expected offline inventory 820; all additions NEEDS_REVIEW; no phase transition.
+
+
+## 2026-12-02 — Batch 6 exact-main CI repair and source locator audit
+
+- Batch 6 adds 43 candidates to five pre-existing concepts; inventory is 820 unique drafts and 69/137 candidate-bearing concepts. Do not repeat batch 6.
+- Exact-main backend run 46815436653 identified four stale Python assertions from the previous 777-item baseline. The safe fix updates test expectations only to the 820-item inventory and adds a page-locator regression; no candidate content is changed.
+- RECO-RR-018/019 source locators are corrected to printed p.162 in the offline JSON and road/rail note; RECO-RR-011–013 remain printed p.161. PDF visual page check remains open.
+- Continue Phase 6.56 IN_PROGRESS; do not start 6.57 until live source, complete syllabus mapping, independent review, controlled migration and mobile E2E gates pass. The next content task after CI is the next five distinct empty concepts only.
