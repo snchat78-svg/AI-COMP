@@ -1283,3 +1283,16 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - No Q&A or concept IDs added by this correction; inventory stays 820. No live DB import/query, production migration, official exam syllabus mapping, independent review, VERIFIED/PYQ promotion, or security/TLS change.
 - Phase status remains 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
 - Next task after this PR's exact-head CI/APK verification: select the next five distinct empty Rajasthan concept IDs from the current coverage CSV and continue Phase 6.56; never repeat Batch 5 or Batch 6 concepts.
+
+
+## 2026-12-02 — Batch 7 direct-main continuation checkpoint
+
+- Current main content commit: a203009975cfeea4692832472b021c39d9b1c790. This run followed the user's explicit request to write to main; no branch/PR was created for the new work.
+- PR #144 was already merged into main as d305f775d9bf7d6bbd97be78c7ae8dd365c2a522. PRs #145 and #146 remain open but diverged from old base cdfcc9; they were checked and not used as blockers. Main already contains the count corrections and p.162 rail locators.
+- Added 25 Hindi drafts under five previously empty concepts: Mewar HIS-MEW-001–005; Marwar HIS-MAR-001–005; Amber-Jaipur HIS-AMJ-001–005; Bikaner HIS-BIK-001–005; Jaisalmer HIS-JAI-001–005. Existing Subject → Main Topic → Subtopic hierarchy and concept IDs preserved.
+- Current offline inventory: 845 unique candidates (History chapter 2 399; History parallel 64; other parallel subjects 382). Subject totals History 463, Geography 103, Polity 122, Art & Culture 70, Economy 87. Candidate-bearing concepts 74/137; 63 without candidate references; CSV references 846 due one related-concept link.
+- Added exact normalized duplicate test across all 845 items and per-concept source/status assertions. All new drafts NEEDS_REVIEW. Jaipur capital-year item HIS-AMJ-005 requires independent corroboration; all history facts require independent reviewer approval.
+- Exact-main Backend run 46818276068 and Flutter run 46818276048 were in progress at checkpoint. APK not reported until downloaded and inspected.
+- No live DB query/import, production migration, official exam-syllabus mapping, independent review, VERIFIED/PYQ promotion or phase transition.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+- Next: complete exact-final-main CI/APK inspection, then select the next five empty concepts from the current CSV and continue Phase 6.56 without replaying these five.

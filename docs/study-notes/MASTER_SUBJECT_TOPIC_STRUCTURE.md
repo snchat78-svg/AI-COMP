@@ -422,3 +422,6 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 
 
 **2026-12-02 source-audit update:** Batch 5 के existing Road/Rail concept में RECO-RR-018/019 का locator पृ.162 सुधारा गया; RECO-RR-011–013 पृ.161 पर रहते हैं। Batch 6 के पाँच existing concepts पहले से main में हैं; कोई नया subject/topic/subtopic या concept ID इस correction में नहीं बनाया गया। Current offline draft inventory 820 है; 69/137 concepts में candidates हैं और 68 में नहीं। सभी NEEDS_REVIEW; live DB NOT_QUERIED।
+
+
+**2026-12-02 — Batch 7:** मध्यकालीन राजस्थान parent topic के पाँच existing child concepts मेवाड़, मारवाड़, आमेर-जयपुर, बीकानेर और जैसलमेर में HIS-MEW/MAR/AMJ/BIK/JAI-001–005 (25 Hindi drafts) जोड़े गए। No taxonomy changes; all NEEDS_REVIEW. Main content commit: a203009975cfeea4692832472b021c39d9b1c790.

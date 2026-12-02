@@ -284,8 +284,3 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - S2–S4 (Bundi/Kota history), S7–S8 (Desert Festival) and S9 (Economic Review) official-source text excerpts were rechecked. Conflicting Bundi/Kota years remain excluded from candidate facts; the 2027 Desert Festival card is recorded as 18–20 February as of 2026-12-02.
 - Economic Review railway locators: RECO-RR-018/019 printed p.162; RECO-RR-011–013 printed p.161. The 26.3 MB PDF page screenshots did not render; visual QA and independent reviewer approval remain open.
 - Batch 6 has already added 43 candidates; current offline draft inventory is 820 unique, with 69/137 concepts candidate-bearing and 68 without candidate references. This is not live DB or verified coverage.
-
-
-## 2026-12-02 — मध्यकालीन राजस्थान batch 7
-
-मेवाड़, मारवाड़, आमेर-जयपुर, बीकानेर और जैसलमेर के पाँच-पाँच (कुल 25) Hindi Q→A drafts existing concept IDs के अंतर्गत जोड़े गए। [Topic note](rajasthan-history/medieval-rajasthan.md) में source register और review limits हैं। सभी NEEDS_REVIEW; कोई PYQ/VERIFIED claim नहीं। History parallel 39→64; offline total 820→845; History 438→463; live DB NOT_QUERIED.

@@ -70,3 +70,11 @@ Chronological record of bounded development increments. Canonical phase status i
 - Follow-up official text evidence for Bundi/Kota date conflicts and Desert Festival 2027 dated card was recorded. Batch 5 source note now distinguishes first-pass retrieval failures from follow-up excerpt checks; Economic Review 26.3 MB PDF screenshot QA remains open.
 - Updated Hada and Desert Festival topic notes, notes README/master structure, CSV next_action for three concepts, coverage summary, phase registry, checkpoint and roadmap. No Q&A/concept IDs added; inventory remains 820, 69/137 concepts candidate-bearing, 68 empty; all NEEDS_REVIEW.
 - Exact current-main backend 46816166459 passed; Flutter 46816166491 was running at last poll. Exact PR-head CI and APK inspection remain required. No DB or production changes; 6.56 remains IN_PROGRESS and later phases remain gated.
+
+
+## 2026-12-02 — Batch 7 exact-main handoff
+
+- Main content commit a203009975cfeea4692832472b021c39d9b1c790: 25 Hindi source-attributed drafts across Mewar, Marwar, Amber-Jaipur, Bikaner and Jaisalmer. Five existing concepts changed from 0 to 5 candidates; no hierarchy changes.
+- Offline inventory 845; History parallel 64; candidate-bearing 74/137; empty 63. Exact normalized duplicates 0 by preflight and regression test; all NEEDS_REVIEW.
+- Backend run 46818276068 and Flutter run 46818276048 were pending when checkpoint was written. Do not reuse earlier APK hashes.
+- Phase 6.56 remains IN_PROGRESS. Next: verify final-main CI and APK; then select next five zero-candidate IDs from CSV.
