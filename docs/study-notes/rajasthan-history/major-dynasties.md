@@ -93,3 +93,8 @@ URL: https://foundation.rajasthan.gov.in/MajorDynasties.aspx
 - आधिकारिक स्रोतों में बूंदी-विजय का वर्ष 1241 (Court) बनाम 24 जून 1242 (District Bundi) है।
 - कोटा के अलग राज्य बनने का वर्ष Court page पर 1579, Rajasthan Tourism “Bundi” पर 1624 और “Kota” पर 1631 मिलता है। इसलिए इन विवादित वर्षों को उम्मीदवार प्रश्नों में तथ्य की तरह नहीं पूछा गया।
 - यह हाड़ा वंश/हाड़ौती का पहला source-attributed pass है; शिलालेख, अभिलेखीय इतिहास और स्वतंत्र इतिहासकार समीक्षा शेष है। इसे topic-complete या PYQ न मानें।
+
+
+### 2026-12-02 — official-source text follow-up
+
+S2 (Rajasthan Tourism, “Bundi”), S3 (District Bundi, “The Foundation Day of Bundi”) और S4 (Rajasthan Tourism, “Kota”) के official text excerpts पुनः जाँचे गए। S3 बूंदी विजय के लिए 24 जून 1242 बताता है, जबकि S1 1241 बताता है; Kota separation के लिए S2 1624 और S4 1631 बताते हैं। इसलिए HIS-HAD-006 का “many historians claim” qualification रखा गया और HIS-HAD-007 में केवल Kota की पहचान पूछी गई। विवादित वर्ष किसी candidate में नहीं जोड़े गए। सभी HIS-HAD candidates NEEDS_REVIEW; स्वतंत्र इतिहासकार/अभिलेख समीक्षा बाकी है।
