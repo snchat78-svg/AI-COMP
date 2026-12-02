@@ -28,3 +28,12 @@ Chronological record of bounded development increments. Canonical phase status i
 - Expected bundle: 777 unique candidates (History asset 399, History-parallel 31, parallel subjects 347); subject totals History 430, Geography 91, Polity 114, Art & Culture 64, Economy 78. Candidate references 64/137; 73 concepts remain empty; CSV refs 778 due one related-concept link.
 - Exact normalized question-stem collisions against the prior 700 candidates: 0. Source disagreements and dated data are recorded; all 77 remain NEEDS_REVIEW.
 - No live DB query/import, production migration, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or phase transition. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. [PR #142](https://github.com/snchat78-svg/AI-COMP/pull/142) open; initial content commit `6c61af0d42f9d99754065984f79da2757ba6af94`; exact final-head CI/APK verification pending.
+
+## 2026-12-02 — PR #142 source and semantic audit follow-up
+
+- Reused the open batch-5 PR branch; no new branch and no direct-main changes.
+- Changed HIS-HAD-005 to the distinct S1-supported “several centuries” fact after a semantic overlap review. Updated all 30 RPO-PS source URLs to the complete India Code Act file containing the Second Schedule.
+- Added the manual near-match decision table, live source reachability note, CSV review status and integrity assertions. Candidate count unchanged at 77; full offline inventory 777; exact normalized stem collisions 0; all candidates NEEDS_REVIEW.
+- S1/S5/S6 retrieved; S2/S3/S4/S7/S8/S9 not independently fetched in this run. Current Act amendments/rules, syllabus mapping, live DB matching/import and independent review remain blocked/open.
+- Prior head CI passed 698 backend tests (14 warnings), Flutter analysis and 43 tests; prior APK inspected but is not valid evidence for this changed head. Exact-new-head CI/APK rerun required.
+- No live DB mutation, production migration, security change, VERIFIED/PYQ promotion or phase transition.

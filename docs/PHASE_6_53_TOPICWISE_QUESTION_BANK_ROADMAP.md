@@ -753,3 +753,12 @@ The offline bundle is expected to contain 700 unique candidates: Chapter 2=399, 
 - All 77 remain NEEDS_REVIEW. Exact normalized stems were checked against all 700 prior candidates: 0 collisions. Hada conquest/Kota separation years are excluded due official-source disagreement; Sabarmati rainfall is an atlas estimate; Panchayat Samiti statutory content awaits current amendment/rules review; Desert Festival 2027 dates are as-of 2026-12-02; Economic Review road data are as of March 2025 and its conflicting five-year investment amounts are excluded.
 - [PR #142](https://github.com/snchat78-svg/AI-COMP/pull/142) is open; initial content commit `6c61af0d42f9d99754065984f79da2757ba6af94`. A continuity-doc follow-up commit is being added; exact final branch-head CI/APK verification is still required.
 - No live DB query/import, production migration, official exam-syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or phase transition. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+## 2026-12-02 — Batch 5 source/semantic audit follow-up
+
+- HIS-HAD-005 was rewritten to remove a semantic overlap with HIS-HAD-001 and now asks the S1-supported “several centuries” duration fact. All 30 Panchayat Samiti records use the complete official India Code Act URL with section and Second Schedule locators.
+- Manual highest-overlap semantic review decisions are recorded in the batch source note; exact normalized stem collisions remain 0. The automated test now locks the revised Hada fact and exact Act URL. All 77 drafts remain NEEDS_REVIEW.
+- Inventory remains 777 unique candidates; subject totals 430/91/114/64/78; 64/137 concepts candidate-bearing, 73 without candidates; CSV references 778 due one related-concept link.
+- Source reachability this run: S1/S5/S6 retrieved; S2/S3/S4/S7/S8/S9 not independently fetched. Latest Act amendments/rules, exam-specific syllabus mapping, live DB semantic match and reviewer approval remain open.
+- PR #142 remains open on its existing clean branch. The earlier head's CI/APK results must not be reused for this follow-up; run exact-new-head backend, Flutter and APK checks before accepting the increment.
+- **No phase transition:** 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED, Phase 2.2 BLOCKED. Next bounded task: source-check and fill five different existing empty Rajasthan concepts without changing the hierarchy.

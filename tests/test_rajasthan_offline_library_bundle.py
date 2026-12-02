@@ -545,4 +545,16 @@ def test_2026_12_02_parallel_gap_batch_5_adds_five_existing_concepts():
         assert domain in item["source_url"]
         assert item["source_evidence"].strip()
         assert item["subject"] and item["topic"] and item["subtopic"]
+    panchayat_act_url = "https://upload.indiacode.nic.in/showfile?actid=AC_RJ_83_1129_00001_00001_1563516015325&filename=the_rajasthan_panchayati_raj_act%2C_1994.pdf&type=actfile"
+    for number in range(1, 31):
+        assert parallel_items[f"RPO-PS-{number:03d}"]["source_url"] == panchayat_act_url
+
+
+def test_2026_12_02_hada_005_is_a_distinct_duration_fact_after_semantic_review():
+    _, history_parallel, _, _ = _bundle()
+    item = {record["one_liner_id"]: record for record in history_parallel}["HIS-HAD-005"]
+    assert item["question_text"] == "हाड़ा राजपूतों ने हाड़ौती क्षेत्र पर कितने समय तक प्रभुत्व बनाए रखा?"
+    assert item["answer_text"] == "कई शताब्दियों तक।"
+    assert "several centuries" in item["source_evidence"]
+    assert item["verification_status"] == "NEEDS_REVIEW"
 

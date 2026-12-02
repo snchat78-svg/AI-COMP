@@ -262,3 +262,12 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - Offline inventory: 661 unique candidates = Chapter 2 History 399 + History-parallel 15 + parallel subjects 247. Subject totals: History 414, Geography 74, Polity 78, Art & Culture 46, Economy 49.
 - 54/137 Rajasthan concepts have candidate references; 83 remain empty. CSV concept-reference sum is 662 because existing RGEO-011 is cross-referenced to a second concept; unique item count is 661.
 - Exact normalized stem check against the full previous 600-record bundle: 0 collisions. All 61 remain NEEDS_REVIEW. No live DB import/query, syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release.
+
+
+## 2026-12-02 — पाँच Rajasthan topic gaps का parallel content pass
+
+- [Batch 5 source और semantic audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-5.md): 77 Hindi Q→A drafts — हाड़ा वंश 9, साबरमती नदी 9, पंचायत समिति 30, मरु महोत्सव 10, सड़क/रेल आधारभूत संरचना 19.
+- Canonical topic notes: [प्रमुख राजवंश](rajasthan-history/major-dynasties.md), [नदियाँ एवं अपवाह तंत्र](rajasthan-geography/rivers-and-drainage.md), [पंचायती राज](rajasthan-polity/panchayati-raj.md), [मेले एवं त्योहार](rajasthan-art-culture/fairs-and-festivals.md), [सड़क एवं रेल आधारभूत संरचना](rajasthan-economy/road-rail-infrastructure.md).
+- Offline inventory: 777 unique candidates; subject totals 430/91/114/64/78; 64/137 concepts candidate-bearing and 73 still without candidates. CSV reference sum 778 due one related-concept link.
+- Hada HIS-HAD-005 was rewritten after a semantic near-match review. Panchayat Samiti items now use the complete official India Code Act file URL. Exact normalized stem collisions remain 0; the semantic shortlist decisions are in the source note.
+- All 77 remain NEEDS_REVIEW. Live DB not queried; no exam-specific official syllabus mapping, reviewer approval, import, VERIFIED/PYQ promotion or production APK release.

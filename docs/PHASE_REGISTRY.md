@@ -1016,3 +1016,12 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 - New clean branch: `daily/2026-12-02-rajasthan-gap-batch-5`, based directly on that main SHA. Proposed increment: 77 candidates across five existing concepts; expected bundle 777, subject totals 430/91/114/64/78, 64/137 concepts candidate-bearing and 73 empty. Source note: `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-5.md`.
 - [PR #142](https://github.com/snchat78-svg/AI-COMP/pull/142) is open; initial content commit `6c61af0d42f9d99754065984f79da2757ba6af94`. A continuity-doc follow-up commit will update the branch head; exact final-head CI/APK verification remains pending. All new candidates NEEDS_REVIEW; no live DB query/import, migration, official syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or production APK release.
 - Phase status unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+
+## 2026-12-02 — Phase 6.56 source and semantic audit follow-up
+
+- On the existing PR #142 branch, HIS-HAD-005 was revised from a second Hada/Chauhan identity prompt to the distinct S1-supported fact that Hadas dominated the Hadoti area for several centuries. Total remains 77 candidates; the five concepts remain 9/9/30/10/19.
+- All 30 RPO-PS candidates now point to the complete official India Code Act file, which includes the Second Schedule; exact section/part locators remain attached. Current amendment/rules verification is still an open legal review gate.
+- Added a manual highest-overlap semantic near-match audit to the batch source note and an integrity assertion for the Hada rewrite and canonical Act URL. The exact normalized stem check remains 0 collisions. Coverage remains 777 unique candidates, 64/137 candidate-bearing concepts, 73 without candidate refs; CSV reference sum 778.
+- S1, S5 and S6 were independently retrieved in this run; S2/S3/S4/S7/S8/S9 were not independently fetched and remain unverified here. All 77 candidates remain NEEDS_REVIEW.
+- The prior PR head f98edac77db9eb9d5cc06c289bad769650f2514c passed 698 backend tests (14 warnings), Flutter analysis and 43 tests; its release-mode CI APK was inspected. This source/content follow-up changes the branch head, so those results/artifact do not substitute for exact-new-head checks.
+- No live DB query/import, production migration, exam-syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or phase transition. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.

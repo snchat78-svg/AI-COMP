@@ -231,3 +231,13 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - Candidate refs now appear in 59/137 Rajasthan concepts; 78 concepts still have no candidate refs. CSV reference sum 701 because one existing question has a related-concept link.
 - All 39 remain NEEDS_REVIEW. Normalized exact stem collisions against the full bundle: 0. Hadoti district-list disagreement retained; no disputed consolidated list used. CM appointments/advice facts are not repeated. Handicraft Policy-2022 is dated historical information; the policy's stated term ended 31 March 2026.
 - No live DB query/import, migration, official exam-specific syllabus mapping, independent approval, VERIFIED/PYQ promotion or production APK claim.
+
+
+## 2026-12-02 — Parallel Rajasthan gap batch 5 and audit follow-up
+
+- Added 77 Hindi Q&A candidates to five existing concepts: Hada 9, Sabarmati 9, Panchayat Samiti 30, Desert Festival 10 and Road/Rail Infrastructure 19.
+- Offline inventory: 777 unique candidates (History asset 399, History-parallel 31, parallel subjects 347); subject totals History 430, Geography 91, Polity 114, Art & Culture 64, Economy 78.
+- Candidate references: 64/137 concepts; 73 concepts remain without candidate references. CSV reference sum 778 because one existing item is cross-referenced to a second concept; this is not a unique-item count.
+- Replaced the overlapping Hada lineage wording in HIS-HAD-005 with the separately sourced “several centuries” duration fact. Updated all 30 RPO-PS source URLs to the complete official India Code Act file; exact section/schedule locators remain in each item's evidence.
+- Exact normalized stem collisions remain 0. A manual highest-overlap semantic shortlist and decisions are recorded in the batch source note. All 77 remain NEEDS_REVIEW.
+- Live DB remains NOT_QUERIED; no production import/migration, official exam-specific syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or publication.

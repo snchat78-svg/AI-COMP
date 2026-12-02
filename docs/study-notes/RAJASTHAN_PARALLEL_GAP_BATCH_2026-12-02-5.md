@@ -41,7 +41,7 @@ URL: https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Ground%20Wa
 Locator: PDF p.3, “Location”, “Administrative Set-up” table and “Climate”. Used for basin location/districts, 4,095.6 km² catchment, origin, flow direction, tributaries, Udaipur share and atlas-published rainfall values.
 
 **S6 — Government of India, India Code.** *The Rajasthan Panchayati Raj Act, 1994*.  
-URL: https://www.indiacode.nic.in/bitstream/123456789/18832/1/the_rajasthan_panchayati.pdf  
+URL: https://upload.indiacode.nic.in/showfile?actid=AC_RJ_83_1129_00001_00001_1563516015325&filename=the_rajasthan_panchayati_raj_act%2C_1994.pdf&type=actfile  
 Locators: sections 10(1)–(2), 13(1)–(2), 28(1), 33, 34(1), 51, 54(1), 55(1)–(2), 79(1), 81(1); Second Schedule Parts I, II, IV, VI, XII, XIV, XVIII, XIX, XX, XXIV and XXV. Used for the 30 Panchayat Samiti candidates. This hosted Act text still requires a latest-amendment/rules check before independent legal acceptance.
 
 **S7 — Department of Tourism, Government of Rajasthan.** “Fairs and Festivals”.  
@@ -64,6 +64,27 @@ Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “
 - Rajasthan Panchayati Raj Act candidates use the India Code-hosted text and remain subject to a current amendment/rules check.
 - Desert Festival 2027 dates are a dated portal snapshot, not a claim that the detailed day-wise programme is published.
 - The Economic Review 2025-26 has inconsistent five-year road-programme investment statements on printed p.155 (₹10,000 crore and more than ₹60,000 crore); that amount is deliberately excluded. Road length values remain tied to March 2025 and other transport figures to the report's stated period.
+
+## 2026-12-02 — live source and semantic near-match audit
+
+**Live official-source checks (2026-12-02):**
+- S1, District & Sessions Court, Bundi: the live “History” page was retrieved; its opening paragraph directly supports the Hada/Chauhan relationship, Hadoti name, 12th-century settlement, several-centuries regional dominance, historical district extent, nominal princely status and 1947 Dominion transition. The page displayed “Last Updated: 01.12.2026”.
+- S5, Rajasthan PHED: the official Sabarmati Basin Atlas PDF's p.3 text was retrieved in the search index. It supports the 4,095.6 km² catchment, four-district basin extent, 3,465.2 km² / 84.6% Udaipur share, Mount Abu–Aravalli origin, south-westerly flow, Wakal/Sel tributaries and 575 mm atlas-computed mean rainfall (not a current-year observation).
+- S6, India Code: the complete official Act file was retrieved at the updated official upload URL above. Sections 10, 13, 33, 34, 51, 54, 55, 79 and 81 and Second Schedule Parts I, II, IV, VI, XII, XIV, XVIII, XIX, XX, XXIV and XXV were checked against their headings/text. This does **not** close the separate latest-amendment and current-rules review gate.
+- S2, S3, S4, S7, S8 and S9 were not independently fetched in this run (page/PDF fetches timed out or returned no indexed result). Their candidates remain NEEDS_REVIEW; no new claim of live source verification is made for them.
+
+**Semantic near-match review (manual review of the highest-overlap templates):**
+
+| Compared candidates | Why they look similar | Decision |
+|---|---|---|
+| HIS-HAD-001 vs former HIS-HAD-005 | Both asked for the Hada–Chauhan identity. | HIS-HAD-005 was rewritten to ask the separately sourced duration of Hada regional dominance; the two facts are now distinct. |
+| RGEO-SAB-001 vs existing Mahi-basin district item | Same “which districts” question form. | Different river basin and district distribution; not a duplicate. |
+| RGEO-SAB-004 vs existing Mahi-origin item | Same river-origin question form. | Different named river and source geography; not a duplicate. |
+| RPO-PS-001 vs RPO-GP-004; RPO-PS-013 vs RPO-GP-001 | Similar statutory-body / schedule wording. | Panchayat Samiti and Gram Panchayat are different tiers with distinct sections and schedules; retained as separate facts. |
+| RPO-PS-015 vs RPO-PS-024 | Both mention natural-disaster relief. | General Second-Schedule function vs specific emergency-relief conditions; complementary, not duplicate. |
+| RECO-RR-009 vs RECO-RR-010 | Both are rural-road measures. | Absolute statewide rural-road length vs share within the PWD-maintained road network; different measures/denominators. |
+
+The automated normalized exact-stem check remains 0 collisions across the 777-item branch bundle. This shortlist review is not a replacement for live DB semantic matching or independent reviewer approval.
 
 ## Integrity and publication boundary
 
