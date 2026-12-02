@@ -271,3 +271,10 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - Offline inventory: 777 unique candidates; subject totals 430/91/114/64/78; 64/137 concepts candidate-bearing and 73 still without candidates. CSV reference sum 778 due one related-concept link.
 - Hada HIS-HAD-005 was rewritten after a semantic near-match review. Panchayat Samiti items now use the complete official India Code Act file URL. Exact normalized stem collisions remain 0; the semantic shortlist decisions are in the source note.
 - All 77 remain NEEDS_REVIEW. Live DB not queried; no exam-specific official syllabus mapping, reviewer approval, import, VERIFIED/PYQ promotion or production APK release.
+
+
+## 2026-12-02 — Batch 5 official-source follow-up
+
+- S2–S4 और S7–S8 तथा Economic Review S9 के official-source text excerpts पुनः जाँचे गए। बूंदी/कोटा के अलग-अलग इतिहास-वर्ष disputed ही रखे गए; मरु महोत्सव 2027 card 18–20 फरवरी दिखाता है (स्थिति दिनांक 02-12-2026)।
+- S9 का page locator सुधार: RECO-RR-018/019 printed p.162; RECO-RR-011–013 printed p.161। Relevant PDF page images 26.3 MB source के कारण render नहीं हुए; visual QA/reviewer approval बाकी।
+- कोई प्रश्न नहीं जोड़ा; offline inventory 777 और candidate-bearing concepts 64/137 अपरिवर्तित। सभी draft candidates NEEDS_REVIEW हैं; live DB NOT_QUERIED।
