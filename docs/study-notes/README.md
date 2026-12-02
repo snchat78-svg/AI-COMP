@@ -19,7 +19,7 @@
 
 ## Master topic structure
 
-See [Master Subject–Topic–Subtopic Structure](MASTER_SUBJECT_TOPIC_STRUCTURE.md) for the bilingual, canonical topic tree across Rajasthan History, Rajasthan Geography, Rajasthan Polity & Administration, Hindi and English. It lists all 132 existing subtopic concept IDs, current seed/draft status, the first gap-check list and the Hindi-only Q&A rule.
+See [Master Subject–Topic–Subtopic Structure](MASTER_SUBJECT_TOPIC_STRUCTURE.md) for the working hierarchy rules. The current offline Rajasthan catalogue is the five Rajasthan subjects, 28 main topic groups and 137 canonical concepts; its exact labels/IDs are authoritative in `rajasthan_offline_catalogue.json` and the coverage CSV. The broader 14-subject/340-concept navigation catalogue remains separate.
 
 ## Subject order from the existing catalogue
 
@@ -44,15 +44,15 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 
-## Parallel Rajasthan subject lanes — updated 2026-12-01
+## Parallel Rajasthan subject lanes — updated 2026-12-02
 
-- Rajasthan History — Chapter 2: **399** Hindi candidates, all NEEDS_REVIEW; its parent chapter remains in progress. Separate dynasty lane: **22** drafts, including 7 Bhati candidates.
-- Rajasthan Geography — **82** candidates, including 8 South-Eastern Plateau drafts.
-- Rajasthan Polity & Administration — **84** candidates, including 6 Chief Minister/Council drafts; these avoid repeating Article 163 advice, Article 164(1) appointments and Article 167 duties already in Governor notes.
-- Rajasthan Art & Culture — **54** candidates, including 8 Bundi Kajli Teej drafts.
-- Rajasthan Economy — **59** candidates, including 10 dated Handicraft Policy-2022 drafts.
-- Offline library contains **137 concepts / 700 unique candidate Q&A**. Subject totals: History 421 (Chapter 2 399 + parallel 22), Geography 82, Polity 84, Art & Culture 54 and Economy 59. Candidate refs appear in **59/137** concepts; **78** have no candidate refs. CSV reference total 701 due one related-concept link. These are Git/offline drafts, not live DB or verified counts.
-- Source note: [Rajasthan parallel gap batch 4](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-01-4.md). Topic notes: [Major Dynasties](rajasthan-history/major-dynasties.md), [South-Eastern Plateau](rajasthan-geography/south-eastern-plateau.md), [Chief Minister and Council](rajasthan-polity/chief-minister-and-council-of-ministers.md), [Teej](rajasthan-art-culture/teej.md), [Handicraft Industry](rajasthan-economy/handicraft-industry.md).
+- Rajasthan History — History asset: **399** candidates (389 across four Chapter-2 child-sites + 10 Matsya Janapada candidates in the same asset); separate dynasty lane: **31** drafts, including 9 Hada and 7 Bhati candidates. All NEEDS_REVIEW.
+- Rajasthan Geography — **91** candidates, including 9 Sabarmati River and 8 South-Eastern Plateau drafts.
+- Rajasthan Polity & Administration — **114** candidates, including 30 Panchayat Samiti and 6 Chief Minister/Council drafts; the new Act-derived items remain pending current-amendment review.
+- Rajasthan Art & Culture — **64** candidates, including 10 Desert Festival and 8 Bundi Kajli Teej drafts.
+- Rajasthan Economy — **78** candidates, including 19 Road/Rail Infrastructure and 10 dated Handicraft Policy-2022 drafts.
+- Offline library contains **137 concepts / 777 unique candidate Q&A**. Subject totals: History 430, Geography 91, Polity 114, Art & Culture 64 and Economy 78. Candidate refs appear in **64/137** concepts; **73** have no candidate refs. CSV reference total 778 due one related-concept link. These are Git/offline drafts, not live DB or verified counts.
+- Source note: [Rajasthan parallel gap batch 5](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-5.md). Topic notes: [Major Dynasties — Hada](rajasthan-history/major-dynasties.md#हाड़ा-वंश), [Rivers and Drainage — Sabarmati](rajasthan-geography/rivers-and-drainage.md), [Panchayati Raj — Panchayat Samiti](rajasthan-polity/panchayati-raj.md#उपविषय--पंचायत-समिति), [Fairs and Festivals — Desert Festival](rajasthan-art-culture/fairs-and-festivals.md), [Road and Rail Infrastructure](rajasthan-economy/road-rail-infrastructure.md), plus the batch 4 notes.
 - All new records remain NEEDS_REVIEW. No live DB query/import, exam-specific syllabus mapping, independent reviewer approval, VERIFIED/PYQ status or production APK claim.
 
 ## First content slice
@@ -62,8 +62,8 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 - Main topic: Book Chapter 2 — राजस्थान के प्राचीन सभ्यता स्थल
 - Notes: [Combined chapter-2 notes](rajasthan-history/ancient-history/ancient-civilization-sites.md)
 - Child-site 1: Kalibanga — `catalog.rajasthan_history_ancient_history_kalibangan`, 311 KAL drafts (11 internal headings).
-- Child-site 2: Ahar-Banas — `catalog.rajasthan_history_ancient_history_ahar_banas_culture`, 20 AHB drafts.
-- Current state: `DRAFTING / NOT COMPLETE`; all 358 draft Q&A remain `NEEDS_REVIEW`. Ganeshwar-Jodhpura and Bairat have now been added within this same parent chapter; further child-sites require ToC/page scope confirmation. The book TOC image shows the Chapter 2 start at p.145, chapter questions at p.148 and next chapter at p.150. No exam-specific official-syllabus mapping is claimed.
+- Child-site 2: Ahar-Banas — `catalog.rajasthan_history_ancient_history_ahar_banas_culture`, 48 AHB drafts.
+- Current state: `DRAFTING / NOT COMPLETE`; the four book-chapter child-sites contain 389 drafts (KAL 311 + AHB 48 + GJ 18 + BRT 12). The separate Matsya Janapada concept adds 10 candidates in the same History offline asset, making that asset 399. All remain `NEEDS_REVIEW`; further child-site scope requires ToC/page confirmation. The book TOC image shows the Chapter 2 start at p.145, chapter questions at p.148 and next chapter at p.150. No exam-specific official-syllabus mapping is claimed.
 
 ## Standard for every notes file
 

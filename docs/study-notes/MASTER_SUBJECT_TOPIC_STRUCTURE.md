@@ -1,13 +1,13 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-01 progress note:** 7 Bhati, 8 South-Eastern Plateau and 6 Chief Minister/Council Q&A candidates have been added under existing concepts; all remain NEEDS_REVIEW. The coverage ledger also tracks Teej (8) and Handicraft Industry (10). No taxonomy IDs were added.
+**2026-12-02 progress note:** 77 Hindi Q&A candidates were added under five existing concepts: Hada (9), Sabarmati (9), Panchayat Samiti (30), Desert Festival (10) and Road/Rail Infrastructure (19). All remain NEEDS_REVIEW; no taxonomy IDs were added. The offline Rajasthan catalogue now contains 777 unique candidates across 64/137 concepts; 73 concepts remain without candidate refs.
 
-**स्थिति:** प्रारम्भिक मास्टर ढाँचा • 10 नवम्बर 2026  
+**स्थिति:** वर्तमान offline Rajasthan hierarchy index • 02 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
-**चयनित विषय:** राजस्थान इतिहास, राजस्थान भूगोल, राजस्थान राजव्यवस्था एवं प्रशासन, हिंदी, अंग्रेज़ी  
-**कुल:** 5 विषय • 24 मुख्य topic groups • 132 उपविषय/concept IDs
+**चयनित विषय:** राजस्थान इतिहास, राजस्थान भूगोल, राजस्थान राजव्यवस्था एवं प्रशासन, राजस्थान कला एवं संस्कृति, राजस्थान अर्थव्यवस्था  
+**कुल:** 5 विषय • 28 मुख्य topic groups • 137 उपविषय/concept IDs
 
-> यह AI-COMP में पहले से दर्ज 340 concept rows में से इन पाँच विषयों का संरचित सूचकांक है। यह किसी एक भर्ती परीक्षा का अंतिम या पूर्ण आधिकारिक syllabus नहीं है। परीक्षा-वार लागू विषय/उपविषय उसके वर्तमान सरकारी syllabus से अलग से मिलाए जाएँगे। अंग्रेज़ी और हिंदी के सभी प्रश्नों की मुख्य भाषा हिंदी होगी; जहाँ नियम/उदाहरण अंग्रेज़ी में हों, मूल अंग्रेज़ी शब्द/वाक्य को उद्धरण में रखकर उत्तर हिंदी में समझाया जाएगा।
+> वर्तमान offline Rajasthan app catalogue की exact subject/topic/subtopic labels और stable IDs `apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json` तथा `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` में canonical हैं। यह पाँच Rajasthan विषयों का 137-concept hierarchy है; यह किसी एक भर्ती परीक्षा का अंतिम या पूर्ण आधिकारिक syllabus नहीं है। परीक्षा-वार applicability उसके वर्तमान सरकारी syllabus से अलग से map होगी। इस दस्तावेज़ में नीचे मौजूद Hindi/English narrative sections पुराने working examples हैं; वे पाँच-विषय Rajasthan offline catalogue का हिस्सा नहीं हैं और broader 14-subject/340-concept navigation catalogue से अलग रखे जाएँ।
 
 ## लेखन और कवरेज के स्थायी नियम
 

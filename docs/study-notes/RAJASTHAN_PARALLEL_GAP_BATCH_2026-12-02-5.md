@@ -1,0 +1,75 @@
+# राजस्थान parallel gap batch 5 — 2026-12-02
+
+**Base main:** `f66e7a5441b0696eb976ca5eb209e0ba5f140f16`  
+**Branch:** `daily/2026-12-02-rajasthan-gap-batch-5`  
+**Phase:** 6.56 IN_PROGRESS; no phase transition.  
+**Scope:** पाँच पहले से मौजूद Rajasthan concepts; कोई नया concept ID या taxonomy नहीं।
+
+## वास्तविक content increment
+
+| Subject | Existing topic → subtopic | Concept ID | New IDs | New Q&A |
+|---|---|---|---|---:|
+| राजस्थान इतिहास | प्रमुख राजवंश → हाड़ा वंश | `catalog.rajasthan_history_major_dynasties_hada` | HIS-HAD-001–009 | 9 |
+| राजस्थान भूगोल | नदियाँ एवं अपवाह तंत्र → साबरमती नदी | `catalog.rajasthan_geography_rivers_and_drainage_sabarmati_river` | RGEO-SAB-001–009 | 9 |
+| राजस्थान राजव्यवस्था एवं प्रशासन | स्थानीय स्वशासन → पंचायत समिति | `catalog.rajasthan_polity_and_administration_local_self_government_panchayat_samiti` | RPO-PS-001–030 | 30 |
+| राजस्थान कला एवं संस्कृति | मेले एवं त्योहार → मरु महोत्सव | `catalog.rajasthan_art_and_culture_fairs_and_festivals_desert_festival` | RAC-DF-001–010 | 10 |
+| राजस्थान अर्थव्यवस्था | ऊर्जा एवं आधारभूत संरचना → सड़क एवं रेल आधारभूत संरचना | `catalog.rajasthan_economy_energy_and_infrastructure_road_and_rail_infrastructure` | RECO-RR-001–019 | 19 |
+| **कुल** | **5 existing concepts** | | | **77** |
+
+## स्रोत रजिस्टर और सटीक locator
+
+**S1 — District & Sessions Court, Bundi, Government of India/NIC.** “History”.  
+URL: https://bundi.dcourts.gov.in/about-department/history/  
+Locator: opening “History” paragraph. Used for Hada/Chauhan relationship, Hadoti name, 12th-century settlement, former Bundi-state district extent, nominal status during British Raj and 1947 Dominion of India statement.
+
+**S2 — Department of Tourism, Government of Rajasthan.** “Bundi”.  
+URL: https://www.tourism.rajasthan.gov.in/bundi.html  
+Locator: introductory historical paragraph. Used for Hada Chauhans, the qualified “many historians claim” Hadoti-capital statement and Kota’s separation from Bundi.
+
+**S3 — District Bundi, Government of Rajasthan.** “The Foundation Day of Bundi”.  
+URL: https://bundi.rajasthan.gov.in/home/district-info-detail/30/28  
+Locator: heading “The Foundation Day of Bundi”. Used only to record a date conflict; not used to assert a conquest year in any candidate.
+
+**S4 — Department of Tourism, Government of Rajasthan.** “Kota”.  
+URL: https://www.tourism.rajasthan.gov.in/kota.html  
+Locator: introductory historical paragraph. Used only to record a Kota-state formation-year conflict; no disputed year is included in candidates.
+
+**S5 — Public Health Engineering Department, Government of Rajasthan.** *Hydrogeological Atlas of Rajasthan — Sabarmati River Basin*.  
+URL: https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Ground%20Water/Pdf/PublicReports/Groundwater_Atlas/Basinwise/Sabarmati%20River%20Basin.pdf#page=3  
+Locator: PDF p.3, “Location”, “Administrative Set-up” table and “Climate”. Used for basin location/districts, 4,095.6 km² catchment, origin, flow direction, tributaries, Udaipur share and atlas-published rainfall values.
+
+**S6 — Government of India, India Code.** *The Rajasthan Panchayati Raj Act, 1994*.  
+URL: https://www.indiacode.nic.in/bitstream/123456789/18832/1/the_rajasthan_panchayati.pdf  
+Locators: sections 10(1)–(2), 13(1)–(2), 28(1), 33, 34(1), 51, 54(1), 55(1)–(2), 79(1), 81(1); Second Schedule Parts I, II, IV, VI, XII, XIV, XVIII, XIX, XX, XXIV and XXV. Used for the 30 Panchayat Samiti candidates. This hosted Act text still requires a latest-amendment/rules check before independent legal acceptance.
+
+**S7 — Department of Tourism, Government of Rajasthan.** “Fairs and Festivals”.  
+URL: https://www.tourism.rajasthan.gov.in/fairs-and-festivals.html  
+Locator: “DESERT FESTIVAL - 2027” card/detail. Used for Jaisalmer, Tourism Department, 18–20 February 2027, three-day duration, dunes, cultural purpose, ballads and listed highlights. The date is a changing event fact and is explicitly as-of 2026-12-02.
+
+**S8 — Department of Tourism, Government of Rajasthan.** “Jaisalmer”.  
+URL: https://www.tourism.rajasthan.gov.in/jaisalmer.html  
+Locator: “DESERT FESTIVAL” heading/paragraph. Used for the usual January–February timing and the core folk/camel highlights.
+
+**S9 — Finance Department, Government of Rajasthan.** *Economic Review 2025-26*.  
+URL: https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/Economicreviewe.pdf  
+Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “Road Infrastructure: Progress and Strategic Initiatives”; printed p.161, “Railways”, “Railway Infrastructural Development” and “Technological Advancement & Safety”. Road-length figures are explicitly up to March 2025; rail/project facts are report-period snapshots.
+
+## Source conflicts and exclusions
+
+- Bundi conquest is not turned into a dated question: the Bundi Court history page says 1241, while the Bundi district government page says 24 June 1242.
+- Kota’s separation year is not turned into a dated question: the Bundi Court page mentions the Kota-state region by 1579, Rajasthan Tourism’s Bundi page says 1624, and Rajasthan Tourism’s Kota page says 1631. The candidates ask only which state separated, not the disputed year.
+- The Sabarmati rainfall values are the atlas-published basin estimate, not a current-year rainfall observation.
+- Rajasthan Panchayati Raj Act candidates use the India Code-hosted text and remain subject to a current amendment/rules check.
+- Desert Festival 2027 dates are a dated portal snapshot, not a claim that the detailed day-wise programme is published.
+- The Economic Review 2025-26 has inconsistent five-year road-programme investment statements on printed p.155 (₹10,000 crore and more than ₹60,000 crore); that amount is deliberately excluded. Road length values remain tied to March 2025 and other transport figures to the report's stated period.
+
+## Integrity and publication boundary
+
+- Baseline bundle on main: 700 unique items (History asset 399, History-parallel 22, parallel subjects 279).
+- Added 77 candidates; expected branch bundle: **777 unique Q&A** (History asset 399, History-parallel 31, parallel subjects 347).
+- Expected subject totals: History 430, Geography 91, Polity 114, Art & Culture 64, Economy 78.
+- Exact normalized question-stem collisions against all 700 pre-existing candidates: 0.
+- The five concepts move from zero Git candidates to 9/9/30/10/19. They are now draft-bearing, not complete. The other 73/137 concepts still have no candidate reference.
+- Every new item is Hindi, HTTPS-source-attributed and `NEEDS_REVIEW`. None is VERIFIED or PYQ.
+- Live DB remains NOT_QUERIED; no production migration/import, publication, official exam-syllabus mapping, independent reviewer approval, security/TLS change or APK release claim is made.
+- One-Liners remain separate from actual Previous Year Papers.
