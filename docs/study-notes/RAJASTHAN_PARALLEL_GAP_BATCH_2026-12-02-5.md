@@ -54,7 +54,7 @@ Locator: “DESERT FESTIVAL” heading/paragraph. Used for the usual January–F
 
 **S9 — Finance Department, Government of Rajasthan.** *Economic Review 2025-26*.  
 URL: https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/Economicreviewe.pdf  
-Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “Road Infrastructure: Progress and Strategic Initiatives”; printed p.161, “Railways”, “Railway Infrastructural Development” and “Technological Advancement & Safety”. Road-length figures are explicitly up to March 2025; rail/project facts are report-period snapshots.
+Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “Road Infrastructure: Progress and Strategic Initiatives”; printed p.161, “Railways”; printed p.162, “Railway Infrastructural Development” and “Technological Advancement & Safety”. Road-length figures are explicitly up to March 2025; rail/project facts are report-period snapshots.
 
 ## Source conflicts and exclusions
 
@@ -71,7 +71,7 @@ Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “
 - S1, District & Sessions Court, Bundi: the live “History” page was retrieved; its opening paragraph directly supports the Hada/Chauhan relationship, Hadoti name, 12th-century settlement, several-centuries regional dominance, historical district extent, nominal princely status and 1947 Dominion transition. The page displayed “Last Updated: 01.12.2026”.
 - S5, Rajasthan PHED: the official Sabarmati Basin Atlas PDF's p.3 text was retrieved in the search index. It supports the 4,095.6 km² catchment, four-district basin extent, 3,465.2 km² / 84.6% Udaipur share, Mount Abu–Aravalli origin, south-westerly flow, Wakal/Sel tributaries and 575 mm atlas-computed mean rainfall (not a current-year observation).
 - S6, India Code: the complete official Act file was retrieved at the updated official upload URL above. Sections 10, 13, 33, 34, 51, 54, 55, 79 and 81 and Second Schedule Parts I, II, IV, VI, XII, XIV, XVIII, XIX, XX, XXIV and XXV were checked against their headings/text. This does **not** close the separate latest-amendment and current-rules review gate.
-- S2, S3, S4, S7, S8 and S9 were not independently fetched in this run (page/PDF fetches timed out or returned no indexed result). Their candidates remain NEEDS_REVIEW; no new claim of live source verification is made for them.
+- During the initial source-check pass S2, S3, S4, S7, S8 and S9 were not independently fetched; the follow-up official-source text retrieval and remaining S9 page-image gate are recorded in the dated addendum below.
 
 **Semantic near-match review (manual review of the highest-overlap templates):**
 
@@ -85,6 +85,22 @@ Locators: printed p.154, Table 7.8, Table 7.9 and Figure 7.5; printed p.155, “
 | RECO-RR-009 vs RECO-RR-010 | Both are rural-road measures. | Absolute statewide rural-road length vs share within the PWD-maintained road network; different measures/denominators. |
 
 The automated normalized exact-stem check remains 0 collisions across the 777-item branch bundle. This shortlist review is not a replacement for live DB semantic matching or independent reviewer approval.
+
+
+
+## 2026-12-02 — official-source text follow-up and rail page-locator correction
+
+**Scope:** follow-up official-domain text excerpts for S2–S4 and S7–S9 after the first-pass direct requests timed out. This is source-text corroboration, not independent reviewer approval.
+
+- **S2 — Rajasthan Tourism, “Bundi”:** retrieved official excerpt qualifies the Hadoti-capital statement as “Many historians claim” and says Kota separated in 1624. HIS-HAD-006 keeps that attribution qualified; no contested year is asked.
+- **S3 — District Bundi, “The Foundation Day of Bundi”:** official excerpt states 24 June 1242 and displays “Last Updated On: 06 Jul 2026”. This conflicts with S1's 1241 date; neither date is made a candidate fact.
+- **S4 — Rajasthan Tourism, “Kota”:** official excerpt gives 1631 for the independent Kota state being carved out of Bundi, conflicting with S2's 1624. The year stays excluded.
+- **S7 — Rajasthan Tourism, “Fairs and Festivals”:** the 2027 Desert Festival card shows Jaisalmer, 18–20 February 2027, Department of Tourism and a three-day programme; the page describes its usual January–February season. This is an as-of 2026-12-02 portal snapshot, not a final day-wise programme.
+- **S8 — Rajasthan Tourism, “Jaisalmer”:** the “Desert Festival” section also supports the usual January–February season and folk/camel attractions.
+- **S9 — Finance Department, *Economic Review 2025-26*:** extracted official text supports road tables on printed p.154 and project bullets on p.155; the “Railways” and “Electrification of Railway Line” sections are on printed p.161. “Railway Infrastructural Development” and “Technological Advancement & Safety” follow on printed p.162. Therefore RECO-RR-018/019 source locators were corrected to p.162 in the canonical offline JSON and topic note; RECO-RR-011–013 remain p.161.
+- **PDF visual gate remains OPEN:** the 26,343,144-byte PDF's relevant page screenshot rendering failed with timeout/content-length errors. Do not treat extracted text as page-image visual approval, and do not upgrade any candidate from NEEDS_REVIEW.
+- The conflicting p.155 five-year road programme figures (₹10,000 crore and “more than ₹60,000 crore”) remain excluded.
+- No questions or concept IDs were added by this correction. The merged batch-5 increment remains 77; the current batch-6 main inventory remains 820 unique drafts, 69/137 candidate-bearing concepts and 68 without candidate references. All records NEEDS_REVIEW; no live DB query/import or PYQ promotion.
 
 ## Integrity and publication boundary
 
