@@ -785,3 +785,8 @@ Added 43 source-attributed Hindi Q→A drafts to five existing empty concepts: H
 - Base main: d305f775d9bf7d6bbd97be78c7ae8dd365c2a522. Added 25 Hindi drafts across five previously empty concepts under existing “मध्यकालीन राजस्थान”: Mewar, Marwar, Amber-Jaipur, Bikaner and Jaisalmer.
 - No repeated Bhati/Rathore/Kachhwaha candidate facts; exact normalized duplicate regression covers all 845 drafts. Jaipur capital-year candidate remains flagged for independent corroboration.
 - Inventory 845; History parallel 64; candidate-bearing concepts 74/137; 63 without candidate references. All NEEDS_REVIEW. Phase 6.56 IN_PROGRESS; later gates unchanged.
+
+
+## 2026-12-02 — Batch 7 source-to-locator audit (no new candidate batch)
+
+Before selecting another concept, audited the previous batch's provenance. Corrected mismatched source_url fields for HIS-AMJ-005 (Rajasthan Tourism Heritage Walk PDF, printed p.2) and HIS-BIK-005 (ULB Bikaner official History/City Profile, paragraph 2). Added regression tests. ULB page text confirms 30 March 1949 integration; Jaipur PDF retrieval failed and its claim remains NEEDS_REVIEW. Udaipur and Jodhpur official tourism page locators were also checked. This is a quality repair, not new coverage or phase completion. Next content selection must come from the current CSV after checking the Chapter 2 completion gates.

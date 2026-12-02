@@ -263,3 +263,11 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - Offline bundle: **845 unique drafts** (History Chapter 2: 399; History parallel: 64; other Rajasthan parallel: 382). Subject totals: History 463, Geography 103, Polity 122, Art & Culture 70, Economy 87.
 - Added 25 Hindi drafts across five previously empty concepts: Mewar, Marwar, Amber-Jaipur, Bikaner and Jaisalmer (5 each). Candidate-bearing concepts: 74/137; 63 concepts remain without candidate references. CSV reference total 846 due one related-concept link.
 - Official government sources and exact section/page locators are recorded in the topic note. Automated exact normalized duplicate test covers all 845 stems. All drafts NEEDS_REVIEW; no live DB or syllabus mapping claim.
+
+
+## 2026-12-02 — Batch 7 source-to-locator correction
+
+- Corrected two record-level URL mismatches without changing candidate IDs/counts/status: HIS-AMJ-005 now links the Rajasthan Tourism Heritage Walk PDF (S7, printed p.2); HIS-BIK-005 now links the official ULB Bikaner History/City Profile page (S5, paragraph 2).
+- ULB Bikaner official page text was retrieved and states Rajasthan integration on 30-3-1949. The Heritage Walk PDF could not be retrieved during this audit; Jaipur capital-year remains an unverified NEEDS_REVIEW draft requiring independent corroboration.
+- Official Rajasthan Tourism Udaipur and Jodhpur pages were retrieved and the named Udaipur/Gogunda and Jodhpur headings match the locators recorded for those candidates. No independent historical approval is claimed.
+- Offline inventory remains 845; IDs/stems unchanged; all 845 remain NEEDS_REVIEW; no DB/syllabus change.

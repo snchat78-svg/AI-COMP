@@ -86,3 +86,11 @@ Chronological record of bounded development increments. Canonical phase status i
 - CI found and repaired three integrity issues: global duplicate test now unwraps the parallel asset's `items` list; CSV next_action strings were repaired to preserve exactly 10 columns and a regression gate was added; Flutter offline asset test expected 39 but now expects 64 History-parallel drafts and 845 total.
 - Backend exact-head run 46818735290 passed 703 tests (14 warnings) and API container build. Flutter exact-head run 46818735433 passed analysis and 43 tests; APK build/verification/upload pending at handoff.
 - Inventory 845 unique; candidate-bearing concepts 74/137; 63 empty. All drafts NEEDS_REVIEW. No live DB import, production migration, syllabus mapping or independent review.
+
+
+## 2026-12-02 — Batch 7 source URL alignment audit
+
+- Audited the 25 HIS-MEW/MAR/AMJ/BIK/JAI records against their evidence locators. Corrected source_url for HIS-AMJ-005 to the exact Rajasthan Tourism Heritage Walk PDF and HIS-BIK-005 to the exact ULB Bikaner History/City Profile page. No Q&A text, IDs or counts changed.
+- ULB Bikaner page text confirms the 30-03-1949 Rajasthan integration statement (paragraph 2). Heritage Walk PDF retrieval failed; HIS-AMJ-005 remains NEEDS_REVIEW and requires independent corroboration.
+- Official Udaipur/Gogunda and Jodhpur tourism page excerpts were retrieved; this is a locator/source consistency check only, not independent review.
+- Added regression assertions protecting source_url-to-locator alignment. Bundle remains 845 unique IDs and stems.

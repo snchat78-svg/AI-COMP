@@ -661,6 +661,21 @@ def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts
     assert len(stems) == len(set(stems))
 
 
+def test_2026_12_02_batch7_source_urls_match_fact_locators():
+    _, history_parallel, _, _ = _bundle()
+    by_id = {item["one_liner_id"]: item for item in history_parallel}
+    assert by_id["HIS-AMJ-005"]["source_url"] == (
+        "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/Heritage_Walk_Mail.pdf"
+    )
+    assert "printed p.2" in by_id["HIS-AMJ-005"]["source_evidence"]
+    assert by_id["HIS-AMJ-005"]["verification_status"] == "NEEDS_REVIEW"
+    assert by_id["HIS-BIK-005"]["source_url"] == (
+        "https://www.lsg.urban.rajasthan.gov.in/content/raj/udh/ulb-bikaner/en/about-/history-city-profile.html"
+    )
+    assert "paragraph 2" in by_id["HIS-BIK-005"]["source_evidence"]
+    assert by_id["HIS-BIK-005"]["verification_status"] == "NEEDS_REVIEW"
+
+
 def test_2026_12_02_batch7_coverage_csv_keeps_exact_ten_columns():
     coverage_path = ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv"
     with coverage_path.open(encoding="utf-8", newline="") as handle:

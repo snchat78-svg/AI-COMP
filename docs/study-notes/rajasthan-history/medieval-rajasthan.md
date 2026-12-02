@@ -27,7 +27,7 @@
 | HIS-AMJ-002 | हवामहल का निर्माण 1799 ई. में किस शासक ने करवाया? | महाराजा सवाई प्रताप सिंह ने। | S3 — “Hawa Mahal”, printed p.15 |
 | HIS-AMJ-003 | जयपुर का जंतर-मंतर नगर की स्थापना से पहले किस वर्ष निर्मित हुआ था? | 1726 ईस्वी में। | S3 — “Jantar Mantar”, printed p.15 |
 | HIS-AMJ-004 | जयपुर के नगर-विन्यास में पारंपरिक रूप से कितने ग्रिड/खंड बताए गए हैं? | नौ। | S3 — Jaipur profile, printed p.35 |
-| HIS-AMJ-005 | जयपुर को राजस्थान की राजधानी किस वर्ष बनाया गया? | 1956 में। | S7 — Rajasthan Tourism Heritage Walk, printed p.2; independent corroboration pending |
+| HIS-AMJ-005 | जयपुर को राजस्थान की राजधानी किस वर्ष बनाया गया? | 1956 में। | S7 — Rajasthan Tourism Heritage Walk, printed p.2; PDF retrieval failed in this audit, independent corroboration pending |
 
 ## बीकानेर
 | ID | प्रश्न | उत्तर | स्रोत |
@@ -36,7 +36,7 @@
 | HIS-BIK-002 | राव बीका ने 1465 ई. में किस क्षेत्र से निकलकर अपना राज्य स्थापित करने का अभियान शुरू किया? | मारवाड़ (जोधपुर) से। | S4 — same section, printed p.190 |
 | HIS-BIK-003 | राव बीका ने 1485 ई. तक किस नाम का छोटा किला बनवाया था? | राती घाटी (Rati Ghati) का किला। | S4 — same section, printed p.190 |
 | HIS-BIK-004 | बीकानेर नगर का निर्माण राव बीका ने किस वर्ष शुरू कराया? | 1488 ईस्वी में। | S4 — same section, printed p.190 |
-| HIS-BIK-005 | बीकानेर का राजस्थान राज्य में एकीकरण किस तारीख को हुआ? | 30 मार्च 1949 को। | S5 — ULB Bikaner, “History/City Profile”, paragraph 2 |
+| HIS-BIK-005 | बीकानेर का राजस्थान राज्य में एकीकरण किस तारीख को हुआ? | 30 मार्च 1949 को। | S5 — ULB Bikaner, “History/City Profile”, paragraph 2; official page text checked 2026-12-02 |
 
 ## जैसलमेर
 | ID | प्रश्न | उत्तर | स्रोत |
@@ -57,3 +57,11 @@
 - S7 — Rajasthan Tourism Heritage Walk: https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/Heritage_Walk_Mail.pdf — printed p.2; Jaipur became Rajasthan capital in 1956. Independent corroboration pending.
 
 **Review limits:** all 25 AI drafts remain NEEDS_REVIEW; independent historical review and exam-syllabus mapping pending. Jaipur capital-year requires independent official corroboration. No new concept ID.
+
+
+## 2026-12-02 — Batch 7 source URL alignment audit
+
+Two records had source_url values pointing to a different source than the source locator in source_evidence. Corrected the record-level URL (no question, answer, ID, count or review-state change):
+- **HIS-AMJ-005:** source_url now points to S7, the Rajasthan Tourism Heritage Walk PDF, matching its printed p.2 locator. The PDF could not be retrieved in this audit; the fact remains NEEDS_REVIEW and requires independent corroboration.
+- **HIS-BIK-005:** source_url now points to S5, the ULB Bikaner official “History/City Profile” page, matching paragraph 2. The live page text explicitly states integration into Rajasthan on 30-3-1949 (checked 2026-12-02).
+The Udaipur and Jodhpur official tourism pages were retrieved: Udaipur founding at 1553 and Gogunda capital/coronation details; Jodhpur Ranisar-Padmasar 1459 attribution, Jaswant Thada dedication and Ghantaghar patronage are present under the named headings. This confirms source-to-locator consistency for those page excerpts, not independent historical review. All 25 candidates remain NEEDS_REVIEW.
