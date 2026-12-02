@@ -44,3 +44,6 @@
 
 
 Additional overlap refinement: RPO-ZP-001 now asks specifically which two area types are excluded from Zila Parishad jurisdiction; RPO-ZP-008 asks about statutory CEO eligibility under Section 82(1), not the general appointment of officers. This removes the remaining high-scoring lexical proximity to the Panchayat Samiti formation and Vikas Adhikari appointment questions.
+
+
+Further semantic de-duplication refinement: HIS-HAL-002 was changed from an Aravalli-range identification fact (which shared its one-word answer with an existing Rajasthan geography question) to the distinct official Tourism fact that the Haldighati pass connects Rajsamand and Pali districts.

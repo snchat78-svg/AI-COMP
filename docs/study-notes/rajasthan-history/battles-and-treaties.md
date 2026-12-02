@@ -6,7 +6,7 @@
 | Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
 |---|---|---|---|
 | HIS-HAL-001 | राजस्थान फाउंडेशन के अनुसार हल्दीघाटी का युद्ध किस तारीख को शुरू हुआ? | 18 जून 1576। | S1 — Bravery Stories → Battle of Haldighati; date June 18, 1576. |
-| HIS-HAL-002 | राजस्थान पर्यटन विभाग हल्दीघाटी को किस पर्वतमाला के पहाड़ी दर्रे के रूप में वर्णित करता है? | अरावली पर्वतमाला। | S2 — Haldighati; mountain pass in the Aravalli Range. |
+| HIS-HAL-002 | राजस्थान पर्यटन विभाग के अनुसार हल्दीघाटी दर्रा किन दो जिलों को जोड़ता है? | राजसमंद और पाली जिलों को। | S2 — Haldighati; the pass connects the districts of Rajsamand and Pali. |
 | HIS-HAL-003 | हल्दीघाटी नाम उस क्षेत्र की मिट्टी के किस रंग के कारण पड़ा? | हल्दी जैसे पीले रंग के कारण। | S2 — Haldighati; name derives from yellow-coloured soil (haldi = turmeric). |
 | HIS-HAL-004 | राजस्थान पर्यटन विभाग के अनुसार हल्दीघाटी का युद्ध मेवाड़ के किस शासक और आमेर के किस सेनानायक के बीच हुआ? | महाराणा प्रताप और आमेर के राजा मानसिंह के बीच। | S2 — Haldighati; 1576 battle between Rana Pratap Singh of Mewar and Raja Man Singh of Amber. |
 | HIS-HAL-005 | आमेर के राजा मानसिंह किस मुगल सम्राट के सेनापति थे? | अकबर के। | S2 — Haldighati; Raja Man Singh is identified as general of Mughal emperor Akbar. |
