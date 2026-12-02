@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Previous verified code checkpoint (superseded):** 2026-12-01 — main HEAD `6b479803f72396cd5e264c15a94bfcdb0790ad7c`; see the 2026-12-02 verified checkpoint below.
+**Previous verified code checkpoint (superseded):** 2026-12-02 — main HEAD `d65de23c286117699611138a05ca6793206023af` after PR #143; PR #142 exact-head checks and test APK verified. Latest Phase 6.56 continuation is recorded below.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1255,3 +1255,11 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Live source retrieval: S1 Bundi Court page, S5 PHED Sabarmati Atlas text and S6 complete India Code Act were retrieved; S2/S3/S4/S7/S8/S9 were not independently fetched in this run. Latest Act amendments/rules, event/transport source verification, live DB import/semantic matching, independent review and exam-specific official syllabus mapping remain open.
 - Previous PR head f98edac77db9eb9d5cc06c289bad769650f2514c passed 698 backend tests (14 warnings), Flutter analysis/43 tests and produced a release-mode CI test APK; artifact was inspected. This follow-up changes data/source/test files, so the prior APK/hash is not reported as the updated branch's artifact. Exact-new-head CI/APK verification is required.
 - Phase states unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Next task: source-check and fill five different existing empty Rajasthan concepts without changing the hierarchy.
+
+
+## 2026-12-02 — Rajasthan gap batch 6 (Phase 6.56)
+
+- Resumed from main `d65de23c286117699611138a05ca6793206023af`; preserved PR #143's Phase 2.2 source reachability audit.
+- Added 43 drafts under Haldighati (8), Major Dams (12), Zila Parishad (8), Ghoomar (6), Cooperatives (9); no new hierarchy. Expected bundle 820; subject totals 438/103/122/70/87; candidate refs 69/137, 68 empty; CSV refs 821.
+- Exact normalized duplicates vs prior 777 and within batch are both 0. All drafts NEEDS_REVIEW; live DB NOT_QUERIED. Source details and caveats: `RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-6.md`.
+- Batch 6 exact-head CI/APK pending. Official exam syllabus, independent review, current Act/Rules audit, live DB migration/import and authenticated mobile E2E remain open. No phase transition.

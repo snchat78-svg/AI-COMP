@@ -271,3 +271,9 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - Offline inventory: 777 unique candidates; subject totals 430/91/114/64/78; 64/137 concepts candidate-bearing and 73 still without candidates. CSV reference sum 778 due one related-concept link.
 - Hada HIS-HAD-005 was rewritten after a semantic near-match review. Panchayat Samiti items now use the complete official India Code Act file URL. Exact normalized stem collisions remain 0; the semantic shortlist decisions are in the source note.
 - All 77 remain NEEDS_REVIEW. Live DB not queried; no exam-specific official syllabus mapping, reviewer approval, import, VERIFIED/PYQ promotion or production APK release.
+
+
+## 2026-12-02 — Rajasthan gap batch 6
+
+- [Batch 6 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-6.md): 43 Hindi Q→A drafts under five existing concepts: [Haldighati](rajasthan-history/battles-and-treaties.md), [Major Dams](rajasthan-geography/lakes-dams-and-canals.md), [Zila Parishad](rajasthan-polity/panchayati-raj.md), [Ghoomar](rajasthan-art-culture/folk-dance-and-music.md), [Cooperatives](rajasthan-economy/cooperatives.md).
+- Inventory 820; subject totals 438/103/122/70/87; 69/137 concepts have candidates and 68 remain empty. All additions NEEDS_REVIEW; live DB untouched.

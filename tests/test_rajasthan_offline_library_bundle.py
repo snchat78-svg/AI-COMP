@@ -567,3 +567,36 @@ def test_2026_12_02_hada_005_is_a_distinct_duration_fact_after_semantic_review()
     assert "several centuries" in item["source_evidence"]
     assert item["verification_status"] == "NEEDS_REVIEW"
 
+
+
+def test_2026_12_02_parallel_gap_batch_6_adds_five_existing_concepts():
+    _, history_parallel, parallel, catalogue = _bundle()
+    history_items = {item["one_liner_id"]: item for item in history_parallel}
+    parallel_items = {item["one_liner_id"]: item for item in parallel}
+    history_expected = {
+        f"HIS-HAL-{number:03d}": "catalog.rajasthan_history_battles_and_treaties_battle_of_haldighati" for number in range(1, 9)
+    }
+    parallel_expected = {
+        **{f"RGEO-DAM-{number:03d}": ("catalog.rajasthan_geography_lakes_dams_and_canals_major_dams", "cwc.gov.in" if number <= 8 else "jankalyanfile.rajasthan.gov.in") for number in range(1, 13)},
+        **{f"RPO-ZP-{number:03d}": ("catalog.rajasthan_polity_and_administration_local_self_government_zila_parishad", "indiacode.nic.in") for number in range(1, 9)},
+        **{f"RAC-GHO-{number:03d}": ("catalog.rajasthan_art_and_culture_folk_dance_and_music_ghoomar", "tourism.rajasthan.gov.in") for number in range(1, 7)},
+        **{f"RECO-COOP-{number:03d}": ("catalog.rajasthan_economy_planning_and_development_cooperatives", "finance.rajasthan.gov.in") for number in range(1, 10)},
+    }
+    assert len(history_expected) + len(parallel_expected) == 43
+    concepts = {sub["concept_id"] for subject in catalogue["subjects"] for group in subject["topic_groups"] for sub in group["subtopics"]}
+    assert set(history_expected.values()).issubset(concepts)
+    assert {value[0] for value in parallel_expected.values()}.issubset(concepts)
+    for item_id, concept_id in history_expected.items():
+        item = history_items[item_id]
+        assert item["concept_id"] == concept_id
+        assert item["language_code"] == "hi" and item["verification_status"] == "NEEDS_REVIEW"
+        assert item["source_url"] in {"https://foundation.rajasthan.gov.in/BraveryStories.aspx", "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/haldighati.html"} and item["source_evidence"].strip()
+    for item_id, (concept_id, domain) in parallel_expected.items():
+        item = parallel_items[item_id]
+        assert item["concept_id"] == concept_id
+        assert item["language_code"] == "hi" and item["verification_status"] == "NEEDS_REVIEW"
+        assert domain in item["source_url"] and item["source_evidence"].strip()
+        assert item["subject"] and item["topic"] and item["subtopic"]
+    assert "1986" in parallel_items["RGEO-DAM-010"]["answer_text"]
+    assert "Section 84(2)" in parallel_items["RPO-ZP-007"]["source_evidence"]
+    assert "December 2025" in parallel_items["RECO-COOP-001"]["source_evidence"]

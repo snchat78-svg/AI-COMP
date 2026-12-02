@@ -2,7 +2,7 @@
 
 **Concept ID:** `catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj`  
 **हाइरार्की:** राजस्थान राजव्यवस्था एवं प्रशासन → स्थानीय स्वशासन → पंचायती राज  
-**इस parent topic में:** सामान्य पंचायती राज के RPO-028–030 (3) और पंचायत समिति के RPO-PS-001–030 (30); दो अलग canonical concepts में कुल 33 Q→A; सभी `NEEDS_REVIEW`।  
+**इस parent topic में:** सामान्य पंचायती राज के RPO-028–030 (3), पंचायत समिति के RPO-PS-001–030 (30) और जिला परिषद के RPO-ZP-001–008 (8); तीन अलग canonical concepts में कुल 41 Q→A; सभी `NEEDS_REVIEW`।  
 **स्रोत-आधार:** IGPRGVS का सरकारी प्रशिक्षण परिचय और India Code पर उपलब्ध राजस्थान पंचायती राज अधिनियम, 1994।
 
 | Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
@@ -74,3 +74,24 @@ URL: https://www.indiacode.nic.in/bitstream/123456789/18832/1/the_rajasthan_panc
 - यह India Code-hosted Act text है; लागू संशोधनों, वर्तमान Rules, अधिसूचनाओं और नवीनतम आधिकारिक consolidated version की स्वतंत्र कानूनी जाँच शेष है।
 - द्वितीय अनुसूची के कार्य अधिनियम में सूचीबद्ध हैं; किसी विशेष परीक्षा की syllabus applicability अलग से map होगी।
 - सभी RPO-PS candidates AI-authored paraphrases हैं; इन्हें कानूनी सलाह, VERIFIED content या PYQ न मानें।
+
+
+## उपविषय — जिला परिषद
+
+**Concept ID:** `catalog.rajasthan_polity_and_administration_local_self_government_zila_parishad` · **हाइरार्की:** राजस्थान राजव्यवस्था एवं प्रशासन → स्थानीय स्वशासन → जिला परिषद  
+**Drafts:** RPO-ZP-001–008; 8 हिंदी Q→A; NEEDS_REVIEW।
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| RPO-ZP-001 | राजस्थान पंचायती राज अधिनियम, 1994 की धारा 11 के अनुसार प्रत्येक जिले के लिए कौन-सी संस्था स्थापित होती है? | जिला परिषद। | S3 — Rajasthan Panchayati Raj Act 1994; Section 11(1) — establishment for every district. |
+| RPO-ZP-002 | धारा 11(1) के अनुसार जिला परिषद का क्षेत्राधिकार जिले के किन भागों को छोड़कर पूरे जिले पर होता है? | नगरपालिका या छावनी बोर्ड में शामिल भागों को छोड़कर पूरे जिले पर। | S3 — Rajasthan Panchayati Raj Act 1994; Section 11(1) — district excluding portions included in Municipality or Cantonment Board. |
+| RPO-ZP-003 | धारा 11(2) के अनुसार जिला परिषद का नाम किस आधार पर रखा जाता है? | उस जिले के नाम पर जिसके लिए उसका गठन किया गया है। | S3 — Rajasthan Panchayati Raj Act 1994; Section 11(2) — bears the name of the district. |
+| RPO-ZP-004 | धारा 11(2) के अनुसार जिला परिषद का विधिक स्वरूप क्या है? | निरंतर उत्तराधिकार और सामान्य मुहर वाला निगमित निकाय। | S3 — Rajasthan Panchayati Raj Act 1994; Section 11(2) — body corporate, perpetual succession and common seal. |
+| RPO-ZP-005 | राजस्थान पंचायती राज अधिनियम की धारा 52 के अनुसार जिला परिषद की शक्तियाँ एवं कार्य किस अनुसूची में दिए गए हैं? | तृतीय अनुसूची में। | S3 — Rajasthan Panchayati Raj Act 1994; Section 52 — Functions and Powers of Zila Parishad; Third Schedule. |
+| RPO-ZP-006 | धारा 54 के तहत राज्य सरकार जिला परिषद को किन विषयों से संबंधित कार्य सौंप सकती है? | राज्य सरकार की कार्यपालिका के अधिकार-क्षेत्र वाले विषयों तथा केंद्र सरकार द्वारा राज्य को सौंपे गए कार्यों से संबंधित। | S3 — Rajasthan Panchayati Raj Act 1994; Section 54(1) — State executive subjects and functions assigned to State by Central Government. |
+| RPO-ZP-007 | धारा 84(2) के अनुसार जिला परिषद की बैठक में मुख्य कार्यकारी अधिकारी को मतदान का अधिकार है या नहीं? | नहीं; वह चर्चा में भाग ले सकता है, लेकिन मतदान या प्रस्ताव प्रस्तुत नहीं कर सकता। | S3 — Rajasthan Panchayati Raj Act 1994; Section 84(2) — CEO may take part in discussion, but cannot move a resolution or vote. |
+| RPO-ZP-008 | धारा 84(3) के अनुसार कानून-विरुद्ध जिला परिषद प्रस्ताव की सूचना मुख्य कार्यकारी अधिकारी कितने दिनों में सरकार को भेजता है? | 15 दिनों के भीतर। | S3 — Rajasthan Panchayati Raj Act 1994; Section 84(3) — submit inconsistent resolution to Government within 15 days. |
+
+**S3 — Government of India, India Code:** The Rajasthan Panchayati Raj Act, 1994, complete Acts file, Sections 11, 52, 54 and 84. https://upload.indiacode.nic.in/showfile?actid=AC_RJ_83_1129_00001_00001_1563516015325&filename=complete_acts_of_panchayati_raj_1994.pdf&type=actfile
+
+**Review limits:** consolidated Act text only; later amendments, Rules, notifications and court interpretations need a separate audit. Section 11's Municipality/Cantonment exclusions are retained in the question. Independent legal review and exam-specific syllabus mapping pending.

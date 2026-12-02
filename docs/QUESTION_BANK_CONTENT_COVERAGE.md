@@ -3,7 +3,7 @@
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-12-01
+**Last checkpoint:** 2026-12-02
 
 ## Non-negotiable product goal
 
@@ -64,7 +64,7 @@ Use the following lenses as applicable (not every lens fits every subject):
 
 ## Current inventory snapshot (from Git, not live DB)
 
-**Rajasthan offline study library — 2026-12-02 branch snapshot:** 5 subjects, 28 topic groups, 137 canonical concepts and **777 unique Hindi Q&A draft candidates**. Subject totals: History 430 (History asset 399 + History-parallel 31), Geography 91, Polity 114, Art & Culture 64, Economy 78. Candidate references exist in **64/137** concepts; **73** have no candidate reference. The CSV reference total is 778 because one existing item has one related-concept reference. All offline items remain `NEEDS_REVIEW`; live DB is `NOT_QUERIED_LIVE_DB`, exam-specific official syllabus mapping and independent review are pending. This offline library is separate from the broader 340-row/14-subject starter navigation catalogue and the original database seed migration.
+**Rajasthan offline study library — 2026-12-02 main snapshot:** 5 subjects, 28 topic groups, 137 canonical concepts and **820 unique Hindi Q&A draft candidates**. Subject totals: History 438 (History asset 399 + History-parallel 39), Geography 103, Polity 122, Art & Culture 70, Economy 87. Candidate references exist in **69/137** concepts; **68** have no candidate reference. The CSV reference total is 821 because one existing item has one related-concept reference. All offline items remain `NEEDS_REVIEW`; live DB is `NOT_QUERIED_LIVE_DB`, exam-specific official syllabus mapping and independent review are pending. This offline library is separate from the broader 340-row/14-subject starter navigation catalogue and the original database seed migration.
 
 
 The broader starter catalogue migration defines **340 concept/topic rows across 14 navigation subjects**. The original candidate seed migration 0022_phase6_55_seed_one_liner_candidates.sql contains **10 pending Hindi candidates across 6 concept IDs**; the remaining **334 catalogue concept IDs have no candidate in that migration**. This historical DB seed count is not the current offline Rajasthan library count above. The database has not been queried here, so live counts are recorded as NOT_QUERIED_LIVE_DB; do not interpret that as a measured database count. No seeded candidate is considered verified merely because it exists in Git.
@@ -241,3 +241,10 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - Replaced the overlapping Hada lineage wording in HIS-HAD-005 with the separately sourced “several centuries” duration fact. Updated all 30 RPO-PS source URLs to the complete official India Code Act file; exact section/schedule locators remain in each item's evidence.
 - Exact normalized stem collisions remain 0. A manual highest-overlap semantic shortlist and decisions are recorded in the batch source note. All 77 remain NEEDS_REVIEW.
 - Live DB remains NOT_QUERIED; no production import/migration, official exam-specific syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or publication.
+
+
+## 2026-12-02 — Rajasthan gap batch 6
+
+- Added 43 candidates to five existing concepts: Haldighati 8, Major Dams 12, Zila Parishad 8, Ghoomar 6 and Cooperatives 9. New offline inventory: 820; subject totals 438/103/122/70/87.
+- Candidate refs 69/137; 68 concepts remain empty; CSV refs 821 due one related reference. Exact normalized collisions against previous 777 candidates and within batch are 0. All new records NEEDS_REVIEW.
+- No live DB import, exam mapping, independent approval, VERIFIED/PYQ promotion or phase transition. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.

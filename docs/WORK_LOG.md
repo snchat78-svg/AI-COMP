@@ -45,3 +45,11 @@ Chronological record of bounded development increments. Canonical phase status i
 - S1/S5/S6 retrieved; S2/S3/S4/S7/S8/S9 not independently fetched in this run. Current Act amendments/rules, syllabus mapping, live DB matching/import and independent review remain blocked/open.
 - Prior head CI passed 698 backend tests (14 warnings), Flutter analysis and 43 tests; prior APK inspected but is not valid evidence for this changed head. Exact-new-head CI/APK rerun required.
 - No live DB mutation, production migration, security change, VERIFIED/PYQ promotion or phase transition.
+
+
+## 2026-12-02 — Rajasthan gap batch 6
+
+- Restarted from updated main `d65de23c286117699611138a05ca6793206023af`; preserved PR #143's source reachability audit. Added 43 source-backed Hindi candidates across Haldighati 8, Major Dams 12, Zila Parishad 8, Ghoomar 6 and Cooperatives 9.
+- Updated assets, concept notes, source audit, coverage CSV/snapshot and Python/Flutter regression tests in one mainline increment. No new taxonomy; no Dairy Cooperatives duplication.
+- Expected bundle 820; subject totals 438/103/122/70/87; 69/137 concepts have candidate references and 68 remain empty; CSV refs 821. Exact normalized duplicate stems vs the previous 777 and within batch are both 0.
+- All new records NEEDS_REVIEW; DB NOT_QUERIED. Batch6 exact-head CI pending; 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58/2.2 BLOCKED.

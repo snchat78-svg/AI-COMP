@@ -764,3 +764,8 @@ The offline bundle is expected to contain 700 unique candidates: Chapter 2=399, 
 - Source reachability this run: S1/S5/S6 retrieved; S2/S3/S4/S7/S8/S9 not independently fetched. Latest Act amendments/rules, exam-specific syllabus mapping, live DB semantic match and reviewer approval remain open.
 - PR #142 remains open on its existing clean branch. The earlier head's CI/APK results must not be reused for this follow-up; run exact-new-head backend, Flutter and APK checks before accepting the increment.
 - **No phase transition:** 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED, Phase 2.2 BLOCKED. Next bounded task: source-check and fill five different existing empty Rajasthan concepts without changing the hierarchy.
+
+
+## 2026-12-02 — Rajasthan gap batch 6 (Phase 6.56)
+
+Added 43 source-attributed Hindi Q→A drafts to five existing empty concepts: Haldighati, Major Dams, Zila Parishad, Ghoomar and Cooperatives. Details in [batch 6 source audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-6.md). Expected offline inventory 820; all additions NEEDS_REVIEW; no phase transition.
