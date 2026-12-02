@@ -26,9 +26,9 @@ def _bundle():
 def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_820_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 399
-    assert len(history_parallel) == 39
+    assert len(history_parallel) == 64
     assert len(parallel) == 382
-    assert len(history) + len(history_parallel) + len(parallel) == 820
+    assert len(history) + len(history_parallel) + len(parallel) == 845
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -49,7 +49,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_820_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 820
+    assert len({item["one_liner_id"] for item in items}) == 845
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -63,7 +63,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 820
+    assert len(stems) == 845
     assert len(stems) == len(set(stems))
 
 
@@ -627,3 +627,35 @@ def test_2026_12_02_batch5_rail_source_locators_match_printed_page_boundaries():
     assert "RECO-RR-019" in topic_note and "मुद्रित पृ.162" in topic_note
     assert "PDF visual gate remains OPEN" in source_note
     assert "26,343,144-byte PDF" in source_note
+
+
+def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts():
+    _, history_parallel, _, catalogue = _bundle()
+    prefixes = ("HIS-MEW-", "HIS-MAR-", "HIS-AMJ-", "HIS-BIK-", "HIS-JAI-")
+    batch = [item for item in history_parallel if item["one_liner_id"].startswith(prefixes)]
+    assert len(batch) == 25
+    assert len({item["one_liner_id"] for item in batch}) == 25
+    expected = {
+        "catalog.rajasthan_history_medieval_rajasthan_mewar": "HIS-MEW-",
+        "catalog.rajasthan_history_medieval_rajasthan_marwar": "HIS-MAR-",
+        "catalog.rajasthan_history_medieval_rajasthan_amber_jaipur": "HIS-AMJ-",
+        "catalog.rajasthan_history_medieval_rajasthan_bikaner": "HIS-BIK-",
+        "catalog.rajasthan_history_medieval_rajasthan_jaisalmer": "HIS-JAI-",
+    }
+    concepts = {s["concept_id"] for subject in catalogue["subjects"] for group in subject["topic_groups"] for s in group["subtopics"]}
+    for concept_id, prefix in expected.items():
+        rows = [item for item in batch if item["concept_id"] == concept_id]
+        assert len(rows) == 5
+        assert {item["one_liner_id"] for item in rows} == {f"{prefix}{n:03d}" for n in range(1, 6)}
+        assert concept_id in concepts
+        for item in rows:
+            assert item["language_code"] == "hi"
+            assert item["verification_status"] == "NEEDS_REVIEW"
+            assert item["source_url"].startswith("https://")
+            assert item["source_evidence"].strip()
+    all_items = [*json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
+                 *json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8")),
+                 *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))]
+    stems = [_normalise(item["question_text"]) for item in all_items]
+    assert len(stems) == 845
+    assert len(stems) == len(set(stems))
