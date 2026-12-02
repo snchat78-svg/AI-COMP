@@ -547,7 +547,16 @@ def test_2026_12_02_parallel_gap_batch_5_adds_five_existing_concepts():
         assert item["subject"] and item["topic"] and item["subtopic"]
     panchayat_act_url = "https://upload.indiacode.nic.in/showfile?actid=AC_RJ_83_1129_00001_00001_1563516015325&filename=the_rajasthan_panchayati_raj_act%2C_1994.pdf&type=actfile"
     for number in range(1, 31):
-        assert parallel_items[f"RPO-PS-{number:03d}"]["source_url"] == panchayat_act_url
+        item = parallel_items[f"RPO-PS-{number:03d}"]
+        assert item["source_url"] == panchayat_act_url
+        assert item["source_evidence"].startswith("S2 —"), item["one_liner_id"]
+
+    panchayati_note = (ROOT / "docs" / "study-notes" / "rajasthan-polity" / "panchayati-raj.md").read_text(encoding="utf-8")
+    assert "**S1 — Institute of Governance and Panchayati Raj" in panchayati_note
+    assert "**S2 — Government of India, India Code." in panchayati_note
+    panchayat_rows = [line for line in panchayati_note.splitlines() if line.startswith("| RPO-PS-")]
+    assert len(panchayat_rows) == 30
+    assert all("| S2 — " in line for line in panchayat_rows)
 
 
 def test_2026_12_02_hada_005_is_a_distinct_duration_fact_after_semantic_review():
