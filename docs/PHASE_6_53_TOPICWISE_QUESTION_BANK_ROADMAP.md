@@ -769,3 +769,12 @@ The offline bundle is expected to contain 700 unique candidates: Chapter 2=399, 
 ## 2026-12-02 — Rajasthan gap batch 6 (Phase 6.56)
 
 Added 43 source-attributed Hindi Q→A drafts to five existing empty concepts: Haldighati, Major Dams, Zila Parishad, Ghoomar and Cooperatives. Details in [batch 6 source audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-6.md). Expected offline inventory 820; all additions NEEDS_REVIEW; no phase transition.
+
+
+## 2026-12-02 — Batch 5 official-source follow-up and railway locator correction
+
+- Current verified main base for this audit: cdfcc9cc8f9f2a96673a964ba508e378b90a2b46. The 820-candidate Batch 6 is already on main; no count-fix or Zila Parishad semantic work is replayed.
+- Corrected RECO-RR-018/019 to printed p.162 and preserved RECO-RR-011–013 on p.161; regression coverage checks exact locators/status. No new candidate or concept ID.
+- Tourism excerpts retain Bundi/Kota date conflicts without promoting a disputed year; the 2027 Desert Festival card is an as-of 2026-12-02 18–20 February snapshot. Economic Review screenshot rendering failed for its 26.3 MB PDF; visual QA remains open.
+- Inventory 820, 69/137 candidate-bearing concepts, 68 without candidate references. All drafts NEEDS_REVIEW; live DB NOT_QUERIED.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. After exact-head CI/APK checks, the next content unit is the next five distinct empty concept IDs only.
