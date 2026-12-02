@@ -42,7 +42,7 @@ Locator: PDF p.3, “Location”, “Administrative Set-up” table and “Clima
 
 **S6 — Government of India, India Code.** *The Rajasthan Panchayati Raj Act, 1994*.  
 URL: https://upload.indiacode.nic.in/showfile?actid=AC_RJ_83_1129_00001_00001_1563516015325&filename=the_rajasthan_panchayati_raj_act%2C_1994.pdf&type=actfile  
-Locators: sections 10(1)–(2), 13(1)–(2), 28(1), 33, 34(1), 51, 54(1), 55(1)–(2), 79(1), 81(1); Second Schedule Parts I, II, IV, VI, XII, XIV, XVIII, XIX, XX, XXIV and XXV. Used for the 30 Panchayat Samiti candidates. This hosted Act text still requires a latest-amendment/rules check before independent legal acceptance.
+Locators: sections 10(1)–(2), 13(1)–(2), 28(1), 33, 34(1), 51, 54(1), 55(1)–(2), 79(1), 81(1); Second Schedule Parts I, II, IV, VI, XII, XIV, XVIII, XIX, XX, XXIV and XXV. Used for the 30 Panchayat Samiti candidates. This hosted Act text still requires a latest-amendment/rules check before independent legal acceptance. All 30 RPO-PS records use this complete official Act URL verbatim.
 
 **S7 — Department of Tourism, Government of Rajasthan.** “Fairs and Festivals”.  
 URL: https://www.tourism.rajasthan.gov.in/fairs-and-festivals.html  
