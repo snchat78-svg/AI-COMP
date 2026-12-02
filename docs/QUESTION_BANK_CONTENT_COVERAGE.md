@@ -241,3 +241,10 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - Replaced the overlapping Hada lineage wording in HIS-HAD-005 with the separately sourced “several centuries” duration fact. Updated all 30 RPO-PS source URLs to the complete official India Code Act file; exact section/schedule locators remain in each item's evidence.
 - Exact normalized stem collisions remain 0. A manual highest-overlap semantic shortlist and decisions are recorded in the batch source note. All 77 remain NEEDS_REVIEW.
 - Live DB remains NOT_QUERIED; no production import/migration, official exam-specific syllabus mapping, reviewer approval, VERIFIED/PYQ promotion or publication.
+
+
+## 2026-12-02 — Batch 5 official-source follow-up and locator correction
+
+- Official text excerpts S2–S4 and S7–S8 were rechecked. Conflicting Bundi/Kota years remain excluded from candidate facts; the Desert Festival 2027 card is 18–20 February as shown on 02-12-2026.
+- Economic Review 2025-26 text confirms printed p.154 road tables/Figure 7.5, p.155 road-project facts and p.161 general Railways content. The later Railway Infrastructural Development and Technological Advancement & Safety sections are printed p.162; the canonical candidate locators RECO-RR-018/019 were corrected accordingly.
+- The 26.3 MB PDF's relevant screenshot rendering failed; visual page-image QA remains open. No candidate status/count changed: 777 unique drafts, 64/137 concepts candidate-bearing, 73 without candidates, every candidate NEEDS_REVIEW; live DB NOT_QUERIED.
