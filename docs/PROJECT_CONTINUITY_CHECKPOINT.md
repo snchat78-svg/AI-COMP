@@ -201,6 +201,18 @@ The diagnostic URL compatibility fix reached main as `f49511a3ebca0a875c4ba8bae3
 No official source currently passes both TCP connectivity and certificate-validated TLS. The workflow failure is evidence of the real source-network blocker, not a failure of the fixed diagnostic URL. Keep Phase 2.2 BLOCKED, Phase 6.56 IN_PROGRESS and Phase 6.57 PLANNED. Candidate `rssb-cet-graduation-2026-candidate-20261026-01` remains `REVIEW_PENDING`; no official PDF bytes/SHA-256 have been verified. Next task: restore or identify an approved, reachable official HTTPS route, then fetch and independently review the exact PDF and complete syllabus inventory.
 
 
+## Latest GitHub-hosted official-source reachability audit — 2 December 2026
+
+The latest scheduled source pipeline was checked against exact main SHA `f66e7a5441b0696eb976ca5eb209e0ba5f140f16`:
+
+- [Source-research run #46702153637](https://github.com/snchat78-svg/AI-COMP/actions/runs/46702153637), 1 December 2026 17:21–17:22 UTC, failed closed. DNS resolved for RSSB, legacy RSSB and RPSC, but all three IPv4 TCP probes timed out; RPSC IPv6 TCP also failed. TLS was **NOT_REACHED** because TCP did not connect. The fixed `example.com` control and `recruitment.rajasthan.gov.in` control passed IPv4 TCP/TLS; Land Revenue, Jan Soochna and Board question-paper controls timed out, and `www.rsmssb` DNS failed. This is a mixed, host-specific reachability pattern; it does **not** prove explicit IP blocking or permission to bypass access controls.
+- Registry sync reported 2 conducting bodies, 12 exams, 22 paper categories and 3 registered sources; the run persisted **0 paper candidates**.
+- [Paper-processing run #46723794075](https://github.com/snchat78-svg/AI-COMP/actions/runs/46723794075) completed with 0 extracted question candidates and 0 failures. [Answer-key run #46746435793](https://github.com/snchat78-svg/AI-COMP/actions/runs/46746435793) completed with 0 selected candidates, 0 matched pairs and 0 failures. Both are empty-queue no-ops, not ingestion/verification success.
+- The older open [PR #129](https://github.com/snchat78-svg/AI-COMP/pull/129) is not reusable: it is non-mergeable from an old base and proposes the earlier timestamp-cursor implementation/migration 0031. Current main already contains the newer revision-ordered delta API/cache and migration 0035; migration 0031 is already used by Ahar-Banas content. Do not rebase or replay PR #129 over current main. It remains open pending maintainer closure.
+- Full evidence and the exact safe next step are in [PHASE_2_2_SOURCE_REACHABILITY_AUDIT_2026-12-02.md](PHASE_2_2_SOURCE_REACHABILITY_AUDIT_2026-12-02.md).
+
+**Gate unchanged:** Phase 2.2 BLOCKED; Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 BLOCKED. Keep certificate validation, robots and source-use restrictions intact. The next operational task is to obtain an approved/reachable official HTTPS route and then rerun the existing discovery pipeline; require nonzero real paper candidates and independently inspected document bytes/hash before processing or answer-key pairing.
+
 ## User-confirmed Question Bank behaviour — 26 October 2026
 
 Read [QUESTION_BANK_PRODUCT_CONTRACT.md](QUESTION_BANK_PRODUCT_CONTRACT.md) before changing Question Bank code.
