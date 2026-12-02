@@ -248,3 +248,11 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - Added 43 candidates to five existing concepts: Haldighati 8, Major Dams 12, Zila Parishad 8, Ghoomar 6 and Cooperatives 9. New offline inventory: 820; subject totals 438/103/122/70/87.
 - Candidate refs 69/137; 68 concepts remain empty; CSV refs 821 due one related reference. Exact normalized collisions against previous 777 candidates and within batch are 0. All new records NEEDS_REVIEW.
 - No live DB import, exam mapping, independent approval, VERIFIED/PYQ promotion or phase transition. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
+
+
+## 2026-12-02 — Batch 5 source follow-up and Batch 6 exact-main CI repair
+
+- Current offline inventory is 820 unique candidates after Batch 6: History 438, Geography 103, Polity 122, Art & Culture 70, Economy 87; candidate references exist in 69/137 concepts and 68 remain without candidate references. This is Git/offline content, not live DB data.
+- Batch 5 source follow-up retained conflicting Bundi/Kota dates as unresolved and recorded the Desert Festival 2027 card as an as-of 2026-12-02 snapshot. Economic Review rail locators were corrected: RECO-RR-018/019 printed p.162; RECO-RR-011–013 printed p.161.
+- The exact-main backend workflow for Batch 6 (SHA 015457f32eaf8f4491c58ef5d407b5da41a58160) failed because four integrity tests still asserted the previous 777-item bundle and pre-Batch-6 subject totals; 696 tests passed, 4 failed, 14 warnings. A same-phase fix updates those expectations to 820 and adds a locator regression test. Exact-main Flutter workflow 46815436666 was still in progress at last check.
+- All candidates remain NEEDS_REVIEW; live DB NOT_QUERIED; no exam-specific official syllabus mapping or independent reviewer approval. The large Economic Review PDF visual gate remains open.
