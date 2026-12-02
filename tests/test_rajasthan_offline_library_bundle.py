@@ -655,7 +655,7 @@ def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts
             assert item["source_evidence"].strip()
     all_items = [*json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
                  *json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8")),
-                 *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))]
+                 *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))["items"]]
     stems = [_normalise(item["question_text"]) for item in all_items]
     assert len(stems) == 845
     assert len(stems) == len(set(stems))
