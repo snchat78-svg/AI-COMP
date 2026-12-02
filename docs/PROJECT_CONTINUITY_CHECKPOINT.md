@@ -1296,3 +1296,13 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - No live DB query/import, production migration, official exam-syllabus mapping, independent review, VERIFIED/PYQ promotion or phase transition.
 - Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
 - Next: complete exact-final-main CI/APK inspection, then select the next five empty concepts from the current CSV and continue Phase 6.56 without replaying these five.
+
+
+## 2026-12-02 — Batch 7 corrected main-tree restoration and CI checkpoint
+
+- Current main HEAD: 290a7dd9e4fd6ee60c98f5f4d5093fb90bee6b3c. User explicitly requested direct main work. PR #144 merged earlier; #145/#146 remain stale/diverged from cdfcc9 and are not blockers.
+- Batch 7 content is present on main: HIS-MEW/MAR/AMJ/BIK/JAI-001–005 (25 candidates) under five existing empty concepts. Content assets and notes were restored onto the current main tree in commit 7bab7c339ca706acb68cb5abdc8ded8bd7e3b5e3 after detecting a stale-tree documentation commit; the regression test was corrected in 96c7df00715fdf5611b99f34dcb57bef2cfe8ed8; CSV ten-column shape was repaired and tested in 43805b9ce29c641040852987974f8943ed75d86a; Flutter expected counts were updated in 290a7dd9e4fd6ee60c98f5f4d5093fb90bee6b3c.
+- Current inventory verified from main: History parallel 64, total offline 845; subject totals History 463, Geography 103, Polity 122, Art & Culture 70, Economy 87; 74/137 concepts candidate-bearing and 63 without candidates. Coverage CSV remains 10 columns; target rows 5 each. All drafts NEEDS_REVIEW.
+- Exact-head Backend [46818735290](https://github.com/snchat78-svg/AI-COMP/actions/runs/46818735290) passed 703 tests/14 warnings and API container build. Exact-head Flutter [46818735433](https://github.com/snchat78-svg/AI-COMP/actions/runs/46818735433) has analysis and 43 mobile tests passed; APK build/verification/upload still in progress. Do not report APK until verified.
+- No live DB query/import, production migration, official exam syllabus mapping or independent review. Jaipur capital-year draft HIS-AMJ-005 needs independent corroboration. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+- Next: inspect final APK artifact; then choose the next five zero-candidate concepts from the latest coverage CSV only.
