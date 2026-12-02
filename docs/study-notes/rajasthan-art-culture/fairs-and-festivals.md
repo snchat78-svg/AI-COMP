@@ -43,3 +43,8 @@ URL: https://www.tourism.rajasthan.gov.in/jaisalmer.html
 - 18–20 February 2027 की तारीखें पोर्टल पर 02-12-2026 को दिखीं; यह बदलने योग्य event data है। कार्यक्रम-वार समय/स्थल या अंतिम दिनवार schedule का दावा नहीं।
 - यह केवल मरु महोत्सव का पहला pass है; मेले एवं त्योहार parent topic के अन्य सभी concepts की coverage अभी शेष है।
 - सभी candidates `NEEDS_REVIEW`; actual PYQ नहीं।
+
+
+### 2026-12-02 — official-source text follow-up
+
+Rajasthan Tourism के “Fairs and Festivals” और “Jaisalmer” official excerpts 2027 card पर 18–20 फरवरी 2027, Jaisalmer, Tourism Department, तीन-दिवसीय आयोजन और सामान्य जनवरी–फरवरी समय का समर्थन करते हैं। यह 02-12-2026 की बदलने योग्य date snapshot है; final day-wise schedule का दावा नहीं। RAC-DF-001–010 सभी NEEDS_REVIEW रहेंगे।
