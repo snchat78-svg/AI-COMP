@@ -23,12 +23,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_777_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_820_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 399
-    assert len(history_parallel) == 31
-    assert len(parallel) == 347
-    assert len(history) + len(history_parallel) + len(parallel) == 777
+    assert len(history_parallel) == 39
+    assert len(parallel) == 382
+    assert len(history) + len(history_parallel) + len(parallel) == 820
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -49,7 +49,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_777_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 777
+    assert len({item["one_liner_id"] for item in items}) == 820
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -63,7 +63,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 777
+    assert len(stems) == 820
     assert len(stems) == len(set(stems))
 
 
@@ -85,10 +85,10 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     _, _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
-        "राजस्थान भूगोल": 91,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 114,
-        "राजस्थान कला एवं संस्कृति": 64,
-        "राजस्थान अर्थव्यवस्था": 78,
+        "राजस्थान भूगोल": 103,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 122,
+        "राजस्थान कला एवं संस्कृति": 70,
+        "राजस्थान अर्थव्यवस्था": 87,
     }
 
 
@@ -598,5 +598,10 @@ def test_2026_12_02_parallel_gap_batch_6_adds_five_existing_concepts():
         assert domain in item["source_url"] and item["source_evidence"].strip()
         assert item["subject"] and item["topic"] and item["subtopic"]
     assert "1986" in parallel_items["RGEO-DAM-010"]["answer_text"]
-    assert "Section 84(2)" in parallel_items["RPO-ZP-007"]["source_evidence"]
+    assert "Section 35(1)(f)" in parallel_items["RPO-ZP-003"]["source_evidence"]
+    assert "Section 35(1)(i)" in parallel_items["RPO-ZP-004"]["source_evidence"]
+    assert "Section 35(1)(j)" in parallel_items["RPO-ZP-005"]["source_evidence"]
+    assert "Section 47" in parallel_items["RPO-ZP-006"]["source_evidence"]
+    assert "Section 57" in parallel_items["RPO-ZP-007"]["source_evidence"]
+    assert "Section 82(2)" in parallel_items["RPO-ZP-008"]["source_evidence"]
     assert "December 2025" in parallel_items["RECO-COOP-001"]["source_evidence"]

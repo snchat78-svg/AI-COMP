@@ -1263,3 +1263,10 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Added 43 drafts under Haldighati (8), Major Dams (12), Zila Parishad (8), Ghoomar (6), Cooperatives (9); no new hierarchy. Expected bundle 820; subject totals 438/103/122/70/87; candidate refs 69/137, 68 empty; CSV refs 821.
 - Exact normalized duplicates vs prior 777 and within batch are both 0. All drafts NEEDS_REVIEW; live DB NOT_QUERIED. Source details and caveats: `RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-6.md`.
 - Batch 6 exact-head CI/APK pending. Official exam syllabus, independent review, current Act/Rules audit, live DB migration/import and authenticated mobile E2E remain open. No phase transition.
+
+
+## 2026-12-02 — Batch 6 CI diagnosis and correction
+
+- Exact-head backend run on `015457f32eaf8f4491c58ef5d407b5da41a58160` failed four stale inventory assertions: history-parallel 31→39, parallel 347→382, total 777→820 and subject totals. 696 other tests passed.
+- Corrected the Python inventory assertions and semantically reworked all eight RPO-ZP items to remove near-duplicates with existing Panchayat Samiti facts. The new facts cite Act Sections 11/35/47/57/82; all remain NEEDS_REVIEW.
+- Initial batch-6 Flutter analysis and mobile tests passed; exact corrected-head backend and Flutter/APK checks still required.

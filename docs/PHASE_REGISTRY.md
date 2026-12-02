@@ -1033,3 +1033,10 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 - Expected inventory 820; subject totals 438/103/122/70/87; 69/137 candidate-bearing concepts and 68 empty; CSV refs 821 due one related-concept link. Exact normalized duplicates against previous 777 and within batch: 0.
 - All 43 remain NEEDS_REVIEW; live DB NOT_QUERIED. Act amendments/Rules and independent review, exam syllabus mapping, live DB import and authenticated mobile E2E remain open. Batch 6 exact-head CI pending.
 - No phase transition: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
+
+
+## 2026-12-02 — Batch 6 correction pass
+
+- First batch-6 backend run found four stale count assertions (old 777/31/347 inventory); 696 tests passed. Corrected counts to the 820-item bundle and updated the Python subject totals.
+- Semantic review replaced the eight initially drafted Zila Parishad rows because several duplicated Panchayat Samiti statutory learning points. Revised ZP questions use Sections 11/35/47/57/82 and remain NEEDS_REVIEW.
+- Flutter analysis/mobile tests passed on the preceding batch-6 commit; corrected exact-head backend and Flutter CI must pass before acceptance.

@@ -53,3 +53,10 @@ Chronological record of bounded development increments. Canonical phase status i
 - Updated assets, concept notes, source audit, coverage CSV/snapshot and Python/Flutter regression tests in one mainline increment. No new taxonomy; no Dairy Cooperatives duplication.
 - Expected bundle 820; subject totals 438/103/122/70/87; 69/137 concepts have candidate references and 68 remain empty; CSV refs 821. Exact normalized duplicate stems vs the previous 777 and within batch are both 0.
 - All new records NEEDS_REVIEW; DB NOT_QUERIED. Batch6 exact-head CI pending; 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58/2.2 BLOCKED.
+
+
+## 2026-12-02 — Batch 6 correction
+
+- Backend CI on `015457f32eaf8f4491c58ef5d407b5da41a58160`: 4 failed tests were stale count expectations; 696 passed. Updated all expected totals to the 820-candidate inventory.
+- Replaced the semantically overlapping Zila Parishad questions with provisions from Sections 11/35/47/57/82. All are still NEEDS_REVIEW; latest legal amendment audit pending.
+- Flutter analysis/mobile tests passed on the first batch-6 commit. Corrected-head CI is pending.
