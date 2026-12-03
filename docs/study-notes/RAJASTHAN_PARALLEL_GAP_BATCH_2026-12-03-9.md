@@ -21,7 +21,7 @@
 ## Evidence register
 
 - **S1 — District & Sessions Court, Bundi:** https://bundi.dcourts.gov.in/about-department/history/ — “History”, first paragraph; “Earlier phase (before 1898 A.D.)”, paragraphs 1–2. Hada/Chauhan relation, Prabandh Sar and Mulki Haqim.
-- **S2 — District & Sessions Court, Kota:** https://kota.dcourts.gov.in/about-department/history/ — “History”, first paragraph (Rao Deva Hada founded Bundi/Hadoti; Rao Ratan Singh gave Kota to Madho Singh during Jahangir’s reign), second paragraph (the four Hadoti districts).
+- **S2 — District & Sessions Court, Kota:** https://kota.dcourts.gov.in/about-department/history/ — “History”, first paragraph (Rao Deva Hada founded Bundi/Hadoti; Bundi’s Rao Ratan Singh gave Kota to Madho Singh during Jahangir’s reign), second paragraph (the four Hadoti districts).
 - **S3 — Rajasthan Legislative Assembly:** https://assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx — “History of Legislature in Rajasthan” → “Origin & Growth”, paragraph 2. The 25 March 1948 Union of Rajasthan, its nine constituent states, Kota as capital and initial office-holders.
 - **S4 — Rajasthan Tourism, Bundi:** https://www.tourism.rajasthan.gov.in/bundi.html — “Chhatr Mahal”, paragraph 2; “State Museum, Bundi: An Introduction”, paragraph 2. Chitrashala and Kota/Bundi miniature schools.
 - **S5 — Rajasthan Tourism, Kota:** https://www.tourism.rajasthan.gov.in/kota.html — “Rao Madho Singh Museum”, paragraph 1. Museum inside Garh Palace and Kota-school miniatures.
