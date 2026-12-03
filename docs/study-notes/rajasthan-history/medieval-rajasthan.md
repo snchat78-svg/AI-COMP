@@ -1,6 +1,6 @@
 # राजस्थान इतिहास — मध्यकालीन राजस्थान: पाँच रियासतों के महत्वपूर्ण तथ्य
 
-25 Hindi One-Liners; all NEEDS_REVIEW. Source register, exact locators and review limits are recorded below.
+36 Hindi One-Liners; all NEEDS_REVIEW. Source register, exact locators and review limits are recorded below.
 
 ## मेवाड़
 | ID | प्रश्न | उत्तर | स्रोत |
@@ -65,3 +65,36 @@ Two records had source_url values pointing to a different source than the source
 - **HIS-AMJ-005:** source_url now points to S7, the Rajasthan Tourism Heritage Walk PDF, matching its printed p.2 locator. The PDF could not be retrieved in this audit; the fact remains NEEDS_REVIEW and requires independent corroboration.
 - **HIS-BIK-005:** source_url now points to S5, the ULB Bikaner official “History/City Profile” page, matching paragraph 2. The live page text explicitly states integration into Rajasthan on 30-3-1949 (checked 2026-12-02).
 The Udaipur and Jodhpur official tourism pages were retrieved: Udaipur founding at 1553 and Gogunda capital/coronation details; Jodhpur Ranisar-Padmasar 1459 attribution, Jaswant Thada dedication and Ghantaghar patronage are present under the named headings. This confirms source-to-locator consistency for those page excerpts, not independent historical review. All 25 candidates remain NEEDS_REVIEW.
+
+
+## बूंदी एवं कोटा
+
+**Concept ID:** `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota`  
+**स्थिति:** 11 AI-authored Hindi Q&A drafts; सभी `NEEDS_REVIEW`। विवादित रियासत-विभाजन/स्थापना-वर्ष शामिल नहीं किए गए हैं।
+
+| ID | प्रश्न | उत्तर | स्रोत |
+|---|---|---|---|
+| HIS-BK-001 | हाड़ौती नाम का संबंध किस राजपूत वंश-शाखा से बताया गया है? | हाड़ा राजपूतों से; बूंदी जिला न्यायालय उन्हें चौहान वंश की शाखा बताता है। | S1 |
+| HIS-BK-002 | हाड़ौती के वर्तमान क्षेत्र में कौन-कौन से चार जिले शामिल हैं? | बूंदी, बारां, झालावाड़ और कोटा। | S2 |
+| HIS-BK-003 | 25 मार्च 1948 को उद्घाटित संयुक्त राजस्थान में कौन-सी नौ रियासतें शामिल थीं? | बांसवाड़ा, बूंदी, डूंगरपुर, झालावाड़, किशनगढ़, प्रतापगढ़, शाहपुरा, टोंक और कोटा। | S3 |
+| HIS-BK-004 | 25 मार्च 1948 को उद्घाटित संयुक्त राजस्थान की राजधानी किस रियासत को बनाया गया था? | कोटा रियासत को। | S3 |
+| HIS-BK-005 | 25 मार्च 1948 के संयुक्त राजस्थान में कोटा नरेश को कौन-सा पद दिया गया था? | राजप्रमुख; उसी चरण में श्री गोकुल लाल असावा मुख्यमंत्री नियुक्त हुए थे। | S3 |
+| HIS-BK-006 | बूंदी के गढ़ महल में चित्रशाला किस महल के भीतर स्थित है? | छत्र महल के भीतर। | S4 |
+| HIS-BK-007 | बूंदी की चित्रशाला किस शासक के आदेश से बनवाई गई थी? | राजा उम्मेद सिंह के आदेश से। | S4 |
+| HIS-BK-008 | बूंदी के राजकीय संग्रहालय में किन दो शैलियों की लघुचित्रकला प्रदर्शित है? | कोटा और बूंदी शैली की लघुचित्रकला। | S4 |
+| HIS-BK-009 | कोटा शैली की राजपूत लघुचित्रकृतियों का प्रमुख संग्रह किस संग्रहालय में है? | राव माधो सिंह संग्रहालय में; यह कोटा के गढ़ महल के भीतर स्थित है। | S5 |
+| HIS-BK-010 | बूंदी की 1880 ई. की संहिताबद्ध विधि-पुस्तक का नाम क्या था? | ‘प्रबंध सार’ (Prabandh Sar); इसे दीवान गंगा सहाय ने लिखा था। | S1 |
+| HIS-BK-011 | बूंदी राज्य में महाराव के अधीन सर्वोच्च न्यायालय किस नाम से जाना जाता था? | मुल्की हाकिम (Mulki Haqim)। | S1 |
+
+### स्रोत रजिस्टर — बूंदी एवं कोटा
+- S1 — District & Sessions Court, Bundi: https://bundi.dcourts.gov.in/about-department/history/ — “History”, पहला अनुच्छेद; “Earlier phase (before 1898 A.D.)”, अनुच्छेद 1–2। हाड़ा/चौहान संबंध, प्रबंध सार और मुल्की हाकिम।
+- S2 — District & Sessions Court, Kota: https://kota.dcourts.gov.in/about-department/history/ — “History”, दूसरा अनुच्छेद; हाड़ौती के चार वर्तमान जिलों की सूची।
+- S3 — Rajasthan Legislative Assembly: https://assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx — “History of Legislature in Rajasthan” → “Origin & Growth”, अनुच्छेद 2; 25 मार्च 1948 का संयुक्त राजस्थान, नौ रियासतें, कोटा राजधानी और तत्कालीन पद।
+- S4 — Rajasthan Tourism, Bundi: https://www.tourism.rajasthan.gov.in/bundi.html — “Chhatr Mahal”, अनुच्छेद 2; “State Museum, Bundi: An Introduction”, अनुच्छेद 2।
+- S5 — Rajasthan Tourism, Kota: https://www.tourism.rajasthan.gov.in/kota.html — “Rao Madho Singh Museum”, अनुच्छेद 1।
+
+**तथ्य-संघर्ष/बहिष्करण:** कोटा के बूंदी से अलग राज्य बनने का वर्ष सरकारी/पर्यटन पृष्ठों पर 1579, 1624 और 1631 के रूप में अलग-अलग मिलता है। इसलिए कोई भी अलगाव-वर्ष Q&A में नहीं जोड़ा गया। बूंदी/कोटा स्थापना-वर्षों में भी स्रोत-अंतर है; उन्हें भी इस batch से बाहर रखा। यह दर्ज करना स्वयं विवाद का समाधान नहीं है।
+
+**Coverage checklist:** हाड़ौती की पहचान/क्षेत्र, 1948 के संयुक्त राजस्थान में कोटा की भूमिका, बूंदी की चित्रशाला/संग्रहालय, कोटा संग्रहालय और बूंदी की प्रारंभिक विधि-न्याय व्यवस्था के उच्च-स्तरीय तथ्य शामिल। अभी भी शेष: राजवंशीय उत्तराधिकार/शासन-क्रम, प्रमुख युद्ध-संधियाँ, प्रशासन/राजस्व, दुर्गों का कालक्रम, प्रमुख शासकों के स्रोत-सम्मत योगदान, और लागू RPSC/RSSB syllabus mapping। अतः उपविषय पूर्ण नहीं है।
+
+**Review limits:** locator और question wording की automated checks जोड़ी गई हैं; स्वतंत्र इतिहास-समीक्षा, syllabus mapping, live DB query/import और reviewer approval बाकी हैं।

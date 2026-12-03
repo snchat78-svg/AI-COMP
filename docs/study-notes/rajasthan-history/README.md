@@ -25,7 +25,7 @@
 | 14 | Medieval Rajasthan | आमेर-जयपुर | `catalog.rajasthan_history_medieval_rajasthan_amber_jaipur` | HIS-AMJ-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#आमेर-जयपुर) |
 | 15 | Medieval Rajasthan | बीकानेर | `catalog.rajasthan_history_medieval_rajasthan_bikaner` | HIS-BIK-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#बीकानेर) |
 | 16 | Medieval Rajasthan | जैसलमेर | `catalog.rajasthan_history_medieval_rajasthan_jaisalmer` | HIS-JAI-001–005 (5 drafts); all NEEDS_REVIEW; [notes](medieval-rajasthan.md#जैसलमेर) |
-| 17 | Medieval Rajasthan | Bundi and Kota | `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota` | NOT STARTED |
+| 17 | Medieval Rajasthan | Bundi and Kota | `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota` | [HIS-BK-001–011 (11 drafts)](medieval-rajasthan.md#बूंदी-एवं-कोटा); all NEEDS_REVIEW; disputed dates excluded |
 | 18 | Battles and Treaties | Battle of Khanwa | `catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa` | NOT STARTED |
 | 19 | Battles and Treaties | Battle of Haldighati | `catalog.rajasthan_history_battles_and_treaties_battle_of_haldighati` | NOT STARTED |
 | 20 | Battles and Treaties | Battle of Dewair | `catalog.rajasthan_history_battles_and_treaties_battle_of_dewair` | NOT STARTED |
