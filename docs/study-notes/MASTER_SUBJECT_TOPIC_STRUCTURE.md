@@ -85,7 +85,7 @@
 | 3 | आमेर-जयपुर — Amber-Jaipur | `catalog.rajasthan_history_medieval_rajasthan_amber_jaipur` | मसौदा शुरू नहीं |
 | 4 | बीकानेर — Bikaner | `catalog.rajasthan_history_medieval_rajasthan_bikaner` | मसौदा शुरू नहीं |
 | 5 | जैसलमेर — Jaisalmer | `catalog.rajasthan_history_medieval_rajasthan_jaisalmer` | मसौदा शुरू नहीं |
-| 6 | बूंदी एवं कोटा — Bundi and Kota | `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota` | मसौदा शुरू नहीं |
+| 6 | बूंदी एवं कोटा — Bundi and Kota | `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota` | HIS-BK-001–011 (11 drafts); NEEDS_REVIEW; [notes](rajasthan-history/medieval-rajasthan.md#बूंदी-एवं-कोटा) |
 
 #### 4. युद्ध एवं संधियाँ — Battles and Treaties
 

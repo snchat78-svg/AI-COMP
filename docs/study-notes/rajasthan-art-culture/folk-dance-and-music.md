@@ -16,3 +16,26 @@
 **S2 — Rajasthan Tourism:** UDAIPUR Cultural Programme, G20 Sherpa brief. https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/office-order-circulars/G20_Sherpa_Meeting.pdf
 
 **Review limits:** S1 is a 2025 competition rubric, not a complete ethnographic history or survey of regional styles. No historical-origin claim is included. Independent folk-dance review pending.
+
+
+## उपविषय — भवाई
+
+**Concept ID:** `catalog.rajasthan_art_and_culture_folk_dance_and_music_bhavai`  
+**Hierarchy:** राजस्थान कला एवं संस्कृति → लोक नृत्य एवं संगीत → भवाई  
+**इस pass में:** RAC-BHAV-001–005; पाँच हिंदी Q→A drafts; सभी `NEEDS_REVIEW`।
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| RAC-BHAV-001 | भारतीय लोक कला मंडल के विवरण में भवाई को किस प्रकार का लोकनृत्य बताया गया है? | संतुलन-आधारित (balancing) लोकनृत्य। | S4b — Jawahar Kala Kendra / Bhartiya Lok Kala Mandal, “Folk Dance Repertory”, BHAVAI अनुच्छेद, HTML पंक्ति 14; 2026-12-03। |
+| RAC-BHAV-002 | भवाई नृत्य में नर्तक सिर पर किस वस्तु के ऊपर बर्तन संतुलित करता है? | सिर पर रखे टम्बलर (गिलास/आधार) के ऊपर कई बर्तन। | S4b — वही स्रोत, “FOLK DANCES — BHAVAI”, HTML पंक्ति 14; 2026-12-03। |
+| RAC-BHAV-003 | राजस्थान Foundation के अनुसार भवाई लोकनृत्य कौन प्रस्तुत करते हैं? | पुरुष और महिलाएँ, दोनों। | S4a — Rajasthan Foundation, “Dance forms of Rajasthan” → “Bhavai Folk Dance”, अनुच्छेद; HTML पंक्ति 75; 2026-12-03। |
+| RAC-BHAV-004 | राजस्थान Foundation भवाई से जुड़े किन समुदायों के नाम देता है? | कालबेलिया, जाट, मीणा, भील और कुम्हार समुदाय। | S4a — वही स्रोत, “Bhavai Folk Dance”, HTML पंक्ति 75; 2026-12-03। |
+| RAC-BHAV-005 | भारतीय लोक कला मंडल के विवरण में भवाई किन सीमावर्ती क्षेत्र की जनजातियों से जुड़ा बताया गया है? | राजस्थान और गुजरात की सीमा पर रहने वाली विभिन्न जनजातियों से। | S4b — Jawahar Kala Kendra / Bhartiya Lok Kala Mandal, “Folk Dance Repertory”, BHAVAI अनुच्छेद, HTML पंक्ति 14; 2026-12-03। |
+
+**S4a — Rajasthan Foundation:** “Dance forms of Rajasthan” → “Bhavai Folk Dance”.  
+URL: https://foundation.rajasthan.gov.in/DanceformsofRajasthan.aspx
+
+**S4b — Jawahar Kala Kendra / Bhartiya Lok Kala Mandal:** “Folk Dance Repertory” → BHAVAI अनुच्छेद.  
+URL: https://jkk.artandculture.rajasthan.gov.in/content/ArtandCulture/en/bhartiya-lok-kala-mandal-udaipur/activities/folk-dance-repertory.html
+
+**Review limits:** घड़ों की संख्या पर Foundation और RBSE के विवरण में मतभेद है; इसलिए संख्या वाले तथ्य को शामिल नहीं किया। JKK भवाई को संतुलन-आधारित नृत्य बताता है और राजस्थान–गुजरात सीमा पर रहने वाली जनजातियों का उल्लेख करता है। क्षेत्रीय लोक-रूपों की independent cultural review शेष; यह full-topic completion नहीं है।

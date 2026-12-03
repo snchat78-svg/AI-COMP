@@ -1,7 +1,8 @@
 # AI-COMP Phase Registry — Single Source of Truth
 **Registry policy:** this is the canonical index for phase identity, status, evidence and next actions. Update it when phases start, change status, merge or validate. Other roadmaps explain details but must not redefine status independently.
 
-**Last verified (phase state):** 2026-12-02 current main HEAD `290a7dd9e4fd6ee60c98f5f4d5093fb90bee6b3c`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Offline bundle: 845 unique candidates across 5 Rajasthan subjects/28 topic groups/137 concepts; 74/137 concepts candidate-bearing, 63 without candidate references; all NEEDS_REVIEW; live DB NOT_QUERIED. Exact-head Backend [46818735290](https://github.com/snchat78-svg/AI-COMP/actions/runs/46818735290) passed 703 tests (14 warnings) and API container build. Exact-head Flutter [46818735433](https://github.com/snchat78-svg/AI-COMP/actions/runs/46818735433): analysis and 43 mobile tests passed; release APK build/verification/upload still running. Do not report APK until artifact is downloaded and inspected.
+**Last verified main code checkpoint:** 2026-12-03 main HEAD `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Main offline bundle before Batch 8: 845 unique. Backend [46822056929](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822056929) 704 passed/14 warnings + API container; Flutter [46822057015](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822057015) analysis + 43 tests + CI APK verification. APK artifact 15576205688 inspected; APK SHA-256 `862a5be43959940ec401b8eb066489902078adbce1eef26bf0fc54e07849ac64`; test-only, Firebase distributable gate skipped. **Current content branch** `daily/2026-12-03-rajasthan-gap-batch-8` (base `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`) adds 29 NEEDS_REVIEW items; offline inventory 874 unique; subject totals 468/109/130/75/92; 79/137 candidate-bearing, 58 empty; CSV refs 875. Exact branch CI pending.
+
 **Repository:** `snchat78-svg/AI-COMP`
 **Persistent content coverage ledger:** [QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md) + [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Restart checkpoint:** [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md)  
@@ -1058,3 +1059,21 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 - Main content commit: a203009975cfeea4692832472b021c39d9b1c790. 25 new Hindi candidates (five each) under five existing empty concepts; History parallel 39→64; total offline candidates 820→845; candidate-bearing concepts 69→74; empty concepts 68→63.
 - Exact-head workflows: Backend 46818276068 and Flutter 46818276048 pending at registry update. Do not claim APK until artifact is inspected.
 - No phase transition: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. All drafts NEEDS_REVIEW; no live DB import, syllabus mapping or independent review.
+
+
+## 2026-12-03 exact-main verification handoff
+
+- Live main: `35de8bd3f1e4c5c1d958e5e4317c0b21f54e235f` (verified ref); exact-head backend run 46822056929 passed 704 tests/14 warnings + API container; exact-head Flutter run 46822057015 passed analysis + 43 tests + release APK build/verification/upload.
+- Inspected artifact 15576205688: ZIP SHA-256 `54bb336a736720d688ec2153b19b796799c40de1cc4a3c4888a1904cca92488c`; contained APK SHA-256 `862a5be43959940ec401b8eb066489902078adbce1eef26bf0fc54e07849ac64`. Firebase distributable gate skipped with placeholder configuration; artifact is not a production distributable.
+- Open PR #145/#146 remain dirty against obsolete base cdfcc9; #129 remains stale/conflicting with main's newer delta/cache implementation. No replay.
+- No phase transition or live DB/content verification. 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED. Next: Chapter 2 official book/syllabus scope audit; add only proven non-duplicate, source-located NEEDS_REVIEW content.
+
+
+## 2026-12-03 — Rajasthan History gap batch 9: बूंदी एवं कोटा
+
+- Continued Phase 6.56 on the existing Batch 8 PR branch; added 11 Hindi source-attributed Q→A drafts HIS-BK-001–011 under `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota`, using District & Sessions Court Bundi/Kota, Rajasthan Legislative Assembly and Rajasthan Tourism pages.
+- Contradictory Kota separation years (1579 / 1624 / 1631) and disputed Bundi/Kota founding dates were excluded. No unsupported historical date was chosen.
+- Offline bundle: **885 unique** (Chapter-2 History 399 + History-parallel 80 + other Rajasthan subject records 406). Subject totals: History 479, Geography 109, Polity 130, Art & Culture 75, Economy 92. Candidate-bearing concepts: 80/137; zero-candidate concepts: 57; CSV references 886 due one existing related-concept cross-reference.
+- Python + Flutter integrity tests now cover aggregate counts, all 11 stable IDs, HTTPS/source locators, one question mark, ≤240-character Q/A, NEEDS_REVIEW status and global normalized duplicate detection.
+- All additions remain NEEDS_REVIEW; live DB remains NOT_QUERIED; official exam-syllabus mapping and independent reviewer approval remain open. No production DB writes/import, migration execution, VERIFIED/PYQ promotion or phase transition.
+- Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact-head backend/Flutter CI and release-mode test APK artifact are pending on this commit.
