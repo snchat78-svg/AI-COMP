@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Previous verified code checkpoint (superseded):** 2026-12-03 — main HEAD `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; exact-main Backend/Flutter checks passed and CI APK inspected (test-only; Firebase distributable gate skipped).n HEAD `d65de23c286117699611138a05ca6793206023af` after PR #143; PR #142 exact-head checks and test APK verified. Latest Phase 6.56 continuation is recorded below.
+**Previous verified code checkpoint (superseded):** 2026-12-03 — main HEAD `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; exact-main Backend/Flutter checks passed and CI APK inspected (test-only; Firebase distributable gate skipped).
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
