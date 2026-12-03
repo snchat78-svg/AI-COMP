@@ -657,7 +657,7 @@ def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts
                  *json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8")),
                  *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))["items"]]
     stems = [_normalise(item["question_text"]) for item in all_items]
-    assert len(stems) == 845
+    assert len(stems) == 874
     assert len(stems) == len(set(stems))
 
 
@@ -739,5 +739,5 @@ def test_2026_12_03_parallel_gap_batch_8_adds_five_existing_concepts():
         assert ledger[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
         assert "NEEDS_REVIEW" in ledger[concept_id]["next_action"]
     source_note = (ROOT / "docs" / "study-notes" / "RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md").read_text(encoding="utf-8")
-    for marker in ("§4.3", "§15(1)", "Folk Dance Repertory", "Desert Circuit", "मुद्रित पृ.12"):
+    for marker in ("§4.3", "§15(1)", "Folk Dance Repertory", "Desert Circuit", "printed p.12"):
         assert marker in source_note
