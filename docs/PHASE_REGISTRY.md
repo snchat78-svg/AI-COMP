@@ -2,6 +2,7 @@
 **Registry policy:** this is the canonical index for phase identity, status, evidence and next actions. Update it when phases start, change status, merge or validate. Other roadmaps explain details but must not redefine status independently.
 
 **Last verified (phase state):** 2026-12-03 current main HEAD `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Offline bundle remains 845 unique candidates across 5 Rajasthan subjects/28 topic groups/137 concepts; 74/137 concepts candidate-bearing, 63 without candidate references; all NEEDS_REVIEW; live DB NOT_QUERIED. Exact-main Backend [46822056929](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822056929) passed 704 tests (14 warnings) and API container build. Exact-main Flutter [46822057015](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822057015) passed analysis, 43 tests, release APK build/verification/upload. APK artifact 15576205688 inspected; APK SHA-256 `862a5be43959940ec401b8eb066489902078adbce1eef26bf0fc54e07849ac64`. CI-only test APK: Firebase distributable gate skipped; placeholder configuration used; not production-ready.
+
 **Repository:** `snchat78-svg/AI-COMP`
 **Persistent content coverage ledger:** [QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md) + [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Restart checkpoint:** [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md)  
