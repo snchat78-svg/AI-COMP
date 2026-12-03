@@ -23,12 +23,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_874_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_885_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 399
-    assert len(history_parallel) == 69
+    assert len(history_parallel) == 80
     assert len(parallel) == 406
-    assert len(history) + len(history_parallel) + len(parallel) == 874
+    assert len(history) + len(history_parallel) + len(parallel) == 885
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -741,3 +741,41 @@ def test_2026_12_03_parallel_gap_batch_8_adds_five_existing_concepts():
     source_note = (ROOT / "docs" / "study-notes" / "RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md").read_text(encoding="utf-8")
     for marker in ("§4.3", "§15(1)", "Folk Dance Repertory", "Desert Circuit", "printed p.12"):
         assert marker in source_note
+
+
+def test_2026_12_03_bundi_kota_history_batch_uses_existing_concept_and_official_locators():
+    _, history_parallel, _, catalogue = _bundle()
+    items = {item["one_liner_id"]: item for item in history_parallel}
+    concept_id = "catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota"
+    ids = {f"HIS-BK-{number:03d}" for number in range(1, 12)}
+    assert ids.issubset(items)
+    assert concept_id in {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    expected_sources = {
+        "HIS-BK-001": ("bundi.dcourts.gov.in", "History"),
+        "HIS-BK-002": ("kota.dcourts.gov.in", "History"),
+        "HIS-BK-003": ("assembly.rajasthan.gov.in", "Origin & Growth"),
+        "HIS-BK-004": ("assembly.rajasthan.gov.in", "capital"),
+        "HIS-BK-005": ("assembly.rajasthan.gov.in", "Rajpramukh"),
+        "HIS-BK-006": ("tourism.rajasthan.gov.in/bundi.html", "Chhatr Mahal"),
+        "HIS-BK-007": ("tourism.rajasthan.gov.in/bundi.html", "Umed Singh"),
+        "HIS-BK-008": ("tourism.rajasthan.gov.in/bundi.html", "Kota and Bundi"),
+        "HIS-BK-009": ("tourism.rajasthan.gov.in/kota.html", "Rao Madho Singh Museum"),
+        "HIS-BK-010": ("bundi.dcourts.gov.in", "Prabandh Sar"),
+        "HIS-BK-011": ("bundi.dcourts.gov.in", "Mulki Haqim"),
+    }
+    for item_id, (source_marker, evidence_marker) in expected_sources.items():
+        item = items[item_id]
+        assert item["concept_id"] == concept_id
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["source_url"].startswith("https://")
+        assert source_marker in item["source_url"]
+        assert evidence_marker.casefold() in item["source_evidence"].casefold()
+        assert item["question_text"].count("?") + item["question_text"].count("？") == 1
+        assert len(item["question_text"]) <= 240
+        assert len(item["answer_text"]) <= 240
