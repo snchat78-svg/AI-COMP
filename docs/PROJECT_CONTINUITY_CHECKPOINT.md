@@ -1326,3 +1326,11 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Chapter 2 remains 399 drafts and DRAFTING / NOT COMPLETE. This increment does not resolve its book-page/syllabus/reviewer gates.
 - Phase states unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
 - Next single task: complete independent source review and official exam-syllabus applicability mapping for the five Batch 8 concepts before selecting another zero-candidate batch.
+
+
+## Current development handoff — 2026-12-03 (Phase 6.56; Batch 9)
+
+- Live main base: `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`. Continue on clean branch `daily/2026-12-03-rajasthan-gap-batch-8`, existing PR #148. The Batch 8 exact head `ff24a2e6940436e05ac5e94d47c4fee9b80e5e08` passed backend tests and API container build; Flutter analysis, 43 tests, test APK build/verification/upload passed. Artifact 15686821695 (digest `sha256:5c8e080ee856d935eed387fe14c936a7e96141e261d713f2b7f079aab03190b6`) is CI-only because the real Firebase distributable gate was skipped.
+- Batch 9 adds HIS-BK-001–011 to the existing Bundi–Kota concept. Offline inventory: 885 unique = Chapter-2 History 399 + History-parallel 80 + other Rajasthan parallel subjects 406. Subject totals 479/109/130/75/92; candidate references in 80/137 concepts, 57 empty; CSV references 886 including one related-concept cross-reference.
+- The conflicting Kota separation dates 1579/1624/1631 and conflicting Bundi/Kota founding dates were excluded. All candidates remain NEEDS_REVIEW. No live DB query/import, reviewer approval, syllabus mapping, VERIFIED/PYQ promotion or production migration.
+- Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Re-run all required exact-head workflows and inspect the new artifact before acceptance. Next: independently review the source passages and complete the remaining medieval-history checklist.

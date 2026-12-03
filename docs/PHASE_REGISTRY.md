@@ -1067,3 +1067,13 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 - Inspected artifact 15576205688: ZIP SHA-256 `54bb336a736720d688ec2153b19b796799c40de1cc4a3c4888a1904cca92488c`; contained APK SHA-256 `862a5be43959940ec401b8eb066489902078adbce1eef26bf0fc54e07849ac64`. Firebase distributable gate skipped with placeholder configuration; artifact is not a production distributable.
 - Open PR #145/#146 remain dirty against obsolete base cdfcc9; #129 remains stale/conflicting with main's newer delta/cache implementation. No replay.
 - No phase transition or live DB/content verification. 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED. Next: Chapter 2 official book/syllabus scope audit; add only proven non-duplicate, source-located NEEDS_REVIEW content.
+
+
+## 2026-12-03 — Rajasthan History gap batch 9: बूंदी एवं कोटा
+
+- Continued Phase 6.56 on the existing Batch 8 PR branch; added 11 Hindi source-attributed Q→A drafts HIS-BK-001–011 under `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota`, using District & Sessions Court Bundi/Kota, Rajasthan Legislative Assembly and Rajasthan Tourism pages.
+- Contradictory Kota separation years (1579 / 1624 / 1631) and disputed Bundi/Kota founding dates were excluded. No unsupported historical date was chosen.
+- Offline bundle: **885 unique** (Chapter-2 History 399 + History-parallel 80 + other Rajasthan subject records 406). Subject totals: History 479, Geography 109, Polity 130, Art & Culture 75, Economy 92. Candidate-bearing concepts: 80/137; zero-candidate concepts: 57; CSV references 886 due one existing related-concept cross-reference.
+- Python + Flutter integrity tests now cover aggregate counts, all 11 stable IDs, HTTPS/source locators, one question mark, ≤240-character Q/A, NEEDS_REVIEW status and global normalized duplicate detection.
+- All additions remain NEEDS_REVIEW; live DB remains NOT_QUERIED; official exam-syllabus mapping and independent reviewer approval remain open. No production DB writes/import, migration execution, VERIFIED/PYQ promotion or phase transition.
+- Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact-head backend/Flutter CI and release-mode test APK artifact are pending on this commit.
