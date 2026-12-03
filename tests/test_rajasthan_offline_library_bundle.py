@@ -763,7 +763,7 @@ def test_2026_12_03_bundi_kota_history_batch_uses_existing_concept_and_official_
         "HIS-BK-005": ("assembly.rajasthan.gov.in", "Rajpramukh"),
         "HIS-BK-006": ("tourism.rajasthan.gov.in/bundi.html", "Chhatr Mahal"),
         "HIS-BK-007": ("tourism.rajasthan.gov.in/bundi.html", "Umed Singh"),
-        "HIS-BK-008": ("tourism.rajasthan.gov.in/bundi.html", "Kota and Bundi"),
+        "HIS-BK-008": ("tourism.rajasthan.gov.in/bundi.html", "miniatures"),
         "HIS-BK-009": ("tourism.rajasthan.gov.in/kota.html", "Rao Madho Singh Museum"),
         "HIS-BK-010": ("bundi.dcourts.gov.in", "Prabandh Sar"),
         "HIS-BK-011": ("bundi.dcourts.gov.in", "Mulki Haqim"),
