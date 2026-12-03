@@ -46,13 +46,13 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 ## Parallel Rajasthan subject lanes — updated 2026-12-03
 
-- Rajasthan History — History asset: **399** candidates (Chapter 2 remains 399); separate dynasty/battle lane: **36** drafts (31 existing + 5 Khanwa). All NEEDS_REVIEW.
-- Rajasthan Geography — **97** candidates, including 6 new soil-property drafts.
+- Rajasthan History — History asset: **399** candidates (Chapter 2 remains 399); separate history-parallel lane: **80** drafts, including 11 new Bundi–Kota candidates. All NEEDS_REVIEW.
+- Rajasthan Geography — **109** candidates, including 6 new soil-property drafts.
 - Rajasthan Polity & Administration — **130** candidates, including 8 State Information Commission drafts.
 - Rajasthan Art & Culture — **75** candidates, including 5 Bhavai drafts.
 - Rajasthan Economy — **92** candidates, including 5 Desert Circuit itinerary drafts (2026-12-03 page snapshot).
-- Offline library contains **137 concepts / 874 unique candidate Q&A**. Subject totals: History 468, Geography 109, Polity 130, Art & Culture 75 and Economy 92. Candidate refs appear in **79/137** concepts; **58** have no candidate refs. CSV reference total 875 due one pre-existing related-concept link. These are Git/offline drafts, not live DB or verified counts.
-- Source note: [Rajasthan parallel gap batch 8](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md). Topic notes: [Khanwa](rajasthan-history/battles-and-treaties.md), [Soils](rajasthan-geography/soils.md), [State Information Commission](rajasthan-polity/state-information-commission.md), [Bhavai](rajasthan-art-culture/folk-dance-and-music.md), [Desert Tourism](rajasthan-economy/desert-tourism.md).
+- Offline library contains **137 concepts / 885 unique candidate Q&A**. Subject totals: History 479, Geography 109, Polity 130, Art & Culture 75 and Economy 92. Candidate refs appear in **80/137** concepts; **57** have no candidate refs. CSV reference total 886 due one pre-existing related-concept link. These are Git/offline drafts, not live DB or verified counts.
+- Source notes: [Rajasthan gap batch 8](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md) and [Rajasthan History gap batch 9](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-9.md). Topic notes: [Khanwa](rajasthan-history/battles-and-treaties.md), [Soils](rajasthan-geography/soils.md), [State Information Commission](rajasthan-polity/state-information-commission.md), [Bhavai](rajasthan-art-culture/folk-dance-and-music.md), [Desert Tourism](rajasthan-economy/desert-tourism.md).
 - All new records remain NEEDS_REVIEW. Official exam-specific syllabus mapping and independent review are not complete; live DB NOT_QUERIED. No production import, VERIFIED/PYQ promotion or production APK claim.
 
 ## First content slice
@@ -289,3 +289,9 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 ## 2026-12-02 — मध्यकालीन राजस्थान batch 7
 
 मेवाड़, मारवाड़, आमेर-जयपुर, बीकानेर और जैसलमेर के पाँच-पाँच (कुल 25) Hindi Q→A drafts existing concept IDs के अंतर्गत जोड़े गए। [Topic note](rajasthan-history/medieval-rajasthan.md) में source register और review limits हैं। सभी NEEDS_REVIEW; कोई PYQ/VERIFIED claim नहीं। History parallel 39→64; offline total 820→845; History 438→463; live DB NOT_QUERIED.
+
+
+## 2026-12-03 — Rajasthan History: बूंदी एवं कोटा (Batch 9)
+
+- Added 11 source-located Hindi drafts HIS-BK-001–011 to the existing “मध्यकालीन राजस्थान → बूंदी एवं कोटा” concept. See [canonical notes](rajasthan-history/medieval-rajasthan.md#बूंदी-एवं-कोटा) and [source/duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-9.md).
+- Offline inventory is now **885** unique candidates; History 479, Geography 109, Polity 130, Art & Culture 75, Economy 92. Candidate refs exist in 80/137 concepts; 57 remain empty. All 11 new items remain NEEDS_REVIEW; no DB publication or phase transition.
