@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Previous verified code checkpoint (superseded):** 2026-12-02 — main HEAD `d65de23c286117699611138a05ca6793206023af` after PR #143; PR #142 exact-head checks and test APK verified. Latest Phase 6.56 continuation is recorded below.
+**Previous verified code checkpoint:** 2026-12-03 — main HEAD `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; exact-main Backend 704 passed and Flutter analysis/43 tests passed; CI test APK inspected (Firebase distributable gate skipped). **Current content branch:** `daily/2026-12-03-rajasthan-gap-batch-8` adds 29 `NEEDS_REVIEW` candidates; inventory 874 unique / 79 of 137 concepts candidate-bearing; exact-head branch CI pending.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1306,3 +1306,23 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Exact-head Backend [46818735290](https://github.com/snchat78-svg/AI-COMP/actions/runs/46818735290) passed 703 tests/14 warnings and API container build. Exact-head Flutter [46818735433](https://github.com/snchat78-svg/AI-COMP/actions/runs/46818735433) has analysis and 43 mobile tests passed; APK build/verification/upload still in progress. Do not report APK until verified.
 - No live DB query/import, production migration, official exam syllabus mapping or independent review. Jaipur capital-year draft HIS-AMJ-005 needs independent corroboration. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
 - Next: inspect final APK artifact; then choose the next five zero-candidate concepts from the latest coverage CSV only.
+
+
+## 2026-12-03 — exact-main CI and APK verification
+
+- Restarted from live main HEAD `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f` (parent `e072ae4a3efb763ce327e5e663dd7b4a3d2bef2e`); required continuity, registry, standard, roadmap, coverage summary/CSV, study-notes README and master hierarchy were reread. The current chapter-2 canonical note and offline asset were checked: 399 chapter-2 candidates (KAL 311, AHB 48, GJ 18, BRT 12, MTS 10), all existing IDs; no new content IDs or taxonomy changes in this verification run.
+- Open PR audit: #145 and #146 remain open, dirty/non-mergeable, both based on obsolete `cdfcc9cc8f9f2a96673a964ba508e378b90a2b46`; #129 is stale and conflicts with the newer mainline revision-ordered delta/cache implementation and migration 0035. None was replayed.
+- Exact-main Backend run [46822056929](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822056929) passed 704 tests (14 warnings) and API container build. Exact-main Flutter run [46822057015](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822057015) passed analysis and 43 tests; release APK build, artifact verification and upload passed.
+- Artifact 15576205688 was downloaded and inspected: ZIP integrity passed; contains `app-release.apk` (54,627,963 bytes). APK SHA-256: `862a5be43959940ec401b8eb066489902078adbce1eef26bf0fc54e07849ac64`; artifact ZIP SHA-256: `54bb336a736720d688ec2153b19b796799c40de1cc4a3c4888a1904cca92488c`. This is a CI test APK only: the real Firebase distributable gate was skipped and the workflow used placeholder Firebase configuration. Do not call it a production/distributable APK.
+- No source content was added in this verification slice; no live DB query/import, production migration, reviewer approval, exam-specific syllabus mapping, VERIFIED/PYQ promotion or phase transition. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+- Next single task: audit Chapter 2's remaining high-yield child-site scope against the official Rajasthan Board book pages 145–149 and current named RPSC/RSSB syllabus documents, then add only source-located, non-duplicate NEEDS_REVIEW facts if a real gap is proven.
+
+
+## Current development handoff — 2026-12-03 (Phase 6.56)
+
+- Current content branch `daily/2026-12-03-rajasthan-gap-batch-8` is based on live main `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`. It adds 29 Hindi candidates under five existing empty catalogue IDs (Khanwa 5, Soils 6, State Information Commission 8, Bhavai 5, Desert Tourism 5); no new taxonomy.
+- Offline candidate inventory after this branch: 874 unique; History 468, Geography 109, Polity 130, Art & Culture 75, Economy 92; 79/137 concepts candidate-bearing and 58 empty. CSV reference total 875 due one pre-existing related-concept reference. All 29 candidates remain NEEDS_REVIEW; branch CI pending.
+- Mainline code validation before this content branch: Backend run 46822056929 (704 passed, 14 warnings, API container build); Flutter run 46822057015 (analysis + 43 tests + release test APK verification/upload). The APK is CI-only; Firebase distributable gate skipped and placeholder configuration used.
+- Chapter 2 remains 399 drafts and DRAFTING / NOT COMPLETE. This increment does not resolve its book-page/syllabus/reviewer gates.
+- Phase states unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+- Next single task: complete independent source review and official exam-syllabus applicability mapping for the five Batch 8 concepts before selecting another zero-candidate batch.

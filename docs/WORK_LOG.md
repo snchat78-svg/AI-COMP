@@ -94,3 +94,23 @@ Chronological record of bounded development increments. Canonical phase status i
 - ULB Bikaner page text confirms the 30-03-1949 Rajasthan integration statement (paragraph 2). Heritage Walk PDF retrieval failed; HIS-AMJ-005 remains NEEDS_REVIEW and requires independent corroboration.
 - Official Udaipur/Gogunda and Jodhpur tourism page excerpts were retrieved; this is a locator/source consistency check only, not independent review.
 - Added regression assertions protecting source_url-to-locator alignment. Bundle remains 845 unique IDs and stems.
+
+
+## 2026-12-03 — exact-main verification and continuity refresh
+
+- Verified live main `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; reread canonical checkpoint, phase registry/standard, topicwise roadmap, coverage summary/CSV, study-notes README and master subject/topic structure. Chapter 2 currently has 399 bundled drafts: KAL 311, AHB 48, GJ 18, BRT 12, MTS 10; no additions or duplicate IDs were created in this verification-only slice.
+- Exact-main Backend run [46822056929](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822056929): 704 passed, 14 warnings; API container build passed. Exact-main Flutter run [46822057015](https://github.com/snchat78-svg/AI-COMP/actions/runs/46822057015): analysis, 43 tests, release APK build/verification/upload passed.
+- Inspected APK artifact 15576205688. ZIP SHA-256 `54bb336a736720d688ec2153b19b796799c40de1cc4a3c4888a1904cca92488c`; APK SHA-256 `862a5be43959940ec401b8eb066489902078adbce1eef26bf0fc54e07849ac64`. Firebase distributable gate skipped and placeholder config used; CI test artifact only.
+- PR #145/#146 are still dirty against obsolete base cdfcc9; #129 is stale/conflicting with the mainline migration 0035 delta/cache design. No branches were reused or merged.
+- Phase states unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; 2.2 BLOCKED. Next task: audit Chapter 2 against official Rajasthan Board pages 145–149 and named current RPSC/RSSB syllabi; add only verified-source-located non-duplicate drafts if gaps are proven.
+
+
+## 2026-12-03 — Rajasthan parallel gap batch 8 (Phase 6.56)
+
+- Base main `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; branch `daily/2026-12-03-rajasthan-gap-batch-8`. Re-read the live phase/continuity, full topic coverage, CSV and hierarchy before selection; chose five zero-candidate concepts from the current ledger.
+- Added 29 Hindi source-attributed One-Liner Q→A drafts: HIS-KHA-001–005 (Khanwa), RGEO-SOIL-001–006 (Soils), RPO-SIC-001–008 (State Information Commission), RAC-BHAV-001–005 (Bhavai), RECO-DT-001–005 (Desert Tourism). No concept ID or hierarchy changes.
+- Updated the two offline JSON assets, five canonical topic notes (including three new topic files), source/semantic audit, coverage CSV, coverage summary, study-notes README, Python integrity tests, Flutter asset/count tests, roadmap, checkpoint, phase registry and work log.
+- Offline inventory: 874 unique = Chapter 2 399 + History-parallel 69 + parallel-subject records 406. Subject totals History 468, Geography 109, Polity 130, Art & Culture 75, Economy 92; 79/137 concepts candidate-bearing, 58 zero; CSV references 875 due one pre-existing related-concept reference. Exact normalized stem collisions 0 against previous 845 and 0 within this batch.
+- All 29 remain NEEDS_REVIEW. Chapter 2 remains 399 and NOT COMPLETE. Official exam-syllabus mapping, independent review and live DB state remain open. No production migration/import, security or app-behavior changes.
+- Exact-head branch Backend, Flutter analysis/widget and release test-APK workflow evidence pending at write time; do not reuse the base-main workflow as branch evidence.
+- No phase transition: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.

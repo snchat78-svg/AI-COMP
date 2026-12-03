@@ -766,5 +766,65 @@
     "source_evidence": "HIS-JAI-005 — Rajasthan Tourism, “Jaisalmer” introduction and “Jaisalmer Fort” / “Jaisalmer Government Museum” subsections; Fact locator: “Jaisalmer Government Museum”; Godawan trophy.",
     "verification_status": "NEEDS_REVIEW",
     "importance_score": 0.88
+  },
+  {
+    "one_liner_id": "HIS-KHA-001",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa",
+    "related_concept_ids": [],
+    "question_text": "RBSE पाठ्यपुस्तक के अनुसार खानवा का निर्णायक युद्ध कब हुआ?",
+    "answer_text": "17 मार्च 1527 को।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=23",
+    "source_evidence": "S1 — RBSE, *History and Culture of Rajasthan*, Class X, Chapter 1, “Rana Sanga (1509–1528)”, मुद्रित पृ.12 / PDF पृ.23, खानवा युद्ध वाला अनुच्छेद; पाठ 2026-12-03 को देखा।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KHA-002",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa",
+    "related_concept_ids": [],
+    "question_text": "RBSE पाठ्यपुस्तक में खानवा युद्ध में राणा सांगा के प्रतिद्वंद्वी के रूप में किसका नाम है?",
+    "answer_text": "बाबर का।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=23",
+    "source_evidence": "S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23, “Battle of Khanwa” वाला अनुच्छेद; 2026-12-03।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KHA-003",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa",
+    "related_concept_ids": [],
+    "question_text": "RBSE पाठ्यपुस्तक के अनुसार खानवा युद्ध में बाबर की विजय में कौन-सी दो सैन्य युक्तियाँ निर्णायक रहीं?",
+    "answer_text": "तोपखाना और तुलुग़मा (पार्श्व से घेरने की युक्ति)।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=23",
+    "source_evidence": "S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23; “artillery and the tulghuma tactics (flanking maneuver)” वाक्य; 2026-12-03।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KHA-004",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa",
+    "related_concept_ids": [],
+    "question_text": "खानवा युद्ध के बाद राणा सांगा की शारीरिक स्थिति का RBSE पाठ्यपुस्तक में क्या वर्णन है?",
+    "answer_text": "वे गंभीर रूप से घायल हुए और उन्हें युद्धभूमि से दूर सुरक्षित स्थान पर ले जाया गया।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=23",
+    "source_evidence": "S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23; राणा के घायल होने और सुरक्षित स्थान पर ले जाए जाने का वाक्य; 2026-12-03।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-KHA-005",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa",
+    "related_concept_ids": [],
+    "question_text": "RBSE पाठ्यपुस्तक के अनुसार खानवा के निर्णायक युद्ध से पहले फरवरी 1527 में किसकी सेना ने बाबर को हराया था?",
+    "answer_text": "राणा सांगा की सेना ने।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=23",
+    "source_evidence": "S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23; अनुच्छेद का प्रारम्भिक वाक्य (“Before the decisive battle of Khanwa…”); 2026-12-03। इस chronology को केवल पाठ्यपुस्तक के कथन के रूप में रखा है; स्वतंत्र इतिहास-समीक्षा शेष।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.9
   }
 ]

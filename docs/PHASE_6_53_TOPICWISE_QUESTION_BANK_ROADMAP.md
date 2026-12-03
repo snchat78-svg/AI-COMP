@@ -790,3 +790,15 @@ Added 43 source-attributed Hindi Q→A drafts to five existing empty concepts: H
 ## 2026-12-02 — Batch 7 source-to-locator audit (no new candidate batch)
 
 Before selecting another concept, audited the previous batch's provenance. Corrected mismatched source_url fields for HIS-AMJ-005 (Rajasthan Tourism Heritage Walk PDF, printed p.2) and HIS-BIK-005 (ULB Bikaner official History/City Profile, paragraph 2). Added regression tests. ULB page text confirms 30 March 1949 integration; Jaipur PDF retrieval failed and its claim remains NEEDS_REVIEW. Udaipur and Jodhpur official tourism page locators were also checked. This is a quality repair, not new coverage or phase completion. Next content selection must come from the current CSV after checking the Chapter 2 completion gates.
+
+
+## 2026-12-03 — Rajasthan parallel gap batch 8 (Phase 6.56)
+
+- Base main: `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; clean branch: `daily/2026-12-03-rajasthan-gap-batch-8`.
+- Added 29 Hindi Q→A drafts to five existing zero-candidate concepts: Khanwa (HIS-KHA-001–005, 5), Soils (RGEO-SOIL-001–006, 6), State Information Commission (RPO-SIC-001–008, 8), Bhavai (RAC-BHAV-001–005, 5), and Desert Tourism (RECO-DT-001–005, 5). No taxonomy changes.
+- Sources: RBSE Class X history text; Rajasthan Agriculture Department-hosted strategy document §4.3; India Code RTI Act §15; Rajasthan Foundation + Jawahar Kala Kendra; RTDC Desert Circuit. Exact HTTPS locators/date and review caveats are in the source note and topic notes.
+- Soil claims are qualitative only; no old-document statistics used as current data. Bhavai pot-count disagreement was explicitly excluded. RTI §16 tenure was excluded pending current-rule review. RTDC duration/route are date-stamped snapshots, not tariffs/availability.
+- Offline bundle: 845 → **874 unique candidates** (Chapter 2 399; History-parallel 69; parallel subjects 406). Subject totals History 468, Geography 109, Polity 130, Art & Culture 75, Economy 92. Candidate-bearing concepts 74 → **79/137**; zero concepts 63 → **58**; CSV references 875 including one existing related-concept cross-reference.
+- Exact NFKC/case-folded normalized question-stem collisions: **0** against previous bundle and within batch. Python/Flutter integrity tests update IDs, source/status, CSV parity, bundle counts and full duplicate guard.
+- All 29 remain NEEDS_REVIEW; official syllabus mapping, independent review, live DB and full topic coverage remain open. Chapter 2 is still 399 drafts and not complete. No production data or app behavior changed.
+- **No phase transition:** 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact branch-head CI/APK checks pending.

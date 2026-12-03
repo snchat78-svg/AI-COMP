@@ -18,3 +18,23 @@
 **S2 — Rajasthan Tourism:** “Haldighati”. https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/haldighati.html
 
 **Review limits:** युद्ध-परिणाम का प्रश्न शामिल नहीं: Foundation मेवाड़ सेना की पराजय बताता है, जबकि RBSE पाठ्यपुस्तक युद्ध को अनिर्णायक बताती है (https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=24). दूरी वाले प्रश्न अपने आरंभ-बिंदु स्पष्ट रखते हैं—गोगुंदा से लगभग 23 किमी उत्तर में और उदयपुर से लगभग 40 किमी. स्वतंत्र इतिहास-समीक्षा लंबित।
+
+
+## उपविषय — खानवा का युद्ध
+
+**Concept ID:** `catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa`  
+**Hierarchy:** राजस्थान इतिहास → युद्ध एवं संधियाँ → खानवा का युद्ध  
+**इस pass में:** HIS-KHA-001–005; पाँच हिंदी Q→A drafts; सभी `NEEDS_REVIEW`।
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| HIS-KHA-001 | RBSE पाठ्यपुस्तक के अनुसार खानवा का निर्णायक युद्ध कब हुआ? | 17 मार्च 1527 को। | S1 — RBSE, *History and Culture of Rajasthan*, Class X, Chapter 1, “Rana Sanga (1509–1528)”, मुद्रित पृ.12 / PDF पृ.23, खानवा युद्ध वाला अनुच्छेद; पाठ 2026-12-03 को देखा। |
+| HIS-KHA-002 | RBSE पाठ्यपुस्तक में खानवा युद्ध में राणा सांगा के प्रतिद्वंद्वी के रूप में किसका नाम है? | बाबर का। | S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23, “Battle of Khanwa” वाला अनुच्छेद; 2026-12-03। |
+| HIS-KHA-003 | RBSE पाठ्यपुस्तक के अनुसार खानवा युद्ध में बाबर की विजय में कौन-सी दो सैन्य युक्तियाँ निर्णायक रहीं? | तोपखाना और तुलुग़मा (पार्श्व से घेरने की युक्ति)। | S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23; “artillery and the tulghuma tactics (flanking maneuver)” वाक्य; 2026-12-03। |
+| HIS-KHA-004 | खानवा युद्ध के बाद राणा सांगा की शारीरिक स्थिति का RBSE पाठ्यपुस्तक में क्या वर्णन है? | वे गंभीर रूप से घायल हुए और उन्हें युद्धभूमि से दूर सुरक्षित स्थान पर ले जाया गया। | S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23; राणा के घायल होने और सुरक्षित स्थान पर ले जाए जाने का वाक्य; 2026-12-03। |
+| HIS-KHA-005 | RBSE पाठ्यपुस्तक के अनुसार खानवा के निर्णायक युद्ध से पहले फरवरी 1527 में किसकी सेना ने बाबर को हराया था? | राणा सांगा की सेना ने। | S1 — वही स्रोत, मुद्रित पृ.12 / PDF पृ.23; अनुच्छेद का प्रारम्भिक वाक्य (“Before the decisive battle of Khanwa…”); 2026-12-03। इस chronology को केवल पाठ्यपुस्तक के कथन के रूप में रखा है; स्वतंत्र इतिहास-समीक्षा शेष। |
+
+**S1 — Board of Secondary Education, Rajasthan:** *History and Culture of Rajasthan*, Class X, Chapter 1, “Rana Sanga (1509–1528)”, मुद्रित पृ.12 / PDF पृ.23.  
+URL: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=23
+
+**Review limits:** इस pass में तिथि, प्रतिद्वंद्वी, युद्ध-युक्ति, राणा सांगा की चोट और decisive battle से पहले की textbook में दी गई फरवरी 1527 की घटना शामिल है। अंतिम तथ्य को RBSE-पाठ्यपुस्तक का कथन बताकर रखा है; स्वतंत्र इतिहास-समीक्षा आवश्यक है। PDF text locator उपलब्ध था, लेकिन 2026-12-03 को screenshot सेवा से PDF पृष्ठ दृश्य नहीं खुला। मृत्यु/विष-प्रयोग संबंधी दावा नहीं जोड़ा। यह full-topic completion नहीं है।

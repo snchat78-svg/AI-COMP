@@ -3,7 +3,13 @@
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-12-02
+**Last checkpoint:** 2026-12-03
+
+## Latest offline Rajasthan snapshot — 2026-12-03
+
+The current Git/offline bundle contains **874 unique Hindi Q&A draft candidates** across the existing 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 468, Geography 109, Polity & Administration 130, Art & Culture 75, Economy 92. Candidate references appear in 79/137 concepts; 58 concepts still have zero candidate references. The CSV contains 875 concept references because one existing record has a related-concept cross-reference. These are offline draft counts, not verified/live DB counts.
+
+The 2026-12-03 batch adds 29 candidates under five existing empty concept IDs: Khanwa (5), Soils (6), State Information Commission (8), Bhavai (5), and Desert Tourism (5). All remain `NEEDS_REVIEW`; exam-specific syllabus mapping is still pending. See [batch source/duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md).
 
 ## Non-negotiable product goal
 

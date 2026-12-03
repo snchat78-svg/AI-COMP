@@ -44,16 +44,16 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 
-## Parallel Rajasthan subject lanes — updated 2026-12-02
+## Parallel Rajasthan subject lanes — updated 2026-12-03
 
-- Rajasthan History — History asset: **399** candidates (389 across four Chapter-2 child-sites + 10 Matsya Janapada candidates in the same asset); separate dynasty lane: **31** drafts, including 9 Hada and 7 Bhati candidates. All NEEDS_REVIEW.
-- Rajasthan Geography — **91** candidates, including 9 Sabarmati River and 8 South-Eastern Plateau drafts.
-- Rajasthan Polity & Administration — **114** candidates, including 30 Panchayat Samiti and 6 Chief Minister/Council drafts; the new Act-derived items remain pending current-amendment review.
-- Rajasthan Art & Culture — **64** candidates, including 10 Desert Festival and 8 Bundi Kajli Teej drafts.
-- Rajasthan Economy — **78** candidates, including 19 Road/Rail Infrastructure and 10 dated Handicraft Policy-2022 drafts.
-- Offline library contains **137 concepts / 777 unique candidate Q&A**. Subject totals: History 430, Geography 91, Polity 114, Art & Culture 64 and Economy 78. Candidate refs appear in **64/137** concepts; **73** have no candidate refs. CSV reference total 778 due one related-concept link. These are Git/offline drafts, not live DB or verified counts.
-- Source note: [Rajasthan parallel gap batch 5](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-02-5.md). Topic notes: [Major Dynasties — Hada](rajasthan-history/major-dynasties.md#हाड़ा-वंश), [Rivers and Drainage — Sabarmati](rajasthan-geography/rivers-and-drainage.md), [Panchayati Raj — Panchayat Samiti](rajasthan-polity/panchayati-raj.md#उपविषय--पंचायत-समिति), [Fairs and Festivals — Desert Festival](rajasthan-art-culture/fairs-and-festivals.md), [Road and Rail Infrastructure](rajasthan-economy/road-rail-infrastructure.md), plus the batch 4 notes.
-- All new records remain NEEDS_REVIEW. No live DB query/import, exam-specific syllabus mapping, independent reviewer approval, VERIFIED/PYQ status or production APK claim.
+- Rajasthan History — History asset: **399** candidates (Chapter 2 remains 399); separate dynasty/battle lane: **36** drafts (31 existing + 5 Khanwa). All NEEDS_REVIEW.
+- Rajasthan Geography — **97** candidates, including 6 new soil-property drafts.
+- Rajasthan Polity & Administration — **130** candidates, including 8 State Information Commission drafts.
+- Rajasthan Art & Culture — **75** candidates, including 5 Bhavai drafts.
+- Rajasthan Economy — **92** candidates, including 5 Desert Circuit itinerary drafts (2026-12-03 page snapshot).
+- Offline library contains **137 concepts / 874 unique candidate Q&A**. Subject totals: History 468, Geography 109, Polity 130, Art & Culture 75 and Economy 92. Candidate refs appear in **79/137** concepts; **58** have no candidate refs. CSV reference total 875 due one pre-existing related-concept link. These are Git/offline drafts, not live DB or verified counts.
+- Source note: [Rajasthan parallel gap batch 8](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md). Topic notes: [Khanwa](rajasthan-history/battles-and-treaties.md), [Soils](rajasthan-geography/soils.md), [State Information Commission](rajasthan-polity/state-information-commission.md), [Bhavai](rajasthan-art-culture/folk-dance-and-music.md), [Desert Tourism](rajasthan-economy/desert-tourism.md).
+- All new records remain NEEDS_REVIEW. Official exam-specific syllabus mapping and independent review are not complete; live DB NOT_QUERIED. No production import, VERIFIED/PYQ promotion or production APK claim.
 
 ## First content slice
 
