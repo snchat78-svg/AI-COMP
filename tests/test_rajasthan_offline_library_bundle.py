@@ -756,8 +756,8 @@ def test_2026_12_03_bundi_kota_history_batch_uses_existing_concept_and_official_
         for subtopic in group["subtopics"]
     }
     expected_sources = {
-        "HIS-BK-001": ("bundi.dcourts.gov.in", "History"),
-        "HIS-BK-002": ("kota.dcourts.gov.in", "History"),
+        "HIS-BK-001": ("kota.dcourts.gov.in", "Rao Deva"),
+        "HIS-BK-002": ("kota.dcourts.gov.in", "Rao Ratan Singh"),
         "HIS-BK-003": ("assembly.rajasthan.gov.in", "Origin & Growth"),
         "HIS-BK-004": ("assembly.rajasthan.gov.in", "capital"),
         "HIS-BK-005": ("assembly.rajasthan.gov.in", "Rajpramukh"),

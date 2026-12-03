@@ -6,8 +6,8 @@
 
 ## Draft Q&A coverage
 
-- **HIS-BK-001** हाड़ौती नाम का संबंध किस राजपूत वंश-शाखा से बताया गया है? — हाड़ा राजपूतों से; बूंदी जिला न्यायालय उन्हें चौहान वंश की शाखा बताता है।
-- **HIS-BK-002** हाड़ौती के वर्तमान क्षेत्र में कौन-कौन से चार जिले शामिल हैं? — बूंदी, बारां, झालावाड़ और कोटा।
+- **HIS-BK-001** बूंदी और हाड़ौती की स्थापना किस हाड़ा सरदार से जुड़ी है? — राव देवा हाड़ा से।
+- **HIS-BK-002** मुगल सम्राट जहाँगीर के समय बूंदी के किस शासक ने कोटा की छोटी रियासत अपने पुत्र माधो सिंह को दी? — राव रतन सिंह ने।
 - **HIS-BK-003** 25 मार्च 1948 को उद्घाटित संयुक्त राजस्थान में कौन-सी नौ रियासतें शामिल थीं? — बांसवाड़ा, बूंदी, डूंगरपुर, झालावाड़, किशनगढ़, प्रतापगढ़, शाहपुरा, टोंक और कोटा।
 - **HIS-BK-004** 25 मार्च 1948 को उद्घाटित संयुक्त राजस्थान की राजधानी किस रियासत को बनाया गया था? — कोटा रियासत को।
 - **HIS-BK-005** 25 मार्च 1948 के संयुक्त राजस्थान में कोटा नरेश को कौन-सा पद दिया गया था? — राजप्रमुख; उसी चरण में श्री गोकुल लाल असावा मुख्यमंत्री नियुक्त हुए थे।
@@ -21,7 +21,7 @@
 ## Evidence register
 
 - **S1 — District & Sessions Court, Bundi:** https://bundi.dcourts.gov.in/about-department/history/ — “History”, first paragraph; “Earlier phase (before 1898 A.D.)”, paragraphs 1–2. Hada/Chauhan relation, Prabandh Sar and Mulki Haqim.
-- **S2 — District & Sessions Court, Kota:** https://kota.dcourts.gov.in/about-department/history/ — “History”, second paragraph. Current Hadoti region listed as Bundi, Baran, Jhalawar and Kota.
+- **S2 — District & Sessions Court, Kota:** https://kota.dcourts.gov.in/about-department/history/ — “History”, first paragraph (Rao Deva Hada founded Bundi/Hadoti; Rao Ratan Singh gave Kota to Madho Singh during Jahangir’s reign), second paragraph (the four Hadoti districts).
 - **S3 — Rajasthan Legislative Assembly:** https://assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx — “History of Legislature in Rajasthan” → “Origin & Growth”, paragraph 2. The 25 March 1948 Union of Rajasthan, its nine constituent states, Kota as capital and initial office-holders.
 - **S4 — Rajasthan Tourism, Bundi:** https://www.tourism.rajasthan.gov.in/bundi.html — “Chhatr Mahal”, paragraph 2; “State Museum, Bundi: An Introduction”, paragraph 2. Chitrashala and Kota/Bundi miniature schools.
 - **S5 — Rajasthan Tourism, Kota:** https://www.tourism.rajasthan.gov.in/kota.html — “Rao Madho Singh Museum”, paragraph 1. Museum inside Garh Palace and Kota-school miniatures.
@@ -32,9 +32,9 @@ The date Kota separated from Bundi is contradictory across state/public authorit
 
 ## Coverage / review checklist
 
-- **Drafted:** regional Hada identity; Hadoti four-district extent; 1948 Union of Rajasthan membership/capital/initial office-holders; Chhatr Mahal–Chitrashala and patron; Bundi museum collection; Kota museum and miniature-school identification; Prabandh Sar and Mulki Haqim.
+- **Drafted:** Rao Deva Hada and the foundation of Bundi/Hadoti; Rao Ratan Singh’s transfer of the Kota principality to Madho Singh; Hadoti four-district extent; 1948 Union of Rajasthan membership/capital/initial office-holders; Chhatr Mahal–Chitrashala and patron; Bundi museum collection; Kota museum and miniature-school identification; Prabandh Sar and Mulki Haqim.
 - **Still missing / follow-up:** dynastic sequence and succession; key rulers and dated reigns (only after sources reconcile); wars/treaties; administration and revenue; fort/palace chronology; topic-wide source-to-syllabus mapping; independent historical review.
-- **Duplicate audit:** exact NFKC/case-folded question-stem check against the 874-item pre-batch bundle and within this batch yields 0 collisions. Manual concept overlap was checked against existing medieval-dynasty, Khanwa, Bhati and Hada entries; no repeated core learning point was intentionally added.
+- **Duplicate audit:** initial semantic comparison found two overlaps with existing Hada-dynasty entries (HIS-HAD-001 lineage and HIS-HAD-004 historical district list). Those draft items were replaced with the distinct Rao Deva foundation and Rao Ratan Singh–Madho Singh transfer facts. Final exact NFKC/case-folded stem comparison against the 874-item pre-batch bundle and within this batch yields 0 collisions; final semantic overlap was rechecked against Hada, Bhati, medieval-state, Khanwa and existing museum/art entries.
 - **Automated structural checks:** 11 contiguous unique IDs; one question mark per question; Q and A each ≤240 characters; Hindi, HTTPS and evidence fields present; all records NEEDS_REVIEW.
 - **Not done:** no live DB query/import; no migration or production write; no independent reviewer approval; no exam-specific official-syllabus mapping; no VERIFIED/PYQ promotion.
 
