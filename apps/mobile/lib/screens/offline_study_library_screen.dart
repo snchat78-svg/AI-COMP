@@ -101,9 +101,9 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
   @override
   void initState() {
     super.initState();
-    _libraryFuture = widget.dataLoader?.call() ?? OfflineStudyLibraryScreen.loadLibraryData();
+    _libraryFuture =
+        widget.dataLoader?.call() ?? OfflineStudyLibraryScreen.loadLibraryData();
   }
-
 
   static IconData _subjectIcon(String label) {
     if (label.contains('इतिहास')) return Icons.history_edu_rounded;
