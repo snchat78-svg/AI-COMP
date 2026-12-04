@@ -231,7 +231,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
       }
       final selectedSubjectId = subjects.any((item) => item.subjectId == _selectedSubjectId)
           ? _selectedSubjectId
-          : (subjects.isEmpty ? null : subjects.first.subjectId);
+          : null;
       QuestionBankReadiness? readiness;
       String? readinessError;
       try {
@@ -1301,6 +1301,15 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                   ? null
                   : _selectQuestionBankSubject,
             ),
+            if (_subjectError != null) ...[
+              const SizedBox(height: 7),
+              Text(
+                _subjectError!,
+                style: theme.textTheme.bodySmall?.copyWith(
+                  color: theme.colorScheme.error,
+                ),
+              ),
+            ],
             const SizedBox(height: 14),
             Container(
               width: double.infinity,
@@ -1328,7 +1337,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                         ),
                         const SizedBox(height: 2),
                         Text(
-                          currentSubject == null ? 'अध्ययन लाइब्रेरी में विषय चुनें' : questionBankHindiLabel(currentSubject.subjectLabel),
+                          currentSubject == null ? 'ऊपर Quiz में विषय चुनें' : questionBankHindiLabel(currentSubject.subjectLabel),
                           style: const TextStyle(
                             color: Color(0xFF0F172A),
                             fontWeight: FontWeight.w700,
