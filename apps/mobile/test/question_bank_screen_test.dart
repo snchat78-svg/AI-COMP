@@ -385,7 +385,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('राजस्थान के प्राचीन सभ्यता स्थल'), findsOneWidget);
-    expect(find.text('5 उप-विषय • 0 सत्यापित • 399 समीक्षा बाकी'), findsOneWidget);
+    expect(find.text('5 उप-विषय'), findsOneWidget);
+    expect(find.textContaining('समीक्षा बाकी'), findsNothing);
     expect(find.text('कालीबंगा'), findsOneWidget);
     expect(find.text('आहड़-बनास संस्कृति'), findsOneWidget);
     expect(find.text('गणेश्वर-जोधपुरा संस्कृति'), findsOneWidget);
@@ -459,7 +460,7 @@ void main() {
   });
 
 
-  testWidgets('shows Chapter 2 AI drafts in a clearly labelled pending lane', (tester) async {
+  testWidgets('shows Chapter 2 study notes without publishing review status', (tester) async {
     final requests = <String>[];
     final mock = MockClient((request) async {
       requests.add(request.url.path);
@@ -525,17 +526,18 @@ void main() {
         ),
       ),
     ));
-    await pumpUntilFound(tester, find.textContaining('AI मसौदा — समीक्षा बाकी'));
+    await pumpUntilFound(tester, find.textContaining('अध्ययन नोट्स'));
 
-    expect(find.text('AI मसौदा — समीक्षा बाकी'), findsWidgets);
+    expect(find.text('अध्ययन नोट्स'), findsWidgets);
     expect(find.textContaining('कालीबंगा राजस्थान के किस जिले में स्थित है?'), findsOneWidget);
     expect(find.text('उत्तर: हनुमानगढ़ जिले में।'), findsOneWidget);
-    expect(find.textContaining('स्रोत-सूचक (जाँच बाकी)'), findsOneWidget);
+    expect(find.textContaining('स्रोत-संदर्भ'), findsOneWidget);
     expect(find.text('सत्यापित प्रश्न'), findsNothing);
+    expect(find.textContaining('समीक्षा बाकी'), findsNothing);
     expect(requests, contains('/api/v1/learners/learner-1/question-bank/pending-one-liners'));
   });
 
-  testWidgets('shows bundled Chapter 2 questions when the server draft API is unavailable', (tester) async {
+  testWidgets('shows bundled Chapter 2 study notes when the server API is unavailable', (tester) async {
     final requests = <String>[];
     final mock = MockClient((request) async {
       requests.add(request.url.path);
@@ -586,14 +588,138 @@ void main() {
     ));
     await pumpUntilFound(tester, find.textContaining('कालीबंगा राजस्थान के किस जिले में स्थित है?'));
 
-    expect(find.text('AI मसौदा — समीक्षा बाकी'), findsWidgets);
+    expect(find.text('अध्ययन नोट्स'), findsWidgets);
     expect(find.textContaining('कालीबंगा राजस्थान के किस जिले में स्थित है?'), findsOneWidget);
     expect(find.text('उत्तर: हनुमानगढ़ जिले में।'), findsOneWidget);
     expect(find.textContaining('KAL-001'), findsOneWidget);
-    expect(find.textContaining('APK में सुरक्षित स्थानीय प्रति'), findsOneWidget);
+    expect(find.textContaining('इन्हें स्वतंत्र रूप से सत्यापित परीक्षा-प्रश्न'), findsOneWidget);
     expect(find.text('सत्यापित प्रश्न'), findsNothing);
+    expect(find.textContaining('समीक्षा बाकी'), findsNothing);
     expect(requests, contains('/api/v1/learners/learner-1/question-bank/pending-one-liners'));
   });
 
+
+
+
+  testWidgets('Previous Exam entry opens the historic questions tab first', (tester) async {
+    final requests = <String>[];
+    final mock = MockClient((request) async {
+      requests.add(request.url.path);
+      if (request.url.path.endsWith('/question-bank/topics')) {
+        return jsonResponse({
+          'items': [topicRow('topic-luni', 'लूणी नदी')],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 1,
+            'has_more': false,
+          },
+        });
+      }
+      if (request.url.path.endsWith('/question-bank/one-liners') ||
+          request.url.path.endsWith('/question-bank/pending-one-liners') ||
+          request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 0,
+            'total_count': 0,
+            'has_more': false,
+          },
+        });
+      }
+      return jsonResponse(
+        {'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}},
+        500,
+      );
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    await tester.pumpWidget(MaterialApp(
+      home: QuestionBankScreen(
+        api: api,
+        subjectId: 'राजस्थान भूगोल',
+        previousPapersOnly: true,
+        enableContentSync: false,
+      ),
+    ));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Previous Exam — राजस्थान भूगोल'), findsOneWidget);
+    expect(find.textContaining('समीक्षा बाकी'), findsNothing);
+    await tester.tap(find.text('लूणी नदी').last);
+    await pumpUntilFound(
+      tester,
+      find.text('अभी कोई सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'),
+    );
+
+    expect(find.text('पिछले वर्षों के प्रश्न'), findsOneWidget);
+    expect(find.text('एक-पंक्ति प्रश्नोत्तर'), findsOneWidget);
+    expect(requests, contains('/api/v1/learners/learner-1/question-bank/previous-papers'));
+  });
+
+
+  testWidgets('Previous Exam opens its own subject list independent of Quiz selection',
+      (tester) async {
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/topics')) {
+        return jsonResponse({
+          'items': [topicRow('topic-history', 'प्राचीन इतिहास')],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 1,
+            'has_more': false,
+          },
+        });
+      }
+      return jsonResponse({
+        'items': [],
+        'pagination': {
+          'limit': 100,
+          'offset': 0,
+          'returned': 0,
+          'total_count': 0,
+          'has_more': false,
+        },
+      });
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    await tester.pumpWidget(MaterialApp(
+      home: PreviousExamSubjectsScreen(
+        api: api,
+        subjects: const [
+          QuestionBankSubject(
+            subjectId: 'Rajasthan History',
+            subjectLabel: 'Rajasthan History',
+            conceptCount: 34,
+          ),
+          QuestionBankSubject(
+            subjectId: 'Rajasthan Geography',
+            subjectLabel: 'Rajasthan Geography',
+            conceptCount: 32,
+          ),
+        ],
+      ),
+    ));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Previous Exam Papers'), findsOneWidget);
+    expect(find.text('राजस्थान इतिहास'), findsOneWidget);
+    expect(find.text('राजस्थान भूगोल'), findsOneWidget);
+
+    await tester.tap(find.text('राजस्थान इतिहास'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Previous Exam — राजस्थान इतिहास'), findsOneWidget);
+    expect(find.text('प्राचीन इतिहास'), findsOneWidget);
+  });
 
 }

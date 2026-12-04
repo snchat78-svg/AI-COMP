@@ -823,3 +823,20 @@ The dashboard now derives its offline study-library overview from the same valid
 - Source-backed audit: [CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md](reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md). Official RPSC Senior Teacher Paper I broadly names Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 explicitly covers Rajasthan prehistoric sites from Paleolithic to Chalcolithic/Bronze Age and ancient Rajasthan history/culture.
 - No individual child concept is approved by broad syllabus wording alone. Keep all five Chapter 2 CSV rows NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS and PENDING_INDEPENDENT_REVIEW; all 399 drafts remain NEEDS_REVIEW.
 - No sixth site or new Q&A is justified until the exact user-provided textbook pages 145–149 are visually checked. Next single task: inspect those pages, then reconcile the chapter's complete child-site list and only then decide whether a source-located content gap exists.
+
+
+## 2026-12-04 — Unified student workflow correction (Phase 6.56)
+
+This is the latest learner-facing design and supersedes the immediately preceding dashboard-overview note that counted 891 pending Q&A on the student home screen.
+
+- Remove pending-draft aggregate count from dashboard and offline Study Library. Keep the underlying 891 bundled rows `NEEDS_REVIEW`; do not bulk-promote or relabel them VERIFIED. Learner content calls this material `अध्ययन नोट्स`, with actual verified one-liners and previous exam papers kept distinct.
+- Replace the separate Study Library `Choose online subject` dropdown/button with one catalogue grid. Show the five currently bundled Rajasthan subjects as offline; append distinct API-catalogue subjects to the same list with an honest internet-required marker. Do not claim those catalogue-only subjects have bundled offline content.
+- Move explicit subject selection to the Quiz section. The user must select a subject before starting; no default first-subject selection. Reuse the current subject-scoped generation/session/TestEngine path, persisting a fresh random shuffle seed for each new quiz. Only accepted/answer-verified eligible items are admitted to a test; NEEDS_REVIEW offline notes are not eligible.
+- Add a separate Previous Exam Papers entry using the existing question-bank topic and historical-paper API. The historical tab opens first; only official paper records paired with a verified matching answer key can be shown. An empty queue remains an honest empty state. New papers should surface through the existing official-source scheduled discovery/processing/answer-key pipeline without learner upload only when those jobs succeed; this is **not currently live-proven** because Phase 2.2/6.58 source reachability and real paper/key data gates remain blocked.
+- Regression tests are added for: no pending counts in student-facing screens; unified offline/online subject list and duplicate suppression; online-only marker; Previous Exam entry opens the historical tab; and random quiz shuffle seed changes per test.
+- All learner-facing changes remain on clean branch `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12-04` from the exact main head 70e463f2ed7c5e95cf67166a230bb3df11c896c4. PR creation, exact-head CI/APK validation and review are still pending at this documentation point.
+
+**No phase transition:** Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 BLOCKED; Phase 2.2 BLOCKED. No production DB write, live status promotion or verified-question/PYQ claim. Next gates: pass exact branch-head CI/review, then inspect the user's actual textbook pages 145–149 and continue the existing protected official-syllabus/reviewer workflow.
+
+
+**Refinement:** Previous Exam has its own subject-browse screen, so learners do not have to select a Quiz subject before viewing papers. The Quiz seed helper uses a fresh random value bounded to the signed 32-bit integer column. Review found and fixed the original out-of-range seed risk before merge.

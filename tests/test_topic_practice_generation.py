@@ -2,7 +2,10 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 
-from ai_comp.application.topic_practice_generation import TopicPracticeAlternativeGenerator
+from ai_comp.application.topic_practice_generation import (
+    TopicPracticeAlternativeGenerator,
+    randomized_subject_practice_specification,
+)
 from ai_comp.domain.material_generation import (
     AnswerVerificationResult,
     AnswerVerificationStatus,
@@ -168,3 +171,39 @@ def test_previous_exam_stem_is_not_reused_as_an_alternative() -> None:
 
     assert result.accepted_count == 0
     assert saved == []
+
+
+
+def test_subject_practice_specification_uses_fresh_int32_random_seeds(monkeypatch) -> None:
+    seeds = iter((101, 202))
+    requested_bounds = []
+
+    def next_seed(upper_bound: int) -> int:
+        requested_bounds.append(upper_bound)
+        return next(seeds)
+
+    monkeypatch.setattr(
+        "ai_comp.application.topic_practice_generation.secrets.randbelow",
+        next_seed,
+    )
+
+    first = randomized_subject_practice_specification(
+        test_id="quiz-1",
+        title="Rajasthan History",
+        question_count=10,
+        duration_seconds=600,
+    )
+    second = randomized_subject_practice_specification(
+        test_id="quiz-2",
+        title="Rajasthan History",
+        question_count=10,
+        duration_seconds=600,
+    )
+
+    assert first.shuffle_questions is True
+    assert second.shuffle_questions is True
+    assert requested_bounds == [2**31, 2**31]
+    assert first.shuffle_seed == 101
+    assert second.shuffle_seed == 202
+    assert 0 <= first.shuffle_seed <= 2**31 - 1
+    assert 0 <= second.shuffle_seed <= 2**31 - 1

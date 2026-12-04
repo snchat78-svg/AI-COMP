@@ -1,4 +1,5 @@
 import 'package:ai_comp_mobile/screens/offline_study_library_screen.dart';
+import 'package:ai_comp_mobile/models/preparation_models.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -95,7 +96,9 @@ Future<void> _pumpLibrary(WidgetTester tester) async {
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 1));
   await tester.pumpAndSettle();
-  expect(find.text('520'), findsOneWidget);
+  expect(find.text('520'), findsNothing);
+  expect(find.text('One-Liners'), findsNothing);
+  expect(find.textContaining('समीक्षा बाकी'), findsNothing);
 }
 
 Future<void> _scrollToText(WidgetTester tester, String value) async {
@@ -167,7 +170,7 @@ void main() {
       findsOneWidget,
     );
     expect(find.textContaining('लूणी नदी और उसकी सहायक नदियाँ।'), findsOneWidget);
-    expect(find.textContaining('स्रोत-साक्ष्य:'), findsWidgets);
+    expect(find.textContaining('स्रोत-संदर्भ:'), findsWidgets);
   });
 
   testWidgets('empty planned subtopic is clearly marked rather than inventing questions',
@@ -189,4 +192,33 @@ void main() {
 
     expect(find.text('इस उप-विषय के प्रश्न तैयारी में हैं'), findsOneWidget);
   });
+
+
+  testWidgets('unified library lists additional catalogue subjects without claiming they are offline',
+      (tester) async {
+    await tester.pumpWidget(MaterialApp(
+      home: OfflineStudyLibraryScreen(
+        dataLoader: () async => _fixture(),
+        onlineSubjects: const [
+          QuestionBankSubject(
+            subjectId: 'Rajasthan History',
+            subjectLabel: 'Rajasthan History',
+            conceptCount: 34,
+          ),
+          QuestionBankSubject(
+            subjectId: 'Indian History',
+            subjectLabel: 'भारतीय इतिहास',
+            conceptCount: 23,
+          ),
+        ],
+      ),
+    ));
+    await _pumpLibrary(tester);
+
+    expect(find.text('सभी उपलब्ध विषय'), findsOneWidget);
+    expect(find.text('भारतीय इतिहास'), findsOneWidget);
+    expect(find.text('23 विषय • इंटरनेट चाहिए'), findsOneWidget);
+    expect(find.text('राजस्थान इतिहास'), findsOneWidget);
+  });
+
 }

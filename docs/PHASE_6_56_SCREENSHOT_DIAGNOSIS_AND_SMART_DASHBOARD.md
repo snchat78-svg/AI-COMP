@@ -120,3 +120,23 @@ The branch adds a non-destructive migration 0035, backend cursor/tombstone tests
 - Phase states remain: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
 
 - Exact-head Flutter run [47278222855](https://github.com/snchat78-svg/AI-COMP/actions/runs/47278222855) passed analysis but initially reported 44 passed / 1 failed: the new widget test's `pumpAndSettle` timed out while the real asset Future was still loading and the indeterminate progress indicator was animating. Existing dashboard navigation tests passed. The final regression uses a small in-memory `OfflineStudyLibraryData` fixture (2/3/4/9) to verify the dashboard renders values from its supplied model rather than hard-coded UI constants. Production default loading is unchanged and still uses the strict validated asset loader. Rerun both required workflows on the corrected final PR head.
+
+
+## 2026-12-04 — Latest APK screenshot diagnosis and learner-facing correction
+
+The user supplied two screenshots from the installed app. The current view showed (a) an 891 `One-Liners` count in the offline library, (b) 891 `Review-pending Q&A` on the Preparation dashboard, and (c) a separate `Choose online subject` control and subject-open button embedded inside Study Library.
+
+This increment replaces that learner-facing treatment:
+
+- Hide aggregate pending-candidate counts from the dashboard and offline library. Keep the stored review status unchanged. Study material that has not passed independent review is shown in a neutral `अध्ययन नोट्स` lane, not falsely labelled `VERIFIED`.
+- Remove the second/online subject selector from the Study Library card. Show one combined subject list: the five currently bundled offline Rajasthan subjects plus any distinct subjects from the live API catalogue. Catalogue-only subjects carry an explicit internet-required label; the catalogue does not itself imply their content has been downloaded or is ready offline.
+- Move subject selection into the Quiz section and require an explicit learner choice. Each newly generated subject test receives a fresh persisted shuffle seed; TestEngine shuffles the eligible subject-specific accepted/answer-verified set. Review-pending note rows cannot enter the quiz.
+- Provide a separate Previous Exam Papers card. It reuses the existing official paper and verified answer-key reader. If the source pipeline has no eligible record, the UI shows an honest empty state rather than fabricating a paper or answer. Scheduled/automatic display still depends on Phase 2 official-source reachability and successful paper + answer-key verification; this has not yet been proven live.
+- Added widget/backend regression coverage for hiding the 891 total, library subject merging/deduplication, the internet-required marker, Previous Exam entry, and fresh random quiz seeds.
+
+**Data safety:** the 891 bundled candidates (five Rajasthan subjects) remain `NEEDS_REVIEW`. This increment does not convert them to VERIFIED, import them into production, call them PYQs, or bypass the independent reviewer. Phase 6.56 remains IN_PROGRESS; live official source bytes/hash, complete syllabus inventory/mappings, independent review, production data parity and authentic-data device E2E remain gates.
+
+**Implementation branch:** `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12-04`. This record describes the work in progress; do not call it merged or APK-verified until exact-head backend + Flutter/APK CI and PR acceptance are recorded.
+
+
+**Refinement:** The Previous Exam card no longer depends on the Quiz's selected subject. It opens a dedicated subject list, then the subject's existing topic tree with historical questions selected first. Quiz selection remains independent. Shuffle seeds are generated within the persisted 32-bit integer column's valid range, with a regression test for the bound.

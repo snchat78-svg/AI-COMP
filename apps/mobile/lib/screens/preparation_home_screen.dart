@@ -143,7 +143,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
       }
       final selectedSubjectId = subjects.any((item) => item.subjectId == _selectedSubjectId)
           ? _selectedSubjectId
-          : (subjects.isEmpty ? null : subjects.first.subjectId);
+          : null;
       QuestionBankReadiness? readiness;
       String? readinessError;
       try {
@@ -231,7 +231,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
       }
       final selectedSubjectId = subjects.any((item) => item.subjectId == _selectedSubjectId)
           ? _selectedSubjectId
-          : (subjects.isEmpty ? null : subjects.first.subjectId);
+          : null;
       QuestionBankReadiness? readiness;
       String? readinessError;
       try {
@@ -332,21 +332,25 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
       MaterialPageRoute<void>(
         builder: (_) => OfflineStudyLibraryScreen(
           dataLoader: () => _offlineLibrarySummary,
+          onlineApi: _api,
+          onlineSubjects: _subjects,
         ),
       ),
     );
   }
 
-  Future<void> _browseQuestionBank() async {
+  Future<void> _openPreviousExamPapers() async {
     final api = _api;
-    final subjectId = _selectedSubjectId;
-    if (api == null || subjectId == null || subjectId.isEmpty) {
-      _setError('Connect to the API and select a subject before browsing topics.');
+    if (api == null) {
+      _setError('Previous Exam प्रश्नपत्र देखने के लिए API से connect करें।');
       return;
     }
     await Navigator.of(context).push<void>(
       MaterialPageRoute(
-        builder: (_) => QuestionBankScreen(api: api, subjectId: subjectId),
+        builder: (_) => PreviousExamSubjectsScreen(
+          api: api,
+          subjects: _subjects,
+        ),
       ),
     );
   }
@@ -549,6 +553,8 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             _buildDashboardHero(theme),
             const SizedBox(height: 16),
             _buildStudyLibraryCard(theme),
+            const SizedBox(height: 12),
+            _buildPreviousExamPapersCard(theme),
             const SizedBox(height: 16),
             _buildConnectionCard(theme),
             if (_error != null) ...[
@@ -739,10 +745,6 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
   }
 
   Widget _buildStudyLibraryCard(ThemeData theme) {
-    final selectedSubject = _subjects.where(
-      (item) => item.subjectId == _selectedSubjectId,
-    );
-    final currentSubject = selectedSubject.isEmpty ? null : selectedSubject.first;
     return Card(
       elevation: 0,
       color: Colors.white,
@@ -849,69 +851,13 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                 ],
               ),
             ),
-            const SizedBox(height: 14),
-            DropdownButtonFormField<String>(
-              key: const ValueKey('study-library-subject-selector'),
-              initialValue: _subjects.any((item) => item.subjectId == _selectedSubjectId)
-                  ? _selectedSubjectId
-                  : null,
-              decoration: const InputDecoration(
-                labelText: 'Choose online subject',
-                prefixIcon: Icon(Icons.school_outlined),
-                border: OutlineInputBorder(),
-                contentPadding: EdgeInsets.symmetric(horizontal: 14, vertical: 15),
-              ),
-              items: _subjects.map((subject) {
-                return DropdownMenuItem<String>(
-                  value: subject.subjectId,
-                  child: Text(
-                    '${questionBankHindiLabel(subject.subjectLabel)} · ${subject.conceptCount} विषय',
-                    overflow: TextOverflow.ellipsis,
-                  ),
-                );
-              }).toList(growable: false),
-              onChanged: _loading || _subjects.isEmpty
-                  ? null
-                  : _selectQuestionBankSubject,
-            ),
-            if (_subjectError != null) ...[
-              const SizedBox(height: 7),
-              Text(
-                _subjectError!,
-                style: theme.textTheme.bodySmall?.copyWith(
-                  color: theme.colorScheme.error,
-                ),
-              ),
-            ],
-            if (!_connected) ...[
-              const SizedBox(height: 8),
-              Text(
-                'Connect below only when you need to sync online exam data, saved progress and test history.',
-                style: theme.textTheme.bodySmall?.copyWith(
-                  color: theme.colorScheme.onSurfaceVariant,
-                ),
-              ),
-            ],
-            const SizedBox(height: 14),
-            SizedBox(
-              width: double.infinity,
-              child: FilledButton.icon(
-                onPressed: _loading || !_connected || _selectedSubjectId == null
-                    ? null
-                    : _browseQuestionBank,
-                icon: const Icon(Icons.arrow_forward_rounded),
-                label: Text(
-                  currentSubject == null
-                      ? 'Choose a subject to continue'
-                      : '${questionBankHindiLabel(currentSubject.subjectLabel)} खोलें',
-                  overflow: TextOverflow.ellipsis,
-                ),
-                style: FilledButton.styleFrom(
-                  minimumSize: const Size.fromHeight(50),
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(15),
-                  ),
-                ),
+            const SizedBox(height: 8),
+            const Text(
+              'यहाँ डाउनलोड किए हुए पाँच राजस्थान विषय बिना इंटरनेट पढ़ें। अन्य catalogue विषय भी इसी लाइब्रेरी में दिखेंगे और उन्हें खोलने के लिए इंटरनेट चाहिए।',
+              style: TextStyle(
+                color: Color(0xFF64748B),
+                fontSize: 12,
+                height: 1.4,
               ),
             ),
           ],
@@ -965,16 +911,11 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                   label: 'Subtopics',
                   value: '${library.conceptCount}',
                 ),
-                _Metric(
-                  key: const ValueKey('dashboard-offline-review-pending-qa'),
-                  label: 'Review-pending Q&A',
-                  value: '${library.questions.length}',
-                ),
               ],
             ),
             const SizedBox(height: 10),
             const Text(
-              'All offline Q&A entries are review-pending study drafts. They are not verified questions or previous-year papers.',
+              'Offline library में विषय, मुख्य अध्याय और उप-विषय उपलब्ध हैं। पुराने परीक्षा प्रश्न अलग Previous Exam section में रखे गए हैं।',
               style: TextStyle(
                 color: Color(0xFF64748B),
                 fontSize: 11,
@@ -1322,7 +1263,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                 const SizedBox(width: 11),
                 Expanded(
                   child: Text(
-                    'Practice test',
+                    'Quiz शुरू करें',
                     style: theme.textTheme.titleLarge?.copyWith(
                       fontWeight: FontWeight.w800,
                     ),
@@ -1332,8 +1273,41 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             ),
             const SizedBox(height: 10),
             const Text(
-              'Create a timed test from the selected subject and its eligible verified MCQ pool.',
+              'विषय चुनें। चुने हुए विषय के eligible, answer-verified प्रश्नों से Quiz बनेगा और हर नए Quiz में प्रश्नों का क्रम random होगा।',
             ),
+            const SizedBox(height: 14),
+            DropdownButtonFormField<String>(
+              key: const ValueKey('practice-subject-selector'),
+              initialValue: _subjects.any((item) => item.subjectId == _selectedSubjectId)
+                  ? _selectedSubjectId
+                  : null,
+              decoration: const InputDecoration(
+                labelText: 'Quiz के लिए विषय चुनें',
+                prefixIcon: Icon(Icons.school_outlined),
+                border: OutlineInputBorder(),
+              ),
+              items: _subjects.map((subject) {
+                return DropdownMenuItem<String>(
+                  value: subject.subjectId,
+                  child: Text(
+                    '${questionBankHindiLabel(subject.subjectLabel)} · ${subject.conceptCount}',
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                );
+              }).toList(growable: false),
+              onChanged: _loading || _subjects.isEmpty
+                  ? null
+                  : _selectQuestionBankSubject,
+            ),
+            if (_subjectError != null) ...[
+              const SizedBox(height: 7),
+              Text(
+                _subjectError!,
+                style: theme.textTheme.bodySmall?.copyWith(
+                  color: theme.colorScheme.error,
+                ),
+              ),
+            ],
             const SizedBox(height: 14),
             Container(
               width: double.infinity,
@@ -1361,7 +1335,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                         ),
                         const SizedBox(height: 2),
                         Text(
-                          currentSubject == null ? 'अध्ययन लाइब्रेरी में विषय चुनें' : questionBankHindiLabel(currentSubject.subjectLabel),
+                          currentSubject == null ? 'ऊपर Quiz में विषय चुनें' : questionBankHindiLabel(currentSubject.subjectLabel),
                           style: const TextStyle(
                             color: Color(0xFF0F172A),
                             fontWeight: FontWeight.w700,
@@ -1421,8 +1395,8 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                       : _subjects.isEmpty
                           ? 'No subjects available'
                           : _selectedSubjectId == null
-                              ? 'Select a subject'
-                              : 'Generate MCQs and start test',
+                              ? 'पहले विषय चुनें'
+                              : 'Random प्रश्नों से Quiz शुरू करें',
                 ),
                 style: FilledButton.styleFrom(
                   minimumSize: const Size.fromHeight(50),
@@ -1430,6 +1404,62 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                     borderRadius: BorderRadius.circular(15),
                   ),
                 ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildPreviousExamPapersCard(ThemeData theme) {
+    return Card(
+      key: const ValueKey('previous-exam-papers-card'),
+      elevation: 0,
+      color: Colors.white,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(22),
+        side: const BorderSide(color: Color(0xFFE2E8F0)),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(18),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                const Icon(Icons.history_edu_rounded, color: Color(0xFF4338CA), size: 28),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Text(
+                    'Previous Exam Papers',
+                    style: theme.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            const Text(
+              'जब आधिकारिक वेबसाइट पर प्रश्नपत्र और उसकी उत्तर-कुंजी मिलेंगी, source-sync और सत्यापन के बाद वे यहाँ उत्तर सहित दिखेंगी। केवल आधिकारिक व सत्यापित पुराने प्रश्न ही सूची में आएँगे।',
+              style: TextStyle(color: Color(0xFF475569), height: 1.45),
+            ),
+            const SizedBox(height: 12),
+            Text(
+              _connected
+                  ? '${_subjects.length} विषयों के पुराने प्रश्नपत्र खोजें। Quiz का subject selection इससे अलग है।'
+                  : 'पहले API से connect करें; फिर विषय चुनकर पुराने प्रश्न और उत्तर देखें।',
+              style: theme.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w700),
+            ),
+            const SizedBox(height: 10),
+            SizedBox(
+              width: double.infinity,
+              child: OutlinedButton.icon(
+                key: const ValueKey('previous-exam-papers-open-button'),
+                onPressed: _loading || !_connected || _subjects.isEmpty
+                    ? null
+                    : _openPreviousExamPapers,
+                icon: const Icon(Icons.open_in_new_rounded),
+                label: const Text('पिछले परीक्षा प्रश्न और उत्तर देखें'),
               ),
             ),
           ],
