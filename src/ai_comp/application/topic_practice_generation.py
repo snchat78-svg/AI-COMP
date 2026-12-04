@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import math
+import secrets
 import uuid
 from dataclasses import dataclass
 from typing import Callable, Sequence
@@ -19,6 +20,33 @@ from ai_comp.material.generation import (
     GeneratedQuestionService,
 )
 from ai_comp.matching.normalization import normalize_question_text
+
+from ai_comp.domain.test_engine import ScoringPolicy, TestSpecification
+
+
+def randomized_subject_practice_specification(
+    *,
+    test_id: str,
+    title: str,
+    question_count: int,
+    duration_seconds: int,
+    shuffle_seed: int | None = None,
+) -> TestSpecification:
+    """Build a subject-scoped quiz spec with a fresh, persisted question-order seed."""
+    seed = secrets.randbits(63) if shuffle_seed is None else shuffle_seed
+    return TestSpecification(
+        test_id=test_id,
+        title=title,
+        question_count=question_count,
+        duration_seconds=duration_seconds,
+        scoring=ScoringPolicy(
+            correct_marks=1.0,
+            incorrect_marks=-0.25,
+            unattempted_marks=0.0,
+        ),
+        shuffle_questions=True,
+        shuffle_seed=seed,
+    )
 
 
 @dataclass(frozen=True)
@@ -248,4 +276,4 @@ class TopicPracticeAlternativeGenerator:
         )
 
 
-__all__ = ["TopicPracticeAlternativeGenerator", "TopicPracticeGenerationResult"]
+__all__ = ["TopicPracticeAlternativeGenerator", "TopicPracticeGenerationResult", "randomized_subject_practice_specification"]
