@@ -33,7 +33,7 @@ def randomized_subject_practice_specification(
     shuffle_seed: int | None = None,
 ) -> TestSpecification:
     """Build a subject-scoped quiz spec with a fresh, persisted question-order seed."""
-    seed = secrets.randbits(63) if shuffle_seed is None else shuffle_seed
+    seed = secrets.randbelow(2**31) if shuffle_seed is None else shuffle_seed
     return TestSpecification(
         test_id=test_id,
         title=title,
