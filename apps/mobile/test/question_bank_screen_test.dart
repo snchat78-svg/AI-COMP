@@ -592,7 +592,7 @@ void main() {
     expect(find.textContaining('कालीबंगा राजस्थान के किस जिले में स्थित है?'), findsOneWidget);
     expect(find.text('उत्तर: हनुमानगढ़ जिले में।'), findsOneWidget);
     expect(find.textContaining('KAL-001'), findsOneWidget);
-    expect(find.textContaining('APK में सुरक्षित स्थानीय अध्ययन-नोट्स'), findsOneWidget);
+    expect(find.textContaining('इन्हें स्वतंत्र रूप से सत्यापित परीक्षा-प्रश्न'), findsOneWidget);
     expect(find.text('सत्यापित प्रश्न'), findsNothing);
     expect(find.textContaining('समीक्षा बाकी'), findsNothing);
     expect(requests, contains('/api/v1/learners/learner-1/question-bank/pending-one-liners'));
