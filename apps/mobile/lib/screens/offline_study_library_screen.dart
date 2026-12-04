@@ -656,7 +656,7 @@ class _OfflineTopicScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 6),
                 const Text(
-                  'यह ऑफलाइन अध्ययन सामग्री है; इसे आधिकारिक Previous Exam प्रश्नपत्र न समझें।',
+                  'ये अध्ययन नोट्स हैं; इन्हें स्वतंत्र रूप से सत्यापित परीक्षा-प्रश्न या आधिकारिक Previous Exam प्रश्नपत्र न समझें।',
                   style: TextStyle(color: Color(0xFF64748B), fontSize: 12),
                 ),
                 const SizedBox(height: 12),
