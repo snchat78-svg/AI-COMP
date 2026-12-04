@@ -102,16 +102,15 @@ void main() {
       findsOneWidget,
     );
     expect(
-      find.descendant(
-        of: find.byKey(const ValueKey('dashboard-offline-review-pending-qa')),
-        matching: find.text('9'),
-      ),
-      findsOneWidget,
+      find.byKey(const ValueKey('dashboard-offline-review-pending-qa')),
+      findsNothing,
     );
-    expect(
-      find.textContaining('not verified questions or previous-year papers'),
-      findsOneWidget,
-    );
+    expect(find.text('9'), findsNothing);
+    expect(find.textContaining('Review-pending Q&A'), findsNothing);
+    expect(find.textContaining('समीक्षा बाकी'), findsNothing);
+    expect(find.byKey(const ValueKey('practice-subject-selector')), findsNothing);
+    expect(find.byKey(const ValueKey('study-library-subject-selector')), findsNothing);
+    expect(find.byKey(const ValueKey('previous-exam-papers-card')), findsOneWidget);
   });
 }
 
