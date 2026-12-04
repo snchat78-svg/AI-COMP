@@ -1384,3 +1384,6 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Changes in progress: mobile PreparationHomeScreen, OfflineStudyLibraryScreen and QuestionBankScreen; backend randomized_subject_practice_specification helper + route integration; Flutter and Python regression tests; this checkpoint, registry, screenshot diagnosis, navigation contract and roadmap updates.
 - Exact branch-head backend/Flutter CI, release APK inspection, PR review and merge are pending. Do not share the pre-change test APK as if it contained this branch.
 - Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. After branch CI/review, the next content gate remains visual inspection of the user's actual textbook pages 145–149; the screenshots in this chat are app screenshots, not those book pages.
+
+
+**Latest PR #152 refinements:** Previous Exam now has a standalone subject browser independent of Quiz selection. The random seed implementation was corrected to fit the existing PostgreSQL signed INTEGER column; test coverage asserts fresh seeds and the 0..2,147,483,647 limit. Current PR head includes these fixes; exact-head CI and review are pending. Do not treat earlier failing runs as the final validation.
