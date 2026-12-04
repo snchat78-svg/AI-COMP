@@ -614,7 +614,7 @@ class _TopicQuestionBankDetailScreenState
     if (!hasAnyItems && _pendingOneLinersError != null) {
       return _QuestionBankMessage(
         icon: Icons.cloud_off_outlined,
-        title: 'AI मसौदे लोड नहीं हो सके',
+        title: 'अध्ययन नोट्स लोड नहीं हो सके',
         message: _pendingOneLinersError!,
         actionLabel: 'पुनः प्रयास करें',
         onAction: _reload,
@@ -626,7 +626,7 @@ class _TopicQuestionBankDetailScreenState
       return const _QuestionBankMessage(
         icon: Icons.sticky_note_2_outlined,
         title: 'अभी कोई एक-पंक्ति प्रश्न उपलब्ध नहीं है',
-        message: 'इस उप-विषय में न सत्यापित प्रश्न हैं, न समीक्षा के लिए AI मसौदे।',
+        message: 'इस उप-विषय में अभी अध्ययन प्रश्नोत्तर उपलब्ध नहीं हैं।',
       );
     }
     return Column(
@@ -768,7 +768,7 @@ class _TopicQuestionBankDetailScreenState
                 : OutlinedButton.icon(
                     onPressed: () => _loadPendingOneLiners(),
                     icon: const Icon(Icons.expand_more),
-                    label: const Text('और AI मसौदे देखें'),
+                    label: const Text('और अध्ययन नोट्स देखें'),
                   ),
           ),
       ],
