@@ -341,17 +341,15 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
 
   Future<void> _openPreviousExamPapers() async {
     final api = _api;
-    final subjectId = _selectedSubjectId;
-    if (api == null || subjectId == null || subjectId.isEmpty) {
-      _setError('पहले Quiz section में विषय चुनें और API से connect करें।');
+    if (api == null) {
+      _setError('Previous Exam प्रश्नपत्र देखने के लिए API से connect करें।');
       return;
     }
     await Navigator.of(context).push<void>(
       MaterialPageRoute(
-        builder: (_) => QuestionBankScreen(
+        builder: (_) => PreviousExamSubjectsScreen(
           api: api,
-          subjectId: subjectId,
-          previousPapersOnly: true,
+          subjects: _subjects,
         ),
       ),
     );
@@ -1415,8 +1413,6 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
   }
 
   Widget _buildPreviousExamPapersCard(ThemeData theme) {
-    final selected = _subjects.where((item) => item.subjectId == _selectedSubjectId);
-    final currentSubject = selected.isEmpty ? null : selected.first;
     return Card(
       key: const ValueKey('previous-exam-papers-card'),
       elevation: 0,
@@ -1449,9 +1445,9 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             ),
             const SizedBox(height: 12),
             Text(
-              currentSubject == null
-                  ? 'पहले Quiz section में विषय चुनें।'
-                  : 'चुना हुआ विषय: ${questionBankHindiLabel(currentSubject.subjectLabel)}',
+              _connected
+                  ? '${_subjects.length} विषयों के पुराने प्रश्नपत्र खोजें। Quiz का subject selection इससे अलग है।'
+                  : 'पहले API से connect करें; फिर विषय चुनकर पुराने प्रश्न और उत्तर देखें।',
               style: theme.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: 10),
@@ -1459,7 +1455,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
               width: double.infinity,
               child: OutlinedButton.icon(
                 key: const ValueKey('previous-exam-papers-open-button'),
-                onPressed: _loading || !_connected || currentSubject == null
+                onPressed: _loading || !_connected || _subjects.isEmpty
                     ? null
                     : _openPreviousExamPapers,
                 icon: const Icon(Icons.open_in_new_rounded),
