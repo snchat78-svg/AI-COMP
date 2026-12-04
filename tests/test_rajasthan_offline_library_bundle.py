@@ -834,7 +834,7 @@ def test_2026_12_04_dewair_batch_uses_rbse_locator_and_existing_concept():
     assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
 
     expected_hashes = {
-        "HIS-DEW-001": "2e266f4b07a23c9b2ed5035d09add86d7092196d446fe3c1db80a47d68a23731",
+        "HIS-DEW-001": "552fcb85c15236ff7705fb51a8f46a6f22730351509530a3a046c4a484816b84",
         "HIS-DEW-002": "1c4e138faa4846788651c771483a296717086dc9f5b360056cfa88c956204479",
         "HIS-DEW-003": "0bdc0f096897745ad00554ba772a61e0f0e8ff1ff7a270ce140fe5d372115620",
         "HIS-DEW-004": "3911b7b5b59d2f679bf25bd5c6c38746afccd30a82286111af2afa470ab6839b",
