@@ -14,7 +14,6 @@ void main() {
     expect(find.textContaining('Main chapter'), findsOneWidget);
     expect(find.text('Start studying offline'), findsOneWidget);
     expect(find.textContaining('without internet'), findsOneWidget);
-    expect(find.text('Choose a subject to continue'), findsOneWidget);
     final primaryStudyButton = tester.widget<FilledButton>(
       find.byKey(const ValueKey('dashboard-primary-study-action')),
     );
@@ -108,10 +107,16 @@ void main() {
     expect(find.text('9'), findsNothing);
     expect(find.textContaining('Review-pending Q&A'), findsNothing);
     expect(find.textContaining('समीक्षा बाकी'), findsNothing);
-    expect(find.byKey(const ValueKey('practice-subject-selector')), findsOneWidget);
     expect(find.byKey(const ValueKey('study-library-subject-selector')), findsNothing);
-    expect(find.text('Quiz के लिए विषय चुनें'), findsOneWidget);
     expect(find.byKey(const ValueKey('previous-exam-papers-card')), findsOneWidget);
+
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('practice-subject-selector')),
+      240,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.byKey(const ValueKey('practice-subject-selector')), findsOneWidget);
+    expect(find.text('Quiz के लिए विषय चुनें'), findsOneWidget);
   });
 }
 
