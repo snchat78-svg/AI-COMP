@@ -837,3 +837,6 @@ This is the latest learner-facing design and supersedes the immediately precedin
 - All learner-facing changes remain on clean branch `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12-04` from the exact main head 70e463f2ed7c5e95cf67166a230bb3df11c896c4. PR creation, exact-head CI/APK validation and review are still pending at this documentation point.
 
 **No phase transition:** Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 BLOCKED; Phase 2.2 BLOCKED. No production DB write, live status promotion or verified-question/PYQ claim. Next gates: pass exact branch-head CI/review, then inspect the user's actual textbook pages 145–149 and continue the existing protected official-syllabus/reviewer workflow.
+
+
+**Refinement:** Previous Exam has its own subject-browse screen, so learners do not have to select a Quiz subject before viewing papers. The Quiz seed helper uses a fresh random value bounded to the signed 32-bit integer column. Review found and fixed the original out-of-range seed risk before merge.
