@@ -19,7 +19,7 @@
 
 - Issuer: Rajasthan Public Service Commission.
 - Official PDF: https://rpsc.rajasthan.gov.in/Static/Syllabus/B13ED99F-4224-410C-B96B-201870C67C0B.pdf
-- Exact locator: PDF page 2, lines 21–26, section “History, Art, Culture, Literature, Tradition & Heritage of Rajasthan”.
+- Exact locator: PDF page 2, lines 15–17, section “History, Art, Culture, Literature, Tradition & Heritage of Rajasthan”.
 - Relevant syllabus wording: “Pre-historical sites of Rajasthan- from Palaeolithic to Chalcolithic and Bronze Age”; it separately names “Important historical centres of Early Christian Era” and “Society, Religion and Culture in Ancient Rajasthan”.
 - Interpretation: This is an archived 2021 RAS Prelims syllabus and is useful historical scope evidence only. It must not be represented as the current cycle's syllabus. It gives period/theme coverage, not an approved site-by-site list.
 
