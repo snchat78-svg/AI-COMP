@@ -1364,3 +1364,11 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Phase states unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Live source/syllabus/review, controlled migrations and authenticated real-data mobile E2E gates remain open.
 
 - PR #149 first Flutter attempt [47278222855](https://github.com/snchat78-svg/AI-COMP/actions/runs/47278222855) passed analysis but its added asset-backed widget test timed out in `pumpAndSettle` (44 other tests passed). The final regression uses a small in-memory `OfflineStudyLibraryData` fixture (2/3/4/9) to check model-driven rendering without holding the Flutter test fake clock on asset I/O. Production continues using the same strict validated asset loader. Exact CI is required again on the corrected head.
+
+## 2026-12-04 — Official syllabus scope audit continuation (Phase 6.56)
+
+- Starting main: `a16688fae6b36967c78d7207ce359cf47933c55d`; clean branch: `audit/phase-6-56-chapter2-syllabus-scope-2026-12-04`.
+- Audited official RPSC Senior Teacher Paper I (PDF p.1, Rajasthan ancient-civilization sites and importance) and archived RAS Prelims 2021 (PDF p.2, prehistoric sites from Paleolithic to Chalcolithic/Bronze Age and ancient Rajasthan historical/cultural themes). Full report: `docs/reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md`.
+- The documents establish broad subject relevance only; neither individually enumerates KAL/AHB/GJ/BRT/MTS. CSV rows retain NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS and PENDING_INDEPENDENT_REVIEW. Existing 399 Chapter 2 drafts remain NEEDS_REVIEW; no new content, concept, exam profile, source hash, reviewer event, live DB write or migration was added.
+- The exact user-provided textbook pages 145–149 remain visually uninspected; do not add a sixth site or advance to Chapter 3 before that check and the protected exact-syllabus/reviewer gates.
+- Phase state: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact-head backend/Flutter CI and test-APK artifact verification are required for this audit/test increment.

@@ -963,3 +963,7 @@ The following five additions retain only details that were not already adequatel
 - यह मूल उत्खनन रिपोर्ट की third-party-hosted scan है; ASI की 2006 Jaipur Circle inventory भी Sahni की Bairat excavation report/reprint का संदर्भ देती है। स्वतंत्र समीक्षा लंबित होने के कारण candidate `NEEDS_REVIEW` है।
 - Chapter 2 offline asset: 398 → 399; Bairat: 11 → 12. Whole offline bundle: 599 → 600. Duplicate audit: BRT-012 का normalized exact question stem, पुराने 599 candidates में नहीं मिला।
 - कोई live DB import, reviewer approval, syllabus mapping, VERIFIED/PYQ promotion या Phase transition नहीं।
+
+## 2026-12-04 — Official exam-syllabus scope audit
+
+See [Chapter 2 official syllabus scope audit](../../../reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md). RPSC Senior Teacher Paper I broadly names Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 names prehistoric sites across Paleolithic–Bronze Age and ancient Rajasthan historical/cultural themes. Neither checked document individually enumerates the five child concepts. All 399 candidates remain NEEDS_REVIEW; the five CSV rows remain NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS. User textbook pages 145–149 and the protected syllabus-document/hash/reviewer gates remain open.

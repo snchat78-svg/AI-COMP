@@ -303,3 +303,9 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - Source locator: RBSE Class X History and Culture of Rajasthan, Chapter 1, printed p.14 / PDF p.25. The conflicting “1852” value on a separate Tourism page was excluded.
 - Offline inventory: **891** unique candidates; History 485, Geography 109, Polity/Administration 130, Art & Culture 75, Economy 92; 81/137 concepts have candidate references and 56 remain empty.
 - All additions are NEEDS_REVIEW; the PDF visual check, independent review and exam-specific syllabus mapping remain open. The 14-subject/340-concept navigation catalogue is still not proof of any exam's complete syllabus.
+
+## 2026-12-04 — Chapter 2 official syllabus scope audit
+
+- [Audit report](../reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md) records two official RPSC syllabus documents and their exact PDF locators.
+- RPSC Senior Teacher Paper I broadly includes Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 covers prehistoric sites from Paleolithic to Chalcolithic/Bronze Age and ancient Rajasthan historical/cultural themes.
+- These are broad-scope signals, not site-by-site approvals. KAL 311 + AHB 48 + GJ 18 + BRT 12 + MTS 10 = 399; all remain NEEDS_REVIEW. No new site or Q&A was added.

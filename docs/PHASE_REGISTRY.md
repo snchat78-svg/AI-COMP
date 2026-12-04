@@ -1105,3 +1105,10 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 - 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; 2.2 BLOCKED.
 
 - PR [#149](https://github.com/snchat78-svg/AI-COMP/pull/149) first exact-head Flutter run [47278222855](https://github.com/snchat78-svg/AI-COMP/actions/runs/47278222855) passed analysis but found a test-only `pumpAndSettle` timeout; 44 other tests passed. The final regression uses a small in-memory `OfflineStudyLibraryData` fixture (2/3/4/9) to check model-driven rendering; production loading remains the strict validated asset loader. Retest the corrected final PR head before acceptance.
+
+## 2026-12-04 — Chapter 2 official syllabus scope audit (Phase 6.56)
+
+- Added an evidence-bounded audit of official RPSC Senior Teacher Paper I and archived RAS Prelims 2021 syllabus scope. The sources support broad Rajasthan ancient-civilization / prehistoric-site study but do not enumerate the five Chapter 2 child concepts individually.
+- Chapter 2 remains 399 candidate drafts (KAL 311, AHB 48, GJ 18, BRT 12, MTS 10); all NEEDS_REVIEW. Coverage CSV statuses remain NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS and PENDING_INDEPENDENT_REVIEW.
+- No exam profile, verified syllabus document/hash, full syllabus inventory, applicability decision, reviewer event, content row, live DB write or migration was created. User textbook pages 145–149 still require visual inspection.
+- Phase states unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Next: inspect the exact user textbook pages 145–149 and complete the protected exact-document syllabus/reviewer gates.
