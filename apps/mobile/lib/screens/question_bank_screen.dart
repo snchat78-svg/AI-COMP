@@ -631,16 +631,17 @@ class _TopicQuestionBankDetailScreenState
     }
     return Column(
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
-          child: Align(
-            alignment: Alignment.centerLeft,
-            child: Text(
-              '${_oneLiners.length} सत्यापित प्रश्न',
-              style: Theme.of(context).textTheme.bodySmall,
+        if (_oneLiners.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: Text(
+                '${_oneLiners.length} सत्यापित प्रश्न',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
             ),
           ),
-        ),
         if (_pendingOneLiners.isNotEmpty)
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 2, 16, 8),
