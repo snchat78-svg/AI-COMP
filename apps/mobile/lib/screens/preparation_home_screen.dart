@@ -1265,7 +1265,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                 const SizedBox(width: 11),
                 Expanded(
                   child: Text(
-                    'Practice test',
+                    'Quiz शुरू करें',
                     style: theme.textTheme.titleLarge?.copyWith(
                       fontWeight: FontWeight.w800,
                     ),
@@ -1444,7 +1444,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             ),
             const SizedBox(height: 8),
             const Text(
-              'यहाँ केवल आधिकारिक स्रोत और मिलान की गई verified answer key वाले पुराने प्रश्न दिखेंगे। नई परीक्षा सामग्री स्रोत-जाँच और import के बाद ही आएगी।',
+              'जब आधिकारिक वेबसाइट पर प्रश्नपत्र और उसकी उत्तर-कुंजी मिलेंगी, source-sync और सत्यापन के बाद वे यहाँ उत्तर सहित दिखेंगी। केवल आधिकारिक व सत्यापित पुराने प्रश्न ही सूची में आएँगे।',
               style: TextStyle(color: Color(0xFF475569), height: 1.45),
             ),
             const SizedBox(height: 12),
