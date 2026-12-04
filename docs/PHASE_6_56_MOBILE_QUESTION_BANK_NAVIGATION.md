@@ -88,3 +88,16 @@ Keep Phase 6.55's live migration/reviewer-secret gates visible. Continue Q&A aut
 - शाखा: `fix/question-bank-hindi-catalogue-zero-count-diagnosis`. अगला क्रम: बाहरी DB की सुरक्षित पहचान, migration लागू करना, 368 drafts को existing author flow से `NEEDS_REVIEW` के रूप में load करना, independent review और authenticated APK में live count जाँचना।
 
 See [zero One-Liner diagnosis](PHASE_6_56_ZERO_ONE_LINER_DIAGNOSIS_HINDI.md).
+
+
+## 2026-12-04 — Unified learner library, Quiz subject choice and Previous Exam entry
+
+**Status:** Phase 6.56 continuation; implementation is on branch `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12-04`. Exact-head CI, PR review and merge are still pending.
+
+- The old subject dropdown and browse button have been removed from the Study Library dashboard card. The single Study Library destination now places the five bundled Rajasthan offline subjects and any additional API-catalogue subjects in one subject grid. Additional catalogue-only subjects are explicitly marked `इंटरनेट चाहिए`; they are not falsely declared downloaded/offline.
+- Learner-facing dashboard/library no longer shows the aggregate `891` review-pending count, nor per-chapter/per-subtopic pending counts. Existing records retain their original `NEEDS_REVIEW` status; the draft lane is described as `अध्ययन नोट्स`, never `VERIFIED` or PYQ. No bulk status update, live DB write or content migration is part of this UI change.
+- A separate `Previous Exam Papers` dashboard card opens the existing authenticated topic catalogue and selects its existing previous-papers tab first. Only records returned by the existing official-paper + matching verified-answer-key endpoint are shown with paper identity, answer and source provenance. The empty state remains honest when no eligible official records exist.
+- Automatic availability is intended to reuse the existing Phase 2 source-registry/discovery → paper processing → answer-key verification pipeline. It is not yet live-proven: official RSSB/RPSC access and verified paper/key ingestion remain blocked under Phase 2.2 / Phase 6.58. No claim of immediate or push delivery is made.
+- Quiz subject selection is now inside the Quiz section, not Study Library. The student must explicitly choose a subject; no first-catalogue subject is silently preselected. The existing subject-scoped generation/session path remains in use, and each new test persists a fresh random shuffle seed. Existing TestEngine performs the shuffle; only its accepted/answer-verified eligible pool can enter a session. The 891 study-note drafts are not eligible.
+- Regression coverage checks the unified subject list/dedupe and online-only marker, no pending count in learner UI, separate Previous Exam navigation, historic tab selection, and fresh quiz shuffle seeds.
+- Phase 6.56 remains IN_PROGRESS. The source-document/hash, full syllabus inventory, mapping review, independent one-liner review, live database parity and authentic-data/device E2E gates remain open; do not start Phase 6.57.
