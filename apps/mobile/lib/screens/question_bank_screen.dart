@@ -666,7 +666,7 @@ class _TopicQuestionBankDetailScreenState
                 borderRadius: BorderRadius.circular(12),
               ),
               child: const Text(
-                'ये प्रश्न APK में सुरक्षित स्थानीय अध्ययन-नोट्स की प्रति से दिखाए जा रहे हैं। इन्हें आधिकारिक Previous Exam प्रश्न न समझें।',
+                'ये अध्ययन नोट्स हैं; इन्हें स्वतंत्र रूप से सत्यापित परीक्षा-प्रश्न या आधिकारिक Previous Exam प्रश्न न समझें।',
               ),
             ),
           ),
@@ -681,7 +681,7 @@ class _TopicQuestionBankDetailScreenState
                 borderRadius: BorderRadius.circular(12),
               ),
               child: const Text(
-                'नीचे दिए गए अध्ययन नोट्स पढ़ने के लिए उपलब्ध हैं। आधिकारिक Previous Exam प्रश्न और उत्तर अगले अलग टैब में रखे गए हैं।',
+                'नीचे दिए गए अध्ययन नोट्स पढ़ने के लिए उपलब्ध हैं। इन्हें VERIFIED प्रश्न या PYQ न समझें; आधिकारिक Previous Exam प्रश्न और उत्तर अलग टैब में हैं।',
               ),
             ),
           ),
