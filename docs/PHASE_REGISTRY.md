@@ -1120,3 +1120,6 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 
 
 **PR #152 review correction:** The Previous Exam destination has its own subject browser, independent of Quiz choice. Quiz shuffle seeds are bounded to the existing signed PostgreSQL INTEGER storage range; test coverage verifies the range. Latest exact-head CI/review remain pending; Phase 6.56 remains IN_PROGRESS.
+
+
+**PR #152 exact-head snapshot:** SHA `066ad2c9c9028f6b0935495e3164a61f105c32dd`; backend [47324414215](https://github.com/snchat78-svg/AI-COMP/actions/runs/47324414215) success (pytest + API container); Flutter [47324414489](https://github.com/snchat78-svg/AI-COMP/actions/runs/47324414489) analyze + mobile tests pass, release test APK build is still running; no artifact available yet, Firebase distributable gate skipped. Latest Codex review running; PR #152 open/unmerged. Phase 6.56 remains IN_PROGRESS.
