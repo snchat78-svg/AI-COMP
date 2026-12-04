@@ -9,9 +9,16 @@ import 'question_bank_screen.dart';
 import 'offline_study_library_screen.dart';
 
 class PreparationHomeScreen extends StatefulWidget {
-  const PreparationHomeScreen({super.key, this.firebaseUser});
+  const PreparationHomeScreen({
+    super.key,
+    this.firebaseUser,
+    this.offlineLibraryDataLoader,
+  });
 
   final User? firebaseUser;
+
+  /// Lets widget tests prime the same validated bundle before the dashboard is built.
+  final Future<OfflineStudyLibraryData> Function()? offlineLibraryDataLoader;
 
   @override
   State<PreparationHomeScreen> createState() => _PreparationHomeScreenState();
@@ -58,7 +65,9 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
   @override
   void initState() {
     super.initState();
-    _offlineLibrarySummary = OfflineStudyLibraryScreen.loadLibraryData();
+    _offlineLibrarySummary =
+        widget.offlineLibraryDataLoader?.call() ??
+        OfflineStudyLibraryScreen.loadLibraryData();
     final user = widget.firebaseUser;
     if (user != null) _learnerIdController.text = user.uid;
   }

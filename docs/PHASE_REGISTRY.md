@@ -1103,3 +1103,5 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 - Draft status is disclosed; no VERIFIED/PYQ promotion, production database mutation, new taxonomy or new candidate IDs. Widget tests assert each displayed number and the draft-vs-PYQ distinction.
 - This UI increment requires its own exact-head backend/Flutter CI and test-APK inspection. Base-main evidence is recorded above; do not reuse it as branch-head acceptance.
 - 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; 2.2 BLOCKED.
+
+- PR [#149](https://github.com/snchat78-svg/AI-COMP/pull/149) first exact-head Flutter run [47278222855](https://github.com/snchat78-svg/AI-COMP/actions/runs/47278222855) passed analysis but found a test-only `pumpAndSettle` timeout; 44 other tests passed. The regression now primes the actual bundle using `tester.runAsync` and injects its resolved data future; production loading is unchanged. Retest the corrected final PR head before acceptance.

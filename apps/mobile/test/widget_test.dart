@@ -1,4 +1,6 @@
 import 'package:ai_comp_mobile/main.dart';
+import 'package:ai_comp_mobile/screens/offline_study_library_screen.dart';
+import 'package:ai_comp_mobile/screens/preparation_home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -63,9 +65,25 @@ void main() {
   });
 
   testWidgets('dashboard shows the validated offline study inventory', (tester) async {
-    await tester.pumpWidget(const AiCompMobileApp(firebaseEnabled: false));
+    final loadedLibrary = await tester.runAsync(
+      OfflineStudyLibraryScreen.loadLibraryData,
+    );
+    expect(loadedLibrary, isNotNull);
+    final library = loadedLibrary!;
+
+    await tester.pumpWidget(
+      MaterialApp(
+        home: PreparationHomeScreen(
+          offlineLibraryDataLoader: () async => library,
+        ),
+      ),
+    );
     await tester.pumpAndSettle();
 
+    expect(library.subjects.length, 5);
+    expect(library.topicGroupCount, 28);
+    expect(library.conceptCount, 137);
+    expect(library.questions.length, 891);
     expect(find.byKey(const ValueKey('dashboard-offline-library-metrics')), findsOneWidget);
     expect(
       find.descendant(

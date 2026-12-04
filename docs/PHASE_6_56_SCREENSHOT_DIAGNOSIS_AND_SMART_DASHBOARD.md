@@ -118,3 +118,5 @@ The branch adds a non-destructive migration 0035, backend cursor/tombstone tests
 - Added a widget regression for all four asset-derived counts and the review/PYQ separation. Existing login, verified-email gate, API setup, online progress, adaptive test, saved-session and subject/topic navigation behavior is unchanged.
 - No source candidate, question ID, taxonomy, CSV coverage row or production database record was added or promoted. All 891 offline candidates remain NEEDS_REVIEW. Exact PR-head CI is pending.
 - Phase states remain: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+
+- Exact-head Flutter run [47278222855](https://github.com/snchat78-svg/AI-COMP/actions/runs/47278222855) passed analysis but initially reported 44 passed / 1 failed: the new widget test's `pumpAndSettle` timed out while the real asset Future was still loading and the indeterminate progress indicator was animating. Existing dashboard navigation tests passed. The regression now primes the real validated bundle using `tester.runAsync` and injects the resolved Future; production default loading is unchanged. Rerun both required workflows on the corrected final PR head.

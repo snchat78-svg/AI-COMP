@@ -134,3 +134,11 @@ Chronological record of bounded development increments. Canonical phase status i
 - Added a dashboard widget regression for all four counts and the draft/PYQ caveat. Auth, verified email, connection/token, online progress, tests, resume/results and Subject → Topic → Subtopic navigation remain unchanged.
 - Base-main exact CI evidence (before this branch change): backend run [47267274749](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274749), 707 passed/14 warnings + API container; Flutter run [47267274684](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274684), analysis + 44 tests + release test-APK verification/upload passed. Artifact [15809683985](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274684/artifacts/15809683985), ZIP SHA-256 `7460bc5195025e742ee73e26d41d18d03d2b6ba07ca9de914ad509617ff08b3a`; contained APK SHA-256 `8d1186644a64f5865175861a823eae6c7c97b83107ab5a658d1350ce0a4bf18a`. Firebase distributable signing/config gate was skipped; this is a CI test APK only.
 - Exact branch-head CI, PR and a new artifact are required before considering this increment validated. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED.
+
+
+
+## 2026-12-04 — Dashboard widget test timing correction
+
+- PR #149 first exact-head Flutter run [47278222855](https://github.com/snchat78-svg/AI-COMP/actions/runs/47278222855) passed Dart analysis but the new asset-backed dashboard test timed out in `pumpAndSettle`; 44 other widget/client tests passed. The timeout came from the asynchronous real-asset Future plus the indeterminate loading indicator in the test fake clock.
+- Added an optional offline-library data-loader injection to `PreparationHomeScreen` (production default still calls the same validated bundle loader). The regression test now reads the actual repository assets inside `tester.runAsync` and passes the resolved data future to the dashboard, then verifies the asset-derived 5/28/137/891 values and review/PYQ caveat. No fixed fixture values are fed into the production UI.
+- Exact-head Flutter and backend runs must be rerun after this correction; no APK from the failed attempt is accepted.
