@@ -6,6 +6,8 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
+from ai_comp.domain.topic_question_bank import TopicOneLinerQA
+
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "apps" / "mobile" / "assets" / "question_bank"
@@ -830,3 +832,25 @@ def test_2026_12_04_dewair_batch_uses_rbse_locator_and_existing_concept():
     assert row["seed_candidates_in_git"] == "6"
     assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
     assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+
+    expected_hashes = {
+        "HIS-DEW-001": "2e266f4b07a23c9b2ed5035d09add86d7092196d446fe3c1db80a47d68a23731",
+        "HIS-DEW-002": "1c4e138faa4846788651c771483a296717086dc9f5b360056cfa88c956204479",
+        "HIS-DEW-003": "0bdc0f096897745ad00554ba772a61e0f0e8ff1ff7a270ce140fe5d372115620",
+        "HIS-DEW-004": "3911b7b5b59d2f679bf25bd5c6c38746afccd30a82286111af2afa470ab6839b",
+        "HIS-DEW-005": "232854626f77039f87a9eca5436149a93800a87304bbc9528e5e301795169f07",
+        "HIS-DEW-006": "d0c194725e896fd938b2273ea4db35b3bdd03f39616ef5cfe9509c17f114dfde",
+    }
+    migration = (
+        ROOT / "database" / "migrations"
+        / "0037_phase_6_56_dewair_battle_one_liners.sql"
+    ).read_text(encoding="utf-8")
+    for item_id, (question, answer) in expected.items():
+        candidate = TopicOneLinerQA(
+            one_liner_id=item_id,
+            concept_id=concept_id,
+            question_text=question,
+            answer_text=answer,
+        )
+        assert candidate.content_hash == expected_hashes[item_id]
+        assert f"'{expected_hashes[item_id]}'" in migration
