@@ -14,12 +14,14 @@ class QuestionBankScreen extends StatefulWidget {
     this.examId,
     this.enableContentSync = true,
     this.contentCache,
+    this.previousPapersOnly = false,
   });
 
   final AiCompApiClient api;
   final String subjectId;
   final String? examId;
   final bool enableContentSync;
+  final bool previousPapersOnly;
   final QuestionBankContentCache? contentCache;
 
   @override
@@ -69,13 +71,6 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
     });
   }
 
-  int _pendingCount(QuestionBankTopic topic) {
-    final localCount = LocalQuestionBankDrafts.countForConcept(topic.conceptId);
-    return topic.pendingOneLinerCount > localCount
-        ? topic.pendingOneLinerCount
-        : localCount;
-  }
-
   bool _matchesSearch(QuestionBankTopic topic) {
     if (_searchQuery.isEmpty) return true;
     final searchable = <String>[
@@ -109,9 +104,11 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.examId == null
-            ? '${questionBankHindiLabel(widget.subjectId)} — विषय'
-            : '${questionBankHindiLabel(widget.subjectId)} — विषय · ${widget.examId}'),
+        title: Text(widget.previousPapersOnly
+            ? 'Previous Exam — ${questionBankHindiLabel(widget.subjectId)}'
+            : widget.examId == null
+                ? '${questionBankHindiLabel(widget.subjectId)} — विषय'
+                : '${questionBankHindiLabel(widget.subjectId)} — विषय · ${widget.examId}'),
         actions: [
           IconButton(
             tooltip: 'विषय ताज़ा करें',
@@ -171,30 +168,22 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                 }
                 final filtered = topics.where(_matchesSearch).toList(growable: false);
                 final groups = _groupTopicsByMainTopic(filtered);
-                final visibleVerifiedCount = filtered.fold<int>(
-                  0,
-                  (sum, topic) => sum + topic.verifiedOneLinerCount,
-                );
-                final visiblePendingCount = filtered.fold<int>(
-                  0,
-                  (sum, topic) => sum + _pendingCount(topic),
-                );
                 return Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     Padding(
                       padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
                       child: Text(
-                        '${filtered.length} / ${topics.length} उप-विषय • '
-                        '${groups.length} मुख्य अध्याय • '
-                        '$visibleVerifiedCount सत्यापित • $visiblePendingCount समीक्षा बाकी',
+                        '${filtered.length} / ${topics.length} उप-विषय • ${groups.length} मुख्य अध्याय',
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
                     ),
-                    const Padding(
-                      padding: EdgeInsets.fromLTRB(16, 0, 16, 12),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
                       child: Text(
-                        'मुख्य अध्याय खोलकर उसके सभी उप-विषय देखें। केवल स्वतंत्र स्रोत-समीक्षा से स्वीकृत प्रश्न ही सत्यापित माने जाते हैं; विषय-सूची में नाम होना पूर्ण कवरेज का प्रमाण नहीं है।',
+                        widget.previousPapersOnly
+                            ? 'मुख्य अध्याय खोलकर उप-विषय चुनें। यहाँ केवल आधिकारिक स्रोत और सत्यापित उत्तर-कुंजी से जुड़े वास्तविक पुराने प्रश्न दिखेंगे।'
+                            : 'मुख्य अध्याय खोलकर उसके सभी उप-विषय देखें। अध्ययन नोट्स और Previous Exam के वास्तविक प्रश्न अलग रखे गए हैं।',
                       ),
                     ),
                     if (filtered.isEmpty)
@@ -214,14 +203,6 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                           itemBuilder: (context, index) {
                             final group = groups.entries.elementAt(index);
                             final childTopics = group.value;
-                            final groupVerifiedCount = childTopics.fold<int>(
-                              0,
-                              (sum, topic) => sum + topic.verifiedOneLinerCount,
-                            );
-                            final groupPendingCount = childTopics.fold<int>(
-                              0,
-                              (sum, topic) => sum + _pendingCount(topic),
-                            );
                             return Card(
                               child: ExpansionTile(
                                 key: PageStorageKey<String>(
@@ -233,10 +214,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                                   child: Icon(Icons.menu_book_outlined),
                                 ),
                                 title: Text(questionBankHindiLabel(group.key)),
-                                subtitle: Text(
-                                  '${childTopics.length} उप-विषय • '
-                                  '$groupVerifiedCount सत्यापित • $groupPendingCount समीक्षा बाकी',
-                                ),
+                                subtitle: Text('${childTopics.length} उप-विषय'),
                                 children: [
                                   for (final topic in childTopics)
                                     ListTile(
@@ -247,8 +225,9 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                                       leading: const Icon(Icons.account_tree_outlined),
                                       title: Text(questionBankHindiLabel(topic.subtopic ?? topic.label)),
                                       subtitle: Text(
-                                        '${questionBankHindiLabel(topic.label)} • '
-                                        '${topic.verifiedOneLinerCount} सत्यापित • ${_pendingCount(topic)} समीक्षा बाकी',
+                                        widget.previousPapersOnly
+                                            ? 'पिछले परीक्षा प्रश्न और उत्तर देखें'
+                                            : questionBankHindiLabel(topic.label),
                                       ),
                                       trailing: const Icon(Icons.chevron_right),
                                       onTap: () {
@@ -259,6 +238,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                                               topic: topic,
                                               enableContentSync: widget.enableContentSync,
                                               contentCache: widget.contentCache,
+                                              initialTabIndex: widget.previousPapersOnly ? 1 : 0,
                                             ),
                                           ),
                                         );
@@ -288,12 +268,14 @@ class TopicQuestionBankDetailScreen extends StatefulWidget {
     required this.topic,
     this.enableContentSync = true,
     this.contentCache,
+    this.initialTabIndex = 0,
   });
 
   final AiCompApiClient api;
   final QuestionBankTopic topic;
   final bool enableContentSync;
   final QuestionBankContentCache? contentCache;
+  final int initialTabIndex;
 
   @override
   State<TopicQuestionBankDetailScreen> createState() =>
@@ -585,6 +567,7 @@ class _TopicQuestionBankDetailScreenState
   Widget build(BuildContext context) {
     return DefaultTabController(
       length: 2,
+      initialIndex: widget.initialTabIndex == 1 ? 1 : 0,
       child: Scaffold(
         appBar: AppBar(
           title: Text(questionBankHindiLabel(widget.topic.subtopic ?? widget.topic.label)),
@@ -653,8 +636,7 @@ class _TopicQuestionBankDetailScreenState
           child: Align(
             alignment: Alignment.centerLeft,
             child: Text(
-              '${_oneLiners.length} सत्यापित प्रश्न • '
-              '${_allPendingOneLiners.length} AI मसौदे (समीक्षा बाकी)',
+              '${_oneLiners.length} सत्यापित प्रश्न',
               style: Theme.of(context).textTheme.bodySmall,
             ),
           ),
@@ -665,7 +647,7 @@ class _TopicQuestionBankDetailScreenState
             child: Align(
               alignment: Alignment.centerLeft,
               child: Text(
-                'AI मसौदा — समीक्षा बाकी',
+                'अध्ययन नोट्स',
                 style: Theme.of(context).textTheme.titleSmall?.copyWith(
                       fontWeight: FontWeight.bold,
                     ),
@@ -683,7 +665,7 @@ class _TopicQuestionBankDetailScreenState
                 borderRadius: BorderRadius.circular(12),
               ),
               child: const Text(
-                'ये प्रश्न APK में सुरक्षित स्थानीय प्रति से दिखाए जा रहे हैं। सर्वर डेटाबेस में आयात होने तक भी आप इन्हें पढ़ सकते हैं; स्वतंत्र समीक्षा अभी बाकी है।',
+                'ये प्रश्न APK में सुरक्षित स्थानीय अध्ययन-नोट्स की प्रति से दिखाए जा रहे हैं। इन्हें आधिकारिक Previous Exam प्रश्न न समझें।',
               ),
             ),
           ),
@@ -698,7 +680,7 @@ class _TopicQuestionBankDetailScreenState
                 borderRadius: BorderRadius.circular(12),
               ),
               child: const Text(
-                'नीचे दिए गए AI मसौदे पढ़ने के लिए उपलब्ध हैं। इनकी स्वतंत्र स्रोत-जाँच बाकी है; इन्हें सत्यापित प्रश्न या पुराने वर्षों के प्रश्न न समझें।',
+                'नीचे दिए गए अध्ययन नोट्स पढ़ने के लिए उपलब्ध हैं। आधिकारिक Previous Exam प्रश्न और उत्तर अगले अलग टैब में रखे गए हैं।',
               ),
             ),
           ),
@@ -730,7 +712,7 @@ class _TopicQuestionBankDetailScreenState
                     children: [
                       Text(
                         isPending
-                            ? 'AI मसौदा — समीक्षा बाकी'
+                            ? 'अध्ययन नोट्स'
                             : 'सत्यापित प्रश्न',
                         style: Theme.of(context).textTheme.labelLarge?.copyWith(
                               fontWeight: FontWeight.bold,
@@ -749,7 +731,7 @@ class _TopicQuestionBankDetailScreenState
                       const SizedBox(height: 8),
                       Text(
                         isPending
-                            ? 'स्रोत-सूचक (जाँच बाकी): ${item.sourceEvidence}'
+                            ? 'स्रोत-संदर्भ: ${item.sourceEvidence}'
                             : 'सत्यापित स्रोत-साक्ष्य: ${item.sourceEvidence}',
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
