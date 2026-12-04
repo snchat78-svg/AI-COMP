@@ -11,21 +11,7 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
 
   final Future<OfflineStudyLibraryData> Function()? dataLoader;
 
-  @override
-  State<OfflineStudyLibraryScreen> createState() =>
-      _OfflineStudyLibraryScreenState();
-}
-
-class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
-  late final Future<OfflineStudyLibraryData> _libraryFuture;
-
-  @override
-  void initState() {
-    super.initState();
-    _libraryFuture = widget.dataLoader?.call() ?? _loadLibrary();
-  }
-
-  Future<OfflineStudyLibraryData> _loadLibrary() async {
+  static Future<OfflineStudyLibraryData> loadLibraryData() async {
     final catalogueSource = await rootBundle.loadString(
       'assets/question_bank/rajasthan_offline_catalogue.json',
     );
@@ -103,6 +89,21 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
     }
     return OfflineStudyLibraryData(subjects: subjects, questions: questions);
   }
+
+  @override
+  State<OfflineStudyLibraryScreen> createState() =>
+      _OfflineStudyLibraryScreenState();
+}
+
+class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
+  late final Future<OfflineStudyLibraryData> _libraryFuture;
+
+  @override
+  void initState() {
+    super.initState();
+    _libraryFuture = widget.dataLoader?.call() ?? OfflineStudyLibraryScreen.loadLibraryData();
+  }
+
 
   static IconData _subjectIcon(String label) {
     if (label.contains('इतिहास')) return Icons.history_edu_rounded;
@@ -350,6 +351,11 @@ class OfflineStudyLibraryData {
 
   final List<Map<String, dynamic>> subjects;
   final List<Map<String, dynamic>> questions;
+
+  int get topicGroupCount => subjects.fold<int>(
+        0,
+        (sum, subject) => sum + ((subject['topic_groups'] as List?)?.length ?? 0),
+      );
 
   int get conceptCount => subjects.fold<int>(
         0,

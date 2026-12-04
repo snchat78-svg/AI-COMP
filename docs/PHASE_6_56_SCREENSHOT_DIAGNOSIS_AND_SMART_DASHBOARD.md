@@ -108,3 +108,13 @@ The branch adds a non-destructive migration 0035, backend cursor/tombstone tests
 - Offline totals: 891 unique, History 485, Geography 109, Polity 130, Art & Culture 75, Economy 92; 81/137 populated, 56 empty; CSV refs 892. All 891 remain NEEDS_REVIEW.
 - Asset, SQL migration 0037, notes, coverage CSV, Python and Flutter integrity assertions updated in the content increment. Exact-head backend/Flutter CI and APK inspection pending.
 - Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+
+## 2026-12-04 — Data-driven student dashboard inventory
+
+- Phase 6.56 continues on clean branch `ui/phase-6-56-student-dashboard-library-overview`, based on main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; no new phase or duplicate content store.
+- The dashboard now calls the same validated offline-bundle loader as the Rajasthan Study Library and shares its Future with the opened library screen. Its four overview values are computed from the loaded data: 5 subjects, 28 main topic groups, 137 subtopics and 891 review-pending Q&A candidates.
+- The status note explicitly says the bundled Q&A are review-pending study drafts, not VERIFIED questions and not previous-year papers. No counts are presented as live database or syllabus-coverage counts.
+- Added a widget regression for all four asset-derived counts and the review/PYQ separation. Existing login, verified-email gate, API setup, online progress, adaptive test, saved-session and subject/topic navigation behavior is unchanged.
+- No source candidate, question ID, taxonomy, CSV coverage row or production database record was added or promoted. All 891 offline candidates remain NEEDS_REVIEW. Exact PR-head CI is pending.
+- Phase states remain: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.

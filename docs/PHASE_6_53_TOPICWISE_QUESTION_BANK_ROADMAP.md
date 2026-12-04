@@ -812,3 +812,8 @@ Before selecting another concept, audited the previous batch's provenance. Corre
 - Python + Flutter integrity tests now cover aggregate counts, all 11 stable IDs, HTTPS/source locators, one question mark, ≤240-character Q/A, NEEDS_REVIEW status and global normalized duplicate detection.
 - All additions remain NEEDS_REVIEW; live DB remains NOT_QUERIED; official exam-syllabus mapping and independent reviewer approval remain open. No production DB writes/import, migration execution, VERIFIED/PYQ promotion or phase transition.
 - Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact-head backend/Flutter CI and release-mode test APK artifact are pending on this commit.
+
+
+## 2026-12-04 — Student dashboard library overview (Phase 6.56 continuation)
+
+The dashboard now derives its offline study-library overview from the same validated Rajasthan asset loader used by the Study Library screen. Its summary presents the current bundle as 5 subjects, 28 main topic groups, 137 subtopics and 891 review-pending Q&A candidates. The review-pending caveat explicitly says these are study drafts, not VERIFIED questions or previous-year papers. The existing Subject → Topic → Subtopic hierarchy, Firebase login/email-verification, online progress and adaptive test flows remain unchanged. A widget test covers the four values and the separation language. Work is on clean branch `ui/phase-6-56-student-dashboard-library-overview` from main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; exact branch-head CI remains required. Phase 6.56 stays IN_PROGRESS; do not start 6.57 until all live syllabus/source/review/migration/mobile E2E gates pass.

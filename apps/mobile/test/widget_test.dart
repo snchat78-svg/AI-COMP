@@ -61,4 +61,43 @@ void main() {
 
     expect(find.text('राजस्थान अध्ययन लाइब्रेरी'), findsOneWidget);
   });
+
+  testWidgets('dashboard shows the validated offline study inventory', (tester) async {
+    await tester.pumpWidget(const AiCompMobileApp(firebaseEnabled: false));
+    await tester.pumpAndSettle();
+
+    expect(find.byKey(const ValueKey('dashboard-offline-library-metrics')), findsOneWidget);
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-subjects')),
+        matching: find.text('5'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-topic-groups')),
+        matching: find.text('28'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-subtopics')),
+        matching: find.text('137'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-review-pending-qa')),
+        matching: find.text('891'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('not verified questions or previous-year papers'),
+      findsOneWidget,
+    );
+  });
 }

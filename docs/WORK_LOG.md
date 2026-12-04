@@ -124,3 +124,13 @@ Chronological record of bounded development increments. Canonical phase status i
 - Python + Flutter integrity tests now cover aggregate counts, all 11 stable IDs, HTTPS/source locators, one question mark, ≤240-character Q/A, NEEDS_REVIEW status and global normalized duplicate detection.
 - All additions remain NEEDS_REVIEW; live DB remains NOT_QUERIED; official exam-syllabus mapping and independent reviewer approval remain open. No production DB writes/import, migration execution, VERIFIED/PYQ promotion or phase transition.
 - Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact-head backend/Flutter CI and release-mode test APK artifact are pending on this commit.
+
+
+## 2026-12-04 — Student dashboard offline-library overview (Phase 6.56)
+
+- Base: live main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; clean branch: `ui/phase-6-56-student-dashboard-library-overview`.
+- Reused the offline library's existing strict asset validator and shared its Future with the dashboard/open-library route. The dashboard summary is computed from the loaded bundle (5 subjects, 28 main topic groups, 137 subtopics and 891 review-pending Q&A), not hard-coded constants.
+- Added an explicit distinction: all bundled Q&A are NEEDS_REVIEW study drafts, not VERIFIED questions or PYQs. No content IDs, taxonomy, CSV coverage rows or DB state changed.
+- Added a dashboard widget regression for all four counts and the draft/PYQ caveat. Auth, verified email, connection/token, online progress, tests, resume/results and Subject → Topic → Subtopic navigation remain unchanged.
+- Base-main exact CI evidence (before this branch change): backend run [47267274749](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274749), 707 passed/14 warnings + API container; Flutter run [47267274684](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274684), analysis + 44 tests + release test-APK verification/upload passed. Artifact [15809683985](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274684/artifacts/15809683985), ZIP SHA-256 `7460bc5195025e742ee73e26d41d18d03d2b6ba07ca9de914ad509617ff08b3a`; contained APK SHA-256 `8d1186644a64f5865175861a823eae6c7c97b83107ab5a658d1350ce0a4bf18a`. Firebase distributable signing/config gate was skipped; this is a CI test APK only.
+- Exact branch-head CI, PR and a new artifact are required before considering this increment validated. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED.
