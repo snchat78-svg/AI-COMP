@@ -63,8 +63,8 @@ void main() {
     ) as List).cast<Map<String, dynamic>>();
 
     expect(parallel.length, 406);
-    expect(historyParallel.length, 80);
-    expect(399 + historyParallel.length + parallel.length, 885);
+    expect(historyParallel.length, 86);
+    expect(399 + historyParallel.length + parallel.length, 891);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -96,6 +96,9 @@ void main() {
     }
     for (var number = 1; number <= 11; number++) {
       expect(historyIds.contains('HIS-BK-${number.toString().padLeft(3, '0')}'), isTrue);
+    }
+    for (var number = 1; number <= 6; number++) {
+      expect(historyIds.contains('HIS-DEW-${number.toString().padLeft(3, '0')}'), isTrue);
     }
     expect(
       historyParallel.every((item) => item['verification_status'] == 'NEEDS_REVIEW'),

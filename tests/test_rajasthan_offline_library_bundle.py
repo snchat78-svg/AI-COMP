@@ -23,12 +23,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_885_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_891_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 399
-    assert len(history_parallel) == 80
+    assert len(history_parallel) == 86
     assert len(parallel) == 406
-    assert len(history) + len(history_parallel) + len(parallel) == 885
+    assert len(history) + len(history_parallel) + len(parallel) == 891
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -49,7 +49,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_885_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 885
+    assert len({item["one_liner_id"] for item in items}) == 891
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -63,7 +63,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 885
+    assert len(stems) == 891
     assert len(stems) == len(set(stems))
 
 
@@ -657,7 +657,7 @@ def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts
                  *json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8")),
                  *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))["items"]]
     stems = [_normalise(item["question_text"]) for item in all_items]
-    assert len(stems) == 885
+    assert len(stems) == 891
     assert len(stems) == len(set(stems))
 
 
@@ -724,7 +724,7 @@ def test_2026_12_03_parallel_gap_batch_8_adds_five_existing_concepts():
     all_items = [*history, *history_parallel, *parallel]
     all_ids = [x["one_liner_id"] for x in all_items]
     stems = [_normalise(x["question_text"]) for x in all_items]
-    assert len(all_items) == len(all_ids) == len(set(all_ids)) == len(stems) == len(set(stems)) == 885
+    assert len(all_items) == len(all_ids) == len(set(all_ids)) == len(stems) == len(set(stems)) == 891
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     for concept_id, count in {
@@ -779,3 +779,54 @@ def test_2026_12_03_bundi_kota_history_batch_uses_existing_concept_and_official_
         assert item["question_text"].count("?") + item["question_text"].count("？") == 1
         assert len(item["question_text"]) <= 240
         assert len(item["answer_text"]) <= 240
+
+
+def test_2026_12_04_dewair_batch_uses_rbse_locator_and_existing_concept():
+    _, history_parallel, _, catalogue = _bundle()
+    items = {item["one_liner_id"]: item for item in history_parallel}
+    concept_id = "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair"
+    expected = {
+        "HIS-DEW-001": ("RBSE की इतिहास पुस्तक के अनुसार दिवेर के मुगल थाने पर हमला किस वर्ष हुआ?","1582 ई. में।"),
+        "HIS-DEW-002": ("दिवेर के मुगल थाने पर तैनात किस अधिकारी की कुंवर अमरसिंह ने हत्या की थी?","मुगल अधिकारी सुल्तान खान की।"),
+        "HIS-DEW-003": ("RBSE पाठ्यपुस्तक के अनुसार दिवेर में सुल्तान खान को किसने मारा था?","कुंवर अमरसिंह ने।"),
+        "HIS-DEW-004": ("कुंवर अमरसिंह ने सुल्तान खान को किस हथियार के एक वार से मारा था?","भाले के एक वार से।"),
+        "HIS-DEW-005": ("दिवेर विजय के बाद महाराणा प्रताप ने किस प्रकार के क्षेत्र पर नियंत्रण प्राप्त किया?","उस पर्वतीय क्षेत्र पर।"),
+        "HIS-DEW-006": ("कर्नल जेम्स टॉड ने दिवेर को किस उपमा से वर्णित किया?","‘मेवाड़ का मैराथन’ (Marathon of Mewar) कहा।"),
+    }
+    assert set(expected).issubset(items)
+    catalogue_ids = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    assert concept_id in catalogue_ids
+    for item_id, (question, answer) in expected.items():
+        item = items[item_id]
+        assert item["concept_id"] == concept_id
+        assert item["question_text"] == question
+        assert item["answer_text"] == answer
+        assert item["language_code"] == "hi"
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["source_url"] == "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25"
+        assert "मुद्रित पृ.14" in item["source_evidence"]
+        assert "PDF p.25" in item["source_evidence"]
+        assert "स्वतंत्र समीक्षा लंबित" in item["source_evidence"]
+        assert len(item["question_text"]) <= 240
+        assert len(item["answer_text"]) <= 240
+
+    all_items = [
+        *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
+        *history_parallel,
+        *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))["items"],
+    ]
+    ids = [item["one_liner_id"] for item in all_items]
+    stems = [_normalise(item["question_text"]) for item in all_items]
+    assert len(all_items) == len(set(ids)) == len(stems) == len(set(stems)) == 891
+
+    with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
+        ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
+    row = ledger[concept_id]
+    assert row["seed_candidates_in_git"] == "6"
+    assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+    assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"

@@ -958,5 +958,77 @@
     "source_evidence": "S1 — District & Sessions Court, Bundi, “Earlier phase (before 1898 A.D.)”, अनुच्छेद 1; “Earliest Highest Court” के रूप में “Mulki Haqim” का उल्लेख और Maharav के अधीन होने का वर्णन; 2026-12-03।",
     "verification_status": "NEEDS_REVIEW",
     "importance_score": 0.9
+  },
+  {
+    "one_liner_id": "HIS-DEW-001",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair",
+    "related_concept_ids": [],
+    "question_text": "RBSE की इतिहास पुस्तक के अनुसार दिवेर के मुगल थाने पर हमला किस वर्ष हुआ?",
+    "answer_text": "1582 ई. में।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25",
+    "source_evidence": "HIS-DEW-001 — S1 — RBSE, History and Culture of Rajasthan, Class X, Chapter 1, “Maharana Pratap (1572–1597)”, मुद्रित पृ.14 / PDF p.25; दिवेर के मुगल थाने पर 1582 के आक्रमण, सुल्तान खान, कुंवर अमरसिंह और विजय के बाद के परिणाम वाला अनुच्छेद; PDF screenshot सेवा से 2026-12-04 को दृश्य सत्यापन उपलब्ध नहीं हुआ; स्वतंत्र समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-DEW-002",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair",
+    "related_concept_ids": [],
+    "question_text": "दिवेर के मुगल थाने पर तैनात किस अधिकारी की कुंवर अमरसिंह ने हत्या की थी?",
+    "answer_text": "मुगल अधिकारी सुल्तान खान की।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25",
+    "source_evidence": "HIS-DEW-002 — S1 — RBSE, History and Culture of Rajasthan, Class X, Chapter 1, “Maharana Pratap (1572–1597)”, मुद्रित पृ.14 / PDF p.25; दिवेर के मुगल थाने पर 1582 के आक्रमण, सुल्तान खान, कुंवर अमरसिंह और विजय के बाद के परिणाम वाला अनुच्छेद; PDF screenshot सेवा से 2026-12-04 को दृश्य सत्यापन उपलब्ध नहीं हुआ; स्वतंत्र समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-DEW-003",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair",
+    "related_concept_ids": [],
+    "question_text": "RBSE पाठ्यपुस्तक के अनुसार दिवेर में सुल्तान खान को किसने मारा था?",
+    "answer_text": "कुंवर अमरसिंह ने।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25",
+    "source_evidence": "HIS-DEW-003 — S1 — RBSE, History and Culture of Rajasthan, Class X, Chapter 1, “Maharana Pratap (1572–1597)”, मुद्रित पृ.14 / PDF p.25; दिवेर के मुगल थाने पर 1582 के आक्रमण, सुल्तान खान, कुंवर अमरसिंह और विजय के बाद के परिणाम वाला अनुच्छेद; PDF screenshot सेवा से 2026-12-04 को दृश्य सत्यापन उपलब्ध नहीं हुआ; स्वतंत्र समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-DEW-004",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair",
+    "related_concept_ids": [],
+    "question_text": "कुंवर अमरसिंह ने सुल्तान खान को किस हथियार के एक वार से मारा था?",
+    "answer_text": "भाले के एक वार से।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25",
+    "source_evidence": "HIS-DEW-004 — S1 — RBSE, History and Culture of Rajasthan, Class X, Chapter 1, “Maharana Pratap (1572–1597)”, मुद्रित पृ.14 / PDF p.25; दिवेर के मुगल थाने पर 1582 के आक्रमण, सुल्तान खान, कुंवर अमरसिंह और विजय के बाद के परिणाम वाला अनुच्छेद; PDF screenshot सेवा से 2026-12-04 को दृश्य सत्यापन उपलब्ध नहीं हुआ; स्वतंत्र समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-DEW-005",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair",
+    "related_concept_ids": [],
+    "question_text": "दिवेर विजय के बाद महाराणा प्रताप ने किस प्रकार के क्षेत्र पर नियंत्रण प्राप्त किया?",
+    "answer_text": "उस पर्वतीय क्षेत्र पर।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25",
+    "source_evidence": "HIS-DEW-005 — S1 — RBSE, History and Culture of Rajasthan, Class X, Chapter 1, “Maharana Pratap (1572–1597)”, मुद्रित पृ.14 / PDF p.25; दिवेर के मुगल थाने पर 1582 के आक्रमण, सुल्तान खान, कुंवर अमरसिंह और विजय के बाद के परिणाम वाला अनुच्छेद; PDF screenshot सेवा से 2026-12-04 को दृश्य सत्यापन उपलब्ध नहीं हुआ; स्वतंत्र समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
+  },
+  {
+    "one_liner_id": "HIS-DEW-006",
+    "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair",
+    "related_concept_ids": [],
+    "question_text": "कर्नल जेम्स टॉड ने दिवेर को किस उपमा से वर्णित किया?",
+    "answer_text": "‘मेवाड़ का मैराथन’ (Marathon of Mewar) कहा।",
+    "language_code": "hi",
+    "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25",
+    "source_evidence": "HIS-DEW-006 — S1 — RBSE, History and Culture of Rajasthan, Class X, Chapter 1, “Maharana Pratap (1572–1597)”, मुद्रित पृ.14 / PDF p.25; दिवेर के मुगल थाने पर 1582 के आक्रमण, सुल्तान खान, कुंवर अमरसिंह और विजय के बाद के परिणाम वाला अनुच्छेद; PDF screenshot सेवा से 2026-12-04 को दृश्य सत्यापन उपलब्ध नहीं हुआ; स्वतंत्र समीक्षा लंबित।",
+    "verification_status": "NEEDS_REVIEW",
+    "importance_score": 0.8
   }
 ]
