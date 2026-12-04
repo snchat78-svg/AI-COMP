@@ -662,4 +662,64 @@ void main() {
     expect(requests, contains('/api/v1/learners/learner-1/question-bank/previous-papers'));
   });
 
+
+  testWidgets('Previous Exam opens its own subject list independent of Quiz selection',
+      (tester) async {
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/topics')) {
+        return jsonResponse({
+          'items': [topicRow('topic-history', 'प्राचीन इतिहास')],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 1,
+            'has_more': false,
+          },
+        });
+      }
+      return jsonResponse({
+        'items': [],
+        'pagination': {
+          'limit': 100,
+          'offset': 0,
+          'returned': 0,
+          'total_count': 0,
+          'has_more': false,
+        },
+      });
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    await tester.pumpWidget(MaterialApp(
+      home: PreviousExamSubjectsScreen(
+        api: api,
+        subjects: const [
+          QuestionBankSubject(
+            subjectId: 'Rajasthan History',
+            subjectLabel: 'Rajasthan History',
+            conceptCount: 34,
+          ),
+          QuestionBankSubject(
+            subjectId: 'Rajasthan Geography',
+            subjectLabel: 'Rajasthan Geography',
+            conceptCount: 32,
+          ),
+        ],
+      ),
+    ));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Previous Exam Papers'), findsOneWidget);
+    expect(find.text('राजस्थान इतिहास'), findsOneWidget);
+    expect(find.text('राजस्थान भूगोल'), findsOneWidget);
+
+    await tester.tap(find.text('राजस्थान इतिहास'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Previous Exam — राजस्थान इतिहास'), findsOneWidget);
+    expect(find.text('प्राचीन इतिहास'), findsOneWidget);
+  });
+
 }
