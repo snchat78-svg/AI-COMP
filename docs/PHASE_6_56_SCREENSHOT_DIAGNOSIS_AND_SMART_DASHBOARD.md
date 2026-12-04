@@ -112,7 +112,7 @@ The branch adds a non-destructive migration 0035, backend cursor/tombstone tests
 
 ## 2026-12-04 — Data-driven student dashboard inventory
 
-- Phase 6.56 continues on clean branch `ui/phase-6-56-student-dashboard-library-overview`, based on main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; no new phase or duplicate content store.
+- Phase 6.56 continues on clean branch `ui/phase-6-56-student-dashboard-library-overview`, based on main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; [PR #149](https://github.com/snchat78-svg/AI-COMP/pull/149); no new phase or duplicate content store.
 - The dashboard now calls the same validated offline-bundle loader as the Rajasthan Study Library and shares its Future with the opened library screen. Its four overview values are computed from the loaded data: 5 subjects, 28 main topic groups, 137 subtopics and 891 review-pending Q&A candidates.
 - The status note explicitly says the bundled Q&A are review-pending study drafts, not VERIFIED questions and not previous-year papers. No counts are presented as live database or syllabus-coverage counts.
 - Added a widget regression for all four asset-derived counts and the review/PYQ separation. Existing login, verified-email gate, API setup, online progress, adaptive test, saved-session and subject/topic navigation behavior is unchanged.

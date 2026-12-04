@@ -1098,7 +1098,7 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 
 ## 2026-12-04 — Student dashboard offline inventory continuation
 
-- Phase 6.56 only; clean branch `ui/phase-6-56-student-dashboard-library-overview` starts from exact main `736b0f7ff9c08223e7862fe1c37399d1d3786705`.
+- Phase 6.56 only; clean branch `ui/phase-6-56-student-dashboard-library-overview` starts from exact main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; [PR #149](https://github.com/snchat78-svg/AI-COMP/pull/149).
 - The student dashboard's offline library overview is based on the same validated asset loader as the existing Rajasthan Study Library. Displayed counts derive from current data at runtime: 5 subjects, 28 topic groups, 137 subtopics and 891 review-pending Q&A candidates.
 - Draft status is disclosed; no VERIFIED/PYQ promotion, production database mutation, new taxonomy or new candidate IDs. Widget tests assert each displayed number and the draft-vs-PYQ distinction.
 - This UI increment requires its own exact-head backend/Flutter CI and test-APK inspection. Base-main evidence is recorded above; do not reuse it as branch-head acceptance.

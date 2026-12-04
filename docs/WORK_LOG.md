@@ -128,7 +128,7 @@ Chronological record of bounded development increments. Canonical phase status i
 
 ## 2026-12-04 — Student dashboard offline-library overview (Phase 6.56)
 
-- Base: live main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; clean branch: `ui/phase-6-56-student-dashboard-library-overview`.
+- Base: live main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; clean branch: `ui/phase-6-56-student-dashboard-library-overview`; [PR #149](https://github.com/snchat78-svg/AI-COMP/pull/149).
 - Reused the offline library's existing strict asset validator and shared its Future with the dashboard/open-library route. The dashboard summary is computed from the loaded bundle (5 subjects, 28 main topic groups, 137 subtopics and 891 review-pending Q&A), not hard-coded constants.
 - Added an explicit distinction: all bundled Q&A are NEEDS_REVIEW study drafts, not VERIFIED questions or PYQs. No content IDs, taxonomy, CSV coverage rows or DB state changed.
 - Added a dashboard widget regression for all four counts and the draft/PYQ caveat. Auth, verified email, connection/token, online progress, tests, resume/results and Subject → Topic → Subtopic navigation remain unchanged.
