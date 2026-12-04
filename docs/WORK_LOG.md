@@ -124,3 +124,28 @@ Chronological record of bounded development increments. Canonical phase status i
 - Python + Flutter integrity tests now cover aggregate counts, all 11 stable IDs, HTTPS/source locators, one question mark, ≤240-character Q/A, NEEDS_REVIEW status and global normalized duplicate detection.
 - All additions remain NEEDS_REVIEW; live DB remains NOT_QUERIED; official exam-syllabus mapping and independent reviewer approval remain open. No production DB writes/import, migration execution, VERIFIED/PYQ promotion or phase transition.
 - Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact-head backend/Flutter CI and release-mode test APK artifact are pending on this commit.
+
+
+## 2026-12-04 — Student dashboard offline-library overview (Phase 6.56)
+
+- Base: live main `736b0f7ff9c08223e7862fe1c37399d1d3786705`; clean branch: `ui/phase-6-56-student-dashboard-library-overview`; [PR #149](https://github.com/snchat78-svg/AI-COMP/pull/149).
+- Reused the offline library's existing strict asset validator and shared its Future with the dashboard/open-library route. The dashboard summary is computed from the loaded bundle (5 subjects, 28 main topic groups, 137 subtopics and 891 review-pending Q&A), not hard-coded constants.
+- Added an explicit distinction: all bundled Q&A are NEEDS_REVIEW study drafts, not VERIFIED questions or PYQs. No content IDs, taxonomy, CSV coverage rows or DB state changed.
+- Added a dashboard widget regression for all four counts and the draft/PYQ caveat. Auth, verified email, connection/token, online progress, tests, resume/results and Subject → Topic → Subtopic navigation remain unchanged.
+- Base-main exact CI evidence (before this branch change): backend run [47267274749](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274749), 707 passed/14 warnings + API container; Flutter run [47267274684](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274684), analysis + 44 tests + release test-APK verification/upload passed. Artifact [15809683985](https://github.com/snchat78-svg/AI-COMP/actions/runs/47267274684/artifacts/15809683985), ZIP SHA-256 `7460bc5195025e742ee73e26d41d18d03d2b6ba07ca9de914ad509617ff08b3a`; contained APK SHA-256 `8d1186644a64f5865175861a823eae6c7c97b83107ab5a658d1350ce0a4bf18a`. Firebase distributable signing/config gate was skipped; this is a CI test APK only.
+- Exact branch-head CI, PR and a new artifact are required before considering this increment validated. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED.
+
+
+
+## 2026-12-04 — Dashboard widget test timing correction
+
+- PR #149 first exact-head Flutter run [47278222855](https://github.com/snchat78-svg/AI-COMP/actions/runs/47278222855) passed Dart analysis but the new asset-backed dashboard test timed out in `pumpAndSettle`; 44 other widget/client tests passed. The timeout came from the asynchronous real-asset Future plus the indeterminate loading indicator in the test fake clock.
+- Added an optional offline-library data-loader injection to `PreparationHomeScreen` (production default still calls the same validated bundle loader). The regression now uses a small in-memory `OfflineStudyLibraryData` fixture (2/3/4/9) to prove the four dashboard values follow the supplied model instead of hard-coded UI constants. The fixture is test-only; production default loading still uses the strict validated offline bundle.
+- Exact-head Flutter and backend runs must be rerun after this correction; no APK from the failed attempt is accepted.
+
+
+## 2026-12-04 — Dashboard widget test isolation follow-up
+
+The initial `tester.runAsync` attempt to read the large rootBundle from within a widget test did not settle promptly, so it was superseded before acceptance. The final widget regression uses a small in-memory `OfflineStudyLibraryData` fixture with deliberately different counts (2 subjects, 3 groups, 4 subtopics, 9 Q&A) to prove the UI reads all four values from its loaded model. The app's production default is unchanged and continues to load/validate the real asset bundle. The repository's separate content/asset integrity gates remain responsible for checking the real 5/28/137/891 inventory. Exact-head workflows must be green before merge.
+
+- Final diff cleanup removed an extra semicolon after the dashboard widget test and aligned the two phase continuity notes with the final in-memory fixture approach. Current corrected head requires fresh exact-HEAD CI; the previous run is superseded.

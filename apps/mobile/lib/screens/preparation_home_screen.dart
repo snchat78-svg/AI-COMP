@@ -9,9 +9,16 @@ import 'question_bank_screen.dart';
 import 'offline_study_library_screen.dart';
 
 class PreparationHomeScreen extends StatefulWidget {
-  const PreparationHomeScreen({super.key, this.firebaseUser});
+  const PreparationHomeScreen({
+    super.key,
+    this.firebaseUser,
+    this.offlineLibraryDataLoader,
+  });
 
   final User? firebaseUser;
+
+  /// Lets widget tests prime the same validated bundle before the dashboard is built.
+  final Future<OfflineStudyLibraryData> Function()? offlineLibraryDataLoader;
 
   @override
   State<PreparationHomeScreen> createState() => _PreparationHomeScreenState();
@@ -30,6 +37,8 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
   final _tokenController = TextEditingController();
   final _questionCountController = TextEditingController(text: '20');
   final _durationMinutesController = TextEditingController(text: '30');
+
+  late final Future<OfflineStudyLibraryData> _offlineLibrarySummary;
 
   AiCompApiClient? _api;
   LearnerAnalytics? _analytics;
@@ -56,6 +65,9 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
   @override
   void initState() {
     super.initState();
+    _offlineLibrarySummary =
+        widget.offlineLibraryDataLoader?.call() ??
+        OfflineStudyLibraryScreen.loadLibraryData();
     final user = widget.firebaseUser;
     if (user != null) _learnerIdController.text = user.uid;
   }
@@ -318,7 +330,9 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
   Future<void> _openOfflineStudyLibrary() async {
     await Navigator.of(context).push<void>(
       MaterialPageRoute<void>(
-        builder: (_) => const OfflineStudyLibraryScreen(),
+        builder: (_) => OfflineStudyLibraryScreen(
+          dataLoader: () => _offlineLibrarySummary,
+        ),
       ),
     );
   }
@@ -798,7 +812,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             ),
             const SizedBox(height: 14),
             const Text(
-              'Five Rajasthan subjects with Hindi Q&A, source details and clear review status.',
+              'Browse Rajasthan subjects in order: main topic groups, subtopics and concise Hindi Q&A.',
               style: TextStyle(
                 color: Color(0xFF475569),
                 fontSize: 12,
@@ -806,6 +820,8 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                 fontWeight: FontWeight.w600,
               ),
             ),
+            const SizedBox(height: 14),
+            _buildOfflineLibraryMetrics(theme),
             const SizedBox(height: 14),
             Container(
               width: double.infinity,
@@ -901,6 +917,73 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
           ],
         ),
       ),
+    );
+  }
+
+  Widget _buildOfflineLibraryMetrics(ThemeData theme) {
+    return FutureBuilder<OfflineStudyLibraryData>(
+      future: _offlineLibrarySummary,
+      builder: (context, snapshot) {
+        if (snapshot.connectionState != ConnectionState.done) {
+          return const LinearProgressIndicator(
+            key: ValueKey('dashboard-offline-library-loading'),
+          );
+        }
+        if (snapshot.hasError || !snapshot.hasData) {
+          return Text(
+            'Offline study summary is unavailable right now. The study library can still be opened to check the bundled material.',
+            style: theme.textTheme.bodySmall?.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+            ),
+          );
+        }
+        final library = snapshot.data!;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            GridView.count(
+              key: const ValueKey('dashboard-offline-library-metrics'),
+              crossAxisCount: 2,
+              crossAxisSpacing: 10,
+              mainAxisSpacing: 10,
+              childAspectRatio: 1.9,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              children: [
+                _Metric(
+                  key: const ValueKey('dashboard-offline-subjects'),
+                  label: 'Subjects',
+                  value: '${library.subjects.length}',
+                ),
+                _Metric(
+                  key: const ValueKey('dashboard-offline-topic-groups'),
+                  label: 'Main topic groups',
+                  value: '${library.topicGroupCount}',
+                ),
+                _Metric(
+                  key: const ValueKey('dashboard-offline-subtopics'),
+                  label: 'Subtopics',
+                  value: '${library.conceptCount}',
+                ),
+                _Metric(
+                  key: const ValueKey('dashboard-offline-review-pending-qa'),
+                  label: 'Review-pending Q&A',
+                  value: '${library.questions.length}',
+                ),
+              ],
+            ),
+            const SizedBox(height: 10),
+            const Text(
+              'All offline Q&A entries are review-pending study drafts. They are not verified questions or previous-year papers.',
+              style: TextStyle(
+                color: Color(0xFF64748B),
+                fontSize: 11,
+                height: 1.4,
+              ),
+            ),
+          ],
+        );
+      },
     );
   }
 
@@ -1463,7 +1546,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
 }
 
 class _Metric extends StatelessWidget {
-  const _Metric({required this.label, required this.value});
+  const _Metric({super.key, required this.label, required this.value});
 
   final String label;
   final String value;

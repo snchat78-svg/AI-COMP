@@ -1,4 +1,6 @@
 import 'package:ai_comp_mobile/main.dart';
+import 'package:ai_comp_mobile/screens/offline_study_library_screen.dart';
+import 'package:ai_comp_mobile/screens/preparation_home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -61,4 +63,97 @@ void main() {
 
     expect(find.text('राजस्थान अध्ययन लाइब्रेरी'), findsOneWidget);
   });
+
+  testWidgets('dashboard reflects counts from its loaded study-library data', (tester) async {
+    final library = _dashboardStudyLibraryFixture();
+    await tester.pumpWidget(
+      MaterialApp(
+        home: PreparationHomeScreen(
+          offlineLibraryDataLoader: () async => library,
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(library.subjects.length, 2);
+    expect(library.topicGroupCount, 3);
+    expect(library.conceptCount, 4);
+    expect(library.questions.length, 9);
+    expect(find.byKey(const ValueKey('dashboard-offline-library-metrics')), findsOneWidget);
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-subjects')),
+        matching: find.text('2'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-topic-groups')),
+        matching: find.text('3'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-subtopics')),
+        matching: find.text('4'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('dashboard-offline-review-pending-qa')),
+        matching: find.text('9'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('not verified questions or previous-year papers'),
+      findsOneWidget,
+    );
+  });
 }
+
+/// Small UI-only fixture proves that dashboard metrics follow loaded data;
+/// production always uses OfflineStudyLibraryScreen.loadLibraryData().
+OfflineStudyLibraryData _dashboardStudyLibraryFixture() {
+  return OfflineStudyLibraryData(
+    subjects: [
+      {
+        'subject_label': 'राजस्थान इतिहास',
+        'topic_groups': [
+          {
+            'topic_name': 'प्राचीन इतिहास',
+            'subtopics': [
+              {'concept_id': 'fixture-history-a'},
+            ],
+          },
+          {
+            'topic_name': 'मध्यकालीन इतिहास',
+            'subtopics': [
+              {'concept_id': 'fixture-history-b'},
+              {'concept_id': 'fixture-history-c'},
+            ],
+          },
+        ],
+      },
+      {
+        'subject_label': 'राजस्थान भूगोल',
+        'topic_groups': [
+          {
+            'topic_name': 'भौतिक भूगोल',
+            'subtopics': [
+              {'concept_id': 'fixture-geography-a'},
+            ],
+          },
+        ],
+      },
+    ],
+    questions: List.generate(
+      9,
+      (index) => {'one_liner_id': 'DASHBOARD-TEST-${index + 1}'},
+    ),
+  );
+}
+
