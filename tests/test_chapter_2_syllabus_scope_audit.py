@@ -15,7 +15,7 @@ def test_chapter_2_scope_audit_does_not_overclaim_site_level_syllabus_mapping() 
     assert "https://rpsc.rajasthan.gov.in/Static/Syllabus/0146A331-A4EE-4F82-A9EF-5A7A7CF7760A.pdf" in audit
     assert "https://rpsc.rajasthan.gov.in/Static/Syllabus/B13ED99F-4224-410C-B96B-201870C67C0B.pdf" in audit
     assert "PDF page 1, lines 8–14" in audit
-    assert "PDF page 2, lines 21–26" in audit
+    assert "PDF page 2, lines 15–17" in audit
     assert "Site-by-site exam applicability is **not** approved by this audit." in audit
     assert "user-provided textbook contents/pages 145–149 have not been visually inspected" in audit
     for concept_id in (
