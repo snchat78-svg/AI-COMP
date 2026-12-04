@@ -295,3 +295,11 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 
 - Added 11 source-located Hindi drafts HIS-BK-001–011 to the existing “मध्यकालीन राजस्थान → बूंदी एवं कोटा” concept. See [canonical notes](rajasthan-history/medieval-rajasthan.md#बूंदी-एवं-कोटा) and [source/duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-9.md).
 - Offline inventory is now **885** unique candidates; History 479, Geography 109, Polity 130, Art & Culture 75, Economy 92. Candidate refs exist in 80/137 concepts; 57 remain empty. All 11 new items remain NEEDS_REVIEW; no DB publication or phase transition.
+
+
+## 2026-12-04 — राजस्थान इतिहास: दिवेर का युद्ध (Batch 10)
+
+- [Batch 10 source note](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-04-10.md): six Hindi Q→A candidates HIS-DEW-001–006 in the existing युद्ध एवं संधियाँ → दिवेर का युद्ध concept.
+- Source locator: RBSE Class X History and Culture of Rajasthan, Chapter 1, printed p.14 / PDF p.25. The conflicting “1852” value on a separate Tourism page was excluded.
+- Offline inventory: **891** unique candidates; History 485, Geography 109, Polity/Administration 130, Art & Culture 75, Economy 92; 81/137 concepts have candidate references and 56 remain empty.
+- All additions are NEEDS_REVIEW; the PDF visual check, independent review and exam-specific syllabus mapping remain open. The 14-subject/340-concept navigation catalogue is still not proof of any exam's complete syllabus.

@@ -96,6 +96,15 @@ The branch adds a non-destructive migration 0035, backend cursor/tombstone tests
 - Removed the duplicate offline-open button from the Study Library card. The card now explains offline availability and keeps the existing online subject selector/question-bank route separate.
 - The dashboard status distinguishes synced progress from offline study readiness; existing Firebase auth, verified-email gate, API token handling, online progress, test creation, resume/result flows and server publication rules are unchanged.
 - Added a widget regression that taps the primary dashboard action with Firebase/API disabled and verifies the five-subject offline library opens.
-- Current main content inventory before this UI increment: 885 distinct candidate IDs across five Rajasthan subjects (History 479; Geography 109; Polity/Administration 130; Art & Culture 75; Economy 92), 137 catalogue concepts, 80 candidate-bearing and 57 without candidates. All 885 bundled candidates are NEEDS_REVIEW; every row has a source URL/evidence locator. This is a study-draft inventory, not 885 VERIFIED questions or PYQs.
+- Current main content inventory at the UI increment: 885 distinct candidate IDs across five Rajasthan subjects (History 479; Geography 109; Polity/Administration 130; Art & Culture 75; Economy 92), 137 catalogue concepts, 80 candidate-bearing and 57 without candidates. The 2026-12-04 parallel Phase 6.56 content increment adds six RBSE source-located Dewair candidates to the same existing concept: the bundle now has 891 candidates (History 485), 81/137 candidate-bearing and 56 without candidates. All bundled candidates remain NEEDS_REVIEW; every row has a source URL/evidence locator. This is a study-draft inventory, not VERIFIED questions or PYQs.
 - The existing parent-main CI for cc420ec passed backend pytest/API-container build and Flutter analyze/mobile tests/release-mode APK verification. Artifact 15722235844 is a CI test artifact; Firebase distributable gate was skipped. The UI change below requires fresh exact-SHA CI and a fresh APK artifact.
 - Acceptance still open: official exam source/syllabus identity and complete reviewed mapping, independent content/source approvals, production database/live learner counts, authenticated real-device E2E and distributable signing. Phase 6.56 remains IN_PROGRESS; 6.57 remains PLANNED; 6.58 and Phase 2.2 remain BLOCKED.
+
+
+## 2026-12-04 — Parallel content continuation: Dewair (Batch 10)
+
+- Starting main: 8ab3e85fc2ffd3b656d972e873472177f743d5d9. Added six candidate Q&A records under the existing Dewair concept; no new hierarchy.
+- Source: official RBSE Class X History and Culture of Rajasthan, printed p.14 / PDF p.25. A separate Tourism-page date “1852” was excluded due to conflict with the RBSE context. PDF screenshot visual check was unavailable, so independent review remains mandatory.
+- Offline totals: 891 unique, History 485, Geography 109, Polity 130, Art & Culture 75, Economy 92; 81/137 populated, 56 empty; CSV refs 892. All 891 remain NEEDS_REVIEW.
+- Asset, SQL migration 0037, notes, coverage CSV, Python and Flutter integrity assertions updated in the content increment. Exact-head backend/Flutter CI and APK inspection pending.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.

@@ -1343,3 +1343,12 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - UI defect found and fixed in this continuation: the dashboard's primary CTA was disabled before API setup although the existing offline library could already be opened. The main action now opens the bundled offline library directly; online progress, subject bank, practice tests and connection settings remain separate.
 - A widget regression now covers tapping the primary action with Firebase/API disabled and landing on the offline library. Exact-new-head backend/Flutter CI and APK inspection are pending the commit from this continuation.
 - Do not start 6.57: 6.56 official exam source/hash, full reviewed syllabus inventory/mappings, independent content review, production DB/live data and authenticated device E2E gates remain open. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+
+## Current main work — 2026-12-04 student dashboard + Dewair content (Phase 6.56)
+
+- Dashboard quick-start changed on main in f879165c4d3c1aaaa80688c24e8d85ad1683c25d: hero CTA opens the bundled offline library before API setup; online subject browsing, progress and tests remain separate. Widget regression test has been updated to verify route navigation without requiring asset-loader timing.
+- Parallel Batch 10 uses the existing Dewair concept and adds HIS-DEW-001–006 from the official RBSE Class X textbook, printed p.14 / PDF p.25. A separate Tourism-page “1852” value was excluded. PDF screenshot service could not provide visual inspection; independent review and exam-syllabus applicability are pending.
+- Updated offline counts: 891 distinct Hindi candidates across 5 Rajasthan subjects (History 485, Geography 109, Polity/Administration 130, Art & Culture 75, Economy 92); 81/137 concepts with candidates and 56 still empty; 892 CSV refs including one related-concept cross-reference. All records remain NEEDS_REVIEW; live DB remains NOT_QUERIED_LIVE_DB.
+- Asset, migration 0037, canonical subject notes, batch note, CSV, Python bundle regression and Flutter asset test were updated together. Check latest exact-main CI before declaring success or APK availability.
+- Continue Phase 6.56 only. Phase 6.57 remains PLANNED; 6.58 and Phase 2.2 BLOCKED.

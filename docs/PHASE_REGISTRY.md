@@ -1086,3 +1086,12 @@ Five existing concept gaps received 36 new source-backed Hindi candidates: Ratho
 - Increment implemented in the following main commit: make the primary dashboard CTA open the existing offline library; distinguish offline-readiness from online progress sync; remove the duplicate offline CTA inside the library card; retain separate authenticated online subject browsing and test/progress paths; add an offline-route widget regression.
 - Content inventory at starting head: 885 distinct IDs (History 479, Geography 109, Polity/Administration 130, Art & Culture 75, Economy 92), 80/137 concepts with candidates, 57 without candidates, 886 CSV refs. All bundled rows are NEEDS_REVIEW and include source evidence; none is promoted to VERIFIED/PYQ by this UI work.
 - This increment is a continuation of Phase 6.56. Exact-new-head CI/APK and device acceptance remain pending after commit. Phase 6.57 is not started. Phase 6.56 remains IN_PROGRESS; Phase 6.58 and Phase 2.2 remain BLOCKED.
+
+
+## 2026-12-04 — Parallel Rajasthan gap batch 10: दिवेर का युद्ध (Phase 6.56)
+
+- Starting main: 8ab3e85fc2ffd3b656d972e873472177f743d5d9 (student dashboard offline-first CTA and test-routing fix).
+- Added six Hindi Q&A candidates HIS-DEW-001–006 under the existing Dewair concept, based on RBSE Class X History and Culture of Rajasthan, Chapter 1, printed p.14 / PDF p.25. An inconsistent “1852” value on a separate Tourism page was excluded. PDF screenshot visual check was unavailable.
+- Offline bundle: 891 unique candidates; History 485, Geography 109, Polity/Administration 130, Art & Culture 75, Economy 92; 81/137 concepts candidate-bearing, 56 without candidates; CSV reference count 892.
+- All 891 candidates remain NEEDS_REVIEW. Batch is mirrored in offline asset, migration 0037, canonical notes, coverage CSV and Python/Flutter tests. Exact-head CI/APK and live DB migration verification pending.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
