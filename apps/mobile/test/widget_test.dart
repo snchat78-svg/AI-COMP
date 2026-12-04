@@ -38,7 +38,6 @@ void main() {
     );
     expect(testButton.onPressed, isNull);
   });
-}
 
   testWidgets('primary dashboard study action opens the offline library without API setup',
       (tester) async {
@@ -60,3 +59,4 @@ void main() {
     expect(find.text('राजस्थान इतिहास'), findsWidgets);
     expect(find.text('राजस्थान भूगोल'), findsWidgets);
   });
+}
