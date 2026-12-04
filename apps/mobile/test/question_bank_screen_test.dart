@@ -588,7 +588,7 @@ void main() {
     ));
     await pumpUntilFound(tester, find.textContaining('कालीबंगा राजस्थान के किस जिले में स्थित है?'));
 
-    expect(find.text('AI मसौदा — समीक्षा बाकी'), findsWidgets);
+    expect(find.text('अध्ययन नोट्स'), findsWidgets);
     expect(find.textContaining('कालीबंगा राजस्थान के किस जिले में स्थित है?'), findsOneWidget);
     expect(find.text('उत्तर: हनुमानगढ़ जिले में।'), findsOneWidget);
     expect(find.textContaining('KAL-001'), findsOneWidget);
