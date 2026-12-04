@@ -137,3 +137,6 @@ This increment replaces that learner-facing treatment:
 **Data safety:** the 891 bundled candidates (five Rajasthan subjects) remain `NEEDS_REVIEW`. This increment does not convert them to VERIFIED, import them into production, call them PYQs, or bypass the independent reviewer. Phase 6.56 remains IN_PROGRESS; live official source bytes/hash, complete syllabus inventory/mappings, independent review, production data parity and authentic-data device E2E remain gates.
 
 **Implementation branch:** `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12-04`. This record describes the work in progress; do not call it merged or APK-verified until exact-head backend + Flutter/APK CI and PR acceptance are recorded.
+
+
+**Refinement:** The Previous Exam card no longer depends on the Quiz's selected subject. It opens a dedicated subject list, then the subject's existing topic tree with historical questions selected first. Quiz selection remains independent. Shuffle seeds are generated within the persisted 32-bit integer column's valid range, with a regression test for the bound.
