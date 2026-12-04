@@ -3,13 +3,22 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../api/ai_comp_api_client.dart';
+import '../localization/question_bank_labels.dart';
+import '../models/preparation_models.dart';
+import 'question_bank_screen.dart';
+
 class OfflineStudyLibraryScreen extends StatefulWidget {
   const OfflineStudyLibraryScreen({
     super.key,
     this.dataLoader,
+    this.onlineApi,
+    this.onlineSubjects = const [],
   });
 
   final Future<OfflineStudyLibraryData> Function()? dataLoader;
+  final AiCompApiClient? onlineApi;
+  final List<QuestionBankSubject> onlineSubjects;
 
   static Future<OfflineStudyLibraryData> loadLibraryData() async {
     final catalogueSource = await rootBundle.loadString(
@@ -165,6 +174,14 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
             );
           }
           final library = snapshot.data!;
+          final offlineSubjectLabels = library.subjects
+              .map((item) => questionBankHindiLabel(item['subject_label'] as String))
+              .toSet();
+          final onlineOnlySubjects = widget.onlineSubjects
+              .where((item) => !offlineSubjectLabels.contains(
+                    questionBankHindiLabel(item.subjectLabel),
+                  ))
+              .toList(growable: false);
           return ListView(
             padding: const EdgeInsets.fromLTRB(16, 10, 16, 28),
             children: [
@@ -205,23 +222,23 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
                       children: [
                         _LibraryMetric(
                           value: '${library.subjects.length}',
-                          label: 'विषय',
+                          label: 'ऑफलाइन विषय',
+                        ),
+                        const SizedBox(width: 20),
+                        _LibraryMetric(
+                          value: '${library.topicGroupCount}',
+                          label: 'मुख्य विषय',
                         ),
                         const SizedBox(width: 20),
                         _LibraryMetric(
                           value: '${library.conceptCount}',
                           label: 'उप-विषय',
                         ),
-                        const SizedBox(width: 20),
-                        _LibraryMetric(
-                          value: '${library.questions.length}',
-                          label: 'One-Liners',
-                        ),
                       ],
                     ),
                     const SizedBox(height: 12),
                     Text(
-                      'सभी प्रश्न हिंदी में हैं। समीक्षा बाकी मसौदे, सत्यापित प्रश्न और वास्तविक पुराने प्रश्न अलग रखे गए हैं।',
+                      'डाउनलोड किए हुए राजस्थान अध्ययन नोट्स बिना इंटरनेट पढ़ें। बाकी उपलब्ध विषय इसी सूची में इंटरनेट के माध्यम से खुलेंगे।',
                       style: TextStyle(
                         color: Colors.white.withValues(alpha: 0.88),
                         fontSize: 12,
@@ -233,16 +250,21 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
               ),
               const SizedBox(height: 18),
               Text(
-                'राजस्थान के पाँच मुख्य विषय',
+                'सभी उपलब्ध विषय',
                 style: Theme.of(context).textTheme.titleLarge?.copyWith(
                       fontWeight: FontWeight.w800,
                     ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                '${library.subjects.length} ऑफलाइन विषय • ${onlineOnlySubjects.length} इंटरनेट से खुलने वाले विषय',
+                style: const TextStyle(color: Color(0xFF64748B), fontSize: 12),
               ),
               const SizedBox(height: 10),
               GridView.builder(
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
-                itemCount: library.subjects.length,
+                itemCount: library.subjects.length + onlineOnlySubjects.length,
                 gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                   crossAxisCount: 2,
                   crossAxisSpacing: 10,
@@ -250,15 +272,79 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
                   childAspectRatio: 1.25,
                 ),
                 itemBuilder: (context, index) {
+                  if (index >= library.subjects.length) {
+                    final subject = onlineOnlySubjects[index - library.subjects.length];
+                    final subjectLabel = questionBankHindiLabel(subject.subjectLabel);
+                    final accent = _subjectAccent(subjectLabel);
+                    return Card(
+                      elevation: 0,
+                      color: Colors.white,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(18),
+                        side: const BorderSide(color: Color(0xFFE2E8F0)),
+                      ),
+                      child: InkWell(
+                        borderRadius: BorderRadius.circular(18),
+                        onTap: () {
+                          final api = widget.onlineApi;
+                          if (api == null) {
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              const SnackBar(
+                                content: Text('इस विषय को खोलने के लिए इंटरनेट/API कनेक्शन चाहिए।'),
+                              ),
+                            );
+                            return;
+                          }
+                          Navigator.of(context).push<void>(
+                            MaterialPageRoute(
+                              builder: (_) => QuestionBankScreen(
+                                api: api,
+                                subjectId: subject.subjectId,
+                              ),
+                            ),
+                          );
+                        },
+                        child: Padding(
+                          padding: const EdgeInsets.all(14),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            children: [
+                              Row(
+                                children: [
+                                  Container(
+                                    width: 46,
+                                    height: 46,
+                                    decoration: BoxDecoration(
+                                      color: accent.withValues(alpha: 0.10),
+                                      borderRadius: BorderRadius.circular(14),
+                                    ),
+                                    child: Icon(_subjectIcon(subjectLabel), color: accent, size: 25),
+                                  ),
+                                  const Spacer(),
+                                  const Icon(Icons.cloud_outlined, color: Color(0xFF64748B)),
+                                ],
+                              ),
+                              Text(
+                                subjectLabel,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14),
+                              ),
+                              Text(
+                                '${subject.conceptCount} विषय • इंटरनेट चाहिए',
+                                style: const TextStyle(color: Color(0xFF64748B), fontSize: 11),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    );
+                  }
                   final subject = library.subjects[index];
                   final subjectLabel = subject['subject_label'] as String;
                   final accent = _subjectAccent(subjectLabel);
                   final concepts = _subtopics(subject);
-                  final questionCount = concepts.fold<int>(
-                    0,
-                    (sum, concept) =>
-                        sum + library.itemsForConcept(concept['concept_id'] as String).length,
-                  );
                   return Card(
                     elevation: 0,
                     color: Colors.white,
@@ -305,7 +391,7 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
                               ),
                             ),
                             Text(
-                              '${concepts.length} उप-विषय • $questionCount प्रश्न',
+                              '${concepts.length} उप-विषय • डाउनलोड उपलब्ध',
                               style: const TextStyle(
                                 color: Color(0xFF64748B),
                                 fontSize: 11,
@@ -320,7 +406,7 @@ class _OfflineStudyLibraryScreenState extends State<OfflineStudyLibraryScreen> {
               ),
               const SizedBox(height: 10),
               const Text(
-                'ध्यान दें: ये source-backed AI study drafts हैं। स्वतंत्र समीक्षा के बाद ही इन्हें VERIFIED माना जाएगा; इन्हें PYQ नहीं कहा गया है।',
+                'ऑफलाइन प्रश्नोत्तर अध्ययन नोट्स हैं। Previous Exam section में केवल आधिकारिक स्रोत और सत्यापित उत्तर-कुंजी से जुड़े पुराने प्रश्न दिखेंगे।',
                 style: TextStyle(color: Color(0xFF64748B), fontSize: 12, height: 1.4),
               ),
             ],
@@ -454,11 +540,6 @@ class _OfflineSubjectScreen extends StatelessWidget {
                   .whereType<Map>()
                   .map((row) => Map<String, dynamic>.from(row))
                   .toList(growable: false);
-              final groupQuestions = subtopics.fold<int>(
-                0,
-                (sum, concept) => sum +
-                    library.itemsForConcept(concept['concept_id'] as String).length,
-              );
               return Card(
                 elevation: 0,
                 margin: const EdgeInsets.only(bottom: 10),
@@ -476,19 +557,16 @@ class _OfflineSubjectScreen extends StatelessWidget {
                     group['topic_name'] as String,
                     style: const TextStyle(fontWeight: FontWeight.w800),
                   ),
-                  subtitle: Text('${subtopics.length} उप-विषय • $groupQuestions प्रश्न'),
+                  subtitle: Text('${subtopics.length} उप-विषय'),
                   children: [
                     for (final concept in subtopics)
                       Builder(builder: (context) {
                         final conceptId = concept['concept_id'] as String;
-                        final count = library.itemsForConcept(conceptId).length;
                         return ListTile(
                           title: Text(concept['label'] as String),
-                          subtitle: Text(
-                            count == 0
-                                ? 'प्रश्न तैयारी में'
-                                : '$count One-Liner • समीक्षा बाकी',
-                            style: const TextStyle(fontSize: 12),
+                          subtitle: const Text(
+                            'अध्ययन प्रश्नोत्तर खोलें',
+                            style: TextStyle(fontSize: 12),
                           ),
                           trailing: const Icon(Icons.chevron_right),
                           onTap: () => Navigator.of(context).push<void>(
@@ -572,9 +650,14 @@ class _OfflineTopicScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 8),
-                Text(
-                  '${items.length} One-Liner प्रश्न • सभी समीक्षा बाकी',
-                  style: const TextStyle(fontWeight: FontWeight.w700),
+                const Text(
+                  'अध्ययन प्रश्नोत्तर',
+                  style: TextStyle(fontWeight: FontWeight.w700),
+                ),
+                const SizedBox(height: 6),
+                const Text(
+                  'यह ऑफलाइन अध्ययन सामग्री है; इसे आधिकारिक Previous Exam प्रश्नपत्र न समझें।',
+                  style: TextStyle(color: Color(0xFF64748B), fontSize: 12),
                 ),
                 const SizedBox(height: 12),
                 for (var index = 0; index < items.length; index++)
@@ -612,7 +695,7 @@ class _DraftQuestionCard extends StatelessWidget {
                 borderRadius: BorderRadius.circular(20),
               ),
               child: const Text(
-                'AI मसौदा • समीक्षा बाकी',
+                'अध्ययन नोट्स',
                 style: TextStyle(
                   color: Color(0xFF9A3412),
                   fontSize: 10,
@@ -632,7 +715,7 @@ class _DraftQuestionCard extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             Text(
-              'स्रोत-साक्ष्य: ${item['source_evidence']}',
+              'स्रोत-संदर्भ: ${item['source_evidence']}',
               style: const TextStyle(color: Color(0xFF64748B), fontSize: 11, height: 1.4),
             ),
             const SizedBox(height: 5),
