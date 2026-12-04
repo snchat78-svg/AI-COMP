@@ -101,3 +101,6 @@ See [zero One-Liner diagnosis](PHASE_6_56_ZERO_ONE_LINER_DIAGNOSIS_HINDI.md).
 - Quiz subject selection is now inside the Quiz section, not Study Library. The student must explicitly choose a subject; no first-catalogue subject is silently preselected. The existing subject-scoped generation/session path remains in use, and each new test persists a fresh random shuffle seed. Existing TestEngine performs the shuffle; only its accepted/answer-verified eligible pool can enter a session. The 891 study-note drafts are not eligible.
 - Regression coverage checks the unified subject list/dedupe and online-only marker, no pending count in learner UI, separate Previous Exam navigation, historic tab selection, and fresh quiz shuffle seeds.
 - Phase 6.56 remains IN_PROGRESS. The source-document/hash, full syllabus inventory, mapping review, independent one-liner review, live database parity and authentic-data/device E2E gates remain open; do not start Phase 6.57.
+
+
+**Refinement:** Previous Exam now opens a dedicated subject browser, independently of the Quiz selection. Selecting a subject then opens its topic tree with the Previous Year tab first. Each new Quiz stores a random shuffle seed in the signed PostgreSQL INTEGER range (0 through 2,147,483,647); a regression test checks the storage boundary.
