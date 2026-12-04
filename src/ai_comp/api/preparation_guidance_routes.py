@@ -2608,7 +2608,10 @@ def generate_subject_practice(
             }
         })
 
-    from ai_comp.application.topic_practice_generation import TopicPracticeAlternativeGenerator
+    from ai_comp.application.topic_practice_generation import (
+        TopicPracticeAlternativeGenerator,
+        randomized_subject_practice_specification,
+    )
     from ai_comp.database.postgres_generated_question import PostgresGeneratedQuestionRepository
     from ai_comp.database.postgres_verified_history_question import PostgresVerifiedHistoryQuestionRepository
     from ai_comp.domain.test_engine import ScoringPolicy, TestSpecification
@@ -2734,16 +2737,11 @@ def generate_subject_practice(
     effective_count = min(payload.question_count, eligible_count)
     request_id = uuid4().hex
     title = f"{payload.subject_id} practice test"
-    specification = TestSpecification(
+    specification = randomized_subject_practice_specification(
         test_id=f"topic-{request_id}",
         title=title,
         question_count=effective_count,
         duration_seconds=payload.duration_seconds,
-        scoring=ScoringPolicy(
-            correct_marks=1.0,
-            incorrect_marks=-0.25,
-            unattempted_marks=0.0,
-        ),
     )
     try:
         domain_request = PreparationTestRequest(
