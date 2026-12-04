@@ -227,7 +227,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                                       subtitle: Text(
                                         widget.previousPapersOnly
                                             ? 'पिछले परीक्षा प्रश्न और उत्तर देखें'
-                                            : questionBankHindiLabel(topic.label),
+                                            : 'उप-विषय खोलें',
                                       ),
                                       trailing: const Icon(Icons.chevron_right),
                                       onTap: () {
