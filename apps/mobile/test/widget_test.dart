@@ -53,7 +53,11 @@ void main() {
     );
 
     await tester.tap(primaryAction);
-    await tester.pumpAndSettle();
+    // The destination reads bundled assets asynchronously. Pump the route
+    // transition without requiring every ongoing animation to settle.
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pump();
 
     expect(find.text('राजस्थान अध्ययन लाइब्रेरी'), findsOneWidget);
     expect(find.text('राजस्थान इतिहास'), findsWidgets);
