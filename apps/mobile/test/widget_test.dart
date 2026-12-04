@@ -108,6 +108,12 @@ void main() {
     expect(find.textContaining('Review-pending Q&A'), findsNothing);
     expect(find.textContaining('समीक्षा बाकी'), findsNothing);
     expect(find.byKey(const ValueKey('study-library-subject-selector')), findsNothing);
+
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('previous-exam-papers-card')),
+      240,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.byKey(const ValueKey('previous-exam-papers-card')), findsOneWidget);
 
     await tester.scrollUntilVisible(
