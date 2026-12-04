@@ -277,3 +277,7 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 - ULB Bikaner official page text was retrieved and states Rajasthan integration on 30-3-1949. The Heritage Walk PDF could not be retrieved during this audit; Jaipur capital-year remains an unverified NEEDS_REVIEW draft requiring independent corroboration.
 - Official Rajasthan Tourism Udaipur and Jodhpur pages were retrieved and the named Udaipur/Gogunda and Jodhpur headings match the locators recorded for those candidates. No independent historical approval is claimed.
 - Offline inventory remains 845; IDs/stems unchanged; all 845 remain NEEDS_REVIEW; no DB/syllabus change.
+
+## 2026-12-04 — Chapter 2 official syllabus scope audit
+
+RPSC Senior Teacher Paper I broadly includes Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 covers Rajasthan prehistoric sites from Paleolithic to Chalcolithic/Bronze Age and ancient Rajasthan historical/cultural themes. The two official documents do not enumerate KAL/AHB/GJ/BRT/MTS individually. Therefore the five Chapter 2 concepts remain NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS and PENDING_INDEPENDENT_REVIEW; their 399 AI-authored candidates remain NEEDS_REVIEW. See [audit](reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md).
