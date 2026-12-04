@@ -1387,3 +1387,6 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 
 
 **Latest PR #152 refinements:** Previous Exam now has a standalone subject browser independent of Quiz selection. The random seed implementation was corrected to fit the existing PostgreSQL signed INTEGER column; test coverage asserts fresh seeds and the 0..2,147,483,647 limit. Current PR head includes these fixes; exact-head CI and review are pending. Do not treat earlier failing runs as the final validation.
+
+
+**Latest PR #152 exact-head check snapshot (2026-12-04, SHA `066ad2c9c9028f6b0935495e3164a61f105c32dd`):** backend run [47324414215](https://github.com/snchat78-svg/AI-COMP/actions/runs/47324414215) completed successfully — `pytest` and API container build passed. Flutter run [47324414489](https://github.com/snchat78-svg/AI-COMP/actions/runs/47324414489): Flutter analyze and mobile tests passed; release-mode test APK build is still in progress, APK verification/upload pending, and artifact list currently empty. Firebase distributable gate skipped, so no Firebase-ready distributable APK is proven. Latest Codex code review on this SHA remains RUNNING. PR #152 remains OPEN and unmerged; do not merge until the Flutter workflow is complete, the APK artifact is verified and the current review has no unresolved findings.
