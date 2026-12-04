@@ -913,16 +913,11 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                   label: 'Subtopics',
                   value: '${library.conceptCount}',
                 ),
-                _Metric(
-                  key: const ValueKey('dashboard-offline-review-pending-qa'),
-                  label: 'Review-pending Q&A',
-                  value: '${library.questions.length}',
-                ),
               ],
             ),
             const SizedBox(height: 10),
             const Text(
-              'All offline Q&A entries are review-pending study drafts. They are not verified questions or previous-year papers.',
+              'Offline library में विषय, मुख्य अध्याय और उप-विषय उपलब्ध हैं। पुराने परीक्षा प्रश्न अलग Previous Exam section में रखे गए हैं।',
               style: TextStyle(
                 color: Color(0xFF64748B),
                 fontSize: 11,
