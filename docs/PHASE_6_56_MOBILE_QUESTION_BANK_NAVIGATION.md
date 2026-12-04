@@ -104,3 +104,6 @@ See [zero One-Liner diagnosis](PHASE_6_56_ZERO_ONE_LINER_DIAGNOSIS_HINDI.md).
 
 
 **Refinement:** Previous Exam now opens a dedicated subject browser, independently of the Quiz selection. Selecting a subject then opens its topic tree with the Previous Year tab first. Each new Quiz stores a random shuffle seed in the signed PostgreSQL INTEGER range (0 through 2,147,483,647); a regression test checks the storage boundary.
+
+
+**Validation checkpoint — 2026-12-04:** on PR #152 current head `066ad2c9c9028f6b0935495e3164a61f105c32dd`, backend tests + API container passed in run 47324414215. Flutter analyze + mobile tests passed in run 47324414489; release-mode APK build/verification/upload not yet completed and no artifact is available at this snapshot. Firebase distributable gate skipped. Current-head Codex review still running; keep PR open and phase 6.56 IN_PROGRESS until both clear.
