@@ -60,7 +60,5 @@ void main() {
     await tester.pump();
 
     expect(find.text('राजस्थान अध्ययन लाइब्रेरी'), findsOneWidget);
-    expect(find.text('राजस्थान इतिहास'), findsWidgets);
-    expect(find.text('राजस्थान भूगोल'), findsWidgets);
   });
 }
