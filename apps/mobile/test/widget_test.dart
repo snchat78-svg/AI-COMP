@@ -9,19 +9,14 @@ void main() {
     expect(find.text('AI-COMP Preparation'), findsOneWidget);
     expect(find.text('Prepare smarter.\nLearn with clarity.'), findsOneWidget);
     expect(find.text('Study library'), findsOneWidget);
-    final offlineLibraryButton = find.widgetWithText(
-      FilledButton,
-      'राजस्थान ऑफलाइन अध्ययन लाइब्रेरी खोलें',
-    );
-    expect(offlineLibraryButton, findsOneWidget);
-    expect(tester.widget<FilledButton>(offlineLibraryButton).onPressed, isNotNull);
     expect(find.textContaining('Main chapter'), findsOneWidget);
-    expect(find.text('Explore study library'), findsOneWidget);
+    expect(find.text('Start studying offline'), findsOneWidget);
+    expect(find.textContaining('without internet'), findsOneWidget);
     expect(find.text('Choose a subject to continue'), findsOneWidget);
-    final libraryButton = tester.widget<FilledButton>(
-      find.widgetWithText(FilledButton, 'Explore study library'),
+    final primaryStudyButton = tester.widget<FilledButton>(
+      find.byKey(const ValueKey('dashboard-primary-study-action')),
     );
-    expect(libraryButton.onPressed, isNull);
+    expect(primaryStudyButton.onPressed, isNotNull);
 
     final dashboardScrollable = find.byType(Scrollable).first;
     await tester.scrollUntilVisible(
@@ -44,3 +39,24 @@ void main() {
     expect(testButton.onPressed, isNull);
   });
 }
+
+  testWidgets('primary dashboard study action opens the offline library without API setup',
+      (tester) async {
+    await tester.pumpWidget(const AiCompMobileApp(firebaseEnabled: false));
+
+    final primaryAction = find.byKey(
+      const ValueKey('dashboard-primary-study-action'),
+    );
+    expect(primaryAction, findsOneWidget);
+    expect(
+      tester.widget<FilledButton>(primaryAction).onPressed,
+      isNotNull,
+    );
+
+    await tester.tap(primaryAction);
+    await tester.pumpAndSettle();
+
+    expect(find.text('राजस्थान अध्ययन लाइब्रेरी'), findsOneWidget);
+    expect(find.text('राजस्थान इतिहास'), findsWidgets);
+    expect(find.text('राजस्थान भूगोल'), findsWidgets);
+  });

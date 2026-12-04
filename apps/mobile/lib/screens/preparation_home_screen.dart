@@ -315,6 +315,14 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
     );
   }
 
+  Future<void> _openOfflineStudyLibrary() async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => const OfflineStudyLibraryScreen(),
+      ),
+    );
+  }
+
   Future<void> _browseQuestionBank() async {
     final api = _api;
     final subjectId = _selectedSubjectId;
@@ -565,7 +573,6 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
   }
 
   Widget _buildDashboardHero(ThemeData theme) {
-    final canBrowse = _connected && _selectedSubjectId != null && !_loading;
     return Container(
       padding: const EdgeInsets.all(22),
       decoration: BoxDecoration(
@@ -636,7 +643,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                     ),
                     const SizedBox(width: 5),
                     Text(
-                      _connected ? 'Connected' : 'Not connected',
+                      _connected ? 'Progress synced' : 'Offline study ready',
                       style: const TextStyle(
                         color: Colors.white,
                         fontSize: 11,
@@ -661,7 +668,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
           ),
           const SizedBox(height: 10),
           Text(
-            'Open your subjects, follow each chapter and reach every One-Liner Q&A with fewer steps.',
+            'Browse Rajasthan subjects, study Hindi topic-wise Q&A and keep learning even without an internet connection.',
             style: TextStyle(
               color: Colors.white.withValues(alpha: 0.82),
               fontSize: 13,
@@ -679,7 +686,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
-                  'Subject  →  Chapter  →  Subtopic  →  Q&A',
+                  'Subject  →  Main chapter  →  Subtopic  →  Questions',
                   style: TextStyle(
                     color: Colors.white.withValues(alpha: 0.94),
                     fontSize: 12,
@@ -693,7 +700,8 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
           SizedBox(
             width: double.infinity,
             child: FilledButton.icon(
-              onPressed: canBrowse ? _browseQuestionBank : null,
+              key: const ValueKey('dashboard-primary-study-action'),
+              onPressed: _openOfflineStudyLibrary,
               style: FilledButton.styleFrom(
                 backgroundColor: Colors.white,
                 foregroundColor: const Color(0xFF312E81),
@@ -706,7 +714,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
               ),
               icon: const Icon(Icons.menu_book_rounded),
               label: const Text(
-                'Explore study library',
+                'Start studying offline',
                 style: TextStyle(fontWeight: FontWeight.w800),
               ),
             ),
@@ -762,7 +770,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                       ),
                       const SizedBox(height: 2),
                       Text(
-                        'Browse every subject in order',
+                        'Browse subjects, chapters and topics in order',
                         style: theme.textTheme.bodySmall?.copyWith(
                           color: theme.colorScheme.onSurfaceVariant,
                         ),
@@ -777,7 +785,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                     borderRadius: BorderRadius.circular(20),
                   ),
                   child: const Text(
-                    'LEARN',
+                    'OFFLINE READY',
                     style: TextStyle(
                       color: Color(0xFF047857),
                       fontSize: 10,
@@ -790,7 +798,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             ),
             const SizedBox(height: 14),
             const Text(
-              'Subject  →  Main chapter  →  Subtopic  →  Hindi One-Liner Q&A',
+              'Five Rajasthan subjects with Hindi Q&A, source details and clear review status.',
               style: TextStyle(
                 color: Color(0xFF475569),
                 fontSize: 12,
@@ -799,27 +807,30 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
               ),
             ),
             const SizedBox(height: 14),
-            SizedBox(
+            Container(
               width: double.infinity,
-              child: FilledButton.icon(
-                key: const ValueKey('open-offline-rajasthan-library'),
-                onPressed: _loading
-                    ? null
-                    : () => Navigator.of(context).push<void>(
-                          MaterialPageRoute<void>(
-                            builder: (_) => const OfflineStudyLibraryScreen(),
-                          ),
-                        ),
-                icon: const Icon(Icons.offline_pin_rounded),
-                label: const Text('राजस्थान ऑफलाइन अध्ययन लाइब्रेरी खोलें'),
-                style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xFF312E81),
-                  foregroundColor: Colors.white,
-                  minimumSize: const Size.fromHeight(48),
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(15),
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: const Color(0xFFF0FDF4),
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(color: const Color(0xFFBBF7D0)),
+              ),
+              child: const Row(
+                children: [
+                  Icon(Icons.offline_pin_rounded, color: Color(0xFF15803D)),
+                  SizedBox(width: 9),
+                  Expanded(
+                    child: Text(
+                      'Offline study is ready. Open the library above to read the bundled material without internet.',
+                      style: TextStyle(
+                        color: Color(0xFF166534),
+                        fontSize: 12,
+                        height: 1.4,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
                   ),
-                ),
+                ],
               ),
             ),
             const SizedBox(height: 14),
@@ -829,7 +840,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
                   ? _selectedSubjectId
                   : null,
               decoration: const InputDecoration(
-                labelText: 'Choose subject',
+                labelText: 'Choose online subject',
                 prefixIcon: Icon(Icons.school_outlined),
                 border: OutlineInputBorder(),
                 contentPadding: EdgeInsets.symmetric(horizontal: 14, vertical: 15),
@@ -859,7 +870,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             if (!_connected) ...[
               const SizedBox(height: 8),
               Text(
-                'Offline Rajasthan study material is available above. Connect below to sync server-based exam data and progress.',
+                'Connect below only when you need to sync online exam data, saved progress and test history.',
                 style: theme.textTheme.bodySmall?.copyWith(
                   color: theme.colorScheme.onSurfaceVariant,
                 ),

@@ -1,7 +1,7 @@
 # Phase 6.56 continuation — screenshot diagnosis and Smart Dashboard
 
 **Date:** 22 November 2026  
-**Status:** Investigation confirmed; implementation tracked in GitHub issue #124. No verification or APK readiness is claimed by this record.
+**Status:** Investigation confirmed; offline-first student dashboard quick-start implemented on main on 2026-12-04. Exact-head CI for this increment is pending until the new commit is checked.
 
 ## Screenshot diagnosis
 
@@ -87,3 +87,15 @@ The dashboard should show the reconciled 376 pending count by child-site, show v
 A new clean Phase 6.56 continuation branch, `phase-6-56-content-delta-cache-v2`, ports the existing authenticated manifest/delta route and Flutter verified-content cache. It keeps pending Chapter-2 drafts out of the published cache/API. The old timestamp cursor could miss a late-committing transaction; the new cursor uses a database-assigned revision serialized by a transaction-scoped advisory lock acquired before row writes. The cache preserves importance descending ordering.
 
 The branch adds a non-destructive migration 0035, backend cursor/tombstone tests, a PostgreSQL trigger integration fixture and Flutter cache ordering tests. Exact-head CI and release test APK verification are still pending. No live DB migration, real-device authenticated E2E or Phase 6.56 completion is claimed.
+
+
+## 2026-12-04 — Offline-first student dashboard quick-start
+
+- Continued Phase 6.56; no new phase and no duplicate study store or navigation tree was created.
+- Fixed the primary home-screen blocker: the hero action no longer depends on API connection or a selected online subject. Start studying offline opens the existing bundled Rajasthan Study Library directly.
+- Removed the duplicate offline-open button from the Study Library card. The card now explains offline availability and keeps the existing online subject selector/question-bank route separate.
+- The dashboard status distinguishes synced progress from offline study readiness; existing Firebase auth, verified-email gate, API token handling, online progress, test creation, resume/result flows and server publication rules are unchanged.
+- Added a widget regression that taps the primary dashboard action with Firebase/API disabled and verifies the five-subject offline library opens.
+- Current main content inventory before this UI increment: 885 distinct candidate IDs across five Rajasthan subjects (History 479; Geography 109; Polity/Administration 130; Art & Culture 75; Economy 92), 137 catalogue concepts, 80 candidate-bearing and 57 without candidates. All 885 bundled candidates are NEEDS_REVIEW; every row has a source URL/evidence locator. This is a study-draft inventory, not 885 VERIFIED questions or PYQs.
+- The existing parent-main CI for cc420ec passed backend pytest/API-container build and Flutter analyze/mobile tests/release-mode APK verification. Artifact 15722235844 is a CI test artifact; Firebase distributable gate was skipped. The UI change below requires fresh exact-SHA CI and a fresh APK artifact.
+- Acceptance still open: official exam source/syllabus identity and complete reviewed mapping, independent content/source approvals, production database/live learner counts, authenticated real-device E2E and distributable signing. Phase 6.56 remains IN_PROGRESS; 6.57 remains PLANNED; 6.58 and Phase 2.2 remain BLOCKED.

@@ -2,7 +2,7 @@
 
 **This file is the first-read checkpoint for every new AI-COMP chat/session.** Do not restart from conversation memory alone. Check the repository state in GitHub because it is the shared durable record.
 
-**Previous verified code checkpoint:** 2026-12-03 — main HEAD `35de8bd3f1e4c5c1d958e5c4317c0b21f54e235f`; exact-main Backend 704 passed and Flutter analysis/43 tests passed; CI test APK inspected (Firebase distributable gate skipped). **Current content branch:** `daily/2026-12-03-rajasthan-gap-batch-8` adds 29 `NEEDS_REVIEW` candidates; inventory 874 unique / 79 of 137 concepts candidate-bearing; exact-head branch CI pending.
+**Previous verified code checkpoint:** 2026-12-03 — main HEAD `cc420ec8396e4f4d71ed6a2494f299006908f799`; exact-main backend pytest/API-container run 47110094222 passed; Flutter run 47110094230 passed analysis, mobile tests, release-mode APK build/verification/upload. Artifact 15722235844 (ZIP SHA-256 `0ec7d51d27146ce36d1a084e333939e6673ab5c4da5d80211a8719a240f51d53`) is test-only because Firebase distributable gate was skipped. Main offline inventory: 885 distinct NEEDS_REVIEW candidates across five Rajasthan subjects; 80/137 concepts candidate-bearing and 57 with no candidates. The 2026-12-03 merged Batch 8/9 branch has been reconciled into this main checkpoint.
 **Repository:** https://github.com/snchat78-svg/AI-COMP  
 **Canonical state ledger:** [docs/PHASE_REGISTRY.md](PHASE_REGISTRY.md)  
 **Permanent full-topic content goal:** [docs/QUESTION_BANK_CONTENT_COVERAGE.md](QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -1334,3 +1334,12 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Batch 9 adds HIS-BK-001–011 to the existing Bundi–Kota concept. Offline inventory: 885 unique = Chapter-2 History 399 + History-parallel 80 + other Rajasthan parallel subjects 406. Subject totals 479/109/130/75/92; candidate references in 80/137 concepts, 57 empty; CSV references 886 including one related-concept cross-reference.
 - The conflicting Kota separation dates 1579/1624/1631 and conflicting Bundi/Kota founding dates were excluded. All candidates remain NEEDS_REVIEW. No live DB query/import, reviewer approval, syllabus mapping, VERIFIED/PYQ promotion or production migration.
 - Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Re-run all required exact-head workflows and inspect the new artifact before acceptance. Next: independently review the source passages and complete the remaining medieval-history checklist.
+
+
+## 2026-12-04 — Current main handoff: offline-first student dashboard (Phase 6.56)
+
+- Starting main: cc420ec8396e4f4d71ed6a2494f299006908f799 (after merge PR #148). The last parent-main exact-head CI passed on backend run 47110094222 and Flutter run 47110094230; artifact 15722235844 is a test APK only because the Firebase distributable gate was skipped.
+- Current main bundle: 885 distinct Hindi-first candidate rows across five Rajasthan subjects: History 479, Geography 109, Polity/Administration 130, Art & Culture 75 and Economy 92. There are 137 catalogue concepts; 80 have one or more candidates and 57 do not. All 885 are NEEDS_REVIEW, have source URL/evidence and are not VERIFIED/PYQ.
+- UI defect found and fixed in this continuation: the dashboard's primary CTA was disabled before API setup although the existing offline library could already be opened. The main action now opens the bundled offline library directly; online progress, subject bank, practice tests and connection settings remain separate.
+- A widget regression now covers tapping the primary action with Firebase/API disabled and landing on the offline library. Exact-new-head backend/Flutter CI and APK inspection are pending the commit from this continuation.
+- Do not start 6.57: 6.56 official exam source/hash, full reviewed syllabus inventory/mappings, independent content review, production DB/live data and authenticated device E2E gates remain open. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
