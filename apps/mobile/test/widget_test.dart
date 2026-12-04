@@ -112,7 +112,7 @@ void main() {
       find.textContaining('not verified questions or previous-year papers'),
       findsOneWidget,
     );
-  });;
+  });
 }
 
 /// Small UI-only fixture proves that dashboard metrics follow loaded data;
