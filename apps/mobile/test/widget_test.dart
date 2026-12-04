@@ -108,8 +108,9 @@ void main() {
     expect(find.text('9'), findsNothing);
     expect(find.textContaining('Review-pending Q&A'), findsNothing);
     expect(find.textContaining('समीक्षा बाकी'), findsNothing);
-    expect(find.byKey(const ValueKey('practice-subject-selector')), findsNothing);
+    expect(find.byKey(const ValueKey('practice-subject-selector')), findsOneWidget);
     expect(find.byKey(const ValueKey('study-library-subject-selector')), findsNothing);
+    expect(find.text('Quiz के लिए विषय चुनें'), findsOneWidget);
     expect(find.byKey(const ValueKey('previous-exam-papers-card')), findsOneWidget);
   });
 }
