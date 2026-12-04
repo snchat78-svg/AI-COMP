@@ -943,3 +943,55 @@ class _QuestionBankMessage extends StatelessWidget {
     );
   }
 }
+
+
+class PreviousExamSubjectsScreen extends StatelessWidget {
+  const PreviousExamSubjectsScreen({
+    super.key,
+    required this.api,
+    required this.subjects,
+  });
+
+  final AiCompApiClient api;
+  final List<QuestionBankSubject> subjects;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Previous Exam Papers')),
+      body: subjects.isEmpty
+          ? const Center(
+              child: Text('अभी कोई विषय उपलब्ध नहीं है। कनेक्शन ताज़ा करके फिर प्रयास करें।'),
+            )
+          : ListView.separated(
+              padding: const EdgeInsets.all(16),
+              itemCount: subjects.length,
+              separatorBuilder: (_, __) => const SizedBox(height: 8),
+              itemBuilder: (context, index) {
+                final subject = subjects[index];
+                return Card(
+                  elevation: 0,
+                  child: ListTile(
+                    key: ValueKey('previous-exam-subject-${subject.subjectId}'),
+                    leading: const CircleAvatar(
+                      child: Icon(Icons.history_edu_rounded),
+                    ),
+                    title: Text(questionBankHindiLabel(subject.subjectLabel)),
+                    subtitle: Text('${subject.conceptCount} विषय • आधिकारिक पुराने प्रश्न'),
+                    trailing: const Icon(Icons.chevron_right_rounded),
+                    onTap: () => Navigator.of(context).push<void>(
+                      MaterialPageRoute(
+                        builder: (_) => QuestionBankScreen(
+                          api: api,
+                          subjectId: subject.subjectId,
+                          previousPapersOnly: true,
+                        ),
+                      ),
+                    ),
+                  ),
+                );
+              },
+            ),
+    );
+  }
+}
