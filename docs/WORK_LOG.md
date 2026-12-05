@@ -157,3 +157,7 @@ The initial `tester.runAsync` attempt to read the large rootBundle from within a
 - [PR #153](https://github.com/snchat78-svg/AI-COMP/pull/153) uses clean branch `ui/phase-6-56-dashboard-learning-actions-first-2026-12-05`, created from the verified main SHA. Updated the existing Preparation dashboard to put Study Library → Quiz → Previous Exam Papers before API connection; added a concise “Choose your next step” explainer, stable widget keys and a regression asserting that order.
 - Reuses existing offline library, selected-subject quiz/TestEngine, Previous Exam browser and connection form. No API/auth/DB/data/taxonomy/migration/secrets changes. All 891 bundled candidates remain NEEDS_REVIEW; no VERIFIED/PYQ promotion or live DB count.
 - Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact new PR-head backend/Flutter/APK verification remains required.
+
+## 2026-12-05 — Dashboard widget scroll-order regression guard
+
+The Quiz card now appears above the API connection card. Updated the existing disabled-Quiz widget test to locate and assert the Quiz action before scrolling downward to API credentials, rather than trying to scroll forward to an earlier widget. This is a test-order correction only; learner-facing behavior is unchanged.
