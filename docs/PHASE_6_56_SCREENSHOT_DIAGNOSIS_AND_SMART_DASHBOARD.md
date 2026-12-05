@@ -144,7 +144,7 @@ This increment replaces that learner-facing treatment:
 ## 2026-12-05 — Dashboard learning actions first (Phase 6.56)
 
 - Starting point: live main HEAD 8a7ca6641493bc0570e5cfbdc7793f1fa11312b6, after PR #152 merged.
-- New clean branch: ui/phase-6-56-dashboard-learning-actions-first-2026-12-05.
+- New clean branch: ui/phase-6-56-dashboard-learning-actions-first-2026-12-05; PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153), implementation head 7fab862e9a537b2042f43227310376dcd20a3318.
 - Moved the existing Quiz card directly after Study Library and before Previous Exam / API connection settings. Added a student-facing “Choose your next step” section and stable widget keys. The dashboard's visible learning order is now Study Library → Quiz → Previous Exam Papers → connection settings; progress, weak topics and recent sessions remain below.
 - Added a widget regression asserting the action order. Existing explicit subject selection, answer-verified quiz eligibility, Previous Exam subject browser, offline library and connection gating are reused without adding a new flow.
 - Presentation/order only: no candidate data, subject taxonomy, verification state, API contract, auth, live DB, production migration or secret was changed. All 891 bundled candidates remain NEEDS_REVIEW; no PYQ/VERIFIED claim.

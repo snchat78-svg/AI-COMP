@@ -1128,6 +1128,8 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 
 ## 2026-12-05 — Dashboard learning actions first (Phase 6.56)
 
+- Implementation PR: [#153](https://github.com/snchat78-svg/AI-COMP/pull/153), current implementation head `7fab862e9a537b2042f43227310376dcd20a3318`; exact-head checks are running.
+
 - Starting point: live main HEAD 8a7ca6641493bc0570e5cfbdc7793f1fa11312b6, after PR #152 merged.
 - New clean branch: ui/phase-6-56-dashboard-learning-actions-first-2026-12-05.
 - Moved the existing Quiz card directly after Study Library and before Previous Exam / API connection settings. Added a student-facing “Choose your next step” section and stable widget keys. The dashboard's visible learning order is now Study Library → Quiz → Previous Exam Papers → connection settings; progress, weak topics and recent sessions remain below.
