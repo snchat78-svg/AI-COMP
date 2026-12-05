@@ -149,3 +149,15 @@ Chronological record of bounded development increments. Canonical phase status i
 The initial `tester.runAsync` attempt to read the large rootBundle from within a widget test did not settle promptly, so it was superseded before acceptance. The final widget regression uses a small in-memory `OfflineStudyLibraryData` fixture with deliberately different counts (2 subjects, 3 groups, 4 subtopics, 9 Q&A) to prove the UI reads all four values from its loaded model. The app's production default is unchanged and continues to load/validate the real asset bundle. The repository's separate content/asset integrity gates remain responsible for checking the real 5/28/137/891 inventory. Exact-head workflows must be green before merge.
 
 - Final diff cleanup removed an extra semicolon after the dashboard widget test and aligned the two phase continuity notes with the final in-memory fixture approach. Current corrected head requires fresh exact-HEAD CI; the previous run is superseded.
+
+## 2026-12-05 — Student dashboard learning actions first (Phase 6.56)
+
+- Restarted from live main HEAD `8a7ca6641493bc0570e5cfbdc7793f1fa11312b6` after reading the required continuity, phase, roadmap, coverage and subject/topic documents. Confirmed PR #152 merged; old #129/#145/#146 remain non-mergeable and were not replayed.
+- Exact-main backend run [47327655801](https://github.com/snchat78-svg/AI-COMP/actions/runs/47327655801) passed backend tests + API container build. Exact-main Flutter run [47327655808](https://github.com/snchat78-svg/AI-COMP/actions/runs/47327655808) passed analyze, 48 tests, release-mode APK build/verification/upload. Inspected artifact [15913868805](https://github.com/snchat78-svg/AI-COMP/actions/runs/47327655808/artifacts/15913868805); ZIP SHA-256 `30d84edf58feb18b139947513dced89ee9de490525516da9303e764909479a77`; extracted `app-release.apk` SHA-256 `9f34f2ecc2e06242260b956ca131fa23a28772fa17fe92fdfb46ca7604f0d5f7`.
+- [PR #153](https://github.com/snchat78-svg/AI-COMP/pull/153) uses clean branch `ui/phase-6-56-dashboard-learning-actions-first-2026-12-05`, created from the verified main SHA. Updated the existing Preparation dashboard to put Study Library → Quiz → Previous Exam Papers before API connection; added a concise “Choose your next step” explainer, stable widget keys and a regression asserting that order.
+- Reuses existing offline library, selected-subject quiz/TestEngine, Previous Exam browser and connection form. No API/auth/DB/data/taxonomy/migration/secrets changes. All 891 bundled candidates remain NEEDS_REVIEW; no VERIFIED/PYQ promotion or live DB count.
+- Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact new PR-head backend/Flutter/APK verification remains required.
+
+## 2026-12-05 — Dashboard widget scroll-order regression guard
+
+The Quiz card now appears above the API connection card. Updated the existing disabled-Quiz widget test to locate and assert the Quiz action before scrolling downward to API credentials, rather than trying to scroll forward to an earlier widget. This is a test-order correction only; learner-facing behavior is unchanged.

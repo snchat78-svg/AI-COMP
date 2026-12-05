@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  testWidgets('dashboard starts with connection setup and disabled test action', (tester) async {
+  testWidgets('dashboard makes offline study first and keeps online test action gated', (tester) async {
     await tester.pumpWidget(const AiCompMobileApp(firebaseEnabled: false));
 
     expect(find.text('AI-COMP Preparation'), findsOneWidget);
@@ -21,6 +21,16 @@ void main() {
 
     final dashboardScrollable = find.byType(Scrollable).first;
     await tester.scrollUntilVisible(
+      find.text('Connect to create test'),
+      220,
+      scrollable: dashboardScrollable,
+    );
+    final testButton = tester.widget<FilledButton>(
+      find.widgetWithText(FilledButton, 'Connect to create test'),
+    );
+    expect(testButton.onPressed, isNull);
+
+    await tester.scrollUntilVisible(
       find.text('API base URL'),
       220,
       scrollable: dashboardScrollable,
@@ -28,16 +38,35 @@ void main() {
     expect(find.text('Learner ID'), findsOneWidget);
     expect(find.text('Access token'), findsOneWidget);
     expect(find.text('Connect & load progress'), findsOneWidget);
+  });
 
-    await tester.scrollUntilVisible(
-      find.text('Connect to create test'),
-      260,
-      scrollable: dashboardScrollable,
-    );
-    final testButton = tester.widget<FilledButton>(
-      find.widgetWithText(FilledButton, 'Connect to create test'),
-    );
-    expect(testButton.onPressed, isNull);
+  testWidgets('dashboard prioritizes study, quiz and previous papers before setup',
+      (tester) async {
+    tester.view.physicalSize = const Size(390, 3200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+
+    await tester.pumpWidget(const AiCompMobileApp(firebaseEnabled: false));
+    await tester.pump(const Duration(milliseconds: 500));
+
+    expect(find.byKey(const ValueKey('dashboard-learning-path-heading')), findsOneWidget);
+    final studyTop = tester.getTopLeft(
+      find.byKey(const ValueKey('dashboard-study-library-card')),
+    ).dy;
+    final quizTop = tester.getTopLeft(
+      find.byKey(const ValueKey('dashboard-quiz-card')),
+    ).dy;
+    final previousTop = tester.getTopLeft(
+      find.byKey(const ValueKey('previous-exam-papers-card')),
+    ).dy;
+    final connectionTop = tester.getTopLeft(
+      find.byKey(const ValueKey('dashboard-connection-card')),
+    ).dy;
+
+    expect(studyTop, lessThan(quizTop));
+    expect(quizTop, lessThan(previousTop));
+    expect(previousTop, lessThan(connectionTop));
   });
 
   testWidgets('primary dashboard study action opens the offline library without API setup',
