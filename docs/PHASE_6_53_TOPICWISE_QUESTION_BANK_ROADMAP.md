@@ -840,3 +840,7 @@ This is the latest learner-facing design and supersedes the immediately precedin
 
 
 **Refinement:** Previous Exam has its own subject-browse screen, so learners do not have to select a Quiz subject before viewing papers. The Quiz seed helper uses a fresh random value bounded to the signed 32-bit integer column. Review found and fixed the original out-of-range seed risk before merge.
+
+## 2026-12-05 — Student dashboard learning path order (Phase 6.56)
+
+The next bounded dashboard refinement keeps the existing Study Library, Quiz and Previous Exam implementations but makes those learner actions the first dashboard section, before API connection and progress/diagnostic cards. The displayed order is Study Library → Quiz → Previous Exam Papers → connection settings. A clear “Choose your next step” heading explains that study notes work offline while quizzes and previous-paper browsing need the connected service. A widget regression protects the order. This reuses the current subject-scoped Quiz/TestEngine, Previous Exam browser, and offline library; it creates no duplicate flows or content store. Phase 6.56 remains IN_PROGRESS; 6.57 remains PLANNED; 6.58 and Phase 2.2 remain BLOCKED. No candidate, DB, secret, migration or verification-state change is part of this slice.

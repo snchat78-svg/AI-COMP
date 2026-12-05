@@ -140,3 +140,12 @@ This increment replaces that learner-facing treatment:
 
 
 **Refinement:** The Previous Exam card no longer depends on the Quiz's selected subject. It opens a dedicated subject list, then the subject's existing topic tree with historical questions selected first. Quiz selection remains independent. Shuffle seeds are generated within the persisted 32-bit integer column's valid range, with a regression test for the bound.
+
+## 2026-12-05 — Dashboard learning actions first (Phase 6.56)
+
+- Starting point: live main HEAD 8a7ca6641493bc0570e5cfbdc7793f1fa11312b6, after PR #152 merged.
+- New clean branch: ui/phase-6-56-dashboard-learning-actions-first-2026-12-05.
+- Moved the existing Quiz card directly after Study Library and before Previous Exam / API connection settings. Added a student-facing “Choose your next step” section and stable widget keys. The dashboard's visible learning order is now Study Library → Quiz → Previous Exam Papers → connection settings; progress, weak topics and recent sessions remain below.
+- Added a widget regression asserting the action order. Existing explicit subject selection, answer-verified quiz eligibility, Previous Exam subject browser, offline library and connection gating are reused without adding a new flow.
+- Presentation/order only: no candidate data, subject taxonomy, verification state, API contract, auth, live DB, production migration or secret was changed. All 891 bundled candidates remain NEEDS_REVIEW; no PYQ/VERIFIED claim.
+- Phase status unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact PR-head backend, Flutter tests and release test-APK artifact must pass before accepting this UI increment.

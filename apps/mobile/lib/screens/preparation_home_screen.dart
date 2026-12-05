@@ -551,11 +551,15 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
           children: [
             _buildDashboardHero(theme),
-            const SizedBox(height: 16),
+            const SizedBox(height: 18),
+            _buildLearningPathHeading(theme),
+            const SizedBox(height: 10),
             _buildStudyLibraryCard(theme),
             const SizedBox(height: 12),
+            _buildAdaptiveTestCard(theme),
+            const SizedBox(height: 12),
             _buildPreviousExamPapersCard(theme),
-            const SizedBox(height: 16),
+            const SizedBox(height: 18),
             _buildConnectionCard(theme),
             if (_error != null) ...[
               const SizedBox(height: 12),
@@ -573,8 +577,6 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             const SizedBox(height: 16),
             _buildProgressCard(theme),
             const SizedBox(height: 16),
-            _buildAdaptiveTestCard(theme),
-            const SizedBox(height: 16),
             _buildWeakTopics(theme),
             const SizedBox(height: 16),
             _buildRecentSessions(theme),
@@ -588,6 +590,33 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildLearningPathHeading(ThemeData theme) {
+    return Padding(
+      key: const ValueKey('dashboard-learning-path-heading'),
+      padding: const EdgeInsets.symmetric(horizontal: 2),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            'Choose your next step',
+            style: theme.textTheme.titleLarge?.copyWith(
+              fontWeight: FontWeight.w800,
+              letterSpacing: -0.4,
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            'Study notes work offline. Connect for subject quizzes and previous exam papers.',
+            style: theme.textTheme.bodySmall?.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+              height: 1.4,
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -746,6 +775,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
 
   Widget _buildStudyLibraryCard(ThemeData theme) {
     return Card(
+      key: const ValueKey('dashboard-study-library-card'),
       elevation: 0,
       color: Colors.white,
       shape: RoundedRectangleBorder(
@@ -1046,6 +1076,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
 
   Widget _buildConnectionCard(ThemeData theme) {
     return Card(
+      key: const ValueKey('dashboard-connection-card'),
       elevation: 0,
       color: Colors.white,
       shape: RoundedRectangleBorder(
@@ -1235,6 +1266,7 @@ class _PreparationHomeScreenState extends State<PreparationHomeScreen> {
     );
     final currentSubject = selectedSubject.isEmpty ? null : selectedSubject.first;
     return Card(
+      key: const ValueKey('dashboard-quiz-card'),
       elevation: 0,
       color: Colors.white,
       shape: RoundedRectangleBorder(
