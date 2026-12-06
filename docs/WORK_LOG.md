@@ -171,3 +171,12 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Found and corrected stale 777/845/885 progress snapshots in the current study-note index; updated Chapter 2 child counts AHB 48 and BRT 12 and the separate MTS 10 concept. The canonical assets/CSV currently total 891 unique draft rows, 81/137 concepts with references, and 56 without; all candidates remain NEEDS_REVIEW.
 - Added one backend regression for asset/CSV/documentation snapshot parity. The canonical CSV and three JSON data assets were intentionally not changed because their live-main contents already reconciled; no source facts were newly drafted.
 - Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Chapter 2's user textbook pages 145–149, official site-specific mapping, independent review, controlled live migrations and authentic-data mobile E2E remain open.
+
+
+## 2026-12-06 — Rajasthan Art & Culture gap batch 11 (Phase 6.56)
+
+- Base main `a83598683457f4db528be3ce0fb93c6a097ccd1f`; clean branch `content/phase-6-56-rajasthan-art-crafts-gap-batch-11-2026-12-06`. The exact-main backend run 47639100715 passed pytest/API-container build; exact-main Flutter run 47639100704 passed analysis, mobile tests, release-mode test APK build, verification and upload (artifact 15983571697; ZIP SHA-256 `95b4e2a3cd88582358302502a43f8aedf4e2950dfb684a1987923af33d8b0eb4`; Firebase distributable signing/config gate skipped).
+- Added 22 Hindi Q&A candidates under three existing concepts: Phad Painting (6), Blue Pottery (8), Thewa Art (8). Updated the offline parallel-subject JSON, canonical CSV, topic notes, source/duplicate audit and integrity tests; refreshed coverage, study-notes, roadmap, phase registry and continuity records.
+- Source pages: Rajasthan Tourism “Shopping in Rajasthan” (PHADS AND PICHWAIS / BLUE POTTERY) and “Pratapgarh” (THEWA ART); HTML text and section locators checked on 2026-12-06. Exact normalized question-stem collisions: 0 against the prior bundle and within this batch. Broad handicraft-policy references were semantically distinguished from craft-specific concept questions.
+- Proposed branch inventory 913 unique candidates (parallel asset 428; Art & Culture 97); 84/137 candidate-bearing Rajasthan concepts and 53 empty; CSV references 914. All remain NEEDS_REVIEW; no live DB import, new taxonomy, VERIFIED/PYQ promotion or phase transition.
+- Exact branch-head backend/Flutter CI is still required. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
