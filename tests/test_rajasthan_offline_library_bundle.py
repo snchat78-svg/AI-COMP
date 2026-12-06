@@ -854,3 +854,51 @@ def test_2026_12_04_dewair_batch_uses_rbse_locator_and_existing_concept():
         )
         assert candidate.content_hash == expected_hashes[item_id]
         assert f"'{expected_hashes[item_id]}'" in migration
+
+
+
+def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
+    """Keep the learner-facing progress summaries tied to the canonical data."""
+    history, history_parallel, parallel, _ = _bundle()
+    subject_counts = Counter(item["subject"] for item in parallel)
+    assert {
+        "राजस्थान इतिहास": len(history) + len(history_parallel),
+        **subject_counts,
+    } == {
+        "राजस्थान इतिहास": 485,
+        "राजस्थान भूगोल": 109,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 130,
+        "राजस्थान कला एवं संस्कृति": 75,
+        "राजस्थान अर्थव्यवस्था": 92,
+    }
+
+    coverage_path = ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv"
+    with coverage_path.open(encoding="utf-8", newline="") as handle:
+        rajasthan_rows = [
+            row for row in csv.DictReader(handle)
+            if row["subject"].startswith("राजस्थान")
+        ]
+    reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
+    assert len(rajasthan_rows) == 137
+    assert sum(reference_counts) == 892
+    assert sum(count > 0 for count in reference_counts) == 81
+    assert sum(count == 0 for count in reference_counts) == 56
+
+    summary = "891 unique Hindi Q&A draft candidates"
+    subject_summary = (
+        "History 485, Geography 109, Polity & Administration 130, "
+        "Art & Culture 75, Economy 92"
+    )
+    for relative_path in (
+        "docs/QUESTION_BANK_CONTENT_COVERAGE.md",
+        "docs/study-notes/README.md",
+        "docs/study-notes/MASTER_SUBJECT_TOPIC_STRUCTURE.md",
+    ):
+        document = (ROOT / relative_path).read_text(encoding="utf-8")
+        assert summary in document, relative_path
+        assert subject_summary in document, relative_path
+
+    master = (ROOT / "docs" / "study-notes" / "MASTER_SUBJECT_TOPIC_STRUCTURE.md").read_text(encoding="utf-8")
+    assert "[48 Q&A; parent chapter 2 के उपविषय 2 में]" in master
+    assert "[12 Q&A; parent chapter 2 के उपविषय 4 में]" in master
+    assert "10 Q&A; अलग concept, Chapter 2 asset में NEEDS_REVIEW" in master

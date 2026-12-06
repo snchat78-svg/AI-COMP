@@ -1,8 +1,8 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-02 progress note:** 77 Hindi Q&A candidates were added under five existing concepts: Hada (9), Sabarmati (9), Panchayat Samiti (30), Desert Festival (10) and Road/Rail Infrastructure (19). All remain NEEDS_REVIEW; no taxonomy IDs were added. The offline Rajasthan catalogue now contains 777 unique candidates across 64/137 concepts; 73 concepts remain without candidate refs.
+**2026-12-06 repository-count snapshot:** The offline Rajasthan bundle contains **891 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 75, Economy 92. Candidate references appear in **81/137 concepts** and **56 concepts have no candidate references**. The CSV has 892 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 891 items remain `NEEDS_REVIEW`, are not PYQs, and have not been confirmed as live database records. Subject totals are counted from the three bundled JSON assets; 81/137 and the 892 CSV references are counted from the canonical coverage ledger. No taxonomy or candidate data changed in this documentation sync.
 
-**स्थिति:** वर्तमान offline Rajasthan hierarchy index • 02 दिसम्बर 2026  
+**स्थिति:** वर्तमान offline Rajasthan hierarchy index • 06 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
 **चयनित विषय:** राजस्थान इतिहास, राजस्थान भूगोल, राजस्थान राजव्यवस्था एवं प्रशासन, राजस्थान कला एवं संस्कृति, राजस्थान अर्थव्यवस्था  
 **कुल:** 5 विषय • 28 मुख्य topic groups • 137 उपविषय/concept IDs
@@ -60,10 +60,10 @@
 | क्रम | उपविषय (हिंदी — मूल नाम) | स्थायी Concept ID | स्थिति |
 |---:|---|---|---|
 | 1 | कालीबंगा — Kalibangan | `catalog.rajasthan_history_ancient_history_kalibangan` | [311 Q&A; parent chapter 2 के उपविषय 1 में](rajasthan-history/ancient-history/ancient-civilization-sites.md) — NEEDS_REVIEW |
-| 2 | आहड़-बनास संस्कृति — Ahar-Banas Culture | `catalog.rajasthan_history_ancient_history_ahar_banas_culture` | [20 Q&A; parent chapter 2 के उपविषय 2 में](rajasthan-history/ancient-history/ancient-civilization-sites.md) — NEEDS_REVIEW |
+| 2 | आहड़-बनास संस्कृति — Ahar-Banas Culture | `catalog.rajasthan_history_ancient_history_ahar_banas_culture` | [48 Q&A; parent chapter 2 के उपविषय 2 में](rajasthan-history/ancient-history/ancient-civilization-sites.md) — NEEDS_REVIEW |
 | 3 | गणेश्वर-जोधपुरा संस्कृति — Ganeshwar-Jodhpura Culture | `catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture` | [18 Q&A; parent chapter 2 के उपविषय 3 में](rajasthan-history/ancient-history/ancient-civilization-sites.md) — NEEDS_REVIEW |
-| 4 | बैराठ — Bairat | `catalog.rajasthan_history_ancient_history_bairat` | [9 Q&A; parent chapter 2 के उपविषय 4 में](rajasthan-history/ancient-history/ancient-civilization-sites.md) — NEEDS_REVIEW |
-| 5 | मत्स्य जनपद — Matsya Janapada | `catalog.rajasthan_history_ancient_history_matsya_janapada` | मसौदा शुरू नहीं |
+| 4 | बैराठ — Bairat | `catalog.rajasthan_history_ancient_history_bairat` | [12 Q&A; parent chapter 2 के उपविषय 4 में](rajasthan-history/ancient-history/ancient-civilization-sites.md) — NEEDS_REVIEW |
+| 5 | मत्स्य जनपद — Matsya Janapada | `catalog.rajasthan_history_ancient_history_matsya_janapada` | 10 Q&A; अलग concept, Chapter 2 asset में NEEDS_REVIEW |
 
 #### 2. प्रमुख राजवंश — Major Dynasties
 
