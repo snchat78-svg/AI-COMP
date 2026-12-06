@@ -161,3 +161,13 @@ The initial `tester.runAsync` attempt to read the large rootBundle from within a
 ## 2026-12-05 — Dashboard widget scroll-order regression guard
 
 The Quiz card now appears above the API connection card. Updated the existing disabled-Quiz widget test to locate and assert the Quiz action before scrolling downward to API credentials, rather than trying to scroll forward to an earlier widget. This is a test-order correction only; learner-facing behavior is unchanged.
+
+
+## 2026-12-06 — Current-main continuity and offline count reconciliation
+
+- Restarted from live main `295190b0ebf9eb56a77ee0936695fb1461876848` (PR #153 merged); re-read the required continuity/phase/roadmap/coverage/notes files and verified open PRs and exact-SHA workflows before selecting work.
+- Exact-main backend [47521139010](https://github.com/snchat78-svg/AI-COMP/actions/runs/47521139010) passed pytest and API-container build. Flutter [47521139084](https://github.com/snchat78-svg/AI-COMP/actions/runs/47521139084) passed analyze, mobile client tests, release-mode test APK build, APK verification and upload.
+- Downloaded and inspected artifact [15933656730](https://github.com/snchat78-svg/AI-COMP/actions/runs/47521139084/artifacts/15933656730): ZIP SHA-256 `e36eac5a9ef84ef88b74161cfefbf20c3c7b224561db4d9c9a6a203fc7429697`; it contains one `app-release.apk` (54,634,231 bytes), SHA-256 `15663bdc8192e26488b960367ae15cf187649e85b3fb5c427824cac0f2c95316`. Firebase signing/config distribution gate remains skipped.
+- Found and corrected stale 777/845/885 progress snapshots in the current study-note index; updated Chapter 2 child counts AHB 48 and BRT 12 and the separate MTS 10 concept. The canonical assets/CSV currently total 891 unique draft rows, 81/137 concepts with references, and 56 without; all candidates remain NEEDS_REVIEW.
+- Added one backend regression for asset/CSV/documentation snapshot parity. The canonical CSV and three JSON data assets were intentionally not changed because their live-main contents already reconciled; no source facts were newly drafted.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Chapter 2's user textbook pages 145–149, official site-specific mapping, independent review, controlled live migrations and authentic-data mobile E2E remain open.

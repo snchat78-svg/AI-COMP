@@ -44,17 +44,15 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 
-## Parallel Rajasthan subject lanes — updated 2026-12-03
+## Latest Rajasthan offline snapshot — updated 2026-12-06
 
-- Rajasthan History — History asset: **399** candidates (Chapter 2 remains 399); separate history-parallel lane: **80** drafts, including 11 new Bundi–Kota candidates. All NEEDS_REVIEW.
-- Rajasthan Geography — **109** candidates, including 6 new soil-property drafts.
-- Rajasthan Polity & Administration — **130** candidates, including 8 State Information Commission drafts.
-- Rajasthan Art & Culture — **75** candidates, including 5 Bhavai drafts.
-- Rajasthan Economy — **92** candidates, including 5 Desert Circuit itinerary drafts (2026-12-03 page snapshot).
-- Offline library contains **137 concepts / 885 unique candidate Q&A**. Subject totals: History 479, Geography 109, Polity 130, Art & Culture 75 and Economy 92. Candidate refs appear in **80/137** concepts; **57** have no candidate refs. CSV reference total 886 due one pre-existing related-concept link. These are Git/offline drafts, not live DB or verified counts.
-- Source notes: [Rajasthan gap batch 8](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md) and [Rajasthan History gap batch 9](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-9.md). Topic notes: [Khanwa](rajasthan-history/battles-and-treaties.md), [Soils](rajasthan-geography/soils.md), [State Information Commission](rajasthan-polity/state-information-commission.md), [Bhavai](rajasthan-art-culture/folk-dance-and-music.md), [Desert Tourism](rajasthan-economy/desert-tourism.md).
-- All new records remain NEEDS_REVIEW. Official exam-specific syllabus mapping and independent review are not complete; live DB NOT_QUERIED. No production import, VERIFIED/PYQ promotion or production APK claim.
+The offline Rajasthan bundle contains **891 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 75, Economy 92. Candidate references appear in **81/137 concepts** and **56 concepts have no candidate references**. The CSV has 892 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 891 items remain `NEEDS_REVIEW`, are not PYQs, and have not been confirmed as live database records.
 
+Chapter 2 parent-topic inventory: KAL 311 + AHB 48 + GJ 18 + BRT 12 = **389 child-site drafts**. The separate Matsya Janapada concept adds 10 entries in the same Chapter 2 JSON asset, bringing that asset to 399. All remain NEEDS_REVIEW; no row is VERIFIED or a PYQ.
+
+Source/scope gate: do not invent a sixth site or add another Chapter 2 question until the user's exact textbook pages 145–149 are visually inspected. The official RPSC scope audit is broad only; site-by-site exam mapping and independent review remain pending.
+
+Historical source notes and batch records remain below. The CSV was not changed in this snapshot repair; its 137 Rajasthan concept IDs and 892 candidate references were re-counted from `docs/QUESTION_BANK_CONTENT_COVERAGE.csv`.
 ## First content slice
 
 - Subject: Rajasthan History
