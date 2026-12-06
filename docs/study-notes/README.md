@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Proposed branch snapshot — 2026-12-06:** 913 unique Hindi Q&A drafts across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 485, Geography 109, Polity 130, Art & Culture 97, Economy 92. Candidate references: 84/137 concepts; 53 still empty. All 913 remain NEEDS_REVIEW, not PYQs or live DB records. New batch: [Phad, Blue Pottery and Thewa notes](rajasthan-art-culture/painting-and-handicrafts.md) and [batch 11 source audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).
+**Proposed branch snapshot — 2026-12-06:** 913 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 97, Economy 92. Candidate references: 84/137 concepts; 53 still empty. All 913 remain NEEDS_REVIEW, not PYQs or live DB records. New batch: [Phad, Blue Pottery and Thewa notes](rajasthan-art-culture/painting-and-handicrafts.md) and [batch 11 source audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
