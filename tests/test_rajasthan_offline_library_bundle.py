@@ -1029,12 +1029,12 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
         assert len(item["answer_text"]) <= 240
     source_locator_contracts = {
         "RAC-BAN-005": (
-            "/tyeandyetobereplacedwithbandhejandlehriya.html",
+            "/tyeanddyetobereplacedwithbandhejandlehriya.html",
             "Main Centers for Bandhani",
         ),
         "RAC-LAH-009": ("/tyeanddye.html", "Tye And Dye"),
         "RAC-LAH-012": (
-            "/tyeandyetobereplacedwithbandhejandlehriya.html",
+            "/tyeanddyetobereplacedwithbandhejandlehriya.html",
             "Mothra",
         ),
     }
