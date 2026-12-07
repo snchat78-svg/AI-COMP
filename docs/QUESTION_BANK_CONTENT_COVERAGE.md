@@ -290,3 +290,6 @@ RPSC Senior Teacher Paper I broadly includes Rajasthan ancient-civilization site
 ## 2026-12-07 — Art & Culture gap batch 12
 
 Added 28 Hindi Q&A drafts under two existing concepts within Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प: Kishangarh miniature style (8) and the combined Bandhej/Lahariya concept (8 Bandhani + 12 Leheriya). See [batch 12 source/duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-12.md) and [canonical topic notes](study-notes/rajasthan-art-culture/painting-and-handicrafts.md). All remain NEEDS_REVIEW. The official portal has conflicting Bandhani etymology on two pages; that fact was excluded. No new taxonomy, live DB import, PYQ claim, syllabus approval, independent review or production migration.
+
+
+**Current proposed content PR:** [#156 — Kishangarh, Bandhej and Lahariya batch 12](https://github.com/snchat78-svg/AI-COMP/pull/156). Proposed branch totals above are not current-main or live-DB totals until this PR merges.

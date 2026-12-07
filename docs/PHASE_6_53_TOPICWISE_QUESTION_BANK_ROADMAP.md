@@ -863,3 +863,15 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Exact normalized question-stem comparison against the pre-existing 891-item bundle and within the new batch found 0 collisions. The semantic shortlist distinguishes craft-specific questions from the prior broad handicraft-policy mentions.
 - Proposed offline inventory: 913 unique candidates; Art & Culture 97; total Rajasthan candidate-bearing concepts 84/137; 53 remain empty; CSV references 914 due one pre-existing cross-reference. Every candidate remains NEEDS_REVIEW; live DB NOT_QUERIED; no PYQ or VERIFIED claims.
 - Phase 6.56 stays IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next: exact-head backend + Flutter/APK CI, then continue the next official-source-supported empty Rajasthan subtopics without moving the phase.
+
+
+## 2026-12-07 — Phase 6.56 Art & Culture parallel gap batch 12
+
+- [PR #156](https://github.com/snchat78-svg/AI-COMP/pull/156), clean branch `content/phase-6-56-art-crafts-gap-batch-12-2026-12-07`, starts at exact main `0a43a85b82dba8d5308242e2b5f9279347ad6060`. Initial content commit: `8f8629c090b8c37cbf3df08e97203d674f6191e6`.
+- Adds 28 concise Hindi Q→A drafts under two existing concept IDs within Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प: Kishangarh miniature style RAC-KIS-001–008; Bandhani RAC-BAN-001–008; Lahariya RAC-LAH-001–012. No hierarchy or taxonomy changes.
+- Updated offline asset, two CSV concept rows, canonical topic note, source/duplicate audit, README/master snapshots and the Python exact-count/source/status regression. Full offline-set preflight: 941 unique candidate IDs and zero exact normalized question-stem collisions.
+- Official Rajasthan handicrafts pages are linked with their page titles and body-paragraph locators. Indexed official page content was available, but live direct-page confirmation and independent reviewer acceptance remain open. The conflicting Bandhani etymology was deliberately excluded; the 5,000-year tie-dye claim was also excluded. Mewar School remains an unfilled concept pending better source evidence.
+- Proposed branch counts: 941 unique Hindi Q&A drafts; subject totals 485/109/130/125/92; 86/137 candidate-bearing concepts; 51 empty; 942 CSV concept references. All remain NEEDS_REVIEW; not live DB counts and not PYQs.
+- No production migration/import, secrets, TLS, source-reuse policy, auth, dashboard or app flow changes. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED. Exact-head backend/Flutter/APK checks are required before merge.
+
+**Next single task after PR #156 exact-head checks pass:** select the next five distinct zero-candidate concept IDs from the live coverage CSV across the five Rajasthan subjects, then source-check and draft them in parallel without using the unresolved Mewar concept.

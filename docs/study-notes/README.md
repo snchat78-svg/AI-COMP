@@ -322,3 +322,6 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - [किशनगढ़ चित्रशैली और बंधेज/लहरिया](rajasthan-art-culture/painting-and-handicrafts.md): 28 नए Hindi Q→A drafts — किशनगढ़ 8, बांधनी 8, लहरिया 12 — दो pre-existing concept IDs के अंतर्गत।
 - [Batch 12 source/duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-12.md) में official Rajasthan handicrafts pages, paragraph locators, etymology conflict और semantic shortlist दर्ज हैं।
 - प्रस्तावित offline count 941 unique drafts; Art & Culture 125; candidate references 86/137; 51 concepts empty; CSV references 942. सभी NEEDS_REVIEW; live DB NOT_QUERIED.
+
+
+**Current content proposal:** [PR #156](https://github.com/snchat78-svg/AI-COMP/pull/156) — 28 drafts for Kishangarh and Bandhej/Lahariya; all NEEDS_REVIEW and awaiting exact-head checks/review.

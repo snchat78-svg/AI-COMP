@@ -49,3 +49,6 @@
 ## Remaining gates
 
 Live page confirmation, exam-specific official syllabus mapping, independent content review, protected review workflow, controlled production migration, live DB counts और authentic-data mobile E2E अभी खुले हैं। Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 और Phase 2.2 BLOCKED।
+
+
+**Pull request:** [#156](https://github.com/snchat78-svg/AI-COMP/pull/156) — current head initially opened at `8f8629c090b8c37cbf3df08e97203d674f6191e6`; exact-head checks pending.
