@@ -1416,3 +1416,11 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Exact-head Flutter workflow [47783568297](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568297) passed Dart analysis and all 49 mobile tests, release-mode APK build, APK verification and upload.
 - Downloaded artifact [16044051048](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568297/artifacts/16044051048). ZIP SHA-256 `e9f4028fd6b8d7e4d845674b0fa02d4ff4658b795f71e519f360fe68a6317825`; archive contains one `app-release.apk` (54,638,751 bytes), APK SHA-256 `2c763e3ff6e3cc7d42b3adeb853713ff13c1b6826cb8aaaf9d577dfbdb04e48f`.
 - Firebase distributable signing/configuration gate was skipped and CI used a placeholder Firebase configuration; this is a release-mode test APK, not a store/distribution-signed artifact. PR #156 remains open for review. All 28 Q&A remain NEEDS_REVIEW; no live DB import, migrations, VERIFIED/PYQ promotion or phase transition occurred.
+
+
+## 2026-12-07 — Batch 13 five-subject source preflight
+
+- Added planning-only source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-13-SOURCE-PREFLIGHT.md` for five existing zero-candidate concepts across Rajasthan History (Bijolia movement), Geography (natural vegetation), Polity (RPSC), Art & Culture (Terah Taali), and Economy (wildlife tourism).
+- The preflight records official page/PDF URLs and named section/paragraph/table locators. It deliberately excludes unresolved Bijolia chronology questions, current RPSC office-holder names, uncorroborated Terah Taali counts, and undated tourism/protected-area statistics.
+- Research-only: no question drafts, concept/taxonomy IDs, CSV coverage rows, JSON assets or learner data changed. The five zero-candidate IDs were observed in the open PR #156 branch snapshot and must be revalidated against main after PR #156 merges.
+- Next data step after PR #156 merge: refresh the canonical CSV from main, revalidate the same five concepts, then produce a bounded parallel Hindi Q&A batch with exact evidence locators and exact/semantic duplicate checks. All candidates must remain NEEDS_REVIEW.
