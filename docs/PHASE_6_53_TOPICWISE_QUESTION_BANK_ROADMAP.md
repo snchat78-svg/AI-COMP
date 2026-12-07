@@ -854,3 +854,12 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Added a regression that checks aggregate asset counts, five subject totals, CSV candidate-reference arithmetic and the current README/master/coverage summary. No Q&A, candidate ID, source fact, CSV row or JSON asset was changed by this synchronization repair.
 - Open PRs #129, #145 and #146 remain stale/non-mergeable; PR #129's verified-only delta-cache implementation is superseded by merged PR #138. Do not replay these branches.
 - No production migration, live DB query/import, secret change, status promotion, PYQ creation or source-security change. Chapter 2 pages 145–149 remain uninspected; Phase 6.56 IN_PROGRESS, 6.57 PLANNED, 6.58 BLOCKED and Phase 2.2 BLOCKED.
+
+
+## 2026-12-06 — Parallel Rajasthan Art & Culture gap batch 11 (Phase 6.56)
+
+- Added 22 source-attributed Hindi Q→A candidates to three existing empty concepts under the same parent topic “चित्रकला एवं हस्तशिल्प”: Phad Painting 6 (RAC-PHAD-001–006), Blue Pottery 8 (RAC-BLU-001–008), and Thewa Art 8 (RAC-THE-001–008).
+- Sources: Rajasthan Tourism “Shopping in Rajasthan” → “PHADS AND PICHWAIS” and “BLUE POTTERY”; Rajasthan Tourism “Pratapgarh” → “THEWA ART”. Precise HTML section/paragraph locators and source cautions are recorded in the [batch 11 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).
+- Exact normalized question-stem comparison against the pre-existing 891-item bundle and within the new batch found 0 collisions. The semantic shortlist distinguishes craft-specific questions from the prior broad handicraft-policy mentions.
+- Proposed offline inventory: 913 unique candidates; Art & Culture 97; total Rajasthan candidate-bearing concepts 84/137; 53 remain empty; CSV references 914 due one pre-existing cross-reference. Every candidate remains NEEDS_REVIEW; live DB NOT_QUERIED; no PYQ or VERIFIED claims.
+- Phase 6.56 stays IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next: exact-head backend + Flutter/APK CI, then continue the next official-source-supported empty Rajasthan subtopics without moving the phase.

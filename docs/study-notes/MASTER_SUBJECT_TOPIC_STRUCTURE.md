@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-06 repository-count snapshot:** The offline Rajasthan bundle contains **891 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 75, Economy 92. Candidate references appear in **81/137 concepts** and **56 concepts have no candidate references**. The CSV has 892 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 891 items remain `NEEDS_REVIEW`, are not PYQs, and have not been confirmed as live database records. Subject totals are counted from the three bundled JSON assets; 81/137 and the 892 CSV references are counted from the canonical coverage ledger. No taxonomy or candidate data changed in this documentation sync.
+**2026-12-06 branch-count snapshot:** Proposed Phase 6.56 batch 11 raises the offline Rajasthan bundle to **913 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 97, Economy 92. Candidate references appear in **84/137 concepts** and **53 concepts remain empty**. The CSV has 914 concept references because one existing candidate carries a related-concept cross-reference. All items remain NEEDS_REVIEW; these are branch/offline drafts, not PYQs or live database records. The three new Art & Culture subtopics remain nested under the existing “चित्रकला एवं हस्तशिल्प” parent; no taxonomy changed.
 
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 06 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
@@ -428,3 +428,6 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 
 
 **2026-12-02 Batch 7:** Existing “मध्यकालीन राजस्थान” topic now has 25 source-attributed draft Q→A under Mewar, Marwar, Amber-Jaipur, Bikaner and Jaisalmer (5 each). No new taxonomy nodes; all NEEDS_REVIEW. Current offline inventory 845; 74/137 concepts candidate-bearing; 63 remain without candidates.
+
+
+**2026-12-06 Batch 11:** चित्रकला एवं हस्तशिल्प parent के भीतर फड़ चित्रकला (6), नीली मृद्भांड कला (8) और थेवा कला (8) के कुल 22 source-attributed drafts जोड़े गए। तीनों existing concept IDs reused; कोई नया main topic नहीं। सभी NEEDS_REVIEW। See [topic notes](rajasthan-art-culture/painting-and-handicrafts.md) and [audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).

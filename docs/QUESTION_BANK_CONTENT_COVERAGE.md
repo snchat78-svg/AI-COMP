@@ -7,9 +7,13 @@
 
 ## Latest offline Rajasthan snapshot — 2026-12-06
 
-The current Git/offline bundle contains **891 unique Hindi Q&A draft candidates** across the existing 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 485, Geography 109, Polity & Administration 130, Art & Culture 75, Economy 92. Candidate references appear in 81/137 concepts; 56 concepts still have zero candidate references. The CSV contains 892 concept references because one existing record has a related-concept cross-reference. These are offline draft counts, not verified/live DB counts.
+The proposed Phase 6.56 content branch contains **913 unique Hindi Q&A draft candidates** across the existing 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 485, Geography 109, Polity & Administration 130, Art & Culture 97, Economy 92. Candidate references appear in 84/137 concepts; 53 concepts still have zero candidate references. The CSV contains 914 concept references because one existing record has a related-concept cross-reference. These are Git/offline draft counts for the branch, not verified/live DB counts. All 913 candidates remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records.
 
 The 2026-12-03 content increments add 40 candidates under ten existing concepts: Batch 8 added Khanwa (5), Soils (6), State Information Commission (8), Bhavai (5), Desert Tourism (5); Batch 9 adds Bundi & Kota (11). On 2026-12-04, Batch 10 adds six candidates to the existing Battle of Dewair concept using the RBSE Class X history textbook (printed p.14 / PDF p.25). All remain NEEDS_REVIEW; independent review and exam-specific syllabus mapping are pending. See [Batch 8 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md), [Batch 9 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-9.md), and [Batch 10 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-04-10.md).
+
+## 2026-12-06 — Art & Culture gap batch 11
+
+Added 22 Hindi Q&A drafts under three existing empty concepts within Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प: Phad Painting (6), Blue Pottery (8) and Thewa Art (8). See [batch 11 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md) and [canonical study notes](study-notes/rajasthan-art-culture/painting-and-handicrafts.md). All remain NEEDS_REVIEW; no new taxonomy, live DB import, PYQ claim, independent approval or exam mapping.
 
 ## Non-negotiable product goal
 

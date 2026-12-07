@@ -1,5 +1,7 @@
 # AI-COMP Subject-wise Study Notes
 
+**Proposed branch snapshot — 2026-12-06:** 913 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 97, Economy 92. Candidate references: 84/137 concepts; 53 still empty. All 913 remain NEEDS_REVIEW, not PYQs or live DB records. New batch: [Phad, Blue Pottery and Thewa notes](rajasthan-art-culture/painting-and-handicrafts.md) and [batch 11 source audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).
+
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
 **Canonical coverage policy:** [Question Bank Content Coverage](../QUESTION_BANK_CONTENT_COVERAGE.md)  
@@ -307,3 +309,9 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - [Audit report](../reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md) records two official RPSC syllabus documents and their exact PDF locators.
 - RPSC Senior Teacher Paper I broadly includes Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 covers prehistoric sites from Paleolithic to Chalcolithic/Bronze Age and ancient Rajasthan historical/cultural themes.
 - These are broad-scope signals, not site-by-site approvals. KAL 311 + AHB 48 + GJ 18 + BRT 12 + MTS 10 = 399; all remain NEEDS_REVIEW. No new site or Q&A was added.
+
+
+## 2026-12-06 — चित्रकला एवं हस्तशिल्प (Batch 11)
+
+- [फड़ चित्रकला, नीली मृद्भांड कला और थेवा कला](rajasthan-art-culture/painting-and-handicrafts.md): 22 Hindi Q→A drafts across three pre-existing concepts; all NEEDS_REVIEW.
+- [Source/duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md). Proposed branch inventory 913; subject totals 485/109/130/97/92; 84/137 concepts candidate-bearing and 53 remain empty. Live DB NOT_QUERIED; no PYQ or VERIFIED promotion.
