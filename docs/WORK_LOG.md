@@ -217,3 +217,10 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Corrected RAC-BAN-005 to the Rajasthan Government Handicrafts **Bandhej** page → “Main Centers for Bandhani”; RAC-LAH-009 to **Tye And Dye** → Leheriya paragraph (red/yellow colours); RAC-LAH-012 to **Bandhej** → “Mothra” paragraph (45° crossing diagonals). The RAC-LAH-009 question now names the Handicrafts portal accurately.
 - Added a regression test that asserts the exact URL suffix and locator for each corrected row. All three remain NEEDS_REVIEW because independent reviewer confirmation and direct-page access in this runtime are still pending.
 - The official-domain indexed search text was checked on 2026-12-07; no live DB import, production migration, verification promotion or PYQ change occurred. Phase states remain unchanged. Latest exact-head backend/Flutter/APK checks are being rerun for this correction.
+
+
+## 2026-12-07 — Batch 12 final provenance-correction head verification
+
+- Current PR #156 head `8490e7ac63d3deb63ca8ef9e6c4323996d00ac5c` includes the three URL/locator fixes and regression assertions for RAC-BAN-005, RAC-LAH-009 and RAC-LAH-012.
+- Latest PR head `8490e7ac63d3deb63ca8ef9e6c4323996d00ac5c` includes all three provenance URL/locator fixes and their regression assertion. Exact-head backend [47786348496](https://github.com/snchat78-svg/AI-COMP/actions/runs/47786348496) passed 713 tests (14 warnings) and API container build; Flutter [47786348497](https://github.com/snchat78-svg/AI-COMP/actions/runs/47786348497) passed analysis and 49 tests, built/verified/uploaded test APK artifact [16045905882](https://github.com/snchat78-svg/AI-COMP/actions/runs/47786348497/artifacts/16045905882). ZIP SHA-256 `ba43d4ddaba5442915a5f86358737c5371aab30f1d5e7a64f77940b9398eaf1a`; APK 54,638,871 bytes, SHA-256 `d4767f7bdd6b77fabab98b92577a9c0c57d4ea25ee26e2081b9d7c34848c9395`. Firebase distributable gate remains skipped; this is a release-mode CI test APK, not a signed distributable.
+- PR #156 remains open. No live database writes, migration, VERIFIED/PYQ promotion or phase transition.
