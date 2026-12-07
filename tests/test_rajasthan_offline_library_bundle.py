@@ -991,6 +991,21 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
             "बंधेज एवं लहरिया",
             "Lahariya",
         )
+    expected["RAC-BAN-005"] = (
+        "catalog.rajasthan_art_and_culture_painting_and_handicrafts_bandhani_and_leheriya",
+        "बंधेज एवं लहरिया",
+        "Main Centers for Bandhani",
+    )
+    expected["RAC-LAH-009"] = (
+        "catalog.rajasthan_art_and_culture_painting_and_handicrafts_bandhani_and_leheriya",
+        "बंधेज एवं लहरिया",
+        "Tye And Dye",
+    )
+    expected["RAC-LAH-012"] = (
+        "catalog.rajasthan_art_and_culture_painting_and_handicrafts_bandhani_and_leheriya",
+        "बंधेज एवं लहरिया",
+        "Mothra",
+    )
     catalogue_ids = {
         subtopic["concept_id"]
         for subject in catalogue["subjects"]
