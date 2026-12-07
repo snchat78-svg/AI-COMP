@@ -3,11 +3,11 @@
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-12-06
+**Last checkpoint:** 2026-12-07
 
-## Latest offline Rajasthan snapshot — 2026-12-06
+## Latest proposed offline Rajasthan snapshot — 2026-12-07
 
-The proposed Phase 6.56 content branch contains **913 unique Hindi Q&A draft candidates** across the existing 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 485, Geography 109, Polity & Administration 130, Art & Culture 97, Economy 92. Candidate references appear in 84/137 concepts; 53 concepts still have zero candidate references. The CSV contains 914 concept references because one existing record has a related-concept cross-reference. These are Git/offline draft counts for the branch, not verified/live DB counts. All 913 candidates remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records.
+The proposed Phase 6.56 content branch contains **941 unique Hindi Q&A draft candidates** across the existing 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 485, Geography 109, Polity & Administration 130, Art & Culture 125, Economy 92. Candidate references appear in 86/137 concepts; 51 concepts still have zero candidate references. The CSV contains 942 concept references because one existing record has a related-concept cross-reference. These are Git/offline draft counts for the branch, not verified/live DB counts. All 941 candidates remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records.
 
 The 2026-12-03 content increments add 40 candidates under ten existing concepts: Batch 8 added Khanwa (5), Soils (6), State Information Commission (8), Bhavai (5), Desert Tourism (5); Batch 9 adds Bundi & Kota (11). On 2026-12-04, Batch 10 adds six candidates to the existing Battle of Dewair concept using the RBSE Class X history textbook (printed p.14 / PDF p.25). All remain NEEDS_REVIEW; independent review and exam-specific syllabus mapping are pending. See [Batch 8 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-8.md), [Batch 9 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-03-9.md), and [Batch 10 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-04-10.md).
 
@@ -285,3 +285,8 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 ## 2026-12-04 — Chapter 2 official syllabus scope audit
 
 RPSC Senior Teacher Paper I broadly includes Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 covers Rajasthan prehistoric sites from Paleolithic to Chalcolithic/Bronze Age and ancient Rajasthan historical/cultural themes. The two official documents do not enumerate KAL/AHB/GJ/BRT/MTS individually. Therefore the five Chapter 2 concepts remain NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS and PENDING_INDEPENDENT_REVIEW; their 399 AI-authored candidates remain NEEDS_REVIEW. See [audit](reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md).
+
+
+## 2026-12-07 — Art & Culture gap batch 12
+
+Added 28 Hindi Q&A drafts under two existing concepts within Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प: Kishangarh miniature style (8) and the combined Bandhej/Lahariya concept (8 Bandhani + 12 Leheriya). See [batch 12 source/duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-12.md) and [canonical topic notes](study-notes/rajasthan-art-culture/painting-and-handicrafts.md). All remain NEEDS_REVIEW. The official portal has conflicting Bandhani etymology on two pages; that fact was excluded. No new taxonomy, live DB import, PYQ claim, syllabus approval, independent review or production migration.
