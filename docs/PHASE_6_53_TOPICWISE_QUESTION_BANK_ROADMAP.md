@@ -875,3 +875,6 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - No production migration/import, secrets, TLS, source-reuse policy, auth, dashboard or app flow changes. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED. Exact-head backend/Flutter/APK checks are required before merge.
 
 **Next single task after PR #156 exact-head checks pass:** select the next five distinct zero-candidate concept IDs from the live coverage CSV across the five Rajasthan subjects, then source-check and draft them in parallel without using the unresolved Mewar concept.
+
+
+**Batch 12 CI correction:** The first PR head's backend pytest + container build passed. Flutter analysis passed but the existing mobile offline-asset integrity test asserted the previous 428 parallel / 913 total / Art & Culture 97 snapshot. It has been updated for 456 / 941 / 125 and explicitly checks the 28 RAC-KIS/BAN/LAH IDs. Re-run both workflows against the corrected PR head; the failed attempt produced no APK.

@@ -192,3 +192,11 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Updated the parallel draft JSON, coverage CSV (two rows), canonical topic note, batch 12 source/semantic audit, study-notes README/master index, coverage summary and backend integrity test. Proposed inventory 941 unique candidates; parallel asset 456; subject totals 485/109/130/125/92; 86/137 concepts with candidates, 51 empty; 942 CSV references. Automated full-bundle preflight found zero duplicate IDs and zero exact normalized question-stem collisions.
 - Official Rajasthan handicrafts page text was available via indexed government-site results; direct page opening was not available in this run. This is explicitly recorded as a review limitation; all 28 remain NEEDS_REVIEW. Competing Bandhani etymologies (Sanskrit “banda” vs Hindi “Bandhan”) and an unverified historical age claim were excluded. Mewar School was deferred pending better specific source evidence.
 - No DB query/import, production migration, secret/TLS change, VERIFIED/PYQ promotion or app behavior change. PR #156 exact-head backend/Flutter/APK checks remain pending. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+
+## 2026-12-07 — Batch 12 Flutter integrity regression correction
+
+- Exact PR-head backend run [47783176270](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783176270) passed pytest and API container build on `f620b5bfb9dad567cc211bda588d203a17033270`.
+- Flutter run [47783176199](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783176199) passed Dart analysis but exposed one expected-snapshot failure in `apps/mobile/test/local_question_bank_drafts_test.dart`: stale expected parallel count 428 / total 913 / Art & Culture 97. The 28 new drafts explain the exact delta; no app runtime defect was found. Release APK steps were correctly skipped after test failure.
+- Corrected the existing Flutter offline-asset integrity test to expect parallel 456, total 941 and Art & Culture 125, and to explicitly require all RAC-KIS-001–008, RAC-BAN-001–008 and RAC-LAH-001–012 IDs. Production Flutter code and UX are unchanged.
+- New exact-head backend and Flutter CI/APK checks are required for the corrected commit; no phase transition.
