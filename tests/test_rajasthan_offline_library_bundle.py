@@ -1012,6 +1012,21 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
         assert item["question_text"].count("?") == 1
         assert len(item["question_text"]) <= 240
         assert len(item["answer_text"]) <= 240
+    source_locator_contracts = {
+        "RAC-BAN-005": (
+            "/tyeandyetobereplacedwithbandhejandlehriya.html",
+            "Main Centers for Bandhani",
+        ),
+        "RAC-LAH-009": ("/tyeanddye.html", "Tye And Dye"),
+        "RAC-LAH-012": (
+            "/tyeandyetobereplacedwithbandhejandlehriya.html",
+            "Mothra",
+        ),
+    }
+    for item_id, (url_suffix, locator) in source_locator_contracts.items():
+        assert items[item_id]["source_url"].endswith(url_suffix)
+        assert locator in items[item_id]["source_evidence"]
+
     new_items = [item for item in parallel if item["one_liner_id"] in expected]
     assert len(new_items) == 28
     assert len({item["one_liner_id"] for item in new_items}) == 28

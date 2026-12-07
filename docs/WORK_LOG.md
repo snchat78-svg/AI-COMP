@@ -210,3 +210,10 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Downloaded artifact [16044051048](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568297/artifacts/16044051048). ZIP size 25,566,683 bytes, SHA-256 `e9f4028fd6b8d7e4d845674b0fa02d4ff4658b795f71e519f360fe68a6317825`; it contains one `app-release.apk` (54,638,751 bytes), APK SHA-256 `2c763e3ff6e3cc7d42b3adeb853713ff13c1b6826cb8aaaf9d577dfbdb04e48f`. GitHub metadata says the artifact expires 2026-12-21.
 - Firebase distributable configuration/signing gate was skipped and CI used a placeholder configuration; this is a release-mode test APK, not a store/distribution-signed artifact.
 - PR #156 remains open. All 28 Q&A drafts stay NEEDS_REVIEW; no live database import, production migration, VERIFIED/PYQ promotion, phase transition or app-runtime change occurred. After review/merge, refresh the canonical CSV from main before selecting the next five empty concepts.
+
+## 2026-12-07 — PR #156 source-locator review correction
+
+- Codex review on the initial Batch 12 content identified incorrect row-level URL/locator pairings for RAC-BAN-005, RAC-LAH-009 and RAC-LAH-012.
+- Corrected RAC-BAN-005 to the Rajasthan Government Handicrafts **Bandhej** page → “Main Centers for Bandhani”; RAC-LAH-009 to **Tye And Dye** → Leheriya paragraph (red/yellow colours); RAC-LAH-012 to **Bandhej** → “Mothra” paragraph (45° crossing diagonals). The RAC-LAH-009 question now names the Handicrafts portal accurately.
+- Added a regression test that asserts the exact URL suffix and locator for each corrected row. All three remain NEEDS_REVIEW because independent reviewer confirmation and direct-page access in this runtime are still pending.
+- The official-domain indexed search text was checked on 2026-12-07; no live DB import, production migration, verification promotion or PYQ change occurred. Phase states remain unchanged. Latest exact-head backend/Flutter/APK checks are being rerun for this correction.

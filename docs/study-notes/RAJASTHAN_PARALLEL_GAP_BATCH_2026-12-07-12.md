@@ -52,3 +52,12 @@ Live page confirmation, exam-specific official syllabus mapping, independent con
 
 
 **Pull request:** [#156](https://github.com/snchat78-svg/AI-COMP/pull/156) — current head initially opened at `8f8629c090b8c37cbf3df08e97203d674f6191e6`; exact-head checks pending.
+
+## Codex source-locator review correction — 2026-12-07
+
+- Automated PR review identified three Q&A rows whose source URLs did not match their stated evidence locators. Corrected the row-level provenance rather than weakening or dismissing the finding.
+- RAC-BAN-005 now links to the official **Bandhej** page and its “Main Centers for Bandhani” paragraph (Jodhpur, Jaipur and Udaipur).
+- RAC-LAH-009 now links to the official **Tye And Dye** page and its Leheriya paragraph, which explicitly states the original red/yellow colour pairing. Its question now names the Rajasthan Government Handicrafts portal rather than Rajasthan Tourism.
+- RAC-LAH-012 now links to the official **Bandhej** page and its “Mothra” paragraph (opposing diagonal lines at 45 degrees forming small diamonds).
+- The official-domain indexed page text was rechecked on 2026-12-07. Direct page-open remained unavailable in this runtime; these entries therefore remain NEEDS_REVIEW pending independent live-page confirmation. No fact was promoted to VERIFIED and no status/PYQ state changed.
+- Added an automated regression asserting the exact URL suffix and named evidence locator for all three rows.
