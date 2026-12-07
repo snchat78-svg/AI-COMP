@@ -200,3 +200,13 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Flutter run [47783176199](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783176199) passed Dart analysis but exposed one expected-snapshot failure in `apps/mobile/test/local_question_bank_drafts_test.dart`: stale expected parallel count 428 / total 913 / Art & Culture 97. The 28 new drafts explain the exact delta; no app runtime defect was found. Release APK steps were correctly skipped after test failure.
 - Corrected the existing Flutter offline-asset integrity test to expect parallel 456, total 941 and Art & Culture 125, and to explicitly require all RAC-KIS-001–008, RAC-BAN-001–008 and RAC-LAH-001–012 IDs. Production Flutter code and UX are unchanged.
 - New exact-head backend and Flutter CI/APK checks are required for the corrected commit; no phase transition.
+
+
+## 2026-12-07 — Batch 12 corrected-head CI and APK verification
+
+- Corrected implementation/test commit: `f068d7f60ac6b33d8e835dbf76aa6eed8269bd8b` on PR [#156](https://github.com/snchat78-svg/AI-COMP/pull/156).
+- Exact-head backend [47783568278](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568278): 713 passed, 14 existing warnings; API container image build passed.
+- Exact-head Flutter [47783568297](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568297): Dart analysis passed; all 49 mobile tests passed; release-mode APK build, APK verification and artifact upload passed.
+- Downloaded artifact [16044051048](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568297/artifacts/16044051048). ZIP size 25,566,683 bytes, SHA-256 `e9f4028fd6b8d7e4d845674b0fa02d4ff4658b795f71e519f360fe68a6317825`; it contains one `app-release.apk` (54,638,751 bytes), APK SHA-256 `2c763e3ff6e3cc7d42b3adeb853713ff13c1b6826cb8aaaf9d577dfbdb04e48f`. GitHub metadata says the artifact expires 2026-12-21.
+- Firebase distributable configuration/signing gate was skipped and CI used a placeholder configuration; this is a release-mode test APK, not a store/distribution-signed artifact.
+- PR #156 remains open. All 28 Q&A drafts stay NEEDS_REVIEW; no live database import, production migration, VERIFIED/PYQ promotion, phase transition or app-runtime change occurred. After review/merge, refresh the canonical CSV from main before selecting the next five empty concepts.
