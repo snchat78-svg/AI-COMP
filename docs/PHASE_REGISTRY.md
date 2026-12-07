@@ -1137,3 +1137,11 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 - Added a widget regression asserting the action order. Existing explicit subject selection, answer-verified quiz eligibility, Previous Exam subject browser, offline library and connection gating are reused without adding a new flow.
 - Presentation/order only: no candidate data, subject taxonomy, verification state, API contract, auth, live DB, production migration or secret was changed. All 891 bundled candidates remain NEEDS_REVIEW; no PYQ/VERIFIED claim.
 - Phase status unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Exact PR-head backend, Flutter tests and release test-APK artifact must pass before accepting this UI increment.
+
+
+## 2026-12-07 — Batch 13 five-subject source preflight
+
+- Added planning-only source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-13-SOURCE-PREFLIGHT.md` for five existing zero-candidate concepts across Rajasthan History (Bijolia movement), Geography (natural vegetation), Polity (RPSC), Art & Culture (Terah Taali), and Economy (wildlife tourism).
+- The preflight records official page/PDF URLs and named section/paragraph/table locators. It deliberately excludes unresolved Bijolia chronology questions, current RPSC office-holder names, uncorroborated Terah Taali counts, and undated tourism/protected-area statistics.
+- Research-only: no question drafts, concept/taxonomy IDs, CSV coverage rows, JSON assets or learner data changed. The five zero-candidate IDs were observed in the open PR #156 branch snapshot and must be revalidated against main after PR #156 merges.
+- Next data step after PR #156 merge: refresh the canonical CSV from main, revalidate the same five concepts, then produce a bounded parallel Hindi Q&A batch with exact evidence locators and exact/semantic duplicate checks. All candidates must remain NEEDS_REVIEW.
