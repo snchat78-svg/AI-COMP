@@ -240,3 +240,10 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Marked the 2026-12-07 source preflight complete after rechecking the five zero-candidate concepts against main following PR #156 merge.
 - Updated README, master hierarchy, content coverage summary and the Phase 6.53–6.58 roadmap to the 966-candidate offline Git snapshot.
 - Batch implementation commit: 1667f53fa11285dac214c79605a1283943e5505d. Batch documentation commit: af9ff775d9e1711c6a9f839846dbe201b4d2c222. CI status is tracked separately; all 25 remain NEEDS_REVIEW, no live DB import, migration or VERIFIED/PYQ promotion.
+## 2026-12-08 — Phase 6.56 Batch 14 and CI correction
+
+- Added 25 source-attributed Hindi Q&A drafts across five existing concepts: Begun movement (5), drought (5), State Human Rights Commission (5), Maand singing (5) and state planning (5). No taxonomy changes.
+- Git/offline inventory is now 991 unique candidates: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102; 96/137 concepts have candidates and 41 remain empty; CSV references 992 because one related-concept reference is retained. These are not live DB counts.
+- Added Batch 14 source/integrity audit. All 25 remain NEEDS_REVIEW; no independent review, exam-specific syllabus approval, live DB import, migration or PYQ promotion.
+- Implementation commit `9990fe3603dfe6fbe7ba9e67aaa25f291c086961`: Flutter workflow passed; backend had 714 passed and one failure caused by stale `docs/QUESTION_BANK_CONTENT_COVERAGE.md` snapshot (14 warnings). Corrected the 991-row snapshot in commit `3809eb094538e8e4476b604e24d6d66759cd06f1`; a fresh backend run on the corrected commit is not yet observed.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next: exact-head backend rerun, then select next five empty concepts after source preflight.
