@@ -865,7 +865,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         "राजस्थान इतिहास": len(history) + len(history_parallel),
         **subject_counts,
     } == {
-        "राजस्थान इतिहास": 485,
+        "राजस्थान इतिहास": 490,
         "राजस्थान भूगोल": 114,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 135,
         "राजस्थान कला एवं संस्कृति": 130,
