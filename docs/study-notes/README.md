@@ -48,7 +48,7 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 ## Latest Rajasthan offline snapshot — updated 2026-12-08
 
-The main offline Rajasthan bundle contains **966 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 490, Geography 114, Polity 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts** and **46 concepts have no candidate references**. The CSV has 967 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 966 items remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
+The main offline Rajasthan bundle contains **966 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts** and **46 concepts have no candidate references**. The CSV has 967 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 966 items remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
 
 ## First content slice
 
