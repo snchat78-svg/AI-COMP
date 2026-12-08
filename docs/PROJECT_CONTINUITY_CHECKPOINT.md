@@ -1434,3 +1434,12 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - The preflight records official page/PDF URLs and named section/paragraph/table locators. It deliberately excludes unresolved Bijolia chronology questions, current RPSC office-holder names, uncorroborated Terah Taali counts, and undated tourism/protected-area statistics.
 - Research-only: no question drafts, concept/taxonomy IDs, CSV coverage rows, JSON assets or learner data changed. The five zero-candidate IDs were observed in the open PR #156 branch snapshot and must be revalidated against main after PR #156 merges.
 - Next data step after PR #156 merge: refresh the canonical CSV from main, revalidate the same five concepts, then produce a bounded parallel Hindi Q&A batch with exact evidence locators and exact/semantic duplicate checks. All candidates must remain NEEDS_REVIEW.
+
+
+## Current handoff — 2026-12-08 (Phase 6.56 Batch 14)
+
+- Current verified implementation commit: `9990fe3603dfe6fbe7ba9e67aaa25f291c086961` added 25 Hindi drafts across five existing concepts (Begun, drought, State Human Rights Commission, Maand and state planning). Offline snapshot: 991 unique candidates; subject totals History 495, Geography 119, Polity 140, Art & Culture 135, Economy 102; 96/137 concepts candidate-bearing, 41 empty; CSV references 992. All remain NEEDS_REVIEW, not live DB counts or PYQs.
+- Batch audit: [Batch 14 source and integrity audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-14.md).
+- Exact implementation-head Flutter workflow passed. Backend workflow reported 714 passed / 1 failed / 14 warnings; the single failure was the stale 966-candidate text in `docs/QUESTION_BANK_CONTENT_COVERAGE.md`. That summary was corrected in `3809eb094538e8e4476b604e24d6d66759cd06f1`; a fresh backend run on the corrected head is not yet observed.
+- Do not claim the APK is Firebase-configured/distribution-signed. No live DB import, production migration, independent review or VERIFIED/PYQ promotion occurred.
+- Phase state: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Next: verify backend on corrected head, then refresh the CSV and source-preflight the next five empty concepts. Do not repeat Batch 13/14 or skip ahead.
