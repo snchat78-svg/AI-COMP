@@ -1451,3 +1451,13 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Added official-source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15-SOURCE-PREFLIGHT.md` with source links, page/section locators and explicit limits for volatile/historic claims. This is research planning only; no Batch 15 questions have been added yet.
 - Next: visually inspect cited PDF pages, then draft a bounded five-concept batch with exact evidence and deduplication. Keep candidates NEEDS_REVIEW.
 - Backend CI for Batch 14 had one stale coverage-summary assertion; docs were corrected. A rerun against the corrected head has not been observed. Do not report CI green until it is.
+
+
+## 2026-12-08 — Phase 6.56 Batch 15 five-concept coverage
+
+- Added 25 Hindi Q&A drafts across five existing concepts: Bikaner–British 1818 treaty, Eki movement, Rajasthan in 1857, major crops and livestock. No taxonomy changes.
+- Source locators: Hanumangarh District Gazetteer p.53; RBSE Class XII History pp.147–150 and p.157; Rajasthan Economic Review 2024-25, crop tables pp.102–103 and livestock section p.123.
+- Offline snapshot: 1016 unique candidates; History 510, Geography 129, Polity 140, Art & Culture 135, Economy 102; 101/137 concepts candidate-bearing, 36 empty; 1017 CSV references. All remain NEEDS_REVIEW, not live DB or PYQ counts.
+- Exact normalized question-stem check against existing assets and within Batch 15: zero collisions. Python and Flutter regression coverage updated.
+- Crop values are 2024-25 advance estimates; livestock figures are explicitly dated 2019 census / 2022-23. No independent review, syllabus mapping, live DB import, migration or VERIFIED/PYQ promotion.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Exact-head backend/Flutter workflows are the next acceptance gate.
