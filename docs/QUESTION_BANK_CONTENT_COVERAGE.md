@@ -307,4 +307,12 @@ Added 25 source-attributed Hindi Q&A drafts across five existing concepts: Begun
 Added 28 Hindi Q&A drafts under two existing concepts within Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प: Kishangarh miniature style (8) and the combined Bandhej/Lahariya concept (8 Bandhani + 12 Leheriya). See [batch 12 source/duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-12.md) and [canonical topic notes](study-notes/rajasthan-art-culture/painting-and-handicrafts.md). All remain NEEDS_REVIEW. The official portal has conflicting Bandhani etymology on two pages; that fact was excluded. No new taxonomy, live DB import, PYQ claim, syllabus approval, independent review or production migration.
 
 
-**Current proposed content PR:** [#156 — Kishangarh, Bandhej and Lahariya batch 12](https://github.com/snchat78-svg/AI-COMP/pull/156). Proposed branch totals above are not current-main or live-DB totals until this PR merges.
+**Historical content PR:** [#156 — Kishangarh, Bandhej and Lahariya batch 12](https://github.com/snchat78-svg/AI-COMP/pull/156) was merged before the current main snapshot. Historical proposed-branch totals above should not be confused with current-main or live-DB totals.
+
+
+## 2026-12-08 — Batch 15 exact-head CI checkpoint
+
+- Implementation/data/test head: `e3a6465592c496141440ffb1a732d4faafe803f5` (Batch 15 assets plus history schema alignment).
+- Backend workflow [48024451542](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451542) passed: **716 tests passed, 14 warnings**, and API container image build passed.
+- Flutter workflow [48024451613](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451613): Dart analysis and all mobile tests passed. Release-mode test APK build is still in progress; artifact verification/upload have not yet completed. Firebase real-config distributable gate was skipped, so no signed distributable APK is claimed.
+- Batch 15 remains draft-only: 25 additions, all NEEDS_REVIEW; independent review, exam-specific syllabus mapping and controlled live DB import remain open. Phase 6.56 stays IN_PROGRESS; no phase transition.
