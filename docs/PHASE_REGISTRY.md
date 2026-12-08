@@ -1154,3 +1154,11 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 - Offline Git snapshot: 991 unique candidates; subject totals 495/119/140/135/102; candidate-bearing concepts 96/137; 41 empty; CSV references 992. All remain NEEDS_REVIEW; live DB not queried.
 - Implementation commit `9990fe3603dfe6fbe7ba9e67aaa25f291c086961`: Flutter workflow passed; backend 714 passed, one stale documentation assertion failed, 14 warnings. Coverage summary corrected in `3809eb094538e8e4476b604e24d6d66759cd06f1`; corrected-head backend rerun pending/unobserved.
 - No live DB import, production migration, independent reviewer approval, VERIFIED/PYQ promotion or phase transition. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next action: backend retest on corrected head, then next source-preflighted five-concept batch.
+
+
+## 2026-12-08 — Batch 15 source preflight started
+
+- Re-read the main coverage CSV after Batch 14 and confirmed five still-empty existing concepts: 1818 Treaty, Eki movement, Rajasthan in 1857, major crops and livestock.
+- Added official-source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15-SOURCE-PREFLIGHT.md` with source links, page/section locators and explicit limits for volatile/historic claims. This is research planning only; no Batch 15 questions have been added yet.
+- Next: visually inspect cited PDF pages, then draft a bounded five-concept batch with exact evidence and deduplication. Keep candidates NEEDS_REVIEW.
+- Backend CI for Batch 14 had one stale coverage-summary assertion; docs were corrected. A rerun against the corrected head has not been observed. Do not report CI green until it is.
