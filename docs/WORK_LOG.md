@@ -247,3 +247,11 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Added Batch 14 source/integrity audit. All 25 remain NEEDS_REVIEW; no independent review, exam-specific syllabus approval, live DB import, migration or PYQ promotion.
 - Implementation commit `9990fe3603dfe6fbe7ba9e67aaa25f291c086961`: Flutter workflow passed; backend had 714 passed and one failure caused by stale `docs/QUESTION_BANK_CONTENT_COVERAGE.md` snapshot (14 warnings). Corrected the 991-row snapshot in commit `3809eb094538e8e4476b604e24d6d66759cd06f1`; a fresh backend run on the corrected commit is not yet observed.
 - Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next: exact-head backend rerun, then select next five empty concepts after source preflight.
+
+
+## 2026-12-08 — Batch 15 source preflight started
+
+- Re-read the main coverage CSV after Batch 14 and confirmed five still-empty existing concepts: 1818 Treaty, Eki movement, Rajasthan in 1857, major crops and livestock.
+- Added official-source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15-SOURCE-PREFLIGHT.md` with source links, page/section locators and explicit limits for volatile/historic claims. This is research planning only; no Batch 15 questions have been added yet.
+- Next: visually inspect cited PDF pages, then draft a bounded five-concept batch with exact evidence and deduplication. Keep candidates NEEDS_REVIEW.
+- Backend CI for Batch 14 had one stale coverage-summary assertion; docs were corrected. A rerun against the corrected head has not been observed. Do not report CI green until it is.
