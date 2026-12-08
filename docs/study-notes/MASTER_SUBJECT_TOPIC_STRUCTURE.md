@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-08 main snapshot:** Batch 14 updates the offline Rajasthan bundle to **991 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 96/137 concepts and 41 concepts remain empty. The CSV has 992 references because one pre-existing candidate carries a related-concept cross-reference. All items remain NEEDS_REVIEW; these are Git/offline draft candidates, not PYQs or verified live database records.
+**2026-12-08 main snapshot:** Batch 15 updates the offline Rajasthan bundle to **1016 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 510, Geography 129, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 101/137 concepts and 36 concepts remain empty. The CSV has 1017 references because one pre-existing candidate carries a related-concept cross-reference. All items remain NEEDS_REVIEW; these are Git/offline draft candidates, not PYQs or verified live database records.
 
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 08 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
