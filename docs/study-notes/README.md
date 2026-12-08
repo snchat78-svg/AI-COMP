@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Proposed branch snapshot — 2026-12-06:** 913 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 97, Economy 92. Candidate references: 84/137 concepts; 53 still empty. All 913 remain NEEDS_REVIEW, not PYQs or live DB records. New batch: [Phad, Blue Pottery and Thewa notes](rajasthan-art-culture/painting-and-handicrafts.md) and [batch 11 source audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).
+**Proposed branch snapshot — 2026-12-07:** 941 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 125, Economy 92. Candidate references: 86/137 concepts; 51 still empty. All 941 remain NEEDS_REVIEW, not PYQs or live DB records. New batches: [Phad, Blue Pottery and Thewa](rajasthan-art-culture/painting-and-handicrafts.md), [Kishangarh, Bandhej and Lahariya](rajasthan-art-culture/painting-and-handicrafts.md), [batch 11 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md) and [batch 12 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-12.md).
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
@@ -315,3 +315,13 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 
 - [फड़ चित्रकला, नीली मृद्भांड कला और थेवा कला](rajasthan-art-culture/painting-and-handicrafts.md): 22 Hindi Q→A drafts across three pre-existing concepts; all NEEDS_REVIEW.
 - [Source/duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md). Proposed branch inventory 913; subject totals 485/109/130/97/92; 84/137 concepts candidate-bearing and 53 remain empty. Live DB NOT_QUERIED; no PYQ or VERIFIED promotion.
+
+
+## 2026-12-07 — चित्रकला एवं हस्तशिल्प (Batch 12)
+
+- [किशनगढ़ चित्रशैली और बंधेज/लहरिया](rajasthan-art-culture/painting-and-handicrafts.md): 28 नए Hindi Q→A drafts — किशनगढ़ 8, बांधनी 8, लहरिया 12 — दो pre-existing concept IDs के अंतर्गत।
+- [Batch 12 source/duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-12.md) में official Rajasthan handicrafts pages, paragraph locators, etymology conflict और semantic shortlist दर्ज हैं।
+- प्रस्तावित offline count 941 unique drafts; Art & Culture 125; candidate references 86/137; 51 concepts empty; CSV references 942. सभी NEEDS_REVIEW; live DB NOT_QUERIED.
+
+
+**Current content proposal:** [PR #156](https://github.com/snchat78-svg/AI-COMP/pull/156) — 28 drafts for Kishangarh and Bandhej/Lahariya; all NEEDS_REVIEW and awaiting exact-head checks/review.

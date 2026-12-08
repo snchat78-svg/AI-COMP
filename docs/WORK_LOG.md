@@ -180,3 +180,55 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Source pages: Rajasthan Tourism “Shopping in Rajasthan” (PHADS AND PICHWAIS / BLUE POTTERY) and “Pratapgarh” (THEWA ART); HTML text and section locators checked on 2026-12-06. Exact normalized question-stem collisions: 0 against the prior bundle and within this batch. Broad handicraft-policy references were semantically distinguished from craft-specific concept questions.
 - Proposed branch inventory 913 unique candidates (parallel asset 428; Art & Culture 97); 84/137 candidate-bearing Rajasthan concepts and 53 empty; CSV references 914. All remain NEEDS_REVIEW; no live DB import, new taxonomy, VERIFIED/PYQ promotion or phase transition.
 - Exact branch-head backend/Flutter CI is still required. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+
+## 2026-12-07 — Rajasthan Art & Culture gap batch 12 (Phase 6.56)
+
+- Restarted from the live checkpoint and required continuity, phase, roadmap, coverage CSV and subject/topic files. Verified main HEAD `0a43a85b82dba8d5308242e2b5f9279347ad6060`, PR #155 merged, and no new work was replayed from stale open PRs #129/#145/#146.
+- Exact-main backend run [47744267691](https://github.com/snchat78-svg/AI-COMP/actions/runs/47744267691) passed pytest. Exact-main Flutter run [47744267701](https://github.com/snchat78-svg/AI-COMP/actions/runs/47744267701) passed analysis, mobile client tests, release-mode test APK build, APK verification and upload.
+- Inspected exact-main artifact [16027098486](https://github.com/snchat78-svg/AI-COMP/actions/runs/47744267701/artifacts/16027098486): ZIP SHA-256 `73afd4cf100ccba3479551fa3537f200c924dd69f3b77d0e79476d0fe0e1febd`; archive contains one `app-release.apk` of 54,636,427 bytes; APK SHA-256 `71702a8855416b07e184ee9bb581f97a3837bf3efa4c296c3917d79689e8a068`. Firebase distributable-signing/configuration gate was skipped; this is a CI test APK, not a store-signed APK.
+- Clean branch `content/phase-6-56-art-crafts-gap-batch-12-2026-12-07` from that main SHA; [PR #156](https://github.com/snchat78-svg/AI-COMP/pull/156) opened with initial content commit `8f8629c090b8c37cbf3df08e97203d674f6191e6`.
+- Added 28 Hindi Q→A candidates: Kishangarh style RAC-KIS-001–008 (8), Bandhani RAC-BAN-001–008 (8), Lahariya RAC-LAH-001–012 (12). All use two existing concept IDs under Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प. No taxonomy changes.
+- Updated the parallel draft JSON, coverage CSV (two rows), canonical topic note, batch 12 source/semantic audit, study-notes README/master index, coverage summary and backend integrity test. Proposed inventory 941 unique candidates; parallel asset 456; subject totals 485/109/130/125/92; 86/137 concepts with candidates, 51 empty; 942 CSV references. Automated full-bundle preflight found zero duplicate IDs and zero exact normalized question-stem collisions.
+- Official Rajasthan handicrafts page text was available via indexed government-site results; direct page opening was not available in this run. This is explicitly recorded as a review limitation; all 28 remain NEEDS_REVIEW. Competing Bandhani etymologies (Sanskrit “banda” vs Hindi “Bandhan”) and an unverified historical age claim were excluded. Mewar School was deferred pending better specific source evidence.
+- No DB query/import, production migration, secret/TLS change, VERIFIED/PYQ promotion or app behavior change. PR #156 exact-head backend/Flutter/APK checks remain pending. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+
+## 2026-12-07 — Batch 12 Flutter integrity regression correction
+
+- Exact PR-head backend run [47783176270](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783176270) passed pytest and API container build on `f620b5bfb9dad567cc211bda588d203a17033270`.
+- Flutter run [47783176199](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783176199) passed Dart analysis but exposed one expected-snapshot failure in `apps/mobile/test/local_question_bank_drafts_test.dart`: stale expected parallel count 428 / total 913 / Art & Culture 97. The 28 new drafts explain the exact delta; no app runtime defect was found. Release APK steps were correctly skipped after test failure.
+- Corrected the existing Flutter offline-asset integrity test to expect parallel 456, total 941 and Art & Culture 125, and to explicitly require all RAC-KIS-001–008, RAC-BAN-001–008 and RAC-LAH-001–012 IDs. Production Flutter code and UX are unchanged.
+- New exact-head backend and Flutter CI/APK checks are required for the corrected commit; no phase transition.
+
+
+## 2026-12-07 — Batch 12 corrected-head CI and APK verification
+
+- Corrected implementation/test commit: `f068d7f60ac6b33d8e835dbf76aa6eed8269bd8b` on PR [#156](https://github.com/snchat78-svg/AI-COMP/pull/156).
+- Exact-head backend [47783568278](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568278): 713 passed, 14 existing warnings; API container image build passed.
+- Exact-head Flutter [47783568297](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568297): Dart analysis passed; all 49 mobile tests passed; release-mode APK build, APK verification and artifact upload passed.
+- Downloaded artifact [16044051048](https://github.com/snchat78-svg/AI-COMP/actions/runs/47783568297/artifacts/16044051048). ZIP size 25,566,683 bytes, SHA-256 `e9f4028fd6b8d7e4d845674b0fa02d4ff4658b795f71e519f360fe68a6317825`; it contains one `app-release.apk` (54,638,751 bytes), APK SHA-256 `2c763e3ff6e3cc7d42b3adeb853713ff13c1b6826cb8aaaf9d577dfbdb04e48f`. GitHub metadata says the artifact expires 2026-12-21.
+- Firebase distributable configuration/signing gate was skipped and CI used a placeholder configuration; this is a release-mode test APK, not a store/distribution-signed artifact.
+- PR #156 remains open. All 28 Q&A drafts stay NEEDS_REVIEW; no live database import, production migration, VERIFIED/PYQ promotion, phase transition or app-runtime change occurred. After review/merge, refresh the canonical CSV from main before selecting the next five empty concepts.
+
+## 2026-12-07 — PR #156 source-locator review correction
+
+- Codex review on the initial Batch 12 content identified incorrect row-level URL/locator pairings for RAC-BAN-005, RAC-LAH-009 and RAC-LAH-012.
+- Corrected RAC-BAN-005 to the Rajasthan Government Handicrafts **Bandhej** page → “Main Centers for Bandhani”; RAC-LAH-009 to **Tye And Dye** → Leheriya paragraph (red/yellow colours); RAC-LAH-012 to **Bandhej** → “Mothra” paragraph (45° crossing diagonals). The RAC-LAH-009 question now names the Handicrafts portal accurately.
+- Added a regression test that asserts the exact URL suffix and locator for each corrected row. All three remain NEEDS_REVIEW because independent reviewer confirmation and direct-page access in this runtime are still pending.
+- The official-domain indexed search text was checked on 2026-12-07; no live DB import, production migration, verification promotion or PYQ change occurred. Phase states remain unchanged. Latest exact-head backend/Flutter/APK checks are being rerun for this correction.
+
+
+## 2026-12-07 — Batch 12 final provenance-correction head verification
+
+- Current PR #156 head `8490e7ac63d3deb63ca8ef9e6c4323996d00ac5c` includes the three URL/locator fixes and regression assertions for RAC-BAN-005, RAC-LAH-009 and RAC-LAH-012.
+- Latest PR head `8490e7ac63d3deb63ca8ef9e6c4323996d00ac5c` includes all three provenance URL/locator fixes and their regression assertion. Exact-head backend [47786348496](https://github.com/snchat78-svg/AI-COMP/actions/runs/47786348496) passed 713 tests (14 warnings) and API container build; Flutter [47786348497](https://github.com/snchat78-svg/AI-COMP/actions/runs/47786348497) passed analysis and 49 tests, built/verified/uploaded test APK artifact [16045905882](https://github.com/snchat78-svg/AI-COMP/actions/runs/47786348497/artifacts/16045905882). ZIP SHA-256 `ba43d4ddaba5442915a5f86358737c5371aab30f1d5e7a64f77940b9398eaf1a`; APK 54,638,871 bytes, SHA-256 `d4767f7bdd6b77fabab98b92577a9c0c57d4ea25ee26e2081b9d7c34848c9395`. Firebase distributable gate remains skipped; this is a release-mode CI test APK, not a signed distributable.
+- PR #156 remains open. No live database writes, migration, VERIFIED/PYQ promotion or phase transition.
+
+
+## 2026-12-07 — Batch 13 five-subject source preflight
+
+- Added planning-only source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-07-13-SOURCE-PREFLIGHT.md` for five existing zero-candidate concepts across Rajasthan History (Bijolia movement), Geography (natural vegetation), Polity (RPSC), Art & Culture (Terah Taali), and Economy (wildlife tourism).
+- The preflight records official page/PDF URLs and named section/paragraph/table locators. It deliberately excludes unresolved Bijolia chronology questions, current RPSC office-holder names, uncorroborated Terah Taali counts, and undated tourism/protected-area statistics.
+- Research-only: no question drafts, concept/taxonomy IDs, CSV coverage rows, JSON assets or learner data changed. The five zero-candidate IDs were observed in the open PR #156 branch snapshot and must be revalidated against main after PR #156 merges.
+- Next data step after PR #156 merge: refresh the canonical CSV from main, revalidate the same five concepts, then produce a bounded parallel Hindi Q&A batch with exact evidence locators and exact/semantic duplicate checks. All candidates must remain NEEDS_REVIEW.
