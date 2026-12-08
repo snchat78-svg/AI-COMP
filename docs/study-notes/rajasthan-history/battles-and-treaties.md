@@ -59,3 +59,18 @@ URL: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCu
 URL: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=25
 
 **Review limits:** सभी छह उम्मीदवार RBSE के पाठ पर आधारित हैं। एक अलग Rajasthan Tourism पृष्ठ पर इसी प्रसंग के लिए “1852” दिखता है; इस असंगत मान का उपयोग नहीं किया गया। RBSE PDF का textual locator उपलब्ध था, लेकिन 2026-12-04 को screenshot सेवा से दृश्य page verification नहीं हो सका। स्वतंत्र इतिहास-समीक्षा और exam-specific syllabus mapping बाकी है; यह पूर्ण-topic coverage नहीं है।
+
+
+## बीकानेर–ब्रिटिश संधि, 1818 — Batch 15
+
+**स्रोत:** [राजस्थान जिला गजेटियर, हनुमानगढ़](https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/DepartmentMaster/100/2023/Sep/30409/1002b8c1601-1f4b-47f8-95a7-c8eaebadc4a8.pdf), अध्याय 2 “History”, मुद्रित पृ.53। यह प्रविष्टि बीकानेर राज्य की संधि बताती है; इसे समस्त राजपूताना की एक साझा संधि के रूप में सामान्यीकृत नहीं किया गया है।
+
+| Draft ID | प्रश्न | उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| HIS-T1818-001 | बीकानेर राज्य की 1818 की संधि किस कंपनी के साथ हुई थी? | ब्रिटिश ईस्ट इंडिया कंपनी के साथ। | Hanumangarh District Gazetteer, printed p.53; संबंधित संधि/अनुच्छेद। |
+| HIS-T1818-002 | बीकानेर और ब्रिटिश ईस्ट इंडिया कंपनी के बीच संधि किस तारीख को हुई? | 9 मार्च 1818 को। | Hanumangarh District Gazetteer, printed p.53; संबंधित संधि/अनुच्छेद। |
+| HIS-T1818-003 | 1818 में ब्रिटिश सहायता माँगने से पहले बीकानेर क्षेत्र में किस पिंडारी ने आक्रमण किया था? | अमीर खाँ पिंडारी ने; गजेटियर के अनुसार वह 1816 में छापर तक पहुँचा था। | Hanumangarh District Gazetteer, printed p.53; संबंधित संधि/अनुच्छेद। |
+| HIS-T1818-004 | ब्रिटिश सहायता मिलने के बाद विद्रोही ठाकुरों के किलों का क्या हुआ? | उन्हें एक-एक करके लेकर बीकानेर के शासक को वापस सौंपा गया। | Hanumangarh District Gazetteer, printed p.53; संबंधित संधि/अनुच्छेद। |
+| HIS-T1818-005 | सैनिक सहायता के खर्च के बदले अंग्रेजों ने बीकानेर का कौन-सा क्षेत्र अपने पास रखा था? | भादरा क्षेत्र; गजेटियर के अनुसार चार वर्ष बाद इसे बीकानेर को लौटा दिया गया। | Hanumangarh District Gazetteer, printed p.53; संबंधित संधि/अनुच्छेद। |
+
+सभी पाँच candidates NEEDS_REVIEW हैं।
