@@ -25,12 +25,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_941_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_966_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 399
-    assert len(history_parallel) == 86
-    assert len(parallel) == 456
-    assert len(history) + len(history_parallel) + len(parallel) == 941
+    assert len(history_parallel) == 91
+    assert len(parallel) == 476
+    assert len(history) + len(history_parallel) + len(parallel) == 966
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -51,7 +51,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_941_candida
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 941
+    assert len({item["one_liner_id"] for item in items}) == 966
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -65,7 +65,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 941
+    assert len(stems) == 966
     assert len(stems) == len(set(stems))
 
 
@@ -87,10 +87,10 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     _, _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
-        "राजस्थान भूगोल": 109,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 130,
-        "राजस्थान कला एवं संस्कृति": 125,
-        "राजस्थान अर्थव्यवस्था": 92,
+        "राजस्थान भूगोल": 114,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 135,
+        "राजस्थान कला एवं संस्कृति": 130,
+        "राजस्थान अर्थव्यवस्था": 97,
     }
 
 
@@ -659,7 +659,7 @@ def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts
                  *json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8")),
                  *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))["items"]]
     stems = [_normalise(item["question_text"]) for item in all_items]
-    assert len(stems) == 941
+    assert len(stems) == 966
     assert len(stems) == len(set(stems))
 
 
@@ -726,7 +726,7 @@ def test_2026_12_03_parallel_gap_batch_8_adds_five_existing_concepts():
     all_items = [*history, *history_parallel, *parallel]
     all_ids = [x["one_liner_id"] for x in all_items]
     stems = [_normalise(x["question_text"]) for x in all_items]
-    assert len(all_items) == len(all_ids) == len(set(all_ids)) == len(stems) == len(set(stems)) == 941
+    assert len(all_items) == len(all_ids) == len(set(all_ids)) == len(stems) == len(set(stems)) == 966
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     for concept_id, count in {
@@ -824,7 +824,7 @@ def test_2026_12_04_dewair_batch_uses_rbse_locator_and_existing_concept():
     ]
     ids = [item["one_liner_id"] for item in all_items]
     stems = [_normalise(item["question_text"]) for item in all_items]
-    assert len(all_items) == len(set(ids)) == len(stems) == len(set(stems)) == 941
+    assert len(all_items) == len(set(ids)) == len(stems) == len(set(stems)) == 966
 
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
@@ -866,10 +866,10 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         **subject_counts,
     } == {
         "राजस्थान इतिहास": 485,
-        "राजस्थान भूगोल": 109,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 130,
-        "राजस्थान कला एवं संस्कृति": 125,
-        "राजस्थान अर्थव्यवस्था": 92,
+        "राजस्थान भूगोल": 114,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 135,
+        "राजस्थान कला एवं संस्कृति": 130,
+        "राजस्थान अर्थव्यवस्था": 97,
     }
 
     coverage_path = ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv"
@@ -880,14 +880,14 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
     assert len(rajasthan_rows) == 137
-    assert sum(reference_counts) == 942
-    assert sum(count > 0 for count in reference_counts) == 86
-    assert sum(count == 0 for count in reference_counts) == 51
+    assert sum(reference_counts) == 967
+    assert sum(count > 0 for count in reference_counts) == 91
+    assert sum(count == 0 for count in reference_counts) == 46
 
-    summary = "941 unique Hindi Q&A draft candidates"
+    summary = "966 unique Hindi Q&A draft candidates"
     subject_summary = (
-        "History 485, Geography 109, Polity & Administration 130, "
-        "Art & Culture 125, Economy 92"
+        "History 490, Geography 114, Polity & Administration 135, 
+        "Art & Culture 130, Economy 97"
     )
     for relative_path in (
         "docs/QUESTION_BANK_CONTENT_COVERAGE.md",
@@ -1045,8 +1045,8 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
     new_items = [item for item in parallel if item["one_liner_id"] in expected]
     assert len(new_items) == 28
     assert len({item["one_liner_id"] for item in new_items}) == 28
-    assert len(parallel) == 456
-    assert len([item for item in parallel if item["subject"] == "राजस्थान कला एवं संस्कृति"]) == 125
+    assert len(parallel) == 476
+    assert len([item for item in parallel if item["subject"] == "राजस्थान कला एवं संस्कृति"]) == 130
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     expected_counts = {
@@ -1058,3 +1058,54 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
         assert row["seed_candidates_in_git"] == expected_count
         assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+
+
+def test_2026_12_08_parallel_gap_batch_13_covers_five_existing_concepts():
+    _, history_parallel, parallel, catalogue = _bundle()
+    history_items = {item["one_liner_id"]: item for item in history_parallel}
+    parallel_items = {item["one_liner_id"]: item for item in parallel}
+    expected_history = {
+        f"HIS-BIJ-{number:03d}": "catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement"
+        for number in range(1, 6)
+    }
+    expected_parallel = {}
+    for number in range(1, 6):
+        expected_parallel[f"RGEO-NV-{number:03d}"] = ("catalog.rajasthan_geography_climate_and_environment_natural_vegetation", "राजस्थान भूगोल", "जलवायु एवं पर्यावरण", "प्राकृतिक वनस्पति", "forest.rajasthan.gov.in")
+        expected_parallel[f"RPO-RPSC-{number:03d}"] = ("catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_public_service_commission", "राजस्थान राजव्यवस्था एवं प्रशासन", "राजस्थान के राज्य स्तरीय संस्थान", "राज्य लोक सेवा आयोग", "rpsc.rajasthan.gov.in")
+        expected_parallel[f"RAC-TT-{number:03d}"] = ("catalog.rajasthan_art_and_culture_folk_dance_and_music_terah_taali", "राजस्थान कला एवं संस्कृति", "लोक नृत्य एवं संगीत", "तेरह ताली", "foundation.rajasthan.gov.in" if number in (1, 5) else "rajeduboard.rajasthan.gov.in")
+        expected_parallel[f"RECO-WT-{number:03d}"] = ("catalog.rajasthan_economy_tourism_and_services_wildlife_tourism", "राजस्थान अर्थव्यवस्था", "पर्यटन एवं सेवाएँ", "वन्यजीव पर्यटन", "environment.rajasthan.gov.in" if number in (1, 2, 3) else "rising.rajasthan.gov.in")
+    assert len(expected_history) == 5
+    assert len(expected_parallel) == 20
+    catalogue_ids = {subtopic["concept_id"] for subject in catalogue["subjects"] for group in subject["topic_groups"] for subtopic in group["subtopics"]}
+    for item_id, concept_id in expected_history.items():
+        item = history_items[item_id]
+        assert item["concept_id"] == concept_id
+        assert concept_id in catalogue_ids
+        assert item["subject"] == "राजस्थान इतिहास"
+        assert item["topic"] == "किसान एवं जनजातीय आंदोलन"
+        assert item["subtopic"] == "बिजौलिया किसान आंदोलन"
+        assert item["source_url"] == "https://rajeduboard.rajasthan.gov.in/books-2017/12/Histry.pdf"
+        assert "मुद्रित पृ." in item["source_evidence"]
+        assert item["verification_status"] == "NEEDS_REVIEW"
+    for item_id, (concept_id, subject, topic, subtopic, source_marker) in expected_parallel.items():
+        item = parallel_items[item_id]
+        assert item["concept_id"] == concept_id
+        assert concept_id in catalogue_ids
+        assert (item["subject"], item["topic"], item["subtopic"]) == (subject, topic, subtopic)
+        assert source_marker in item["source_url"]
+        assert item["source_url"].startswith("https://")
+        assert item["source_evidence"].strip()
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["language_code"] == "hi"
+        assert item["question_text"].endswith("?")
+        assert item["question_text"].count("?") == 1
+        assert len(item["question_text"]) <= 240
+        assert len(item["answer_text"]) <= 240
+    assert len(history_parallel) == 91
+    assert len(parallel) == 476
+    with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
+        ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
+    for concept_id in ["catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement","catalog.rajasthan_geography_climate_and_environment_natural_vegetation","catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_public_service_commission","catalog.rajasthan_art_and_culture_folk_dance_and_music_terah_taali","catalog.rajasthan_economy_tourism_and_services_wildlife_tourism"]:
+        assert ledger[concept_id]["seed_candidates_in_git"] == "5"
+        assert ledger[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+        assert ledger[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
