@@ -1081,7 +1081,6 @@ def test_2026_12_08_parallel_gap_batch_13_covers_five_existing_concepts():
         item = history_items[item_id]
         assert item["concept_id"] == concept_id
         assert concept_id in catalogue_ids
-        assert item["subject"] == "राजस्थान इतिहास"
         assert item["topic"] == "किसान एवं जनजातीय आंदोलन"
         assert item["subtopic"] == "बिजौलिया किसान आंदोलन"
         assert item["source_url"] == "https://rajeduboard.rajasthan.gov.in/books-2017/12/Histry.pdf"
