@@ -926,3 +926,11 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Exact normalized question-stem check against existing assets and within Batch 15: zero collisions. Python and Flutter regression coverage updated.
 - Crop values are 2024-25 advance estimates; livestock figures are explicitly dated 2019 census / 2022-23. No independent review, syllabus mapping, live DB import, migration or VERIFIED/PYQ promotion.
 - Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Exact-head backend/Flutter workflows are the next acceptance gate.
+
+
+## 2026-12-08 — Batch 15 exact-head CI checkpoint
+
+- Implementation/data/test head: `e3a6465592c496141440ffb1a732d4faafe803f5` (Batch 15 assets plus history schema alignment).
+- Backend workflow [48024451542](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451542) passed: **716 tests passed, 14 warnings**, and API container image build passed.
+- Flutter workflow [48024451613](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451613): Dart analysis and all mobile tests passed. Release-mode test APK build is still in progress; artifact verification/upload have not yet completed. Firebase real-config distributable gate was skipped, so no signed distributable APK is claimed.
+- Batch 15 remains draft-only: 25 additions, all NEEDS_REVIEW; independent review, exam-specific syllabus mapping and controlled live DB import remain open. Phase 6.56 stays IN_PROGRESS; no phase transition.
