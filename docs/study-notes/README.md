@@ -46,15 +46,10 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 
-## Latest Rajasthan offline snapshot — updated 2026-12-06
+## Latest Rajasthan offline snapshot — updated 2026-12-08
 
-The offline Rajasthan bundle contains **891 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 75, Economy 92. Candidate references appear in **81/137 concepts** and **56 concepts have no candidate references**. The CSV has 892 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 891 items remain `NEEDS_REVIEW`, are not PYQs, and have not been confirmed as live database records.
+The main offline Rajasthan bundle contains **966 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 490, Geography 114, Polity 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts** and **46 concepts have no candidate references**. The CSV has 967 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 966 items remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
 
-Chapter 2 parent-topic inventory: KAL 311 + AHB 48 + GJ 18 + BRT 12 = **389 child-site drafts**. The separate Matsya Janapada concept adds 10 entries in the same Chapter 2 JSON asset, bringing that asset to 399. All remain NEEDS_REVIEW; no row is VERIFIED or a PYQ.
-
-Source/scope gate: do not invent a sixth site or add another Chapter 2 question until the user's exact textbook pages 145–149 are visually inspected. The official RPSC scope audit is broad only; site-by-site exam mapping and independent review remain pending.
-
-Historical source notes and batch records remain below. The CSV was not changed in this snapshot repair; its 137 Rajasthan concept IDs and 892 candidate references were re-counted from `docs/QUESTION_BANK_CONTENT_COVERAGE.csv`.
 ## First content slice
 
 - Subject: Rajasthan History

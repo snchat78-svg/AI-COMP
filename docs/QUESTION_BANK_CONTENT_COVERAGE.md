@@ -3,7 +3,7 @@
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-12-07
+**Last checkpoint:** 2026-12-08
 
 ## Latest proposed offline Rajasthan snapshot — 2026-12-07
 
@@ -14,6 +14,10 @@ The 2026-12-03 content increments add 40 candidates under ten existing concepts:
 ## 2026-12-06 — Art & Culture gap batch 11
 
 Added 22 Hindi Q&A drafts under three existing empty concepts within Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प: Phad Painting (6), Blue Pottery (8) and Thewa Art (8). See [batch 11 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md) and [canonical study notes](study-notes/rajasthan-art-culture/painting-and-handicrafts.md). All remain NEEDS_REVIEW; no new taxonomy, live DB import, PYQ claim, independent approval or exam mapping.
+
+## Latest main offline Rajasthan snapshot — 2026-12-08
+
+After PR #156 merged, Batch 13 added 25 source-attributed Hindi Q&A drafts across five previously empty existing concepts. Current main assets contain **966 unique offline Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts. Subject totals: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts**; **46 concepts remain empty**. The CSV contains 967 concept references because one existing item has a related-concept cross-reference. All 966 candidates remain NEEDS_REVIEW, are not PYQs and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
 
 ## Non-negotiable product goal
 

@@ -232,3 +232,11 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - The preflight records official page/PDF URLs and named section/paragraph/table locators. It deliberately excludes unresolved Bijolia chronology questions, current RPSC office-holder names, uncorroborated Terah Taali counts, and undated tourism/protected-area statistics.
 - Research-only: no question drafts, concept/taxonomy IDs, CSV coverage rows, JSON assets or learner data changed. The five zero-candidate IDs were observed in the open PR #156 branch snapshot and must be revalidated against main after PR #156 merges.
 - Next data step after PR #156 merge: refresh the canonical CSV from main, revalidate the same five concepts, then produce a bounded parallel Hindi Q&A batch with exact evidence locators and exact/semantic duplicate checks. All candidates must remain NEEDS_REVIEW.
+
+
+## 2026-12-08 — Batch 13 documentation and continuity sync
+
+- Published batch-level source/duplicate audit and five subject/subtopic study-note files; appended Terah Taali Q&A to the existing folk-dance note.
+- Marked the 2026-12-07 source preflight complete after rechecking the five zero-candidate concepts against main following PR #156 merge.
+- Updated README, master hierarchy, content coverage summary and the Phase 6.53–6.58 roadmap to the 966-candidate offline Git snapshot.
+- Batch implementation commit: 1667f53fa11285dac214c79605a1283943e5505d. Batch documentation commit: af9ff775d9e1711c6a9f839846dbe201b4d2c222. CI status is tracked separately; all 25 remain NEEDS_REVIEW, no live DB import, migration or VERIFIED/PYQ promotion.

@@ -874,7 +874,7 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Proposed branch counts: 941 unique Hindi Q&A drafts; subject totals 485/109/130/125/92; 86/137 candidate-bearing concepts; 51 empty; 942 CSV concept references. All remain NEEDS_REVIEW; not live DB counts and not PYQs.
 - No production migration/import, secrets, TLS, source-reuse policy, auth, dashboard or app flow changes. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED. The three source URL/locator mismatches were corrected and latest head `8490e7ac63d3deb63ca8ef9e6c4323996d00ac5c` passed exact-head backend, Flutter tests and release-mode test-APK verification/upload (see evidence below).
 
-**Next single task after PR #156 is reviewed and merged:** refresh the canonical CSV from the new main HEAD, select five distinct zero-candidate concept IDs across the five Rajasthan subjects (excluding unresolved Mewar), then independently source-check and draft those five in parallel. Do not start another overlapping data batch while PR #156 remains unmerged.
+**Next continuation after Batch 13:** select the next five still-empty concepts from the current main CSV only after verifying Batch 13 rows, then continue parallel source-backed content within Phase 6.56. Keep every new candidate NEEDS_REVIEW and do not move to Phase 6.57 before Phase 6.56 acceptance.
 
 
 **Batch 12 CI correction:** The first PR head's backend pytest + container build passed. Flutter analysis passed but the existing mobile offline-asset integrity test asserted the previous 428 parallel / 913 total / Art & Culture 97 snapshot. It has been updated for 456 / 941 / 125 and explicitly checks the 28 RAC-KIS/BAN/LAH IDs. Re-run both workflows against the corrected PR head; the failed attempt produced no APK.
@@ -892,3 +892,13 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - The preflight records official page/PDF URLs and named section/paragraph/table locators. It deliberately excludes unresolved Bijolia chronology questions, current RPSC office-holder names, uncorroborated Terah Taali counts, and undated tourism/protected-area statistics.
 - Research-only: no question drafts, concept/taxonomy IDs, CSV coverage rows, JSON assets or learner data changed. The five zero-candidate IDs were observed in the open PR #156 branch snapshot and must be revalidated against main after PR #156 merges.
 - Next data step after PR #156 merge: refresh the canonical CSV from main, revalidate the same five concepts, then produce a bounded parallel Hindi Q&A batch with exact evidence locators and exact/semantic duplicate checks. All candidates must remain NEEDS_REVIEW.
+
+
+## 2026-12-08 — Phase 6.56 continuation: Batch 13 five-subject coverage
+
+- Re-read main after PR #156 merged (e722bafb86caddbd4a467c14a6eff39f24ec2dc3) and revalidated five zero-candidate concepts directly in the canonical CSV.
+- Added 25 source-attributed Hindi Q&A drafts across five existing concepts: Bijolia movement (5), Natural Vegetation (5), RPSC (5), Terah Taali (5), Wildlife Tourism (5). No taxonomy changes.
+- Updated offline assets, CSV, backend and Flutter integrity tests, canonical topic notes and batch audit. All remain NEEDS_REVIEW; no VERIFIED/PYQ promotion or live DB write.
+- Git/offline snapshot: 966 unique candidates; History 490, Geography 114, Polity 135, Art & Culture 130, Economy 97; 91/137 concepts candidate-bearing, 46 empty; 967 CSV references. These are not live database counts.
+- Exact normalized question-stem collisions against all three existing assets and within the batch: 0.
+- Next acceptance: exact-head backend/Flutter CI, independent source review, exam-specific syllabus mapping, controlled DB import and Firebase distributable/mobile E2E gates. Phase 6.56 stays IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
