@@ -39,3 +39,22 @@ URL: https://foundation.rajasthan.gov.in/DanceformsofRajasthan.aspx
 URL: https://jkk.artandculture.rajasthan.gov.in/content/ArtandCulture/en/bhartiya-lok-kala-mandal-udaipur/activities/folk-dance-repertory.html
 
 **Review limits:** घड़ों की संख्या पर Foundation और RBSE के विवरण में मतभेद है; इसलिए संख्या वाले तथ्य को शामिल नहीं किया। JKK भवाई को संतुलन-आधारित नृत्य बताता है और राजस्थान–गुजरात सीमा पर रहने वाली जनजातियों का उल्लेख करता है। क्षेत्रीय लोक-रूपों की independent cultural review शेष; यह full-topic completion नहीं है।
+
+
+## उपविषय — तेरह ताली
+
+**Concept ID:** catalog.rajasthan_art_and_culture_folk_dance_and_music_terah_taali  
+**Hierarchy:** राजस्थान कला एवं संस्कृति → लोक नृत्य एवं संगीत → तेरह ताली  
+**इस batch में:** RAC-TT-001–005; पाँच हिंदी Q&A drafts; सभी NEEDS_REVIEW।
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| RAC-TT-001 | राजस्थान Foundation के अनुसार तेरह ताली लोकनृत्य किस समुदाय की महिलाएँ प्रस्तुत करती हैं? | कामड़ समुदाय की महिलाएँ। | Rajasthan Foundation, “Dance forms of Rajasthan” → “Terah Taali Folk Dance” के नीचे पहला अनुच्छेद; women from the Kamad group। |
+| RAC-TT-002 | राजस्थान बोर्ड की पाठ्यपुस्तक के अनुसार तेरह ताली नृत्य में कामड़ समुदाय किसकी महिमा का गायन करता है? | बाबा रामदेवजी की। | RBSE कक्षा 10, “History and Culture of Rajasthan” → “Terah Taali Dance”; पहला वाक्य, Kamad caste sings the glory of Baba Ramdev ji। |
+| RAC-TT-003 | तेरह ताली नृत्य के साथ पुरुष कलाकार किन वाद्यों को बजाते हैं? | तंबूरा, झाँझ और चौतारा। | RBSE कक्षा 10, “History and Culture of Rajasthan” → “Terah Taali Dance”; पुरुषों द्वारा tanpura, cymbals और chautara बजाने का विवरण। |
+| RAC-TT-004 | तेरह ताली नृत्य किन अवसरों पर प्रस्तुत किया जाता है? | मेलों और त्योहारों पर। | RBSE कक्षा 10, “History and Culture of Rajasthan” → “Terah Taali Dance”; Kamad महिलाओं द्वारा festivals और fairs में प्रस्तुति। |
+| RAC-TT-005 | तेरह ताली नृत्य में मंजीरों की ध्वनि कैसे उत्पन्न की जाती है? | शरीर पर बाँधे गए मंजीरों को हाथ में पकड़े मंजीरों से टकराकर। | Rajasthan Foundation, “Dance forms of Rajasthan” → “Terah Taali Folk Dance”; नर्तकियाँ जमीन पर बैठकर शरीर पर लिपटे मंजीरों को हाथ के मंजीरे से बजाती हैं। |
+
+**स्रोत:** [Rajasthan Foundation — Dance forms of Rajasthan](https://foundation.rajasthan.gov.in/DanceformsofRajasthan.aspx) · [RBSE Class X — History and Culture of Rajasthan](https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf)
+
+**Review limits:** exact manjira count और शरीर पर उनकी specific positions शामिल नहीं की गईं। RBSE PDF screenshot visual QA pending; independent cultural review शेष।

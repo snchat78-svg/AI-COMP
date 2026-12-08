@@ -1,6 +1,6 @@
 # Rajasthan parallel gap batch 13 — source preflight (2026-12-07)
 
-**Status:** research preflight only. No One-Liner candidates, concept IDs, taxonomy rows, JSON asset entries or CSV counts are added by this note. The five concept IDs below had zero bundled candidates in the PR #156 branch coverage ledger when checked on 2026-12-07. Re-read the canonical CSV after PR #156 is merged before drafting.
+**Status:** source preflight completed and converted into Batch 13 on 2026-12-08. After PR #156 merged, the canonical main CSV was re-read: all five listed concepts still had zero candidates. Five existing concepts now each have five source-attributed Q&A drafts (25 total), all NEEDS_REVIEW. No taxonomy IDs were changed.
 
 ## Selected existing concept IDs
 
@@ -36,10 +36,10 @@
 
 ## Drafting and review gates
 
-- After PR #156 is merged, refresh `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` from the new main HEAD and confirm these same five concepts still have zero candidate references.
+- Completed: PR #156 merged at SHA e722bafb86caddbd4a467c14a6eff39f24ec2dc3; main CSV re-read and all five concepts reconfirmed empty before this batch.
 - Reuse existing IDs only; target concise Hindi question + direct answer pairs covering distinct examinable points, not quota filler. Check exact normalized stems and semantic learning-point overlap against the complete current offline bundle.
 - For every row, add exact HTTPS source URL and a specific page/section/paragraph/table locator. Use current dates for statistics/rosters/inventory facts; avoid unstable values when stable facts suffice.
 - All new material must remain `NEEDS_REVIEW`; do not mark it VERIFIED, map it to an official exam syllabus without evidence, call it a PYQ, or import it into production.
 - Keep One-Liner study notes separate from real Previous Exam Papers.
 
-**Next action:** after PR #156 merges, re-read the main checkpoint/CSV and build a bounded, parallel five-concept Hindi Q&A batch from these already source-screened areas.
+**Result:** 25 Hindi Q&A candidates have been added under these five concepts. See RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md. All remain NEEDS_REVIEW; live DB NOT_QUERIED; independent review and exam-specific syllabus mapping remain pending.
