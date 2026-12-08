@@ -5,7 +5,7 @@
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
 **Last checkpoint:** 2026-12-08
 
-## Latest proposed offline Rajasthan snapshot — 2026-12-07
+## Historical proposed offline Rajasthan snapshot — 2026-12-07
 
 The proposed Phase 6.56 content branch contains **941 unique Hindi Q&A draft candidates** across the existing 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 485, Geography 109, Polity & Administration 130, Art & Culture 125, Economy 92. Candidate references appear in 86/137 concepts; 51 concepts still have zero candidate references. The CSV contains 942 concept references because one existing record has a related-concept cross-reference. These are Git/offline draft counts for the branch, not verified/live DB counts. All 941 candidates remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records.
 
@@ -17,7 +17,7 @@ Added 22 Hindi Q&A drafts under three existing empty concepts within Rajasthan A
 
 ## Latest main offline Rajasthan snapshot — 2026-12-08
 
-After PR #156 merged, Batch 13 added 25 source-attributed Hindi Q&A drafts across five previously empty existing concepts. Current main assets contain **966 unique offline Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts. Subject totals: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts**; **46 concepts remain empty**. The CSV contains 967 concept references because one existing item has a related-concept cross-reference. All 966 candidates remain NEEDS_REVIEW, are not PYQs and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
+After PR #156 merged, Batch 13 added 25 source-attributed Hindi Q&A drafts across five previously empty existing concepts. Current main assets contain **966 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts. Subject totals: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts**; **46 concepts remain empty**. The CSV contains 967 concept references because one existing item has a related-concept cross-reference. All 966 candidates remain NEEDS_REVIEW, are not PYQs and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
 
 ## Non-negotiable product goal
 
