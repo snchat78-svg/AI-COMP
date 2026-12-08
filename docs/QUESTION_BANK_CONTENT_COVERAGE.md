@@ -17,7 +17,7 @@ Added 22 Hindi Q&A drafts under three existing empty concepts within Rajasthan A
 
 ## Latest main offline Rajasthan snapshot — 2026-12-08
 
-After PR #156 merged, Batch 13 added 25 source-attributed Hindi Q&A drafts across five previously empty existing concepts. Current main assets contain **966 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts. Subject totals: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts**; **46 concepts remain empty**. The CSV contains 967 concept references because one existing item has a related-concept cross-reference. All 966 candidates remain NEEDS_REVIEW, are not PYQs and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
+After PR #156 merged, Batch 13 added 25 source-attributed Hindi Q&A drafts across five previously empty existing concepts. Batch 14 then added 25 more candidates across five existing concepts (Begun movement, drought, State Human Rights Commission, Maand singing and state planning). Current main assets contain **991 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts. Subject totals: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **96/137 concepts**; **41 concepts remain empty**. The CSV contains 992 concept references because one existing item has a related-concept cross-reference. All 991 candidates remain NEEDS_REVIEW, are not PYQs and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md) and [Batch 14 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-14.md).
 
 ## Non-negotiable product goal
 
@@ -290,6 +290,10 @@ The existing Bairat/Viratnagar concept now has 12 source-attributed candidate Q&
 
 RPSC Senior Teacher Paper I broadly includes Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 covers Rajasthan prehistoric sites from Paleolithic to Chalcolithic/Bronze Age and ancient Rajasthan historical/cultural themes. The two official documents do not enumerate KAL/AHB/GJ/BRT/MTS individually. Therefore the five Chapter 2 concepts remain NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS and PENDING_INDEPENDENT_REVIEW; their 399 AI-authored candidates remain NEEDS_REVIEW. See [audit](reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md).
 
+
+## 2026-12-08 — Five-subject gap batch 14
+
+Added 25 source-attributed Hindi Q&A drafts across five existing concepts: Begun movement, drought, State Human Rights Commission, Maand singing and state planning. All remain NEEDS_REVIEW. The content is not independently verified, not mapped to a specific exam syllabus, not imported into the live DB and not PYQ material. See [Batch 14 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-14.md).
 
 ## 2026-12-07 — Art & Culture gap batch 12
 
