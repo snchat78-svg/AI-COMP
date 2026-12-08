@@ -1443,3 +1443,11 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Exact implementation-head Flutter workflow passed. Backend workflow reported 714 passed / 1 failed / 14 warnings; the single failure was the stale 966-candidate text in `docs/QUESTION_BANK_CONTENT_COVERAGE.md`. That summary was corrected in `3809eb094538e8e4476b604e24d6d66759cd06f1`; a fresh backend run on the corrected head is not yet observed.
 - Do not claim the APK is Firebase-configured/distribution-signed. No live DB import, production migration, independent review or VERIFIED/PYQ promotion occurred.
 - Phase state: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED. Next: verify backend on corrected head, then refresh the CSV and source-preflight the next five empty concepts. Do not repeat Batch 13/14 or skip ahead.
+
+
+## 2026-12-08 — Batch 15 source preflight started
+
+- Re-read the main coverage CSV after Batch 14 and confirmed five still-empty existing concepts: 1818 Treaty, Eki movement, Rajasthan in 1857, major crops and livestock.
+- Added official-source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15-SOURCE-PREFLIGHT.md` with source links, page/section locators and explicit limits for volatile/historic claims. This is research planning only; no Batch 15 questions have been added yet.
+- Next: visually inspect cited PDF pages, then draft a bounded five-concept batch with exact evidence and deduplication. Keep candidates NEEDS_REVIEW.
+- Backend CI for Batch 14 had one stale coverage-summary assertion; docs were corrected. A rerun against the corrected head has not been observed. Do not report CI green until it is.
