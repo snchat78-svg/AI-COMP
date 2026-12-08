@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-07 branch-count snapshot:** Proposed Phase 6.56 batch 12 raises the offline Rajasthan bundle to **941 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 485, Geography 109, Polity & Administration 130, Art & Culture 125, Economy 92. Candidate references appear in **86/137 concepts** and **51 concepts remain empty**. The CSV has 942 concept references because one existing candidate carries a related-concept cross-reference. All items remain NEEDS_REVIEW; these are branch/offline drafts, not PYQs or live database records. Kishangarh and the combined Bandhej/Lahariya concept stay nested under the existing “चित्रकला एवं हस्तशिल्प” parent; no taxonomy changed.
+**2026-12-08 main snapshot:** Batch 13 updates the offline Rajasthan bundle to **966 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in 91/137 concepts and 46 concepts remain empty. The CSV has 967 references because one pre-existing candidate carries a related-concept cross-reference. All items remain NEEDS_REVIEW; these are Git/offline draft candidates, not PYQs or verified live database records. Batch 13 reuses five existing concepts with no taxonomy change.
 
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 08 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
