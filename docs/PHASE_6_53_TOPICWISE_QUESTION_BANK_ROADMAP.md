@@ -908,3 +908,11 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Offline snapshot: 991 unique candidates; History 495, Geography 119, Polity 140, Art & Culture 135, Economy 102; 96/137 concepts candidate-bearing and 41 empty; 992 CSV references. All candidates remain NEEDS_REVIEW; not live DB or PYQ counts.
 - Implementation commit `9990fe3603dfe6fbe7ba9e67aaa25f291c086961`: Flutter passed; backend 714 passed / 1 failed because the coverage markdown summary still stated 966. Corrected that summary in `3809eb094538e8e4476b604e24d6d66759cd06f1`; corrected-head backend rerun remains pending/unobserved.
 - Phase 6.56 stays IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next acceptance: rerun backend on corrected head, then source-preflight next empty concepts. No phase skip.
+
+
+## 2026-12-08 — Batch 15 source preflight started
+
+- Re-read the main coverage CSV after Batch 14 and confirmed five still-empty existing concepts: 1818 Treaty, Eki movement, Rajasthan in 1857, major crops and livestock.
+- Added official-source preflight `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15-SOURCE-PREFLIGHT.md` with source links, page/section locators and explicit limits for volatile/historic claims. This is research planning only; no Batch 15 questions have been added yet.
+- Next: visually inspect cited PDF pages, then draft a bounded five-concept batch with exact evidence and deduplication. Keep candidates NEEDS_REVIEW.
+- Backend CI for Batch 14 had one stale coverage-summary assertion; docs were corrected. A rerun against the corrected head has not been observed. Do not report CI green until it is.
