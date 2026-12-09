@@ -33,12 +33,12 @@
 | 22 | Peasant and Tribal Movements | Bijolia Movement | `catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement` | NOT STARTED |
 | 23 | Peasant and Tribal Movements | Begun Movement | `catalog.rajasthan_history_peasant_and_tribal_movements_begun_movement` | NOT STARTED |
 | 24 | Peasant and Tribal Movements | Eki Movement | `catalog.rajasthan_history_peasant_and_tribal_movements_eki_movement` | NOT STARTED |
-| 25 | Peasant and Tribal Movements | Tribal Resistance | `catalog.rajasthan_history_peasant_and_tribal_movements_tribal_resistance` | NOT STARTED |
-| 26 | Peasant and Tribal Movements | Praja Mandal Movements | `catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements` | NOT STARTED |
+| 25 | Peasant and Tribal Movements | Tribal Resistance | `catalog.rajasthan_history_peasant_and_tribal_movements_tribal_resistance` | [5 Batch 16 drafts](peasant-and-tribal-movements.md#जनजातीय-प्रतिरोध--गोविन्द-गुरु-batch-16); all NEEDS_REVIEW |
+| 26 | Peasant and Tribal Movements | Praja Mandal Movements | `catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements` | [5 Batch 16 drafts](peasant-and-tribal-movements.md#प्रजामण्डल-आंदोलन-batch-16); all NEEDS_REVIEW |
 | 27 | Freedom Movement and Integration | Revolt of 1857 in Rajasthan | `catalog.rajasthan_history_freedom_movement_and_integration_revolt_of_1857_in_rajasthan` | NOT STARTED |
-| 28 | Freedom Movement and Integration | Freedom Fighters | `catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters` | NOT STARTED |
-| 29 | Freedom Movement and Integration | Matsya Union | `catalog.rajasthan_history_freedom_movement_and_integration_matsya_union` | NOT STARTED |
-| 30 | Freedom Movement and Integration | Formation of Greater Rajasthan | `catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan` | NOT STARTED |
+| 28 | Freedom Movement and Integration | Freedom Fighters | `catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters` | [5 Batch 16 drafts](freedom-movement-and-integration.md#स्वतंत्रता-सेनानी-batch-16); all NEEDS_REVIEW |
+| 29 | Freedom Movement and Integration | Matsya Union | `catalog.rajasthan_history_freedom_movement_and_integration_matsya_union` | [5 Batch 16 drafts](freedom-movement-and-integration.md#मत्स्य-संघ-batch-16); all NEEDS_REVIEW |
+| 30 | Freedom Movement and Integration | Formation of Greater Rajasthan | `catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan` | [5 Batch 16 drafts](freedom-movement-and-integration.md#वृहद-राजस्थान-का-गठन-batch-16); all NEEDS_REVIEW |
 | 31 | Historical Sources | Inscriptions | `catalog.rajasthan_history_historical_sources_inscriptions` | NOT STARTED |
 | 32 | Historical Sources | Coins | `catalog.rajasthan_history_historical_sources_coins` | NOT STARTED |
 | 33 | Historical Sources | Copper Plates | `catalog.rajasthan_history_historical_sources_copper_plates` | NOT STARTED |
