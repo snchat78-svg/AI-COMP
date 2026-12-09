@@ -273,3 +273,14 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Backend workflow [48024451542](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451542) passed: **716 tests passed, 14 warnings**, and API container image build passed.
 - Flutter workflow [48024451613](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451613): Dart analysis and all mobile tests passed. Release-mode test APK build is still in progress; artifact verification/upload have not yet completed. Firebase real-config distributable gate was skipped, so no signed distributable APK is claimed.
 - Batch 15 remains draft-only: 25 additions, all NEEDS_REVIEW; independent review, exam-specific syllabus mapping and controlled live DB import remain open. Phase 6.56 stays IN_PROGRESS; no phase transition.
+
+
+## 2026-12-09 — Batch 16 implementation and corrected-CI handoff
+
+- Added 25 Hindi Q&A drafts across five existing empty Rajasthan History concepts. Sources: Rajasthan Heritage Protection & Promotion Authority (Govind Guru), RBSE Class XII History printed pp.157/159/161 (Praja Mandals), Rajasthan Foundation freedom-fighter profiles, and Rajasthan Legislative Assembly/Secretariat records (Matsya Union and Greater Rajasthan).
+- Added source locator evidence, duplicate audit and History study notes; updated offline asset, canonical CSV, History tracker, study-note/coverage/master snapshots and Python/Flutter tests. No new taxonomy IDs or branch.
+- New offline totals: 1,041 unique candidates; History 535 / Geography 129 / Polity 140 / Art & Culture 135 / Economy 102; 106 of 137 concepts candidate-bearing, 31 empty; 1,042 CSV references. All 25 additions remain `NEEDS_REVIEW`; live DB not queried or changed.
+- Exact normalized duplicate audit: zero collisions with previous 1,016 candidates and zero within Batch 16.
+- First CI attempt found 7 backend failures from stale counts/snapshot text (710 passed, 14 warnings) and one Flutter test failure (48 passed). The stale expected totals and learner-facing snapshots were corrected. Corrected workflows [backend 48230245182](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245182) and [Flutter 48230245138](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245138) are running as of this checkpoint; refresh final status before claiming acceptance.
+- Remaining gates: independent review, supported-exam official syllabus mapping, RBSE PDF page-image verification; later controlled live DB import only after review. No migration, verified/PYQ promotion or Firebase-signed distributable APK claim.
+- Phase 6.56 remains `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`.
