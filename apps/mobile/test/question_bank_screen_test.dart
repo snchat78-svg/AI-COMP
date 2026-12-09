@@ -768,11 +768,13 @@ void main() {
     await tester.scrollUntilVisible(
       find.byKey(const ValueKey('official-final-key-B23')),
       320,
+      scrollable: find.byType(Scrollable).last,
     );
     expect(find.byKey(const ValueKey('official-final-key-B23')), findsOneWidget);
     await tester.scrollUntilVisible(
       find.byKey(const ValueKey('official-paper-A11')),
       320,
+      scrollable: find.byType(Scrollable).last,
     );
     await tester.tap(find.byKey(const ValueKey('official-paper-A11')));
     await tester.pump();
