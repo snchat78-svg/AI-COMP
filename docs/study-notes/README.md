@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Current main snapshot — 2026-12-08:** 1016 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 510, Geography 129, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 101/137 concepts; 36 remain empty (1017 CSV references due one related-concept cross-reference). All remain NEEDS_REVIEW, not PYQs or live DB records. Batch 15 adds the Bikaner 1818 treaty, Eki movement, Rajasthan 1857, major crops and livestock. See [Batch 15 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15.md) and [Batch 15 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15-SOURCE-PREFLIGHT.md).
+**Current main snapshot — 2026-12-09:** 1041 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 535, Geography 129, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 106/137 concepts; 31 remain empty (1042 CSV references because one related-concept cross-reference remains). All 1041 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 16 adds 25 source-attributed drafts across five existing History concepts. See [Batch 16 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16.md) and [Batch 16 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16-SOURCE-PREFLIGHT.md).
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
@@ -46,9 +46,9 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 
-## Latest Rajasthan offline snapshot — updated 2026-12-08
+## Historical Rajasthan offline snapshot after Batch 13 — 2026-12-08 (superseded)
 
-The main offline Rajasthan bundle contains **966 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts** and **46 concepts have no candidate references**. The CSV has 967 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 966 items remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
+The earlier main offline Rajasthan snapshot at that checkpoint contained **966 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 canonical concepts: History 490, Geography 114, Polity & Administration 135, Art & Culture 130, Economy 97. Candidate references appear in **91/137 concepts** and **46 concepts have no candidate references**. The CSV has 967 references because one existing candidate carries a related-concept cross-reference. These are Git/offline counts only; all 966 items remain NEEDS_REVIEW, are not PYQs, and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md).
 
 ## First content slice
 
