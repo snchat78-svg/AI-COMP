@@ -64,7 +64,7 @@ void main() {
 
     expect(parallel.length, 506);
     expect(historyParallel.length, 136);
-    expect(399 + historyParallel.length + parallel.length, 1016);
+    expect(399 + historyParallel.length + parallel.length, 1041);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
