@@ -880,8 +880,8 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
     assert len(rajasthan_rows) == 137
-    assert sum(reference_counts) == 1017
-    assert sum(count > 0 for count in reference_counts) == 101
+    assert sum(reference_counts) == 1042
+    assert sum(count > 0 for count in reference_counts) == 106
     assert sum(count == 0 for count in reference_counts) == 31
 
     summary = "1041 unique Hindi Q&A draft candidates"
