@@ -994,3 +994,12 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 **Previous Exam diagnosis/fix:** The mobile screen already calls the topic-scoped historical question API. The API returns only official-paper + matched official-final-key + resolved-answer verified MCQs. With zero ingested official candidates, the UI was correctly empty. The empty/error state now displays direct RSSB CET Graduation 2024 links to master papers A15/A11/A17/B23 and their final answer keys. The PDF resources are full papers, not topic-mapped in-app MCQs. Direct retrieval from this runtime failed, so no PDF bytes, digest, extracted questions or topic mapping are claimed. Source register: [RSSB CET 2024 official papers](study-notes/RAJASTHAN_CET_2024_OFFICIAL_PREVIOUS_PAPERS.md).
 
 **Next acceptance:** verify exact-head Backend + Flutter CI and inspect the artifact; visually inspect cited RBSE/Economic Review pages and obtain independent review; retrieve original RSSB paper/key bytes through existing protected workflow, then map each numbered question to canonical topic only after final-key verification. Phase 6.56 remains IN_PROGRESS; do not start 6.57. Phase 6.58 and Phase 2.2 remain BLOCKED.
+
+
+## 2026-12-09 — Batch 18 exact-head CI checkpoint
+
+- Exact code/test SHA: `4baa0d2166a1d7c00e66501cf9aa86b11ddd17be`.
+- Backend [48324804350](https://github.com/snchat78-svg/AI-COMP/actions/runs/48324804350) passed **719 tests, 14 warnings**, and API container image build.
+- Flutter [48324804672](https://github.com/snchat78-svg/AI-COMP/actions/runs/48324804672) passed Dart analysis and **50 mobile tests**, including the RSSB official-paper empty-state link test. The release-mode APK build was still running when this roadmap was updated; no artifact verify/upload is claimed yet.
+- This CI verifies the app changes and content bundle but does not verify a live learner sign-in, deployed question DB, RSSB paper PDF retrieval, final-key matching, or topic-mapped PYQ availability.
+- Continue Phase 6.56. Next priority: confirm APK artifact, then retrieve official paper/key bytes through approved protected workflow, extract numbered questions, match the final key and map question-specific canonical concepts. All Batch 18 candidates remain NEEDS_REVIEW; no 6.57 transition.

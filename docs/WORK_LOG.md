@@ -323,3 +323,12 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - New offline total 1,091; subject totals History 555, Geography 159, Polity 140, Art & Culture 135, Economy 102; 116/137 concepts populated, 21 empty; CSV references 1,092. Added Python and Flutter regression tests and source/audit/preflight docs.
 - RBSE/Economic Review PDF screenshot retrieval failed in this runtime; those facts need independent page-image review. No answer-key verification, PYQ promotion, production migration, reviewer sign-off, official exam-syllabus approval or authenticated device E2E.
 - Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Exact-head CI now required.
+
+
+## 2026-12-09 — Batch 18 exact-head test checkpoint
+
+- Code/test SHA: `4baa0d2166a1d7c00e66501cf9aa86b11ddd17be`.
+- Backend [48324804350](https://github.com/snchat78-svg/AI-COMP/actions/runs/48324804350): **719 passed, 14 warnings**, API container image build passed.
+- Flutter [48324804672](https://github.com/snchat78-svg/AI-COMP/actions/runs/48324804672): analysis and all **50 mobile tests passed**, including the official RSSB master-paper fallback widget test.
+- Release-mode test APK build remained in progress at this checkpoint; no artifact verify/upload is claimed. Do not reuse the earlier Batch 17 artifact as this build.
+- Previous Exam UI fallback and Batch 18 content are committed; actual RSSB PDF bytes, hashes, parsed items, key matches and topic mappings remain pending. All 25 content drafts stay NEEDS_REVIEW. No live DB/migration or PYQ promotion; Phase 6.56 remains IN_PROGRESS.
