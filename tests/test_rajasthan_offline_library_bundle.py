@@ -1207,7 +1207,7 @@ def test_2026_12_09_batch_16_adds_five_existing_history_concepts():
         **{f"HIS-PM-{n:03d}": ("catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements", "rajeduboard.rajasthan.gov.in", "किसान एवं जनजातीय आंदोलन", "प्रजामंडल आंदोलन") for n in range(1, 6)},
         **{f"HIS-FRE-{n:03d}": ("catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters", "foundation.rajasthan.gov.in", "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण", "स्वतंत्रता सेनानी") for n in range(1, 6)},
         **{f"HIS-MAT-{n:03d}": ("catalog.rajasthan_history_freedom_movement_and_integration_matsya_union", "assembly.rajasthan.gov.in", "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण", "मत्स्य संघ") for n in range(1, 6)},
-        **{f"HIS-GR-{n:03d}": ("catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan", "assembly.rajasthan.gov.in", "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण", "वृहत राजस्थान का गठन") for n in range(1, 6)},
+        **{f"HIS-GR-{n:03d}": ("catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan", "assembly.rajasthan.gov.in", "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण", "वृहद राजस्थान का गठन") for n in range(1, 6)},
     }
     catalogue_ids = {
         sub["concept_id"] for subject in catalogue["subjects"]
