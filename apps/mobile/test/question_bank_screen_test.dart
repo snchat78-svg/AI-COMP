@@ -722,4 +722,59 @@ void main() {
     expect(find.text('प्राचीन इतिहास'), findsOneWidget);
   });
 
+
+  testWidgets('empty Previous Exam topic shows official RSSB papers and opens the selected source',
+      (tester) async {
+    final openedUrls = <Uri>[];
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/one-liners') ||
+          request.url.path.endsWith('/question-bank/pending-one-liners') ||
+          request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0,
+            'total_count': 0, 'has_more': false,
+          },
+        });
+      }
+      return jsonResponse(
+        {'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}},
+        500,
+      );
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    await tester.pumpWidget(MaterialApp(
+      home: TopicQuestionBankDetailScreen(
+        api: api,
+        topic: QuestionBankTopic.fromJson(topicRow('topic-luni', 'लूणी नदी')),
+        enableContentSync: false,
+        launchExternalUrl: (uri) async {
+          openedUrls.add(uri);
+          return true;
+        },
+      ),
+    ));
+    await pumpUntilFound(
+      tester,
+      find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'),
+    );
+
+    expect(find.text('Master Paper A15'), findsOneWidget);
+    expect(find.text('Master Paper A11'), findsOneWidget);
+    expect(find.text('Master Paper A17'), findsOneWidget);
+    expect(find.text('Master Paper B23'), findsOneWidget);
+    expect(find.text('अंतिम उत्तर-कुंजी'), findsNWidgets(4));
+    await tester.ensureVisible(find.byKey(const ValueKey('official-paper-A11')));
+    await tester.tap(find.byKey(const ValueKey('official-paper-A11')));
+    await tester.pump();
+
+    expect(openedUrls, hasLength(1));
+    expect(openedUrls.single.toString(),
+        'https://rssb.rajasthan.gov.in/storage/questionpaper_item/1732105313.pdf');
+  });
+
 }
