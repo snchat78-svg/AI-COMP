@@ -1,0 +1,21 @@
+# Phase 6.56 — Batch 16 source preflight and evidence map
+
+**Date:** 2026-12-09  
+**Scope:** Five still-empty canonical Rajasthan History concepts in the main coverage CSV; 25 bounded Hindi Q&A drafts.  
+**State:** Source selection completed; all eventual records remain `NEEDS_REVIEW`.
+
+| Existing concept | Official source and locator | Facts selected for the draft | Exclusions / limits |
+|---|---|---|---|
+| जनजातीय प्रतिरोध आंदोलन | [Govind Guru Smriti Udayan](https://jkk.artandculture.rajasthan.gov.in/content/ArtandCulture/en/rajasthan-heritage-protection-promotion-authority/heritage-projects/completed-projects/govind-guru-smriti-udayan.html), “गोविन्द गुरु की जीवन का संक्षिप्त परिचय” and “चारित्रिक विशेषताएं”; [Rashtriya Janjatiya Swatantrata Sangram Sangrahalay](https://jkk.artandculture.rajasthan.gov.in/content/ArtandCulture/en/rajasthan-heritage-protection-promotion-authority/heritage-projects/ongoing-projects/rashtriya-janjatiya-swatantrata-sangram-sangrahaly.html), point 12. | Govind Gir's Bhil social-reform work; Samp Sabha; anti-addiction/social reform; influences of Dayanand and Kabir; Swadeshi awareness. | No casualty counts, weapons, attack tactics, positioning or event sequence. |
+| प्रजामण्डल आंदोलन | [RBSE Class XII History](https://rajeduboard.rajasthan.gov.in/books-2017/12/Histry.pdf), printed pp.157, 159 and 161: “प्रजामण्डल के नेतृत्व में सम्पूर्ण आजादी”, “मेवाड़”, “कोटा”, “धौलपुर”. | Haripura resolution, demand for responsible administration, Mewar Praja Mandal founders/date, Hadauti Praja Mandal founder, Dholpur Praja Mandal founder. | No unsupported chronology; exact page-derived facts remain subject to independent review. |
+| स्वतंत्रता सेनानी | [Rajasthan Foundation — National Freedom Struggle in Rajasthan](https://foundation.rajasthan.gov.in/NationalFreedomStruggleinRajasthan.aspx), “Influential freedom fighters of Rajasthan” → Sagarmal Gopa, Rao Gopal Singh Kharwa, Pratap Singh Baharat, Daulat Mal Bhandari. | Non-cooperation movement, opposition to Jaisalmer rulers' policies, Todgarh sentence, Banaras Conspiracy Case, Azad Morcha. | Excludes violent-operation details and graphic prison/death descriptions. |
+| मत्स्य संघ | [Rajasthan Legislative Assembly — Democratic Governments of Earlier Rajasthan](https://assembly.rajasthan.gov.in/Containers/Overview/DemocraticGov.aspx), “Matsya Sangha” cabinet table; [Assembly Secretariat RTI Manual 2023](https://assembly.rajasthan.gov.in/Attachments/PDF/Others/RTI/RTIManual2023E.pdf), Point No. 1. | Four constituent states; Chief Minister, Deputy Chief Minister and one listed minister; merger with Greater Rajasthan on 15 May 1949. | The union's formation date is intentionally not drafted here; this batch focuses on the official constituent-state, cabinet and merger records. |
+| वृहद राजस्थान का गठन | [Rajasthan Legislative Assembly — History of Legislature in Rajasthan](https://assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx), “Origin & Growth”; [Democratic Governments](https://assembly.rajasthan.gov.in/Containers/Overview/DemocraticGov.aspx), “The Greater Rajasthan” cabinet table. | Four large states joining United Rajasthan; formal inauguration 30 March 1949 by Sardar Vallabhbhai Patel; Maharana Bhupal Singh as Maha-Rajpramukh; Heera Lal Shastri as Chief Minister. | Only facts in the Assembly's official history/cabinet record used. |
+
+## Verification and integrity gates
+
+- The five concept IDs were confirmed as zero-candidate rows in the main canonical CSV before this batch.
+- Exact/normalized question-stem checks against all 1,016 pre-existing records and within Batch 16 returned zero collisions; all 25 new IDs are unique.
+- Each record includes its existing concept ID, Hindi question and direct answer, HTTPS source URL, source locator/evidence, and `NEEDS_REVIEW` status.
+- RBSE PDF text snippets and printed-page locators were available, but a page-image/screenshot review was not completed in this runtime. PDF-derived questions therefore remain drafts.
+- No topic/taxonomy nodes were added. No syllabus applicability was certified. No live DB lookup/import, migration, answer verification, PYQ designation or production learner-pool change was made.
