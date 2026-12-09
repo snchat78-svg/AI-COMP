@@ -25,12 +25,12 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_1016_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_1041_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 399
     assert len(history_parallel) == 136
     assert len(parallel) == 506
-    assert len(history) + len(history_parallel) + len(parallel) == 1016
+    assert len(history) + len(history_parallel) + len(parallel) == 1041
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -51,7 +51,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_1016_candid
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 1016
+    assert len({item["one_liner_id"] for item in items}) == 1041
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -65,7 +65,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 1016
+    assert len(stems) == 1041
     assert len(stems) == len(set(stems))
 
 
@@ -659,7 +659,7 @@ def test_2026_12_02_medieval_rajasthan_batch_covers_five_existing_empty_concepts
                  *json.loads((ASSETS / "rajasthan_history_parallel_drafts.json").read_text(encoding="utf-8")),
                  *json.loads((ASSETS / "rajasthan_parallel_subjects_drafts.json").read_text(encoding="utf-8"))["items"]]
     stems = [_normalise(item["question_text"]) for item in all_items]
-    assert len(stems) == 1016
+    assert len(stems) == 1041
     assert len(stems) == len(set(stems))
 
 
@@ -726,7 +726,7 @@ def test_2026_12_03_parallel_gap_batch_8_adds_five_existing_concepts():
     all_items = [*history, *history_parallel, *parallel]
     all_ids = [x["one_liner_id"] for x in all_items]
     stems = [_normalise(x["question_text"]) for x in all_items]
-    assert len(all_items) == len(all_ids) == len(set(all_ids)) == len(stems) == len(set(stems)) == 1016
+    assert len(all_items) == len(all_ids) == len(set(all_ids)) == len(stems) == len(set(stems)) == 1041
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     for concept_id, count in {
@@ -824,7 +824,7 @@ def test_2026_12_04_dewair_batch_uses_rbse_locator_and_existing_concept():
     ]
     ids = [item["one_liner_id"] for item in all_items]
     stems = [_normalise(item["question_text"]) for item in all_items]
-    assert len(all_items) == len(set(ids)) == len(stems) == len(set(stems)) == 1016
+    assert len(all_items) == len(set(ids)) == len(stems) == len(set(stems)) == 1041
 
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
@@ -865,7 +865,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         "राजस्थान इतिहास": len(history) + len(history_parallel),
         **subject_counts,
     } == {
-        "राजस्थान इतिहास": 510,
+        "राजस्थान इतिहास": 535,
         "राजस्थान भूगोल": 129,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 140,
         "राजस्थान कला एवं संस्कृति": 135,
@@ -882,11 +882,11 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
     assert len(rajasthan_rows) == 137
     assert sum(reference_counts) == 1017
     assert sum(count > 0 for count in reference_counts) == 101
-    assert sum(count == 0 for count in reference_counts) == 36
+    assert sum(count == 0 for count in reference_counts) == 31
 
-    summary = "1016 unique Hindi Q&A draft candidates"
+    summary = "1041 unique Hindi Q&A draft candidates"
     subject_summary = (
-        "History 510, Geography 129, Polity & Administration 140, "
+        "History 535, Geography 129, Polity & Administration 140, "
         "Art & Culture 135, Economy 102"
     )
     for relative_path in (
