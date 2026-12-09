@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 511);
+    expect(parallel.length, 536);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1066);
+    expect(399 + historyParallel.length + parallel.length, 1091);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -76,7 +76,7 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 134,
+      'राजस्थान भूगोल': 159,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 140,
       'राजस्थान कला एवं संस्कृति': 135,
       'राजस्थान अर्थव्यवस्था': 102,
