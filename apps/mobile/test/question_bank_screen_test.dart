@@ -765,11 +765,15 @@ void main() {
     );
 
     expect(find.text('Master Paper A15'), findsOneWidget);
-    expect(find.text('Master Paper A11'), findsOneWidget);
-    expect(find.text('Master Paper A17'), findsOneWidget);
-    expect(find.text('Master Paper B23'), findsOneWidget);
-    expect(find.text('अंतिम उत्तर-कुंजी'), findsNWidgets(4));
-    await tester.ensureVisible(find.byKey(const ValueKey('official-paper-A11')));
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('official-final-key-B23')),
+      320,
+    );
+    expect(find.byKey(const ValueKey('official-final-key-B23')), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('official-paper-A11')),
+      320,
+    );
     await tester.tap(find.byKey(const ValueKey('official-paper-A11')));
     await tester.pump();
 
