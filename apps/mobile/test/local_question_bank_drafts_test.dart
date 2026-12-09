@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 506);
-    expect(historyParallel.length, 136);
-    expect(399 + historyParallel.length + parallel.length, 1041);
+    expect(parallel.length, 511);
+    expect(historyParallel.length, 156);
+    expect(399 + historyParallel.length + parallel.length, 1066);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -76,7 +76,7 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 129,
+      'राजस्थान भूगोल': 134,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 140,
       'राजस्थान कला एवं संस्कृति': 135,
       'राजस्थान अर्थव्यवस्था': 102,
@@ -105,6 +105,12 @@ void main() {
     }
     for (var number = 1; number <= 6; number++) {
       expect(historyIds.contains('HIS-DEW-${number.toString().padLeft(3, '0')}'), isTrue);
+    }
+    for (var number = 1; number <= 5; number++) {
+      expect(historyIds.contains('HIS-INS-${number.toString().padLeft(3, '0')}'), isTrue);
+      expect(historyIds.contains('HIS-COIN-${number.toString().padLeft(3, '0')}'), isTrue);
+      expect(historyIds.contains('HIS-CP-${number.toString().padLeft(3, '0')}'), isTrue);
+      expect(historyIds.contains('HIS-FORT-${number.toString().padLeft(3, '0')}'), isTrue);
     }
     for (var number = 1; number <= 5; number++) {
       expect(historyIds.contains('HIS-T1818-${number.toString().padLeft(3, '0')}'), isTrue);
@@ -173,6 +179,7 @@ void main() {
       for (var number = 1; number <= 5; number++) 'RPO-SHRC-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RAC-MAAN-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RECO-PLAN-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 5; number++) 'RGEO-MET-${number.toString().padLeft(3, '0')}',
     };
     expect(expectedNewParallelIds.difference(allIds.toSet()), isEmpty);
 
