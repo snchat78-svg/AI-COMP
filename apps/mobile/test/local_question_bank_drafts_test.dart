@@ -63,7 +63,7 @@ void main() {
     ) as List).cast<Map<String, dynamic>>();
 
     expect(parallel.length, 506);
-    expect(historyParallel.length, 111);
+    expect(historyParallel.length, 136);
     expect(399 + historyParallel.length + parallel.length, 1016);
 
     final subjectCounts = <String, int>{};
