@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../api/ai_comp_api_client.dart';
 import '../data/local_question_bank_drafts.dart';
@@ -261,6 +262,8 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
   }
 }
 
+typedef PreviousPaperUrlLauncher = Future<bool> Function(Uri uri);
+
 class TopicQuestionBankDetailScreen extends StatefulWidget {
   const TopicQuestionBankDetailScreen({
     super.key,
@@ -269,6 +272,7 @@ class TopicQuestionBankDetailScreen extends StatefulWidget {
     this.enableContentSync = true,
     this.contentCache,
     this.initialTabIndex = 0,
+    this.launchExternalUrl,
   });
 
   final AiCompApiClient api;
@@ -276,6 +280,7 @@ class TopicQuestionBankDetailScreen extends StatefulWidget {
   final bool enableContentSync;
   final QuestionBankContentCache? contentCache;
   final int initialTabIndex;
+  final PreviousPaperUrlLauncher? launchExternalUrl;
 
   @override
   State<TopicQuestionBankDetailScreen> createState() =>
@@ -285,6 +290,32 @@ class TopicQuestionBankDetailScreen extends StatefulWidget {
 class _TopicQuestionBankDetailScreenState
     extends State<TopicQuestionBankDetailScreen> {
   static const int _pageSize = 100;
+  static const List<_OfficialCETPaperSource> _officialCETPaperSources = [
+    _OfficialCETPaperSource(
+      code: 'A15',
+      dateAndShift: '27 सितम्बर 2024 · प्रथम पारी',
+      paperUrl: 'https://rssb.rajasthan.gov.in/storage/questionpaper_item/1732105342.pdf',
+      finalKeyUrl: 'https://rssb.rajasthan.gov.in/storage/answerkey_item/1739428560.pdf',
+    ),
+    _OfficialCETPaperSource(
+      code: 'A11',
+      dateAndShift: '27 सितम्बर 2024 · द्वितीय पारी',
+      paperUrl: 'https://rssb.rajasthan.gov.in/storage/questionpaper_item/1732105313.pdf',
+      finalKeyUrl: 'https://rssb.rajasthan.gov.in/storage/answerkey_item/1739428607.pdf',
+    ),
+    _OfficialCETPaperSource(
+      code: 'A17',
+      dateAndShift: '28 सितम्बर 2024 · प्रथम पारी',
+      paperUrl: 'https://rssb.rajasthan.gov.in/storage/questionpaper_item/1732105366.pdf',
+      finalKeyUrl: 'https://rssb.rajasthan.gov.in/storage/answerkey_item/1739428730.pdf',
+    ),
+    _OfficialCETPaperSource(
+      code: 'B23',
+      dateAndShift: '28 सितम्बर 2024 · द्वितीय पारी',
+      paperUrl: 'https://rssb.rajasthan.gov.in/storage/questionpaper_item/1732105403.pdf',
+      finalKeyUrl: 'https://rssb.rajasthan.gov.in/storage/answerkey_item/1739428850.pdf',
+    ),
+  ];
 
   List<TopicOneLinerItem> _oneLiners = const [];
   List<TopicOneLinerItem> _pendingOneLiners = const [];
@@ -776,25 +807,124 @@ class _TopicQuestionBankDetailScreenState
     );
   }
 
+  Future<void> _openOfficialPaperUrl(String rawUrl) async {
+    final uri = Uri.tryParse(rawUrl);
+    if (uri == null || uri.scheme != 'https' || uri.host.isEmpty) return;
+    try {
+      final launcher = widget.launchExternalUrl;
+      final opened = launcher == null
+          ? await launchUrl(uri, mode: LaunchMode.externalApplication)
+          : await launcher(uri);
+      if (!opened && mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('PDF link नहीं खुल सका। कृपया फिर प्रयास करें।')),
+        );
+      }
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('PDF link नहीं खुल सका। इंटरनेट कनेक्शन जाँचें।')),
+        );
+      }
+    }
+  }
+
+  Widget _buildOfficialPaperFallback() {
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं',
+                  style: Theme.of(context).textTheme.titleMedium,
+                ),
+                const SizedBox(height: 8),
+                const Text(
+                  'इसलिए नीचे RSSB CET Graduation Level 2024 के मूल प्रश्नपत्र और अंतिम उत्तर-कुंजी के सीधे लिंक दिए गए हैं। ये पूरे पेपर हैं; इस topic के question-number की पुष्टि और in-app उत्तर-सत्यापन अभी बाकी है।',
+                ),
+                if (_previousError != null) ...[
+                  const SizedBox(height: 8),
+                  Text(
+                    _previousError!,
+                    style: TextStyle(color: Theme.of(context).colorScheme.error),
+                  ),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: TextButton.icon(
+                      onPressed: () => _loadPreviousQuestions(reset: true),
+                      icon: const Icon(Icons.refresh),
+                      label: const Text('प्रश्न फिर लोड करें'),
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ),
+        const SizedBox(height: 12),
+        Text(
+          'RSSB CET Graduation Level 2024 — मूल प्रश्नपत्र',
+          style: Theme.of(context).textTheme.titleSmall,
+        ),
+        const SizedBox(height: 8),
+        for (final source in _officialCETPaperSources)
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(14),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'Master Paper ${source.code}',
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                  const SizedBox(height: 3),
+                  Text(source.dateAndShift),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      OutlinedButton.icon(
+                        key: ValueKey('official-paper-${source.code}'),
+                        onPressed: () => _openOfficialPaperUrl(source.paperUrl),
+                        icon: const Icon(Icons.picture_as_pdf_outlined),
+                        label: const Text('प्रश्नपत्र PDF'),
+                      ),
+                      OutlinedButton.icon(
+                        key: ValueKey('official-final-key-${source.code}'),
+                        onPressed: () => _openOfficialPaperUrl(source.finalKeyUrl),
+                        icon: const Icon(Icons.fact_check_outlined),
+                        label: const Text('अंतिम उत्तर-कुंजी'),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+        const SizedBox(height: 8),
+        const Text(
+          'नोट: मूल PDF को खोलना किसी प्रश्न को इस topic से जुड़ा हुआ प्रमाणित नहीं करता। ऐप में प्रश्न तभी दिखेगा जब paper, question number, topic और अंतिम उत्तर-कुंजी का मिलान पूरा होगा।',
+        ),
+      ],
+    );
+  }
+
   Widget _buildPreviousQuestions() {
     if (!_previousLoaded && _previousLoading) {
       return const Center(child: CircularProgressIndicator());
     }
     if (_previousError != null && _previousQuestions.isEmpty) {
-      return _QuestionBankMessage(
-        icon: Icons.cloud_off_outlined,
-        title: 'पिछले वर्षों के प्रश्न उपलब्ध नहीं हैं',
-        message: _previousError!,
-        actionLabel: 'पुनः प्रयास करें',
-        onAction: () => _loadPreviousQuestions(reset: true),
-      );
+      return _buildOfficialPaperFallback();
     }
     if (_previousLoaded && _previousQuestions.isEmpty) {
-      return const _QuestionBankMessage(
-        icon: Icons.history_edu,
-        title: 'अभी कोई सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं',
-        message: 'यहाँ केवल आधिकारिक प्रश्नपत्र और उससे मेल खाती सत्यापित उत्तर-कुंजी वाले प्रश्न दिखते हैं। अपुष्ट उत्तर अनुमान से नहीं जोड़े जाते।',
-      );
+      return _buildOfficialPaperFallback();
     }
     return Column(
       children: [
@@ -899,6 +1029,20 @@ class _TopicQuestionBankDetailScreenState
       ],
     );
   }
+}
+
+class _OfficialCETPaperSource {
+  const _OfficialCETPaperSource({
+    required this.code,
+    required this.dateAndShift,
+    required this.paperUrl,
+    required this.finalKeyUrl,
+  });
+
+  final String code;
+  final String dateAndShift;
+  final String paperUrl;
+  final String finalKeyUrl;
 }
 
 class _QuestionBankMessage extends StatelessWidget {
