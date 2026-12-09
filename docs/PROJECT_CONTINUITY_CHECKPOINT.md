@@ -1469,3 +1469,15 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Backend workflow [48024451542](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451542) passed: **716 tests passed, 14 warnings**, and API container image build passed.
 - Flutter workflow [48024451613](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451613): Dart analysis and all mobile tests passed. Release-mode test APK build is still in progress; artifact verification/upload have not yet completed. Firebase real-config distributable gate was skipped, so no signed distributable APK is claimed.
 - Batch 15 remains draft-only: 25 additions, all NEEDS_REVIEW; independent review, exam-specific syllabus mapping and controlled live DB import remain open. Phase 6.56 stays IN_PROGRESS; no phase transition.
+
+
+## 2026-12-09 — Batch 16 implementation handoff
+
+- Continued on the existing `main` branch and Phase 6.56; did not replay Batch 15 or create a branch.
+- Added 25 source-attributed Hindi drafts to five existing History concepts (Tribal Resistance, Praja Mandal, Freedom Fighters, Matsya Union, Greater Rajasthan). Data remains `NEEDS_REVIEW`; not verified, not PYQ, not live DB.
+- Updated canonical CSV, History notes/tracker, source preflight, batch audit, master subject structure and regression tests. No taxonomy changes.
+- Current Git/offline inventory: 1,041 candidates; subject totals History 535, Geography 129, Polity 140, Art & Culture 135, Economy 102; candidate-bearing concepts 106/137; 31 empty; 1,042 CSV references. These are not live DB counts.
+- Zero normalized question-stem collisions were found against the prior 1,016 candidates and within Batch 16. Five target concept rows remain `PENDING_INDEPENDENT_REVIEW`; their live DB count remains `NOT_QUERIED_LIVE_DB`.
+- First exact-head CI surfaced stale count expectations in Python and Flutter tests; expectations and learner-facing snapshot text were corrected. Corrected backend run [48230245182](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245182) and Flutter run [48230245138](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245138) are currently running; status must be refreshed before marking CI accepted.
+- Outstanding: independent review, official exam-specific syllabus mapping, RBSE PDF page-image cross-check, and later controlled DB import through the existing authoring/review route. No production DB write, migration, VERIFIED/PYQ status change or distributable-signed APK claim.
+- Next: close corrected-head CI, then choose the next five zero-candidate existing concepts from the refreshed canonical CSV without skipping Phase 6.56.
