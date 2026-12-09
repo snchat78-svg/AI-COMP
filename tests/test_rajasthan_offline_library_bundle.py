@@ -28,7 +28,7 @@ def _bundle():
 def test_rajasthan_offline_bundle_has_five_subjects_137_concepts_and_1016_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 399
-    assert len(history_parallel) == 111
+    assert len(history_parallel) == 136
     assert len(parallel) == 506
     assert len(history) + len(history_parallel) + len(parallel) == 1016
     assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
@@ -1100,7 +1100,7 @@ def test_2026_12_08_parallel_gap_batch_13_covers_five_existing_concepts():
         assert item["question_text"].count("?") == 1
         assert len(item["question_text"]) <= 240
         assert len(item["answer_text"]) <= 240
-    assert len(history_parallel) == 111
+    assert len(history_parallel) == 136
     assert len(parallel) == 506
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
@@ -1141,7 +1141,7 @@ def test_2026_12_08_parallel_gap_batch_14_covers_five_existing_concepts():
         assert item["verification_status"] == "NEEDS_REVIEW" and item["language_code"] == "hi"
         assert item["question_text"].endswith("?") and item["question_text"].count("?") == 1
         assert len(item["question_text"]) <= 240 and len(item["answer_text"]) <= 240
-    assert len(history_parallel) == 111 and len(parallel) == 506
+    assert len(history_parallel) == 136 and len(parallel) == 506
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     for concept_id in ["catalog.rajasthan_history_peasant_and_tribal_movements_begun_movement","catalog.rajasthan_geography_climate_and_environment_drought","catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission","catalog.rajasthan_art_and_culture_folk_dance_and_music_maand","catalog.rajasthan_economy_planning_and_development_state_planning"]:
@@ -1187,11 +1187,50 @@ def test_2026_12_08_batch_15_adds_five_source_backed_existing_concepts():
         assert item["language_code"] == "hi" and item["source_evidence"].strip()
         assert item["question_text"].endswith("?") and item["question_text"].count("?") == 1
         assert len(item["question_text"]) <= 240 and len(item["answer_text"]) <= 240
-    assert len(history_parallel) == 111 and len(parallel) == 506
-    assert len(items) == 1016
+    assert len(history_parallel) == 136 and len(parallel) == 506
+    assert len(items) == 1041
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     for concept_id in {v[0] for v in expected_history.values()} | {v[0] for v in expected_parallel.values()}:
+        assert ledger[concept_id]["seed_candidates_in_git"] == "5"
+        assert ledger[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+        assert ledger[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+
+
+
+def test_2026_12_09_batch_16_adds_five_existing_history_concepts():
+    history, history_parallel, parallel, catalogue = _bundle()
+    items = [*history, *history_parallel, *parallel]
+    by_id = {item["one_liner_id"]: item for item in items}
+    expected = {
+        **{f"HIS-TRI-{n:03d}": ("catalog.rajasthan_history_peasant_and_tribal_movements_tribal_resistance", "jkk.artandculture.rajasthan.gov.in", "किसान एवं जनजातीय आंदोलन", "जनजातीय प्रतिरोध आंदोलन") for n in range(1, 6)},
+        **{f"HIS-PM-{n:03d}": ("catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements", "rajeduboard.rajasthan.gov.in", "किसान एवं जनजातीय आंदोलन", "प्रजामंडल आंदोलन") for n in range(1, 6)},
+        **{f"HIS-FRE-{n:03d}": ("catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters", "foundation.rajasthan.gov.in", "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण", "स्वतंत्रता सेनानी") for n in range(1, 6)},
+        **{f"HIS-MAT-{n:03d}": ("catalog.rajasthan_history_freedom_movement_and_integration_matsya_union", "assembly.rajasthan.gov.in", "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण", "मत्स्य संघ") for n in range(1, 6)},
+        **{f"HIS-GR-{n:03d}": ("catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan", "assembly.rajasthan.gov.in", "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण", "वृहत राजस्थान का गठन") for n in range(1, 6)},
+    }
+    catalogue_ids = {
+        sub["concept_id"] for subject in catalogue["subjects"]
+        for group in subject["topic_groups"] for sub in group["subtopics"]
+    }
+    assert len(expected) == 25
+    assert len({item["one_liner_id"] for item in history_parallel}) == len(history_parallel)
+    for item_id, (concept_id, domain, topic, subtopic) in expected.items():
+        item = by_id[item_id]
+        assert item["concept_id"] == concept_id and concept_id in catalogue_ids
+        assert item["subject"] == "राजस्थान इतिहास"
+        assert (item["topic"], item["subtopic"]) == (topic, subtopic)
+        assert domain in item["source_url"] and item["source_url"].startswith("https://")
+        assert item["source_evidence"].strip()
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["language_code"] == "hi"
+        assert item["question_text"].endswith("?") and item["question_text"].count("?") == 1
+        assert len(item["question_text"]) <= 240 and len(item["answer_text"]) <= 240
+    assert len(history_parallel) == 136
+    assert len(items) == 1041
+    with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
+        ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
+    for concept_id in {details[0] for details in expected.values()}:
         assert ledger[concept_id]["seed_candidates_in_git"] == "5"
         assert ledger[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert ledger[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
