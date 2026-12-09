@@ -295,3 +295,11 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Flutter run [48259217361](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259217361) passed analysis and 49 mobile tests; release-mode test APK build/verify/upload were pending at last check. Firebase distributable signing gate remains skipped.
 - NMMA detail records are indexed official sources, but direct retrieval failed in this runtime; exact record metadata stays pending independent inspection. No exam syllabus approval, independent reviewer signoff, live DB import, migration or PYQ promotion.
 - Phase 6.56 IN_PROGRESS; no phase skip or advance.
+
+
+## 2026-12-09 — Batch 17 corrected-head CI result
+
+- Corrected coverage summaries and triggered new exact-head CI after the stale markdown snapshot caused one backend assertion failure.
+- Backend [48259922192](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259922192): 717 passed, 14 warnings; API container build passed.
+- Flutter [48259922150](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259922150): analysis and 49 mobile tests passed on the retry. The first APK build attempt hit Maven Central HTTP 429 resolving Kotlin Gradle plugin artifacts; one job retry is in progress. APK verification/upload have not yet completed. Firebase distributable signing gate skipped.
+- Phase 6.56 remains IN_PROGRESS. Batch 17 source review, syllabus mapping and direct NMMA catalogue inspection remain open; no DB write or VERIFIED/PYQ promotion.

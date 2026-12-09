@@ -962,3 +962,11 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - No live DB import, migration, PYQ designation, verified-question promotion or signed production APK claim. Phase 6.56 remains IN_PROGRESS.
 
 **Next:** close corrected-head backend/Flutter/APK CI, then independently review NMMA entries and official exam syllabus applicability before considering live DB import. Continue with the next empty concept rows only after these gates.
+
+
+## 2026-12-09 — Batch 17 corrected-head CI checkpoint
+
+- Batch 17 implementation commit `e68fac64e48f321628551fc5f36ea096aa13c219`; coverage/docs sync commit `e2ea9360243593a070df798ae168a0a827f6e8e4` corrected the stale top-level coverage snapshot that caused the first backend run to fail one assertion.
+- Exact corrected-head backend run [48259922192](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259922192): **717 tests passed, 14 warnings; API container image build passed**.
+- Flutter run [48259922150](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259922150): Dart/Flutter analysis and **49 mobile tests passed** on the retry. First release-mode APK build attempt failed because Maven Central returned HTTP 429 while resolving Kotlin Gradle plugin dependencies; a single job retry is currently building the test APK. Verification/upload remain pending. Firebase real-config distributable signing gate is skipped; no signed distributable APK is claimed.
+- Batch 17 candidates remain `NEEDS_REVIEW`; no live DB import, official exam-syllabus certification, PYQ labeling or phase transition.
