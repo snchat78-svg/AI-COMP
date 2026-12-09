@@ -1276,3 +1276,5 @@ def test_2026_12_09_batch_17_adds_five_existing_source_concepts():
         assert ledger[concept]["seed_candidates_in_git"] == "5"
         assert ledger[concept]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert ledger[concept]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+
+# Batch 17 canonical count and source-provenance regression coverage is maintained here.

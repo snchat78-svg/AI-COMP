@@ -284,3 +284,14 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - First CI attempt found stale counts/snapshot text (710 passed, 7 failures, 14 warnings) and one stale Flutter combined-total assertion (48 passed, 1 failed). The expected totals and learner-facing snapshots were corrected. Corrected backend [48230466061](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230466061) passed 717 tests (14 warnings) plus API image build. Flutter [48230466046](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230466046) passed analysis and all 49 mobile tests; release-mode test APK build/verification/upload remain in progress.
 - Remaining gates: independent review, supported-exam official syllabus mapping, RBSE PDF page-image verification; later controlled live DB import only after review. No migration, verified/PYQ promotion or Firebase-signed distributable APK claim.
 - Phase 6.56 remains `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`.
+
+
+## 2026-12-09 — Batch 17 implementation and CI correction
+
+- Added 25 source-attributed Hindi Q&A drafts to five existing concepts: inscriptions, coins, copper plates, forts/monuments and metallic minerals. Implementation commit `e68fac64e48f321628551fc5f36ea096aa13c219`; documentation/snapshot correction `e2ea9360243593a070df798ae168a0a827f6e8e4`.
+- Offline totals now 1,066; History 555, Geography 134, Polity 140, Art & Culture 135, Economy 102; 111/137 concepts populated, 26 empty; 1,067 CSV references. All five concepts were verified at zero before adding five draft candidates each.
+- Duplicate audit across prior 1,041 candidate IDs and normalized question stems found zero collisions; Batch 17 IDs/stems are unique internally. All candidates remain NEEDS_REVIEW; live DB not queried or modified.
+- First backend workflow [48259217424](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259217424) passed 717 tests but had one failure because the coverage summary still displayed Batch 16 counts. The coverage summary and study/master snapshot docs were updated in `e2ea9360243593a070df798ae168a0a827f6e8e4`; new exact-head validation is being triggered.
+- Flutter run [48259217361](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259217361) passed analysis and 49 mobile tests; release-mode test APK build/verify/upload were pending at last check. Firebase distributable signing gate remains skipped.
+- NMMA detail records are indexed official sources, but direct retrieval failed in this runtime; exact record metadata stays pending independent inspection. No exam syllabus approval, independent reviewer signoff, live DB import, migration or PYQ promotion.
+- Phase 6.56 IN_PROGRESS; no phase skip or advance.

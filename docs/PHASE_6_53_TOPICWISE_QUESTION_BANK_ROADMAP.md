@@ -948,3 +948,17 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Source review and exam-specific syllabus mapping remain pending; RBSE PDF screenshot/page-image QA remains open. No live DB import, migration, PYQ promotion or verified-question publication.
 
 **Next:** complete corrected-head CI; then independent source/syllabus review and select the next five zero-candidate existing concepts. Phase 6.56 remains `IN_PROGRESS`; do not advance to 6.57 ahead of its acceptance gates.
+
+
+## 2026-12-09 — Phase 6.56 Batch 17: historical sources and metallic minerals
+
+**Implemented on main:** added 25 Hindi source-attributed drafts across four existing Rajasthan History concepts (inscriptions, coins, copper plates, forts/monuments) and one existing Rajasthan Geography concept (metallic minerals). No new catalogue IDs or phase transition.
+
+- History parallel asset: 136 → 156; Rajasthan subject draft asset: 506 → 511; total offline candidates: 1,041 → 1,066.
+- Totals: History 555, Geography 134, Polity 140, Art & Culture 135, Economy 102; 111/137 candidate-bearing concepts, 26 empty; 1,067 CSV references.
+- Updated the canonical CSV, Python test assertions and Flutter bundle tests. Five concept rows now show five offline candidates and PENDING_INDEPENDENT_REVIEW. All new facts remain NEEDS_REVIEW; zero normalized question-stem collisions against the old 1,041 and within Batch 17.
+- Added historical-source notes, metallic-mineral notes, source preflight and duplicate audit. NMMA detail pages could not be directly fetched in this runtime; record-specific metadata remains draft-only pending independent inspection.
+- First backend exact-head run [48259217424](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259217424) returned 717 passed / 1 failed / 14 warnings; failure was only stale coverage-summary text. Documentation was corrected in `e2ea9360243593a070df798ae168a0a827f6e8e4`. Flutter run [48259217361](https://github.com/snchat78-svg/AI-COMP/actions/runs/48259217361) passed analysis and 49 mobile tests; release-mode CI test APK build was pending at last check. Exact-head rerun is being triggered.
+- No live DB import, migration, PYQ designation, verified-question promotion or signed production APK claim. Phase 6.56 remains IN_PROGRESS.
+
+**Next:** close corrected-head backend/Flutter/APK CI, then independently review NMMA entries and official exam syllabus applicability before considering live DB import. Continue with the next empty concept rows only after these gates.
