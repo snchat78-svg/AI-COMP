@@ -2,15 +2,17 @@
 
 ## Current main offline snapshot — 2026-12-08
 
-The current main branch contains **1016 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 510, Geography 129, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **101/137 concepts**; **36 concepts remain empty**. The CSV contains 1017 concept references because one existing candidate has a related-concept cross-reference. All 1016 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts. Batch 15 adds 25 candidates across five existing concepts; see [Batch 15 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-15.md).
+The current main branch contains **1041 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 535, Geography 129, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **106/137 concepts**; **31 concepts remain empty**. The CSV contains 1042 concept references because one pre-existing candidate has a related-concept cross-reference. All 1041 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts. Batch 16 adds 25 candidates across five existing History concepts; see [Batch 16 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16.md) and [source preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16-SOURCE-PREFLIGHT.md).
 
-The current main branch contains **991 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **96/137 concepts**; **41 concepts remain empty**. The CSV contains 992 concept references because one existing candidate has a related-concept cross-reference. All 991 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts.
+### Historical snapshot after Batch 14 — 2026-12-08 (superseded)
+
+The preceding main snapshot contained **991 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **96/137 concepts**; **41 concepts remain empty**. The CSV contains 992 concept references because one existing candidate has a related-concept cross-reference. All 991 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts.
 
 
 **Canonical phase/status source:** [Phase Registry](PHASE_REGISTRY.md)  
 **Machine-readable topic ledger:** [QUESTION_BANK_CONTENT_COVERAGE.csv](QUESTION_BANK_CONTENT_COVERAGE.csv)  
 **Roadmap:** [Topic-wise Question Bank roadmap](PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md)  
-**Last checkpoint:** 2026-12-08
+**Last checkpoint:** 2026-12-09
 
 ## Historical proposed offline Rajasthan snapshot — 2026-12-07
 
@@ -22,7 +24,7 @@ The 2026-12-03 content increments add 40 candidates under ten existing concepts:
 
 Added 22 Hindi Q&A drafts under three existing empty concepts within Rajasthan Art & Culture → चित्रकला एवं हस्तशिल्प: Phad Painting (6), Blue Pottery (8) and Thewa Art (8). See [batch 11 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md) and [canonical study notes](study-notes/rajasthan-art-culture/painting-and-handicrafts.md). All remain NEEDS_REVIEW; no new taxonomy, live DB import, PYQ claim, independent approval or exam mapping.
 
-## Latest main offline Rajasthan snapshot — 2026-12-08
+## Historical main offline snapshot after Batch 14 — 2026-12-08
 
 After PR #156 merged, Batch 13 added 25 source-attributed Hindi Q&A drafts across five previously empty existing concepts. Batch 14 then added 25 more candidates across five existing concepts (Begun movement, drought, State Human Rights Commission, Maand singing and state planning). Current main assets contain **991 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts. Subject totals: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **96/137 concepts**; **41 concepts remain empty**. The CSV contains 992 concept references because one existing item has a related-concept cross-reference. All 991 candidates remain NEEDS_REVIEW, are not PYQs and have not been confirmed as live database records. See [Batch 13 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-13.md) and [Batch 14 source and duplicate audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-08-14.md).
 
@@ -316,3 +318,12 @@ Added 28 Hindi Q&A drafts under two existing concepts within Rajasthan Art & Cul
 - Backend workflow [48024451542](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451542) passed: **716 tests passed, 14 warnings**, and API container image build passed.
 - Flutter workflow [48024451613](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451613): Dart analysis and all mobile tests passed. Release-mode test APK build is still in progress; artifact verification/upload have not yet completed. Firebase real-config distributable gate was skipped, so no signed distributable APK is claimed.
 - Batch 15 remains draft-only: 25 additions, all NEEDS_REVIEW; independent review, exam-specific syllabus mapping and controlled live DB import remain open. Phase 6.56 stays IN_PROGRESS; no phase transition.
+
+
+## 2026-12-09 — Phase 6.56 Batch 16
+
+Added 25 source-attributed Hindi drafts under five existing empty concepts: Tribal Resistance (Govind Guru), Praja Mandal Movements, Freedom Fighters, Matsya Union and Formation of Greater Rajasthan. Batch 16 did not add any catalogue concept or alter exam applicability.
+
+The offline snapshot is **1,041 unique candidates**: History 535, Geography 129, Polity & Administration 140, Art & Culture 135, Economy 102. Draft references cover **106/137 concepts**, with **31 still empty**; the coverage CSV has 1,042 concept references because one earlier candidate has a related-concept cross-reference. All 25 new records remain NEEDS_REVIEW; all totals refer to Git/offline assets, not the live DB or verified PYQs. See [Batch 16 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16.md) and [source preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16-SOURCE-PREFLIGHT.md).
+
+Exact/normalized question-stem audit against the previous 1,016 records and within Batch 16 returned zero collisions. The first CI attempt exposed stale total-count assertions in Python and Flutter tests plus stale learner-facing snapshot text; these were updated to 1,041 total / 535 History / 136 parallel-history records. Corrected-head CI is pending. No independent review, exam-specific syllabus mapping, live DB import, migration, answer verification or PYQ promotion is claimed.
