@@ -1180,3 +1180,16 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 - Backend workflow [48024451542](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451542) passed: **716 tests passed, 14 warnings**, and API container image build passed.
 - Flutter workflow [48024451613](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451613): Dart analysis and all mobile tests passed. Release-mode test APK build is still in progress; artifact verification/upload have not yet completed. Firebase real-config distributable gate was skipped, so no signed distributable APK is claimed.
 - Batch 15 remains draft-only: 25 additions, all NEEDS_REVIEW; independent review, exam-specific syllabus mapping and controlled live DB import remain open. Phase 6.56 stays IN_PROGRESS; no phase transition.
+
+
+## 2026-12-09 — Phase 6.56 Batch 16: five existing History concepts
+
+- Continued the existing Phase 6.56 on `main`; Batch 15 was not repeated, no new branch and no taxonomy IDs were created.
+- Added 25 Hindi Q&A drafts across Tribal Resistance (HIS-TRI-001–005), Praja Mandal Movements (HIS-PM-001–005), Freedom Fighters (HIS-FRE-001–005), Matsya Union (HIS-MAT-001–005), and Formation of Greater Rajasthan (HIS-GR-001–005).
+- Updated the History offline parallel asset from 111 to 136 records. Current offline bundle: 1,041 candidates; History 535, Geography 129, Polity 140, Art & Culture 135, Economy 102; candidate-bearing concepts 106/137, empty 31; CSV references 1,042.
+- Updated five canonical CSV rows to five Git/offline candidates and `PENDING_INDEPENDENT_REVIEW`; live DB values remain `NOT_QUERIED_LIVE_DB`. All new items remain `NEEDS_REVIEW` and are not PYQs or verified content.
+- Added source preflight, duplicate audit, study notes, History tracker updates, canonical coverage/master structure summaries and Python/Flutter regression tests. Normalized duplicate audit found zero collisions against the previous 1,016 records and within Batch 16.
+- Sources: Rajasthan Heritage Protection & Promotion Authority (Govind Guru/Samp Sabha); RBSE Class XII History printed pp.157, 159, 161; Rajasthan Foundation freedom-fighter profiles; Rajasthan Legislative Assembly history/cabinet and Secretariat RTI Manual 2023.
+- Initial CI exposed stale expectations (1,016 aggregate / 111 History-parallel / old subject snapshot); these were corrected to 1,041 / 136 / History 535 / 1,042 CSV references / 106 populated concepts. Corrected-head workflows [backend 48230245182](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245182) and [Flutter 48230245138](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245138) are currently running; do not call CI green until both conclude successfully.
+- No independent source-review approval, exam-specific syllabus mapping, live DB import, migration, answer-key verification, PYQ promotion or Firebase distributable signing. RBSE PDF page-image QA remains open.
+- Phase 6.56 remains `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`.
