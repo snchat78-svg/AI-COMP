@@ -188,9 +188,9 @@ void main() {
     expect(requests.any((path) => path.endsWith('/question-bank/previous-papers')), isTrue);
 
     await tester.tap(find.text('पिछले वर्षों के प्रश्न'));
-    await pumpUntilFound(tester, find.text('अभी कोई सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'));
+    await pumpUntilFound(tester, find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'));
 
-    expect(find.text('अभी कोई सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'), findsOneWidget);
+    expect(find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'), findsOneWidget);
   });
 
   testWidgets('displays separate verified one-liner and historical lists', (tester) async {
@@ -263,10 +263,10 @@ void main() {
     expect(find.textContaining('सत्यापित स्रोत-साक्ष्य'), findsOneWidget);
 
     await tester.tap(find.text('पिछले वर्षों के प्रश्न'));
-    await pumpUntilFound(tester, find.text('अभी कोई सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'));
+    await pumpUntilFound(tester, find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'));
     await tester.pump(const Duration(milliseconds: 400));
     await tester.pump();
-    expect(find.text('अभी कोई सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'), findsOneWidget);
+    expect(find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'), findsOneWidget);
     expect(find.textContaining('लूणी नदी किस दिशा में बहती है?'), findsNothing);
   });
   testWidgets('exam-scoped topic browsing does not drop the selected exam ID', (tester) async {
@@ -654,7 +654,7 @@ void main() {
     await tester.tap(find.text('लूणी नदी').last);
     await pumpUntilFound(
       tester,
-      find.text('अभी कोई सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'),
+      find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'),
     );
 
     expect(find.text('पिछले वर्षों के प्रश्न'), findsOneWidget);
@@ -752,6 +752,7 @@ void main() {
         api: api,
         topic: QuestionBankTopic.fromJson(topicRow('topic-luni', 'लूणी नदी')),
         enableContentSync: false,
+        initialTabIndex: 1,
         launchExternalUrl: (uri) async {
           openedUrls.add(uri);
           return true;
