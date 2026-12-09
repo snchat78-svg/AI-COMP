@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Current main snapshot — 2026-12-09:** 1041 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 535, Geography 129, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 106/137 concepts; 31 remain empty (1042 CSV references because one related-concept cross-reference remains). All 1041 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 16 adds 25 source-attributed drafts across five existing History concepts. See [Batch 16 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16.md) and [Batch 16 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-16-SOURCE-PREFLIGHT.md).
+**Current main snapshot — 2026-12-09:** 1066 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 134, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 111/137 concepts; 26 remain empty (1067 CSV references because one related-concept cross-reference remains). All 1066 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 17 adds 25 source-attributed drafts across four existing History concepts and one existing Geography concept. See [Batch 17 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-17.md) and [Batch 17 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-17-SOURCE-PREFLIGHT.md).
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
@@ -45,6 +45,8 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 ## Subject progress trackers
 
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
+- [Rajasthan History — historical sources](rajasthan-history/historical-sources.md).
+- [Rajasthan Geography — metallic minerals](rajasthan-geography-metallic-minerals.md).
 
 ## Historical Rajasthan offline snapshot after Batch 13 — 2026-12-08 (superseded)
 

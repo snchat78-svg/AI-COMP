@@ -39,10 +39,10 @@
 | 28 | Freedom Movement and Integration | Freedom Fighters | `catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters` | [5 Batch 16 drafts](freedom-movement-and-integration.md#स्वतंत्रता-सेनानी-batch-16); all NEEDS_REVIEW |
 | 29 | Freedom Movement and Integration | Matsya Union | `catalog.rajasthan_history_freedom_movement_and_integration_matsya_union` | [5 Batch 16 drafts](freedom-movement-and-integration.md#मत्स्य-संघ-batch-16); all NEEDS_REVIEW |
 | 30 | Freedom Movement and Integration | Formation of Greater Rajasthan | `catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan` | [5 Batch 16 drafts](freedom-movement-and-integration.md#वृहद-राजस्थान-का-गठन-batch-16); all NEEDS_REVIEW |
-| 31 | Historical Sources | Inscriptions | `catalog.rajasthan_history_historical_sources_inscriptions` | NOT STARTED |
-| 32 | Historical Sources | Coins | `catalog.rajasthan_history_historical_sources_coins` | NOT STARTED |
-| 33 | Historical Sources | Copper Plates | `catalog.rajasthan_history_historical_sources_copper_plates` | NOT STARTED |
-| 34 | Historical Sources | Forts and Historical Monuments | `catalog.rajasthan_history_historical_sources_forts_and_historical_monuments` | NOT STARTED |
+| 31 | Historical Sources | Inscriptions | `catalog.rajasthan_history_historical_sources_inscriptions` | 5 Batch 17 drafts; [notes](historical-sources.md#अभिलेख); all NEEDS_REVIEW |
+| 32 | Historical Sources | Coins | `catalog.rajasthan_history_historical_sources_coins` | 5 Batch 17 drafts; [notes](historical-sources.md#सिक्के); all NEEDS_REVIEW |
+| 33 | Historical Sources | Copper Plates | `catalog.rajasthan_history_historical_sources_copper_plates` | 5 Batch 17 drafts; [notes](historical-sources.md#ताम्रपत्र); all NEEDS_REVIEW |
+| 34 | Historical Sources | Forts and Historical Monuments | `catalog.rajasthan_history_historical_sources_forts_and_historical_monuments` | 5 Batch 17 drafts; [notes](historical-sources.md#दुर्ग-एवं-ऐतिहासिक-स्मारक); all NEEDS_REVIEW |
 
 ## Completion rule for each topic
 
