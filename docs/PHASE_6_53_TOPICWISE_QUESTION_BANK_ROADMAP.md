@@ -934,3 +934,17 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Backend workflow [48024451542](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451542) passed: **716 tests passed, 14 warnings**, and API container image build passed.
 - Flutter workflow [48024451613](https://github.com/snchat78-svg/AI-COMP/actions/runs/48024451613): Dart analysis and all mobile tests passed. Release-mode test APK build is still in progress; artifact verification/upload have not yet completed. Firebase real-config distributable gate was skipped, so no signed distributable APK is claimed.
 - Batch 15 remains draft-only: 25 additions, all NEEDS_REVIEW; independent review, exam-specific syllabus mapping and controlled live DB import remain open. Phase 6.56 stays IN_PROGRESS; no phase transition.
+
+
+## 2026-12-09 — Phase 6.56 Batch 16: five History coverage gaps
+
+**Implemented on `main`:** 25 Hindi source-attributed Q&A drafts under five existing concepts (5 each): Tribal Resistance, Praja Mandal Movements, Freedom Fighters, Matsya Union and Formation of Greater Rajasthan. No new catalogue concepts or phase transition.
+
+- History parallel asset increased 111 → 136; aggregate offline Rajasthan candidates 1,016 → 1,041.
+- Current offline totals: History 535, Geography 129, Polity 140, Art & Culture 135, Economy 102; 106/137 concepts have candidates and 31 remain empty; canonical CSV has 1,042 concept references due one existing related-concept cross-reference.
+- Each new record carries an existing concept ID, Hindi question and direct answer, HTTPS URL, evidence locator and `NEEDS_REVIEW` status. Five CSV rows now show five Git/offline candidates and `PENDING_INDEPENDENT_REVIEW`; live DB remains unqueried.
+- Added source preflight, duplicate audit, movement and freedom/integration notes, History tracker, and Python/Flutter count/provenance regression assertions. Zero normalized question-stem collisions against the prior 1,016 and within Batch 16.
+- Initial CI revealed stale aggregate/subject/asset counts; the assertions and learner-facing snapshot summaries were corrected. Corrected backend [48230245182](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245182) and Flutter [48230245138](https://github.com/snchat78-svg/AI-COMP/actions/runs/48230245138) are running. Record final conclusions after their jobs finish; no green claim yet.
+- Source review and exam-specific syllabus mapping remain pending; RBSE PDF screenshot/page-image QA remains open. No live DB import, migration, PYQ promotion or verified-question publication.
+
+**Next:** complete corrected-head CI; then independent source/syllabus review and select the next five zero-candidate existing concepts. Phase 6.56 remains `IN_PROGRESS`; do not advance to 6.57 ahead of its acceptance gates.
