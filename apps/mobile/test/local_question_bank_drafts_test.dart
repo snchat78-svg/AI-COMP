@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 590);
+    expect(parallel.length, 610);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1145);
+    expect(399 + historyParallel.length + parallel.length, 1165);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -77,8 +77,8 @@ void main() {
     }
     expect(subjectCounts, {
       'राजस्थान भूगोल': 164,
-      'राजस्थान राजव्यवस्था एवं प्रशासन': 161,
-      'राजस्थान कला एवं संस्कृति': 158,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': 171,
+      'राजस्थान कला एवं संस्कृति': 168,
       'राजस्थान अर्थव्यवस्था': 107,
     });
 
@@ -94,6 +94,8 @@ void main() {
         for (var n = 1; n <= 9; n++) 'RPO-REV-${n.toString().padLeft(3, '0')}': 'landrevenue.rajasthan.gov.in',
         'RPO-REV-010': 'apnakhata.rajasthan.gov.in',
         for (var n = 1; n <= 8; n++) 'RAC-HAV-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
+        for (var n = 1; n <= 10; n++) 'RPO-POL-${n.toString().padLeft(3, '0')}': 'police.rajasthan.gov.in',
+        for (var n = 1; n <= 10; n++) 'RAC-SW-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
       },
     };
     for (final entry in expectedNewBatch.entries) {
@@ -195,6 +197,8 @@ void main() {
       for (var number = 1; number <= 10; number++) 'RAC-HF-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 10; number++) 'RPO-REV-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 8; number++) 'RAC-HAV-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 10; number++) 'RPO-POL-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 10; number++) 'RAC-SW-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RECO-DT-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RGEO-NV-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RPO-RPSC-${number.toString().padLeft(3, '0')}',
@@ -213,3 +217,4 @@ void main() {
 
 
 // Batch 17 checks include the historical-source and metallic-minerals offline IDs.
+

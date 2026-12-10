@@ -68,3 +68,27 @@ Coverage checklist:
 - Named-haveli architecture and Mandawa — drafted.
 - Other notable havelis (including Nawalgarh, Fatehpur, Ramgarh and Dundlod), patrons, named painters, fresco techniques, inscriptions, architectural typologies, conservation/current ownership — further source-backed coverage required.
 - Exam-specific syllabus mapping and independent review — pending.
+
+
+## चाँद बावड़ी / आभानेरी — Batch 22 source-backed notes
+
+**Canonical concept:** `catalog.rajasthan_art_and_culture_architecture_and_heritage_stepwells`  
+**Hierarchy:** राजस्थान कला एवं संस्कृति → स्थापत्य एवं विरासत → बावड़ियाँ  
+**Status:** 10 AI-authored Hindi Q&A drafts; all `NEEDS_REVIEW`, not verified PYQs or official exam-syllabus mappings.
+
+| ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RAC-SW-001 | राजस्थान पर्यटन विभाग के अनुसार चाँद बावड़ी किस गाँव में स्थित है? | आभानेरी गाँव में। |
+| RAC-SW-002 | चाँद बावड़ी का निर्माण किस शासक ने करवाया था? | राजा चाँद ने। |
+| RAC-SW-003 | चाँद बावड़ी का निर्माण किस राजवंश के राजा चाँद ने करवाया था? | निकुम्भ राजवंश के राजा चाँद ने। |
+| RAC-SW-004 | चाँद बावड़ी का निर्माण किस शताब्दी में हुआ था? | नौवीं शताब्दी ईस्वी में। |
+| RAC-SW-005 | चाँद बावड़ी के निर्माण के दो प्रमुख उद्देश्य क्या थे? | जल-संरक्षण और भीषण गर्मी से राहत प्रदान करना। |
+| RAC-SW-006 | चाँद बावड़ी में लगभग कितनी सममित, सँकरी सीढ़ियाँ बनी हैं? | लगभग 3,500 सीढ़ियाँ। |
+| RAC-SW-007 | चाँद बावड़ी की किन तीन दिशाओं से जल-स्तर तक जाने के लिए दोहरी सीढ़ियाँ बनी हैं? | तीन ओर से दोहरी सीढ़ियाँ जल की सतह तक जाती हैं। |
+| RAC-SW-008 | चाँद बावड़ी की चौथी ओर कौन-सी स्थापत्य संरचना बनी है? | तीन मंजिला मंडप, जिसमें नक्काशीदार झरोखे, गलियारे और बालकनियाँ हैं। |
+| RAC-SW-009 | चाँद बावड़ी का उपयोग जल-संरक्षण के अतिरिक्त किस सामाजिक कार्य के लिए भी होता था? | स्थानीय लोगों और राजपरिवार के लिए सामुदायिक एकत्रीकरण स्थल के रूप में। |
+| RAC-SW-010 | चाँद बावड़ी के पास स्थित हर्षत माता मंदिर किस देवी को समर्पित है? | हर्ष और आनंद की देवी हर्षत माता को। |
+
+**Primary source:** Rajasthan Tourism — [Chand Baori, Abhaneri](https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html). The page identifies the village, builder/dynasty, 9th-century context, water/heat purpose, 3,500 steps, three-sided stairs, fourth-side pavilion, community use and Harshat Mata temple.
+
+**Coverage checklist:** Chand Baori identity, building tradition, period, water-management purpose, stairwell geometry, pavilion and adjacent temple — drafted. Other Rajasthan stepwells (including Bundi, Jodhpur and Jaipur examples), inscriptions, patrons, hydraulic engineering details, comparative typologies and conservation status — further official/ASI-source research required. Independent review and exam-specific syllabus mapping — pending.

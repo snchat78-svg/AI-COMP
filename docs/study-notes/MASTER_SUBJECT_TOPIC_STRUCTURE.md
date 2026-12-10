@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-10 main snapshot:** Batch 21 updates the offline Rajasthan bundle to **1,145 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 161, Art & Culture 158, Economy 107. Candidate references appear in 124/137 concepts and 13 remain empty. The CSV has 1,146 references because one existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 21 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md).
+**2026-12-10 main snapshot:** Batch 22 updates the offline Rajasthan bundle to **1,165 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 171, Art & Culture 168, Economy 107. Candidate references appear in 126/137 concepts and 11 remain empty. The CSV has 1,166 references because one existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 22 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md).
 
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 09 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
@@ -448,3 +448,11 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 - हवेलियाँ: existing concept catalog.rajasthan_art_and_culture_architecture_and_heritage_havelis के अंतर्गत 8 Hindi Q→A candidates; मुख्य संदर्भ Rajasthan Tourism का Shekhawati page।
 - Detailed coverage checklists: [Revenue Administration](rajasthan-polity-administration/revenue-administration.md), [Architecture and Heritage](rajasthan-art-culture/architecture-and-heritage.md), and [Batch 21 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md).
 - No taxonomy IDs changed; all candidates remain NEEDS_REVIEW pending independent review and exam-specific syllabus mapping.
+
+
+## 2026-12-10 — Batch 22: पुलिस प्रशासन और बावड़ियाँ
+
+- पुलिस प्रशासन: existing concept `catalog.rajasthan_polity_and_administration_administration_and_law_police_administration` के अंतर्गत 10 Hindi Q→A candidates; मुख्य संदर्भ Rajasthan Police Act, 2007, sections 8, 12–19, 29–30.
+- बावड़ियाँ: existing concept `catalog.rajasthan_art_and_culture_architecture_and_heritage_stepwells` के अंतर्गत 10 Hindi Q→A candidates; मुख्य संदर्भ Rajasthan Tourism का Chand Baori, Abhaneri page.
+- Detailed notes: [Police Administration](rajasthan-polity-administration/police-administration.md), [Architecture and Heritage — Chand Baori](rajasthan-art-culture/architecture-and-heritage.md), and [Batch 22 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md).
+- No taxonomy IDs changed; all candidates remain NEEDS_REVIEW. Other stepwells and police-administration knowledge points remain open for source research and independent review.

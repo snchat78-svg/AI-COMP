@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Current main snapshot — 2026-12-10:** 1,145 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 161, Art & Culture 158, Economy 107. Candidate references appear in 124/137 concepts; 13 remain empty (1,146 CSV references because one existing candidate has a related-concept cross-reference). All 1,145 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 21 adds 10 Revenue Administration and 8 Havelis candidates; Batch 20 adds 10 Hill Forts candidates. See [Revenue Administration](rajasthan-polity-administration/revenue-administration.md), [Architecture and Heritage](rajasthan-art-culture/architecture-and-heritage.md), and [Batch 21 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md).
+**Current main snapshot — 2026-12-10:** 1,165 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 171, Art & Culture 168, Economy 107. Candidate references appear in 126/137 concepts; 11 remain empty (1,166 CSV references because one existing candidate has a related-concept cross-reference). All 1,165 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 22 adds 10 Police Administration and 10 Stepwells candidates; Batch 21 adds 10 Revenue Administration and 8 Havelis candidates. See [Police Administration](rajasthan-polity-administration/police-administration.md), [Revenue Administration](rajasthan-polity-administration/revenue-administration.md), [Architecture and Heritage](rajasthan-art-culture/architecture-and-heritage.md), and [Batch 22 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md).
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
@@ -49,6 +49,7 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 - [Rajasthan Geography — metallic minerals](rajasthan-geography-metallic-minerals.md).
 - [Rajasthan Art & Culture — Architecture and Heritage](rajasthan-art-culture/architecture-and-heritage.md): Hill Forts (10) and Havelis (8) source-attributed drafts; all NEEDS_REVIEW and awaiting independent review.
 - [Rajasthan Polity & Administration — Revenue Administration](rajasthan-polity-administration/revenue-administration.md): 10 source-attributed drafts from Land Records Rules and Apna Khata; all NEEDS_REVIEW.
+- [Rajasthan Polity & Administration — Police Administration](rajasthan-polity-administration/police-administration.md): 10 drafts from the Rajasthan Police Act, 2007; all NEEDS_REVIEW.
 
 ## Historical Rajasthan offline snapshot after Batch 13 — 2026-12-08 (superseded)
 
@@ -338,3 +339,10 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - [राजस्व प्रशासन](rajasthan-polity-administration/revenue-administration.md): 10 Hindi Q→A drafts using the Rajasthan Land Records Rules and Apna Khata official portal.
 - [हवेलियाँ](rajasthan-art-culture/architecture-and-heritage.md): 8 Hindi Q→A drafts from the Rajasthan Tourism Shekhawati page.
 - [Batch 21 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md). Existing concepts reused; all candidates NEEDS_REVIEW.
+
+
+## 2026-12-10 — Batch 22: Police Administration and Stepwells
+
+- [Police Administration](rajasthan-polity-administration/police-administration.md): 10 Hindi Q→A drafts mapped to the existing Police Administration concept using the Rajasthan Police Act, 2007.
+- [Chand Baori / Stepwells](rajasthan-art-culture/architecture-and-heritage.md): 10 Hindi Q→A drafts mapped to the existing Stepwells concept using Rajasthan Tourism.
+- [Batch 22 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md). No new taxonomy IDs; all records remain NEEDS_REVIEW.

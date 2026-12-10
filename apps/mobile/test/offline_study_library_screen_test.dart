@@ -221,4 +221,28 @@ void main() {
     expect(find.text('राजस्थान इतिहास'), findsOneWidget);
   });
 
+
+  test('main bundled offline library includes Batch 22 Police Administration and Chand Baori Q&A', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final police = data.itemsForConcept(
+      'catalog.rajasthan_polity_and_administration_administration_and_law_police_administration',
+    );
+    final stepwells = data.itemsForConcept(
+      'catalog.rajasthan_art_and_culture_architecture_and_heritage_stepwells',
+    );
+    expect(police.length, 10);
+    expect(stepwells.length, 10);
+    expect(police.map((item) => item['one_liner_id']).toSet().length, 10);
+    expect(stepwells.map((item) => item['one_liner_id']).toSet().length, 10);
+    expect(police.first['one_liner_id'], 'RPO-POL-001');
+    expect(stepwells.first['one_liner_id'], 'RAC-SW-001');
+    for (final item in [...police, ...stepwells]) {
+      expect(item['language_code'], 'hi');
+      expect(item['verification_status'], 'NEEDS_REVIEW');
+      expect((item['source_url'] as String).startsWith('https://'), isTrue);
+      expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
+    }
+  });
+
 }
+

@@ -121,4 +121,11 @@ See [zero One-Liner diagnosis](PHASE_6_56_ZERO_ONE_LINER_DIAGNOSIS_HINDI.md).
 
 - Added 10 Revenue Administration and 8 Havelis Hindi Q&A candidates to existing offline concepts; no API, taxonomy or test-engine change. See [Batch 21 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md) and associated topic notes.
 - Full bundle/test totals: 1,145 unique candidates; parallel asset 590; Polity 161 / Art & Culture 158; 124/137 concepts populated and 13 empty. All new drafts are excluded from verified one-liner sync until independent approval.
-- Batch 21 exact-head CI is pending. Official exam syllabus mapping, independent review, live database parity and authenticated-device E2E remain open; Phase 6.57 must not start early.
+- Batch 21 exact-head CI passed on `370d31d03050bc9e883916d40ea78d5d31931d2c`: backend 722 tests/14 warnings plus API image; Flutter analysis + 50 tests + release-mode test APK verification/upload (artifact 16406510457). Firebase signing gate skipped; not production-signed. Official exam syllabus mapping, independent review, live database parity and authenticated-device E2E remain open; Phase 6.57 must not start early.
+
+
+## 2026-12-10 — Phase 6.56 Batch 22 parallel content
+
+- Added 10 Police Administration and 10 Stepwells/Chand Baori Hindi Q&A candidates under existing offline concepts; no new API, taxonomy or test engine. See [Batch 22 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md) and associated topic notes.
+- Offline totals: 1,165 unique candidates; parallel asset 610; Polity 171 / Art & Culture 168; 126/137 concepts populated and 11 empty. Python full-bundle tests cover IDs, hierarchy, source provenance and exact-stem uniqueness; Flutter asset/source tests cover the new IDs and the actual offline library loader.
+- Batch 22 exact-head CI is pending. Official exam syllabus mapping, independent review, live database parity and authenticated-device E2E remain open; Phase 6.57 must not start early.

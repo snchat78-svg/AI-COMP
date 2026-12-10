@@ -1,13 +1,23 @@
 # AI-COMP Project Continuity Checkpoint
 
 
+## 2026-12-10 — Batch 22: Police Administration + Stepwells, parallel content slice
+
+- Phase 6.56 remains IN_PROGRESS; no phase skip. Added 20 Hindi source-attributed candidates to two previously empty existing concepts: Police Administration (10) and Chand Baori/Stepwells (10). No taxonomy additions. All remain NEEDS_REVIEW, not PYQs or verified records.
+- Topic notes/audit: [Police Administration](study-notes/rajasthan-polity-administration/police-administration.md), [Architecture and Heritage — Chand Baori](study-notes/rajasthan-art-culture/architecture-and-heritage.md), [Batch 22 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md).
+- Offline snapshot: **1,165** unique candidates; History 555 / Geography 164 / Polity & Administration 171 / Art & Culture 168 / Economy 107; **126/137** candidate-bearing concepts, **11** empty; CSV references **1,166**. Exact normalized-stem collisions across prior content and this batch: zero.
+- Batch 21 exact-head backend [48546556443](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556443) passed **722 tests / 14 warnings** plus API image; Flutter [48546556480](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556480) passed analysis and **50 tests**, built/verified the release-mode test APK and uploaded artifact [16406510457](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556480/artifacts/16406510457). Firebase distributable-signing gate is skipped; this is a CI test APK, not production-signed.
+- Batch 22 exact-head CI and release test-APK verification remain pending at this handoff. No production DB import, live migration, independent review, exam-specific syllabus approval, PYQ or VERIFIED promotion occurred.
+- Next: continue Phase 6.56 with RTI & Citizen Services and Women & Child Commissions in parallel; extend temple/chhatri coverage; complete independent review, official syllabus mapping, live-data parity and authenticated mobile-device E2E before Phase 6.57.
+
+
 ## 2026-12-10 — Batch 21: Revenue Administration + Havelis, parallel content slice
 
 - Phase 6.56 remains IN_PROGRESS; no phase skip. Added 18 Hindi source-attributed candidates to two previously empty, existing catalogue concepts: Revenue Administration (10) and Havelis (8). No taxonomy additions. All candidates remain NEEDS_REVIEW, not PYQs or verified records.
 - Source note/audit: [Revenue Administration](study-notes/rajasthan-polity-administration/revenue-administration.md), [Architecture and Heritage — Havelis](study-notes/rajasthan-art-culture/architecture-and-heritage.md), [Batch 21 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md).
 - Offline snapshot: **1,145** unique candidates; History 555 / Geography 164 / Polity & Administration 161 / Art & Culture 158 / Economy 107; **124/137** candidate-bearing concepts, **13** empty; CSV references **1,146**. Exact normalized-stem collisions against the previous set and this batch: zero.
 - Batch 20 CI resolved on 59fffc7e68dcf3b790dc78e29c18df85df43cb6c: backend [48520133179](https://github.com/snchat78-svg/AI-COMP/actions/runs/48520133179) passed **721 tests / 14 warnings** plus API image build; Flutter [48520133045](https://github.com/snchat78-svg/AI-COMP/actions/runs/48520133045) passed analysis and **50 tests**, built/verified the release-mode test APK and uploaded artifact [16393210001](https://github.com/snchat78-svg/AI-COMP/actions/runs/48520133045/artifacts/16393210001). Firebase distributable-signing gate skipped; APK remains a CI test build, not production-signed.
-- Batch 21 exact-head CI is pending. No production DB import, live migration, independent review, exam-specific syllabus approval, PYQ or VERIFIED promotion occurred.
+- Batch 21 exact-head CI resolved on `370d31d03050bc9e883916d40ea78d5d31931d2c`: backend [48546556443](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556443) passed 722 tests / 14 warnings and API image; Flutter [48546556480](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556480) passed analysis, 50 tests, release APK build, verification and upload (artifact [16406510457](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556480/artifacts/16406510457)). Firebase distributable-signing gate was skipped; not production-signed. No production DB import, live migration, independent review, exam-specific syllabus approval, PYQ or VERIFIED promotion occurred.
 - Next: continue Phase 6.56 in parallel with Police Administration and the next remaining Architecture/Heritage concept; independently review source-backed candidates; complete live-data parity and authenticated mobile-device E2E before any Phase 6.57 transition.
 
 
