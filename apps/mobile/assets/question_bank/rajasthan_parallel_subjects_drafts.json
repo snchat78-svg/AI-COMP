@@ -7898,8 +7898,8 @@
       "question_text": "आर्थिक समीक्षा में उद्धृत जनगणना 2011 के अनुसार राजस्थान का सबसे बड़ा नगर/शहरी समूह कौन-सा है?",
       "answer_text": "जयपुर, लगभग 30.46 लाख जनसंख्या के साथ।",
       "language_code": "hi",
-      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2023-2024/economicreviewE.pdf#page=180",
-      "source_evidence": "Government of Rajasthan, Economic Review 2022-23, Figure 7.7 → Cities/Urban Agglomerations with population 1 lakh and above; Census 2011; Jaipur 30.46 lakh।",
+      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf",
+      "source_evidence": "Government of Rajasthan, Economic Review 2024-25, section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71; the paragraph explicitly attributes these figures to Census 2011. Jaipur — 30.46 lakh. These are dated Census 2011 values, not current estimates; record remains NEEDS_REVIEW pending visual page QA and independent review.",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.9
     },
@@ -7913,8 +7913,8 @@
       "question_text": "जनगणना 2011 पर आधारित आर्थिक समीक्षा के अनुसार जयपुर के बाद राजस्थान का अगला सबसे बड़ा शहरी समूह कौन-सा है?",
       "answer_text": "जोधपुर, लगभग 11.38 लाख जनसंख्या के साथ।",
       "language_code": "hi",
-      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2023-2024/economicreviewE.pdf#page=180",
-      "source_evidence": "Government of Rajasthan, Economic Review 2022-23, Figure 7.7; Jodhpur 11.38 lakh, Census 2011।",
+      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf",
+      "source_evidence": "Government of Rajasthan, Economic Review 2024-25, section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71; the paragraph explicitly attributes these figures to Census 2011. Jodhpur — 11.38 lakh. These are dated Census 2011 values, not current estimates; record remains NEEDS_REVIEW pending visual page QA and independent review.",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.9
     },
@@ -7928,8 +7928,8 @@
       "question_text": "आर्थिक समीक्षा में जनगणना 2011 के अनुसार कोटा के शहरी समूह की जनसंख्या लगभग कितनी दी गई है?",
       "answer_text": "10.02 लाख।",
       "language_code": "hi",
-      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2023-2024/economicreviewE.pdf#page=180",
-      "source_evidence": "Government of Rajasthan, Economic Review 2022-23, Figure 7.7; Kota 10.02 lakh, Census 2011।",
+      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf",
+      "source_evidence": "Government of Rajasthan, Economic Review 2024-25, section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71; the paragraph explicitly attributes these figures to Census 2011. Kota — 10.02 lakh. These are dated Census 2011 values, not current estimates; record remains NEEDS_REVIEW pending visual page QA and independent review.",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.9
     },
@@ -7943,8 +7943,8 @@
       "question_text": "जनगणना 2011 पर आधारित आर्थिक समीक्षा में बीकानेर के शहरी समूह की जनसंख्या लगभग कितनी दर्ज है?",
       "answer_text": "6.44 लाख।",
       "language_code": "hi",
-      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2023-2024/economicreviewE.pdf#page=180",
-      "source_evidence": "Government of Rajasthan, Economic Review 2022-23, Figure 7.7; Bikaner 6.44 lakh, Census 2011।",
+      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf",
+      "source_evidence": "Government of Rajasthan, Economic Review 2024-25, section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71; the paragraph explicitly attributes these figures to Census 2011. Bikaner — 6.44 lakh. These are dated Census 2011 values, not current estimates; record remains NEEDS_REVIEW pending visual page QA and independent review.",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.9
     },
@@ -7958,8 +7958,8 @@
       "question_text": "जनगणना 2011 के आधार पर एक लाख या अधिक जनसंख्या वाले शहरी समूहों में आर्थिक समीक्षा ने सबसे कम जनसंख्या किसकी बताई है?",
       "answer_text": "बाँसवाड़ा शहरी समूह की, लगभग 1.01 लाख।",
       "language_code": "hi",
-      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2023-2024/economicreviewE.pdf#page=180",
-      "source_evidence": "Government of Rajasthan, Economic Review 2022-23, Figure 7.7; Banswara UA 1.01 lakh, listed as the lowest among cities/UAs with population 1 lakh and above, Census 2011।",
+      "source_url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf",
+      "source_evidence": "Government of Rajasthan, Economic Review 2024-25, section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71; the paragraph explicitly attributes these figures to Census 2011. Banswara — 1.01 lakh. These are dated Census 2011 values, not current estimates; record remains NEEDS_REVIEW pending visual page QA and independent review.",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.9
     }
