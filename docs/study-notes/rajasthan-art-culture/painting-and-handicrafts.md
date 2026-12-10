@@ -104,3 +104,16 @@
 ## समीक्षा सीमा
 
 ये प्रश्न AI द्वारा नए शब्दों में बनाए गए अध्ययन-नोट candidates हैं, स्रोत के हूबहू उद्धरण नहीं। प्रत्येक entry में source URL और section locator रखा गया है। इन्हें `VERIFIED`, PYQ या exam-syllabus mapped न माना जाए; reviewer को स्रोत और उत्तर दोनों स्वतंत्र रूप से जाँचने हैं।
+
+
+## मेवाड़ चित्रशैली — Mewar School
+
+| Candidate ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RAC-MEW-001 | मेवाड़ चित्रशैली का सबसे प्रारम्भिक उदाहरण किस चित्रित ग्रंथ को माना गया है? | श्रावकप्रतिक्रमणसूत्रचूर्णि, 1260 ई.। |
+| RAC-MEW-002 | 1260 ई. का श्रावकप्रतिक्रमणसूत्रचूर्णि चित्रित ग्रंथ किस शासक के शासनकाल में तैयार हुआ? | तेजसिंह के शासनकाल में। |
+| RAC-MEW-003 | मेवाड़ की रागमाला चित्रकृतियाँ किस चित्रकार से संबद्ध मानी गई हैं? | निसारदीन से। |
+| RAC-MEW-004 | राणा जगतसिंह प्रथम का काल मेवाड़ की किस चित्रकला का स्वर्णकाल माना गया है? | लघुचित्रकला का। |
+| RAC-MEW-005 | राणा जगतसिंह प्रथम के शासनकाल के दो प्रमुख मेवाड़ी चित्रकार कौन थे? | साहबदीन और मनोहर। |
+
+**स्रोत:** RBSE Class X, *History and Culture of Rajasthan*, printed pp.68–69, “Mewar School” / “Udaipur School”. URL: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf. PDF text confirms the named examples. Screenshot retrieval failed on 10-Dec-2026, so page-image QA and independent review remain pending. Stable concept ID: `catalog.rajasthan_art_and_culture_painting_and_handicrafts_mewar_school`. All five candidates NEEDS_REVIEW.
