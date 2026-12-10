@@ -106,6 +106,15 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue, reason: entry.key);
     }
 
+    final policeSuperintendence =
+        parallel.singleWhere((item) => item['one_liner_id'] == 'RPO-POL-001');
+    expect(policeSuperintendence['answer_text'], 'राजस्थान राज्य सरकार के पास।');
+    expect(policeSuperintendence['source_evidence'], contains('Section 12'));
+    final stepwellStairCount =
+        parallel.singleWhere((item) => item['one_liner_id'] == 'RAC-SW-006');
+    expect(stepwellStairCount['answer_text'], 'लगभग 3,500 सीढ़ियाँ।');
+    expect(stepwellStairCount['source_evidence'], contains('3,500'));
+
     final historyIds = historyParallel
         .map((item) => item['one_liner_id'] as String)
         .toSet();

@@ -1516,8 +1516,12 @@ def test_2026_12_10_batch_22_police_administration_and_stepwells_use_existing_co
             assert item["question_text"].count("?") + item["question_text"].count("？") == 1
             assert len(item["question_text"]) <= 240 and len(item["answer_text"]) <= 240
     police = [items[f"RPO-POL-{n:03d}"] for n in range(1, 11)]
+    assert items["RPO-POL-001"]["answer_text"] == "राजस्थान राज्य सरकार के पास।"
+    assert "Section 12" in items["RPO-POL-001"]["source_evidence"]
     assert all(item["source_url"] == "https://police.rajasthan.gov.in/old/Rajpolice/pdf/policeact-english.pdf" for item in police)
     stepwells = [items[f"RAC-SW-{n:03d}"] for n in range(1, 11)]
+    assert items["RAC-SW-006"]["answer_text"] == "लगभग 3,500 सीढ़ियाँ।"
+    assert "3,500" in items["RAC-SW-006"]["source_evidence"]
     assert all(item["source_url"] == "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html" for item in stepwells)
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
