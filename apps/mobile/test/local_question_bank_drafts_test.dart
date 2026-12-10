@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 536);
+    expect(parallel.length, 562);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1091);
+    expect(399 + historyParallel.length + parallel.length, 1117);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -76,11 +76,29 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 159,
-      'राजस्थान राजव्यवस्था एवं प्रशासन': 140,
-      'राजस्थान कला एवं संस्कृति': 135,
-      'राजस्थान अर्थव्यवस्था': 102,
+      'राजस्थान भूगोल': 164,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': 151,
+      'राजस्थान कला एवं संस्कृति': 140,
+      'राजस्थान अर्थव्यवस्था': 107,
     });
+
+
+    final expectedNewBatch = <String, String>{
+      ...{
+        for (var n = 1; n <= 5; n++) 'RGEO-CEN-${n.toString().padLeft(3, '0')}': 'rajswasthya.rajasthan.gov.in',
+        for (var n = 1; n <= 6; n++) 'RPO-MUN-${n.toString().padLeft(3, '0')}': 'legislative.gov.in',
+        for (var n = 1; n <= 5; n++) 'RPO-DIS-${n.toString().padLeft(3, '0')}': 'jankalyanfile.rajasthan.gov.in',
+        for (var n = 1; n <= 5; n++) 'RAC-MEW-${n.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
+        for (var n = 1; n <= 5; n++) 'RECO-EMP-${n.toString().padLeft(3, '0')}': 'employment.livelihoods.rajasthan.gov.in',
+      },
+    };
+    for (final entry in expectedNewBatch.entries) {
+      final item = parallel.singleWhere((candidate) => candidate['one_liner_id'] == entry.key);
+      expect(item['source_url'], contains(entry.value), reason: entry.key);
+      expect(item['verification_status'], 'NEEDS_REVIEW', reason: entry.key);
+      expect(item['language_code'], 'hi', reason: entry.key);
+      expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue, reason: entry.key);
+    }
 
     final historyIds = historyParallel
         .map((item) => item['one_liner_id'] as String)
