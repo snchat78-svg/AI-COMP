@@ -30,3 +30,10 @@ Every item uses an existing canonical concept ID, Hindi question/answer, an HTTP
 4. All 25 additions remain `NEEDS_REVIEW`; none is a confirmed PYQ or `VERIFIED` item.
 
 **Phase 6.56 remains IN_PROGRESS.** Continue on the same main-line content lane, using the refreshed CSV before selecting another empty concept. Do not start Phase 6.57.
+
+
+## 2026-12-10 — updated official urban-statistics edition
+
+For `RGEO-URB-001–005`, the later Government of Rajasthan *Economic Review 2024-25* was checked. Its section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above” on printed p.71 explicitly attributes the five values to Census 2011 and states Jaipur 30.46 lakh, Jodhpur 11.38 lakh, Kota 10.02 lakh, Bikaner 6.44 lakh and Banswara 1.01 lakh. The canonical JSON source reference was updated from the 2022-23 review to this 2024-25 official edition. These remain historical Census 2011 numbers.
+
+The source's searchable text is available, but screenshot calls for the Economic Review and RBSE PDFs still returned an internal “not accessible” error on 2026-12-10. No page-image QA or independent approval is claimed. All 25 Batch 18 records remain `NEEDS_REVIEW`.
