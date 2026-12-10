@@ -110,3 +110,16 @@ URL: https://rising.rajasthan.gov.in/mines-and-minerals
 - [ ] 2025-26 advance estimates और December 2025 cut-off को learner UI में साफ़ दिखाना।
 - [ ] खनिज/सीमेंट/वस्त्र/हस्तशिल्प उद्योग, डेयरी सहकारिता, प्रमुख सिंचाई परियोजनाएँ, लोक वित्त और रोजगार/कौशल विकास पर अलग स्रोतयुक्त batches.
 - [ ] live DB duplicate scan और independent review; कोई उम्मीदवार अभी VERIFIED नहीं।
+
+
+## रोजगार एवं कौशल विकास — Employment and Skill Development
+
+| Draft ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RECO-EMP-001 | राजस्थान के रोजगार विभाग के कौन-से अधिनियम और नियमों के प्रावधान लागू करना उसके कार्यों में शामिल है? | Compulsory Notification of Vacancies Act, 1959 तथा Rules, 1960। |
+| RECO-EMP-002 | राजस्थान रोजगार विभाग किस प्रकार की जानकारी एकत्र करता है? | रोजगार बाजार संबंधी जानकारी (Employment Market Information)। |
+| RECO-EMP-003 | राजस्थान रोजगार विभाग नौकरी चाहने वालों को किस प्रकार की सहायता उपलब्ध कराने का कार्य करता है? | स्वरोजगार के लिए सहायता। |
+| RECO-EMP-004 | राजस्थान रोजगार विभाग का कौन-सा रोजगार समाचार-पत्र प्रकाशित किया जाता है और कितनी अवधि पर? | “राजस्थान रोजगार संदेश”, पाक्षिक। |
+| RECO-EMP-005 | राजस्थान रोजगार विभाग के रोजगार-संबंधी पंजीकरण कार्य में किसका पंजीकरण शामिल है? | बेरोजगार युवाओं का। |
+
+**स्रोत:** राजस्थान Skill, Employment and Entrepreneurship Department (Employment Wing), official EEMS “Functions” list. URL: https://www.employment.livelihoods.rajasthan.gov.in/website/EEMS.aspx?qs=yRgcjo4in68%3D. Department page lists the 1959 Act/1960 Rules, Employment Market Information, self-employment assistance, fortnightly “Rajasthan Rojgar Sandesh” and registration of unemployed youth. Policy/service currentness should be rechecked at review. Stable concept ID: `catalog.rajasthan_economy_planning_and_development_employment_and_skill_development`; all five remain NEEDS_REVIEW.
