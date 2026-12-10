@@ -2,7 +2,7 @@
 
 ## Current main offline snapshot — 2026-12-10
 
-The current main branch contains **1,127 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 151, Art & Culture 150, Economy 107. Candidate references appear in **122/137 concepts**; **15 concepts remain empty**. The CSV contains **1,128 concept references** because one existing candidate has a related-concept cross-reference. All 1,127 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 20 adds 10 UNESCO-attributed candidates for the existing Hill Forts concept; Batch 19 adds 26 candidates across five pre-existing concepts.
+The current main branch contains **1,145 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 161, Art & Culture 158, Economy 107. Candidate references appear in **126/137 concepts**; **11 concepts remain empty**. The CSV contains **1,146 concept references** because one existing candidate has a related-concept cross-reference. All 1,145 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 21 adds 10 Revenue Administration and 8 Havelis candidates; Batch 20 adds 10 Hill Forts candidates; Batch 19 adds 26 candidates across five pre-existing concepts.
 
 ### Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
@@ -349,3 +349,8 @@ Added 26 source-attributed Hindi question-answer drafts to five existing previou
 ## 2026-12-10 — Batch 20: Hill Forts of Rajasthan
 
 Added 10 UNESCO-source-attributed Hindi Q&A drafts under the existing Art & Culture → Architecture & Heritage → Hill Forts concept. All remain NEEDS_REVIEW. Offline total: **1,127**; Art & Culture: **150**; candidate-bearing concepts: **122/137**; 15 remain empty; CSV references: **1,128**. No new concept, live DB write, independent approval, PYQ or VERIFIED promotion. See [Batch 20 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md) and [Hill Forts study note](study-notes/rajasthan-art-culture/architecture-and-heritage.md).
+
+
+## 2026-12-10 — Batch 21: Revenue Administration and Havelis
+
+Added 18 source-attributed Hindi Q&A drafts to two existing Rajasthan concepts: Revenue Administration (10; Rajasthan Land Records Rules and Apna Khata) and Havelis (8; Rajasthan Tourism Shekhawati page). All remain NEEDS_REVIEW. Offline total: **1,145**; Polity & Administration: **161**; Art & Culture: **158**; candidate-bearing concepts: **126/137**; 11 remain empty; CSV references: **1,146**. Exact normalized-stem regression reports zero collisions. No new concept, production DB import, syllabus approval, PYQ or VERIFIED promotion. See [Batch 21 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md), [Revenue Administration note](study-notes/rajasthan-polity-administration/revenue-administration.md), and [Architecture and Heritage note](study-notes/rajasthan-art-culture/architecture-and-heritage.md).

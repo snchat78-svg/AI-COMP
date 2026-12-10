@@ -41,3 +41,30 @@
 ## अगला कार्य
 
 किसी भी draft को `VERIFIED` या PYQ न बनाएं। पहले अलग reviewer से इस batch की जाँच कराएँ; फिर उसी existing concept के बचे हुए examinable points को ASI/राजस्थान सरकार के आधिकारिक स्रोतों से जोड़ें। इसके बाद Phase 6.56 के शेष syllabus inventory, live database parity और authenticated-device E2E acceptance gates पर काम जारी रखें.
+
+
+## हवेलियाँ — Batch 21 source-backed notes
+
+Canonical concept: catalog.rajasthan_art_and_culture_architecture_and_heritage_havelis  
+Hierarchy: राजस्थान कला एवं संस्कृति → स्थापत्य एवं विरासत → हवेलियाँ  
+Status: 8 AI-authored Hindi Q&A drafts; all NEEDS_REVIEW, not official exam-syllabus mappings or PYQs.
+
+| ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RAC-HAV-001 | राजस्थान पर्यटन विभाग के अनुसार शेखावाटी क्षेत्र में कौन-कौन से तीन जिले शामिल हैं? | चूरू, झुंझुनू और सीकर। |
+| RAC-HAV-002 | राजस्थान पर्यटन विभाग के अनुसार शेखावाटी की सुसज्जित हवेलियाँ मुख्यतः किन कालखंडों में विकसित हुईं? | अठारहवीं शताब्दी और बीसवीं शताब्दी के पूर्वार्द्ध में। |
+| RAC-HAV-003 | शेखावाटी की हवेलियों की सजावटी कला में राजस्थान पर्यटन विभाग किन दो विषयों को प्रमुख बताता है? | पौराणिक कथाएँ और वन्य जीव-जंतु। |
+| RAC-HAV-004 | राजस्थान पर्यटन विभाग के अनुसार कन्हैयालाल बागला हवेली का निर्माण लगभग किस वर्ष हुआ? | लगभग 1880 ई. में। |
+| RAC-HAV-005 | कन्हैयालाल बागला हवेली के भित्ति-चित्रों में किस लोककथा-युगल को ऊँट पर दर्शाया गया है? | ढोला-मारू को। |
+| RAC-HAV-006 | कन्हैयालाल बागला हवेली की कौन-सी निर्माण/सजावट विशेषता राजस्थान पर्यटन विभाग ने विशेष रूप से बताई है? | जालीदार कारीगरी (Lattice work)। |
+| RAC-HAV-007 | मंडावा किस ऐतिहासिक व्यापार मार्ग का प्रमुख केंद्र था? | मध्य-पूर्व और चीन के बीच के व्यापार मार्ग का। |
+| RAC-HAV-008 | मंडावा की हवेलियों की दीवारों पर किस प्रकार की कलात्मक विशेषता देखने को मिलती है? | हर दीवार पर अलग-अलग प्रकार के चित्र। |
+
+Primary source: Rajasthan Tourism — Shekhawati, https://www.tourism.rajasthan.gov.in/shekhawati.html, sections “Shekhawati”, “Kanhaiyalal Bagla Haveli” and “Mandawa”. The page identifies the three districts, period, mythology/fauna themes, the circa-1880 haveli, Dhola–Maru murals and lattice work, and Mandawa's trade-route/painting context.
+
+Coverage checklist:
+- Regional geography and chronology — drafted.
+- Murals and iconography — drafted.
+- Named-haveli architecture and Mandawa — drafted.
+- Other notable havelis (including Nawalgarh, Fatehpur, Ramgarh and Dundlod), patrons, named painters, fresco techniques, inscriptions, architectural typologies, conservation/current ownership — further source-backed coverage required.
+- Exam-specific syllabus mapping and independent review — pending.

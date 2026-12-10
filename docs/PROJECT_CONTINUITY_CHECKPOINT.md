@@ -1,12 +1,22 @@
 # AI-COMP Project Continuity Checkpoint
 
 
+## 2026-12-10 — Batch 21: Revenue Administration + Havelis, parallel content slice
+
+- Phase 6.56 remains IN_PROGRESS; no phase skip. Added 18 Hindi source-attributed candidates to two previously empty, existing catalogue concepts: Revenue Administration (10) and Havelis (8). No taxonomy additions. All candidates remain NEEDS_REVIEW, not PYQs or verified records.
+- Source note/audit: [Revenue Administration](study-notes/rajasthan-polity-administration/revenue-administration.md), [Architecture and Heritage — Havelis](study-notes/rajasthan-art-culture/architecture-and-heritage.md), [Batch 21 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md).
+- Offline snapshot: **1,145** unique candidates; History 555 / Geography 164 / Polity & Administration 161 / Art & Culture 158 / Economy 107; **126/137** candidate-bearing concepts, **11** empty; CSV references **1,146**. Exact normalized-stem collisions against the previous set and this batch: zero.
+- Batch 20 CI resolved on 59fffc7e68dcf3b790dc78e29c18df85df43cb6c: backend [48520133179](https://github.com/snchat78-svg/AI-COMP/actions/runs/48520133179) passed **721 tests / 14 warnings** plus API image build; Flutter [48520133045](https://github.com/snchat78-svg/AI-COMP/actions/runs/48520133045) passed analysis and **50 tests**, built/verified the release-mode test APK and uploaded artifact [16393210001](https://github.com/snchat78-svg/AI-COMP/actions/runs/48520133045/artifacts/16393210001). Firebase distributable-signing gate skipped; APK remains a CI test build, not production-signed.
+- Batch 21 exact-head CI is pending. No production DB import, live migration, independent review, exam-specific syllabus approval, PYQ or VERIFIED promotion occurred.
+- Next: continue Phase 6.56 in parallel with Police Administration and the next remaining Architecture/Heritage concept; independently review source-backed candidates; complete live-data parity and authenticated mobile-device E2E before any Phase 6.57 transition.
+
+
 ## 2026-12-10 — Batch 20: Hill Forts and Batch 19 CI completion
 
 - Current active phase: **6.56 IN_PROGRESS**. Batch 20 adds ten Hindi Q&A drafts to the existing `catalog.rajasthan_art_and_culture_architecture_and_heritage_hill_forts` concept. Source: UNESCO World Heritage Centre, [Hill Forts of Rajasthan](https://whc.unesco.org/en/list/247). All ten remain NEEDS_REVIEW. Audit: [Batch 20](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md); learner notes: [Architecture and Heritage](study-notes/rajasthan-art-culture/architecture-and-heritage.md).
 - New offline snapshot: **1,127** unique candidates; History 555 / Geography 164 / Polity & Administration 151 / Art & Culture 150 / Economy 107; **122/137** concepts have candidates, **15** are still empty, CSV references **1,128**. Exact normalized duplicate detection is included in the regression suite. No new taxonomy IDs.
 - Batch 19 CI resolution: backend exact-head run [48474578393](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474578393) passed **720 tests, 14 warnings** and API image build. Flutter exact content/test run [48474357999](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474357999) passed analysis and **50 tests**, built and verified release-mode test APK, and uploaded artifact [16366019410](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474357999/artifacts/16366019410). ZIP SHA-256: `2a29a8e83334176b27f4be2f721f8418fe2408d2e7867902411311b21e900ea4`; APK SHA-256: `71e7bd14724ca91220eaa72471dce039802824b9c567994c57a7f3962b1d72dc`. Firebase distributable-signing gate was skipped; this is not production signed.
-- Batch 20 exact-SHA CI has not yet run at this handoff. Do not claim it passed until the new commit's workflows complete. No live DB query/import, migration, independent review, exam syllabus approval, answer-key match, PYQ or VERIFIED promotion was performed.
+- Batch 20 exact-SHA CI completed successfully on 59fffc7e68dcf3b790dc78e29c18df85df43cb6c; see the newer Batch 21 handoff block above. No live DB query/import, migration, independent review, exam syllabus approval, answer-key match, PYQ or VERIFIED promotion was performed.
 - Next: continue Phase 6.56 by closing remaining 15 empty concepts with source-backed notes in the same five-subject Rajasthan lane; finish independent review and phase-specific syllabus/live-data/device acceptance gates. Do not start Phase 6.57 early.
 
 ## 2026-12-10 — Batch 19 parallel Rajasthan content, ledger and test repair
