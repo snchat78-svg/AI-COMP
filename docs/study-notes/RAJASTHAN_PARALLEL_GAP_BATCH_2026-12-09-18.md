@@ -39,3 +39,11 @@ Source map and limits: [Batch 18 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_
 - Flutter offline-bundle test updated for 536 parallel records and 159 Geography entries.
 - Added Python and Flutter regressions requiring all 25 Batch 18 IDs, existing concept hierarchy, source-attribution and review-pending status.
 - Exact-head GitHub Actions are pending after the final code/content/doc commit. Phase remains 6.56 IN_PROGRESS; no phase transition.
+
+
+## 2026-12-10 — official source edition refresh
+
+- Rechecked the five urban-centre candidate facts against the Government of Rajasthan *Economic Review 2024-25*, section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71. The section attributes the listed values to Census 2011 and repeats Jaipur 30.46 lakh, Jodhpur 11.38 lakh, Kota 10.02 lakh, Bikaner 6.44 lakh and Banswara 1.01 lakh.
+- Updated `RGEO-URB-001–005` source URLs/evidence locators in the canonical offline JSON to this later official edition. The historical values remain explicitly labelled Census 2011, not present-day population estimates.
+- The PDF text is searchable, but the required page screenshot endpoint failed again on 2026-12-10. This is source-text cross-check only, not visual verification or independent reviewer approval. All five rows remain `NEEDS_REVIEW`; no live DB write or VERIFIED/PYQ promotion occurred.
+- Exact source text: https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf — heading and figures at printed p.71.
