@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-09 main snapshot:** Batch 18 updates the offline Rajasthan bundle to **1091 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 159, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 116/137 concepts and 21 remain empty. The CSV has 1092 references because one pre-existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 18 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-18.md).
+**2026-12-10 main snapshot:** Batch 19 updates the offline Rajasthan bundle to **1,117 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate references appear in 121/137 concepts and 16 remain empty. The CSV has 1,118 references because one existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 19 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md).
 
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 09 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
@@ -431,3 +431,4 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 
 
 **2026-12-06 Batch 11:** चित्रकला एवं हस्तशिल्प parent के भीतर फड़ चित्रकला (6), नीली मृद्भांड कला (8) और थेवा कला (8) के कुल 22 source-attributed drafts जोड़े गए। तीनों existing concept IDs reused; कोई नया main topic नहीं। सभी NEEDS_REVIEW। See [topic notes](rajasthan-art-culture/painting-and-handicrafts.md) and [audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).
+
