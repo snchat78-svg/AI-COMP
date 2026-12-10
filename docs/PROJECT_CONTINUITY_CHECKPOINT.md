@@ -1,5 +1,14 @@
 # AI-COMP Project Continuity Checkpoint
 
+
+## 2026-12-10 — Batch 20: Hill Forts and Batch 19 CI completion
+
+- Current active phase: **6.56 IN_PROGRESS**. Batch 20 adds ten Hindi Q&A drafts to the existing `catalog.rajasthan_art_and_culture_architecture_and_heritage_hill_forts` concept. Source: UNESCO World Heritage Centre, [Hill Forts of Rajasthan](https://whc.unesco.org/en/list/247). All ten remain NEEDS_REVIEW. Audit: [Batch 20](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md); learner notes: [Architecture and Heritage](study-notes/rajasthan-art-culture/architecture-and-heritage.md).
+- New offline snapshot: **1,127** unique candidates; History 555 / Geography 164 / Polity & Administration 151 / Art & Culture 150 / Economy 107; **122/137** concepts have candidates, **15** are still empty, CSV references **1,128**. Exact normalized duplicate detection is included in the regression suite. No new taxonomy IDs.
+- Batch 19 CI resolution: backend exact-head run [48474578393](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474578393) passed **720 tests, 14 warnings** and API image build. Flutter exact content/test run [48474357999](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474357999) passed analysis and **50 tests**, built and verified release-mode test APK, and uploaded artifact [16366019410](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474357999/artifacts/16366019410). ZIP SHA-256: `2a29a8e83334176b27f4be2f721f8418fe2408d2e7867902411311b21e900ea4`; APK SHA-256: `71e7bd14724ca91220eaa72471dce039802824b9c567994c57a7f3962b1d72dc`. Firebase distributable-signing gate was skipped; this is not production signed.
+- Batch 20 exact-SHA CI has not yet run at this handoff. Do not claim it passed until the new commit's workflows complete. No live DB query/import, migration, independent review, exam syllabus approval, answer-key match, PYQ or VERIFIED promotion was performed.
+- Next: continue Phase 6.56 by closing remaining 15 empty concepts with source-backed notes in the same five-subject Rajasthan lane; finish independent review and phase-specific syllabus/live-data/device acceptance gates. Do not start Phase 6.57 early.
+
 ## 2026-12-10 — Batch 19 parallel Rajasthan content, ledger and test repair
 
 - **Latest completed content increment:** [Batch 19 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md), asset commit [d845788](https://github.com/snchat78-svg/AI-COMP/commit/d8457882bb3c0ae39601129e931415b5dd98d42c), adding 26 source-attributed Hindi Q&A drafts to five existing zero-candidate concepts: Census 2011 basics (5), Municipalities (6), District Administration (5), Mewar School of Painting (5), and Employment & Skill Development (5). No new concept IDs or taxonomy nodes.
@@ -8,7 +17,7 @@
 - **Ledger and notes updated:** new concepts added to `docs/QUESTION_BANK_CONTENT_COVERAGE.csv`; study notes updated in Geography, Polity & Administration, Art & Culture and Economy; Batch 19 audit, README, master subject structure, coverage summary and roadmap updated. Python and Flutter expected bundle totals updated; Batch 19-specific source/hierarchy/unique-ID tests added.
 - **First exact-head CI before repair** on `eb7190e947001ccc14e0e15740edb3a035000690` failed only because old 1,091/536 counts remained in regression expectations: backend 704 passed / 15 failed; Flutter analysis passed and mobile tests 49 passed / 1 failed. These failure logs are recorded at [backend run 48471637349](https://github.com/snchat78-svg/AI-COMP/actions/runs/48471637349) and [Flutter run 48471637400](https://github.com/snchat78-svg/AI-COMP/actions/runs/48471637400). Exact-head rerun after all count/test/docs repairs is required before calling the increment validated or issuing a new APK.
 - **Phase states:** Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED (do not start before 6.56 gates); Phase 6.58 BLOCKED; Phase 2.2 BLOCKED. No live DB write, migration, answer-key match, syllabus approval, VERIFIED promotion or phase transition.
-- **Next:** recheck the refreshed main HEAD's backend and Flutter Actions; repair any remaining stale assertions, then inspect the exact-head test APK artifact and record its digest without calling it production-signed.
+- **Batch 19 follow-up resolved:** exact-head backend and Flutter Actions passed and the test APK artifact/digests are recorded in the newer Batch 20 handoff block above. Continue Phase 6.56; do not repeat Batch 19.
 
 
 ## 2026-12-10 — Batch 18 source refresh and exact-head APK verification

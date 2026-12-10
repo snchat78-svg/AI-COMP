@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-10 main snapshot:** Batch 19 updates the offline Rajasthan bundle to **1,117 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate references appear in 121/137 concepts and 16 remain empty. The CSV has 1,118 references because one existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 19 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md).
+**2026-12-10 main snapshot:** Batch 20 updates the offline Rajasthan bundle to **1,127 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 151, Art & Culture 150, Economy 107. Candidate references appear in 122/137 concepts and 15 remain empty. The CSV has 1,128 references because one existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 20 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md).
 
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 09 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
@@ -432,3 +432,11 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 
 **2026-12-06 Batch 11:** चित्रकला एवं हस्तशिल्प parent के भीतर फड़ चित्रकला (6), नीली मृद्भांड कला (8) और थेवा कला (8) के कुल 22 source-attributed drafts जोड़े गए। तीनों existing concept IDs reused; कोई नया main topic नहीं। सभी NEEDS_REVIEW। See [topic notes](rajasthan-art-culture/painting-and-handicrafts.md) and [audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-06-11.md).
 
+
+
+## 2026-12-10 — राजस्थान कला एवं संस्कृति: स्थापत्य एवं विरासत → पर्वतीय दुर्ग
+
+- Existing concept reused: `catalog.rajasthan_art_and_culture_architecture_and_heritage_hill_forts`; no taxonomy change.
+- Added ten UNESCO-source-attributed Hindi Q→A drafts (`RAC-HF-001–010`), all `NEEDS_REVIEW`.
+- Full note and topic coverage checklist: [Architecture and Heritage — Hill Forts](rajasthan-art-culture/architecture-and-heritage.md). Batch audit: [Batch 20](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md).
+- The note covers the six-site series, period, natural terrain, water systems and defining features of each fort. Detailed rulers, dates, sub-structures and independent review remain open.

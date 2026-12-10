@@ -1022,3 +1022,13 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - The preceding exact-head backend run [48474411476](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474411476) passed 719 tests / 14 warnings but failed one documentation snapshot assertion because the test expected `1117` while the canonical docs format `1,117`. The assertion is now corrected; rerun pending.
 - Batch 19 remains 26 NEEDS_REVIEW drafts, no production DB, migration, PYQ or VERIFIED content changed. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED.
 - Next: confirm run 48474578393 completes with all backend tests and API image build, then verify the APK artifact from run 48474357999.
+
+
+## 2026-12-10 — Phase 6.56 Batch 20: Hill Forts of Rajasthan
+
+- Added ten source-attributed Hindi Q→A drafts under one previously empty, existing concept: Rajasthan Art & Culture → Architecture & Heritage → Hill Forts. Reused the canonical concept ID; no taxonomy change.
+- Primary source: UNESCO World Heritage Centre, [Hill Forts of Rajasthan](https://whc.unesco.org/en/list/247), “Brief Synthesis” and “Outstanding Universal Value — Brief Synthesis”. All candidates remain NEEDS_REVIEW.
+- Offline total now **1,127**: History 555, Geography 164, Polity & Administration 151, Art & Culture 150, Economy 107; **122/137** concepts populated, **15** empty, **1,128** CSV references. Exact-normalized duplicate check is enforced by the full-bundle test.
+- Batch 19 CI is confirmed: backend run [48474578393](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474578393) passed **720 tests / 14 warnings** and API image build; Flutter run [48474357999](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474357999) passed analysis, **50 mobile tests**, release-mode test APK build/verification/upload. Test APK artifact [16366019410](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474357999/artifacts/16366019410); ZIP SHA-256 `2a29a8e83334176b27f4be2f721f8418fe2408d2e7867902411311b21e900ea4`; APK SHA-256 `71e7bd14724ca91220eaa72471dce039802824b9c567994c57a7f3962b1d72dc`. Firebase distributable-signing gate was skipped, so this is a test APK, not production-signed.
+- Batch 20 new content/test/doc commit validation is pending. No live DB write, migration, independent reviewer approval, exam-syllabus mapping, answer-key match, PYQ creation or VERIFIED promotion. Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED.
+- Next: finish independent source review and extend the same notes-first coverage lane through the remaining 15 empty existing Rajasthan concepts. Continue Phase 6.56 acceptance gates; do not skip to 6.57.

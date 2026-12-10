@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Current main snapshot — 2026-12-10:** 1,117 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate references appear in 121/137 concepts; 16 remain empty (1,118 CSV references because one existing candidate has a related-concept cross-reference). All 1,117 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 19 adds 26 source-attributed Q&A candidates across five previously empty existing concepts; see [Batch 19 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md). Batch 18 source refresh remains documented separately.
+**Current main snapshot — 2026-12-10:** 1,127 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 151, Art & Culture 150, Economy 107. Candidate references appear in 122/137 concepts; 15 remain empty (1,128 CSV references because one existing candidate has a related-concept cross-reference). All 1,127 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 20 adds 10 UNESCO-source-attributed candidates to the existing Hill Forts concept; Batch 19 adds 26 candidates across five existing concepts. See [Hill Forts study note](rajasthan-art-culture/architecture-and-heritage.md) and [Batch 20 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md).
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
@@ -47,6 +47,7 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 - [Rajasthan History — all 34 catalogue topics](rajasthan-history/README.md). Work through the list in order and close each topic's coverage gaps before moving forward.
 - [Rajasthan History — historical sources](rajasthan-history/historical-sources.md).
 - [Rajasthan Geography — metallic minerals](rajasthan-geography-metallic-minerals.md).
+- [Rajasthan Art & Culture — Architecture and Heritage / Hill Forts](rajasthan-art-culture/architecture-and-heritage.md): 10 UNESCO-attributed drafts; all NEEDS_REVIEW and awaiting independent review.
 
 ## Historical Rajasthan offline snapshot after Batch 13 — 2026-12-08 (superseded)
 
@@ -323,3 +324,9 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 
 **Current content proposal:** [PR #156](https://github.com/snchat78-svg/AI-COMP/pull/156) — 28 drafts for Kishangarh and Bandhej/Lahariya; all NEEDS_REVIEW and awaiting exact-head checks/review.
 
+
+
+## 2026-12-10 — Batch 20: पर्वतीय दुर्ग
+
+- [स्थापत्य एवं विरासत — पर्वतीय दुर्ग](rajasthan-art-culture/architecture-and-heritage.md): 10 Hindi Q→A drafts from the UNESCO World Heritage Centre entry; all NEEDS_REVIEW.
+- [Batch 20 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md). No new concept IDs or live database/PYQ/VERIFIED records.

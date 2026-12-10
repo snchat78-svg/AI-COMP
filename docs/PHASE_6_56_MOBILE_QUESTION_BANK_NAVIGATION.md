@@ -109,3 +109,9 @@ See [zero One-Liner diagnosis](PHASE_6_56_ZERO_ONE_LINER_DIAGNOSIS_HINDI.md).
 **Validation checkpoint — 2026-12-04:** on PR #152 current head `066ad2c9c9028f6b0935495e3164a61f105c32dd`, backend tests + API container passed in run 47324414215. Flutter analyze + mobile tests passed in run 47324414489; release-mode APK build/verification/upload not yet completed and no artifact is available at this snapshot. Firebase distributable gate skipped. Current-head Codex review still running; keep PR open and phase 6.56 IN_PROGRESS until both clear.
 
 **Review update:** Codex review completed on implementation SHA `066ad2c9c9028f6b0935495e3164a61f105c32dd` with no major issues and no unresolved findings. Three follow-up commits through `6442ee8` update only continuity/phase/navigation documentation and contain no source/test code changes. Flutter release-mode test APK build and artifact upload remain pending at this snapshot.
+
+## 2026-12-10 — Notes-first Batch 20 continuation
+
+- Phase 6.56 remains IN_PROGRESS. Added ten UNESCO-source-attributed Hindi Q&A candidates to the existing Hill Forts concept in the offline bundle; no taxonomy or separate question API was created. See [Batch 20 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md) and [Hill Forts note](study-notes/rajasthan-art-culture/architecture-and-heritage.md).
+- The all-bundle regression test now checks 1,127 unique candidate IDs/stems, existing concept resolution, the Art & Culture total (150) and the 10 new Hill Fort candidates. New exact-head CI is pending.
+- Official exam syllabus bytes/hash, full topic inventory/mapping, independent review, live database parity and authenticated-device E2E remain open; Phase 6.57 must not begin until Phase 6.56 acceptance criteria are met.

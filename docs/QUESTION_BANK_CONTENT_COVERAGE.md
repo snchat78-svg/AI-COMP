@@ -2,7 +2,7 @@
 
 ## Current main offline snapshot — 2026-12-10
 
-The current main branch contains **1,117 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate references appear in **121/137 concepts**; **16 concepts remain empty**. The CSV contains **1,118 concept references** because one existing candidate has a related-concept cross-reference. All 1,117 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 19 adds 26 candidates across five pre-existing concepts; see [Batch 19 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md).
+The current main branch contains **1,127 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 151, Art & Culture 150, Economy 107. Candidate references appear in **122/137 concepts**; **15 concepts remain empty**. The CSV contains **1,128 concept references** because one existing candidate has a related-concept cross-reference. All 1,127 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 20 adds 10 UNESCO-attributed candidates for the existing Hill Forts concept; Batch 19 adds 26 candidates across five pre-existing concepts.
 
 ### Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
@@ -344,3 +344,8 @@ Added 25 source-attributed Hindi Q&A drafts under five previously empty existing
 ## 2026-12-10 — Batch 19 parallel Rajasthan content increment
 
 Added 26 source-attributed Hindi question-answer drafts to five existing previously empty concepts: Census 2011 basics (5), Municipal Corporation & Council (6), District Administration (5), Mewar School of Painting (5), and Employment & Skill Development (5). The offline bundle now contains **1,117 unique candidates**: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate-bearing concepts: **121/137**; still empty: **16**; CSV references: **1,118**. Exact normalized question-stem collisions across all 1,117 items: zero. All 26 remain NEEDS_REVIEW. Constitution and district-gazetteer page images were checked; census data was checked against the Rajasthan Medical & Health Department HTML table; RBSE PDF text was searchable but its screenshot was inaccessible. No live DB query/import, official exam-syllabus approval, PYQ claim or VERIFIED promotion occurred. See [Batch 19 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md).
+
+
+## 2026-12-10 — Batch 20: Hill Forts of Rajasthan
+
+Added 10 UNESCO-source-attributed Hindi Q&A drafts under the existing Art & Culture → Architecture & Heritage → Hill Forts concept. All remain NEEDS_REVIEW. Offline total: **1,127**; Art & Culture: **150**; candidate-bearing concepts: **122/137**; 15 remain empty; CSV references: **1,128**. No new concept, live DB write, independent approval, PYQ or VERIFIED promotion. See [Batch 20 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-20.md) and [Hill Forts study note](study-notes/rajasthan-art-culture/architecture-and-heritage.md).
