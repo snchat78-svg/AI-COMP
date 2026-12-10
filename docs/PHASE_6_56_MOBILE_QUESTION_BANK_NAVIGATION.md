@@ -120,5 +120,5 @@ See [zero One-Liner diagnosis](PHASE_6_56_ZERO_ONE_LINER_DIAGNOSIS_HINDI.md).
 ## 2026-12-10 — Phase 6.56 Batch 21 parallel content
 
 - Added 10 Revenue Administration and 8 Havelis Hindi Q&A candidates to existing offline concepts; no API, taxonomy or test-engine change. See [Batch 21 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-21.md) and associated topic notes.
-- Full bundle/test totals: 1,145 unique candidates; parallel asset 590; Polity 161 / Art & Culture 158; 126/137 concepts populated and 11 empty. All new drafts are excluded from verified one-liner sync until independent approval.
+- Full bundle/test totals: 1,145 unique candidates; parallel asset 590; Polity 161 / Art & Culture 158; 124/137 concepts populated and 13 empty. All new drafts are excluded from verified one-liner sync until independent approval.
 - Batch 21 exact-head CI is pending. Official exam syllabus mapping, independent review, live database parity and authenticated-device E2E remain open; Phase 6.57 must not start early.

@@ -882,7 +882,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
     assert len(rajasthan_rows) == 137
     assert sum(reference_counts) == 1146
     assert sum(count > 0 for count in reference_counts) == 124
-    assert sum(count == 0 for count in reference_counts) == 11
+    assert sum(count == 0 for count in reference_counts) == 13
 
     summary = "1,145 unique Hindi Q&A draft candidates"
     subject_summary = (
@@ -1474,4 +1474,5 @@ def test_2026_12_10_batch_21_revenue_and_haveli_candidates_use_existing_concepts
         assert row["seed_candidates_in_git"] == expected_count
         assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+
 

@@ -24,7 +24,7 @@ Topic notes: Revenue Administration note at docs/study-notes/rajasthan-polity-ad
 - Exact normalized question-stem collisions against the previous 1,127 candidates and within this batch: zero; full-bundle test enforces uniqueness.
 - Parallel Rajasthan draft asset: 590 entries.
 - Combined offline bundle: 1,145 unique candidates — History 555, Geography 164, Polity & Administration 161, Art & Culture 158, Economy 107.
-- Candidate-bearing concepts: 126/137; remaining empty concepts: 11; CSV references: 1,146 (one pre-existing related-concept cross-reference).
+- Candidate-bearing concepts: 124/137; remaining empty concepts: 11; CSV references: 1,146 (one pre-existing related-concept cross-reference).
 - All 18 records remain NEEDS_REVIEW; live database remains NOT_QUERIED_LIVE_DB. These are not PYQs and not independently verified records.
 - No production database write, migration/import, learner-account data, official exam-syllabus approval or answer-key extraction occurred.
 
