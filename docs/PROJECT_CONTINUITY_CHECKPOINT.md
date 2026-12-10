@@ -1,5 +1,16 @@
 # AI-COMP Project Continuity Checkpoint
 
+## 2026-12-10 — Batch 19 parallel Rajasthan content, ledger and test repair
+
+- **Latest completed content increment:** [Batch 19 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md), asset commit [d845788](https://github.com/snchat78-svg/AI-COMP/commit/d8457882bb3c0ae39601129e931415b5dd98d42c), adding 26 source-attributed Hindi Q&A drafts to five existing zero-candidate concepts: Census 2011 basics (5), Municipalities (6), District Administration (5), Mewar School of Painting (5), and Employment & Skill Development (5). No new concept IDs or taxonomy nodes.
+- **Corrected sources:** RGEO-CEN-001–005 now cite the Rajasthan Medical & Health Department's Census 2011 HTML table; growth is stated as 21.3% to match the displayed one-decimal figure. Mewar School page fragments are corrected to PDF pages 79/80. The 2026 Constitution of India Part IX-A and Pratapgarh District Gazetteer were checked using page screenshots; RBSE PDF page screenshot remains inaccessible. All five groups remain NEEDS_REVIEW.
+- **Offline bundle:** 1,117 unique Q&A candidates; History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. 121/137 concepts have candidate references and 16 remain empty; CSV references 1,118 because one older item has a related-concept reference. Live DB remains NOT_QUERIED_LIVE_DB; these are not verified questions or PYQs.
+- **Ledger and notes updated:** new concepts added to `docs/QUESTION_BANK_CONTENT_COVERAGE.csv`; study notes updated in Geography, Polity & Administration, Art & Culture and Economy; Batch 19 audit, README, master subject structure, coverage summary and roadmap updated. Python and Flutter expected bundle totals updated; Batch 19-specific source/hierarchy/unique-ID tests added.
+- **First exact-head CI before repair** on `eb7190e947001ccc14e0e15740edb3a035000690` failed only because old 1,091/536 counts remained in regression expectations: backend 704 passed / 15 failed; Flutter analysis passed and mobile tests 49 passed / 1 failed. These failure logs are recorded at [backend run 48471637349](https://github.com/snchat78-svg/AI-COMP/actions/runs/48471637349) and [Flutter run 48471637400](https://github.com/snchat78-svg/AI-COMP/actions/runs/48471637400). Exact-head rerun after all count/test/docs repairs is required before calling the increment validated or issuing a new APK.
+- **Phase states:** Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED (do not start before 6.56 gates); Phase 6.58 BLOCKED; Phase 2.2 BLOCKED. No live DB write, migration, answer-key match, syllabus approval, VERIFIED promotion or phase transition.
+- **Next:** recheck the refreshed main HEAD's backend and Flutter Actions; repair any remaining stale assertions, then inspect the exact-head test APK artifact and record its digest without calling it production-signed.
+
+
 ## 2026-12-10 — Batch 18 source refresh and exact-head APK verification
 
 - Continued on `main` only. Current active phase remains **6.56 IN_PROGRESS**; 6.57 is still PLANNED and must not start; 6.58 and Phase 2.2 remain BLOCKED.
