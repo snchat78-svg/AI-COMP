@@ -1526,3 +1526,12 @@ Prepared 36 new candidates across five previously empty concepts: Rathore dynast
 - Backend: [48324804350](https://github.com/snchat78-svg/AI-COMP/actions/runs/48324804350), 719 passed, 14 warnings, API image build passed.
 - Flutter: [48324804672](https://github.com/snchat78-svg/AI-COMP/actions/runs/48324804672), analysis + 50 mobile tests passed; release APK build was still running. Artifact verification/upload not yet confirmed.
 - Do not report a new APK artifact until the latest run lists it and its digest. Prior Batch 17 APK is not this source SHA.
+
+
+## 2026-12-10 — Batch 19 exact-head CI rerun status
+
+- Latest regression/doc fix commit: `bd80f1b78b00455bdcba1d0b2212c97963b9c9fe` (formats the canonical snapshot assertion as `1,117`). Backend exact-head run [48474578393](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474578393) has been created and is still in progress/initialization; pytest and API image build have not yet completed, so no backend pass is claimed.
+- Flutter exact content/test head `e141f3592cff0dfe2a460c70b0a0685ccd530857`: Dart analysis passed and all **50 mobile tests passed**. Release-mode APK build is still running in [48474357999](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474357999); verification and upload are pending; no new APK artifact is yet confirmed. The real Firebase distributable gate was skipped, so only a CI test APK can be claimed if artifact upload succeeds.
+- The preceding exact-head backend run [48474411476](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474411476) passed 719 tests / 14 warnings but failed one documentation snapshot assertion because the test expected `1117` while the canonical docs format `1,117`. The assertion is now corrected; rerun pending.
+- Batch 19 remains 26 NEEDS_REVIEW drafts, no production DB, migration, PYQ or VERIFIED content changed. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED.
+- Next: confirm run 48474578393 completes with all backend tests and API image build, then verify the APK artifact from run 48474357999.
