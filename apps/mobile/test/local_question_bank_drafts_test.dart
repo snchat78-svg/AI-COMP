@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 562);
+    expect(parallel.length, 572);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1117);
+    expect(399 + historyParallel.length + parallel.length, 1127);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -78,7 +78,7 @@ void main() {
     expect(subjectCounts, {
       'राजस्थान भूगोल': 164,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 151,
-      'राजस्थान कला एवं संस्कृति': 140,
+      'राजस्थान कला एवं संस्कृति': 150,
       'राजस्थान अर्थव्यवस्था': 107,
     });
 
@@ -90,6 +90,7 @@ void main() {
         for (var n = 1; n <= 5; n++) 'RPO-DIS-${n.toString().padLeft(3, '0')}': 'jankalyanfile.rajasthan.gov.in',
         for (var n = 1; n <= 5; n++) 'RAC-MEW-${n.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
         for (var n = 1; n <= 5; n++) 'RECO-EMP-${n.toString().padLeft(3, '0')}': 'employment.livelihoods.rajasthan.gov.in',
+        for (var n = 1; n <= 10; n++) 'RAC-HF-${n.toString().padLeft(3, '0')}': 'whc.unesco.org',
       },
     };
     for (final entry in expectedNewBatch.entries) {
@@ -188,6 +189,7 @@ void main() {
       for (var number = 1; number <= 6; number++) 'RGEO-SOIL-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 8; number++) 'RPO-SIC-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RAC-BHAV-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 10; number++) 'RAC-HF-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RECO-DT-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RGEO-NV-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RPO-RPSC-${number.toString().padLeft(3, '0')}',
