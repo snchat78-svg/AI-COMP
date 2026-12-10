@@ -2,7 +2,7 @@
 
 ## Current main offline snapshot — 2026-12-10
 
-The current main branch contains **1,145 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 161, Art & Culture 158, Economy 107. Candidate references appear in **124/137 concepts**; **11 concepts remain empty**. The CSV contains **1,146 concept references** because one existing candidate has a related-concept cross-reference. All 1,145 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 21 adds 10 Revenue Administration and 8 Havelis candidates; Batch 20 adds 10 Hill Forts candidates; Batch 19 adds 26 candidates across five pre-existing concepts.
+The current main branch contains **1,145 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 161, Art & Culture 158, Economy 107. Candidate references appear in **124/137 concepts**; **13 concepts remain empty**. The CSV contains **1,146 concept references** because one existing candidate has a related-concept cross-reference. All 1,145 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 21 adds 10 Revenue Administration and 8 Havelis candidates; Batch 20 adds 10 Hill Forts candidates; Batch 19 adds 26 candidates across five pre-existing concepts.
 
 ### Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 

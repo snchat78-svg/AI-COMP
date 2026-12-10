@@ -886,7 +886,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
 
     summary = "1,145 unique Hindi Q&A draft candidates"
     subject_summary = (
-        "History 555, Geography 164, Polity & Administration 151, "
+        "History 555, Geography 164, Polity & Administration 161, "
         "Art & Culture 158, Economy 107"
     )
     for relative_path in (
