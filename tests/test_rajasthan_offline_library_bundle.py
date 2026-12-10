@@ -867,8 +867,8 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
     } == {
         "राजस्थान इतिहास": 555,
         "राजस्थान भूगोल": 164,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 161,
-        "राजस्थान कला एवं संस्कृति": 158,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 171,
+        "राजस्थान कला एवं संस्कृति": 168,
         "राजस्थान अर्थव्यवस्था": 107,
     }
 
@@ -1046,7 +1046,7 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
     assert len(new_items) == 28
     assert len({item["one_liner_id"] for item in new_items}) == 28
     assert len(parallel) == 610
-    assert len([item for item in parallel if item["subject"] == "राजस्थान कला एवं संस्कृति"]) == 158
+    assert len([item for item in parallel if item["subject"] == "राजस्थान कला एवं संस्कृति"]) == 168
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     expected_counts = {
