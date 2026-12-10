@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-09",
-  "description": "Offline Rajasthan study-library source-attributed Hindi Q&A drafts. All entries remain NEEDS_REVIEW until independent review; this bundle is not a verified PYQ dataset or proof of live database import. Batch 18 adds 25 drafts across five previously empty Rajasthan Geography concepts (non-metallic minerals, energy resources, tribes, transport corridors and urban centres).",
+  "generated_on": "2026-12-10",
+  "description": "Offline Rajasthan study-library source-attributed Hindi Q&A drafts. All entries remain NEEDS_REVIEW until independent review; this bundle is not a verified PYQ dataset or proof of live database import. Batch 18 includes 25 Geography drafts across five concepts; Batch 19 adds 26 drafts across five existing Census, Municipalities, District Administration, Mewar Painting and Employment concepts.",
   "items": [
     {
       "one_liner_id": "KALB-004",
