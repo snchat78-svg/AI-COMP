@@ -1003,3 +1003,13 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Flutter [48324804672](https://github.com/snchat78-svg/AI-COMP/actions/runs/48324804672) passed Dart analysis and **50 mobile tests**, including the RSSB official-paper empty-state link test. The release-mode APK build was still running when this roadmap was updated; no artifact verify/upload is claimed yet.
 - This CI verifies the app changes and content bundle but does not verify a live learner sign-in, deployed question DB, RSSB paper PDF retrieval, final-key matching, or topic-mapped PYQ availability.
 - Continue Phase 6.56. Next priority: confirm APK artifact, then retrieve official paper/key bytes through approved protected workflow, extract numbered questions, match the final key and map question-specific canonical concepts. All Batch 18 candidates remain NEEDS_REVIEW; no 6.57 transition.
+
+
+## 2026-12-10 — Phase 6.56 Batch 19 parallel Rajasthan content increment
+
+- Added 26 Hindi source-attributed One-Liner Q&A drafts to five pre-existing empty concepts: Census 2011 basics (5), Municipal Corporation & Council (6), District Administration (5), Mewar School of Painting (5), and Employment & Skill Development (5). No new taxonomy IDs or hierarchy rows.
+- Rechecked sources: Rajasthan Medical & Health Department Census 2011 table; Constitution of India 2026 Part IX-A; Rajasthan District Gazetteers, Pratapgarh pp.469–471; RBSE Class X *History and Culture of Rajasthan* pp.68–69; Rajasthan Employment Wing EEMS functions page. Constitution and Gazetteer screenshots were reviewed; RBSE page image retrieval failed, so its visual QA remains open.
+- Corrected Census 2011 growth value from 21.31 to the source table's rounded 21.3 percent. All demographic facts remain explicitly dated 2011.
+- Exact normalized question stems are unique against the previous 1,091 and within the 26-item batch. Bundle totals now **1,117** unique: History 555, Geography 164, Polity 151, Art & Culture 140, Economy 107; 121/137 concepts now have candidates, 16 remain empty; CSV references 1,118. All 26 remain NEEDS_REVIEW.
+- GitHub first exact-head checks exposed stale bundle-count assertions (backend 15 failures with 704 passes; Flutter 49 passes/1 failure). These failures are stale expected counts after the content increment; the regression tests and ledger snapshots are being synchronized before rerunning.
+- No production DB write, live migration, verified promotion, PYQ creation, exam-specific official-syllabus mapping or phase transition. Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains PLANNED; Phase 6.58 and Phase 2.2 remain BLOCKED.
