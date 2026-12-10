@@ -1,8 +1,8 @@
 # AI-COMP One-Liner Content Coverage — Permanent Requirement
 
-## Current main offline snapshot — 2026-12-08
+## Current main offline snapshot — 2026-12-10
 
-The current main branch contains **1091 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 159, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **116/137 concepts**; **21 concepts remain empty**. The CSV contains 1092 concept references because one pre-existing candidate has a related-concept cross-reference. All 1091 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts. Batch 18 adds 25 candidates across five existing Rajasthan Geography concepts; see [Batch 18 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-18.md) and [source preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-18-SOURCE-PREFLIGHT.md).
+The current main branch contains **1,117 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate references appear in **121/137 concepts**; **16 concepts remain empty**. The CSV contains **1,118 concept references** because one existing candidate has a related-concept cross-reference. All 1,117 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 19 adds 26 candidates across five pre-existing concepts; see [Batch 19 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md).
 
 ### Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
@@ -339,3 +339,8 @@ The complete normalized question-stem audit across the prior 1,041 candidates an
 ## 2026-12-09 — Batch 18 five-concept Geography increment
 
 Added 25 source-attributed Hindi Q&A drafts under five previously empty existing concepts: Non-Metallic Minerals, Energy Resources, Tribes & Distribution, Transport Corridors and Urban Centres (5 each). Offline inventory is **1,091 unique candidates**; Geography 159; candidate-bearing concepts 116/137; 21 still empty; CSV references 1,092. All records remain NEEDS_REVIEW; live DB is NOT_QUERIED_LIVE_DB. Exact normalized stem collisions against the previous 1,066 candidates and within Batch 18: zero. See [Batch 18 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-18.md) and [source preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-18-SOURCE-PREFLIGHT.md).
+
+
+## 2026-12-10 — Batch 19 parallel Rajasthan content increment
+
+Added 26 source-attributed Hindi question-answer drafts to five existing previously empty concepts: Census 2011 basics (5), Municipal Corporation & Council (6), District Administration (5), Mewar School of Painting (5), and Employment & Skill Development (5). The offline bundle now contains **1,117 unique candidates**: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate-bearing concepts: **121/137**; still empty: **16**; CSV references: **1,118**. Exact normalized question-stem collisions across all 1,117 items: zero. All 26 remain NEEDS_REVIEW. Constitution and district-gazetteer page images were checked; census data was checked against the Rajasthan Medical & Health Department HTML table; RBSE PDF text was searchable but its screenshot was inaccessible. No live DB query/import, official exam-syllabus approval, PYQ claim or VERIFIED promotion occurred. See [Batch 19 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md).
