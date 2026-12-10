@@ -90,3 +90,29 @@
 - [ ] RPSC, निर्वाचन आयोग, सूचना आयोग, लोकायुक्त और मानवाधिकार आयोग के गठन/कार्य/नियुक्ति/कार्यकाल की पृथक जाँच।
 - [ ] लाइव प्रश्न-बैंक में समान concept/language के semantic duplicate की जाँच।
 - [ ] स्वतंत्र reviewer की स्वीकृति; उसके बिना VERIFIED न करें।
+
+
+## 5. स्थानीय स्वशासन — नगर निगम एवं नगर परिषद
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्थायी Concept ID | प्रमाण |
+|---|---|---|---|---|
+| RPO-MUN-001 | संविधान के अनुच्छेद 243Q के अनुसार ग्रामीण से शहरी क्षेत्र में संक्रमण वाले क्षेत्र के लिए कौन-सी नगरीय संस्था गठित की जाती है? | नगर पंचायत। | `catalog.rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council` | भारत का संविधान, Part IX-A, Article 243Q(1)(a), मुद्रित पृ.127। |
+| RPO-MUN-002 | अनुच्छेद 243Q के अनुसार छोटे नगरीय क्षेत्र के लिए कौन-सी संस्था गठित की जाती है? | नगरपालिका परिषद (Municipal Council)। | वही concept | Article 243Q(1)(b), मुद्रित पृ.127। |
+| RPO-MUN-003 | अनुच्छेद 243Q के अनुसार बड़े नगरीय क्षेत्र के लिए कौन-सी संस्था गठित की जाती है? | नगर निगम (Municipal Corporation)। | वही concept | Article 243Q(1)(c), मुद्रित पृ.127। |
+| RPO-MUN-004 | अनुच्छेद 243S के अनुसार किस जनसंख्या वाली नगरपालिका में वार्ड समितियाँ गठित की जानी चाहिए? | तीन लाख या उससे अधिक जनसंख्या वाली नगरपालिका में। | वही concept | Article 243S(1), मुद्रित पृ.129। |
+| RPO-MUN-005 | अनुच्छेद 243T के अनुसार नगरपालिका में सीधे निर्वाचन से भरी जाने वाली कुल सीटों में महिलाओं के लिए कम-से-कम कितना आरक्षण है? | कम-से-कम एक-तिहाई सीटें। | वही concept | Article 243T(3), मुद्रित पृ.130; संवैधानिक न्यूनतम। |
+| RPO-MUN-006 | अनुच्छेद 243U के अनुसार नगरपालिका का सामान्य कार्यकाल कितना होता है? | पहली बैठक के लिए निर्धारित तारीख से पाँच वर्ष, जब तक उसे पहले भंग न किया जाए। | वही concept | Article 243U(1), मुद्रित पृ.130। |
+
+**स्रोत:** भारत का संविधान, विधायी विभाग, 2026 pocket edition (10 सितम्बर 2026 तक यथाविद्यमान), Part IX-A. URL: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf. पृष्ठ 127, 129 और 130 की image-level जाँच की गई। राजस्थान के वर्तमान नगरपालिका अधिनियम/नियमों से अलग मिलान और स्वतंत्र समीक्षा लंबित।
+
+## 6. प्रशासन एवं कानून — जिला प्रशासन
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्थायी Concept ID | प्रमाण |
+|---|---|---|---|---|
+| RPO-DIS-001 | राजस्थान जिला गजेटियर के अनुसार जिला स्तर पर राजस्व प्रशासन का प्रमुख कौन होता है? | जिला कलेक्टर। | `catalog.rajasthan_polity_and_administration_administration_and_law_district_administration` | *Rajasthan District Gazetteers, Pratapgarh*, printed p.469, “Office of the Collectorate”. |
+| RPO-DIS-002 | जिला मजिस्ट्रेट के रूप में जिला कलेक्टर की प्रमुख जिम्मेदारी क्या है? | जिले में कानून-व्यवस्था बनाए रखना। | वही concept | मुद्रित पृ.470, “Role of the District Collector as a District Magistrate”. |
+| RPO-DIS-003 | जिला गजेटियर के अनुसार जिला कोषागार का प्रभारी/पर्यवेक्षक कौन होता है? | जिला कलेक्टर; कोषाधिकारी उसके पर्यवेक्षण और मार्गदर्शन में कार्य करते हैं। | वही concept | मुद्रित पृ.470, “Supervision of the District Treasury”. |
+| RPO-DIS-004 | जिले में जिला निर्वाचन अधिकारी (DEO) के रूप में किस अधिकारी को नामित किया जाता है? | जिला कलेक्टर। | वही concept | मुद्रित पृ.470–471, “Role in the Elections”. |
+| RPO-DIS-005 | जिला आपदा प्रबंधन समिति (DDMC) की अध्यक्षता कौन करता है? | जिला कलेक्टर। | वही concept | मुद्रित पृ.469, Collectorate role / DDMC paragraph. |
+
+**स्रोत:** *Rajasthan District Gazetteers, Pratapgarh*, Chapter 9, printed pp.469–471. URL: https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/DepartmentMaster/100/2023/Sep/30409/10029201987-d010-4bcc-895c-4381c94369f0.pdf. सभी उद्धृत पृष्ठों के screenshots देखे गए। यह district-gazetteer विवरण है; वर्तमान statewide legal applicability और स्वतंत्र review अभी बाकी हैं।
