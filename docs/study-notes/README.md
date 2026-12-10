@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Current main snapshot — 2026-12-09:** 1091 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 159, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in 116/137 concepts; 21 remain empty (1092 CSV references because one related-concept cross-reference remains). All 1091 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 18 adds 25 source-attributed drafts across five previously empty Rajasthan Geography concepts. See [Batch 18 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-18.md) and [Batch 18 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-09-18-SOURCE-PREFLIGHT.md).
+**Current main snapshot — 2026-12-10:** 1,117 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 151, Art & Culture 140, Economy 107. Candidate references appear in 121/137 concepts; 16 remain empty (1,118 CSV references because one existing candidate has a related-concept cross-reference). All 1,117 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 19 adds 26 source-attributed Q&A candidates across five previously empty existing concepts; see [Batch 19 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-19.md). Batch 18 source refresh remains documented separately.
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
@@ -322,3 +322,4 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 
 
 **Current content proposal:** [PR #156](https://github.com/snchat78-svg/AI-COMP/pull/156) — 28 drafts for Kishangarh and Bandhej/Lahariya; all NEEDS_REVIEW and awaiting exact-head checks/review.
+
