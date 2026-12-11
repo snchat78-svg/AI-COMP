@@ -153,3 +153,10 @@ Coverage checklist:
 **Primary official sources:** Rajasthan Tourism — [Bundi](https://www.tourism.rajasthan.gov.in/bundi.html), heading “84 Pillared Cenotaph”; [Alwar](https://www.tourism.rajasthan.gov.in/alwar.html), heading “Moosi Maharani ki Chhatri”; [Jaipur](https://www.tourism.rajasthan.gov.in/jaipur.html), heading “Gaitore (Memorials of Kings)”; [Jodhpur](https://www.tourism.rajasthan.gov.in/jodhpur.html), heading “Jaswant Thada”. Each record captures the exact heading in its evidence locator.
 
 **Coverage checklist:** 84 Pillared Cenotaph, Moosi Maharani ki Chhatri, Gaitore and Jaswant Thada identity/features — drafted. Other ruler cenotaph groups, inscriptions, dates, patrons, conservation and management — further official source research required. Independent reviewer audit and exam-specific mapping — pending.
+
+
+## राजस्थानी बोलियाँ — Batch 25
+
+- Concept: `catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_dialects`; 22 Hindi Q&A candidates RAC-DIA-001–022.
+- Source: RBSE Class X *History and Culture of Rajasthan*, Chapter 9, printed pp.121–122 / PDF pages 131–132: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=131.
+- See [Language, Tribes & Traditions](language-tribes-and-traditions.md). Visual page QA and independent review remain pending.

@@ -2,6 +2,15 @@
 
 Chronological record of bounded development increments. Canonical phase status is in [PHASE_REGISTRY.md](PHASE_REGISTRY.md); the current resume point is in [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md).
 
+## 2026-12-11 — Batch 25: Rajasthan dialects, statutory tribe-list classification and public finance (Phase 6.56)
+
+- Added 46 Hindi drafts to existing concepts: dialects 22, Bhil 2, Meena 2, Garasia 2, Public Finance 18. No taxonomy additions; all NEEDS_REVIEW.
+- Sources: RBSE Class X Chapter 9 pp.121–122; Rajasthan SJE official Scheduled Tribes list cross-checked Ministry of Tribal Affairs 2024 list; Rajasthan Finance Department Budget at a Glance 2026–27 pp.40–41. Numeric items date-stamped B.E. 2026–27. PDF screenshot retrieval inaccessible; no visual QA/independent review claim.
+- Offline inventory: 1,275, subjects 555/164/201/230/125; 135/137 populated, two empty; CSV refs 1,276. No live DB/PYQ update.
+- Batch 24 corrected exact-head validation passed on `ced02a3`: backend 725 tests/14 warnings + API image; Flutter analysis/51 tests/release test APK verification/upload. Artifact `16487548215`, Firebase signing gate skipped. Batch25 exact-head CI/APK pending.
+
+
+
 ## 2026-12-11 — Batch 24 exact-head CI correction
 
 - Backend run [48715648154](https://github.com/snchat78-svg/AI-COMP/actions/runs/48715648154) executed **725 tests: 724 passed, one failed**, due the regression checking the old coverage-summary literal `1,195`. Updated the literal to current 1,229; trigger and verify a fresh run before considering backend green. API image build was skipped after pytest failed.

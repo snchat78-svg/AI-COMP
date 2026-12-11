@@ -1,4 +1,16 @@
-## 2026-12-11 — Batch 24: Temples and Chhatris; count-regression repair
+## 2026-12-11 — Batch 25: Dialects, official tribe-list classification and public finance
+
+- Live main base HEAD: `ced02a32b4bb74141d9c400da9c8f255ff266ce3`; no new branch or PR created/used.
+- Batch 24 corrected-head CI on `ced02a3`: backend [48715863127](https://github.com/snchat78-svg/AI-COMP/actions/runs/48715863127) passed 725 tests / 14 warnings and API image; Flutter [48715863265](https://github.com/snchat78-svg/AI-COMP/actions/runs/48715863265) passed Dart analysis, 51 tests, release test APK build, verification and upload. Artifact [16487548215](https://github.com/snchat78-svg/AI-COMP/actions/runs/48715863265/artifacts/16487548215), ZIP digest `d9f5c455ff27c028fa306fbfa3096619f8c0cb09969f9ec0e28bac4f47266dcc`; extracted APK SHA-256 `6bb382d7e2bc2bdb3a6515533ce34bdcce7be45b4766024fb55e780793b2caf5`. Firebase signing gate skipped; CI test APK only.
+- Batch 24 AI-assisted source text cross-check supports RBSE temple and official Tourism chhatri facts; screenshot retrieval remained inaccessible. This is not independent reviewer sign-off; all 34 remain NEEDS_REVIEW. See [Batch 24 source QA](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-24-SOURCE-QA.md).
+- Added 46 Batch 25 candidates to existing concepts: dialects 22; Bhil 2; Meena 2; Garasia 2; Public Finance 18. All NEEDS_REVIEW.
+- Offline total 1,275; subjects 555/164/201/230/125; 135/137 candidate-bearing; 2 empty; CSV refs 1,276. Git/offline only, not live DB or PYQs.
+- Sources: RBSE Class X Chapter 9 pp.121–122; Rajasthan SJE Scheduled Tribes webpage, cross-checked with Ministry 2024 list; Finance Department Budget at a Glance 2026–27 pp.40–41. Budget figures explicitly B.E. 2026–27. PDF screenshot endpoints inaccessible; no visual QA or independent approval claimed.
+- No official question-paper bytes/final-key pair fetched; Phase 2.2 blocked. No live DB writes, migrations, secrets, reviewer credentials, or VERIFIED/PYQ promotion.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+- **Next single task:** independently review Batch 24–25 source, facts, Hindi and concept mappings. Preserve NEEDS_REVIEW until approved; then continue the two empty concepts (Traditional Dress & Ornaments; Saints & Sects).
+
+## Historical Batch 24 checkpoint — superseded by the Batch 25 handoff
 
 - Re-read the live registry, roadmap, continuity policy, coverage CSV/assets, study-note hierarchy, open PRs, main HEAD and exact-head Actions before writing. Base main HEAD: `31c25a24452ef4b04d49e0de9051ac5355b2778a`; continued on main only. No branch/PR created or used.
 - Added 34 source-attributed Hindi drafts to two existing empty Art & Culture concepts: मंदिर (19, RAC-TEM-001–019) and छतरियाँ एवं स्मारक (15, RAC-CHH-001–015). Existing 137-concept hierarchy reused.

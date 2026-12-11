@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 674);
+    expect(parallel.length, 720);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1229);
+    expect(399 + historyParallel.length + parallel.length, 1275);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -78,8 +78,8 @@ void main() {
     expect(subjectCounts, {
       'राजस्थान भूगोल': 164,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 201,
-      'राजस्थान कला एवं संस्कृति': 202,
-      'राजस्थान अर्थव्यवस्था': 107,
+      'राजस्थान कला एवं संस्कृति': 230,
+      'राजस्थान अर्थव्यवस्था': 125,
     });
 
 
@@ -103,6 +103,11 @@ void main() {
         for (var n = 16; n <= 20; n++) 'RPO-WCC-${n.toString().padLeft(3, '0')}': 'indiacode.nic.in',
         for (var n = 1; n <= 19; n++) 'RAC-TEM-${n.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
         for (var n = 1; n <= 15; n++) 'RAC-CHH-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
+        for (var n = 1; n <= 22; n++) 'RAC-DIA-${n.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
+        for (var n = 1; n <= 2; n++) 'RAC-BHIL-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
+        for (var n = 1; n <= 2; n++) 'RAC-MEE-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
+        for (var n = 1; n <= 2; n++) 'RAC-GAR-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
+        for (var n = 1; n <= 18; n++) 'RECO-PF-${n.toString().padLeft(3, '0')}': 'finance.rajasthan.gov.in',
       },
     };
     for (final entry in expectedNewBatch.entries) {

@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना
 
-**2026-12-11 main snapshot:** Batch 24 updates the offline Rajasthan bundle to **1,229 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 201, Art & Culture 202, Economy 107. Candidate references appear in 130/137 concepts and 7 remain empty. The CSV has 1,230 references because one existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 24 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-24.md).
+**2026-12-11 main snapshot:** Batch 25 updates the offline Rajasthan bundle to **1,275 unique Hindi Q&A draft candidates** across 5 subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 201, Art & Culture 230, Economy 125. Candidate references appear in 135/137 concepts and 2 remain empty. The CSV has 1,276 references because one existing candidate carries a related-concept cross-reference. All remain NEEDS_REVIEW; these are Git/offline drafts, not PYQs or verified live database records. See [Batch 25 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-25.md).
 
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 09 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
@@ -456,3 +456,9 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 - बावड़ियाँ: existing concept `catalog.rajasthan_art_and_culture_architecture_and_heritage_stepwells` के अंतर्गत 10 Hindi Q→A candidates; मुख्य संदर्भ Rajasthan Tourism का Chand Baori, Abhaneri page.
 - Detailed notes: [Police Administration](rajasthan-polity-administration/police-administration.md), [Architecture and Heritage — Chand Baori](rajasthan-art-culture/architecture-and-heritage.md), and [Batch 22 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md).
 - No taxonomy IDs changed; all candidates remain NEEDS_REVIEW. Other stepwells and police-administration knowledge points remain open for source research and independent review.
+
+
+## Batch 25 current notes
+
+- [Language, Tribes & Traditions](rajasthan-art-culture/language-tribes-and-traditions.md): dialect and official-list classification drafts; no unsupported cultural generalisations.
+- [Public Finance](rajasthan-economy/public-finance.md): Finance Department definitions and FY 2026–27 B.E. estimates.

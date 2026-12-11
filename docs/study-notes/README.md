@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Current main snapshot — 2026-12-11:** 1,229 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 201, Art & Culture 202, Economy 107. Candidate references appear in 130/137 concepts; 7 remain empty (1,230 CSV references because one existing candidate has a related-concept cross-reference). All 1,229 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 24 adds 19 temple and 15 chhatri/cenotaph drafts; see [Batch 24 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-24.md) and [Architecture and Heritage](rajasthan-art-culture/architecture-and-heritage.md).
+**Current main snapshot — 2026-12-11:** 1,275 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 201, Art & Culture 230, Economy 125. Candidate references appear in 135/137 concepts; 2 remain empty (1,276 CSV references because one existing candidate has a related-concept cross-reference). All 1,275 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 25 adds 46 drafts across five existing concepts; see [Batch 25 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-25.md), [Language/Tribes notes](rajasthan-art-culture/language-tribes-and-traditions.md), and [Public Finance notes](rajasthan-economy/public-finance.md).
 
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
@@ -348,3 +348,10 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - [Police Administration](rajasthan-polity-administration/police-administration.md): 10 Hindi Q→A drafts mapped to the existing Police Administration concept using the Rajasthan Police Act, 2007.
 - [Chand Baori / Stepwells](rajasthan-art-culture/architecture-and-heritage.md): 10 Hindi Q→A drafts mapped to the existing Stepwells concept using Rajasthan Tourism.
 - [Batch 22 source and duplicate audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-10-22.md). No new taxonomy IDs; all records remain NEEDS_REVIEW.
+
+
+## Batch 25 study-note links
+
+- [Language, Tribes & Traditions](rajasthan-art-culture/language-tribes-and-traditions.md): dialect and limited official scheduled-tribe list drafts; all NEEDS_REVIEW.
+- [Public Finance](rajasthan-economy/public-finance.md): dated FY 2026–27 B.E. data; all NEEDS_REVIEW.
+- [Batch 24 source QA](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-24-SOURCE-QA.md): text cross-check only; visual/independent QA pending.
