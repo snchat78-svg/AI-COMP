@@ -1,5 +1,17 @@
 # AI-COMP Work Log
 
+## 2026-12-11 — Batch 26 exact-head validation and Batch 27 source preflight
+
+- Current main code/test HEAD before this documentation sync: `f1a00bf43ccd9bcc85319437dc07162dbf06dc7b`; a subsequent docs-only commit `a73745e19a77862f736541b0ceef460fb7ccebfe` recorded the CI/APK validation. Batch 26 adds 40 Hindi drafts `RAC-DRESS-001–040` under the existing traditional-dress-and-ornaments concept; total offline inventory is 1,315, with 136/137 concepts candidate-bearing and only “संत एवं संप्रदाय” empty. All drafts remain `NEEDS_REVIEW`.
+- Backend exact-head run [48738371045](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738371045): **727 passed / 14 warnings**; API container image build succeeded. The printed-page locator correction is test-only.
+- Flutter run [48738113031](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738113031): Dart analysis + **51 mobile tests** passed; release-mode CI APK built and uploaded as artifact [16498390921](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738113031/artifacts/16498390921), ZIP SHA-256 `8a233607ba21d6f225189ae85bd1c5fbbbde7f586dfe9db3b35e54182bdb70e6`. Firebase distributable signing was skipped; do not describe this artifact as a production-signed APK.
+- RBSE PDF text was searchable, but the direct PDF download and page-image rendering for Chapter 4 printed pp.59–64 remained inaccessible. Visual QA/independent approval is still outstanding; no status promotion, live DB write, migration or PYQ claim.
+- Prepared [Batch 27 source preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md) for the existing “संत एवं संप्रदाय” concept using RBSE Class X Chapter 2, printed pp.36–47. Preparatory documentation only; no Batch 27 candidate data or taxonomy was added.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+**Next:** clear Batch 26 page-image/source review; only then draft Batch 27 candidates from the preflight. Reuse the current concept ID; run exact ID/stem/source/status and asset/CSV regression checks; validate backend + Flutter on the exact main SHA. Do not repeat Batch 26, advance 6.57, or start Indian GK.
+
+
 Chronological record of bounded development increments. Canonical phase status is in [PHASE_REGISTRY.md](PHASE_REGISTRY.md); the current resume point is in [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md).
 
 ## 2026-12-11 — Batch 25 exact-head regression correction

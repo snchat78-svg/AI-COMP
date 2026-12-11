@@ -8,6 +8,16 @@ The current main branch contains **1,315 unique Hindi Q&A draft candidates** acr
 
 Added 40 Hindi source-located drafts to the existing traditional dress and ornaments concept (RAC-DRESS-001–040). All NEEDS_REVIEW. See [Batch 26 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26.md) and [topic notes](study-notes/rajasthan-art-culture/traditional-dress-and-ornaments.md). RBSE printed pp.59–64 text was checked; page-image QA and independent review remain open. No live DB/PYQ promotion.
 
+
+## 2026-12-11 — Batch 26 review gate and next Rajasthan concept
+
+Batch 26's 40 candidates (`RAC-DRESS-001–040`) bring the offline total to **1,315** (History 555, Geography 164, Polity & Administration 201, Art & Culture 270, Economy 125); **136/137** concepts have candidates and the only empty concept is **संत एवं संप्रदाय**. The exact-head backend CI passed **727 tests / 14 warnings** and built the API image; Flutter analysis and **51 tests** passed and the CI APK artifact was uploaded. The exact run IDs and artifact digest are recorded in the [continuity checkpoint](PROJECT_CONTINUITY_CHECKPOINT.md).
+
+The RBSE textbook text for Batch 26 is available, but the Chapter 4 page-image/download attempts for printed pp.59–64 remain inaccessible. The 40 entries therefore remain `NEEDS_REVIEW`; no independent visual approval, syllabus mapping, live DB parity, PYQ verification or production migration is claimed.
+
+A preparation-only source map for the sole empty existing concept is now available: [Batch 27 — Saints & Sects preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md). It uses RBSE Class X Chapter 2, printed pp.36–47, and adds no candidate data. Batch 27 content work must wait until the Batch 26 review gate is cleared. Phase 6.56 stays IN_PROGRESS; Phase 6.57 must not start.
+
+
 ## Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
 The preceding main snapshot contained **991 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **96/137 concepts**; **41 concepts remain empty**. The CSV contains 992 concept references because one existing candidate has a related-concept cross-reference. All 991 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts.

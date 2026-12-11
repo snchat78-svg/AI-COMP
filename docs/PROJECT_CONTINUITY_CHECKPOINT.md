@@ -1,3 +1,14 @@
+## 2026-12-11 — post-CI gate recheck and Batch 27 source preparation
+
+- Verified main HEAD before this handoff: `f1a00bf43ccd9bcc85319437dc07162dbf06dc7b`; a later CI/roadmap documentation commit `a73745e19a77862f736541b0ceef460fb7ccebfe` was already present before this sync. Main-only; no branch or PR.
+- Batch 26's corrected exact-head backend run [48738371045](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738371045) succeeded: **727 passed, 14 warnings**, API container image built. The earlier run on `0ae96d49` failed only because the regression's printed-page locator boundary was stale; commit `f1a00bf` corrected that test and the rerun passed.
+- Flutter source/test tree at `0ae96d49c31aa20016f0d8eea0390dabdae7ea20` remained unchanged by the backend-only correction. [Flutter run 48738113031](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738113031) passed Dart analysis and **51 tests**, built the release-mode CI APK and uploaded [artifact 16498390921](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738113031/artifacts/16498390921). ZIP SHA-256: `8a233607ba21d6f225189ae85bd1c5fbbbde7f586dfe9db3b35e54182bdb70e6`. This is a CI artifact; the Firebase distributable-signing gate was skipped and the signing certificate was not independently inspected.
+- Re-attempted direct PDF retrieval and page-image rendering for the RBSE Chapter 4 pages covering printed pp.59–64. The direct download/rendering attempts remained inaccessible. This does **not** satisfy visual QA; all 40 dress/ornament candidates remain `NEEDS_REVIEW`.
+- Parallel preparation only: added [Batch 27 Saints & Sects source preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md) for the existing empty concept `catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects`, based on the official RBSE Class X Chapter 2 (printed pp.36–47). No candidate was added to the bundle and no count/status changed.
+- Phase 6.56 remains `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 `BLOCKED`; Phase 2.2 `BLOCKED` at official-source reachability.
+
+**Next session, exact order:** (1) independently inspect Batch 26 page images and complete its source/completeness checklist; if page images remain unavailable, leave all entries `NEEDS_REVIEW` and record the blocker; (2) after the gate is cleared, implement the Batch 27 source-backed Hindi candidates using the preflight; (3) run unique-ID/stem, asset, CSV and Flutter/backend regression gates; (4) update this checkpoint, work log, coverage and phase registry with exact SHA/run IDs. Do not repeat Batch 26 content insertion, jump to Phase 6.57, or begin Indian GK.
+
 ## 2026-12-11 — Batch 26: Traditional dress and ornaments (Phase 6.56)
 
 - Base main HEAD: `100d7863f074f5338236ea8e9a62338af1fc8372`; main-only. No branch or PR created. Existing open PRs #146, #145 and #129 were inspected only.

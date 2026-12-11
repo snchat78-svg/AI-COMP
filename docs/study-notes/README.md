@@ -2,6 +2,9 @@
 
 **Current main snapshot — 2026-12-11:** 1,315 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 201, Art & Culture 270, Economy 125. Candidate references appear in 136/137 concepts; 1 Rajasthan concept remains empty (संत एवं संप्रदाय; 1,316 CSV references because one existing candidate has a related-concept cross-reference). All 1,315 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 26 adds 40 drafts to traditional dress and ornaments; see [Batch 26 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26.md), [Traditional dress and ornaments](rajasthan-art-culture/traditional-dress-and-ornaments.md), and [Batch 25 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-25.md).
 
+
+**Next empty Rajasthan concept — preparation only:** [Batch 27 source preflight: Saints & Sects](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md). Batch 26 page-image/independent review must be completed before candidate insertion; no Batch 27 rows are in the offline asset yet.
+
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
 **Canonical coverage policy:** [Question Bank Content Coverage](../QUESTION_BANK_CONTENT_COVERAGE.md)  
