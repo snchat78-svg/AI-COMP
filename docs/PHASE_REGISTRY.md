@@ -1,3 +1,11 @@
+## 2026-12-11 — Phase 6.56 remote review-pending lane test
+
+- Added a widget regression for the server-only pending-question path when the local offline bundle has no rows for the selected concept. It checks that the returned Hindi `NEEDS_REVIEW` Q&A and source evidence render in **अध्ययन नोट्स**, separate from VERIFIED questions.
+- Test-only commit [35be31c](https://github.com/snchat78-svg/AI-COMP/commit/35be31c3b48c58fdccd9d3b41594c221fd533b2b) initially failed one expectation because raw IDs are not shown in the learner UI; corrected in [d5fa330](https://github.com/snchat78-svg/AI-COMP/commit/d5fa3302fa187bf3605d5d05e50c8a45edee2afc) to assert visible source evidence. The failed first run is [48762427248](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762427248); do not count it as a pass.
+- Exact-head Flutter run [48762604597](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604597) passed analysis and all **54 mobile tests**; release-mode APK build remained in progress when recorded. APK artifact verification/upload not yet claimed.
+- Exact-head backend run [48762604587](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604587) passed pytest and API image build.
+- No Q&A, asset, status, DB, migration, quiz/PYQ eligibility or exam mapping changed. Phase 6.56 remains `IN_PROGRESS`; Batch 26 visual/reviewer gate stays open.
+
 ## 2026-12-11 — Phase 6.56 mobile loading-state fix validation
 
 - The pending-question loading UX fix is on main: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f); follow-up error/loading precedence correction [16c49fb](https://github.com/snchat78-svg/AI-COMP/commit/16c49fbba3b6830f7a679c51356c6b14e2b80000); regression coverage [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9) and [3ef5b8e](https://github.com/snchat78-svg/AI-COMP/commit/3ef5b8ecb1c9568ab30abe69751391c1f702030f).
