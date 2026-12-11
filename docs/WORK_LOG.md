@@ -1,5 +1,11 @@
 # AI-COMP Work Log — latest
 
+## 2026-12-11 — All-assets local study-note integration
+
+- Loader code commit f8b5692416a8c25882530a8b0cba9efcc5e73a82 reads all three offline JSON assets (399 + 156 + 760) and validates 1,315 IDs/source/status fields. Real-asset unit tests check all three bundles, the 40 Batch 26 records and a parallel-history candidate.
+- The first screen test failed on the study-note heading (51 passed, 1 failed); the next widget-test attempt awaited real bundle loading in the widget harness. The screen test now follows the established fixture path and is committed as 16a2e74573039ef749d5bbc042dc6df3ffd40211.
+- Exact-head backend run [48752207109](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207109) passed pytest and API container build. Flutter run [48752207023](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023) passed Dart analysis and mobile tests; APK build/verification/upload pending. Firebase production signing skipped.
+- This code changes only the study-note display path; no Q&A, NEEDS_REVIEW status, verified quiz pool, Previous Exam data or live DB changed.
 ## 2026-12-11 — Offline draft-depth audit and all-assets local study notes
 
 - Audited all 1,315 unique bundled rows and source/status metadata; five subject totals 555/164/201/270/125. All Hindi, HTTPS, non-empty evidence and NEEDS_REVIEW.

@@ -97,3 +97,8 @@ Do not show a named CET profile as mapped/ready until the official RSSB advertis
 
 At the audited main head, all three JSON assets were included in `pubspec.yaml`, and tests inspected the 760/156 parallel assets, but `LocalQuestionBankDrafts.loadForConcept()` read only the Chapter 2 asset (399 rows). The implementation follow-up in commit `f8b5692416a8c25882530a8b0cba9efcc5e73a82` changes the shared local loader to read all three assets and adds a topic-screen regression for `RAC-DRESS-001`. Exact-head Flutter/backend CI must pass before calling that integration validated.
 
+
+
+## 2026-12-11 — Mobile display follow-up
+
+The source-data audit remains read-only. The mobile loader implementation in [f8b5692](https://github.com/snchat78-svg/AI-COMP/commit/f8b5692416a8c25882530a8b0cba9efcc5e73a82) now reads all three previously bundled assets instead of Chapter 2 alone; [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211) adjusts the widget regression to test the rendering lane separately from real asset loading. All candidates remain NEEDS_REVIEW.

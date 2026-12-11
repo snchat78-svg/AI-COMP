@@ -1,3 +1,13 @@
+## 2026-12-11 — All-assets mobile study-note integration, exact-head tests
+
+- Main-only code commits: [f8b5692](https://github.com/snchat78-svg/AI-COMP/commit/f8b5692416a8c25882530a8b0cba9efcc5e73a82) loads all three offline draft assets (399 + 156 + 760 = 1,315); [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211) isolates the widget regression fixture.
+- Loader validates 1,315 globally unique IDs, Hindi language, non-empty Q&A/source evidence, HTTPS provenance and NEEDS_REVIEW status. The screen regression checks that an item from the dress-and-ornaments concept appears in the **अध्ययन नोट्स** lane. The separate bundle unit test loads real assets and verifies 40 Batch 26 records. No draft is promoted to VERIFIED or admitted to quiz/PYQ.
+- First widget attempt on f8b5692 failed because the test expected the screen heading but no notes were rendered; exact details are in [run 48750775997](https://github.com/snchat78-svg/AI-COMP/actions/runs/48750775997). The follow-up test on 16a2e74 uses the established primeForTests pattern for screen rendering while keeping the real multi-asset load in the unit test.
+- On exact SHA 16a2e74573039ef749d5bbc042dc6df3ffd40211, backend [run 48752207109](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207109) passed pytest and API container build. Flutter [run 48752207023](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023) passed Dart analysis and all mobile tests; release-mode test APK build and artifact verification/upload were still running at the time of this checkpoint. Firebase distributable-signing gate is skipped; no production-signed APK is claimed.
+- Offline inventory remains 1,315 unique NEEDS_REVIEW candidates; 137 canonical concepts; direct content exists in 135/137, with 28 concepts holding only 1–4 direct drafts, plus two with zero direct drafts (Saints & Sects; Chambal River). See [draft-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md).
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+**Next:** verify the APK artifact from run 48752207023. Then use the still-open Batch 26 printed-page visual/independent review gate. Only after its explicit sign-off may Batch 27 Saints & Sects candidates be inserted; follow with direct Chambal River candidates and expand the low-depth concepts. Do not advance Phase 6.57.
 ## 2026-12-11 — Offline draft-depth audit and all-assets mobile fallback
 
 - Read-only audit of the three offline JSON assets: 399 Chapter 2 + 156 History parallel + 760 parallel-subject records = 1,315 unique IDs. All are Hindi, HTTPS-sourced, evidence-bearing and `NEEDS_REVIEW`; no live DB question count was queried.

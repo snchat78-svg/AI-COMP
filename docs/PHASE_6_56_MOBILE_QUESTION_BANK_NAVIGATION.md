@@ -14,6 +14,9 @@ The four registered RSSB CET Graduation 2024 paper URLs (A11/A15/A17/B23) were o
 
 A data audit found the app bundled 1,315 draft records across three assets, while the prior `LocalQuestionBankDrafts` reader loaded only the 399 Chapter 2 rows. Commit `f8b5692416a8c25882530a8b0cba9efcc5e73a82` updates that one reader to load and concept-filter all 1,315 records, validating unique IDs, Hindi, HTTPS evidence and `NEEDS_REVIEW`. The detail screen displays these in the separate **अध्ययन नोट्स** lane only. The VERIFIED One-Liner endpoint, quiz-eligible pool and Previous Exam lane are unchanged. Exact-head CI still required.
 
+## 2026-12-11 — Full offline draft loader implementation
+
+The shared loader now reads Chapter 2 (399), History-parallel (156), and parallel-subject (760) assets, merging **1,315** source-attributed Hindi drafts by exact canonical concept ID. It validates globally unique IDs, question/answer/evidence, HTTPS source and NEEDS_REVIEW status. Local rows render in the existing separate **अध्ययन नोट्स** section; verified Q&A, quiz and Previous Exam sources remain separate. Code/test commits: [f8b5692](https://github.com/snchat78-svg/AI-COMP/commit/f8b5692416a8c25882530a8b0cba9efcc5e73a82) and [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211). On exact SHA 16a2e74 the backend CI passed and Flutter analysis + mobile tests passed; APK build/verification/upload was pending at checkpoint.
 ## Existing code to extend
 
 - Dashboard's existing subject selection in PreparationHomeScreen.
