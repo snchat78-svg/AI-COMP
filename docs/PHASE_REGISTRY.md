@@ -1,3 +1,13 @@
+## 2026-12-11 — Phase 6.56 independent question-bank error handling
+
+- On main code/test HEAD [7b7e475](https://github.com/snchat78-svg/AI-COMP/commit/7b7e475b711b49c583f5d997314c511d59ed5749), mobile Question Bank errors now distinguish the VERIFIED one-liner endpoint from the review-pending study-notes endpoint. Simultaneous failures are presented together with explicit per-service guidance and a retry action.
+- Regression test exercises both endpoints returning 503 with no bundled note rows. It asserts the UI does not show a false empty state, does not mislabel a review-note error as a verified-question error, and provides the retry action.
+- Commits: [3fba3e0](https://github.com/snchat78-svg/AI-COMP/commit/3fba3e0b4028c272c67e3dd6900c3c0133e4bd8c), [3957f1c](https://github.com/snchat78-svg/AI-COMP/commit/3957f1c10d9e9a63f59a1422ad3142c0da85cf37), [aa8d1ca](https://github.com/snchat78-svg/AI-COMP/commit/aa8d1ca77436b026c3fcabbf9e20054496538a93), [1212e0a](https://github.com/snchat78-svg/AI-COMP/commit/1212e0ae68765bf18cec13437a949c655dacb174), [7b7e475](https://github.com/snchat78-svg/AI-COMP/commit/7b7e475b711b49c583f5d997314c511d59ed5749).
+- Failed intermediate Flutter attempts [48764186521](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764186521) and [48764445621](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764445621) exposed a duplicate-text assertion and then a mismatched Hindi test string. Corrections are committed; neither failed run is treated as validation.
+- Latest exact-head Flutter run [48764667466](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764667466) passed analysis and **55 mobile tests**; release APK compilation remains in progress at this checkpoint; verify/upload pending. Firebase production signing gate skipped.
+- Backend exact-head [48764667668](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764667668) passed pytest and API container image build.
+- No data/status/DB/migration/quiz/PYQ/syllabus mapping changes. Offline bundle 1,315 rows still all NEEDS_REVIEW. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED. Batch 26 image-review and independent reviewer gate remains open; Batch 27 must not start yet.
+
 ## 2026-12-11 — Phase 6.56 remote review-pending lane test
 
 - Added a widget regression for the server-only pending-question path when the local offline bundle has no rows for the selected concept. It checks that the returned Hindi `NEEDS_REVIEW` Q&A and source evidence render in **अध्ययन नोट्स**, separate from VERIFIED questions.
