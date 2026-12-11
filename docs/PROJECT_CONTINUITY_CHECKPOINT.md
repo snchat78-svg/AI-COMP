@@ -1,3 +1,13 @@
+## 2026-12-11 — Previous Exam source retrieval and exact-head CI checkpoint
+
+- Main-only continuation. The source audit is recorded at [RSSB CET 2024 source retrieval audit](study-notes/RAJASTHAN_CET_2024_SOURCE_RETRIEVAL_AUDIT_2026-12-11.md), linked from the CET 2024 paper register.
+- Four RSSB CET Graduation 2024 question-paper PDFs (A11/A15/A17/B23) opened on RSSB's storage domain. PDF pages and first-page screenshots show 32-page booklets, 150 questions, 300 marks and 3 hours. A15/A17 official final-key text was available but noisy; A11/B23 key URLs remained inaccessible. No PDF bytes, checksums, parsed questions, key pairs or exam appearances were created.
+- Possible A11 Q11 / `RAC-DRESS-038` concept overlap is only a review lead; no PYQ status or topic mapping is claimed.
+- Exact source/test head `ba41906f0a10b2d10e5e839bbb683444b47a7940` passed backend [48741548992](https://github.com/snchat78-svg/AI-COMP/actions/runs/48741548992): **727 passed, 14 warnings**, API image success; Flutter [48741548946](https://github.com/snchat78-svg/AI-COMP/actions/runs/48741548946): Dart analysis + all mobile tests + release-mode CI APK build, verification and upload passed. Artifact [16498719108](https://github.com/snchat78-svg/AI-COMP/actions/runs/48741548946/artifacts/16498719108), ZIP SHA-256 `c49d5ea64c7d330211e9098ed9e0002b835918b2df01d192ae2bb9947a6cf891`. Firebase signing gate skipped; this is not a production-signed APK.
+- Documentation sync commit `4f60b3b701be82c5cebf157b803c0540b8558412` records the source audit; CI for the docs-only commit is being checked separately.
+
+**Next exact actions:** (1) obtain all four key/paper bytes through the approved official-source API route, checksum and pair them; (2) continue Batch 26 printed-page independent review; (3) after its explicit sign-off, draft Batch 27 under the existing Saints & Sects concept. Phase 2.2 remains BLOCKED; Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED. Do not jump the Batch 26 review gate or Phase 6.57.
+
 ## 2026-12-11 — Batch 26 searchable-text QA (visual gate still open)
 
 - Re-verified main HEAD before this documentation update: `5746d4775bfdfb2d9b781434c23772e380f5a6c0`; main-only.

@@ -6,6 +6,10 @@
 **Persistent restart location:** [Project Continuity Checkpoint](PROJECT_CONTINUITY_CHECKPOINT.md).  
 **Full subject/topic content goal:** [One-Liner coverage policy](QUESTION_BANK_CONTENT_COVERAGE.md) and [per-concept CSV ledger](QUESTION_BANK_CONTENT_COVERAGE.csv).
 
+## 2026-12-11 — Previous Exam source retrieval status (parallel lane)
+
+The four registered RSSB CET Graduation 2024 paper URLs (A11/A15/A17/B23) were opened on the RSSB storage domain; first-page screenshots show 32 pages, 150 questions, 300 marks and 3 hours. A15 and A17 official final answer-key searchable text was accessible but contains OCR/table row noise. A11 and B23 direct key retrieval remained inaccessible. No paper/key bytes, SHA-256, verified pairs, parsed question records or topic mappings were added. A11 Q11 may correspond to a dress/ornament draft; this is only a review lead. Details: [source retrieval audit](study-notes/RAJASTHAN_CET_2024_SOURCE_RETRIEVAL_AUDIT_2026-12-11.md). The learner-facing Previous Exam list remains verified-data-only, with external source links as fallback.
+
 ## Existing code to extend
 
 - Dashboard's existing subject selection in PreparationHomeScreen.

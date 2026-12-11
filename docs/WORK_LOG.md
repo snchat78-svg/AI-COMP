@@ -1,3 +1,13 @@
+# AI-COMP Work Log — latest
+
+## 2026-12-11 — RSSB CET 2024 parallel source audit
+
+- Opened all four RSSB CET Graduation 2024 paper PDFs A11/A15/A17/B23. Their first-page images show the expected booklet IDs, 150 questions, 300 marks and 3-hour duration; each PDF is 32 pages.
+- A15/A17 official final-key searchable text is available but has extraction row noise; A11/B23 final key files remained inaccessible. No byte downloads, SHA-256 digests, parsed question import or official-key pairing.
+- A11 Q11 may be related to the draft concept in RAC-DRESS-038; record as a review lead only, not a verified PYQ.
+- Report: [RSSB CET 2024 source retrieval audit](study-notes/RAJASTHAN_CET_2024_SOURCE_RETRIEVAL_AUDIT_2026-12-11.md). The Previous Exam empty fallback remains external-link-only until the existing official retrieval + answer-key pair workflow produces accepted data.
+- The tested source/test head is `ba41906f0a10b2d10e5e839bbb683444b47a7940`: backend 727 passed / 14 warnings + API image; Flutter analysis + all tests + test APK build/verification/upload. Artifact 16498719108; ZIP SHA-256 `c49d5ea64c7d330211e9098ed9e0002b835918b2df01d192ae2bb9947a6cf891`; Firebase production signing skipped.
+
 **Parallel Previous Exam source recheck — 2026-12-11:** All four RSSB CET Graduation 2024 question-paper PDFs (A11/A15/A17/B23) are currently openable on the RSSB storage domain; their first pages confirm 32-page, 150-question, 300-mark, 3-hour booklets. A15/A17 key text is indexed but OCR-noisy; A11/B23 key files remained inaccessible. No bytes, SHA-256, matched key, import, PYQ label or topic mapping was created. A11 Q11 may overlap draft RAC-DRESS-038 but is only a review lead. See [source retrieval audit](study-notes/RAJASTHAN_CET_2024_SOURCE_RETRIEVAL_AUDIT_2026-12-11.md). Phase 2.2/6.58 remain blocked; 6.56 remains IN_PROGRESS.
 
 # AI-COMP Work Log
