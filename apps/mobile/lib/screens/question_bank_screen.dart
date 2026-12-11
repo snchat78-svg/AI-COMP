@@ -633,10 +633,7 @@ class _TopicQuestionBankDetailScreenState
   Widget _buildOneLiners() {
     final hasAnyLoaded = _oneLinersLoaded || _pendingOneLinersLoaded;
     final hasAnyItems = _oneLiners.isNotEmpty || _pendingOneLiners.isNotEmpty;
-    if (!hasAnyItems && (_oneLinersLoading || _pendingOneLinersLoading)) {
-      return const Center(child: CircularProgressIndicator());
-    }
-    if (!hasAnyItems && _oneLinersError != null) {
+    if (!hasAnyItems && _oneLinersError != null && !_oneLinersLoading) {
       return _QuestionBankMessage(
         icon: Icons.cloud_off_outlined,
         title: 'सत्यापित प्रश्न लोड नहीं हो सके',
@@ -646,7 +643,9 @@ class _TopicQuestionBankDetailScreenState
         onAction: _reload,
       );
     }
-    if (!hasAnyItems && _pendingOneLinersError != null) {
+    if (!hasAnyItems &&
+        _pendingOneLinersError != null &&
+        !_pendingOneLinersLoading) {
       return _QuestionBankMessage(
         icon: Icons.cloud_off_outlined,
         title: 'अध्ययन नोट्स लोड नहीं हो सके',
@@ -654,6 +653,9 @@ class _TopicQuestionBankDetailScreenState
         actionLabel: 'पुनः प्रयास करें',
         onAction: _reload,
       );
+    }
+    if (!hasAnyItems && (_oneLinersLoading || _pendingOneLinersLoading)) {
+      return const Center(child: CircularProgressIndicator());
     }
     if (hasAnyLoaded && !hasAnyItems &&
         _oneLinersLoaded && _pendingOneLinersLoaded &&
