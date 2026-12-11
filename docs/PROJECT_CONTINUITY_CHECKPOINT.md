@@ -1,3 +1,10 @@
+## 2026-12-11 — Latest main-head CI recheck and restart gate
+
+- Re-read the repository default branch; current main HEAD at this checkpoint is `28528ac54e6cefe2a3ec9d205a3fdbf0b9a96a31` (documentation-only follow-up to the all-assets loader work).
+- Exact-head backend workflow [48753321067](https://github.com/snchat78-svg/AI-COMP/actions/runs/48753321067) and Flutter mobile workflow [48753321128](https://github.com/snchat78-svg/AI-COMP/actions/runs/48753321128) both completed successfully on this SHA. This confirms CI status only; it does not approve any question or source.
+- Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. All 1,315 offline study-note drafts remain NEEDS_REVIEW; no live DB import, VERIFIED promotion, quiz eligibility or Previous Exam import is claimed.
+- **Next executable gate:** obtain readable official RBSE textbook printed pages 59–63 and complete Batch 26's independent visual/source/completeness review. The earlier searchable-text pass is not visual QA. Do not start Batch 27 or advance Phase 6.57 before reviewer sign-off. The CET 2026 official syllabus bytes/hash are also still unverified; no exam profile/mapping may be enabled from the mirror checklist.
+
 ## 2026-12-11 — All-assets mobile study-note integration validated
 
 - Code/test head: [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211). The mobile loader reads all three offline assets (399 + 156 + 760 = **1,315** rows), merges by exact concept ID and validates globally unique IDs, Hindi, non-empty question/answer/evidence, HTTPS source and NEEDS_REVIEW status.
