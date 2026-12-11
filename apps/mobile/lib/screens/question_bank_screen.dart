@@ -633,19 +633,28 @@ class _TopicQuestionBankDetailScreenState
   Widget _buildOneLiners() {
     final hasAnyLoaded = _oneLinersLoaded || _pendingOneLinersLoaded;
     final hasAnyItems = _oneLiners.isNotEmpty || _pendingOneLiners.isNotEmpty;
-    if (!hasAnyItems && _oneLinersError != null && !_oneLinersLoading) {
+    final hasVerifiedQuestionError = _oneLinersError != null;
+    final hasStudyNotesError = _pendingOneLinersError != null;
+    if (!hasAnyItems && hasVerifiedQuestionError && hasStudyNotesError) {
       return _QuestionBankMessage(
         icon: Icons.cloud_off_outlined,
-        title: 'सत्यापित प्रश्न लोड नहीं हो सके',
-        message: _pendingOneLinersError ??
-            'सत्यापित प्रश्न उपलब्ध नहीं हैं। इंटरनेट कनेक्शन जाँचकर पुनः प्रयास करें।',
+        title: 'प्रश्न और अध्ययन नोट्स लोड नहीं हो सके',
+        message:
+            'सत्यापित प्रश्न: $_oneLinersError\nअध्ययन नोट्स: $_pendingOneLinersError',
         actionLabel: 'पुनः प्रयास करें',
         onAction: _reload,
       );
     }
-    if (!hasAnyItems &&
-        _pendingOneLinersError != null &&
-        !_pendingOneLinersLoading) {
+    if (!hasAnyItems && hasVerifiedQuestionError && !_oneLinersLoading) {
+      return _QuestionBankMessage(
+        icon: Icons.cloud_off_outlined,
+        title: 'सत्यापित प्रश्न लोड नहीं हो सके',
+        message: _oneLinersError!,
+        actionLabel: 'पुनः प्रयास करें',
+        onAction: _reload,
+      );
+    }
+    if (!hasAnyItems && hasStudyNotesError && !_pendingOneLinersLoading) {
       return _QuestionBankMessage(
         icon: Icons.cloud_off_outlined,
         title: 'अध्ययन नोट्स लोड नहीं हो सके',
