@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1350);
-    expect(LocalQuestionBankDrafts.totalCount, 1350);
+    expect(items.length, 1367);
+    expect(LocalQuestionBankDrafts.totalCount, 1367);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -59,7 +59,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1350);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1367);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -79,9 +79,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 795);
+    expect(parallel.length, 812);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1350);
+    expect(399 + historyParallel.length + parallel.length, 1367);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -93,7 +93,7 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 175,
+      'राजस्थान भूगोल': 192,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 201,
       'राजस्थान कला एवं संस्कृति': 273,
       'राजस्थान अर्थव्यवस्था': 146,
@@ -135,6 +135,8 @@ void main() {
         for (var n = 1; n <= 3; n++) 'RECO-POWER-${n.toString().padLeft(3, '0')}': 'energy.rajasthan.gov.in',
         for (var n = 1; n <= 5; n++) 'RECO-HER-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
         for (var n = 4; n <= 6; n++) 'RAC-PUSH-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
+        for (var n = 1; n <= 11; n++) 'RGEO-CHM-${n.toString().padLeft(3, '0')}': 'cwc.gov.in',
+        for (var n = 1; n <= 6; n++) 'RGEO-CHM-TUR-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
       },
     };
     for (final entry in expectedNewBatch.entries) {
