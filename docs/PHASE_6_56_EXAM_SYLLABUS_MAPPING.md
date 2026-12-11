@@ -23,6 +23,13 @@ Before adding a real profile, retrieve the exact notification/syllabus through a
 
 The candidate RSSB-hosted PDF URL is in the approved source workflow, and the RSSB website exposes a Syllabus Section, but the official listing remains dynamically unloaded and direct PDF access failed in this runtime. Pages 15–23 of a third-party mirror were inspected only to prepare a provisional 14-area topic checklist; that file visibly carries “Signature Not Verified”. No profile, source row, SHA-256 or concept mapping was created. Full report: [CET 2026 syllabus source preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md).
 
+## 2026-12-11 — Expanded provisional CET syllabus checklist and date recheck
+
+- Corrected the previous wording: the third-party advertisement mirror's searchable text for Section 17 (PDF pages labelled 15–23) was parsed; screenshot attempts failed, so no visual page inspection is claimed. The document/text metadata says `Signature Not Verified`.
+- Expanded all 14 provisional areas into an itemized topic checklist. Newly explicit points include the Rajasthan Public Examination Act, 2022; E-Services/AI in computer knowledge; adverbs and the complete office-document forms (including tender and press release) in Hindi; and official/demi-official/informal letters in English. This remains mirror-only and unapproved.
+- The RSSB notice index lists the 26 November CET Graduation press note and links to the official-host PDF `https://rssb.rajasthan.gov.in/storage/news_item/1795668300.pdf`. A mirrored copy of that Board-authored notice says 16–18 January 2027 and 38 districts. Original RSSB bytes still cannot be opened here; no admit-card date or shift schedule is inferred.
+- Full detail: [CET 2026 syllabus source preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md). No source row/profile, checksum, official mapping, or candidate Q&A is created.
+
 ## Storage added
 
 Migration `0023_phase6_56_exam_syllabus_mapping.sql` adds:

@@ -40,7 +40,49 @@ This first-pass index is transcribed from the visibly rendered mirror pages only
 | 13 | सामान्य अंग्रेजी | Articles/determiners; tense; active/passive; narration; prepositions; translation; synonyms/antonyms; comprehension; official/technical glossary; letter writing; idioms/phrases; one-word substitution। |
 | 14 | सामान्य हिन्दी | संज्ञा/सर्वनाम/विशेषण/क्रिया/कारक/अव्यय; संधि/संधि-विच्छेद; समास/भेद/विग्रह; उपसर्ग/प्रत्यय; विलोम/पर्यायवाची/अनेकार्थक; विराम-चिह्न; पारिभाषिक शब्दावली; शब्द/वाक्य शुद्धि; वाक्यांश के लिए एक शब्द; मुहावरे/लोकोक्तियाँ; राजभाषा हिंदी; कार्यालयी पत्र/आदेश/परिपत्र/अधिसूचना आदि। |
 
-## 4. Existing implementation to reuse (no duplicate system)
+## 6. Detailed provisional checklist (indexed mirror text only; not accepted official evidence)
+
+This checklist expands the short 14-area index above so that later official-source review has explicit examinable-point prompts. It was checked against the mirror's searchable text layer around the advertisement's Section 17 (PDF pages labelled 15–23). **No page screenshot could be rendered in this runtime**, and the mirror's text/metadata says `Signature Not Verified`. A human reviewer must reconcile every line against the official RSSB-hosted advertisement bytes before this list can become an official syllabus inventory.
+
+1. **भारत और राजस्थान का इतिहास (राष्ट्रीय आंदोलन सहित):** भारतीय इतिहास की महत्वपूर्ण घटनाएँ; 19वीं–20वीं शताब्दी के सामाजिक एवं धार्मिक सुधार आंदोलन; स्वतंत्रता आंदोलन के विभिन्न चरण, प्रमुख घटनाएँ और देश के विभिन्न क्षेत्रों के स्वतंत्रता सेनानी/योगदान; 1857 में राजस्थान का योगदान; राजस्थान के जनजातीय और किसान आंदोलन; राजनीतिक जनजागरण और प्रजामंडल; स्वतंत्र्योत्तर राष्ट्र-निर्माण/नेहरू युग; राष्ट्रीय एकीकरण और राज्यों का पुनर्गठन; संस्थानिक निर्माण और विज्ञान-प्रौद्योगिकी विकास; राजस्थान का एकीकरण।
+
+2. **राजस्थान का इतिहास, कला, संस्कृति, साहित्य, परंपरा और विरासत:** प्राचीन सभ्यताएँ/पुरातात्त्विक स्थल—कालीबंगा, आहड़, गणेश्वर, बालाथल, बैराठ आदि; ऐतिहासिक घटनाएँ/प्रमुख शासक/प्रशासन एवं राजस्व व्यवस्था; स्थापत्य—किले और स्मारक; कलाएँ, चित्रकलाएँ और हस्तशिल्प; राजस्थानी साहित्य की प्रमुख कृतियाँ और क्षेत्रीय बोलियाँ; मेले/त्योहार/लोकसंगीत/लोकनृत्य; संस्कृति/परंपरा/विरासत; धार्मिक आंदोलन, संत और लोकदेवता; महत्वपूर्ण ऐतिहासिक स्थल।
+
+3. **भारत का भूगोल:** पर्वत/पठार/मरुस्थल/मैदान; जलवायु और मानसून; प्रमुख नदियाँ/बाँध/झीलें/सागर; वन्यजीव और अभयारण्य; प्रमुख फसलें—गेहूँ, चावल, कपास, गन्ना, चाय, कॉफी आदि; प्रमुख खनिज—लौह अयस्क, मैंगनीज, बॉक्साइट, अभ्रक आदि; पारंपरिक/गैर-पारंपरिक ऊर्जा; प्रमुख उद्योग/औद्योगिक प्रदेश; राष्ट्रीय राजमार्ग/परिवहन/व्यापार; जनसंख्या वृद्धि/घनत्व/साक्षरता/लिंगानुपात; आपदा प्रबंधन और जलवायु परिवर्तन।
+
+4. **राजस्थान का भूगोल:** भूगर्भिक संरचना/भू-आकृतिक प्रदेश; जलवायु दशाएँ/प्रदेश; अपवाह तंत्र/झीलें/तालाब/बाँध/जल-संरक्षण; प्राकृतिक वनस्पति; वन्यजीव/अभयारण्य; मृदाएँ; रबी/खरीफ फसलें; जनसंख्या वितरण/वृद्धि/घनत्व/साक्षरता/लिंगानुपात/नगरीकरण; प्रमुख जनजातियाँ; धात्विक/अधात्विक खनिज; नवीकरणीय/अनवीकरणीय ऊर्जा; पर्यटन; राष्ट्रीय राजमार्ग/रेल/वायु परिवहन।
+
+5. **राजस्थान के विशेष संदर्भ में भारतीय राजनीतिक व्यवस्था:** संविधान सभा और संविधान निर्माण में डॉ. बी.आर. अम्बेडकर की भूमिका; संविधान की प्रकृति/विशेषताएँ/प्रस्तावना/मौलिक अधिकार/नीति-निदेशक सिद्धांत/संघीय ढाँचा/संशोधन/आपातकाल/PIL; राष्ट्रपति/प्रधानमंत्री/मंत्रिपरिषद/संसद/सर्वोच्च न्यायालय; राष्ट्रीय संस्थाएँ—निर्वाचन आयोग, CAG, वित्त आयोग, लोकपाल, NHRC, नीति आयोग, राष्ट्रीय सूचना आयोग; राजस्थान के राज्यपाल/मुख्यमंत्री/विधानसभा/उच्च न्यायालय/RPSC/जिला प्रशासन/राज्य मानवाधिकार आयोग/लोकायुक्त/राज्य निर्वाचन आयोग/राज्य वित्त आयोग/राज्य सूचना आयोग/स्थानीय स्वशासन/पंचायती राज।
+
+6. **भारत की अर्थव्यवस्था:** बजट निर्माण/बैंकिंग/लोक-वित्त/GST/राष्ट्रीय आय/वृद्धि एवं विकास; राजकोषीय और मौद्रिक नीतियाँ; सब्सिडी/PDS; ई-कॉमर्स; कृषि/उद्योग/सेवा/व्यापार क्षेत्रों की स्थिति, मुद्दे और पहल; हरित/श्वेत/नीली क्रांति; पंचवर्षीय योजनाएँ/नियोजन प्रणाली; आर्थिक समस्याएँ/सरकारी पहल/आर्थिक सुधार/उदारीकरण।
+
+7. **राजस्थान की अर्थव्यवस्था:** खाद्य/व्यावसायिक फसलें; सिंचाई/नदी घाटी परियोजनाएँ/बंजर भूमि/सूखाग्रस्त क्षेत्र विकास; उद्योगों का विकास/स्थान—कृषि आधारित/खनिज आधारित/लघु/कुटीर/ग्रामोद्योग/निर्यात सामग्री/राजस्थानी हस्तकला; गरीबी/बेरोजगारी—अवधारणा/प्रकार/कारण/समाधान/वर्तमान फ्लैगशिप योजनाएँ; सामाजिक न्याय/कमजोर वर्गों के प्रावधान; कल्याणकारी योजनाएँ/अधिनियम/विकास संस्थाएँ/सहकारी आंदोलन/लघु उद्यम/वित्तीय संस्थाएँ/ग्रामीण विकास में पंचायती राज; MGNREGA और VB-G RAM G।
+
+8. **विज्ञान एवं प्रौद्योगिकी:** भौतिक/रासायनिक परिवर्तन; अम्ल/क्षार/लवण; विद्युत धारा/ऊष्मा/कार्य/ऊर्जा; आहार/पोषण/रक्त समूह/Rh कारक; संक्रामक/असंक्रामक/पशुजन्य रोग; पर्यावरणीय/पारिस्थितिकीय परिवर्तन और प्रभाव; जैव-विविधता/प्राकृतिक संसाधन संरक्षण/संधारणीय विकास; जन्तुओं/पादपों का आर्थिक महत्व; राजस्थान संदर्भ में कृषि-विज्ञान/उद्यान-विज्ञान/वानिकी/पशुपालन; ICT; रक्षा/अंतरिक्ष/उपग्रह प्रौद्योगिकी; राजस्थान में विज्ञान-प्रौद्योगिकी विकास।
+
+9. **तार्किक विवेचन एवं गणित:** रक्त-संबंध/संख्या-श्रेणी/अक्षर-श्रेणी/घड़ी/कैलेंडर/मानसिक एवं विश्लेषणात्मक योग्यता; पूर्ण संख्याओं के वर्ग/वर्गमूल/घनमूल; गुणनखंड/द्विघात समीकरण/लघुगणक; LCM/HCF/औसत/लाभ-हानि/प्रतिशत/साधारण एवं चक्रवृद्धि ब्याज/अनुपात-समानुपात; समय/चाल/दूरी/कार्य-समय; कोण/रेखाएँ/सरलरेखीय आकृतियाँ/त्रिभुज सर्वांगसमता; त्रिभुज/वृत्त/दीर्घवृत्त/आयत/गोले/बेलन के क्षेत्रफल; त्रिकोणमितीय अनुपात/ऊँचाई-दूरी; माध्य/माध्यिका/बहुलक; गोले/बेलन/घन/शंकु का आयतन; आलेख/स्तंभचित्र/वृत्तचित्र/रेखाचित्र।
+
+10. **समसामयिक घटनाएँ एवं नागरिक कर्तव्य:** राज्य/राष्ट्रीय/अंतरराष्ट्रीय स्तर पर राजनीति/अर्थव्यवस्था/समाज/संस्कृति/प्रौद्योगिकी/भूगोल/पारिस्थितिकी/खेल की प्रमुख घटनाएँ; प्रसिद्ध व्यक्तित्व; राजस्थान एवं राष्ट्रीय कार्यक्रम/नीतियाँ; मूल कर्तव्य/नैतिक मूल्य; राजस्थान सार्वजनिक परीक्षा (भर्ती में अनुचित साधनों की रोकथाम के उपाय) अधिनियम, 2022 के मुख्य प्रावधान।
+
+11. **जन स्वास्थ्य:** प्राथमिक चिकित्सा/CPR; नशीले पदार्थों के दुरुपयोग के प्रकार/रोकथाम; युवाओं की शारीरिक/मानसिक फिटनेस; सोशल मीडिया लत से स्वास्थ्य जोखिम/रोकथाम।
+
+12. **कंप्यूटर की जानकारी:** कंप्यूटर की विशेषताएँ/उपयोग; ऑपरेटिंग सिस्टम/इंटरनेट/ई-मेल; कंप्यूटर संगठन—RAM/ROM/फाइल सिस्टम/input-output devices; MS Word/Excel/Spreadsheet/PowerPoint; साइबर सुरक्षा; E-Services; Artificial Intelligence।
+
+13. **सामान्य अंग्रेजी:** Articles/Determiners; Tense/sequence of tenses; Active/Passive; Direct/Indirect narration; Prepositions; सामान्य अंग्रेजी वाक्यों का हिंदी में तथा हिंदी वाक्यों का अंग्रेजी में अनुवाद; Synonyms/Antonyms; comprehension passage; हिंदी समकक्ष सहित official/technical glossary; official/demi-official/informal letter writing (पत्र की संरचना पर objective questions भी); idioms/phrases; one-word substitution।
+
+14. **सामान्य हिन्दी:** संज्ञा/सर्वनाम/विशेषण/क्रिया/क्रिया-विशेषण/कारक/अव्यय; संधि/संधि-विच्छेद; समास/भेद/सामासिक पद/विग्रह; उपसर्ग/प्रत्यय; विलोम/पर्यायवाची/अनेकार्थक; विराम-चिह्न; पारिभाषिक शब्दावली (English technical terms के हिंदी समकक्ष); शब्द-शुद्धि/वाक्य-शुद्धि; वाक्यांश के लिए एक सार्थक शब्द; मुहावरे/लोकोक्तियाँ; राजभाषा हिंदी की संवैधानिक स्थिति; कार्यालयीय पत्र/कार्यालय आदेश/परिपत्र/अधिसूचना/अर्द्धशासकीय पत्र/निविदा/प्रेस विज्ञप्ति।
+
+## 7. Separate provisional OMR instructions (not a fifteenth syllabus unit)
+
+The mirror's final section states five-option OMR instructions: each question has A–E; E is used when not answering; leaving all circles blank incurs a one-third mark deduction for up to 10% of questions; more than 10% unmarked can lead to disqualification; and 10 extra minutes are provided to darken E for unanswered questions. These are transcribed only as a provisional checklist because the underlying advertisement bytes and signature have not been authenticated here. Do not build scoring logic from this mirror copy.
+
+## 8. CET Graduation 2026 exam-date update — 2026-12-11
+
+RSSB's notices index lists a CET Graduate Level press note dated **26 November 2026** and links to the Board's own PDF URL: https://rssb.rajasthan.gov.in/storage/news_item/1795668300.pdf. The official-host PDF did not open in this runtime. A mirrored copy of the Board-authored press note (which bears the Board header, secretary block and RajKaj reference 25585823) states that CET Graduation Level 2026 is scheduled for **16 January 2027 to 18 January 2027** and mentions 38 districts. This mirrored copy is supporting context only, not original official bytes; the date should be reconfirmed against the official-host PDF before production exam scheduling.
+
+The 26 Nov notice does **not** supply an admit-card release date or an exact shift-wise timetable. Do not infer either from this notice. Keep the official syllabus/source identity, complete inventory, reviewer attestation and source SHA-256 gates open.
+
+\n## 9. Existing implementation to reuse (no duplicate system)
 
 The current repository already has:
 - migration `0023_phase6_56_exam_syllabus_mapping.sql` with a `REVIEW_PENDING` source lifecycle, SHA-256, complete-inventory attestation and concept applicability review;

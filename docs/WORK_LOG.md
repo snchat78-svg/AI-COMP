@@ -1,3 +1,10 @@
+## 2026-12-11 — CET 2026 provisional syllabus completeness and schedule update
+
+- Expanded the existing 14-area mirror-derived preflight into an explicit subtopic checklist. Added previously abbreviated points: Rajasthan Public Examination (Prevention of Unfair Means) Act 2022, computer E-Services/AI, Hindi official correspondence/tenders/press releases, and English demi-official/informal letters.
+- Reclassified the advertisement evidence accurately: indexed text from the mirror was parsed; attempted PDF screenshots were inaccessible. Mirror reports `Signature Not Verified`; no visual page review or official source authentication was completed.
+- RSSB notices index links its 26 Nov 2026 CET Graduation press note to the Board-hosted URL `https://rssb.rajasthan.gov.in/storage/news_item/1795668300.pdf`. A mirror copy states the exam period 16–18 Jan 2027 and 38 districts, but official-host bytes remain inaccessible. No admit-card date or shift timetable is inferred.
+- See [CET 2026 syllabus source preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md). No profile, mapping, SHA-256, import or VERIFIED status changed.
+
 # AI-COMP Work Log — latest
 
 ## 2026-12-11 — Parallel CET Graduation 2026 syllabus preflight

@@ -1,3 +1,7 @@
+## 2026-12-11 — CET 2026 provisional syllabus checklist expanded
+
+Expanded the existing 14-area checklist from the mirror's searchable text to include the detailed subtopics, notably Rajasthan Public Examination Act 2022, computer E-Services/AI, Hindi office documents (tender/press release) and English official/demi-official/informal letters. PDF screenshot attempts failed, and the mirror says `Signature Not Verified`; no visual/official review is claimed. RSSB notice index links a 26 Nov press note to the Board's PDF URL; mirrored copy states 16–18 Jan 2027 and 38 districts, but official-host bytes remain inaccessible. No exam profile, checksum or mapping created. See [CET 2026 syllabus preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md).
+
 ## 2026-12-11 — Parallel RSSB CET Graduation 2026 syllabus preflight
 
 A provisional 14-area topic checklist has been prepared from rendered pages 15–23 of a third-party mirror only. RSSB's official Syllabus Section page currently exposes a dynamic “Loading...” table, and the candidate RSSB-hosted PDF remains inaccessible here. The mirror visibly says “Signature Not Verified”; therefore its outline is not accepted official evidence. No exam profile, source row, SHA-256, syllabus mapping or candidate questions were created. Continue through existing migration 0023 and protected source workflow after official bytes are retrieved. See [preflight report](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md).
