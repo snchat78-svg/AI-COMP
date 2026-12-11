@@ -2,9 +2,13 @@
 
 ## Current main offline snapshot — 2026-12-11
 
-The current main branch contains **1,275 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 201, Art & Culture 230, Economy 125. Candidate references appear in **135/137 concepts**; **2 concepts remain empty**. The CSV contains **1,276 concept references** because one existing candidate has a related-concept cross-reference. All 1,275 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 25 adds 46 candidates across five existing concepts; Batch 24 adds 34 temple/chhatri candidates.
+The current main branch contains **1,315 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 201, Art & Culture 270, Economy 125. Candidate references appear in **136/137 concepts**; **1 Rajasthan concept remains empty** (संत एवं संप्रदाय). The CSV contains **1,316 concept references** because one existing candidate has a related-concept cross-reference. All 1,315 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 26 adds 40 dress/ornament candidates to one existing concept; Batch 25 adds 46 candidates across five existing concepts; Batch 24 adds 34 temple/chhatri candidates.
 
-### Historical snapshot after Batch 14 — 2026-12-08 (superseded)
+### Latest increment — Batch 26 (2026-12-11)
+
+Added 40 Hindi source-located drafts to the existing traditional dress and ornaments concept (RAC-DRESS-001–040). All NEEDS_REVIEW. See [Batch 26 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26.md) and [topic notes](study-notes/rajasthan-art-culture/traditional-dress-and-ornaments.md). RBSE printed pp.59–64 text was checked; page-image QA and independent review remain open. No live DB/PYQ promotion.
+
+## Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
 The preceding main snapshot contained **991 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **96/137 concepts**; **41 concepts remain empty**. The CSV contains 992 concept references because one existing candidate has a related-concept cross-reference. All 991 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts.
 

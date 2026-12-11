@@ -62,9 +62,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 720);
+    expect(parallel.length, 760);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1275);
+    expect(399 + historyParallel.length + parallel.length, 1315);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -78,7 +78,7 @@ void main() {
     expect(subjectCounts, {
       'राजस्थान भूगोल': 164,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 201,
-      'राजस्थान कला एवं संस्कृति': 230,
+      'राजस्थान कला एवं संस्कृति': 270,
       'राजस्थान अर्थव्यवस्था': 125,
     });
 
@@ -140,6 +140,14 @@ void main() {
     expect(childCommission['answer_text'], '23 फरवरी 2010 को।');
     expect(childCommission['source_evidence'], contains('23 February 2010'));
 
+    final dressOrnaments = parallel.where((item) => item['concept_id'] == 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments').toList();
+    expect(dressOrnaments.length, 40);
+    expect(dressOrnaments.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(dressOrnaments.singleWhere((item) => item['one_liner_id'] == 'RAC-DRESS-021')['answer_text'],
+      'एक ओर तिरछी धारियाँ लहरिया कहलाती हैं; दोनों ओर से आकर एक-दूसरे को काटने वाली धारियाँ मोठड़ा कहलाती हैं।');
+    expect(dressOrnaments.singleWhere((item) => item['one_liner_id'] == 'RAC-DRESS-014')['answer_text'], 'सिलाई, रंगाई और छपाई।');
+    expect(dressOrnaments.singleWhere((item) => item['one_liner_id'] == 'RAC-DRESS-039')['answer_text'],
+      'कानों में मुर्कियाँ, लौंग, झाले और छेलकड़ी; हाथों में बाजूबंद, कड़ा और नरमुख।');
     final historyIds = historyParallel
         .map((item) => item['one_liner_id'] as String)
         .toSet();
@@ -243,6 +251,7 @@ void main() {
       for (var number = 1; number <= 5; number++) 'RAC-MAAN-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RECO-PLAN-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RGEO-MET-${number.toString().padLeft(3, '0')}',
+      for (var number = 1; number <= 40; number++) 'RAC-DRESS-${number.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
     };
     expect(expectedNewParallelIds.difference(allIds.toSet()), isEmpty);
 

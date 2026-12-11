@@ -1,3 +1,15 @@
+## 2026-12-11 — Phase 6.56 Batch 26: Traditional dress and ornaments
+
+- Added 40 source-located Hindi Q&A candidates `RAC-DRESS-001–040` to the existing Rajasthan Art & Culture → Language, Tribes & Traditions → Traditional Dress & Ornaments concept. No catalogue/taxonomy changes.
+- Primary source: RBSE Class X *History and Culture of Rajasthan*, Chapter 4, printed pp.59–64. Searchable text checked; PDF screenshot/page-image endpoint inaccessible, so visual QA and independent review remain open.
+- All 40 remain NEEDS_REVIEW; no PYQ, live DB, VERIFIED or exam-specific mapping claim.
+- Expected inventory **1,315 unique**; History 555 / Geography 164 / Polity 201 / Art & Culture 270 / Economy 125; **136/137** Rajasthan concepts populated; one empty concept remains (“संत एवं संप्रदाय”); **1,316** CSV references.
+- Exact normalized duplicate check: 0 against previous parallel bundle and 0 within batch; 0 ID collisions. Flutter regression protects 40 new IDs, HTTPS evidence, Hindi/status and totals.
+- 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; 2.2 BLOCKED at official-source reachability. No phase skipped; no branch or PR.
+- Next: independently review dress/ornament source pages and topic completeness. Only then tackle the sole remaining empty Rajasthan concept “संत एवं संप्रदाय”; no Indian GK before Rajasthan is complete. Exact-head CI pending.
+
+**Files:** [Batch 26 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26.md) · [Dress and ornaments topic notes](study-notes/rajasthan-art-culture/traditional-dress-and-ornaments.md).
+
 ## 2026-12-11 — Batch 25 continuation (Phase 6.56)
 
 Added 46 Hindi drafts to five existing concepts: dialects 22; Bhil, Meena and Garasia statutory-list classification 2 each; Public Finance 18. Offline total 1,275; subject totals 555/164/201/230/125; 135/137 concepts populated; 2 empty; CSV refs 1,276. All NEEDS_REVIEW. RBSE/Finance PDF page-image retrieval and independent review remain pending. Initial backend [48719565568](https://github.com/snchat78-svg/AI-COMP/actions/runs/48719565568) had 723 passed/3 failures due stale subject counts and missing explicit B.E. year locators; corrected and rerun pending. Flutter [48719565571](https://github.com/snchat78-svg/AI-COMP/actions/runs/48719565571) passed analysis/51 tests; release APK stage pending. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Corrected-head backend run 48719793325 passed 726 tests / 14 warnings and API image. Flutter run 48719793360 passed analysis and 51 tests; APK build/verification/upload pending; Firebase signing gate skipped. Immediate next action: verify the existing APK job before independent review of Batches 24–25.

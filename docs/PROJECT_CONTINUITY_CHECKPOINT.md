@@ -1,3 +1,16 @@
+## 2026-12-11 — Batch 26: Traditional dress and ornaments (Phase 6.56)
+
+- Base main HEAD: `100d7863f074f5338236ea8e9a62338af1fc8372`; main-only. No branch or PR created. Existing open PRs #146, #145 and #129 were inspected only.
+- Added 40 source-located Hindi draft Q&As `RAC-DRESS-001–040` to existing concept `catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments`; canonical hierarchy unchanged.
+- Source: RBSE Class X *History and Culture of Rajasthan*, Chapter 4, printed pp.59–64. Searchable text layer available; PDF screenshot/page-image retrieval failed, so visual QA and independent review remain pending.
+- Pre-commit integrity: 0 existing ID collisions; 0 exact normalized question-stem collisions against previous parallel candidates; 0 within-batch exact normalized duplicates. All candidates Hindi, HTTPS source, page/section evidence and NEEDS_REVIEW.
+- Expected offline inventory: 1,315 unique; History 555 / Geography 164 / Polity 201 / Art & Culture 270 / Economy 125; 136/137 Rajasthan concepts populated; one empty (“संत एवं संप्रदाय”); 1,316 CSV references.
+- Flutter regression test updated for all 40 IDs, source host/evidence/status, selected exact answers and total/subject counts. No live DB, migrations, secrets, reviewer credentials, exam mapping, official PYQ/key ingestion or VERIFIED promotion.
+- Exact-head CI for this first content commit pending; record exact workflow IDs/test counts/artifact only after observed.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED at official-source reachability.
+- **Next single task:** independently review this topic's page images and checklist, then continue the remaining Rajasthan concept “संत एवं संप्रदाय”; no Indian GK or Phase 6.57 yet.
+- Source note: [Batch 26 audit](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26.md); [topic notes](study-notes/rajasthan-art-culture/traditional-dress-and-ornaments.md).
+
 ## 2026-12-11 — Batch 25: Dialects, official tribe-list classification and public finance
 
 - Live main base HEAD: `ced02a32b4bb74141d9c400da9c8f255ff266ce3`; no new branch or PR created/used.
