@@ -1,3 +1,13 @@
+## 2026-12-11 — Supplementary low-depth Rajasthan increment (35 Q&A)
+
+Added 35 source-attributed Hindi study-note candidates across nine existing concepts: Geography location/extent (4), Aravalli (4), Eastern Plains (3), RIICO industrial areas (6), solar energy (4), wind energy (3), power projects (3), Jaisalmer heritage tourism (5) and Pushkar Fair (3). No concept ID or taxonomy change. All 35 remain NEEDS_REVIEW.
+
+- Offline bundle: **1,350** unique candidates (399 + 156 + 795). Subject totals History 555 / Geography 175 / Polity & Administration 201 / Art & Culture 273 / Economy 146.
+- Direct concept-depth distribution across 137 Rajasthan concepts: 2 with zero, 21 with 1–4, 84 with 5–9, 22 with 10–19 and 8 with 20+. Direct rows exist in 135/137; any direct-or-related references exist in 136/137. Saints & Sects remains the only concept with no reference. Chambal still has no direct row and one related-only reference.
+- Normalized stem and ID checks across all three assets: zero collisions. CSV contains 1,351 Rajasthan references because one existing asset row has a related-concept cross-reference; live DB remains NOT_QUERIED.
+- Full inventory/source audit: [35-question increment audit](study-notes/RAJASTHAN_LOW_DEPTH_PARALLEL_INCREMENT_2026-12-11.md). Topic notes: [Geography](study-notes/rajasthan-geography/location-aravalli-eastern-plains.md), [industrial areas & renewable energy](study-notes/rajasthan-economy/industrial-areas-and-renewable-energy.md), [heritage tourism](study-notes/rajasthan-economy/heritage-tourism.md), [Pushkar Fair](study-notes/rajasthan-art-culture/pushkar-fair.md).
+- All candidates await independent source/answer review and official exam-specific syllabus mapping. No live DB import, VERIFIED promotion or PYQ/quiz admission. Batch 26 visual/reviewer gate remains open; do not insert Batch 27 before approval. Phase 6.56 remains IN_PROGRESS.
+
 ## 2026-12-11 — Offline study-note loader validated
 
 The local reader now merges all three bundled assets (1,315 rows) and shows topic-specific source-backed Hindi drafts in the separate study-note lane. Tests retain NEEDS_REVIEW and keep the VERIFIED practice and Previous Exam pools independent. Exact-head backend 727 passed/14 warnings + API image; Flutter analysis/mobile tests/release CI APK build/verify/upload passed on `16a2e74573039ef749d5bbc042dc6df3ffd40211`. Artifact 16503727313; ZIP SHA-256 `e81dc5241e86c237ba8c8422e67049ee759b867429d99e0f25f2f26474cf5ffd`; production signing skipped. See the [continuity checkpoint](PROJECT_CONTINUITY_CHECKPOINT.md).
