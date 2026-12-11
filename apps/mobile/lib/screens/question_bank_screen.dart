@@ -640,7 +640,8 @@ class _TopicQuestionBankDetailScreenState
         icon: Icons.cloud_off_outlined,
         title: 'प्रश्न और अध्ययन नोट्स लोड नहीं हो सके',
         message:
-            'सत्यापित प्रश्न: $_oneLinersError\nअध्ययन नोट्स: $_pendingOneLinersError',
+            'सत्यापित प्रश्न सेवा: कनेक्शन जाँचकर पुनः प्रयास करें।\n'
+            'अध्ययन नोट्स सेवा: $_pendingOneLinersError',
         actionLabel: 'पुनः प्रयास करें',
         onAction: _reload,
       );
@@ -649,7 +650,7 @@ class _TopicQuestionBankDetailScreenState
       return _QuestionBankMessage(
         icon: Icons.cloud_off_outlined,
         title: 'सत्यापित प्रश्न लोड नहीं हो सके',
-        message: _oneLinersError!,
+        message: 'इंटरनेट कनेक्शन जाँचकर पुनः प्रयास करें।',
         actionLabel: 'पुनः प्रयास करें',
         onAction: _reload,
       );
