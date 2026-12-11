@@ -601,6 +601,69 @@ void main() {
 
 
 
+
+  testWidgets('shows parallel-subject bundled drafts as study notes when server data is unavailable', (tester) async {
+    LocalQuestionBankDrafts.resetForTests();
+    addTearDown(LocalQuestionBankDrafts.resetForTests);
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0, 'has_more': false,
+          },
+        });
+      }
+      if (request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse({
+          'error': {'code': 'QUESTION_BANK_PENDING_ONE_LINERS_UNAVAILABLE', 'message': 'Database import pending.'},
+        }, 503);
+      }
+      if (request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0,
+            'total_count': 0, 'has_more': false,
+          },
+        });
+      }
+      return jsonResponse({'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}}, 500);
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    await tester.pumpWidget(MaterialApp(
+      home: TopicQuestionBankDetailScreen(
+        api: api,
+        enableContentSync: false,
+        topic: const QuestionBankTopic(
+          conceptId: 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments',
+          label: 'पारंपरिक वेशभूषा एवं आभूषण',
+          subject: 'राजस्थान कला एवं संस्कृति',
+          topic: 'भाषा, जनजातियाँ एवं परंपराएँ',
+          subtopic: 'पारंपरिक वेशभूषा एवं आभूषण',
+          verifiedOneLinerCount: 0,
+          pendingOneLinerCount: 0,
+        ),
+      ),
+    ));
+    await pumpUntilFound(
+      tester,
+      find.textContaining('राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?'),
+    );
+
+    expect(find.text('अध्ययन नोट्स'), findsWidgets);
+    expect(
+      find.textContaining('राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?'),
+      findsOneWidget,
+    );
+    expect(find.text('उत्तर: जलवायु, उपलब्ध संसाधन और स्थानीय संस्कृति।'), findsOneWidget);
+    expect(find.textContaining('RAC-DRESS-001'), findsOneWidget);
+    expect(find.text('सत्यापित प्रश्न'), findsNothing);
+  });
+
   testWidgets('Previous Exam entry opens the historic questions tab first', (tester) async {
     final requests = <String>[];
     final mock = MockClient((request) async {

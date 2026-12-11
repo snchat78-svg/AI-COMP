@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled Chapter 2 Hindi drafts include all five child sites', () async {
+  test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 399);
-    expect(LocalQuestionBankDrafts.totalCount, 399);
+    expect(items.length, 1315);
+    expect(LocalQuestionBankDrafts.totalCount, 1315);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -30,6 +30,20 @@ void main() {
       expect(childItems.every((item) => item.languageCode == 'hi'), isTrue);
       expect(childItems.every((item) => item.sourceEvidence.isNotEmpty), isTrue);
     }
+
+    final traditionalDressItems = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments',
+    );
+    expect(traditionalDressItems.length, 40);
+    expect(
+      traditionalDressItems.singleWhere((item) => item.oneLinerId == 'RAC-DRESS-001').questionText,
+      'राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?',
+    );
+    final bhatiItems = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_history_major_dynasties_bhati',
+    );
+    expect(bhatiItems.any((item) => item.oneLinerId == 'HIS-BHA-001'), isTrue);
+
     final bairatItems = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_history_ancient_history_bairat',
     );
@@ -45,8 +59,11 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 399);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1315);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
+    expect(items.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
+    expect(items.every((item) => item.sourceEvidence.trim().isNotEmpty), isTrue);
     expect(
       items.firstWhere((item) => item.oneLinerId == 'ch2_KAL-001').questionText,
       'कालीबंगा राजस्थान के किस जिले में स्थित है?',

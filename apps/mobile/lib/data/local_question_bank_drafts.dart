@@ -5,18 +5,21 @@ import 'package:flutter/services.dart';
 
 import '../models/preparation_models.dart';
 
-/// Local copy of the five Chapter 2 child-site Q&A draft sets.
+/// Local, source-attributed Hindi study-note drafts bundled for offline reading.
 ///
-/// These records are for reading/study only. They are not VERIFIED and are
-/// not previous-year questions. Their source locators are shown as pending
-/// review until an independent reviewer approves the database records.
+/// All records are still NEEDS_REVIEW. This loader never promotes a draft to
+/// VERIFIED and these records are not eligible for Previous Exam or quiz use.
 class LocalQuestionBankDrafts {
   LocalQuestionBankDrafts._();
 
-  static const String _assetPath =
+  static const String _chapterTwoAsset =
       'assets/question_bank/rajasthan_history_chapter_2_drafts.json';
+  static const String _historyParallelAsset =
+      'assets/question_bank/rajasthan_history_parallel_drafts.json';
+  static const String _parallelSubjectsAsset =
+      'assets/question_bank/rajasthan_parallel_subjects_drafts.json';
 
-  static const Map<String, int> _countsByConcept = {
+  static const Map<String, int> _chapterTwoCountsByConcept = {
     'catalog.rajasthan_history_ancient_history_kalibangan': 311,
     'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 48,
     'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
@@ -24,13 +27,16 @@ class LocalQuestionBankDrafts {
     'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
   };
 
+  /// Total bundled draft rows across all three offline Rajasthan assets.
+  static const int totalCount = 1315;
+
   static Future<List<TopicOneLinerItem>>? _cachedAll;
 
+  /// Direct count for the original Chapter 2 site groups.
+  ///
+  /// Use [loadForConcept] for the complete local rows of any concept.
   static int countForConcept(String conceptId) =>
-      _countsByConcept[conceptId] ?? 0;
-
-  static int get totalCount =>
-      _countsByConcept.values.fold<int>(0, (sum, count) => sum + count);
+      _chapterTwoCountsByConcept[conceptId] ?? 0;
 
   @visibleForTesting
   static void primeForTests(List<TopicOneLinerItem> items) {
@@ -43,7 +49,7 @@ class LocalQuestionBankDrafts {
   }
 
   static Future<List<TopicOneLinerItem>> loadAll() {
-    return _cachedAll ??= _readAsset();
+    return _cachedAll ??= _readAssets();
   }
 
   static Future<List<TopicOneLinerItem>> loadForConcept(
@@ -55,28 +61,61 @@ class LocalQuestionBankDrafts {
         .toList(growable: false);
   }
 
-  static Future<List<TopicOneLinerItem>> _readAsset() async {
-    final source = await rootBundle.loadString(_assetPath);
-    final decoded = jsonDecode(source);
-    if (decoded is! List) {
-      throw const FormatException('Local question-bank asset must be a list.');
+  static Future<List<TopicOneLinerItem>> _readListAsset(String assetPath) async {
+    final decoded = jsonDecode(await rootBundle.loadString(assetPath));
+    final rows = decoded is List
+        ? decoded
+        : decoded is Map<String, dynamic>
+            ? decoded['items']
+            : null;
+    if (rows is! List) {
+      throw FormatException(
+        'Local question-bank asset must contain a list: $assetPath',
+      );
     }
-    final items = decoded
+    return rows
         .whereType<Map>()
         .map((value) => TopicOneLinerItem.fromJson(
               Map<String, dynamic>.from(value),
             ))
         .toList(growable: false);
+  }
+
+  static Future<List<TopicOneLinerItem>> _readAssets() async {
+    final batches = await Future.wait([
+      _readListAsset(_chapterTwoAsset),
+      _readListAsset(_historyParallelAsset),
+      _readListAsset(_parallelSubjectsAsset),
+    ]);
+    final items = batches.expand((batch) => batch).toList(growable: false);
+
     if (items.length != totalCount) {
       throw FormatException(
-        'Local question-bank asset expected $totalCount rows but found ${items.length}.',
+        'Offline question-bank assets expected $totalCount rows but found ${items.length}.',
       );
     }
-    if (items.any((item) => item.verificationStatus != 'NEEDS_REVIEW')) {
+
+    final ids = items.map((item) => item.oneLinerId).toSet();
+    if (ids.length != items.length ||
+        items.any((item) => item.oneLinerId.trim().isEmpty)) {
       throw const FormatException(
-        'Local Chapter 2 questions must remain NEEDS_REVIEW.',
+        'Offline question-bank asset IDs must be non-empty and globally unique.',
       );
     }
-    return items;
+
+    if (items.any((item) =>
+        item.verificationStatus != 'NEEDS_REVIEW' ||
+        item.languageCode != 'hi' ||
+        item.conceptId.trim().isEmpty ||
+        item.questionText.trim().isEmpty ||
+        item.answerText.trim().isEmpty ||
+        item.sourceEvidence.trim().isEmpty ||
+        item.sourceUrl?.startsWith('https://') != true)) {
+      throw const FormatException(
+        'Offline study-note drafts must be complete Hindi HTTPS-source records and remain NEEDS_REVIEW.',
+      );
+    }
+
+    return List.unmodifiable(items);
   }
 }
