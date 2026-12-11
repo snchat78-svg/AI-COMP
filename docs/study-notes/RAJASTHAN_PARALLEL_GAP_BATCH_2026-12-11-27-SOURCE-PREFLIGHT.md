@@ -22,7 +22,7 @@ Batch 26 (`RAC-DRESS-001–040`) still requires independent page-image review an
 | Saint / topic | RBSE printed-page locator | Candidate themes supported by the chapter |
 |---|---:|---|
 | Dhanna | 40 | Dhuwa (Tonk), Ramanand, Nirguna devotion, household bhakti and rejection of ostentatious ritualism |
-| Pipa | 40–41 | Gagron, Ramanand, renunciation, Ahu–Kalisindh confluence, manuscripts, equality and bhakti |
+| Pipa | 41 | Gagron, Ramanand, renunciation, Ahu–Kalisindh confluence, manuscripts, equality and bhakti |
 | Jambhoji | 41 | Vishnoi sect, Pipasar, Samarathal, 29 principles, animal/tree protection, texts and Mukam |
 | Jasnathji | 42 | Jasnathi sect, Katariasar, Gorakhmalia, teachings/collections and samadhi |
 | Laldas | 42 | Laldasi sect, Dholidub–Mewat, Gadan Chishti, moral purity, syncretic teaching and *Laldas ki Chetavniyan* |
