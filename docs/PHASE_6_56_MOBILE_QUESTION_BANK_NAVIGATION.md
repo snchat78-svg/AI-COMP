@@ -1,3 +1,15 @@
+## 2026-12-11 — Pending-load empty-state fix: second CI attempt
+
+The first Flutter run [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) exposed two failed widget assertions: the existing verified-source error test was obscured by a loading state, and the new delayed-response test needed one additional frame pump after the mock request started. Dart analysis passed on that attempt.
+
+Corrections:
+- [16c49fb](https://github.com/snchat78-svg/AI-COMP/commit/16c49fbba3b6830f7a679c51356c6b14e2b80000) displays a completed source error before a different source's loading spinner, while retaining the no-false-empty-state loading gate.
+- [3ef5b8e](https://github.com/snchat78-svg/AI-COMP/commit/3ef5b8ecb1c9568ab30abe69751391c1f702030f) pumps the request-start frame before the delayed-response assertion.
+
+Latest exact code/test head: `3ef5b8ecb1c9568ab30abe69751391c1f702030f`. Flutter workflow [48760174738](https://github.com/snchat78-svg/AI-COMP/actions/runs/48760174738): Dart/Flutter analysis and the complete mobile test step passed; release-mode CI APK build was still running at this checkpoint. Artifact verification/upload are not yet claimed. Firebase signing gate remains skipped.
+
+The backend workflow [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) passed pytest and API image build on the preceding mobile-only code/test head; no backend files were changed in this UI-only slice.
+
 ## 2026-12-11 — Prevent premature empty state during pending-question loading
 
 A mobile UX race was found in `TopicQuestionBankDetailScreen`: when a concept had no bundled local drafts, the pending loader marked the section as loaded and stopped its loading flag before the remote pending-question request completed. If the verified request had already returned an empty page, the UI could briefly claim there were no questions while review-pending records were still being fetched.
