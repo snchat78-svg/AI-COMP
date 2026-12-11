@@ -88,7 +88,7 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
         "राजस्थान भूगोल": 164,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 171,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 201,
         "राजस्थान कला एवं संस्कृति": 168,
         "राजस्थान अर्थव्यवस्था": 107,
     }
@@ -867,7 +867,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
     } == {
         "राजस्थान इतिहास": 555,
         "राजस्थान भूगोल": 164,
-        "राजस्थान राजव्यवस्था एवं प्रशासन": 171,
+        "राजस्थान राजव्यवस्था एवं प्रशासन": 201,
         "राजस्थान कला एवं संस्कृति": 168,
         "राजस्थान अर्थव्यवस्था": 107,
     }
