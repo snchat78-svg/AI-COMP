@@ -1,3 +1,11 @@
+## 2026-12-11 — Mobile question-bank loading-state fix: retest
+
+- Fix chain: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f) prevents premature no-question empty states when pending items are being fetched; [16c49fb](https://github.com/snchat78-svg/AI-COMP/commit/16c49fbba3b6830f7a679c51356c6b14e2b80000) preserves a completed verified-source error even while the second source loads.
+- Regression test chain: [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9) and [3ef5b8e](https://github.com/snchat78-svg/AI-COMP/commit/3ef5b8ecb1c9568ab30abe69751391c1f702030f) adds the delayed pending-response case and advances one frame after request start.
+- First Flutter run [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) failed 2 tests. The correction is not hidden: latest rerun is [48760174738](https://github.com/snchat78-svg/AI-COMP/actions/runs/48760174738), which passed Dart analysis and all mobile tests on exact code/test head `3ef5b8e`; APK build was still running, artifact not yet verified/uploaded.
+- Backend [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) passed pytest and API image; no backend changes were made.
+- No question/answer/source/status, taxonomy, live DB, quiz/PYQ pool or exam mapping changed. Phase 6.56 remains IN_PROGRESS; Batch 26 review gate remains open.
+
 ## 2026-12-11 — Mobile pending-question empty-state race fix
 
 - Found a race in `TopicQuestionBankDetailScreen`: when local drafts for a concept were empty, the pending section was marked loaded before the pending API response; an empty verified response could momentarily show a false no-questions message.
