@@ -752,6 +752,94 @@ void main() {
     expect(find.text('अध्ययन नोट्स लोड नहीं हो सके'), findsOneWidget);
   });
 
+  testWidgets('renders server review-pending questions in the separate study-notes lane', (tester) async {
+    final requests = <http.Request>[];
+    final mock = MockClient((request) async {
+      requests.add(request);
+      if (request.url.path.endsWith('/question-bank/one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0, 'has_more': false,
+          },
+        });
+      }
+      if (request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse({
+          'items': [
+            {
+              'one_liner_id': 'TEST-SAINTS-001',
+              'concept_id': 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects',
+              'question_text': 'परीक्षण हेतु संत-परंपरा का प्रश्न किस स्थिति में दिखाया जाता है?',
+              'answer_text': 'केवल अलग समीक्षा-लंबित अध्ययन नोट के रूप में।',
+              'language_code': 'hi',
+              'source_url': 'https://example.gov.in/review-pending-note',
+              'source_evidence': 'Widget-test fixture only; not a factual Rajasthan claim.',
+              'verification_status': 'NEEDS_REVIEW',
+              'importance_score': 0.5,
+            },
+          ],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 1, 'has_more': false,
+          },
+        });
+      }
+      if (request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0,
+            'total_count': 0, 'has_more': false,
+          },
+        });
+      }
+      return jsonResponse({
+        'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'},
+      }, 500);
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+    LocalQuestionBankDrafts.primeForTests(const []);
+    addTearDown(LocalQuestionBankDrafts.resetForTests);
+
+    await tester.pumpWidget(MaterialApp(
+      home: TopicQuestionBankDetailScreen(
+        api: api,
+        enableContentSync: false,
+        topic: const QuestionBankTopic(
+          conceptId: 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects',
+          label: 'संत एवं संप्रदाय',
+          subject: 'राजस्थान कला एवं संस्कृति',
+          topic: 'भाषा, जनजातियाँ एवं परंपराएँ',
+          subtopic: 'संत एवं संप्रदाय',
+          verifiedOneLinerCount: 0,
+          pendingOneLinerCount: 0,
+        ),
+      ),
+    ));
+
+    await pumpUntilFound(
+      tester,
+      find.textContaining('परीक्षण हेतु संत-परंपरा का प्रश्न'),
+    );
+
+    expect(find.text('अध्ययन नोट्स'), findsWidgets);
+    expect(
+      find.text('प्रश्न 1. परीक्षण हेतु संत-परंपरा का प्रश्न किस स्थिति में दिखाया जाता है?'),
+      findsOneWidget,
+    );
+    expect(find.text('उत्तर: केवल अलग समीक्षा-लंबित अध्ययन नोट के रूप में।'), findsOneWidget);
+    expect(find.textContaining('TEST-SAINTS-001'), findsOneWidget);
+    expect(find.text('सत्यापित प्रश्न'), findsNothing);
+    expect(
+      requests.any((request) =>
+          request.url.path.endsWith('/question-bank/pending-one-liners') &&
+          request.url.queryParameters['language_code'] == 'hi'),
+      isTrue,
+    );
+  });
+
   testWidgets('Previous Exam entry opens the historic questions tab first', (tester) async {
     final requests = <String>[];
     final mock = MockClient((request) async {
