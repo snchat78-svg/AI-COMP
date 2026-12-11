@@ -1678,8 +1678,8 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
 
     printed_page = {
         **{f"RAC-DRESS-{n:03d}": 59 for n in range(1, 10)},
-        **{f"RAC-DRESS-{n:03d}": 60 for n in range(10, 14)},
-        **{f"RAC-DRESS-{n:03d}": 61 for n in range(14, 24)},
+        **{f"RAC-DRESS-{n:03d}": 60 for n in range(10, 15)},
+        **{f"RAC-DRESS-{n:03d}": 61 for n in range(15, 24)},
         **{f"RAC-DRESS-{n:03d}": 62 for n in range(24, 31)},
         **{f"RAC-DRESS-{n:03d}": 63 for n in range(31, 41)},
     }
