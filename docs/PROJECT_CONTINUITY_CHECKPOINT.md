@@ -1,3 +1,14 @@
+## 2026-12-11 — Batch 26 searchable-text QA (visual gate still open)
+
+- Re-verified main HEAD before this documentation update: `5746d4775bfdfb2d9b781434c23772e380f5a6c0`; main-only.
+- Opened the official RBSE Class X *History and Culture of Rajasthan* PDF through the indexed text view and cross-checked all 40 candidate Q→A statements against the extracted Chapter 4 passages. No clear text/source contradiction was identified in this AI-assisted pass. Exact ID group/page ranges and the evidence limitation are in [Batch 26 source-text QA](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
+- Printed-page locators used by these 40 rows are p.59 (001–009), p.60 (010–014), p.61 (015–023), p.62 (024–030), and p.63 (031–040). No current candidate relies on p.64.
+- Requested screenshots for the PDF pages corresponding to printed pp.59–64; all returned an access error. Direct download also failed. NDLI metadata confirms the catalogued item is the Board of Secondary Education, Rajasthan Class X textbook, but its embedded viewer did not expose page images here.
+- Therefore this was only an extracted-text consistency check, **not visual QA, independent human review, exam-specific syllabus approval or an independent historical fact-check**. All 40 candidates remain `NEEDS_REVIEW`; no Q&A, IDs, assets, counts, database or phase statuses were changed.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
+
+**Next:** obtain/review readable official page images for printed pp.59–63 and complete the separate reviewer/completeness checklist. If visual pages remain inaccessible, preserve the blocker and do not promote candidates. Only after the Batch 26 review gate is signed off, proceed with Batch 27 “संत एवं संप्रदाय” using the existing preflight; do not jump to Phase 6.57 or Indian GK.
+
 ## 2026-12-11 — post-CI gate recheck and Batch 27 source preparation
 
 - Verified main HEAD before this handoff: `f1a00bf43ccd9bcc85319437dc07162dbf06dc7b`; a later CI/roadmap documentation commit `a73745e19a77862f736541b0ceef460fb7ccebfe` was already present before this sync. Main-only; no branch or PR.

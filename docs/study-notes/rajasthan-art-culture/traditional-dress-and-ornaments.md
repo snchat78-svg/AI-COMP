@@ -2,11 +2,11 @@
 
 **Canonical concept:** `catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments`  
 **Hierarchy:** राजस्थान कला एवं संस्कृति → भाषा, जनजातियाँ एवं परंपराएँ → पारंपरिक वेशभूषा एवं आभूषण  
-**Current state:** 40 source-located Hindi Q&A drafts; all `NEEDS_REVIEW`. यह first-pass expansion है, पूर्ण या independently approved topic नहीं।
+**Current state:** 40 source-located Hindi Q&A drafts; all `NEEDS_REVIEW`. Searchable RBSE text cross-check completed for all 40; visual page-image review and independent reviewer sign-off remain pending. यह first-pass expansion है, पूर्ण या independently approved topic नहीं।
 
 ## Primary source
 
-Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, Chapter 4, “Costumes and Ornaments of Rajasthan”, printed pp.59–64. Official PDF: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
+Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, Chapter 4, “Costumes and Ornaments of Rajasthan”, printed pp.59–63 for the current 40 candidate evidence locators. Official PDF: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
 
 नीचे हर item के साथ मुद्रित पृष्ठ और subsection locator दर्ज है। PDF का searchable text layer उपलब्ध था, लेकिन इस रन में PDF page-image/screenshot retrieval पर access error आया; visual QA लंबित है। Independent reviewer approval या exam-specific syllabus mapping का दावा नहीं है।
 
@@ -54,6 +54,10 @@ Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Clas
 | RAC-DRESS-038 | दाँतों पर सोने की परत चढ़ाने और बीच के दाँत में सोने की कील लगाने को क्या कहते हैं? | सोने की परत को रखन और बीच के दाँत में सोने की कील को चूँप कहा गया है। |
 | RAC-DRESS-039 | राजस्थान में पुरुषों के कान और हाथों में पहने जाने वाले आभूषणों के उदाहरण क्या हैं? | कानों में मुर्कियाँ, लौंग, झाले और छेलकड़ी; हाथों में बाजूबंद, कड़ा और नरमुख। |
 | RAC-DRESS-040 | बच्चों के पैरों में घुँघरू लगी पतली साँगली को क्या कहा जाता है? | झाँझरिया या झाँझरी; इसे पैजन्नी भी कहा गया है। |
+
+## Source-text QA and visual review gate
+
+All 40 Q→A entries were cross-checked against the searchable Chapter 4 text with no clear text/source contradiction found in this AI-assisted pass. Locator map: IDs 001–009 printed p.59; 010–014 p.60; 015–023 p.61; 024–030 p.62; 031–040 p.63. The six corresponding PDF screenshots and direct download were inaccessible, so page-image inspection and independent human sign-off remain outstanding. See [Batch 26 source-text QA report](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). All entries remain `NEEDS_REVIEW`.
 
 ## Coverage checklist
 

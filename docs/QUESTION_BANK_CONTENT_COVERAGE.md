@@ -18,6 +18,11 @@ The RBSE textbook text for Batch 26 is available, but the Chapter 4 page-image/d
 A preparation-only source map for the sole empty existing concept is now available: [Batch 27 — Saints & Sects preflight](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md). It uses RBSE Class X Chapter 2, printed pp.36–47, and adds no candidate data. Batch 27 content work must wait until the Batch 26 review gate is cleared. Phase 6.56 stays IN_PROGRESS; Phase 6.57 must not start.
 
 
+## 2026-12-11 — Batch 26 text QA
+
+All 40 dress/ornament Q→A drafts were checked against the searchable text layer of the official RBSE Class X Chapter 4. No clear text/source contradiction was identified in this AI-assisted review. Their evidence locators are printed pp.59–63. The corresponding PDF page screenshots and direct download remained inaccessible; this is not visual review or independent reviewer sign-off. All 40 remain NEEDS_REVIEW. Full record: [Batch 26 source-text QA](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). Batch 27 remains preparation-only until the visual/reviewer gate is cleared.
+
+
 ## Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
 The preceding main snapshot contained **991 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 495, Geography 119, Polity & Administration 140, Art & Culture 135, Economy 102. Candidate references appear in **96/137 concepts**; **41 concepts remain empty**. The CSV contains 992 concept references because one existing candidate has a related-concept cross-reference. All 991 remain NEEDS_REVIEW; they are offline draft candidates, not verified questions, not confirmed PYQs and not live database counts.

@@ -13,7 +13,7 @@ Added **40** Hindi one-liner Q&A candidates `RAC-DRESS-001`–`RAC-DRESS-040` to
 - All candidates are Hindi, status `NEEDS_REVIEW`, importance 0.92. None is labelled a PYQ, VERIFIED record or exam-specific syllabus item.
 - Reused existing catalogue ID and question-bank bundle. No taxonomy, schema, migration, API route or publication path added.
 - Pre-commit integrity: **0** existing ID collisions; **0** exact normalized question-stem collisions against the existing parallel bundle; **0** exact normalized duplicates within this batch.
-- PDF searchable text was available. Page-image/screenshot retrieval returned an access error; visual QA and independent review remain pending. The textbook is not an exam-specific syllabus mapping or proof of current prevalence across all districts.
+- The searchable official PDF text was cross-checked against all 40 candidate Q→A statements; no clear text/source contradiction was identified in this AI-assisted pass. Current row locators are printed pp.59–63 (IDs 001–009 p.59; 010–014 p.60; 015–023 p.61; 024–030 p.62; 031–040 p.63); no candidate currently relies on p.64. See [Batch 26 source-text QA](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). PDF page-image/screenshot requests and direct download returned an access error; visual QA and independent human review remain pending. This is not exam-specific syllabus mapping or proof of current prevalence across all districts.
 
 ## Updated offline snapshot (asset-level expected totals)
 

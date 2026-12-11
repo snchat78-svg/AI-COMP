@@ -5,6 +5,9 @@
 
 **Next empty Rajasthan concept — preparation only:** [Batch 27 source preflight: Saints & Sects](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md). Batch 26 page-image/independent review must be completed before candidate insertion; no Batch 27 rows are in the offline asset yet.
 
+
+**Batch 26 source-text QA:** all 40 dress/ornament draft statements were compared with the searchable RBSE Chapter 4 text; visual page-image review and separate reviewer sign-off remain open. [See QA report](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
+
 **Purpose:** Build source-backed Q&A as subject → book main chapter/topic → internal site/dynasty/theme subtopics before generating MCQ practice and tests. The learner UI should show the book chapter as the main topic, not every site or small subtopic as a separate main topic.
 
 **Canonical coverage policy:** [Question Bank Content Coverage](../QUESTION_BANK_CONTENT_COVERAGE.md)  

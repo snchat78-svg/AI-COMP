@@ -1,5 +1,13 @@
 # AI-COMP Work Log
 
+## 2026-12-11 — Batch 26 searchable-text source QA
+
+- Reopened the official RBSE Class X textbook PDF indexed text and compared all 40 `RAC-DRESS-001–040` items with Chapter 4 passages. No clear Q→A/source-text contradiction was identified in this AI-assisted consistency pass; see [source-text QA report](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
+- Candidate locator pages are printed pp.59–63: 001–009 p.59, 010–014 p.60, 015–023 p.61, 024–030 p.62, 031–040 p.63. No current candidate uses p.64.
+- PDF screenshots for the six requested pages and a direct download remained inaccessible. This is not visual inspection or independent human approval; all candidates remain NEEDS_REVIEW. No bundle, Q&A or live data was changed.
+- Phase 6.56 remains IN_PROGRESS. Next: clear visual/reviewer gate; only then insert Batch 27 candidates for the existing “संत एवं संप्रदाय” concept. Do not start 6.57.
+
+
 ## 2026-12-11 — Batch 26 exact-head validation and Batch 27 source preflight
 
 - Current main code/test HEAD before this documentation sync: `f1a00bf43ccd9bcc85319437dc07162dbf06dc7b`; a subsequent docs-only commit `a73745e19a77862f736541b0ceef460fb7ccebfe` recorded the CI/APK validation. Batch 26 adds 40 Hindi drafts `RAC-DRESS-001–040` under the existing traditional-dress-and-ornaments concept; total offline inventory is 1,315, with 136/137 concepts candidate-bearing and only “संत एवं संप्रदाय” empty. All drafts remain `NEEDS_REVIEW`.
