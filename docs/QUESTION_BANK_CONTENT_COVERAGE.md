@@ -35,7 +35,7 @@ Read-only re-audit confirmed the 40 IDs' printed-page/PDF-fragment alignment (59
 
 ## Current main offline snapshot — 2026-12-11
 
-The current main branch contains **1,350 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 175, Polity & Administration 201, Art & Culture 273, Economy 146. Candidate references appear in **136/137 concepts**; **1 Rajasthan concept remains without any candidate reference** (संत एवं संप्रदाय). The CSV contains **1,351 Rajasthan concept references** because one existing candidate carries a related-concept cross-reference. Direct concept-specific rows exist in 135/137 concepts. All 1,350 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts.
+The current main branch contains **1,367 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 192, Polity & Administration 201, Art & Culture 273, Economy 146. Direct concept-specific rows now exist in **136/137 concepts**; **1 concept remains without any direct or related reference** (संत एवं संप्रदाय). The CSV contains **1,368 Rajasthan concept references** because one pre-existing candidate carries a related-concept cross-reference in addition to the 1,367 unique questions. All 1,367 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts.
 
 The direct-primary distribution over the 137 Rajasthan concepts is: 1 concept with 0 direct rows; 21 concepts with 1–4; 84 with 5–9; 23 with 10–19; and 8 with 20+. Chambal now has 17 direct rows plus one pre-existing related-concept reference. Saints & Sects is the only concept with neither direct nor related candidate. Direct rows exist in 136/137 concepts; the any-reference count remains 136/137. See the [original direct-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md), the [35-question low-depth audit](study-notes/RAJASTHAN_LOW_DEPTH_PARALLEL_INCREMENT_2026-12-11.md), and the [17-question Chambal audit](study-notes/RAJASTHAN_CHAMBAL_RIVER_INCREMENT_2026-12-11.md).
 
@@ -47,7 +47,7 @@ Added 17 direct Q&A candidates under the existing Chambal River concept: 11 from
 
 ### Batch 26 review gate remains open
 
-The 40 traditional dress and ornaments candidates `RAC-DRESS-001–040` remain NEEDS_REVIEW pending accessible official printed-page images and independent reviewer sign-off. Do not start the Batch 27 Saints & Sects content increment before the Batch 26 gate closes. Phase 6.56 stays IN_PROGRESS; Phase 6.57 PLANNED; Phase 2.2 and Phase 6.58 BLOCKED.
+The 40 traditional dress and ornaments candidates `RAC-DRESS-001–040` remain NEEDS_REVIEW pending accessible official printed-page images and independent reviewer sign-off. The latest offline bundle is now 1,367 unique rows; see the current snapshot above. Do not start the Batch 27 Saints & Sects content increment before the Batch 26 gate closes. Phase 6.56 stays IN_PROGRESS; Phase 6.57 PLANNED; Phase 2.2 and Phase 6.58 BLOCKED.
 
 ## Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
