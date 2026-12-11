@@ -1,6 +1,6 @@
 ## 2026-12-11 — Batch 23 continuation (Phase 6.56)
 
-Added 10 RTI/citizen-service candidates and 20 Women/Child Commission candidates under existing Rajasthan Polity concepts. The offline asset, coverage ledger, study notes and regression tests were updated together. All remain NEEDS_REVIEW; no exam-syllabus approval or live DB publication is implied. Batch 18 PDF page-image retrieval was retried through the supported reader; both official RBSE and Economic Review PDFs remained inaccessible, so visual review remains open. Offline inventory: 1,195 unique candidates (History 555, Geography 164, Polity 181, Art & Culture 168, Economy 107), 128/137 concepts candidate-bearing. Phase 6.56 remains IN_PROGRESS; do not start 6.57.
+Added 10 RTI/citizen-service candidates and 20 Women/Child Commission candidates under existing Rajasthan Polity concepts. The offline asset, coverage ledger, study notes and regression tests were updated together. All remain NEEDS_REVIEW; no exam-syllabus approval or live DB publication is implied. Batch 18 PDF page-image retrieval was retried through the supported reader; both official RBSE and Economic Review PDFs remained inaccessible, so visual review remains open. Offline inventory: 1,195 unique candidates (History 555, Geography 164, Polity 201, Art & Culture 168, Economy 107), 128/137 concepts candidate-bearing. Phase 6.56 remains IN_PROGRESS; do not start 6.57.
 
 # Phase 6.53–6.58 — Topic-wise Question Bank and Complete Preparation
 
