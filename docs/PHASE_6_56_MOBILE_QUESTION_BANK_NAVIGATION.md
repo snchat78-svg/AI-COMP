@@ -1,3 +1,13 @@
+## 2026-12-11 — Server-backed review-pending notes regression
+
+Added a widget test for a concept with **no matching offline bundle rows** where the authenticated pending-one-liner endpoint returns a Hindi `NEEDS_REVIEW` item. The test asserts the returned Q&A appears in the distinct **अध्ययन नोट्स** lane, preserves visible source evidence and is not labelled as a verified question. Its content is a synthetic test fixture only; no factual Rajasthan Q&A was added.
+
+- Initial test commit [35be31c](https://github.com/snchat78-svg/AI-COMP/commit/35be31c3b48c58fdccd9d3b41594c221fd533b2b) ran with workflow [48762427248](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762427248); 53 tests passed and this new test failed because it expected the internal ID to appear on screen. The screen intentionally shows source evidence, not the raw record ID.
+- Corrected the assertion to check the visible source-evidence string in [d5fa330](https://github.com/snchat78-svg/AI-COMP/commit/d5fa3302fa187bf3605d5d05e50c8a45edee2afc).
+- On exact test head `d5fa3302fa187bf3605d5d05e50c8a45edee2afc`, Flutter analysis and the complete 54-test mobile suite passed in run [48762604597](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604597). Release-mode APK build was still running at checkpoint time; verification/upload are not yet claimed. Firebase signing gate is skipped.
+- Backend run [48762604587](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604587) passed pytest and API container image build. This increment changes only a mobile widget test; no backend/API implementation changed.
+- No product question data, offline assets, verification status, quiz/PYQ pool or syllabus mapping changed.
+
 ## 2026-12-11 — Pending-load empty-state fix: second CI attempt
 
 The first Flutter run [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) exposed two failed widget assertions: the existing verified-source error test was obscured by a loading state, and the new delayed-response test needed one additional frame pump after the mock request started. Dart analysis passed on that attempt.
