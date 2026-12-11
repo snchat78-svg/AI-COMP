@@ -1,3 +1,14 @@
+## 2026-12-11 — Independent verified-question and study-note error lanes
+
+- Updated `TopicQuestionBankDetailScreen` so a failure from the verified one-liner endpoint is not mislabeled with the pending-notes error. A pending-notes endpoint failure gets its own study-notes title; simultaneous failures show one combined state with separate service guidance and a retry action.
+- Removed duplicate title/body copy, which previously caused a text finder to match the same failure phrase twice.
+- Commits: [3fba3e0](https://github.com/snchat78-svg/AI-COMP/commit/3fba3e0b4028c272c67e3dd6900c3c0133e4bd8c), [3957f1c](https://github.com/snchat78-svg/AI-COMP/commit/3957f1c10d9e9a63f59a1422ad3142c0da85cf37), [aa8d1ca](https://github.com/snchat78-svg/AI-COMP/commit/aa8d1ca77436b026c3fcabbf9e20054496538a93), [1212e0a](https://github.com/snchat78-svg/AI-COMP/commit/1212e0ae68765bf18cec13437a949c655dacb174), and [7b7e475](https://github.com/snchat78-svg/AI-COMP/commit/7b7e475b711b49c583f5d997314c511d59ed5749).
+- Added a widget regression where both independent APIs return 503 and no local review-pending bundle row exists. The screen must show both distinct service errors with one retry action and must not show a false empty state or label pending failure as a verified-question-only failure.
+- CI history: [48764186521](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764186521) and [48764445621](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764445621) each caught and documented a test-copy/assertion mismatch; these attempts failed one mobile test and are not counted as successful.
+- Latest exact code/test run [48764667466](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764667466) passed Dart analysis and all **55 mobile tests**. Release-mode APK compilation is still running at checkpoint time; APK verify/upload pending. Firebase distributable signing gate skipped.
+- Backend [48764667668](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764667668) passed pytest and API image build.
+- This is UI/error-state and test work only. No Q&A data/status/bundle, VERIFIED lane, quiz/PYQ pool, DB, API contract or migration changed. Phase 6.56 stays IN_PROGRESS; Batch 26 visual page-image review and independent approval remain mandatory before Batch 27.
+
 ## 2026-12-11 — Server-backed review-pending notes regression
 
 Added a widget test for a concept with **no matching offline bundle rows** where the authenticated pending-one-liner endpoint returns a Hindi `NEEDS_REVIEW` item. The test asserts the returned Q&A appears in the distinct **अध्ययन नोट्स** lane, preserves visible source evidence and is not labelled as a verified question. Its content is a synthetic test fixture only; no factual Rajasthan Q&A was added.
