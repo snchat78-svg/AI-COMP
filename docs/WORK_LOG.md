@@ -1,3 +1,13 @@
+## 2026-12-11 — 35 additional Rajasthan low-depth study-note candidates
+
+- Added 35 Hindi one-liner Q&A drafts to nine existing concept IDs under Geography, Economy and Art & Culture. The source URLs are official Rajasthan Government / department / tourism / RIICO / RRECL pages. Asset commit [edc2f55](https://github.com/snchat78-svg/AI-COMP/commit/edc2f5537abaf7c677e0a897cad71a9631c21e5f).
+- Concept depth changes: location 1→5; Aravalli 1→5; Eastern Plains 1→4; industrial areas 1→7; solar 1→5; wind 1→4; power projects 2→5; heritage tourism 1→6; Pushkar fair 3→6.
+- Recomputed exact-stem duplicate check against all 1,315 previous offline candidates and within the new 35: zero collisions. IDs are unique; all rows remain NEEDS_REVIEW.
+- Updated Flutter loader/test, subject ledger, topic study notes, comprehensive Q&A source audit, master subject hierarchy, README, coverage summary, topic-wise roadmap and phase continuity records. Current offline bundle: 1,350 unique Hindi drafts; History 555 / Geography 175 / Polity & Administration 201 / Art & Culture 273 / Economy 146. CSV 1,351 references (one related concept reference), live DB NOT_QUERIED.
+- Flutter exact mobile source/test run [48775014269](https://github.com/snchat78-svg/AI-COMP/actions/runs/48775014269) passed analysis, 55 mobile tests and release test APK build/verification/upload. Artifact [16518970884](https://github.com/snchat78-svg/AI-COMP/actions/runs/48775014269/artifacts/16518970884). Firebase signing gate skipped; not production-signed.
+- Backend CI exposed 21 stale count/snapshot failures, then two residual snapshot failures; fixes are recorded in [3b874c0](https://github.com/snchat78-svg/AI-COMP/commit/3b874c05a4cc2d8983f278a066f008e6513c3247) and [f696aea](https://github.com/snchat78-svg/AI-COMP/commit/f696aeadd6eb9b4cfc914c08c8d235f083096c5a). Latest exact-head backend run [48776156933](https://github.com/snchat78-svg/AI-COMP/actions/runs/48776156933) is in progress; this increment is not marked backend-validated yet.
+- No live DB insert, VERIFIED promotion, PYQ, quiz eligibility, official exam mapping, migration or taxonomy modification. Batch 26 independent review gate remains open; Batch 27 content work remains blocked.
+
 ## 2026-12-11 — Mobile Question Bank independent source-error presentation
 
 - Found and corrected a UI error-routing issue: verified One-Liner failures and review-pending study-note failures now retain their own labels. When both fail with no rows, the learner sees a combined message that distinguishes both sources and includes one retry action.
