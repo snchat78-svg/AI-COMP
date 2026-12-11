@@ -10,6 +10,10 @@
 
 The four registered RSSB CET Graduation 2024 paper URLs (A11/A15/A17/B23) were opened on the RSSB storage domain; first-page screenshots show 32 pages, 150 questions, 300 marks and 3 hours. A15 and A17 official final answer-key searchable text was accessible but contains OCR/table row noise. A11 and B23 direct key retrieval remained inaccessible. No paper/key bytes, SHA-256, verified pairs, parsed question records or topic mappings were added. A11 Q11 may correspond to a dress/ornament draft; this is only a review lead. Details: [source retrieval audit](study-notes/RAJASTHAN_CET_2024_SOURCE_RETRIEVAL_AUDIT_2026-12-11.md). The learner-facing Previous Exam list remains verified-data-only, with external source links as fallback.
 
+## 2026-12-11 — All-assets offline study note fallback
+
+A data audit found the app bundled 1,315 draft records across three assets, while the prior `LocalQuestionBankDrafts` reader loaded only the 399 Chapter 2 rows. Commit `f8b5692416a8c25882530a8b0cba9efcc5e73a82` updates that one reader to load and concept-filter all 1,315 records, validating unique IDs, Hindi, HTTPS evidence and `NEEDS_REVIEW`. The detail screen displays these in the separate **अध्ययन नोट्स** lane only. The VERIFIED One-Liner endpoint, quiz-eligible pool and Previous Exam lane are unchanged. Exact-head CI still required.
+
 ## Existing code to extend
 
 - Dashboard's existing subject selection in PreparationHomeScreen.

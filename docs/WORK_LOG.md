@@ -1,3 +1,12 @@
+# AI-COMP Work Log — latest
+
+## 2026-12-11 — Offline draft-depth audit and all-assets local study notes
+
+- Audited all 1,315 unique bundled rows and source/status metadata; five subject totals 555/164/201/270/125. All Hindi, HTTPS, non-empty evidence and NEEDS_REVIEW.
+- Direct-primary question depth across 137 concepts: 2 zero, 28 with 1–4, 77 with 5–9, 22 with 10–19, 8 with 20+. Chambal has one related reference but no direct concept-specific question; Saints & Sects has none. No live DB count was queried. Report: [draft-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md).
+- Found a mobile reader gap: the app's local study-note loader read only the 399 Chapter 2 rows, although all three assets were declared in pubspec. Code/test commit `f8b5692416a8c25882530a8b0cba9efcc5e73a82` changes it to merge 399 + 156 + 760 rows and test an actual traditional-dress topic screen. Exact-head CI is pending/recheck required.
+- No Q&A text, source, status, verified quiz pool, PYQ set or live database was changed.
+
 ## 2026-12-11 — CET 2026 provisional syllabus completeness and schedule update
 
 - Expanded the existing 14-area mirror-derived preflight into an explicit subtopic checklist. Added previously abbreviated points: Rajasthan Public Examination (Prevention of Unfair Means) Act 2022, computer E-Services/AI, Hindi official correspondence/tenders/press releases, and English demi-official/informal letters.

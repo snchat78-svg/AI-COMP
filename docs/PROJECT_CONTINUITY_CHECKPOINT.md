@@ -1,3 +1,11 @@
+## 2026-12-11 — Offline draft-depth audit and all-assets mobile fallback
+
+- Read-only audit of the three offline JSON assets: 399 Chapter 2 + 156 History parallel + 760 parallel-subject records = 1,315 unique IDs. All are Hindi, HTTPS-sourced, evidence-bearing and `NEEDS_REVIEW`; no live DB question count was queried.
+- Five subject totals: History 555, Geography 164, Polity & Administration 201, Art & Culture 270, Economy 125. Direct candidate distribution across 137 concepts: 2 zero direct, 28 with 1–4, 77 with 5–9, 22 with 10–19, 8 with 20+. Chambal River has zero direct question rows and one related reference; Saints & Sects is completely unreferenced. Details: [draft-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md).
+- Mobile code gap found: previous `LocalQuestionBankDrafts` reader loaded only Chapter 2 (399) although the other 916 draft rows were bundled. Commit [f8b5692](https://github.com/snchat78-svg/AI-COMP/commit/f8b5692416a8c25882530a8b0cba9efcc5e73a82) changes the local loader to merge all three assets and adds bundle/screen regression tests for a non-Chapter-2 topic. Exact-head CI runs: backend [48750776228](https://github.com/snchat78-svg/AI-COMP/actions/runs/48750776228), Flutter [48750775997](https://github.com/snchat78-svg/AI-COMP/actions/runs/48750775997); latest status must be rechecked before claiming validation.
+- Draft candidates stay in the separate study-notes lane. VERIFIED one-liners, quiz eligibility and Previous Exam/PYQ records remain unaffected.
+- Next after Batch 26 independent review: Batch 27 Saints & Sects, then Chambal-specific direct candidates, then the 28 concepts with 1–4 rows. No Phase 6.57 transition.
+
 ## 2026-12-11 — CET Graduation 2026 scope expansion and exam-date recheck
 
 - Expanded the mirror-only 14-area checklist to include the full text-layer subtopic details, such as Rajasthan Public Examination Act 2022, E-Services/AI, Hindi office documents (tender/press release) and English official/demi-official/informal letters. This is a provisional cross-check list only.

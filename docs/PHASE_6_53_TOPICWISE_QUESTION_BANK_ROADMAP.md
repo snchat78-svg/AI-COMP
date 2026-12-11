@@ -1,3 +1,9 @@
+## 2026-12-11 — Offline draft depth and local study-note integration
+
+The offline JSON assets contain 1,315 unique Hindi HTTPS/evidence-bearing drafts, all NEEDS_REVIEW. Direct concept question counts across 137 Rajasthan concepts: 2 with zero, 28 with 1–4, 77 with 5–9, 22 with 10–19, and 8 with 20+. Chambal has no direct questions but one related-concept reference; Saints & Sects has no candidate. See [draft-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md).
+
+Code audit found the mobile local loader only read the 399 Chapter 2 asset although the 156 History-parallel and 760 parallel-subject rows were also bundled. Commit `f8b5692416a8c25882530a8b0cba9efcc5e73a82` integrates all three as study notes with a new screen regression; exact-head CI pending. This does not mark drafts VERIFIED or make them quiz/PYQ eligible.
+
 ## 2026-12-11 — CET 2026 provisional syllabus checklist expanded
 
 Expanded the existing 14-area checklist from the mirror's searchable text to include the detailed subtopics, notably Rajasthan Public Examination Act 2022, computer E-Services/AI, Hindi office documents (tender/press release) and English official/demi-official/informal letters. PDF screenshot attempts failed, and the mirror says `Signature Not Verified`; no visual/official review is claimed. RSSB notice index links a 26 Nov press note to the Board's PDF URL; mirrored copy states 16–18 Jan 2027 and 38 districts, but official-host bytes remain inaccessible. No exam profile, checksum or mapping created. See [CET 2026 syllabus preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md).

@@ -1,3 +1,9 @@
+## 2026-12-11 — direct concept-depth audit
+
+Three JSON assets were audited: 399 Chapter 2 + 156 History parallel + 760 parallel-subject rows = **1,315 unique Hindi candidates**. All remain NEEDS_REVIEW, all have HTTPS sources and evidence, and there are no duplicate one-liner IDs. The five subject totals are History 555 / Geography 164 / Polity & Administration 201 / Art & Culture 270 / Economy 125.
+
+The 137-concept direct-primary distribution is: 2 concepts with 0 direct rows; 28 with 1–4; 77 with 5–9; 22 with 10–19; and 8 with 20+. One of the zero-direct concepts (चंबल नदी) has one related-concept cross-reference but no direct Chambal question; संत एवं संप्रदाय has neither direct nor related candidate. Thus 136/137 is the any-reference count, while direct concept content exists for only 135/137. None of the draft rows are VERIFIED, and live DB counts were not queried. See [draft-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md).
+
 # AI-COMP One-Liner Content Coverage — Permanent Requirement
 
 ## Current main offline snapshot — 2026-12-11
