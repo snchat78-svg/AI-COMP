@@ -1,3 +1,14 @@
+## 2026-12-11 — Latest main restart: mobile loading fix and CI
+
+- Main code/test HEAD: `3ef5b8ecb1c9568ab30abe69751391c1f702030f`.
+- Mobile UX fix: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f), with source error/loading precedence correction [16c49fb](https://github.com/snchat78-svg/AI-COMP/commit/16c49fbba3b6830f7a679c51356c6b14e2b80000). A topic without local drafts now stays in loading state until pending-question API resolves; a completed verified-source error remains visible rather than being hidden behind another spinner.
+- Regression tests: [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9), [3ef5b8e](https://github.com/snchat78-svg/AI-COMP/commit/3ef5b8ecb1c9568ab30abe69751391c1f702030f).
+- First Flutter CI attempt [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) failed two assertions; follow-up run [48760174738](https://github.com/snchat78-svg/AI-COMP/actions/runs/48760174738) passed analysis and the complete mobile test step. Release-mode APK build was still running; artifact verification/upload not claimed. Firebase production signing gate was skipped.
+- Backend CI [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) passed pytest and API image build; backend code was unchanged in the mobile-only patch.
+- No Q&A content or data state changed. The offline inventory remains 1,315 Hindi candidates, all `NEEDS_REVIEW`.
+- Batch 26 `RAC-DRESS-001–040` remains blocked on page-image inspection and an independent reviewer record. Do not insert Batch 27 before that gate closes.
+- Phase state unchanged: 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`.
+
 ## 2026-12-11 — Latest Phase 6.56 code/test restart point
 
 - Repository: `snchat78-svg/AI-COMP`; branch: `main`.
