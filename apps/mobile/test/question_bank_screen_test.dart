@@ -1071,7 +1071,7 @@ void main() {
     );
 
     expect(find.text('प्रश्न और अध्ययन नोट्स लोड नहीं हो सके'), findsOneWidget);
-    expect(find.textContaining('सत्यापित प्रश्न: सत्यापित प्रश्न लोड नहीं हो सके'), findsOneWidget);
+    expect(find.textContaining('सत्यापित प्रश्न सेवा: कनेक्शन जाँचकर पुनः प्रयास करें।'), findsOneWidget);
     expect(find.textContaining('अध्ययन नोट्स: सर्वर और स्थानीय प्रश्न-सूची दोनों लोड नहीं हो सके'), findsOneWidget);
     expect(find.text('सत्यापित प्रश्न लोड नहीं हो सके'), findsNothing);
     expect(find.text('अध्ययन नोट्स लोड नहीं हो सके'), findsNothing);
