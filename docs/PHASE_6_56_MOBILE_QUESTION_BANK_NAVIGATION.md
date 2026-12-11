@@ -1,3 +1,12 @@
+## 2026-12-11 — Prevent premature empty state during pending-question loading
+
+A mobile UX race was found in `TopicQuestionBankDetailScreen`: when a concept had no bundled local drafts, the pending loader marked the section as loaded and stopped its loading flag before the remote pending-question request completed. If the verified request had already returned an empty page, the UI could briefly claim there were no questions while review-pending records were still being fetched.
+
+- Fix commit: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f). The empty-state gate now waits while either one-liner source is loading and no rows are available. When local drafts are empty, the pending loading state remains active until the server request resolves; when local drafts exist, they remain visible immediately.
+- Regression test commit: [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9). The widget test holds the pending API response with a completer, verifies that the empty state is not shown while the request is in flight, then returns the expected 503 and verifies the explicit study-note error state.
+- Exact code/test HEAD: `64d872073355d9154194ab7248d610b417f43ad9`. Backend workflow [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) and Flutter mobile workflow [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) were in progress when this checkpoint was written; do not report either as passed until their exact-head results are checked.
+- No question text, IDs, source, review status, quiz pool, Previous Exam data, API contract, schema or migration was changed. Phase 6.56 remains IN_PROGRESS; the Batch 26 independent visual-review gate remains open.
+
 # Phase 6.56 — Mobile Question Bank Navigation and Topic Search
 
 **Status:** IN_PROGRESS; the first navigation/search/paging slice was merged in PR #42 as d138d65d758efbde5c04126688566d499063da40. Official exam-profile/syllabus mapping remains the next acceptance gate.  
