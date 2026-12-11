@@ -1,3 +1,13 @@
+## 2026-12-11 — Batch 23: RTI + Women/Child Commissions; Batch 18 visual-QA retry
+
+- Live main HEAD before this increment: 82e3d47d2b170764e2bbf9900eff9fe4e1ca9ec4. Continued Phase 6.56 on main only; no branch/PR or taxonomy change.
+- Retried supported access to the official RBSE Class X History & Culture PDF and Government of Rajasthan Economic Review 2024-25 PDF for Batch 18 page-image verification. Both official URLs returned “not accessible” on 2026-12-11. No visual QA is claimed; no TLS, host or certificate restriction was bypassed.
+- Added 10 RTI/citizen-service and 20 Women/Child Commission Hindi Q&A drafts under two existing concepts. Sources: Rajasthan-hosted RTI Act 2005, IndiaCode-hosted Rajasthan RTI Rules 2005, IndiaCode Rajasthan State Commission for Women Act 1999, and Rajasthan SJE Department for Child Rights official page. Exact section/heading locators are attached to every item. All remain NEEDS_REVIEW.
+- Offline inventory: 1,195 unique candidates; History 555 / Geography 164 / Polity & Administration 181 / Art & Culture 168 / Economy 107; 128/137 concepts candidate-bearing, 9 empty; 1,196 CSV references. Git/offline only, not live DB or PYQs.
+- Backend and Flutter regression coverage updated for canonical IDs, Hindi status, evidence, source attribution and bundle uniqueness. Exact-head CI and release test APK remain pending this commit; Firebase signing gate remains separate.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED at official-source operational reachability. No live DB write, migration, independent review, syllabus approval or VERIFIED/PYQ promotion.
+- Next: independently review Batch 23 source/fact mappings, then continue the next existing Rajasthan concept gap.
+
 # AI-COMP Project Continuity Checkpoint
 
 
