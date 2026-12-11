@@ -1,3 +1,11 @@
+## 2026-12-11 — Server-backed pending-study-note test
+
+- Added a synthetic widget test for a concept with no local draft rows and a successful authenticated pending-question API response. It verifies the remote Hindi `NEEDS_REVIEW` item and source evidence render in the separate **अध्ययन नोट्स** lane, never as a verified question.
+- [35be31c](https://github.com/snchat78-svg/AI-COMP/commit/35be31c3b48c58fdccd9d3b41594c221fd533b2b) first failed one assertion because the test looked for an internal Q&A ID that the UI doesn't render; assertion fixed to visible source evidence in [d5fa330](https://github.com/snchat78-svg/AI-COMP/commit/d5fa3302fa187bf3605d5d05e50c8a45edee2afc).
+- Corrected exact-head Flutter run [48762604597](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604597): analysis + **54 mobile tests passed**; APK build still in progress at record time. No artifact verification or upload claim.
+- Backend run [48762604587](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604587): pytest and API image build passed.
+- Synthetic fixture only; no factual question content or app source was changed. Phase 6.56 stays IN_PROGRESS; Batch 26 review gate remains open.
+
 ## 2026-12-11 — Mobile question-bank loading-state fix: retest
 
 - Fix chain: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f) prevents premature no-question empty states when pending items are being fetched; [16c49fb](https://github.com/snchat78-svg/AI-COMP/commit/16c49fbba3b6830f7a679c51356c6b14e2b80000) preserves a completed verified-source error even while the second source loads.
