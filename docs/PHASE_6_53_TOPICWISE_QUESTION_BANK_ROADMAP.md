@@ -1,3 +1,15 @@
+## 2026-12-11 — Direct Chambal River gap closure (17 Q&A)
+
+Added 17 Hindi study-note candidates under the existing Rajasthan Geography → Rivers & Drainage → Chambal River concept: 11 from Central Water Commission's *Assessment of Water Resources of India, Volume II* (September 2024, printed p.12, §3.1) and 6 from Rajasthan Tourism's Kota destination page. The CWC page image has been visually checked. All candidates remain NEEDS_REVIEW.
+
+- IDs: `RGEO-CHM-001–011` and `RGEO-CHM-TUR-001–006`.
+- Offline bundle: **1,367** unique rows (399 + 156 + 812). Subject totals: History 555 / Geography 192 / Polity & Administration 201 / Art & Culture 273 / Economy 146.
+- Chambal now has **17 direct concept rows**; its CSV reference count is 18 because a Banas River row already has one related-concept pointer to Chambal. Saints & Sects is the only concept without any direct/related reference.
+- Direct depth distribution across 137 concepts: 1 zero, 21 with 1–4, 84 with 5–9, 23 with 10–19, and 8 with 20+. Direct coverage 136/137; any-reference coverage 136/137. CSV references 1,368.
+- Duplicate ID and normalized question-stem checks: 0 collisions against the 1,350 preceding rows and within this new batch. All 17 remain NEEDS_REVIEW; no live DB import, PYQ promotion, quiz eligibility, migration or exam syllabus mapping.
+- Content and source audit: [Chambal increment](study-notes/RAJASTHAN_CHAMBAL_RIVER_INCREMENT_2026-12-11.md); [topic notes](study-notes/rajasthan-geography/chambal-river.md).
+- Batch 26 visual-page and independent-review gate remains open; do not start Batch 27 for Saints & Sects. Phase 6.56 remains IN_PROGRESS.
+
 ## 2026-12-11 — Supplementary low-depth Rajasthan increment (35 Q&A)
 
 Added 35 source-attributed Hindi study-note candidates across nine existing concepts: Geography location/extent (4), Aravalli (4), Eastern Plains (3), RIICO industrial areas (6), solar energy (4), wind energy (3), power projects (3), Jaisalmer heritage tourism (5) and Pushkar Fair (3). No concept ID or taxonomy change. All 35 remain NEEDS_REVIEW.
