@@ -1,3 +1,13 @@
+## 2026-12-11 — Mobile Question Bank independent source-error presentation
+
+- Found and corrected a UI error-routing issue: verified One-Liner failures and review-pending study-note failures now retain their own labels. When both fail with no rows, the learner sees a combined message that distinguishes both sources and includes one retry action.
+- Removed duplicate title/body wording and added a widget test covering simultaneous 503 responses from both endpoints, with an empty local concept bundle.
+- Implementation/test commits: [3fba3e0](https://github.com/snchat78-svg/AI-COMP/commit/3fba3e0b4028c272c67e3dd6900c3c0133e4bd8c), [3957f1c](https://github.com/snchat78-svg/AI-COMP/commit/3957f1c10d9e9a63f59a1422ad3142c0da85cf37), [aa8d1ca](https://github.com/snchat78-svg/AI-COMP/commit/aa8d1ca77436b026c3fcabbf9e20054496538a93), [1212e0a](https://github.com/snchat78-svg/AI-COMP/commit/1212e0ae68765bf18cec13437a949c655dacb174), [7b7e475](https://github.com/snchat78-svg/AI-COMP/commit/7b7e475b711b49c583f5d997314c511d59ed5749).
+- Intermediate CI attempts [48764186521](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764186521) and [48764445621](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764445621) caught a duplicated-error-text assertion and a Hindi string mismatch, respectively. Both were corrected and the failing attempts are retained in the record.
+- Latest exact-head Flutter run [48764667466](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764667466): analysis and **55 mobile tests passed**; release-mode APK compilation is still in progress at this time. No artifact verify/upload claim yet. Firebase signing gate skipped.
+- Backend run [48764667668](https://github.com/snchat78-svg/AI-COMP/actions/runs/48764667668): pytest and API image build passed.
+- No actual candidate Q&A, offline asset, verification status, live DB, migration, quiz/PYQ eligibility or exam mapping changed. Phase 6.56 remains IN_PROGRESS; Batch 26 visual/independent review is still the next content gate and Batch 27 remains prohibited before sign-off.
+
 ## 2026-12-11 — Server-backed pending-study-note test
 
 - Added a synthetic widget test for a concept with no local draft rows and a successful authenticated pending-question API response. It verifies the remote Hindi `NEEDS_REVIEW` item and source evidence render in the separate **अध्ययन नोट्स** lane, never as a verified question.
