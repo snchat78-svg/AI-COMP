@@ -1,3 +1,11 @@
+## 2026-12-11 — Offline study bundle expanded to 1,350 rows
+
+- The local Rajasthan study-note loader now expects **1,350** offline rows across three assets (399 + 156 + 795). All candidates remain `NEEDS_REVIEW`; the VERIFIED one-liner, Quiz and Previous Exam pools are not changed.
+- Added 35 candidates to nine existing concepts and added a regression map for all 35 IDs/source hosts in the offline bundle test.
+- Flutter exact run [48775014269](https://github.com/snchat78-svg/AI-COMP/actions/runs/48775014269) passed analysis and all 55 mobile tests; release test APK was built, verified and uploaded as artifact [16518970884](https://github.com/snchat78-svg/AI-COMP/actions/runs/48775014269/artifacts/16518970884). Firebase production-signing gate skipped.
+- Backend count tests were refreshed; latest exact-head backend run [48776156933](https://github.com/snchat78-svg/AI-COMP/actions/runs/48776156933) is in progress. Wait for pytest + API image before claiming full CI validation.
+- The new rows are study notes only, not VERIFIED questions or actual PYQs. Batch 26 visual-review and independent-review gate still blocks Batch 27.
+
 ## 2026-12-11 — Independent verified-question and study-note error lanes
 
 - Updated `TopicQuestionBankDetailScreen` so a failure from the verified one-liner endpoint is not mislabeled with the pending-notes error. A pending-notes endpoint failure gets its own study-notes title; simultaneous failures show one combined state with separate service guidance and a retry action.
