@@ -1,3 +1,10 @@
+## 2026-12-11 — Phase 6.56 mobile empty-state race fix
+
+- Main-only code commit [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f): fixed the question-bank empty/loading state so the screen does not say “no questions” while the pending-question API is still loading and the verified list is empty.
+- Regression-test commit [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9): delayed pending API response test verifies spinner/no false empty state, then checks the explicit error state after a 503.
+- Exact code/test head: `64d872073355d9154194ab7248d610b417f43ad9`. Backend run [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) and Flutter run [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) were still IN_PROGRESS at checkpoint time; recheck exact-head CI before marking the slice validated.
+- Scope is UI loading/error behavior only. No question bank data, verification status, PYQ, quiz, live DB, schema or phase transition changed. Phase 6.56 remains IN_PROGRESS; Batch 26 visual/reviewer gate is still the next content acceptance gate.
+
 ## 2026-12-11 — Restart checkpoint refresh (main-only)
 
 - Repository/default branch: `snchat78-svg/AI-COMP` / `main`. Main HEAD at the start of this checkpoint refresh: `27493e4ea958f15bb1d4a0c3f60cd7264dcd77a8`.
