@@ -2,6 +2,11 @@
 
 Chronological record of bounded development increments. Canonical phase status is in [PHASE_REGISTRY.md](PHASE_REGISTRY.md); the current resume point is in [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md).
 
+## 2026-12-11 — Batch 24 exact-head CI correction
+
+- Backend run [48715648154](https://github.com/snchat78-svg/AI-COMP/actions/runs/48715648154) executed **725 tests: 724 passed, one failed**, due the regression checking the old coverage-summary literal `1,195`. Updated the literal to current 1,229; trigger and verify a fresh run before considering backend green. API image build was skipped after pytest failed.
+- Flutter run [48715648107](https://github.com/snchat78-svg/AI-COMP/actions/runs/48715648107) had Dart analysis and mobile tests successful; release APK build was still in progress at this checkpoint. Firebase distributable gate skipped.
+
 ## 2026-12-11 — Batch 24: मंदिर और छतरियाँ (Phase 6.56)
 
 - Main-only increment from `31c25a24452ef4b04d49e0de9051ac5355b2778a`; 34 Hindi Q&A drafts under two existing concepts: temples 19, chhatris/cenotaphs 15. No taxonomy change.

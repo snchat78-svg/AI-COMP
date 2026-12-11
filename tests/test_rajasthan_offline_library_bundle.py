@@ -884,7 +884,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
     assert sum(count > 0 for count in reference_counts) == 130
     assert sum(count == 0 for count in reference_counts) == 7
 
-    summary = "1,195 unique Hindi Q&A draft candidates"
+    summary = "1,229 unique Hindi Q&A draft candidates"
     subject_summary = (
         "History 555, Geography 164, Polity & Administration 201, "
         "Art & Culture 202, Economy 107"
