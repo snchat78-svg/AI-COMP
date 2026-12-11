@@ -1,4 +1,4 @@
-## 2026-12-11 — direct concept-depth audit
+## Historical direct concept-depth audit before the low-depth increment — 2026-12-11 (superseded)
 
 Three JSON assets were audited: 399 Chapter 2 + 156 History parallel + 760 parallel-subject rows = **1,315 unique Hindi candidates**. All remain NEEDS_REVIEW, all have HTTPS sources and evidence, and there are no duplicate one-liner IDs. The five subject totals are History 555 / Geography 164 / Polity & Administration 201 / Art & Culture 270 / Economy 125.
 
@@ -8,7 +8,7 @@ The 137-concept direct-primary distribution is: 2 concepts with 0 direct rows; 2
 
 ## Current main offline snapshot — 2026-12-11
 
-The current main branch contains **1,315 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 164, Polity & Administration 201, Art & Culture 270, Economy 125. Candidate references appear in **136/137 concepts**; **1 Rajasthan concept remains empty** (संत एवं संप्रदाय). The CSV contains **1,316 concept references** because one existing candidate has a related-concept cross-reference. All 1,315 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 26 adds 40 dress/ornament candidates to one existing concept; Batch 25 adds 46 candidates across five existing concepts; Batch 24 adds 34 temple/chhatri candidates.
+The current main branch contains **1,350 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 175, Polity & Administration 201, Art & Culture 273, Economy 146. Candidate references appear in **136/137 concepts**; **1 Rajasthan concept remains without any candidate reference** (संत एवं संप्रदाय). The CSV contains **1,351 concept references** because one existing candidate has a related-concept cross-reference. All 1,350 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts. Batch 26 adds 40 dress/ornament candidates; the supplementary low-depth increment adds 35 candidates to nine existing concepts; Batch 25 adds 46 candidates across five existing concepts; Batch 24 adds 34 temple/chhatri candidates.
 
 ### Latest increment — Batch 26 (2026-12-11)
 
@@ -32,6 +32,18 @@ All 40 dress/ornament Q→A drafts were checked against the searchable text laye
 ### Batch 26 locator-integrity follow-up — 2026-12-11
 
 Read-only re-audit confirmed the 40 IDs' printed-page/PDF-fragment alignment (59→69 through 63→73) and zero normalized stem collisions involving Batch 26 across the 1,315-record bundle. A Flutter regression now guards this page mapping; the source QA report contains a per-item independent-review worksheet. The content remains `NEEDS_REVIEW`; visual inspection, independent sign-off and completeness approval remain open. No candidate count changed.
+
+## Current main offline snapshot — 2026-12-11
+
+The current main branch contains **1,350 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts. Subject totals: History 555, Geography 175, Polity & Administration 201, Art & Culture 273, Economy 146. Candidate references appear in **136/137 concepts**; **1 Rajasthan concept remains without any candidate reference** (संत एवं संप्रदाय). The CSV contains **1,351 Rajasthan concept references** because one existing candidate carries a related-concept cross-reference. Direct concept-specific rows exist in 135/137 concepts. All 1,350 remain NEEDS_REVIEW; they are Git/offline drafts, not verified questions, confirmed PYQs or live database counts.
+
+The direct-primary distribution over the 137 Rajasthan concepts is: 2 concepts with 0 direct rows; 21 concepts with 1–4; 84 with 5–9; 22 with 10–19; and 8 with 20+. Chambal has no direct question and only one related-concept reference; Saints & Sects has neither direct nor related candidate. See the [2026-12-11 draft-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md).
+
+**Latest supplementary increment:** 35 additional source-attributed Hindi Q&A drafts were added to nine existing low-depth concepts: Location & Extent (4), Aravalli (4), Eastern Plains (3), Industrial Areas (6), Solar Energy (4), Wind Energy (3), Power Projects (3), Heritage Tourism (5), and Pushkar Fair (3). No taxonomy changes. The complete inventory/source audit is [here](study-notes/RAJASTHAN_LOW_DEPTH_PARALLEL_INCREMENT_2026-12-11.md); topic notes: [Geography](study-notes/rajasthan-geography/location-aravalli-eastern-plains.md), [industrial areas & renewable energy](study-notes/rajasthan-economy/industrial-areas-and-renewable-energy.md), [heritage tourism](study-notes/rajasthan-economy/heritage-tourism.md) and [Pushkar Fair](study-notes/rajasthan-art-culture/pushkar-fair.md). All 35 remain NEEDS_REVIEW; no live DB/PYQ/verified promotion.
+
+### Batch 26 review gate remains open
+
+The 40 traditional dress and ornaments candidates `RAC-DRESS-001–040` remain NEEDS_REVIEW pending accessible official printed-page images and independent reviewer sign-off. Do not start the Batch 27 Saints & Sects content increment before the Batch 26 gate closes. Phase 6.56 stays IN_PROGRESS; Phase 6.57 PLANNED; Phase 2.2 and Phase 6.58 BLOCKED.
 
 ## Historical snapshot after Batch 14 — 2026-12-08 (superseded)
 
