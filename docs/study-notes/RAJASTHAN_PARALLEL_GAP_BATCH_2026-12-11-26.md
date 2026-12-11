@@ -32,6 +32,11 @@ Added **40** Hindi one-liner Q&A candidates `RAC-DRESS-001`–`RAC-DRESS-040` to
 
 ## Tests and next action
 
-Updated Flutter offline-bundle regression coverage to require all 40 IDs, source host/evidence, Hindi language, NEEDS_REVIEW status, selected key answers, and updated inventory/subject totals. Exact-head CI is pending at this stage; publish run IDs and APK digests only after observed.
+Updated Flutter offline-bundle regression coverage to require all 40 IDs, source host/evidence, Hindi language, NEEDS_REVIEW status, selected key answers, and updated inventory/subject totals.
+
+- CI correction history: initial content commit `8c743e15f8612739c0373db7bdab33f46793ad0c` exposed stale Python snapshot assertions and one misplaced Dart map entry. Inventory/Flutter-map correction was committed as `0ae96d49c31aa20016f0d8eea0390dabdae7ea20`; its backend run `48738113013` had 726 passed and one new printed-page assertion failure, while Flutter run `48738113031` passed analysis and all 51 mobile tests, built a release-mode APK, verified it and uploaded the artifact. The printed-page boundary correction is commit `f1a00bf43ccd9bcc85319437dc07162dbf06dc7b`.
+- Final backend validation on exact backend/test HEAD `f1a00bf43ccd9bcc85319437dc07162dbf06dc7b`: [run 48738371045](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738371045) SUCCESS — **727 passed, 14 warnings**, API container image built successfully.
+- Flutter validation for the unchanged mobile source/test tree at `0ae96d49c31aa20016f0d8eea0390dabdae7ea20`: [run 48738113031](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738113031) SUCCESS — Dart analysis, **51 tests passed**, release-mode APK build and verification/upload succeeded. The following `f1a00bf` commit changed only the Python backend regression test; the Flutter source/test tree is unchanged.
+- CI artifact: [APK artifact 16498390921](https://github.com/snchat78-svg/AI-COMP/actions/runs/48738113031/artifacts/16498390921), `ai-comp-mobile-android-apk`, 25,654,879 bytes; ZIP SHA-256 `8a233607ba21d6f225189ae85bd1c5fbbbde7f586dfe9db3b35e54182bdb70e6`; expiry 2026-12-25. This is the workflow's release-mode CI APK; its production signing certificate was not independently inspected, so do not label it a production-signed release.
 
 **Next single task:** independently review these 40 source entries against RBSE page images and finish the topic completeness checklist. Then work on the sole remaining empty Rajasthan concept “संत एवं संप्रदाय”; do not start Indian GK or Phase 6.57.
