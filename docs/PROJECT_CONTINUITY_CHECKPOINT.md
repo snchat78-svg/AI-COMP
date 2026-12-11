@@ -1,3 +1,13 @@
+## 2026-12-11 — CET Graduation 2026 provisional syllabus preflight
+
+- Read the current Phase 6.56 exam-syllabus implementation and reused migration 0023 / the protected source-review workflow; no new schema or profile was created.
+- RSSB official Syllabus Section page `/examscheme` is reachable but its exam listing remains “Loading...”. Candidate official PDF `https://rssb.rajasthan.gov.in/storage/advertisement_item/1782966142.pdf` remains inaccessible from this runtime. No official bytes or SHA-256 were obtained.
+- A third-party mirror's pages 15–23 were visually inspected only to prepare a provisional 14-area topic checklist. The visible mirror carries “Signature Not Verified”; it is not accepted official evidence.
+- Full preflight: [CET 2026 syllabus source preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md). No exam profile, syllabus row, source status, mapping or Q&A candidate was created.
+- Backend run [48743862224](https://github.com/snchat78-svg/AI-COMP/actions/runs/48743862224) on `0df616f79b4aa5a6c556e3b8c3ae475835f06673` passed pytest and API image build. Flutter run [48743862092](https://github.com/snchat78-svg/AI-COMP/actions/runs/48743862092) passed analysis/mobile tests; release APK build/verification/upload was still running at last check.
+
+**Next:** retrieve official PDF bytes via the existing protected source workflow, compute SHA-256 and inspect the actual notification; only after that reconcile the 14-area preflight into an official inventory. Keep Batch 26 visual review as a separate gate; don't start Batch 27 yet. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 2.2 and 6.58 BLOCKED.
+
 ## 2026-12-11 — Previous Exam source retrieval and exact-head CI checkpoint
 
 - Main-only continuation. The source audit is recorded at [RSSB CET 2024 source retrieval audit](study-notes/RAJASTHAN_CET_2024_SOURCE_RETRIEVAL_AUDIT_2026-12-11.md), linked from the CET 2024 paper register.

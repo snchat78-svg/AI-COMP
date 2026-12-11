@@ -19,6 +19,10 @@ A current third-party syllabus page [TopKaro — CET Graduation Level 2026](http
 
 Before adding a real profile, retrieve the exact notification/syllabus through an approved official HTTPS path; confirm the issuing board, advertisement/notification number, title, relevant dates and the complete document contents; compute SHA-256 from the retrieved bytes; and record precise source evidence. If direct official retrieval remains unavailable, leave the profile absent and continue with clearly synthetic test fixtures. Do not weaken certificate validation or treat a secondary transcription as official proof.
 
+## 2026-12-11 — CET Graduation 2026 syllabus preflight (not an official mapping)
+
+The candidate RSSB-hosted PDF URL is in the approved source workflow, and the RSSB website exposes a Syllabus Section, but the official listing remains dynamically unloaded and direct PDF access failed in this runtime. Pages 15–23 of a third-party mirror were inspected only to prepare a provisional 14-area topic checklist; that file visibly carries “Signature Not Verified”. No profile, source row, SHA-256 or concept mapping was created. Full report: [CET 2026 syllabus source preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md).
+
 ## Storage added
 
 Migration `0023_phase6_56_exam_syllabus_mapping.sql` adds:

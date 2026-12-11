@@ -1,3 +1,7 @@
+## 2026-12-11 — Parallel RSSB CET Graduation 2026 syllabus preflight
+
+A provisional 14-area topic checklist has been prepared from rendered pages 15–23 of a third-party mirror only. RSSB's official Syllabus Section page currently exposes a dynamic “Loading...” table, and the candidate RSSB-hosted PDF remains inaccessible here. The mirror visibly says “Signature Not Verified”; therefore its outline is not accepted official evidence. No exam profile, source row, SHA-256, syllabus mapping or candidate questions were created. Continue through existing migration 0023 and protected source workflow after official bytes are retrieved. See [preflight report](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md).
+
 ## 2026-12-11 — Batch 26 locator-integrity follow-up
 
 The exact 1,315-record offline bundle was re-audited. All 40 `RAC-DRESS-001–040` records are sequential and have consistent printed-page ↔ PDF-page locators (59↔69, 60↔70, 61↔71, 62↔72, 63↔73); all remain Hindi `NEEDS_REVIEW` candidates with HTTPS RBSE provenance. Normalized-stem comparison found no Batch 26 collisions. Added a per-ID Flutter regression and a reviewer worksheet. This is not page-image/independent review. The Batch 26 acceptance gate remains open; Batch 27 and Phase 6.57 remain gated.

@@ -1,5 +1,12 @@
 # AI-COMP Work Log — latest
 
+## 2026-12-11 — Parallel CET Graduation 2026 syllabus preflight
+
+- RSSB official Syllabus Section `/examscheme` is accessible but its exam listing remains “Loading...”; the candidate RSSB-hosted PDF cannot be opened in this runtime.
+- Inspected pages 15–23 of a third-party mirror only to draft a provisional 14-area checklist; it visibly carries “Signature Not Verified”. No profile, source row, SHA-256 or mapping was created.
+- Report: [RSSB CET 2026 Graduation syllabus source preflight](study-notes/RSSB_CET_2026_GRADUATION_SYLLABUS_SOURCE_PREFLIGHT_2026-12-11.md). Reuse migration 0023 and protected workflow; no duplicate syllabus infrastructure.
+- Previous exact-head backend CI on `0df616f79b4aa5a6c556e3b8c3ae475835f06673` is green; Flutter analysis and mobile tests pass, APK workflow was still building at last poll.
+
 ## 2026-12-11 — RSSB CET 2024 parallel source audit
 
 - Opened all four RSSB CET Graduation 2024 paper PDFs A11/A15/A17/B23. Their first-page images show the expected booklet IDs, 150 questions, 300 marks and 3-hour duration; each PDF is 32 pages.
