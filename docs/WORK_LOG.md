@@ -1,3 +1,11 @@
+## 2026-12-11 — Mobile pending-question empty-state race fix
+
+- Found a race in `TopicQuestionBankDetailScreen`: when local drafts for a concept were empty, the pending section was marked loaded before the pending API response; an empty verified response could momentarily show a false no-questions message.
+- Fix: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f). Empty state now waits while either source is loading and no rows are available. Local drafts remain immediately visible when present; when no local drafts exist, pending loading remains active until remote resolution.
+- Regression test: [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9), holding the pending HTTP response to verify no premature empty message and then a clear error state after simulated 503.
+- Exact code/test head: `64d872073355d9154194ab7248d610b417f43ad9`; backend run [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) and Flutter run [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) in progress at this record. Recheck before marking validated.
+- No Q&A, status, question-bank asset, live DB, quiz eligibility, Previous Exam data, migration or API contract changed. Phase 6.56 remains IN_PROGRESS and Batch 26 review remains open.
+
 ## 2026-12-11 — Main restart checkpoint and exact-head CI recheck
 
 - Main HEAD at the start of this documentation refresh: `27493e4ea958f15bb1d4a0c3f60cd7264dcd77a8`; repository default branch remains `main`.
