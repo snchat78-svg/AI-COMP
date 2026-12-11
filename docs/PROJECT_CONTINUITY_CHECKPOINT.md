@@ -9,7 +9,16 @@
 - Sources: RBSE Class X Chapter 9 pp.121–122; Rajasthan SJE Scheduled Tribes webpage, cross-checked with Ministry 2024 list; Finance Department Budget at a Glance 2026–27 pp.40–41. Budget figures explicitly B.E. 2026–27. PDF screenshot endpoints inaccessible; no visual QA or independent approval claimed.
 - No official question-paper bytes/final-key pair fetched; Phase 2.2 blocked. No live DB writes, migrations, secrets, reviewer credentials, or VERIFIED/PYQ promotion.
 - Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
-- **Next single task:** independently review Batch 24–25 source, facts, Hindi and concept mappings. Preserve NEEDS_REVIEW until approved; then continue the two empty concepts (Traditional Dress & Ornaments; Saints & Sects).
+- Independent review of Batch 24–25 is deferred until the APK acceptance check finishes.
+
+### Corrected Batch 25 exact-head validation — 2026-12-11
+
+- Content/test correction commit: https://github.com/snchat78-svg/AI-COMP/commit/5f9ae9d0f9873fe6b98674e9640171e9c92a3ba1
+- Backend run 48719793325: 726 passed, 14 warnings; API container image build succeeded. The three initial failures on the prior head were corrected (two stale aggregate count assertions; numeric budget evidence locators now explicitly include B.E. 2026-27).
+- Flutter run 48719793360: Dart analysis passed and 51 mobile tests passed. Release-mode APK build is still in progress; verify/upload are pending. Firebase distributable-signing gate skipped.
+- Main source head at this checkpoint: 5f9ae9d0f9873fe6b98674e9640171e9c92a3ba1.
+- Next task: verify the release APK build, APK verification and artifact upload for Flutter run 48719793360; record artifact ID/digest only if published.
+
 
 ## Historical Batch 24 checkpoint — superseded by the Batch 25 handoff
 

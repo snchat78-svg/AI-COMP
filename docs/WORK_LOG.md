@@ -388,3 +388,10 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - The preceding exact-head backend run [48474411476](https://github.com/snchat78-svg/AI-COMP/actions/runs/48474411476) passed 719 tests / 14 warnings but failed one documentation snapshot assertion because the test expected `1117` while the canonical docs format `1,117`. The assertion is now corrected; rerun pending.
 - Batch 19 remains 26 NEEDS_REVIEW drafts, no production DB, migration, PYQ or VERIFIED content changed. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED.
 - Next: confirm run 48474578393 completes with all backend tests and API image build, then verify the APK artifact from run 48474357999.
+
+## 2026-12-11 — Batch 25 corrected CI checkpoint
+
+- Corrected stale Art & Culture/Economy counts and explicit FY 2026–27 B.E. source-evidence labels in commit 5f9ae9d0f9873fe6b98674e9640171e9c92a3ba1.
+- Backend run 48719793325: 726 passed / 14 warnings; API container image build succeeded.
+- Flutter run 48719793360: Dart analysis and 51 mobile tests passed; release APK build still in progress; verification/upload pending. Firebase distributable gate skipped.
+- Next: verify the current Flutter APK build and artifact; do not substitute an APK from a previous head.
