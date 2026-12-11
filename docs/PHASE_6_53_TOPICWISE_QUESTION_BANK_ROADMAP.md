@@ -1,3 +1,7 @@
+## 2026-12-11 — Batch 26 locator-integrity follow-up
+
+The exact 1,315-record offline bundle was re-audited. All 40 `RAC-DRESS-001–040` records are sequential and have consistent printed-page ↔ PDF-page locators (59↔69, 60↔70, 61↔71, 62↔72, 63↔73); all remain Hindi `NEEDS_REVIEW` candidates with HTTPS RBSE provenance. Normalized-stem comparison found no Batch 26 collisions. Added a per-ID Flutter regression and a reviewer worksheet. This is not page-image/independent review. The Batch 26 acceptance gate remains open; Batch 27 and Phase 6.57 remain gated.
+
 ## 2026-12-11 — Phase 6.56 Batch 26: Traditional dress and ornaments
 
 - Added 40 source-located Hindi Q&A candidates `RAC-DRESS-001–040` to the existing Rajasthan Art & Culture → Language, Tribes & Traditions → Traditional Dress & Ornaments concept. No catalogue/taxonomy changes.

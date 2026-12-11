@@ -41,3 +41,74 @@ No clear contradiction between the current Q→A wording and the searchable text
 ## Next action
 
 Obtain readable page images for the official RBSE printed pp.59–63 (and inspect p.64 only if a locator is added), have a separate reviewer verify the page evidence and the topic-completeness checklist, and record the review outcome. Until that is done, do not clear the Batch 26 gate or add Batch 27 candidates. Once cleared, proceed to the existing empty “संत एवं संप्रदाय” concept using the [Batch 27 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md).
+
+
+## 2026-12-11 — deterministic page-locator integrity recheck
+
+A second read-only audit of the three bundled JSON assets on `main` verified the complete **1,315-record** offline inventory (399 Chapter 2 records + 156 History-parallel records + 760 parallel-subject records). For Batch 26 specifically:
+
+- Exactly 40 IDs exist, sequentially `RAC-DRESS-001–040`, all under the existing traditional-dress-and-ornaments concept.
+- All 40 are Hindi, have a non-empty evidence locator, an HTTPS RBSE PDF URL, and status `NEEDS_REVIEW`.
+- Printed-page locators and PDF URL fragments agree for every row: printed p.59 ↔ PDF page 69 (001–009); p.60 ↔ 70 (010–014); p.61 ↔ 71 (015–023); p.62 ↔ 72 (024–030); p.63 ↔ 73 (031–040).
+- A normalized question-stem comparison across all 1,315 bundled records found no collision involving these 40 IDs.
+
+Added a Flutter bundle regression that asserts the per-ID printed-page and PDF-page mapping. This is an automated metadata-integrity check only: it does not inspect the rendered PDF pages, validate the historical claim independently, or approve the content. No question, answer, ID, source, status, asset, CSV count or live database row was changed.
+
+## Independent reviewer worksheet — Batch 26
+
+Use this matrix only after the corresponding readable official textbook page images are available. Check the complete question and answer in the canonical [topic note](rajasthan-art-culture/traditional-dress-and-ornaments.md), not just the locator. Record one outcome per item: **SUPPORTED**, **CORRECT** (with replacement wording), or **REJECT**, and retain a short reason. The reviewer should be independent of the AI drafting pass.
+
+| Candidate | Printed page | Independent decision | Reviewer note / correction |
+|---|---:|---|---|
+| RAC-DRESS-001 | 59 | PENDING | — |
+| RAC-DRESS-002 | 59 | PENDING | — |
+| RAC-DRESS-003 | 59 | PENDING | — |
+| RAC-DRESS-004 | 59 | PENDING | — |
+| RAC-DRESS-005 | 59 | PENDING | — |
+| RAC-DRESS-006 | 59 | PENDING | — |
+| RAC-DRESS-007 | 59 | PENDING | — |
+| RAC-DRESS-008 | 59 | PENDING | — |
+| RAC-DRESS-009 | 59 | PENDING | — |
+| RAC-DRESS-010 | 60 | PENDING | — |
+| RAC-DRESS-011 | 60 | PENDING | — |
+| RAC-DRESS-012 | 60 | PENDING | — |
+| RAC-DRESS-013 | 60 | PENDING | — |
+| RAC-DRESS-014 | 60 | PENDING | — |
+| RAC-DRESS-015 | 61 | PENDING | — |
+| RAC-DRESS-016 | 61 | PENDING | — |
+| RAC-DRESS-017 | 61 | PENDING | — |
+| RAC-DRESS-018 | 61 | PENDING | — |
+| RAC-DRESS-019 | 61 | PENDING | — |
+| RAC-DRESS-020 | 61 | PENDING | — |
+| RAC-DRESS-021 | 61 | PENDING | — |
+| RAC-DRESS-022 | 61 | PENDING | — |
+| RAC-DRESS-023 | 61 | PENDING | — |
+| RAC-DRESS-024 | 62 | PENDING | — |
+| RAC-DRESS-025 | 62 | PENDING | — |
+| RAC-DRESS-026 | 62 | PENDING | — |
+| RAC-DRESS-027 | 62 | PENDING | — |
+| RAC-DRESS-028 | 62 | PENDING | — |
+| RAC-DRESS-029 | 62 | PENDING | — |
+| RAC-DRESS-030 | 62 | PENDING | — |
+| RAC-DRESS-031 | 63 | PENDING | — |
+| RAC-DRESS-032 | 63 | PENDING | — |
+| RAC-DRESS-033 | 63 | PENDING | — |
+| RAC-DRESS-034 | 63 | PENDING | — |
+| RAC-DRESS-035 | 63 | PENDING | — |
+| RAC-DRESS-036 | 63 | PENDING | — |
+| RAC-DRESS-037 | 63 | PENDING | — |
+| RAC-DRESS-038 | 63 | PENDING | — |
+| RAC-DRESS-039 | 63 | PENDING | — |
+| RAC-DRESS-040 | 63 | PENDING | — |
+
+### Reviewer checklist
+
+- [ ] The page image is the official RBSE Class X textbook and the printed page number matches the evidence locator.
+- [ ] The source passage directly supports the full answer, including every part of any list, comparison or date.
+- [ ] Hindi spelling, transliteration and local garment/ornament terminology match the page and are unambiguous.
+- [ ] The question asks one exam-useful fact; the answer is concise and does not add an unsupported interpretation.
+- [ ] Textbook-specific historical descriptions are not generalized into claims about every district or current practice.
+- [ ] The ornament items on p.63 are checked against the descriptive passage, not the exercise matching table already flagged as inconsistent in the topic note.
+- [ ] The topic completeness matrix is reviewed for missing high-yield categories; a populated question count alone is not completion.
+
+**Gate record:** reviewer identity/role, date, pages inspected, all 40 item decisions, corrections applied, completeness gaps and final accept/reject decision must be recorded before clearing this gate. An inaccessible page or undecided item keeps the affected candidate at `NEEDS_REVIEW`. Do not proceed to Batch 27 until the Batch 26 gate has explicit independent sign-off.

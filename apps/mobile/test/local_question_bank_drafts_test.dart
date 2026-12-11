@@ -143,6 +143,39 @@ void main() {
 
     final dressOrnaments = parallel.where((item) => item['concept_id'] == 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments').toList();
     expect(dressOrnaments.length, 40);
+
+    // Batch 26: keep the printed-book page locator and the PDF's 1-based page
+    // fragment aligned. In this source PDF, the PDF page is printed page + 10.
+    for (var number = 1; number <= 40; number++) {
+      final candidateId = 'RAC-DRESS-${number.toString().padLeft(3, '0')}';
+      final candidate = dressOrnaments.singleWhere(
+        (item) => item['one_liner_id'] == candidateId,
+      );
+      final printedPage = number <= 9
+          ? 59
+          : number <= 14
+              ? 60
+              : number <= 23
+                  ? 61
+                  : number <= 30
+                      ? 62
+                      : 63;
+      expect(
+        candidate['source_evidence'],
+        contains('मुद्रित पृ. $printedPage'),
+        reason: candidateId,
+      );
+      expect(
+        candidate['source_url'],
+        startsWith('https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page='),
+        reason: candidateId,
+      );
+      expect(
+        candidate['source_url'],
+        endsWith('#page=${printedPage + 10}'),
+        reason: candidateId,
+      );
+    }
     expect(dressOrnaments.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(dressOrnaments.singleWhere((item) => item['one_liner_id'] == 'RAC-DRESS-021')['answer_text'],
       'एक ओर तिरछी धारियाँ लहरिया कहलाती हैं; दोनों ओर से आकर एक-दूसरे को काटने वाली धारियाँ मोठड़ा कहलाती हैं।');
