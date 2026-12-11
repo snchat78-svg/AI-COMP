@@ -1,3 +1,5 @@
+**Parallel Previous Exam source recheck — 2026-12-11:** All four RSSB CET Graduation 2024 question-paper PDFs (A11/A15/A17/B23) are currently openable on the RSSB storage domain; their first pages confirm 32-page, 150-question, 300-mark, 3-hour booklets. A15/A17 key text is indexed but OCR-noisy; A11/B23 key files remained inaccessible. No bytes, SHA-256, matched key, import, PYQ label or topic mapping was created. A11 Q11 may overlap draft RAC-DRESS-038 but is only a review lead. See [source retrieval audit](study-notes/RAJASTHAN_CET_2024_SOURCE_RETRIEVAL_AUDIT_2026-12-11.md). Phase 2.2/6.58 remain blocked; 6.56 remains IN_PROGRESS.
+
 # AI-COMP Work Log
 
 ## 2026-12-11 — Batch 26 searchable-text source QA
