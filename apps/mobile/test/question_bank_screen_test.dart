@@ -151,14 +151,6 @@ void main() {
           },
         });
       }
-      if (request.url.path.endsWith('/question-bank/pending-one-liners')) {
-        return jsonResponse({
-          'items': [],
-          'pagination': {
-            'limit': 100, 'offset': 0, 'returned': 0, 'has_more': false,
-          },
-        });
-      }
       if (request.url.path.endsWith('/question-bank/previous-papers')) {
         return jsonResponse({
           'items': [],
@@ -1022,5 +1014,69 @@ void main() {
     expect(openedUrls.single.toString(),
         'https://rssb.rajasthan.gov.in/storage/questionpaper_item/1732105313.pdf');
   });
+
+  testWidgets('keeps verified-question and study-note failures clearly separated', (tester) async {
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/one-liners')) {
+        return jsonResponse({
+          'error': {'code': 'VERIFIED_QUESTION_DOWN', 'message': 'Verified endpoint unavailable.'},
+        }, 503);
+      }
+      if (request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse({
+          'error': {'code': 'PENDING_QUESTION_DOWN', 'message': 'Pending endpoint unavailable.'},
+        }, 503);
+      }
+      if (request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 0,
+            'total_count': 0,
+            'has_more': false,
+          },
+        });
+      }
+      return jsonResponse({
+        'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'},
+      }, 500);
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+    LocalQuestionBankDrafts.primeForTests(const []);
+    addTearDown(LocalQuestionBankDrafts.resetForTests);
+
+    await tester.pumpWidget(MaterialApp(
+      home: TopicQuestionBankDetailScreen(
+        api: api,
+        enableContentSync: false,
+        topic: const QuestionBankTopic(
+          conceptId: 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects',
+          label: 'संत एवं संप्रदाय',
+          subject: 'राजस्थान कला एवं संस्कृति',
+          topic: 'भाषा, जनजातियाँ एवं परंपराएँ',
+          subtopic: 'संत एवं संप्रदाय',
+          verifiedOneLinerCount: 0,
+          pendingOneLinerCount: 0,
+        ),
+      ),
+    ));
+
+    await pumpUntilFound(
+      tester,
+      find.text('प्रश्न और अध्ययन नोट्स लोड नहीं हो सके'),
+    );
+
+    expect(find.text('प्रश्न और अध्ययन नोट्स लोड नहीं हो सके'), findsOneWidget);
+    expect(find.textContaining('सत्यापित प्रश्न: सत्यापित प्रश्न लोड नहीं हो सके'), findsOneWidget);
+    expect(find.textContaining('अध्ययन नोट्स: सर्वर और स्थानीय प्रश्न-सूची दोनों लोड नहीं हो सके'), findsOneWidget);
+    expect(find.text('सत्यापित प्रश्न लोड नहीं हो सके'), findsNothing);
+    expect(find.text('अध्ययन नोट्स लोड नहीं हो सके'), findsNothing);
+    expect(find.text('पुनः प्रयास करें'), findsOneWidget);
+  });
+
 
 }
