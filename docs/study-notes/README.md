@@ -1,6 +1,6 @@
 # AI-COMP Subject-wise Study Notes
 
-**Current main snapshot — 2026-12-11:** 1,315 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 164, Polity & Administration 201, Art & Culture 270, Economy 125. Candidate references appear in 136/137 concepts; 1 Rajasthan concept remains empty (संत एवं संप्रदाय; 1,316 CSV references because one existing candidate has a related-concept cross-reference). All 1,315 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 26 adds 40 drafts to traditional dress and ornaments; see [Batch 26 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26.md), [Traditional dress and ornaments](rajasthan-art-culture/traditional-dress-and-ornaments.md), and [Batch 25 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-25.md).
+**Current main snapshot — 2026-12-11:** **1,350 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 main topic groups and 137 concepts: History 555, Geography 175, Polity & Administration 201, Art & Culture 273, Economy 146. Candidate references appear in 136/137 concepts; 1 Rajasthan concept remains without any candidate reference (संत एवं संप्रदाय; 1,351 CSV references because one existing candidate has a related-concept cross-reference). All 1,350 remain NEEDS_REVIEW, not PYQs or live DB records. Batch 26 adds 40 drafts to traditional dress and ornaments; the supplementary low-depth increment adds 35 drafts to nine existing concepts; see [increment audit](RAJASTHAN_LOW_DEPTH_PARALLEL_INCREMENT_2026-12-11.md), [Batch 26 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26.md), [Traditional dress and ornaments](rajasthan-art-culture/traditional-dress-and-ornaments.md), and [Batch 25 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-25.md).
 
 
 **Next empty Rajasthan concept — preparation only:** [Batch 27 source preflight: Saints & Sects](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-27-SOURCE-PREFLIGHT.md). Batch 26 page-image/independent review must be completed before candidate insertion; no Batch 27 rows are in the offline asset yet.
@@ -49,6 +49,13 @@ The existing 340 concept rows across 14 navigation subjects remain the working c
 14. Computer Awareness — 20
 
 - [RTI, Women & Child Commissions](rajasthan-polity-administration/rti-and-women-child-commissions.md): Batch 23 adds 10 RTI and 20 commission drafts; all NEEDS_REVIEW.
+
+## Latest supplementary topic notes
+
+- [Rajasthan Geography — location, Aravalli and Eastern Plains](rajasthan-geography/location-aravalli-eastern-plains.md): 11 source-attributed candidates; all NEEDS_REVIEW.
+- [Rajasthan Economy — industrial areas and renewable energy](rajasthan-economy/industrial-areas-and-renewable-energy.md): 16 candidates across industrial areas, solar, wind and power projects; all NEEDS_REVIEW.
+- [Rajasthan Economy — heritage tourism](rajasthan-economy/heritage-tourism.md): 5 Jaisalmer heritage-tourism candidates; all NEEDS_REVIEW.
+- [Low-depth parallel increment audit](RAJASTHAN_LOW_DEPTH_PARALLEL_INCREMENT_2026-12-11.md): full list of 35 new IDs, source register and duplicate/integrity checks.
 
 ## Subject progress trackers
 
