@@ -736,6 +736,7 @@ void main() {
       await tester.pump(const Duration(milliseconds: 100));
     }
     expect(pendingRequestStarted, isTrue);
+    await tester.pump();
     expect(find.text('अभी कोई एक-पंक्ति प्रश्न उपलब्ध नहीं है'), findsNothing);
     expect(find.byType(CircularProgressIndicator), findsOneWidget);
 
