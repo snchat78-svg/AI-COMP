@@ -1,3 +1,13 @@
+## 2026-12-11 — Latest main restart: remote pending-note test
+
+- Exact latest test head: `d5fa3302fa187bf3605d5d05e50c8a45edee2afc`; test-only commits [35be31c](https://github.com/snchat78-svg/AI-COMP/commit/35be31c3b48c58fdccd9d3b41594c221fd533b2b) and [d5fa330](https://github.com/snchat78-svg/AI-COMP/commit/d5fa3302fa187bf3605d5d05e50c8a45edee2afc).
+- New widget test covers a concept with no local bundled rows but a successful server pending-one-liner response. It verifies the Hindi `NEEDS_REVIEW` Q&A and source evidence display under **अध्ययन नोट्स**, with no VERIFIED promotion. Fixture is synthetic only; no actual Q&A data changed.
+- First attempt [48762427248](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762427248) had one incorrect test expectation (internal ID is not rendered by UI); fixed in d5fa330.
+- Corrected Flutter run [48762604597](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604597) passed Dart analysis and all 54 mobile tests. Release-mode APK build was still running; verify artifact step and upload before claiming a new APK.
+- Backend run [48762604587](https://github.com/snchat78-svg/AI-COMP/actions/runs/48762604587) passed pytest and API container image build.
+- The prior latest-main CI APK remains available from run [48760480822](https://github.com/snchat78-svg/AI-COMP/actions/runs/48760480822), artifact [16510578691](https://github.com/snchat78-svg/AI-COMP/actions/runs/48760480822/artifacts/16510578691), SHA-256 `59a39187341011b6a923399fac89a23e28cbc1e7a2adfefe8b36f8a8825c4364`; it predates this test-only addition but no app source code changed.
+- Batch 26 remains gated on visual page-image inspection and an independent reviewer record. No Batch 27. Phase state 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/Phase 2.2 BLOCKED.
+
 ## 2026-12-11 — Latest main restart: mobile loading fix and CI
 
 - Main code/test HEAD: `3ef5b8ecb1c9568ab30abe69751391c1f702030f`.
