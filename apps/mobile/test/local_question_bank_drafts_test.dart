@@ -96,6 +96,11 @@ void main() {
         for (var n = 1; n <= 8; n++) 'RAC-HAV-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
         for (var n = 1; n <= 10; n++) 'RPO-POL-${n.toString().padLeft(3, '0')}': 'police.rajasthan.gov.in',
         for (var n = 1; n <= 10; n++) 'RAC-SW-${n.toString().padLeft(3, '0')}': 'tourism.rajasthan.gov.in',
+        for (var n = 1; n <= 9; n++) 'RPO-RTI-${n.toString().padLeft(3, '0')}': 'devasthan.rajasthan.gov.in',
+        'RPO-RTI-010': 'indiacode.nic.in',
+        for (var n = 1; n <= 10; n++) 'RPO-WCC-${n.toString().padLeft(3, '0')}': 'indiacode.nic.in',
+        for (var n = 11; n <= 15; n++) 'RPO-WCC-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
+        for (var n = 16; n <= 20; n++) 'RPO-WCC-${n.toString().padLeft(3, '0')}': 'indiacode.nic.in',
       },
     };
     for (final entry in expectedNewBatch.entries) {
@@ -114,6 +119,19 @@ void main() {
         parallel.singleWhere((item) => item['one_liner_id'] == 'RAC-SW-006');
     expect(stepwellStairCount['answer_text'], 'लगभग 3,500 सीढ़ियाँ।');
     expect(stepwellStairCount['source_evidence'], contains('3,500'));
+
+    final rtiDeadline =
+        parallel.singleWhere((item) => item['one_liner_id'] == 'RPO-RTI-003');
+    expect(rtiDeadline['answer_text'], 'अधिनियम के अधिनियमन से 120 दिन।');
+    expect(rtiDeadline['source_evidence'], contains('Section 4(1)(b)'));
+    final womenComposition =
+        parallel.singleWhere((item) => item['one_liner_id'] == 'RPO-WCC-003');
+    expect(womenComposition['answer_text'], 'अधिकतम चार सदस्य, जिनमें सदस्य-सचिव भी शामिल है।');
+    expect(womenComposition['source_evidence'], contains('Section 3(2)'));
+    final childCommission =
+        parallel.singleWhere((item) => item['one_liner_id'] == 'RPO-WCC-011');
+    expect(childCommission['answer_text'], '23 फरवरी 2010 को।');
+    expect(childCommission['source_evidence'], contains('23 February 2010'));
 
     final historyIds = historyParallel
         .map((item) => item['one_liner_id'] as String)
