@@ -605,6 +605,17 @@ void main() {
   testWidgets('shows parallel-subject bundled drafts as study notes when server data is unavailable', (tester) async {
     LocalQuestionBankDrafts.resetForTests();
     addTearDown(LocalQuestionBankDrafts.resetForTests);
+    final localDressItems = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments',
+    );
+    expect(localDressItems.length, 40);
+    expect(
+      localDressItems.singleWhere((item) => item.oneLinerId == 'RAC-DRESS-001').questionText,
+      'राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?',
+    );
+    // The loader is tested against real bundled assets above; pre-seed these
+    // same rows so this widget test isolates screen rendering and paging.
+    LocalQuestionBankDrafts.primeForTests(localDressItems);
     final mock = MockClient((request) async {
       if (request.url.path.endsWith('/question-bank/one-liners')) {
         return jsonResponse({
@@ -654,6 +665,10 @@ void main() {
       find.textContaining('राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?'),
     );
 
+    expect(
+      find.textContaining('राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?'),
+      findsOneWidget,
+    );
     expect(find.text('अध्ययन नोट्स'), findsWidgets);
     expect(
       find.textContaining('राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?'),
