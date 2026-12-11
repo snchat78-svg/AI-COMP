@@ -108,6 +108,7 @@ void main() {
         for (var n = 1; n <= 2; n++) 'RAC-MEE-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
         for (var n = 1; n <= 2; n++) 'RAC-GAR-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
         for (var n = 1; n <= 18; n++) 'RECO-PF-${n.toString().padLeft(3, '0')}': 'finance.rajasthan.gov.in',
+        for (var n = 1; n <= 40; n++) 'RAC-DRESS-${n.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
       },
     };
     for (final entry in expectedNewBatch.entries) {
@@ -251,7 +252,6 @@ void main() {
       for (var number = 1; number <= 5; number++) 'RAC-MAAN-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RECO-PLAN-${number.toString().padLeft(3, '0')}',
       for (var number = 1; number <= 5; number++) 'RGEO-MET-${number.toString().padLeft(3, '0')}',
-      for (var number = 1; number <= 40; number++) 'RAC-DRESS-${number.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
     };
     expect(expectedNewParallelIds.difference(allIds.toSet()), isEmpty);
 
