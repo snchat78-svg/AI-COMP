@@ -1,3 +1,13 @@
+## 2026-12-11 — Main restart checkpoint and exact-head CI recheck
+
+- Main HEAD at the start of this documentation refresh: `27493e4ea958f15bb1d4a0c3f60cd7264dcd77a8`; repository default branch remains `main`.
+- Comparison from code/test head `16a2e74573039ef749d5bbc042dc6df3ffd40211` to that HEAD shows documentation-only commits; no application, backend, test, migration or question-bundle files changed.
+- Current-head backend workflow [48754684164](https://github.com/snchat78-svg/AI-COMP/actions/runs/48754684164) passed the pytest job and API container image build.
+- Mobile workflow [48753321128](https://github.com/snchat78-svg/AI-COMP/actions/runs/48753321128) passed Dart analysis, all mobile tests, release CI APK build, verification and upload on `28528ac54e6cefe2a3ec9d205a3fdbf0b9a96a31`; only docs changed afterward. The artifact is not production-signed because Firebase distributable signing was skipped.
+- Question data unchanged: 1,315 offline Hindi candidates, all `NEEDS_REVIEW`; study-note display is separate from verified practice, quiz and Previous Exam pools.
+- Batch 26 remains gated on visual inspection of the official RBSE printed pages and independent reviewer sign-off. Searchable text cross-check and locator regression do not satisfy that gate. No Batch 27, Phase 6.57 or question promotion.
+- Phase status unchanged: 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`. Next restart is the Batch 26 review gate, not a new content batch.
+
 ## 2026-12-11 — Latest main-head CI recheck and restart gate
 
 - Re-read the repository default branch; current main HEAD at this checkpoint is `28528ac54e6cefe2a3ec9d205a3fdbf0b9a96a31` (documentation-only follow-up to the all-assets loader work).
