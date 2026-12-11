@@ -2,6 +2,11 @@
 
 Chronological record of bounded development increments. Canonical phase status is in [PHASE_REGISTRY.md](PHASE_REGISTRY.md); the current resume point is in [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md).
 
+## 2026-12-11 — Batch 25 exact-head regression correction
+
+- Backend [48719565568](https://github.com/snchat78-svg/AI-COMP/actions/runs/48719565568) ran 726 tests: 723 passed, 3 failed. Two failures were stale subject totals; the third required an explicit `B.E. 2026-27` marker in numerical budget locators. Updated the two aggregate assertions and budget evidence records; exact-head rerun pending.
+- Flutter [48719565571](https://github.com/snchat78-svg/AI-COMP/actions/runs/48719565571) passed Dart analysis and 51 mobile tests; release APK build/verification/upload pending at this checkpoint.
+
 ## 2026-12-11 — Batch 25: Rajasthan dialects, statutory tribe-list classification and public finance (Phase 6.56)
 
 - Added 46 Hindi drafts to existing concepts: dialects 22, Bhil 2, Meena 2, Garasia 2, Public Finance 18. No taxonomy additions; all NEEDS_REVIEW.

@@ -1,6 +1,6 @@
 ## 2026-12-11 — Batch 25 continuation (Phase 6.56)
 
-Added 46 Hindi drafts to five existing concepts: dialects 22; Bhil, Meena and Garasia statutory-list classification 2 each; Public Finance 18. Offline total 1,275; subject totals 555/164/201/230/125; 135/137 concepts populated; 2 empty; CSV refs 1,276. All NEEDS_REVIEW. RBSE/Finance PDF page-image retrieval and independent review remain pending. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next: independently review Batch 24–25 source/fact/Hindi mappings, then address the two remaining empty concepts.
+Added 46 Hindi drafts to five existing concepts: dialects 22; Bhil, Meena and Garasia statutory-list classification 2 each; Public Finance 18. Offline total 1,275; subject totals 555/164/201/230/125; 135/137 concepts populated; 2 empty; CSV refs 1,276. All NEEDS_REVIEW. RBSE/Finance PDF page-image retrieval and independent review remain pending. Initial backend [48719565568](https://github.com/snchat78-svg/AI-COMP/actions/runs/48719565568) had 723 passed/3 failures due stale subject counts and missing explicit B.E. year locators; corrected and rerun pending. Flutter [48719565571](https://github.com/snchat78-svg/AI-COMP/actions/runs/48719565571) passed analysis/51 tests; release APK stage pending. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. Next: independently review Batch 24–25 source/fact/Hindi mappings, then address the two remaining empty concepts.
 
 ## 2026-12-11 — Batch 24 continuation (Phase 6.56)
 
