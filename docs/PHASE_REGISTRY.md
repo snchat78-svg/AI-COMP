@@ -1,3 +1,11 @@
+## 2026-12-11 — Phase 6.56 mobile loading-state fix validation
+
+- The pending-question loading UX fix is on main: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f); follow-up error/loading precedence correction [16c49fb](https://github.com/snchat78-svg/AI-COMP/commit/16c49fbba3b6830f7a679c51356c6b14e2b80000); regression coverage [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9) and [3ef5b8e](https://github.com/snchat78-svg/AI-COMP/commit/3ef5b8ecb1c9568ab30abe69751391c1f702030f).
+- First mobile CI run [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) failed 2 tests; cause and correction are recorded in the Phase 6.56 navigation roadmap. Do not use this as successful validation.
+- Latest mobile CI [48760174738](https://github.com/snchat78-svg/AI-COMP/actions/runs/48760174738) passed Dart/Flutter analysis and the mobile test step on exact code/test HEAD `3ef5b8ecb1c9568ab30abe69751391c1f702030f`; release CI APK build was still running at checkpoint time; no artifact verification/upload claimed.
+- Backend CI [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) passed pytest and API container-image build on the preceding mobile-only code/test head; backend source was unchanged.
+- Phase remains 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`. Batch 26 visual/reviewer acceptance gate is unchanged.
+
 ## 2026-12-11 — Phase 6.56 mobile empty-state race fix
 
 - Main-only code commit [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f): fixed the question-bank empty/loading state so the screen does not say “no questions” while the pending-question API is still loading and the verified list is empty.
