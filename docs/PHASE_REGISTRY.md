@@ -1,3 +1,13 @@
+## 2026-12-11 — Restart checkpoint refresh (main-only)
+
+- Repository/default branch: `snchat78-svg/AI-COMP` / `main`. Main HEAD at the start of this checkpoint refresh: `27493e4ea958f15bb1d4a0c3f60cd7264dcd77a8`.
+- Commit comparison confirms that all commits after the last code/test commit `16a2e74573039ef749d5bbc042dc6df3ffd40211` through that HEAD changed documentation only. No application source, backend source, tests, question assets, migrations or API contracts changed in that interval.
+- Current main-head backend workflow [48754684164](https://github.com/snchat78-svg/AI-COMP/actions/runs/48754684164) completed successfully; the pytest job and API container image build both passed. The earlier mobile workflow [48753321128](https://github.com/snchat78-svg/AI-COMP/actions/runs/48753321128) passed analysis, all mobile tests, release-mode CI APK build, artifact verification and upload on `28528ac54e6cefe2a3ec9d205a3fdbf0b9a96a31`. All later commits through the checkpoint HEAD are docs-only, so the mobile source/test tree is unchanged. Firebase distributable-signing gate was skipped; the artifact is not claimed to be production-signed.
+- Batch 26 remains open: 40 `RAC-DRESS-001–040` candidates are still `NEEDS_REVIEW`. The official RBSE Class X textbook searchable text is accessible, but visual page-image attempts for the evidence pages still fail. No independent reviewer sign-off exists. Do not insert Batch 27 or promote any draft.
+- Offline bundle remains 1,315 Hindi draft candidates, all `NEEDS_REVIEW`; no live DB import/count, VERIFIED promotion, quiz eligibility or PYQ import is claimed.
+- Phase state is unchanged: 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`. CET 2026 official syllabus bytes/hash and exam mapping remain unverified.
+- **Next restart action:** complete Batch 26's per-item visual/source/completeness review with readable official page images and an independent reviewer record. Until then, continue only non-gated Phase 6.56 engineering; do not start Batch 27, Phase 6.57 or Indian-GK content.
+
 ## 2026-12-11 — Latest main-head CI recheck and restart gate
 
 - Re-read the repository default branch; current main HEAD at this checkpoint is `28528ac54e6cefe2a3ec9d205a3fdbf0b9a96a31` (documentation-only follow-up to the all-assets loader work).
