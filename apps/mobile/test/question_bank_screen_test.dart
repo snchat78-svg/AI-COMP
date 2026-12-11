@@ -830,7 +830,7 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('उत्तर: केवल अलग समीक्षा-लंबित अध्ययन नोट के रूप में।'), findsOneWidget);
-    expect(find.textContaining('TEST-SAINTS-001'), findsOneWidget);
+    expect(find.textContaining('Widget-test fixture only; not a factual Rajasthan claim.'), findsOneWidget);
     expect(find.text('सत्यापित प्रश्न'), findsNothing);
     expect(
       requests.any((request) =>
