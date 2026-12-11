@@ -485,8 +485,11 @@ class _TopicQuestionBankDetailScreenState
       _pendingOneLinersHasMore =
           _pendingOneLinerOffset < _allPendingOneLiners.length;
       _pendingUsingLocalFallback = localItems.isNotEmpty;
-      _pendingOneLinersLoading = false;
-      _pendingOneLinersLoaded = true;
+      // If the offline bundle has no rows for this concept, keep the pending
+      // section in a loading state until the server has had a chance to respond.
+      // Otherwise the UI can briefly show a false "no questions" empty state.
+      _pendingOneLinersLoading = localItems.isEmpty;
+      _pendingOneLinersLoaded = localItems.isNotEmpty;
       _pendingOneLinersError = null;
     });
 
@@ -539,6 +542,7 @@ class _TopicQuestionBankDetailScreenState
       _pendingOneLinersHasMore =
           _pendingOneLinerOffset < _allPendingOneLiners.length;
       _pendingUsingLocalFallback = usedLocalFallback;
+      _pendingOneLinersLoading = false;
       _pendingOneLinersLoaded = true;
       _pendingOneLinersError =
           mergedItems.isEmpty && remoteFailed && localItems.isEmpty
@@ -629,7 +633,7 @@ class _TopicQuestionBankDetailScreenState
   Widget _buildOneLiners() {
     final hasAnyLoaded = _oneLinersLoaded || _pendingOneLinersLoaded;
     final hasAnyItems = _oneLiners.isNotEmpty || _pendingOneLiners.isNotEmpty;
-    if (!hasAnyLoaded && (_oneLinersLoading || _pendingOneLinersLoading)) {
+    if (!hasAnyItems && (_oneLinersLoading || _pendingOneLinersLoading)) {
       return const Center(child: CircularProgressIndicator());
     }
     if (!hasAnyItems && _oneLinersError != null) {
