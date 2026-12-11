@@ -1,3 +1,15 @@
+## 2026-12-11 — Restart checkpoint refresh (main-only)
+
+- **Repository:** `snchat78-svg/AI-COMP`; **branch:** `main`.
+- **Main HEAD at the start of this refresh:** `27493e4ea958f15bb1d4a0c3f60cd7264dcd77a8`. GitHub compare confirms all commits since code/test head `16a2e74573039ef749d5bbc042dc6df3ffd40211` are documentation-only; no app/backend source, tests, question assets, migrations or API contracts changed.
+- **Current-head backend CI:** [run 48754684164](https://github.com/snchat78-svg/AI-COMP/actions/runs/48754684164) completed successfully. Pytest and API container-image build steps passed.
+- **Mobile CI / APK:** [run 48753321128](https://github.com/snchat78-svg/AI-COMP/actions/runs/48753321128) passed Dart analysis, all mobile tests, release-mode CI APK build, artifact verification and upload on `28528ac54e6cefe2a3ec9d205a3fdbf0b9a96a31`. Only documentation files changed after that commit through the checkpoint HEAD, so the mobile source/test tree is unchanged. Artifact [16503727313](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023/artifacts/16503727313), ZIP SHA-256 `e81dc5241e86c237ba8c8422e67049ee759b867429d99e0f25f2f26474cf5ffd`. Firebase distributable-signing gate skipped; not production-signed.
+- **Question bank:** 1,315 offline Hindi source-attributed candidates across five Rajasthan subjects, all `NEEDS_REVIEW`. The loader displays all three bundled assets in the separate **अध्ययन नोट्स** lane; verified One-Liner, quiz and Previous Exam pools remain independent.
+- **Batch 26 gate:** 40 `RAC-DRESS-001–040` claims were cross-checked against the official RBSE textbook searchable text, and locator integrity was automated. The official PDF's text layer is accessible, but page-image screenshots/download for the required printed pages remain inaccessible; visual QA and independent reviewer sign-off are still pending. All 40 remain `NEEDS_REVIEW`.
+- **Phase state:** 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`. The CET 2026 official syllabus bytes/hash are not verified; no exam-profile mapping may be enabled from the mirror checklist.
+- **Do not repeat or skip:** next action is Batch 26 independent page-image/source/completeness review. Only after sign-off may Batch 27 start under the existing “संत एवं संप्रदाय” concept. Then fill direct Chambal River coverage and deepen the 1–4-row concepts. No Indian GK or Phase 6.57 before the Rajasthan acceptance gates are satisfied.
+- **No content/data mutation in this checkpoint:** no question/answer/status/asset, live database, PYQ, migration or taxonomy changed.
+
 ## 2026-12-11 — Latest main-head CI recheck and restart gate
 
 - Re-read the repository default branch; current main HEAD at this checkpoint is `28528ac54e6cefe2a3ec9d205a3fdbf0b9a96a31` (documentation-only follow-up to the all-assets loader work).
