@@ -1,3 +1,13 @@
+## 2026-12-11 — Latest Phase 6.56 code/test restart point
+
+- Repository: `snchat78-svg/AI-COMP`; branch: `main`.
+- Latest code/test commits: [52fbe7b](https://github.com/snchat78-svg/AI-COMP/commit/52fbe7b0aa1795a82c3d262945e34320ccdc1e5f) (pending-question empty-state fix) and [64d8720](https://github.com/snchat78-svg/AI-COMP/commit/64d872073355d9154194ab7248d610b417f43ad9) (delayed-response regression test).
+- Behaviour: for concepts without local drafts, the screen keeps loading until the review-pending API resolves; it no longer prematurely shows “no questions” after an empty verified response. With bundled rows, notes remain visible while remote data is checked.
+- Exact-head CI: backend [48759674926](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759674926) and Flutter [48759675131](https://github.com/snchat78-svg/AI-COMP/actions/runs/48759675131) were still running when recorded. Recheck both by exact SHA before accepting the code slice.
+- No question content/data or status changed. Existing inventory is still 1,315 offline Hindi drafts, all `NEEDS_REVIEW`; no records are promoted into verified/quiz/PYQ pools.
+- Batch 26 (40 `RAC-DRESS-001–040`) still awaits readable official page images and independent item-level reviewer sign-off. Do not start Batch 27 before this gate is closed.
+- Phase state unchanged: 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`.
+
 ## 2026-12-11 — Restart checkpoint refresh (main-only)
 
 - **Repository:** `snchat78-svg/AI-COMP`; **branch:** `main`.
