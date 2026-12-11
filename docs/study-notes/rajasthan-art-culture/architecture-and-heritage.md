@@ -92,3 +92,64 @@ Coverage checklist:
 **Primary source:** Rajasthan Tourism — [Chand Baori, Abhaneri](https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html). The page identifies the village, builder/dynasty, 9th-century context, water/heat purpose, 3,500 steps, three-sided stairs, fourth-side pavilion, community use and Harshat Mata temple.
 
 **Coverage checklist:** Chand Baori identity, building tradition, period, water-management purpose, stairwell geometry, pavilion and adjacent temple — drafted. Other Rajasthan stepwells (including Bundi, Jodhpur and Jaipur examples), inscriptions, patrons, hydraulic engineering details, comparative typologies and conservation status — further official/ASI-source research required. Independent review and exam-specific syllabus mapping — pending.
+
+
+## मंदिर — Batch 24 source-backed notes
+
+**Canonical concept:** `catalog.rajasthan_art_and_culture_architecture_and_heritage_temples`  
+**Hierarchy:** राजस्थान कला एवं संस्कृति → स्थापत्य एवं विरासत → मंदिर  
+**Status:** 19 Hindi AI-authored Q&A drafts; all `NEEDS_REVIEW`. Not independent approval, universal syllabus mapping or PYQs.
+
+| ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RAC-TEM-001 | राजस्थान में मंदिर स्थापत्य के विकास का प्रमुख काल कौन-सा बताया गया है? | सातवीं से दसवीं शताब्दी ईस्वी के बीच। |
+| RAC-TEM-002 | आठवीं शताब्दी के आसपास राजस्थान में कौन-सी मंदिर स्थापत्य शैली विकसित हुई? | गुर्जर-प्रतिहार अथवा महामारू शैली। |
+| RAC-TEM-003 | राजस्थान में मंदिर स्थापत्य के प्रारम्भिक चरण (आठवीं से आरम्भिक नौवीं शताब्दी) के प्रमुख मंदिर किन स्थानों पर बताए गए हैं? | ओसियाँ, चित्तौड़गढ़ और आभानेरी में। |
+| RAC-TEM-004 | ओसियाँ के आठवीं से बारहवीं शताब्दी के मंदिर समूह में कौन-से प्रमुख मंदिर बताए गए हैं? | सच्चियाय माता मंदिर के पास पहाड़ी पर सूर्य मंदिर तथा नीचे हरिहर और महावीर मंदिर। |
+| RAC-TEM-005 | किराडू का प्राचीन नाम क्या बताया गया है? | किराट कूप। |
+| RAC-TEM-006 | किराडू के मंदिरों का समूह किस काल में बना और उसमें किस प्रकार के मंदिर शामिल हैं? | ग्यारहवीं–बारहवीं शताब्दी में बने पाँच वैष्णव और शैव मंदिर। |
+| RAC-TEM-007 | किराडू समूह का सबसे सुंदर मंदिर किसे बताया गया है? | सोमेश्वर मंदिर को। |
+| RAC-TEM-008 | पाली जिले के सेवाड़ी में स्थित प्राचीन जैन मंदिर किस स्थापत्य शैली का उदाहरण है और उसका काल क्या दिया गया है? | भूमिज शैली; लगभग 1010–1020 ईस्वी। |
+| RAC-TEM-009 | सोलंकी/मारू-गुर्जर शैली के राजस्थान के मंदिरों की प्रमुख स्थापत्य विशेषताएँ क्या बताई गई हैं? | ऊँचे चबूतरे पर बने मंदिर तथा अलंकृत, पतले, लम्बे और गोल स्तम्भ। |
+| RAC-TEM-010 | दिलवाड़ा के विमलवसाही मंदिर का निर्माण किसने, किस वर्ष और किस तीर्थंकर के लिए करवाया था? | विमल शाह ने 1031 ईस्वी में प्रथम तीर्थंकर ऋषभदेव के लिए। |
+| RAC-TEM-011 | दिलवाड़ा के लूणवसाही मंदिर का निर्माण किसने, किस वर्ष और किस तीर्थंकर के लिए करवाया था? | वस्तुपाल और तेजपाल ने 1230 ईस्वी में 22वें तीर्थंकर नेमिनाथ के लिए। |
+| RAC-TEM-012 | लूणवसाही मंदिर के किन प्रमुख वास्तु-अंगों में श्वेत संगमरमर की बारीक नक्काशी बताई गई है? | मंडप, स्तम्भ, छतरियाँ और चबूतरे। |
+| RAC-TEM-013 | आभानेरी का हर्षदमाता मंदिर किस शताब्दी और किस स्थापत्य शैली का बताया गया है? | आठवीं शताब्दी का गुर्जर-प्रतिहार शैली का मंदिर; मूलतः यह विष्णु मंदिर था। |
+| RAC-TEM-014 | बड़ोली के शिव मंदिर की कौन-सी योजना/शैली बताई गई है? | पंचायतन शैली। |
+| RAC-TEM-015 | बारां जिले के रामगढ़ स्थित भण्डदेवरा शिव मंदिर के निर्माण का श्रेय किस शासक को दिया गया है? | मेद वंश के शासक मलय वर्मा को; इसका निर्माण दसवीं शताब्दी में बताया गया है। |
+| RAC-TEM-016 | राजस्थान के रणकपुर जैन मंदिर के गर्भगृह में किस तीर्थंकर की प्रतिमा स्थापित है? | प्रथम जैन तीर्थंकर आदिनाथ की चतुर्मुखी प्रतिमा। |
+| RAC-TEM-017 | RBSE पाठ्यपुस्तक के अनुसार रणकपुर जैन मंदिर का निर्माण किस व्यापारी ने महाराणा कुम्भा के शासनकाल में करवाया? | जैन व्यापारी धरणी शाह ने। |
+| RAC-TEM-018 | रणकपुर जैन मंदिर को ‘खम्भों का अजायबघर’ क्यों कहा जाता है? | क्योंकि मंदिर में 1,444 स्तम्भ हैं। |
+| RAC-TEM-019 | एकलिंगजी के लक्षुलीश मंदिर का निर्माण किस गुहिल शासक ने आठवीं शताब्दी में करवाया और उसे वर्तमान रूप किसने दिया? | बप्पा रावल ने निर्माण करवाया और महाराणा रायमल ने वर्तमान रूप दिया। |
+
+**Primary source:** Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, “Temple Architecture” and named temple sub-sections, printed pp.95–97 (PDF pp.106–108). URL: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf. Exact page/heading locators are in each record. The supported page-image screenshot endpoint returned “not accessible” for the cited PDF; visual QA and independent review remain pending. The RPSC Curator syllabus separately lists temples in Unit IX, PDF p.3; this is a scope signal for that specific syllabus only.
+
+**Coverage checklist:** chronology/styles, Osian, Kiradu, Sewadi, Dilwara, Abhaneri, Badoli, Bhanddevara, Ranakpur and Eklingji — drafted. Other temple complexes, inscriptions, patronage, conservation and archaeology — further source review required. Independent reviewer audit and exam-specific mapping — pending.
+
+## छतरियाँ एवं स्मारक — Batch 24 source-backed notes
+
+**Canonical concept:** `catalog.rajasthan_art_and_culture_architecture_and_heritage_cenotaphs_and_chhatris`  
+**Hierarchy:** राजस्थान कला एवं संस्कृति → स्थापत्य एवं विरासत → छतरियाँ एवं स्मारक  
+**Status:** 15 Hindi Q&A drafts; all `NEEDS_REVIEW`, not PYQs or verified records.
+
+| ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RAC-CHH-001 | बूंदी का 84 स्तम्भों वाला स्मारक किस नाम से प्रसिद्ध है? | 84 पिलर्ड सेनोटाफ (चौरासी खम्भों की छतरी)। |
+| RAC-CHH-002 | बूंदी की 84 खम्भों की छतरी का निर्माण किस शासक ने करवाया था? | बूंदी के महाराजा राव अनिरुद्ध ने। |
+| RAC-CHH-003 | 84 खम्भों की छतरी किसकी स्मृति/सम्मान में बनवाई गई थी? | राव अनिरुद्ध की प्रिय धाय माँ देवा की स्मृति में। |
+| RAC-CHH-004 | बूंदी की 84 खम्भों की छतरी की नक्काशी में किन आकृतियों का उल्लेख है? | हिरण, हाथी और अप्सराओं की आकृतियाँ। |
+| RAC-CHH-005 | अलवर की मूसी महारानी की छतरी किनकी स्मृति में बनाई गई है? | महाराजा बख्तावर सिंह और रानी मूसी की स्मृति में। |
+| RAC-CHH-006 | मूसी महारानी की छतरी में कौन-सी स्थापत्य शैली का प्रभाव बताया गया है? | हिन्दू-मुस्लिम (Indo-Islamic) स्थापत्य शैली का। |
+| RAC-CHH-007 | मूसी महारानी की छतरी के ऊपरी और निचले भाग में कौन-सी निर्माण सामग्री प्रयुक्त हुई है? | ऊपरी भाग में संगमरमर तथा निचले भाग में लाल बलुआ पत्थर के स्तम्भ। |
+| RAC-CHH-008 | मूसी महारानी की छतरी की छत पर किस प्रकार की कलात्मक सज्जा है? | पौराणिक और दरबारी दृश्यों के चित्र तथा मूर्तियाँ। |
+| RAC-CHH-009 | जयपुर में गैटोर (गैटोर की छतरियाँ) किस मार्ग के निकट स्थित हैं? | जयपुर–आमेर मार्ग के पास। |
+| RAC-CHH-010 | गैटोर की छतरियाँ मुख्यतः किन शासकों की समाधि/स्मृति से जुड़ी हैं? | जयपुर के पूर्व महाराजाओं की। |
+| RAC-CHH-011 | गैटोर की छतरियों में कौन-सी सामग्री और स्थापत्य परंपरा प्रमुख बताई गई है? | श्वेत संगमरमर और विशिष्ट राजपूत स्थापत्य शैली। |
+| RAC-CHH-012 | गैटोर की छतरियों के खुले मंडपों में कौन-सी प्रमुख संरचनात्मक विशेषताएँ दिखाई देती हैं? | अलंकृत गुम्बद और बारीक नक्काशीदार स्तम्भ। |
+| RAC-CHH-013 | गैटोर में किस महाराजा की छतरी को सबसे सुन्दर बताया गया है और उसमें कितने नक्काशीदार स्तम्भ हैं? | महाराजा जय सिंह की छतरी में 20 नक्काशीदार स्तम्भ हैं। |
+| RAC-CHH-014 | जोधपुर का जसवंत थड़ा किस शासक को श्रद्धांजलि देने के लिए बनाया गया था? | जोधपुर के शासक महाराजा जसवंत सिंह को। |
+| RAC-CHH-015 | जसवंत थड़ा का निर्माण किस काल में हुआ और इसकी देखरेख कौन करता है? | उन्नीसवीं शताब्दी के उत्तरार्ध में; इसकी देखरेख मेहरानगढ़ म्यूजियम ट्रस्ट करता है। |
+
+**Primary official sources:** Rajasthan Tourism — [Bundi](https://www.tourism.rajasthan.gov.in/bundi.html), heading “84 Pillared Cenotaph”; [Alwar](https://www.tourism.rajasthan.gov.in/alwar.html), heading “Moosi Maharani ki Chhatri”; [Jaipur](https://www.tourism.rajasthan.gov.in/jaipur.html), heading “Gaitore (Memorials of Kings)”; [Jodhpur](https://www.tourism.rajasthan.gov.in/jodhpur.html), heading “Jaswant Thada”. Each record captures the exact heading in its evidence locator.
+
+**Coverage checklist:** 84 Pillared Cenotaph, Moosi Maharani ki Chhatri, Gaitore and Jaswant Thada identity/features — drafted. Other ruler cenotaph groups, inscriptions, dates, patrons, conservation and management — further official source research required. Independent reviewer audit and exam-specific mapping — pending.

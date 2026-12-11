@@ -2,6 +2,16 @@
 
 Chronological record of bounded development increments. Canonical phase status is in [PHASE_REGISTRY.md](PHASE_REGISTRY.md); the current resume point is in [PROJECT_CONTINUITY_CHECKPOINT.md](PROJECT_CONTINUITY_CHECKPOINT.md).
 
+## 2026-12-11 — Batch 24: मंदिर और छतरियाँ (Phase 6.56)
+
+- Main-only increment from `31c25a24452ef4b04d49e0de9051ac5355b2778a`; 34 Hindi Q&A drafts under two existing concepts: temples 19, chhatris/cenotaphs 15. No taxonomy change.
+- Sources: RBSE Class X *History and Culture of Rajasthan* printed pp.95–97; Rajasthan Tourism pages for Bundi, Alwar, Jaipur and Jodhpur; RPSC Curator syllabus Unit IX as a specific-post scope signal. RBSE page-image screenshot unavailable; all candidates NEEDS_REVIEW.
+- Offline inventory: 1,229 unique drafts; History 555, Geography 164, Polity & Administration 201, Art & Culture 202, Economy 107; 130/137 concepts populated, 7 empty; 1,230 CSV refs. No actual PYQ/answer-key ingestion or live DB publication.
+- Exact normalized ID/stem checks: zero collisions. Updated Python + Flutter offline-bundle regression expectations and added Batch 24 source/hierarchy tests. Exact-head CI/APK pending.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. No DB writes/migrations/secrets/reviewer decisions, TLS or robots bypass.
+
+
+
 ## Current operational audit — 2026-12-02 (Phase 2.2 source gate)
 
 - Read-only audit of exact-main source discovery, processing and answer-key runs on `f66e7a5441b0696eb976ca5eb209e0ba5f140f16`; no DB migration/import, secrets, TLS policy or source-admission setting was changed.
