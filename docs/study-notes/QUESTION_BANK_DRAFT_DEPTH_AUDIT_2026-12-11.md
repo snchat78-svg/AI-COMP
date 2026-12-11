@@ -102,3 +102,8 @@ At the audited main head, all three JSON assets were included in `pubspec.yaml`,
 ## 2026-12-11 — Mobile display follow-up
 
 The source-data audit remains read-only. The mobile loader implementation in [f8b5692](https://github.com/snchat78-svg/AI-COMP/commit/f8b5692416a8c25882530a8b0cba9efcc5e73a82) now reads all three previously bundled assets instead of Chapter 2 alone; [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211) adjusts the widget regression to test the rendering lane separately from real asset loading. All candidates remain NEEDS_REVIEW.
+
+
+## 2026-12-11 — All-assets loader exact-head CI
+
+Loader commit 16a2e74573039ef749d5bbc042dc6df3ffd40211 passed backend 727 tests/14 warnings + API container build and Flutter analysis, all mobile tests, release CI APK build, verification and upload. Artifact 16503727313; archive SHA-256 `e81dc5241e86c237ba8c8422e67049ee759b867429d99e0f25f2f26474cf5ffd`. The APK is not production-signed. The underlying draft-depth counts and review states have not changed.

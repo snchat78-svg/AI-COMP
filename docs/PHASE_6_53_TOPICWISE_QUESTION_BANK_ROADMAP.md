@@ -1,3 +1,7 @@
+## 2026-12-11 — Offline study-note loader validated
+
+The local reader now merges all three bundled assets (1,315 rows) and shows topic-specific source-backed Hindi drafts in the separate study-note lane. Tests retain NEEDS_REVIEW and keep the VERIFIED practice and Previous Exam pools independent. Exact-head backend 727 passed/14 warnings + API image; Flutter analysis/mobile tests/release CI APK build/verify/upload passed on `16a2e74573039ef749d5bbc042dc6df3ffd40211`. Artifact 16503727313; ZIP SHA-256 `e81dc5241e86c237ba8c8422e67049ee759b867429d99e0f25f2f26474cf5ffd`; production signing skipped. See the [continuity checkpoint](PROJECT_CONTINUITY_CHECKPOINT.md).
+
 ## 2026-12-11 — Offline draft depth and local study-note integration
 
 The offline JSON assets contain 1,315 unique Hindi HTTPS/evidence-bearing drafts, all NEEDS_REVIEW. Direct concept question counts across 137 Rajasthan concepts: 2 with zero, 28 with 1–4, 77 with 5–9, 22 with 10–19, and 8 with 20+. Chambal has no direct questions but one related-concept reference; Saints & Sects has no candidate. See [draft-depth audit](study-notes/QUESTION_BANK_DRAFT_DEPTH_AUDIT_2026-12-11.md).

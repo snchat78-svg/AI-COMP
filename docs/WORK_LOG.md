@@ -1,5 +1,12 @@
 # AI-COMP Work Log — latest
 
+## 2026-12-11 — All-assets loader exact-head CI and APK validated
+
+- Main code/test commit `16a2e74573039ef749d5bbc042dc6df3ffd40211` merges all three offline JSON assets into the concept-filtered local study-note loader. Validation retains 1,315 unique Hindi HTTPS/evidence-bearing rows at NEEDS_REVIEW.
+- Backend exact-head [run 48752207109](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207109): **727 passed / 14 warnings**, API container build succeeded.
+- Flutter exact-head [run 48752207023](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023): Dart analysis, all mobile tests, release-mode Android APK build, APK verification and upload succeeded. CI artifact [16503727313](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023/artifacts/16503727313), ZIP SHA-256 `e81dc5241e86c237ba8c8422e67049ee759b867429d99e0f25f2f26474cf5ffd`. Firebase distributable-signing gate skipped; not production-signed.
+- No question status, live database, quiz eligible pool or Previous Exam data changed. The separate study-note screen now has a regression for a Batch 26 concept.
+- Next sequence: Batch 26 independent visual review → Batch 27 Saints & Sects → direct Chambal River coverage → deepen other 1–4 row concepts. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
 ## 2026-12-11 — All-assets local study-note integration
 
 - Loader code commit f8b5692416a8c25882530a8b0cba9efcc5e73a82 reads all three offline JSON assets (399 + 156 + 760) and validates 1,315 IDs/source/status fields. Real-asset unit tests check all three bundles, the 40 Batch 26 records and a parallel-history candidate.

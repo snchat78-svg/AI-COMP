@@ -1,3 +1,12 @@
+## 2026-12-11 — All-assets mobile study-note integration validated
+
+- Code/test head: [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211). The mobile loader reads all three offline assets (399 + 156 + 760 = **1,315** rows), merges by exact concept ID and validates globally unique IDs, Hindi, non-empty question/answer/evidence, HTTPS source and NEEDS_REVIEW status.
+- The asset-loader regression checks real bundled content including all 40 Batch 26 dress/ornament rows and parallel-history records. The topic-screen widget regression verifies a Batch 26 item renders in the separate **अध्ययन नोट्स** lane; the VERIFIED One-Liner lane, quiz pool and Previous Exam path remain separate and unchanged.
+- Backend [run 48752207109](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207109) passed **727 tests, 14 warnings**, and API container image build. Flutter [run 48752207023](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023) passed Dart analysis and all mobile tests; release-mode CI APK build, verification and upload all passed.
+- APK artifact [16503727313](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023/artifacts/16503727313), name ai-comp-mobile-android-apk, archive SHA-256: `e81dc5241e86c237ba8c8422e67049ee759b867429d99e0f25f2f26474cf5ffd`. Firebase production-signing gate was skipped; this is not a production-signed APK.
+- All 1,315 records remain NEEDS_REVIEW; none were imported to live DB, marked VERIFIED, labelled PYQ or admitted to quiz eligibility. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED.
+
+**Next:** obtain the official RBSE printed pages 59–63 and complete Batch 26 independent visual/source/completeness review. Only after sign-off insert Batch 27 under the existing Saints & Sects concept; follow with direct Chambal River candidates and expand remaining low-depth concepts. Do not advance Phase 6.57.
 ## 2026-12-11 — All-assets mobile study-note integration, exact-head tests
 
 - Main-only code commits: [f8b5692](https://github.com/snchat78-svg/AI-COMP/commit/f8b5692416a8c25882530a8b0cba9efcc5e73a82) loads all three offline draft assets (399 + 156 + 760 = 1,315); [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211) isolates the widget regression fixture.

@@ -17,6 +17,9 @@ A data audit found the app bundled 1,315 draft records across three assets, whil
 ## 2026-12-11 — Full offline draft loader implementation
 
 The shared loader now reads Chapter 2 (399), History-parallel (156), and parallel-subject (760) assets, merging **1,315** source-attributed Hindi drafts by exact canonical concept ID. It validates globally unique IDs, question/answer/evidence, HTTPS source and NEEDS_REVIEW status. Local rows render in the existing separate **अध्ययन नोट्स** section; verified Q&A, quiz and Previous Exam sources remain separate. Code/test commits: [f8b5692](https://github.com/snchat78-svg/AI-COMP/commit/f8b5692416a8c25882530a8b0cba9efcc5e73a82) and [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211). On exact SHA 16a2e74 the backend CI passed and Flutter analysis + mobile tests passed; APK build/verification/upload was pending at checkpoint.
+## 2026-12-11 — All-assets loader CI and APK validated
+
+Code/test head [16a2e74](https://github.com/snchat78-svg/AI-COMP/commit/16a2e74573039ef749d5bbc042dc6df3ffd40211) now loads all 1,315 bundled Hindi source-attributed drafts. Exact-head backend [48752207109](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207109) passed 727 tests/14 warnings and API image build; Flutter [48752207023](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023) passed analysis, mobile tests, release CI APK build, verification and upload. Artifact [16503727313](https://github.com/snchat78-svg/AI-COMP/actions/runs/48752207023/artifacts/16503727313), ZIP SHA-256 `e81dc5241e86c237ba8c8422e67049ee759b867429d99e0f25f2f26474cf5ffd`. Firebase signing skipped; this is not a production-signed APK. All local drafts remain NEEDS_REVIEW and are not Previous Exam or quiz-eligible records.
 ## Existing code to extend
 
 - Dashboard's existing subject selection in PreparationHomeScreen.
