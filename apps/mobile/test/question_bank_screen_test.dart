@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:ai_comp_mobile/api/ai_comp_api_client.dart';
@@ -678,6 +679,76 @@ void main() {
     expect(find.text('उत्तर: जलवायु, उपलब्ध संसाधन और स्थानीय संस्कृति।'), findsOneWidget);
     expect(find.textContaining('RAC-DRESS-001'), findsOneWidget);
     expect(find.text('सत्यापित प्रश्न'), findsNothing);
+  });
+
+  testWidgets('does not show an empty state while pending questions are still loading', (tester) async {
+    final pendingResponse = Completer<http.Response>();
+    var pendingRequestStarted = false;
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0, 'has_more': false,
+          },
+        });
+      }
+      if (request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        pendingRequestStarted = true;
+        return pendingResponse.future;
+      }
+      if (request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0,
+            'total_count': 0, 'has_more': false,
+          },
+        });
+      }
+      return jsonResponse({
+        'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'},
+      }, 500);
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+    LocalQuestionBankDrafts.primeForTests(const []);
+    addTearDown(LocalQuestionBankDrafts.resetForTests);
+
+    await tester.pumpWidget(MaterialApp(
+      home: TopicQuestionBankDetailScreen(
+        api: api,
+        enableContentSync: false,
+        topic: const QuestionBankTopic(
+          conceptId: 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects',
+          label: 'संत एवं संप्रदाय',
+          subject: 'राजस्थान कला एवं संस्कृति',
+          topic: 'भाषा, जनजातियाँ एवं परंपराएँ',
+          subtopic: 'संत एवं संप्रदाय',
+          verifiedOneLinerCount: 0,
+          pendingOneLinerCount: 0,
+        ),
+      ),
+    ));
+
+    for (var attempt = 0; attempt < 10 && !pendingRequestStarted; attempt++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    expect(pendingRequestStarted, isTrue);
+    expect(find.text('अभी कोई एक-पंक्ति प्रश्न उपलब्ध नहीं है'), findsNothing);
+    expect(find.byType(CircularProgressIndicator), findsOneWidget);
+
+    pendingResponse.complete(jsonResponse({
+      'error': {
+        'code': 'QUESTION_BANK_PENDING_ONE_LINERS_UNAVAILABLE',
+        'message': 'Database import pending.',
+      },
+    }, 503));
+    await pumpUntilFound(tester, find.text('अध्ययन नोट्स लोड नहीं हो सके'));
+
+    expect(find.text('अभी कोई एक-पंक्ति प्रश्न उपलब्ध नहीं है'), findsNothing);
+    expect(find.text('अध्ययन नोट्स लोड नहीं हो सके'), findsOneWidget);
   });
 
   testWidgets('Previous Exam entry opens the historic questions tab first', (tester) async {
