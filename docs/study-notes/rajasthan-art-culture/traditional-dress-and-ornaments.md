@@ -4,6 +4,8 @@
 **Hierarchy:** राजस्थान कला एवं संस्कृति → भाषा, जनजातियाँ एवं परंपराएँ → पारंपरिक वेशभूषा एवं आभूषण  
 **Current state:** 40 source-located Hindi Q&A drafts; all `NEEDS_REVIEW`. Searchable RBSE text cross-check completed for all 40; visual page-image review and independent reviewer sign-off remain pending. यह first-pass expansion है, पूर्ण या independently approved topic नहीं।
 
+**2026-12-12 review-gate refresh:** the official PDF's indexed searchable text was accessible again, but screenshot requests for PDF pages 68–72 (printed pp.59–63) and the standard direct HTTPS download still failed. This remains text-only evidence, not visual QA. All 40 drafts remain `NEEDS_REVIEW`; the independent worksheet remains PENDING. See the [latest access and gate record](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
+
 ## Primary source
 
 Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, Chapter 4, “Costumes and Ornaments of Rajasthan”, printed pp.59–63 for the current 40 candidate evidence locators. Official PDF: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
