@@ -865,7 +865,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         "राजस्थान इतिहास": len(history) + len(history_parallel),
         **subject_counts,
     } == {
-        "राजस्थान इतिहास": 555,
+        "राजस्थान इतिहास": 564,
         "राजस्थान भूगोल": 230,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 217,
         "राजस्थान कला एवं संस्कृति": 273,
@@ -880,13 +880,13 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
     assert len(rajasthan_rows) == 137
-    assert sum(reference_counts) == 1428
+    assert sum(reference_counts) == 1437
     assert sum(count > 0 for count in reference_counts) == 136
     assert sum(count == 0 for count in reference_counts) == 1
 
     summary = "1,436 unique Hindi Q&A draft candidates"
     subject_summary = (
-        "History 555, Geography 230, Polity & Administration 217, "
+        "History 564, Geography 230, Polity & Administration 217, "
         "Art & Culture 273, Economy 152"
     )
     for relative_path in (
@@ -899,7 +899,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         assert subject_summary in document, relative_path
 
     master = (ROOT / "docs" / "study-notes" / "MASTER_SUBJECT_TOPIC_STRUCTURE.md").read_text(encoding="utf-8")
-    assert "[48 Q&A; parent chapter 2 के उपविषय 2 में]" in master
+    assert "[57 Q&A; parent chapter 2 के उपविषय 2 में]" in master
     assert "[12 Q&A; parent chapter 2 के उपविषय 4 में]" in master
     assert "10 Q&A; अलग concept, Chapter 2 asset में NEEDS_REVIEW" in master
 
@@ -1722,7 +1722,7 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
     assert len(rajasthan_rows) == 137
-    assert sum(counts) == 1428
+    assert sum(counts) == 1437
     assert sum(value > 0 for value in counts) == 136
     assert sum(value == 0 for value in counts) == 1
 

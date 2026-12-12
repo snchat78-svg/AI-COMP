@@ -37,7 +37,7 @@ def test_chapter_2_coverage_rows_remain_unmapped_and_review_pending() -> None:
         if row["topic"] == "राजस्थान के प्राचीन सभ्यता स्थल"
     ]
     assert len(chapter_rows) == 5
-    assert sum(int(row["seed_candidates_in_git"]) for row in chapter_rows) == 399
+    assert sum(int(row["seed_candidates_in_git"]) for row in chapter_rows) == 408
     assert {
         row["concept_id"] for row in chapter_rows
     } == {
