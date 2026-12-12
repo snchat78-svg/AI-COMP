@@ -1,3 +1,7 @@
+## 2026-12-12 — official page-image retry (still blocked)
+
+The official PDF URL remains https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf. A new attempt through the PDF viewer and a direct file download both failed with inaccessible/download errors. No page image was available for printed pp.59–63, so this run performed **no visual review** and made no item decisions. The existing 40/40 searchable-text alignment result and PDF-page locator regression remain text/metadata checks only. All worksheet decisions stay PENDING; RAC-DRESS-001–040 remain NEEDS_REVIEW. Do not treat this retry as an independent reviewer sign-off or clear the Batch 26 gate.
+
 # Batch 26 — AI-assisted source text cross-check (not independent approval)
 
 **Date:** 2026-12-11  
