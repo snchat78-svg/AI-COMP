@@ -37,7 +37,7 @@
 | RGEO-008 | घग्घर नदी को किस प्रकार की धारा बताया गया है? | अंतरालिक (Intermittent) धारा। | `catalog.rajasthan_geography_rivers_and_drainage_inland_drainage` | S1 — “Rajasthan at a Glance”, अनुच्छेद 3 |
 | RGEO-009 | राजस्थान के किस भाग में घग्घर नदी थार की रेत में लुप्त हो जाती है? | राज्य के उत्तरी छोर पर। | `catalog.rajasthan_geography_rivers_and_drainage_inland_drainage` | S1 — “Rajasthan at a Glance”, अनुच्छेद 3 |
 | RGEO-010 | राजस्थान सरकार का “Rajasthan at a Glance” पृष्ठ घग्घर नदी को किस प्राचीन नदी का अवशेष मानता है? | आदिम सरस्वती नदी का अवशेष; यह स्रोत-पृष्ठ का मत है। | `catalog.rajasthan_geography_rivers_and_drainage_inland_drainage` | S1 — “Rajasthan at a Glance”, अनुच्छेद 3; इसे निर्विवाद निष्कर्ष न मानें |
-| RGEO-011 | बनास और चम्बल नदियाँ किस नदी की सहायक नदियाँ बताई गई हैं? | गंगा नदी की। | `catalog.rajasthan_geography_rivers_and_drainage_banas_river; catalog.rajasthan_geography_rivers_and_drainage_chambal_river` | S1 — “Rajasthan at a Glance”, अनुच्छेद 4 |
+| RGEO-011 | बनास नदी किस नदी की सहायक नदी है? | चंबल नदी की। | `catalog.rajasthan_geography_rivers_and_drainage_banas_river` (related concept: Chambal River) | S4 — MNIT Jaipur/RPCB, *Final Report on Prevention and Control of Pollution in River Chambal and Banas*, printed p.5, §1.2 “Banas River Basin”. |
 
 
 ### माही नदी — Mahi River (इसी topic group का अगला उपविषय)
@@ -115,3 +115,8 @@ URL: https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Ground%20Wa
 | RGEO-CEN-005 | जनगणना 2011 के अनुसार राजस्थान की कुल जनसंख्या में ग्रामीण आबादी का हिस्सा कितना था? | 75.1 प्रतिशत; शहरी आबादी 24.9 प्रतिशत थी। | वही concept | वही तालिका, ग्रामीण एवं शहरी जनसंख्या प्रतिशत। |
 
 **स्रोत:** राजस्थान चिकित्सा एवं स्वास्थ्य विभाग, “सामान्य जानकारी—राजस्थान”, Census 2011 table. URL: https://rajswasthya.rajasthan.gov.in/admin/upload/pcpndt/rajasthanParidshya.htm. ये सभी 2011 के ऐतिहासिक आँकड़े हैं; इन्हें वर्तमान जनसंख्या/साक्षरता न लिखें। सभी पांच उम्मीदवार NEEDS_REVIEW हैं।
+
+**S4 — MNIT Jaipur / Rajasthan Pollution Control Board.** *Final Report on Prevention and Control of Pollution in River Chambal and Banas: An Action Plan for River Rejuvenation (Rajasthan State)*, December 2018, printed p.5, section 1.2 “Banas River Basin”.
+URL: https://environment.rajasthan.gov.in/content/dam/environment/RPCB/NGTORDERS/Final%20Report%20RRC673-2018.pdf#page=12
+
+S4 identifies Banas as a tributary of Chambal and locates its confluence with Chambal near Rameshwar village. This direct basin-specific source replaces the earlier broader “Rajasthan at a Glance” locator for RGEO-011, whose wording had made the tributary relationship inaccurate. Keep this record NEEDS_REVIEW pending independent review.
