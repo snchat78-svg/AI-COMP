@@ -1,3 +1,11 @@
+## 2026-12-12 — Phase 6.56 parallel river increment (18 candidates)
+
+- Added 18 Hindi source-attributed candidates on `main` to existing Luni/Banas/Mahi River concepts; no taxonomy or live DB change. Asset commit [048e633](https://github.com/snchat78-svg/AI-COMP/commit/048e6332eb663013e9ce3c20ab35771541770376).
+- Corrected existing RGEO-011: Banas is a Chambal tributary, supported by MNIT Jaipur/RPCB Banas Basin report printed p.5 §1.2. Full item/source audit: [river increment](study-notes/RAJASTHAN_RIVERS_LUNI_BANAS_MAHI_INCREMENT_2026-12-12.md).
+- Offline inventory 1,385 unique rows; Geography 210; CSV references 1,386 (one related cross-reference). All candidates remain NEEDS_REVIEW; live DB NOT_QUERIED.
+- Batch 26 page-image/reviewer gate remains open. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED. Batch 27 remains prohibited until Batch 26 is independently approved.
+- Backend/Flutter exact final-head CI is pending; add final run evidence before treating this increment as validated.
+- Next: continue existing Rajasthan topics in parallel with official source locators and duplicate checks; do not move to Batch 27/6.57 or Indian GK.
 ## 2026-12-12 — Phase 6.56 Batch 26 page-image retry (no acceptance gate cleared)
 
 - Start HEAD: [`781b949615a04f9cec653bf0742967dbc41d6e31`](https://github.com/snchat78-svg/AI-COMP/commit/781b949615a04f9cec653bf0742967dbc41d6e31) on default branch `main`. Open PRs #146/#145/#129 were inspected only.
