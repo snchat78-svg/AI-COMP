@@ -1,3 +1,12 @@
+## 2026-12-12 — Phase 6.56 Luni/Banas/Mahi source-backed parallel increment
+
+- Added 18 direct source-attributed Hindi candidates to existing river concepts: 7 Luni (`RGEO-LUN-001–007`), 5 Banas (`RGEO-BAN-001–005`), 6 Mahi (`RGEO-MAH-001–006`). Asset commit [048e633](https://github.com/snchat78-svg/AI-COMP/commit/048e6332eb663013e9ce3c20ab35771541770376). Full question/source audit: [here](study-notes/RAJASTHAN_RIVERS_LUNI_BANAS_MAHI_INCREMENT_2026-12-12.md).
+- Corrected `RGEO-011` in place: Banas is a tributary of Chambal, based on MNIT Jaipur/RPCB report printed p.5 §1.2. No new concept/taxonomy IDs.
+- Updated offline loader count, Python asset integrity tests, Flutter loader tests, CSV coverage rows for Luni/Banas/Mahi, parent river note, source note, coverage summary and study README. The tests enforce 1,385 rows, source/evidence/NEEDS_REVIEW status and zero global ID/stem collisions.
+- Inventory: 1,385 unique offline rows; subjects History 555, Geography 210, Polity 201, Culture 273, Economy 146; CSV references 1,386 due retained RGEO-011 Chambal cross-reference. All remain NEEDS_REVIEW; live DB NOT_QUERIED.
+- Batch 26 page-image/independent reviewer gate remains open; Phase 6.56 IN_PROGRESS, Phase 6.57 PLANNED, Phase 6.58 and Phase 2.2 BLOCKED. Do not start Batch 27.
+- Exact final backend and Flutter CI results are pending for the final synchronized head; append verified run IDs/artifact evidence when complete.
+- Next: continue parallel source-backed work within existing Rajasthan concepts, preserving Batch 26 and Phase 6.56 acceptance gates.
 ## 2026-12-12 — Phase 6.56 Batch 26 review-gate retry and exact-head CI
 
 - Run start: `main` HEAD `781b949615a04f9cec653bf0742967dbc41d6e31`. Documentation/content checkpoint HEAD after the synchronized gate updates: [`012f55f605608ae656ffdb5dda082ab61ba0a45c`](https://github.com/snchat78-svg/AI-COMP/commit/012f55f605608ae656ffdb5dda082ab61ba0a45c). No code, question asset, candidate status, taxonomy, CSV count, live DB or migration changed.
