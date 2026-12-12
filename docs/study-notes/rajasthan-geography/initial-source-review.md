@@ -20,6 +20,11 @@
 |---|---|---|---|
 | RGEO-002 | थार मरुस्थल राजस्थान से आगे किस देश के समीपवर्ती भागों तक फैला है? | पाकिस्तान तक। | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | S1 — “Rajasthan at a Glance”, अनुच्छेद 1 |
 | RGEO-003 | थार मरुस्थल को स्रोत-पृष्ठ किस जनसंख्या स्थिति वाला बताता है? | विरल आबादी वाला। | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | S1 — “Rajasthan at a Glance”, अनुच्छेद 1 |
+| RGEO-THAR-004 | राजस्थान वन विभाग के मृदा एवं जल संरक्षण तकनीकी मैनुअल के अनुसार थार मरुस्थल राज्य के कुल क्षेत्रफल का कितना भाग है? | लगभग 61 प्रतिशत। | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | S5 — Technical Manual on Soil & Water Conservation, §1.2, मुद्रित पृ.11 |
+| RGEO-THAR-005 | राजस्थान वन विभाग के तकनीकी मैनुअल के अनुसार थार मरुस्थल के कितने भाग में गंभीर पवन अपरदन की समस्या बताई गई है? | लगभग दो-तिहाई भाग में। | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | S5 — Technical Manual on Soil & Water Conservation, §1.2, मुद्रित पृ.11; denominator/scope स्वतंत्र पुष्टि आवश्यक |
+| RGEO-THAR-006 | राजस्थान राज्य पर्यावरण नीति (2010) के अनुसार थार मरुस्थल में पवन अपरदन के प्रति विशेष रूप से कौन-से स्थलरूप संवेदनशील हैं? | बालुका स्तूप और अन्य रेतीले स्थलरूप, विशेषकर राज्य के पश्चिमी भाग में। | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | S6 — §4.1.2, मुद्रित पृ.16 |
+| RGEO-THAR-007 | राजस्थान राज्य पर्यावरण नीति (2010) के अनुसार कौन-सी कृषि पद्धति वायूजनित (Aeolian) प्रक्रियाओं को तेज कर सकती है? | मशीनीकृत गहरी जुताई। | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | S6 — §4.1.2, मुद्रित पृ.16 |
+| RGEO-THAR-008 | राजस्थान राज्य पर्यावरण नीति (2010) के अनुसार थार मरुस्थल के पूर्वी किनारे पर किस प्रकार का जल अपरदन तेज हो रहा है? | रिल (rill) और गली (gully) अपरदन। | `catalog.rajasthan_geography_location_and_physical_features_thar_desert` | S6 — §4.1.2, मुद्रित पृ.16 |
 
 ## 3. जलवायु एवं पर्यावरण — Climate and Environment
 
@@ -93,6 +98,15 @@ URL: https://environment.rajasthan.gov.in/content/environment/en/rsbb/about-raja
 **S3 — Ground Water Department, Rajasthan.** *Hydrogeological Atlas of Rajasthan: Mahi River Basin* (2013).  
 URL: https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Ground%20Water/Pdf/PublicReports/Groundwater_Atlas/Basinwise/Mahi%20River%20basin.pdf  
 प्रयुक्त स्थान: मुद्रित पृ. 1, “Administrative Setup” → “Location”; नदी का उद्गम, राजस्थान में प्रवेश, बारहमासी सहायक नदी और बेसिन-जिलों का विवरण। पृष्ठ की image-level जाँच की गई। आँकड़ों/नामों को इसी 2013 एटलस के scope में रखें।
+
+
+**S5 — Rajasthan Forest Department, Rajasthan Forestry & Biodiversity Development Project (RFBDP).** *Technical Manual on Soil & Water Conservation*.
+URL: https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/RFBDP/SMC%20Manual%20RFBDP.pdf#page=11
+प्रयुक्त स्थान: §1.2 “Watershed Program in Context of Rajasthan”, मुद्रित पृ.11; थार का राज्य-क्षेत्र में हिस्सा और गंभीर पवन अपरदन का कथन। इस पृष्ठ पर प्रकाशन-वर्ष स्पष्ट नहीं है, इसलिए वर्ष अनुमानित नहीं किया गया। पृष्ठ की image-level जाँच की गई।
+
+**S6 — Department of Environment, Government of Rajasthan.** *Rajasthan State Environment Policy 2010*.
+URL: https://environment.rajasthan.gov.in/content/dam/environment/pdf/rajenvis/act%26rules/policy/environment_policy.pdf#page=20
+प्रयुक्त स्थान: §4.1.2 “Desertification and land degradation”, मुद्रित पृ.16; थार के रेतीले स्थलरूप, पवन अपरदन, मशीनीकृत गहरी जुताई और पूर्वी किनारे के rill/gully erosion का उल्लेख। पृष्ठ की image-level जाँच की गई। यह 2010 नीति-दस्तावेज़ के कथन हैं, वर्तमान वर्ष के आँकड़े नहीं。
 
 ## गुणवत्ता और अगला कार्य
 
