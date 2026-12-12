@@ -1,12 +1,42 @@
-## Latest handoff — 2026-12-12 (main `fd38446ec30e8f467a1cbd5205f1704ad796e3a4`)
+# AI-COMP — Single Roadmap and Resume Contract
 
-- Phase 6.56 remains IN_PROGRESS. Added 9 Hindi-first, source-page-located Gilund/ Bhagwanpura drafts `ch2_AHB-049–057` to the existing Ahar-Banas concept. Chapter 2=408, Ahar-Banas=57, global offline bundle=1,436 unique candidates (History 564, Geography 230, Polity & Administration 217, Art & Culture 273, Economy 152); CSV concept references=1,437.
-- Global normalized question-stem and ID audit: 1,436/1,436 unique; 0 duplicate IDs or stems. All 9 additions remain `NEEDS_REVIEW`. ASI 2006 Jaipur Circle inventory entry126, printed p.167; item-level locators in [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
-- SQL migration `0038_phase_6_56_ahar_banas_gilund_049_057.sql` is source-controlled only; it has NOT been applied. Live DB remains `NOT_QUERIED`. Version `0037` is occupied by the existing Dewair migration; migration versions are unique.
-- Exact-head backend run `48938113567`: SUCCESS, 732 tests passed, 14 warnings, API container image build SUCCESS. Flutter run `48938113588`: Dart analysis and 55 mobile tests SUCCESS; release-mode test APK build was still IN_PROGRESS at this checkpoint. Firebase distributable-signing gate SKIPPED; do not label any CI APK as production-signed/distributable until that gate passes.
-- User-book printed pp.145–149 are still not available in the accessible Library; only the previously supplied contents-spread image was found. Do not invent further ancient sites. Chapter 2 stays IN_PROGRESS / NOT COMPLETE; reconcile the real pages and obtain independent review before Chapter 3.
-- Batch 26 `RAC-DRESS-001–040`: 40/40 independent reviewer decisions PENDING due RBSE printed pp.59–63 image/sign-off gate. Do not start Batch 27, Phase 6.57, Indian GK or Saints & Sects.
-- Next safe work: verify the in-progress Flutter APK build/verification/upload for run `48938113588`; then resume source-backed depth under already-existing concepts only, maintaining all review and source gates.
+**Mandatory first-read file for every new AI-COMP conversation.** GitHub repository state is authoritative. Chat history, saved memory, old summaries and previous assistant statements are not project state.
+
+## One fixed source of truth
+
+- Current task and restart point: this file, docs/PROJECT_CONTINUITY_CHECKPOINT.md.
+- Phase identity, order, status, dependencies and acceptance gates: docs/PHASE_REGISTRY.md. This is the only phase-status authority.
+- Full phase sequence and cross-phase dependencies: docs/PHASE_6_53_TOPICWISE_QUESTION_BANK_ROADMAP.md for the active question-bank lane, plus the relevant phase implementation contract.
+- Topic/question coverage: docs/QUESTION_BANK_CONTENT_COVERAGE.md and docs/QUESTION_BANK_CONTENT_COVERAGE.csv.
+- Engineering detail: read the existing active phase contract as needed. Do not create a competing roadmap or a second phase-status source.
+
+## Mandatory resume protocol — every chat
+
+1. Resolve the live main branch HEAD from GitHub. Never assume an SHA from a previous chat is current.
+2. Read this checkpoint first, then the Phase Registry, then the active phase acceptance contract and the relevant coverage ledger.
+3. Continue only the single bold NEXT ACTION recorded in the newest checkpoint, after checking that it is still the earliest unmet dependency on the live repository.
+4. Do not repeat merged/completed implementation or already-passed tests. Re-run validation only when code/data changes, the exact tested SHA is stale, or this checkpoint explicitly requires a recheck.
+5. Do not skip a blocked prerequisite, phase gate, source/reviewer gate, database/security gate or curriculum-order requirement. When a requested task conflicts with a gate, stay at the earliest unmet gate and record the blocker; never invent evidence to advance.
+6. Work directly on main only, following the project main-only instruction. Do not create a parallel roadmap, duplicate content store, second taxonomy, alternate question bank or speculative phase.
+7. After every completed work unit, update this checkpoint, the Phase Registry and the active phase/subject audit that actually changed. Update the CSV/content snapshot and regression tests whenever inventory changes. Record exact commit SHA, exact-head CI runs/artifacts, validation, blockers and one next action.
+8. Keep every new question as NEEDS_REVIEW until a separate independent reviewer checks the answer and source. Never call a draft a real PYQ or a live database row. Never call an APK production-signed when the Firebase production-signing gate was skipped.
+
+**A new conversation must resume from this GitHub checkpoint without asking the user to restate the roadmap, and must not repeat a completed phase or skip a blocked one.**
+
+## Latest handoff — 2026-12-12 (checkpoint sync starts from main HEAD 5cfada1f1113a8907752978f9e21d43d4fe09e4f)
+
+- Repository: snchat78-svg/AI-COMP; branch: main only. The Thar content/test changes are on main; the coverage/audit/checkpoint documentation is being synchronized as follow-up commits. Always resolve the actual live HEAD when resuming.
+- Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains PLANNED; Phase 6.58 and Phase 2.2 remain BLOCKED. No phase transition is authorized.
+- Added five Hindi source-located drafts RGEO-THAR-004–008 to the existing Thar Desert concept only. Concept count 3→8. Full audit: study-notes/RAJASTHAN_THAR_DESERT_INCREMENT_2026-12-12.md.
+- Offline snapshot after the increment: 1,441 unique candidates — History 564, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152; CSV references 1,442. Existing five-subject, 28-topic-group, 137-concept hierarchy unchanged. All candidates remain NEEDS_REVIEW.
+- Pre-add integrity scan covered all 1,436 existing rows: no ID or normalized exact-question-stem collisions with any of the five new candidates, and no duplicates within the batch.
+- Evidence used: Rajasthan Forest Department Technical Manual on Soil & Water Conservation, §1.2 printed p.11; Rajasthan State Environment Policy 2010, §4.1.2 printed p.16. Both PDF page images were inspected. Source scope cautions and locators are in the Thar increment audit.
+- Asset commit 6428ba38213eba34810bd20971c4d92b2acd9190; regression-test commit  acf4aa2bc4a7fbe83491df353eeb2dc7d9955811. Exact-head CI for this content/test state is the immediate pending validation gate; earlier green runs do not validate these additions.
+- Pre-increment backend run 48938113567 passed 732 tests / 14 warnings and API-container build. Pre-increment Flutter run 48938113588 passed analysis and 55 tests and completed release test-APK build, verification and upload. Artifact 16601268611, 25,673,440 bytes, SHA-256 3fb1f08ae57357efb2f0aa7305cf2ea815fee25169c8e74982331d18ed956a66. Firebase production-distributable signing was SKIPPED, so this is a CI/test APK, not a production-signed release.
+- Migration 0038_phase_6_56_ahar_banas_gilund_049_057.sql is source-controlled only and unapplied; live DB remains NOT_QUERIED. No live database write or migration occurred for Thar.
+- Chapter 2 remains IN_PROGRESS / NOT COMPLETE: user-book printed pp.145–149 are unavailable in the accessible Library; do not invent more ancient sites before actual-page reconciliation and independent review. Batch 26 RAC-DRESS-001–040 remains 40/40 PENDING because official RBSE pp.59–63 page-image review and separate sign-off are blocked. Do not start Batch 27, Saints & Sects, Phase 6.57 or Indian GK.
+
+**NEXT ACTION:** verify backend and Flutter GitHub Actions against the live main SHA containing this Thar data, the updated coverage ledger and regression expectations; record exact run IDs and APK artifact. Only after exact-head validation succeeds, continue the next source-backed gap within the existing five Rajasthan subjects using the current CSV and existing concept IDs. Keep Batch 26 and Chapter 2 gates open; do not skip phases.
 
 ---
 ## Migration version correction — 2026-12-12
