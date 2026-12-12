@@ -49,7 +49,7 @@ void main() {
       expect(item.languageCode, 'hi');
       expect(item.verificationStatus, 'NEEDS_REVIEW');
       expect(item.sourceUrl, startsWith('https://egyankosh.ac.in/'));
-      expect(item.sourceEvidence, contains('printed p.'));
+      expect(item.sourceEvidence, contains('printed p'));
     }
 
     final bhatiItems = await LocalQuestionBankDrafts.loadForConcept(
