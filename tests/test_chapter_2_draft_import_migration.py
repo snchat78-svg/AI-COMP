@@ -15,7 +15,7 @@ MIGRATIONS = (
     ROOT / "database" / "migrations" / "0032_phase_6_56_ahar_banas_one_liners_033_042.sql",
     ROOT / "database" / "migrations" / "0034_phase_6_56_ahar_banas_one_liners_043_048.sql",
     ROOT / "database" / "migrations" / "0036_phase_6_56_bairat_coin_hoard_one_liner_012.sql",
-    ROOT / "database" / "migrations" / "0037_phase_6_56_ahar_banas_gilund_049_057.sql",
+    ROOT / "database" / "migrations" / "0038_phase_6_56_ahar_banas_gilund_049_057.sql",
 )
 CORRECTION_MIGRATION = (
     ROOT / "database" / "migrations" / "0033_phase_6_56_ahar_banas_source_corrections_041_042.sql"

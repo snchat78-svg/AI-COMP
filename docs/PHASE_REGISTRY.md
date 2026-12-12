@@ -1,3 +1,9 @@
+## Migration version correction — 2026-12-12
+
+- Gilund additive review-draft migration is now numbered `0038_phase_6_56_ahar_banas_gilund_049_057.sql`; migration version `0037` belongs to the existing Dewair battle migration. The duplicate file has been removed and the import-test registry points to `0038`.
+- Migration `0038` is source-controlled but has **not** been applied. Live DB remains `NOT_QUERIED`; no user data/database rows were written.
+- All 9 Gilund Q&A rows remain Hindi-first and `NEEDS_REVIEW`; content hashes in asset and migration are aligned.
+
 ## 2026-12-12 — Phase 6.56 Ahar-Banas / Gilund ASI inventory increment
 
 - Start HEAD: main at 45303a504a123a454f553638d73de7ca7acdaddf; work performed on main only.
