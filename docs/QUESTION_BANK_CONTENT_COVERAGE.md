@@ -1,6 +1,10 @@
+## 2026-12-12 — गुहिल–सिसोदिया वंश में 10 प्रश्नों का विस्तार
+
+Existing Rajasthan History → Major Dynasties → Guhila & Sisodia concept was expanded from 2 to 12 source-attributed Hindi candidates (`HIS-GUH-003–012`). Sources: IGNOU BHIM-162 Unit 2 §§2.3.2/2.4.1 and IGNOU Unit 24 §24.3.1; searchable text and printed page/section locators used, but PDF page-image inspection was unavailable. All 10 remain NEEDS_REVIEW; independent historical review pending. [Full question/source/duplicate audit](study-notes/RAJASTHAN_GUHILA_SISODIA_INCREMENT_2026-12-12.md).
+
 ## 2026-12-12 — Current main offline snapshot
 
-**1,441 unique Hindi Q&A draft candidates** across five Rajasthan subjects, 28 main topic groups and 137 canonical concepts. Subject totals: History 564, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152. CSV references: 1,442 (one retained related-concept reference). All candidates remain NEEDS_REVIEW; no PYQ or live DB status is inferred. Latest source-backed addition: AHB-049–057 (Gilund; ASI entry 126, printed p.167). See [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
+**1,451 unique Hindi Q&A draft candidates** across five Rajasthan subjects, 28 main topic groups and 137 canonical concepts. Subject totals: History 574, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152. CSV references: 1,452 (one retained related-concept reference). All candidates remain NEEDS_REVIEW; no PYQ or live DB status is inferred. Latest source-backed addition: AHB-049–057 (Gilund; ASI entry 126, printed p.167). See [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
 
 ## 2026-12-12 — Thar Desert depth increment (5 candidates)
 
