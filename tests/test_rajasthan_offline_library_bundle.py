@@ -909,23 +909,24 @@ def test_2026_12_12_guhila_sisodia_increment_is_source_located_review_pending_an
     _, history_parallel, _, _ = _bundle()
     by_id = {item["one_liner_id"]: item for item in history_parallel}
     expected = {
-        "HIS-GUH-003": ("अतपुर अभिलेख", "Unit 2", "printed pp.41–42"),
-        "HIS-GUH-004": ("646", "Unit 2", "printed p.42"),
-        "HIS-GUH-005": ("कलभोज", "Unit 2", "printed p.42"),
-        "HIS-GUH-006": ("मोरी राजा", "Unit 2", "printed p.42"),
-        "HIS-GUH-007": ("चंद्रावत", "Unit 2", "printed p.41"),
-        "HIS-GUH-008": ("रावल और राणा", "Unit 2", "printed p.46"),
-        "HIS-GUH-009": ("सिसोदा", "Unit 2", "printed p.46"),
-        "HIS-GUH-010": ("महारावल रतन सिंह", "Unit 2", "printed p.46"),
-        "HIS-GUH-011": ("हम्मीर", "Unit 2", "printed p.46"),
-        "HIS-GUH-012": ("राणा कुंभा", "Unit 24", "printed p.16"),
+        "HIS-GUH-003": ("अतपुर अभिलेख", "शिलादित्य", "Unit 2", "printed pp.41–42"),
+        "HIS-GUH-004": ("646", "हर्षवर्धन", "Unit 2", "printed p.42"),
+        "HIS-GUH-005": ("कलभोज", "बप्पा रावल", "Unit 2", "printed p.42"),
+        "HIS-GUH-006": ("सरदार के रूप में", "मोरी राजा", "Unit 2", "printed p.42"),
+        "HIS-GUH-007": ("पाँच शाखाओं", "चंद्रावत", "Unit 2", "printed p.41"),
+        "HIS-GUH-008": ("किन दो शाखाओं", "रावल और राणा", "Unit 2", "printed p.46"),
+        "HIS-GUH-009": ("राणा कही गई", "सिसोदा", "Unit 2", "printed p.46"),
+        "HIS-GUH-010": ("रावल शाखा", "रतन सिंह", "Unit 2", "printed p.46"),
+        "HIS-GUH-011": ("महाराणा", "हम्मीर", "Unit 2", "printed p.46"),
+        "HIS-GUH-012": ("सिसोदिया शक्ति", "राणा कुंभा", "Unit 24", "printed p.16"),
     }
     concept_id = "catalog.rajasthan_history_major_dynasties_guhila_and_sisodia"
     assert len(expected) == 10
-    for item_id, (answer_marker, unit_marker, page_marker) in expected.items():
+    for item_id, (question_marker, answer_marker, unit_marker, page_marker) in expected.items():
         item = by_id[item_id]
         assert item["concept_id"] == concept_id
-        assert answer_marker in item["question_text"]
+        assert question_marker in item["question_text"]
+        assert answer_marker in item["answer_text"]
         assert unit_marker in item["source_evidence"]
         assert page_marker in item["source_evidence"]
         assert "egyankosh.ac.in" in item["source_url"]
