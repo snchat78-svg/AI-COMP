@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-12",
-  "description": "Rajasthan-first offline source-attributed Hindi one-liner drafts. All candidates remain NEEDS_REVIEW; they are not verified PYQs or live database rows. On 2026-12-12, 18 direct source-located questions were added across the existing Luni, Banas and Mahi River concepts; the erroneous Banas tributary relationship in RGEO-011 was corrected to the direct basin report. Batch 26's independent page-image gate remains separate and unresolved. On 2026-12-12, 42 source-attributed candidates were added within six existing concepts: rainfall (6), climate regions (6), irrigation (8), animal husbandry (6), Rajasthan High Court (8), and State Finance Commission (8). IMD rainfall normals are for 1951–2000; Output–Outcome Budget figures are FY 2026–27 targets. All additions remain NEEDS_REVIEW.",
+  "description": "Rajasthan-first offline source-attributed Hindi one-liner drafts. All candidates remain NEEDS_REVIEW; they are not verified PYQs or live database rows. On 2026-12-12, 18 direct source-located questions were added across the existing Luni, Banas and Mahi River concepts; the erroneous Banas tributary relationship in RGEO-011 was corrected to the direct basin report. Batch 26's independent page-image gate remains separate and unresolved. On 2026-12-12, 42 source-attributed candidates were added within six existing concepts: rainfall (6), climate regions (6), irrigation (8), animal husbandry (6), Rajasthan High Court (8), and State Finance Commission (8). IMD rainfall normals are for 1951–2000; Output–Outcome Budget figures are FY 2026–27 targets. All additions remain NEEDS_REVIEW. On 2026-12-12, five source-located Hindi candidates (RGEO-THAR-004–008) were added to the existing Thar Desert concept using Rajasthan Forest Department's Technical Manual on Soil & Water Conservation (printed p.11) and Rajasthan State Environment Policy 2010 (printed p.16); all remain NEEDS_REVIEW.",
   "items": [
     {
       "one_liner_id": "KALB-004",
@@ -12792,6 +12792,81 @@
       "source_evidence": "राजस्थान छठा राज्य वित्त आयोग, Report for 2020–25 (सितंबर 2023), Chapter I, मुद्रित पृ. 2–4, धारा 1.6 Terms of Reference।",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.94
+    },
+    {
+      "one_liner_id": "RGEO-THAR-004",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_thar_desert",
+      "related_concept_ids": [],
+      "subject": "राजस्थान भूगोल",
+      "topic": "स्थिति एवं भौतिक स्वरूप",
+      "subtopic": "थार मरुस्थल",
+      "question_text": "राजस्थान वन विभाग के मृदा एवं जल संरक्षण तकनीकी मैनुअल के अनुसार थार मरुस्थल राज्य के कुल क्षेत्रफल का कितना भाग है?",
+      "answer_text": "लगभग 61 प्रतिशत।",
+      "language_code": "hi",
+      "source_url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/RFBDP/SMC%20Manual%20RFBDP.pdf#page=11",
+      "source_evidence": "S5 — Technical Manual on Soil & Water Conservation, §1.2 “Watershed Program in Context of Rajasthan”, printed p.11; the manual states that the Thar Desert constitutes 61% of the state. Retain this as the figure reported by this manual, not a newly calculated/current statistic.",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.9
+    },
+    {
+      "one_liner_id": "RGEO-THAR-005",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_thar_desert",
+      "related_concept_ids": [],
+      "subject": "राजस्थान भूगोल",
+      "topic": "स्थिति एवं भौतिक स्वरूप",
+      "subtopic": "थार मरुस्थल",
+      "question_text": "राजस्थान वन विभाग के तकनीकी मैनुअल के अनुसार थार मरुस्थल के कितने भाग में गंभीर पवन अपरदन की समस्या बताई गई है?",
+      "answer_text": "लगभग दो-तिहाई भाग में।",
+      "language_code": "hi",
+      "source_url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/RFBDP/SMC%20Manual%20RFBDP.pdf#page=11",
+      "source_evidence": "S5 — Technical Manual on Soil & Water Conservation, §1.2 “Watershed Program in Context of Rajasthan”, printed p.11; immediately after the 61% figure, the manual states that two-thirds face severe wind erosion. Reviewer must confirm the sentence's intended denominator/scope.",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.9
+    },
+    {
+      "one_liner_id": "RGEO-THAR-006",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_thar_desert",
+      "related_concept_ids": [],
+      "subject": "राजस्थान भूगोल",
+      "topic": "स्थिति एवं भौतिक स्वरूप",
+      "subtopic": "थार मरुस्थल",
+      "question_text": "राजस्थान राज्य पर्यावरण नीति (2010) के अनुसार थार मरुस्थल में पवन अपरदन के प्रति विशेष रूप से कौन-से स्थलरूप संवेदनशील हैं?",
+      "answer_text": "बालुका स्तूप और अन्य रेतीले स्थलरूप, विशेषकर राज्य के पश्चिमी भाग में।",
+      "language_code": "hi",
+      "source_url": "https://environment.rajasthan.gov.in/content/dam/environment/pdf/rajenvis/act%26rules/policy/environment_policy.pdf#page=20",
+      "source_evidence": "S6 — Rajasthan State Environment Policy 2010, §4.1.2 “Desertification and land degradation”, printed p.16; sentence on wind erosion and Thar sand dunes/sandy landforms.",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.9
+    },
+    {
+      "one_liner_id": "RGEO-THAR-007",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_thar_desert",
+      "related_concept_ids": [],
+      "subject": "राजस्थान भूगोल",
+      "topic": "स्थिति एवं भौतिक स्वरूप",
+      "subtopic": "थार मरुस्थल",
+      "question_text": "राजस्थान राज्य पर्यावरण नीति (2010) के अनुसार कौन-सी कृषि पद्धति वायूजनित (Aeolian) प्रक्रियाओं को तेज कर सकती है?",
+      "answer_text": "मशीनीकृत गहरी जुताई।",
+      "language_code": "hi",
+      "source_url": "https://environment.rajasthan.gov.in/content/dam/environment/pdf/rajenvis/act%26rules/policy/environment_policy.pdf#page=20",
+      "source_evidence": "S6 — Rajasthan State Environment Policy 2010, §4.1.2, printed p.16; it identifies mechanized deep ploughing as accelerating Aeolian processes. Treat this as the policy document's stated causal factor.",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.85
+    },
+    {
+      "one_liner_id": "RGEO-THAR-008",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_thar_desert",
+      "related_concept_ids": [],
+      "subject": "राजस्थान भूगोल",
+      "topic": "स्थिति एवं भौतिक स्वरूप",
+      "subtopic": "थार मरुस्थल",
+      "question_text": "राजस्थान राज्य पर्यावरण नीति (2010) के अनुसार थार मरुस्थल के पूर्वी किनारे पर किस प्रकार का जल अपरदन तेज हो रहा है?",
+      "answer_text": "रिल (rill) और गली (gully) अपरदन।",
+      "language_code": "hi",
+      "source_url": "https://environment.rajasthan.gov.in/content/dam/environment/pdf/rajenvis/act%26rules/policy/environment_policy.pdf#page=20",
+      "source_evidence": "S6 — Rajasthan State Environment Policy 2010, §4.1.2, printed p.16; it describes accelerated rill and gully erosion on the eastern margin of the Thar Desert (along with parts of the Aravalli ranges).",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.85
     }
   ]
 }
