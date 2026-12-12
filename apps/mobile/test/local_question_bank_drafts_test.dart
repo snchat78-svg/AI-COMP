@@ -317,12 +317,6 @@ void main() {
     expect(expectedNewParallelIds.difference(allIds.toSet()), isEmpty);
 
   });
-}
-
-
-// Batch 17 checks include the historical-source and metallic-minerals offline IDs.
-
-
 
   test('2026-12-12 river increment is available offline with corrected Banas relationship', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
@@ -350,3 +344,11 @@ void main() {
     expect(corrected.sourceUrl, contains('environment.rajasthan.gov.in'));
     expect(corrected.verificationStatus, 'NEEDS_REVIEW');
   });
+
+}
+
+
+// Batch 17 checks include the historical-source and metallic-minerals offline IDs.
+
+
+
