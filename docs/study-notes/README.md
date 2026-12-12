@@ -88,7 +88,7 @@ The earlier main offline Rajasthan snapshot at that checkpoint contained **966 u
 - Main topic: Book Chapter 2 — राजस्थान के प्राचीन सभ्यता स्थल
 - Notes: [Combined chapter-2 notes](rajasthan-history/ancient-history/ancient-civilization-sites.md)
 - Child-site 1: Kalibanga — `catalog.rajasthan_history_ancient_history_kalibangan`, 311 KAL drafts (11 internal headings).
-- Child-site 2: Ahar-Banas — `catalog.rajasthan_history_ancient_history_ahar_banas_culture`, 48 AHB drafts.
+- Child-site 2: Ahar-Banas — `catalog.rajasthan_history_ancient_history_ahar_banas_culture`, 57 AHB drafts.
 - Child-site 3: Ganeshwar-Jodhpura — `catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura`, 18 GJ drafts.
 - Child-site 4: Bairat/Viratnagar — `catalog.rajasthan_history_ancient_history_bairat`, 12 BRT drafts.
 - Current state: `DRAFTING / NOT COMPLETE`; the four book-chapter child-sites contain 389 drafts (KAL 311 + AHB 48 + GJ 18 + BRT 12). The separate Matsya Janapada concept adds 10 candidates in the same History offline asset, making that asset 399. All remain `NEEDS_REVIEW`; further child-site scope requires ToC/page confirmation. The book TOC image shows the Chapter 2 start at p.145, chapter questions at p.148 and next chapter at p.150. No exam-specific official-syllabus mapping is claimed.

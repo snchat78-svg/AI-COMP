@@ -1,3 +1,14 @@
+## Latest handoff — 2026-12-12 (main `fd38446ec30e8f467a1cbd5205f1704ad796e3a4`)
+
+- Phase 6.56 remains IN_PROGRESS. Added 9 Hindi-first, source-page-located Gilund/ Bhagwanpura drafts `ch2_AHB-049–057` to the existing Ahar-Banas concept. Chapter 2=408, Ahar-Banas=57, global offline bundle=1,436 unique candidates (History 564, Geography 230, Polity & Administration 217, Art & Culture 273, Economy 152); CSV concept references=1,437.
+- Global normalized question-stem and ID audit: 1,436/1,436 unique; 0 duplicate IDs or stems. All 9 additions remain `NEEDS_REVIEW`. ASI 2006 Jaipur Circle inventory entry126, printed p.167; item-level locators in [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
+- SQL migration `0038_phase_6_56_ahar_banas_gilund_049_057.sql` is source-controlled only; it has NOT been applied. Live DB remains `NOT_QUERIED`. Version `0037` is occupied by the existing Dewair migration; migration versions are unique.
+- Exact-head backend run `48938113567`: SUCCESS, 732 tests passed, 14 warnings, API container image build SUCCESS. Flutter run `48938113588`: Dart analysis and 55 mobile tests SUCCESS; release-mode test APK build was still IN_PROGRESS at this checkpoint. Firebase distributable-signing gate SKIPPED; do not label any CI APK as production-signed/distributable until that gate passes.
+- User-book printed pp.145–149 are still not available in the accessible Library; only the previously supplied contents-spread image was found. Do not invent further ancient sites. Chapter 2 stays IN_PROGRESS / NOT COMPLETE; reconcile the real pages and obtain independent review before Chapter 3.
+- Batch 26 `RAC-DRESS-001–040`: 40/40 independent reviewer decisions PENDING due RBSE printed pp.59–63 image/sign-off gate. Do not start Batch 27, Phase 6.57, Indian GK or Saints & Sects.
+- Next safe work: verify the in-progress Flutter APK build/verification/upload for run `48938113588`; then resume source-backed depth under already-existing concepts only, maintaining all review and source gates.
+
+---
 ## Migration version correction — 2026-12-12
 
 - Gilund additive review-draft migration is now numbered `0038_phase_6_56_ahar_banas_gilund_049_057.sql`; migration version `0037` belongs to the existing Dewair battle migration. The duplicate file has been removed and the import-test registry points to `0038`.
