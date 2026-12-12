@@ -1,3 +1,12 @@
+## 2026-12-12 — Phase 6.56 external-gate diagnosis and exact-HEAD validation
+
+- Start HEAD: [`b01e3dff71ef039e835f4a27454d27319fb9af60`](https://github.com/snchat78-svg/AI-COMP/commit/b01e3dff71ef039e835f4a27454d27319fb9af60) on `main`; no branch or PR writes.
+- Retried official RBSE textbook page-image access for Batch 26 through the PDF viewer and direct download; both inaccessible. No visual inspection performed and no reviewer decision recorded.
+- Read exact-head official workflow outputs: source research [48823989106](https://github.com/snchat78-svg/AI-COMP/actions/runs/48823989106) reports RSSB/RSSB legacy timeouts, RPSC network unreachable and zero persisted paper candidates. Processing [48843959889](https://github.com/snchat78-svg/AI-COMP/actions/runs/48843959889) reports 0 selected/processed, 0 question candidates and 0 key entries. Answer-key verification [48860860723](https://github.com/snchat78-svg/AI-COMP/actions/runs/48860860723) reports 0 selected candidates and 0 matched pairs/observed questions/key entries.
+- Exact-HEAD CI: backend [48778796422](https://github.com/snchat78-svg/AI-COMP/actions/runs/48778796422) 729 passed, 14 warnings, API container image built; Flutter [48778796364](https://github.com/snchat78-svg/AI-COMP/actions/runs/48778796364) Dart analysis clean, 55 mobile tests passed, release-mode CI APK verified and uploaded. Artifact [16521405020](https://github.com/snchat78-svg/AI-COMP/AI-COMP/actions/runs/48778796364/artifacts/16521405020) is 25,665,224 bytes, SHA-256 `7d84ea9fd357e4505e4f6a0105b9a6530aa24b1f584b3dabdb4d520bd53dd68c`; Firebase production distributable gate skipped.
+- No source asset, Q&A, CSV count, DB, migration, status or phase gate changed. 1,367 offline candidates remain NEEDS_REVIEW; live DB NOT_QUERIED. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
+- Next single task: obtain official RBSE page images and independent review for Batch 26; Batch 27 remains prohibited until this gate passes.
+
 ## 2026-12-11 — Latest main restart: 17 direct Chambal questions + 35 low-depth increment
 
 - **Repository/branch:** `snchat78-svg/AI-COMP` / `main`. Chambal asset commit [b39af7b](https://github.com/snchat78-svg/AI-COMP/commit/b39af7b020d9541ee7babca6dc41b64cb09d83c0); Flutter offline loader/test sync commits [c0963c2](https://github.com/snchat78-svg/AI-COMP/commit/c0963c2b367130975e627e2b873b03f98e27f65d) and [f1205c2](https://github.com/snchat78-svg/AI-COMP/commit/f1205c2c1148f5a23abac58dd21121bde271fa3b).
