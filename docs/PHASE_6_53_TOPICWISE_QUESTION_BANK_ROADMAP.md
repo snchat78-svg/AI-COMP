@@ -1,12 +1,13 @@
-## Latest handoff — 2026-12-12 (main `fd38446ec30e8f467a1cbd5205f1704ad796e3a4`)
+## Latest handoff — 2026-12-12 (single roadmap; Thar increment on main)
 
-- Phase 6.56 remains IN_PROGRESS. Added 9 Hindi-first, source-page-located Gilund/ Bhagwanpura drafts `ch2_AHB-049–057` to the existing Ahar-Banas concept. Chapter 2=408, Ahar-Banas=57, global offline bundle=1,436 unique candidates (History 564, Geography 230, Polity & Administration 217, Art & Culture 273, Economy 152); CSV concept references=1,437.
-- Global normalized question-stem and ID audit: 1,436/1,436 unique; 0 duplicate IDs or stems. All 9 additions remain `NEEDS_REVIEW`. ASI 2006 Jaipur Circle inventory entry126, printed p.167; item-level locators in [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
-- SQL migration `0038_phase_6_56_ahar_banas_gilund_049_057.sql` is source-controlled only; it has NOT been applied. Live DB remains `NOT_QUERIED`. Version `0037` is occupied by the existing Dewair migration; migration versions are unique.
-- Exact-head backend run `48938113567`: SUCCESS, 732 tests passed, 14 warnings, API container image build SUCCESS. Flutter run `48938113588`: Dart analysis and 55 mobile tests SUCCESS; release-mode test APK build was still IN_PROGRESS at this checkpoint. Firebase distributable-signing gate SKIPPED; do not label any CI APK as production-signed/distributable until that gate passes.
-- User-book printed pp.145–149 are still not available in the accessible Library; only the previously supplied contents-spread image was found. Do not invent further ancient sites. Chapter 2 stays IN_PROGRESS / NOT COMPLETE; reconcile the real pages and obtain independent review before Chapter 3.
-- Batch 26 `RAC-DRESS-001–040`: 40/40 independent reviewer decisions PENDING due RBSE printed pp.59–63 image/sign-off gate. Do not start Batch 27, Phase 6.57, Indian GK or Saints & Sects.
-- Next safe work: verify the in-progress Flutter APK build/verification/upload for run `48938113588`; then resume source-backed depth under already-existing concepts only, maintaining all review and source gates.
+- Current phase: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. PHASE_REGISTRY.md is the only authoritative phase-status source.
+- Five Hindi source-located drafts RGEO-THAR-004–008 were added within the existing concept catalog.rajasthan_geography_location_and_physical_features_thar_desert. Existing subject/topic/subtopic hierarchy unchanged; Thar count 3→8. Full item-level locator and duplicate audit: study-notes/RAJASTHAN_THAR_DESERT_INCREMENT_2026-12-12.md.
+- Offline snapshot: 1,441 unique candidates (History 564 / Geography 235 / Polity & Administration 217 / Art & Culture 273 / Economy 152); 1,442 CSV references; five Rajasthan subjects, 28 topic groups and 137 concepts. All remain NEEDS_REVIEW, not PYQs or live DB records.
+- New IDs and normalized question stems: zero collisions against 1,436 existing candidates and zero duplicates within the five-item batch.
+- Data asset commit 6428ba38213eba34810bd20971c4d92b2acd9190; regression-test commit acf4aa2bc4a7fbe83491df353eeb2dc7d9955811. Previous exact-head backend/Flutter runs passed before this increment, but current state needs its own backend + Flutter CI.
+- Chapter 2 user-book pp.145–149 remain unavailable; do not invent more ancient sites. Batch 26 RBSE page-image/independent reviewer gate remains 40/40 pending. Live DB NOT_QUERIED; migration 0038 unapplied; no 6.57 or Batch 27.
+
+**NEXT ACTION:** verify backend and Flutter CI on the live main SHA containing the Thar asset, coverage ledger and regression tests. After exact-head validation passes, continue the next source-backed gap under the existing five Rajasthan subjects and canonical IDs; preserve all review and external gates.
 
 ---
 ## Migration version correction — 2026-12-12
