@@ -4433,7 +4433,8 @@
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §5 Brief History; western/eastern parts rise about 7 m/14 m.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.8
+    "importance_score": 0.8,
+    "content_hash": "28b7da3f9f914e6cf836cdd7450caa6c5fada18ff4bdd0f18590221109707f8a"
   },
   {
     "one_liner_id": "ch2_AHB-053",
