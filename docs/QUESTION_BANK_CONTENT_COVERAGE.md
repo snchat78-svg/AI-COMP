@@ -1,6 +1,10 @@
 ## 2026-12-12 — Current main offline snapshot
 
-**1,436 unique Hindi Q&A draft candidates** across five Rajasthan subjects, 28 main topic groups and 137 canonical concepts. Subject totals: History 564, Geography 230, Polity & Administration 217, Art & Culture 273, Economy 152. CSV references: 1,437 (one retained related-concept reference). All candidates remain NEEDS_REVIEW; no PYQ or live DB status is inferred. Latest source-backed addition: AHB-049–057 (Gilund; ASI entry 126, printed p.167). See [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
+**1,441 unique Hindi Q&A draft candidates** across five Rajasthan subjects, 28 main topic groups and 137 canonical concepts. Subject totals: History 564, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152. CSV references: 1,442 (one retained related-concept reference). All candidates remain NEEDS_REVIEW; no PYQ or live DB status is inferred. Latest source-backed addition: AHB-049–057 (Gilund; ASI entry 126, printed p.167). See [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
+
+## 2026-12-12 — Thar Desert depth increment (5 candidates)
+
+Added five Hindi source-located candidates RGEO-THAR-004–008 to the existing Thar Desert concept. The Geography total is now 235 and the global offline bundle is 1,441 unique candidates (History 564, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152); CSV references total 1,442. All five remain NEEDS_REVIEW. Evidence: Rajasthan Forest Department Technical Manual on Soil & Water Conservation, §1.2, printed p.11, and Rajasthan State Environment Policy 2010, §4.1.2, printed p.16. The 61% figure and severe-wind-erosion scope require independent reviewer confirmation. [Full Q&A/source/duplicate audit](study-notes/RAJASTHAN_THAR_DESERT_INCREMENT_2026-12-12.md).
 
 ## 2026-12-12 — 18 source-backed river questions and RGEO-011 correction
 
