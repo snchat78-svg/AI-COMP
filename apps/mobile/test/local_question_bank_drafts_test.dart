@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1436);
-    expect(LocalQuestionBankDrafts.totalCount, 1436);
+    expect(items.length, 1441);
+    expect(LocalQuestionBankDrafts.totalCount, 1441);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -59,7 +59,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1436);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1441);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -79,9 +79,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 872);
+    expect(parallel.length, 877);
     expect(historyParallel.length, 156);
-    expect(408 + historyParallel.length + parallel.length, 1436);
+    expect(408 + historyParallel.length + parallel.length, 1441);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -93,7 +93,7 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 230,
+      'राजस्थान भूगोल': 235,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 217,
       'राजस्थान कला एवं संस्कृति': 273,
       'राजस्थान अर्थव्यवस्था': 152,
@@ -390,6 +390,32 @@ void main() {
       expect(item.sourceEvidence, contains('entry 126'));
       expect(item.sourceEvidence, contains('printed p. 167'));
     }
+  });
+
+
+  test('2026-12-12 Thar Desert one-liners are available offline as review-only notes', () async {
+    final items = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_geography_location_and_physical_features_thar_desert',
+    );
+    expect(items.length, 8);
+    final expectedHosts = <String, String>{
+      'RGEO-THAR-004': 'forest.rajasthan.gov.in',
+      'RGEO-THAR-005': 'forest.rajasthan.gov.in',
+      'RGEO-THAR-006': 'environment.rajasthan.gov.in',
+      'RGEO-THAR-007': 'environment.rajasthan.gov.in',
+      'RGEO-THAR-008': 'environment.rajasthan.gov.in',
+    };
+    expect(expectedHosts.length, 5);
+    for (final entry in expectedHosts.entries) {
+      final item = items.singleWhere((candidate) => candidate.oneLinerId == entry.key);
+      expect(item.languageCode, 'hi');
+      expect(item.verificationStatus, 'NEEDS_REVIEW');
+      expect(item.sourceUrl, contains(entry.value));
+      expect(item.sourceEvidence, contains('printed p.'));
+      expect(item.questionText.trim().isNotEmpty, isTrue);
+      expect(item.answerText.trim().isNotEmpty, isTrue);
+    }
+    expect(items.where((item) => item.oneLinerId.startsWith('RGEO-THAR-')).length, 5);
   });
 
 }
