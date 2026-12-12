@@ -865,7 +865,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         "राजस्थान इतिहास": len(history) + len(history_parallel),
         **subject_counts,
     } == {
-        "राजस्थान इतिहास": 564,
+        "राजस्थान इतिहास": 574,
         "राजस्थान भूगोल": 235,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 217,
         "राजस्थान कला एवं संस्कृति": 273,
@@ -925,7 +925,7 @@ def test_2026_12_12_guhila_sisodia_increment_is_source_located_review_pending_an
     for item_id, (answer_marker, unit_marker, page_marker) in expected.items():
         item = by_id[item_id]
         assert item["concept_id"] == concept_id
-        assert answer_marker in item["answer_text"]
+        assert answer_marker in item["question_text"]
         assert unit_marker in item["source_evidence"]
         assert page_marker in item["source_evidence"]
         assert "egyankosh.ac.in" in item["source_url"]
