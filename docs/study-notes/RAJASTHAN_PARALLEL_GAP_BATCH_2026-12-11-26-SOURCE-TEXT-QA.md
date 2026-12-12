@@ -1,3 +1,10 @@
+## 2026-12-12 — indexed PDF text available; page-image gate still blocked
+
+- A fresh supported open of the official RBSE PDF's indexed/cached text representation succeeded and exposed the searchable Chapter 4 text around printed pp.59–63. This confirms the text-layer cross-check can be revisited; it does **not** provide rendered page images or visual evidence.
+- Requested PDF page screenshots for zero-based PDF page indices 68–72 (printed pp.59–63) individually. Every screenshot request returned an internal access error. A direct HTTPS download of the same official PDF also failed. TLS verification was not disabled; no mirror or alternate host was used.
+- Result: **zero page images obtained and zero visual decisions made**. The independent reviewer worksheet remains PENDING for all 40 items. `RAC-DRESS-001–040` remain `NEEDS_REVIEW`; searchable text and page-locator metadata must not be described as visual review or independent approval.
+- No Q→A text, IDs, evidence locators, source URLs, candidate statuses, asset rows, coverage counts, CSV rows, live DB records, migrations or phase gates changed.
+- **Next single task:** continue only supported access attempts for the official RBSE printed pp.59–63 images and, once readable images are available, complete the separate reviewer worksheet and topic-completeness decision. Do not start Batch 27 before all 40 item decisions and the independent completeness gate are recorded.
 ## 2026-12-12 — official page-image retry (still blocked)
 
 The official PDF URL remains https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf. A new attempt through the PDF viewer and a direct file download both failed with inaccessible/download errors. No page image was available for printed pp.59–63, so this run performed **no visual review** and made no item decisions. The existing 40/40 searchable-text alignment result and PDF-page locator regression remain text/metadata checks only. All worksheet decisions stay PENDING; RAC-DRESS-001–040 remain NEEDS_REVIEW. Do not treat this retry as an independent reviewer sign-off or clear the Batch 26 gate.
