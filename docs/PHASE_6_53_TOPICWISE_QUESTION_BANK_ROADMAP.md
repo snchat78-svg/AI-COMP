@@ -1180,3 +1180,13 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Batch 21 CI was confirmed on `370d31d03050bc9e883916d40ea78d5d31931d2c`: backend [48546556443](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556443) passed **722 tests / 14 warnings** and API image; Flutter [48546556480](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556480) passed analysis and **50 mobile tests**, release-mode test APK build/verification/upload. Artifact [16406510457](https://github.com/snchat78-svg/AI-COMP/actions/runs/48546556480/artifacts/16406510457). Firebase signing gate skipped; not production-signed.
 - Batch 22 asset/test/docs changes are committed on main; exact-head CI is pending. No production DB write, live migration, independent review approval, exam-syllabus mapping, PYQ extraction or VERIFIED promotion. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED.
 - Next within Phase 6.56: RTI & Citizen Services and Women & Child Commissions in parallel; extend temples/chhatris and other heritage topics; complete topic-specific independent review, official exam syllabus mapping, live-data parity and authenticated mobile E2E. Do not start Phase 6.57 before all gates clear.
+
+
+## 2026-12-12 — Phase 6.56 Guhil–Sisodia depth increment (10 candidates)
+
+- Added `HIS-GUH-003–012` within the existing `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia` concept; existing concept 2→12 direct drafts, no taxonomy change. Detailed audit: [Guhil–Sisodia increment](study-notes/RAJASTHAN_GUHILA_SISODIA_INCREMENT_2026-12-12.md).
+- Sources: IGNOU BHIM-162 Unit 2 §§2.3.2/2.4.1 (printed pp.41–42, 46), and IGNOU Unit 24 §24.3.1 (printed p.16). Searchable text and exact printed locators used; the screenshot/page-image endpoint was inaccessible, so no visual inspection is claimed. All remain NEEDS_REVIEW.
+- Offline bundle = 1,451 unique candidates (History 574, Geography 235, Polity 217, Art & Culture 273, Economy 152); History-parallel = 166; parallel-subjects = 877; CSV references = 1,452. Python and Flutter expectations/regressions updated.
+- Duplicate scan across all existing bundle rows and new batch: 0 ID collisions and 0 normalized exact-stem collisions. No live DB, migration, PYQ/verified promotion, exam-profile mapping or quiz-eligibility change.
+- Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Batch 26 page-image/independent review gate remains 40/40 pending; Batch 27 remains blocked.
+- Exact-head backend/Flutter CI for the latest main state is pending. **Next:** validate this exact main SHA and update the checkpoint/registry after observed results; do not skip any gate.
