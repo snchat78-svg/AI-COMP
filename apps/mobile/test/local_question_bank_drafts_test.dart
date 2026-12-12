@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1441);
-    expect(LocalQuestionBankDrafts.totalCount, 1441);
+    expect(items.length, 1451);
+    expect(LocalQuestionBankDrafts.totalCount, 1451);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -39,6 +39,19 @@ void main() {
       traditionalDressItems.singleWhere((item) => item.oneLinerId == 'RAC-DRESS-001').questionText,
       'राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?',
     );
+    final guhilItems = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_history_major_dynasties_guhila_and_sisodia',
+    );
+    expect(guhilItems.length, 12);
+    for (var number = 3; number <= 12; number++) {
+      final id = 'HIS-GUH-${number.toString().padLeft(3, '0')}';
+      final item = guhilItems.singleWhere((candidate) => candidate.oneLinerId == id);
+      expect(item.languageCode, 'hi');
+      expect(item.verificationStatus, 'NEEDS_REVIEW');
+      expect(item.sourceUrl, startsWith('https://egyankosh.ac.in/'));
+      expect(item.sourceEvidence, contains('printed p.'));
+    }
+
     final bhatiItems = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_history_major_dynasties_bhati',
     );
@@ -59,7 +72,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1441);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1451);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -80,8 +93,8 @@ void main() {
     ) as List).cast<Map<String, dynamic>>();
 
     expect(parallel.length, 877);
-    expect(historyParallel.length, 156);
-    expect(408 + historyParallel.length + parallel.length, 1441);
+    expect(historyParallel.length, 166);
+    expect(408 + historyParallel.length + parallel.length, 1451);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
