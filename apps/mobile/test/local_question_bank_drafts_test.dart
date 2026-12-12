@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1367);
-    expect(LocalQuestionBankDrafts.totalCount, 1367);
+    expect(items.length, 1385);
+    expect(LocalQuestionBankDrafts.totalCount, 1385);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -59,7 +59,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1367);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1385);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -79,9 +79,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 812);
+    expect(parallel.length, 830);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1367);
+    expect(399 + historyParallel.length + parallel.length, 1385);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -93,7 +93,7 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 192,
+      'राजस्थान भूगोल': 210,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 201,
       'राजस्थान कला एवं संस्कृति': 273,
       'राजस्थान अर्थव्यवस्था': 146,
@@ -322,3 +322,31 @@ void main() {
 
 // Batch 17 checks include the historical-source and metallic-minerals offline IDs.
 
+
+
+  test('2026-12-12 river increment is available offline with corrected Banas relationship', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final byId = {for (final item in items) item.oneLinerId: item};
+    final expected = <String, String>{
+      for (var n = 1; n <= 7; n++) 'RGEO-LUN-${n.toString().padLeft(3, '0')}': 'phedwater.rajasthan.gov.in',
+      for (var n = 1; n <= 5; n++) 'RGEO-BAN-${n.toString().padLeft(3, '0')}': 'environment.rajasthan.gov.in',
+      for (var n = 1; n <= 6; n++) 'RGEO-MAH-${n.toString().padLeft(3, '0')}': 'phedwater.rajasthan.gov.in',
+    };
+    expect(expected.length, 18);
+    for (final entry in expected.entries) {
+      final item = byId[entry.key]!;
+      expect(item.conceptId, contains('catalog.rajasthan_geography_rivers_and_drainage_'));
+      expect(item.languageCode, 'hi');
+      expect(item.verificationStatus, 'NEEDS_REVIEW');
+      expect(item.sourceUrl, contains(entry.value));
+      expect(item.sourceEvidence, contains('मुद्रित पृ.'));
+    }
+    expect(items.where((item) => item.conceptId == 'catalog.rajasthan_geography_rivers_and_drainage_luni_river').length, 9);
+    expect(items.where((item) => item.conceptId == 'catalog.rajasthan_geography_rivers_and_drainage_banas_river').length, 7);
+    expect(items.where((item) => item.conceptId == 'catalog.rajasthan_geography_rivers_and_drainage_mahi_river').length, 10);
+    final corrected = byId['RGEO-011']!;
+    expect(corrected.questionText, 'बनास नदी किस नदी की सहायक नदी है?');
+    expect(corrected.answerText, 'चंबल नदी की।');
+    expect(corrected.sourceUrl, contains('environment.rajasthan.gov.in'));
+    expect(corrected.verificationStatus, 'NEEDS_REVIEW');
+  });
