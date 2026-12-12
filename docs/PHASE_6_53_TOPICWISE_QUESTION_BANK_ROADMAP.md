@@ -1,13 +1,15 @@
-## Latest handoff — 2026-12-12 (validated content/test HEAD `bf8a2b5dc450ed61a645a928ef52f8369974c3df`)
+## Latest handoff — 2026-12-12 (validated backend + Flutter tests; APK packaging pending)
 
-- Current phase: 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`. `PHASE_REGISTRY.md` is the only phase-status authority.
-- Five Hindi source-located drafts `RGEO-THAR-004–008` extend the existing Thar Desert concept; count 3→8. Source/duplicate audit: `study-notes/RAJASTHAN_THAR_DESERT_INCREMENT_2026-12-12.md`.
-- Offline snapshot: 1,441 unique drafts (History 564 / Geography 235 / Polity 217 / Art & Culture 273 / Economy 152), 877 parallel rows and 1,442 CSV concept refs; five subjects, 28 groups and 137 concepts unchanged. All candidates are `NEEDS_REVIEW`, not PYQs/live DB.
-- Exact main backend run `48946528164` passed: 733 tests, 14 warnings; API container built. Flutter run `48946528167`: analysis and mobile tests passed; test APK build still running; verification/upload pending. Production signing was skipped.
-- Chapter 2 user-book pp.145–149 remain unavailable. Batch 26 RBSE page-image/independent review gate remains 40/40 pending. Live DB `NOT_QUERIED`; migration 0038 unapplied. Do not start 6.57, Batch 27, Saints & Sects or Indian GK.
+- Repository `snchat78-svg/AI-COMP`; main branch only. Latest content/test SHA: `677a1279ba15889864b013c887ca507983e58ba9`.
+- Phase 6.56 remains `IN_PROGRESS`; Phase 6.57 `PLANNED`; Phase 6.58 and Phase 2.2 `BLOCKED`.
+- Added `HIS-GUH-003–012` (10 Hindi source-attributed candidates) to the existing Guhil–Sisodia concept; direct concept count 2→12. Detailed audit: `docs/study-notes/RAJASTHAN_GUHILA_SISODIA_INCREMENT_2026-12-12.md`.
+- Offline bundle: 1,451 unique candidates; History 574, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152. Chapter 2 408 + History-parallel 166 + parallel subjects 877 = 1,451. Coverage CSV references 1,452 (one retained related-concept reference). Global audit: 1,451 unique IDs and 1,451 unique normalized stems. All candidates remain `NEEDS_REVIEW`, Hindi, HTTPS-source-attributed.
+- Exact content/test SHA backend run [48953108302](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108302): SUCCESS — **734 passed, 14 warnings**; API container image build succeeded.
+- Exact content/test SHA Flutter run [48953108159](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108159): Dart analysis SUCCESS; mobile test step SUCCESS. Release-mode test APK build is still in progress; verification/upload not yet confirmed. The real Firebase production-signing gate was SKIPPED; never describe this artifact as a production-signed APK.
+- Source limit: IGNOU BHIM-162 Unit 2 §§2.3.2/2.4.1 (printed pp.41–42, 46), Unit 24 §24.3.1 (printed p.16). Searchable source text and precise locators were used; PDF page-image screenshot was inaccessible, so no visual PDF inspection is claimed. Independent historical review remains pending.
+- Batch 26 `RAC-DRESS-001–040` remains 40/40 pending page-image visual inspection and independent reviewer sign-off. Official RBSE PDF searchable text can now be retrieved, but screenshots for PDF indices 68–72 / printed pp.59–63 remain inaccessible. User book pp.145–149 remain unavailable. Batch 27 Saints & Sects and Phase 6.57 remain blocked. Live DB `NOT_QUERIED`; migration 0038 unapplied; no PYQ/VERIFIED promotion or production DB write.
 
-**NEXT ACTION:** verify Flutter run `48946528167` and its testing APK artifact for exact main HEAD `bf8a2b5dc450ed61a645a928ef52f8369974c3df`; then resume the next source-backed gap in the existing Rajasthan subjects/concepts. Preserve all review/DB/curriculum gates.
-
+**NEXT ACTION:** verify the release-mode TEST-APK build, artifact verification and upload for Flutter run `48953108159`; capture the artifact ID, size and SHA-256 from the completed job. Then update this checkpoint, registry and active roadmap with the observed Flutter run result. After packaging is recorded, remain at the earliest Phase 6.56 blocker: Batch 26 official page-image/independent-review gate. Do not start Batch 27 or Phase 6.57.
 ---
 ## Migration version correction — 2026-12-12
 
