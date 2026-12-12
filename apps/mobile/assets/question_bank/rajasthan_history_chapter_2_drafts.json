@@ -4391,35 +4391,38 @@
   {
     "one_liner_id": "ch2_AHB-049",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "ASI की राष्ट्रीय महत्त्व के स्मारक एवं स्थलों की सूची में गिलूंड (भगवानपुरा) किस जिले और तहसील में दर्ज है?",
+    "question_text": "भारतीय पुरातत्व सर्वेक्षण की राष्ट्रीय महत्त्व के स्मारकों एवं स्थलों की सूची में गिलूंड (भगवानपुरा) किस जिले और तहसील में दर्ज है?",
     "answer_text": "राजसमंद जिले की रेलमगरा तहसील में।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — Archaeological Survey of India, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1, Jaipur Circle (2006), entry 126, printed p. 167, §1 District/Tehsil.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.9
+    "importance_score": 0.9,
+    "content_hash": "e1ca7061a2281033b7e6a2aac93de2ac55527e0d0fa49ac6e6c99b0fbea5814c"
   },
   {
     "one_liner_id": "ch2_AHB-050",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "ASI की सूची में गिलूंड (भगवानपुरा) प्राचीन स्थल के लगभग निर्देशांक क्या दिए गए हैं?",
+    "question_text": "भारतीय पुरातत्व सर्वेक्षण की सूची में गिलूंड (भगवानपुरा) प्राचीन स्थल के लगभग निर्देशांक क्या दिए गए हैं?",
     "answer_text": "25°05′ उत्तरी अक्षांश और 74°15′ पूर्वी देशांतर।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §2 Locality; coordinates 25°05′ N, 74°15′ E.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.8
+    "importance_score": 0.8,
+    "content_hash": "bb68742030160b8f9d9da5479ac5a19250094f30c15399d90f7b3646ff7ccf80"
   },
   {
     "one_liner_id": "ch2_AHB-051",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "ASI की सूची में गिलूंड (भगवानपुरा) प्राचीन स्थल का अनुमानित विस्तार कितना बताया गया है?",
+    "question_text": "भारतीय पुरातत्व सर्वेक्षण की सूची में गिलूंड (भगवानपुरा) प्राचीन स्थल का अनुमानित विस्तार कितना बताया गया है?",
     "answer_text": "लगभग 460 × 230 मीटर।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §5 Brief History; site area approximately 460 × 230 m.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.8
+    "importance_score": 0.8,
+    "content_hash": "debb60ebe071db6854f2843ec850e6c57616d24bbde448b39545e66546445a61"
   },
   {
     "one_liner_id": "ch2_AHB-052",
@@ -4435,56 +4438,61 @@
   {
     "one_liner_id": "ch2_AHB-053",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "ASI की सूची में गिलूंड के Period I को ताम्रपाषाणिक मानने का पुरातात्त्विक आधार क्या बताया गया है?",
-    "answer_text": "लघु पाषाण उपकरणों (microliths) के साथ ताँबे की वस्तुओं की उपस्थिति।",
+    "question_text": "गिलूंड के प्रथम कालखंड को ताम्रपाषाणिक मानने का पुरातात्त्विक आधार क्या बताया गया है?",
+    "answer_text": "लघु पाषाण उपकरणों के साथ ताँबे की वस्तुओं की उपस्थिति।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §5 Brief History; Period I classified as Chalcolithic due to microliths and copper.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.85
+    "importance_score": 0.85,
+    "content_hash": "8e9ec9d2bab243e3d05943c4e43c8d04b15ada0c6750de3245d2a3a7c614f7f5"
   },
   {
     "one_liner_id": "ch2_AHB-054",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "गिलूंड के ताम्रपाषाणिक Period I में कितने संरचनात्मक उप-काल पहचाने गए थे?",
+    "question_text": "गिलूंड के ताम्रपाषाणिक प्रथम कालखंड में कितने संरचनात्मक उप-काल पहचाने गए थे?",
     "answer_text": "चार संरचनात्मक उप-काल।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §5 Brief History; four structural sub-periods within Period I.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.8
+    "importance_score": 0.8,
+    "content_hash": "7ad74f41003176d643747da8403a2911eb2d160cd1e8a60ce7c87a1fcc114ff5"
   },
   {
     "one_liner_id": "ch2_AHB-055",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "गिलूंड के ताम्रपाषाणिक Period I के घरों के भीतर खाना पकाने की कौन-सी दो प्रकार की संरचनाएँ मिलीं?",
+    "question_text": "गिलूंड के ताम्रपाषाणिक प्रथम कालखंड के घरों के भीतर खाना पकाने की कौन-सी दो प्रकार की संरचनाएँ मिलीं?",
     "answer_text": "गोलाकार मिट्टी-लेपित ओवन और खुले मुँह वाले चूल्हे।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §5 Brief History; circular clay-lined ovens and open-mouthed chulhas.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.85
+    "importance_score": 0.85,
+    "content_hash": "61a5cd3447ca78c8125530360b0adbdf780e868b0bac09f8526299564f79529f"
   },
   {
     "one_liner_id": "ch2_AHB-056",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "ASI की सूची के अनुसार गिलूंड के Period II का आरंभ लगभग कब हुआ और इसका संकेत किस मृद्भांड से मिलता है?",
+    "question_text": "भारतीय पुरातत्व सर्वेक्षण की सूची के अनुसार गिलूंड के द्वितीय कालखंड का आरंभ लगभग कब हुआ और इसका संकेत किस मृद्भांड से मिलता है?",
     "answer_text": "लगभग पहली सहस्राब्दी ईसा पूर्व के मध्य में; धूसर मृद्भांड के कटोरे और थालियाँ इसका संकेत देते हैं।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §5 Brief History; grey-ware bowls/dishes indicate Period II began about mid-first millennium BCE.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.85
+    "importance_score": 0.85,
+    "content_hash": "8b857fe2226cb6d9bc8ba89f91635cf86f5e9d38c6e79621b2151cc4c3213efd"
   },
   {
     "one_liner_id": "ch2_AHB-057",
     "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-    "question_text": "गिलूंड में शुंग और कुषाण काल के स्तरों से मिले किन मृद्भांडों के आधार पर बसावट का क्रम आरंभिक मध्यकाल तक माना गया है?",
+    "question_text": "लाल मृद्भांड के कटोरे, लाल चमकदार मृद्भांड के छिड़काव-पात्र, काओलिन मृद्भांड के कटोरे और चाकू-धार वाले लाल मृद्भांड के कटोरे।",
     "answer_text": "लाल मृद्भांड के कटोरे, Red Polished Ware के sprinklers, kaolin के कटोरे और knife-edged लाल मृद्भांड के कटोरे।",
     "language_code": "hi",
     "source_url": "https://ignca.gov.in/Asi_data/88329.pdf#page=186",
     "source_evidence": "S33 — ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1 (2006), entry 126, printed p. 167, §5 Brief History; successive strata include Sunga/Kushana red ware bowls, Red Polished Ware sprinklers, kaolin bowls and knife-edged red-ware bowls, indicating occupation into early medieval period.",
     "verification_status": "NEEDS_REVIEW",
-    "importance_score": 0.8
+    "importance_score": 0.8,
+    "content_hash": "d6221874590b12e559e878e9a2674624588f543abb33a7223a81da9e0bfa809c"
   }
 ]
