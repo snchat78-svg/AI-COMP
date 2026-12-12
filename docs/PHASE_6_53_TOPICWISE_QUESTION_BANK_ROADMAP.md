@@ -1,13 +1,12 @@
-## Latest handoff — 2026-12-12 (single roadmap; Thar increment on main)
+## Latest handoff — 2026-12-12 (validated content/test HEAD `bf8a2b5dc450ed61a645a928ef52f8369974c3df`)
 
-- Current phase: 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58 and Phase 2.2 BLOCKED. PHASE_REGISTRY.md is the only authoritative phase-status source.
-- Five Hindi source-located drafts RGEO-THAR-004–008 were added within the existing concept catalog.rajasthan_geography_location_and_physical_features_thar_desert. Existing subject/topic/subtopic hierarchy unchanged; Thar count 3→8. Full item-level locator and duplicate audit: study-notes/RAJASTHAN_THAR_DESERT_INCREMENT_2026-12-12.md.
-- Offline snapshot: 1,441 unique candidates (History 564 / Geography 235 / Polity & Administration 217 / Art & Culture 273 / Economy 152); 1,442 CSV references; five Rajasthan subjects, 28 topic groups and 137 concepts. All remain NEEDS_REVIEW, not PYQs or live DB records.
-- New IDs and normalized question stems: zero collisions against 1,436 existing candidates and zero duplicates within the five-item batch.
-- Data asset commit 6428ba38213eba34810bd20971c4d92b2acd9190; regression-test commit acf4aa2bc4a7fbe83491df353eeb2dc7d9955811. Previous exact-head backend/Flutter runs passed before this increment, but current state needs its own backend + Flutter CI.
-- Chapter 2 user-book pp.145–149 remain unavailable; do not invent more ancient sites. Batch 26 RBSE page-image/independent reviewer gate remains 40/40 pending. Live DB NOT_QUERIED; migration 0038 unapplied; no 6.57 or Batch 27.
+- Current phase: 6.56 `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`. `PHASE_REGISTRY.md` is the only phase-status authority.
+- Five Hindi source-located drafts `RGEO-THAR-004–008` extend the existing Thar Desert concept; count 3→8. Source/duplicate audit: `study-notes/RAJASTHAN_THAR_DESERT_INCREMENT_2026-12-12.md`.
+- Offline snapshot: 1,441 unique drafts (History 564 / Geography 235 / Polity 217 / Art & Culture 273 / Economy 152), 877 parallel rows and 1,442 CSV concept refs; five subjects, 28 groups and 137 concepts unchanged. All candidates are `NEEDS_REVIEW`, not PYQs/live DB.
+- Exact main backend run `48946528164` passed: 733 tests, 14 warnings; API container built. Flutter run `48946528167`: analysis and mobile tests passed; test APK build still running; verification/upload pending. Production signing was skipped.
+- Chapter 2 user-book pp.145–149 remain unavailable. Batch 26 RBSE page-image/independent review gate remains 40/40 pending. Live DB `NOT_QUERIED`; migration 0038 unapplied. Do not start 6.57, Batch 27, Saints & Sects or Indian GK.
 
-**NEXT ACTION:** verify backend and Flutter CI on the live main SHA containing the Thar asset, coverage ledger and regression tests. After exact-head validation passes, continue the next source-backed gap under the existing five Rajasthan subjects and canonical IDs; preserve all review and external gates.
+**NEXT ACTION:** verify Flutter run `48946528167` and its testing APK artifact for exact main HEAD `bf8a2b5dc450ed61a645a928ef52f8369974c3df`; then resume the next source-backed gap in the existing Rajasthan subjects/concepts. Preserve all review/DB/curriculum gates.
 
 ---
 ## Migration version correction — 2026-12-12
