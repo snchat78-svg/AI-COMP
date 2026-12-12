@@ -8,6 +8,9 @@
 
 | उपविषय | Canonical concept ID | Draft refs |
 |---|---|---|
+| लूणी नदी | `catalog.rajasthan_geography_rivers_and_drainage_luni_river` | Existing p655×2 + RGEO-LUN-001–007 = 9 |
+| बनास नदी | `catalog.rajasthan_geography_rivers_and_drainage_banas_river` | Existing p655 item + corrected RGEO-011 + RGEO-BAN-001–005 = 7 |
+| माही नदी | `catalog.rajasthan_geography_rivers_and_drainage_mahi_river` | Existing p655×4 + RGEO-MAH-001–006 = 10 |
 | साबरमती नदी | `catalog.rajasthan_geography_rivers_and_drainage_sabarmati_river` | RGEO-SAB-001–009 |
 
 ## उपविषय — साबरमती नदी
@@ -36,3 +39,9 @@ URL: https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Ground%20Wa
 - 575 mm तथा 96% वर्षा एटलस में प्रकाशित basin-level estimates हैं; इन्हें वर्तमान वर्ष की वर्षा या हर वर्ष का स्थिर मापन न मानें।
 - यह नदी-उपविषय का पहला pass है; नक्शा/सीमा-रेखा, प्रमुख संगम और दूसरे सरकारी जल-संसाधन स्रोतों से स्वतंत्र cross-check शेष है।
 - सभी drafts `NEEDS_REVIEW`; exam-specific syllabus mapping और independent reviewer approval लंबित।
+
+## 2026-12-12 — Parallel Luni, Banas and Mahi increment
+
+18 additional source-located Hindi drafts were added under the three existing river concepts: Luni 7, Banas 5, Mahi 6. All remain NEEDS_REVIEW. The Banas source audit also corrects RGEO-011: the direct Banas basin report identifies Banas as a tributary of Chambal, not Ganga.
+
+Full item-by-item source and QA record: [2026-12-12 Luni–Banas–Mahi increment](../RAJASTHAN_RIVERS_LUNI_BANAS_MAHI_INCREMENT_2026-12-12.md). Parent Rivers & Drainage remains IN PROGRESS; map/basin boundary review, independent reviewer sign-off and exam-specific syllabus mapping remain outstanding.
