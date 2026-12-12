@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1385);
-    expect(LocalQuestionBankDrafts.totalCount, 1385);
+    expect(items.length, 1427);
+    expect(LocalQuestionBankDrafts.totalCount, 1427);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -59,7 +59,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1385);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1427);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -79,9 +79,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 830);
+    expect(parallel.length, 872);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1385);
+    expect(399 + historyParallel.length + parallel.length, 1427);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -93,10 +93,10 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 210,
-      'राजस्थान राजव्यवस्था एवं प्रशासन': 201,
+      'राजस्थान भूगोल': 230,
+      'राजस्थान राजव्यवस्था एवं प्रशासन': 217,
       'राजस्थान कला एवं संस्कृति': 273,
-      'राजस्थान अर्थव्यवस्था': 146,
+      'राजस्थान अर्थव्यवस्था': 152,
     });
 
 
@@ -343,6 +343,37 @@ void main() {
     expect(corrected.answerText, 'चंबल नदी की।');
     expect(corrected.sourceUrl, contains('environment.rajasthan.gov.in'));
     expect(corrected.verificationStatus, 'NEEDS_REVIEW');
+  });
+
+
+  test('2026-12-12 Phase 6.56 depth increment adds 42 sourced Hindi candidates', () async {
+    final parallelJson = jsonDecode(await rootBundle.loadString('assets/question_bank/rajasthan_parallel_subjects_drafts.json')) as Map<String, dynamic>;
+    final parallel = (parallelJson['items'] as List).cast<Map<String, dynamic>>();
+    final hosts = <String, String>{
+      ...{for (var n=1;n<=6;n++) 'RGEO-RNF-${n.toString().padLeft(3,'0')}':'imdpune.gov.in'},
+      ...{for (var n=1;n<=6;n++) 'RGEO-CRG-${n.toString().padLeft(3,'0')}':'imdpune.gov.in'},
+      ...{for (var n=1;n<=8;n++) 'RGEO-IRR-${n.toString().padLeft(3,'0')}':'finance.rajasthan.gov.in'},
+      ...{for (var n=1;n<=6;n++) 'RECO-AH-${n.toString().padLeft(3,'0')}':'finance.rajasthan.gov.in'},
+      ...{for (var n=1;n<=8;n++) 'RPO-HC-${n.toString().padLeft(3,'0')}':'ecommitteesci.gov.in'},
+      ...{for (var n=1;n<=8;n++) 'RPO-SFC-${n.toString().padLeft(3,'0')}':'finance.rajasthan.gov.in'},
+    };
+    expect(hosts.length, 42);
+    final conceptCounts = <String,int>{};
+    for(final item in parallel){final key=item['concept_id'] as String;conceptCounts[key]=(conceptCounts[key]??0)+1;}
+    expect(conceptCounts[''catalog.rajasthan_geography_climate_and_environment_rainfall''],7);
+    expect(conceptCounts[''catalog.rajasthan_geography_climate_and_environment_climate_regions''],8);
+    expect(conceptCounts[''catalog.rajasthan_geography_agriculture_and_resources_irrigation''],10);
+    expect(conceptCounts[''catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry''],7);
+    expect(conceptCounts[''catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court''],10);
+    expect(conceptCounts[''catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_finance_commission''],10);
+    for(final entry in hosts.entries){
+      final item=parallel.singleWhere((candidate)=>candidate['one_liner_id']==entry.key);
+      expect(item['source_url'],contains(entry.value),reason:entry.key);
+      expect(item['verification_status'],'NEEDS_REVIEW',reason:entry.key);
+      expect(item['language_code'],'hi',reason:entry.key);
+      expect((item['source_evidence'] as String).trim().isNotEmpty,isTrue,reason:entry.key);
+      expect((item['question_text'] as String).endsWith('?'),isTrue,reason:entry.key);
+    }
   });
 
 }

@@ -563,3 +563,16 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Backend run 48719793325: 726 passed / 14 warnings; API container image build succeeded.
 - Flutter run 48719793360: Dart analysis and 51 mobile tests passed; release APK build still in progress; verification/upload pending. Firebase distributable gate skipped.
 - Next: verify the current Flutter APK build and artifact; do not substitute an APK from a previous head.
+
+## 2026-12-12 — Phase 6.56 depth increment: 42 candidates; exact-head CI pending
+
+- Start HEAD: `cda53db47c4b67a37ae0fe3a65a6a3135d4c19b9` on `main`; main-only workflow retained.
+- Added 42 Hindi source-attributed candidates across six existing concepts: rainfall 6, climate regions 6, irrigation 8, animal husbandry 6, Rajasthan High Court 8, State Finance Commission 8.
+- Updated total 1,427 unique offline candidates; subjects History 555 / Geography 230 / Polity & Administration 217 / Art & Culture 273 / Economy 152; CSV references 1,428 due the retained RGEO-011 Chambal related-concept pointer.
+- New IDs and normalized stems checked against all 1,385 previous items and within increment: 0 collisions. All additions remain NEEDS_REVIEW; live DB NOT_QUERIED.
+- IMD rainfall normals are 1951–2000; its district frame is dated 1 Jan 2009. Output–Outcome Budget FY 2026–27 numbers are targets, not actual outcomes. Sixth SFC is the historical 2020–25 commission; its PDF image not independently reviewed.
+- Python/Flutter tests and learner/offline summary snapshots updated for 1,427. Exact-head CI is pending and must be checked before calling increment validated.
+- Previous head's successful backend + Flutter 55 tests/APK artifact: `16598800691`, 25,667,222 bytes, SHA-256 `67aae0c15d14fb4a8f6f46ea640aeae885b6fd7ce931fea5157f9126c14a6297`; signing gate skipped, so test APK only, not production-signed.
+- Batch26 `RAC-DRESS-001–040` remains blocked on RBSE pp.59–63 page images and independent review. Phase6.56 IN_PROGRESS; Phase6.57 PLANNED; Phase6.58/2.2 BLOCKED. No Batch27/Indian GK.
+- Next: run/inspect exact-head backend and Flutter CI; then continue only existing-concept source-backed depth while separately retaining Batch26 review blocker.
+

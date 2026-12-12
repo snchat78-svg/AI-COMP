@@ -28,7 +28,7 @@ class LocalQuestionBankDrafts {
   };
 
   /// Total bundled draft rows across all three offline Rajasthan assets.
-  static const int totalCount = 1385;
+  static const int totalCount = 1427;
 
   static Future<List<TopicOneLinerItem>>? _cachedAll;
 
