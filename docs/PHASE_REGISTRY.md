@@ -1,12 +1,15 @@
-## Latest handoff — 2026-12-12 (validated content/test HEAD `bf8a2b5dc450ed61a645a928ef52f8369974c3df`)
+## Latest handoff — 2026-12-12 (Guhil–Sisodia depth increment; exact-head CI pending)
 
-- Phase 6.56 remains `IN_PROGRESS`; Phase 6.57 `PLANNED`; Phase 6.58 and Phase 2.2 `BLOCKED`.
-- Added five Hindi source-located drafts `RGEO-THAR-004–008` within the existing Thar Desert concept only; count 3→8. Audit: `docs/study-notes/RAJASTHAN_THAR_DESERT_INCREMENT_2026-12-12.md`.
-- Offline bundle = 1,441 unique candidates (History 564, Geography 235, Polity 217, Art & Culture 273, Economy 152); parallel asset = 877; CSV references = 1,442; five subjects / 28 main groups / 137 concepts unchanged. All remain `NEEDS_REVIEW`.
-- Exact-head backend run `48946528164`: SUCCESS, 733 passed, 14 warnings, API image build SUCCESS. Exact-head Flutter run `48946528167`: Dart analysis and mobile tests SUCCESS; APK build `IN_PROGRESS`, verification/upload pending. Firebase distributable signing SKIPPED; do not label the test APK as production signed.
-- Live DB `NOT_QUERIED`; migration 0038 unapplied. Chapter 2 pp.145–149 unavailable; Batch 26 reviewer/page-image gate 40/40 pending. No Batch 27, Saints & Sects, Indian GK or 6.57.
-- The checkpoint is the mandatory first-read and only restart pointer; Phase Registry is the only phase status authority. Always resolve live main and continue only its single NEXT ACTION.
+- Repository `snchat78-svg/AI-COMP`; branch `main` only. Latest GitHub state must be resolved before continuing.
+- Phase 6.56 remains `IN_PROGRESS`; Phase 6.57 `PLANNED`; Phase 6.58 and Phase 2.2 `BLOCKED`. No phase transition is authorized.
+- Previous validation has completed on tested SHA `bf8a2b5dc450ed61a645a928ef52f8369974c3df`: backend run [48946528164](https://github.com/snchat78-svg/AI-COMP/actions/runs/48946528164) SUCCESS — 733 passed, 14 warnings, API image build SUCCESS. Flutter run [48946528167](https://github.com/snchat78-svg/AI-COMP/actions/runs/48946528167) SUCCESS — Dart analysis, mobile tests, release test APK build, verification and upload. Artifact [16605625984](https://github.com/snchat78-svg/AI-COMP/actions/runs/48946528167/artifacts/16605625984), 25,674,686 bytes, SHA-256 `01fe4c82bcf461ac8814c79ffaa80fec795c19512267fe62eb54ecb577197daa`. Firebase production-signing gate was skipped; TEST-APK only, not a production-signed distributable.
+- Added `HIS-GUH-003–012` (10 Hindi source-attributed drafts) to existing concept `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia`; direct candidates increased 2→12. Item-level source and duplicate audit: `docs/study-notes/RAJASTHAN_GUHILA_SISODIA_INCREMENT_2026-12-12.md`.
+- Offline bundle now 1,451 unique candidates: History 574, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152. History-parallel asset 166; parallel-subject asset 877; coverage CSV references 1,452 (one retained related-concept reference). All candidates remain `NEEDS_REVIEW`.
+- Regression expectations were updated in Python and Flutter tests. Global bundle scan: 1,451 unique IDs and 1,451 unique normalized stems; new IDs/stems have zero collision against prior records and within the batch. No taxonomy, API, migration, live DB, PYQ, VERIFIED or quiz-eligibility change.
+- Sources: IGNOU BHIM-162 Unit 2 §§2.3.2/2.4.1 (printed pp.41–42, 46), and IGNOU Unit 24 §24.3.1 (printed p.16). PDFs supplied searchable text, but the screenshot/page-image endpoint was inaccessible; no visual inspection is claimed. Academic attributions and qualifications are retained; independent historical/epigraphic review remains pending.
+- Batch 26 `RAC-DRESS-001–040` still requires official RBSE pp.59–63 page-image inspection and independent sign-off. User book pp.145–149 remain unavailable. Batch 27 Saints & Sects, Indian GK and Phase 6.57 remain blocked. Live DB `NOT_QUERIED`; migration 0038 remains unapplied.
 
+**NEXT ACTION:** run and verify backend and Flutter CI on the exact latest `main` SHA containing this content, test and documentation update. Verify the test APK artifact/digest only if the run uploads it. Then update this checkpoint, registry and active roadmap with the observed exact-head CI result. Do not start Phase 6.57, Batch 27 or work past the Phase 6.56 gates.
 ---
 ## Migration version correction — 2026-12-12
 
