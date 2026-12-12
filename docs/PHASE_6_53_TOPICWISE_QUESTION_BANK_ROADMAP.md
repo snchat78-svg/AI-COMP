@@ -1,3 +1,10 @@
+## 2026-12-12 — Phase 6.56 river depth increment (18 candidates; exact-head CI pending)
+
+- Added 18 source-attributed Hindi Q&A candidates within existing Rajasthan Geography → Rivers & Drainage concepts: Luni 7, Banas 5, Mahi 6. The asset inventory is now 1,385 unique candidates (399 + 156 + 830); subject totals History 555 / Geography 210 / Polity & Administration 201 / Art & Culture 273 / Economy 146. The coverage CSV contains 1,386 concept references because RGEO-011 retains one related Chambal reference.
+- Corrected existing `RGEO-011` in place: Banas is a tributary of Chambal, based on MNIT Jaipur/RPCB Banas River Basin report (2018), printed p.5 §1.2. No new concept IDs, learner hierarchy or migration. New IDs: `RGEO-LUN-001–007`, `RGEO-BAN-001–005`, `RGEO-MAH-001–006`.
+- Full source and duplicate audit: [Luni–Banas–Mahi increment](study-notes/RAJASTHAN_RIVERS_LUNI_BANAS_MAHI_INCREMENT_2026-12-12.md). Parent [Rivers & Drainage topic note](study-notes/rajasthan-geography/rivers-and-drainage.md) and [source note](study-notes/rajasthan-geography/initial-source-review.md) updated.
+- All new candidates and the corrected `RGEO-011` remain `NEEDS_REVIEW`; no live DB write, verified/PYQ promotion, exam-specific syllabus mapping or quiz eligibility change. Batch 26's 40-item visual/independent review gate remains unresolved.
+- **Resume:** continue parallel source-backed, low-depth subtopics within the current Rajasthan topic/subject order. Do not bypass Batch 26 sign-off to begin Batch 27, Phase 6.57 or Indian GK.
 ## 2026-12-12 — Resume point: Phase 6.56 / Batch 26 image-review gate (still blocked)
 
 - Start from the live main checkpoint [`781b949615a04f9cec653bf0742967dbc41d6e31`](https://github.com/snchat78-svg/AI-COMP/commit/781b949615a04f9cec653bf0742967dbc41d6e31); default branch is `main`. Open PRs #146/#145/#129 are awareness-only. Continue on `main` only.
