@@ -1,3 +1,10 @@
+## 2026-12-12 — Resume point: Phase 6.56 / Batch 26 image-review gate (still blocked)
+
+- Start from the live main checkpoint [`781b949615a04f9cec653bf0742967dbc41d6e31`](https://github.com/snchat78-svg/AI-COMP/commit/781b949615a04f9cec653bf0742967dbc41d6e31); default branch is `main`. Open PRs #146/#145/#129 are awareness-only. Continue on `main` only.
+- Batch 26 remains the active next action. Official RBSE Chapter 4 searchable text for printed pp.59–63 was accessible via its indexed text representation, but rendered screenshots for PDF page indices 68–72 all failed and standard direct HTTPS download failed. No visual QA or reviewer decision has occurred.
+- Keep `RAC-DRESS-001–040` at `NEEDS_REVIEW`; the 40-row independent worksheet stays PENDING. Do not treat text-layer matching or automated locator checks as visual approval.
+- The existing offline inventory, hierarchy and content are unchanged: 1,367 Hindi draft candidates, five Rajasthan subjects, 28 topic groups, 137 concepts; 136/137 concepts have candidates. All drafts remain `NEEDS_REVIEW`; not live DB records or PYQs. The coverage CSV stays unchanged because no content row/count changed.
+- **Single next task:** continue the supported official RBSE printed-page image/reviewer gate for Batch 26. If rendered pages remain inaccessible, record the failed attempt and keep the gate blocked; do not start Batch 27 (Saints & Sects), Phase 6.57 or Indian GK.
 ## 2026-12-12 — Phase 6.56 gate recheck: official paper pipeline and Batch 26 visual review
 
 - Rechecked the official RBSE Class X textbook PDF page-image access for Batch 26. PDF viewer and direct-download paths both failed; searchable text and locator metadata do not replace page-image inspection. No visual QA or independent sign-off is claimed; all 40 dress/ornament candidates remain NEEDS_REVIEW.
