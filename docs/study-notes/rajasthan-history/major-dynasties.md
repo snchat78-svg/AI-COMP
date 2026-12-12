@@ -2,7 +2,7 @@
 
 **हाइरार्की:** राजस्थान इतिहास → प्रमुख राजवंश → गुहिल एवं सिसोदिया वंश / चौहान वंश  
 **Concept IDs:** `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia`; `catalog.rajasthan_history_major_dynasties_chauhan`; `catalog.rajasthan_history_major_dynasties_hada`  
-**प्रश्न:** गुहिल/चौहान 4 + कछवाहा 5 + भाटी 7 + हाड़ा 9 = 25 हिंदी one-liners; सभी `NEEDS_REVIEW`।  
+**प्रश्न:** गुहिल–सिसोदिया 12 + चौहान 2 + कछवाहा 5 + भाटी 7 + हाड़ा 9 = 35 हिंदी one-liners; सभी `NEEDS_REVIEW`।  
 **स्रोत-आधार:** राजस्थान फाउंडेशन, राजस्थान पर्यटन विभाग और बूंदी जिला एवं सत्र न्यायालय के सरकारी परिचयात्मक स्रोत। इन्हें अकेले अंतिम अकादमिक/अभिलेखीय प्रमाण न मानें।
 
 | Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
@@ -12,16 +12,44 @@
 | HIS-CHH-001 | राजस्थान फाउंडेशन के अनुसार शाकंभरी चौहान वंश की स्थापना किसने की? | वासुदेव ने। | S1 — “Chauhan Dynasty & Chauhan’s of Shakambhari” अनुच्छेद। |
 | HIS-CHH-002 | राजस्थान फाउंडेशन का पृष्ठ शाकंभरी चौहान वंश की स्थापना किस वर्ष बताता है? | 551 ईस्वी में। | S1 — उसी अनुच्छेद में 551 CE का स्रोत-दिनांकित कथन। |
 
+### गुहिल एवं सिसोदिया वंश — स्रोत-आधारित अतिरिक्त प्रश्न
+
+**Concept ID:** `catalog.rajasthan_history_major_dynasties_guhila_and_sisodia`  
+**अतिरिक्त IDs:** `HIS-GUH-003–012`; कुल 12 candidates (पहले के 2 + नए 10)। सभी `NEEDS_REVIEW`।
+
+| Draft ID | प्रश्न | सीधा उत्तर | स्रोत-साक्ष्य |
+|---|---|---|---|
+| HIS-GUH-003 | अतपुर अभिलेख में गुहिल के बाद किन शासकों का क्रम मिलता है? | भोज, महेन्द्र, नागादित्य और शिलादित्य। | S2 — BHIM-162, Unit 2, §2.3.2, printed pp.41–42. |
+| HIS-GUH-004 | इग्नू की इतिहास इकाई के अनुसार 646 ई. में शिलादित्य ने मेवाड़ से किसका प्रभाव समाप्त किया? | कन्नौज के शासक हर्षवर्धन का। | S2 — Unit 2, §2.3.2, printed p.42. |
+| HIS-GUH-005 | कुछ विद्वानों द्वारा कलभोज की पहचान किस प्रसिद्ध गुहिल शासक के रूप में की गई है? | बप्पा रावल के रूप में। | S2 — Unit 2, §2.3.2, printed p.42; source itself qualifies this as an identification by some scholars. |
+| HIS-GUH-006 | बप्पा रावल ने किस शासक के अधीन चित्तौड़ में सरदार के रूप में कार्य किया था? | चित्तौड़ के मोरी राजा के अधीन। | S2 — Unit 2, §2.3.2, printed p.42. |
+| HIS-GUH-007 | इग्नू की इतिहास इकाई में गुहिलों की किन पाँच शाखाओं के नाम दिए गए हैं? | आहड़, मांगलिया, सिसोदिया, चंद्रावत और पीपरा। | S2 — Unit 2, §2.3.2, printed p.41. |
+| HIS-GUH-008 | 12वीं शताब्दी में राणासिंह के शासनकाल में गुहिल शासक परिवार किन दो शाखाओं में विभाजित हुआ? | रावल और राणा शाखाओं में। | S2 — Unit 2, §2.4.1, printed p.46. |
+| HIS-GUH-009 | इग्नू की इकाई के अनुसार राणा कही गई गुहिल शाखा किस गाँव से जुड़ी थी? | राजसमंद जिले के सिसोदा गाँव से। | S2 — Unit 2, §2.4.1, printed p.46. |
+| HIS-GUH-010 | 1303 ई. में चित्तौड़ पर अलाउद्दीन खिलजी के आक्रमण के बाद गुहिलों की मुख्य रावल शाखा का अंत किसकी मृत्यु से जोड़ा गया है? | महारावल रतन सिंह की मृत्यु से। | S2 — Unit 2, §2.4.1, printed p.46; attributed textbook statement, historical review pending. |
+| HIS-GUH-011 | मेवाड़ के शासकों को ‘महाराणा’ कहे जाने की परंपरा किस शासक के शासनकाल से जोड़ी गई है? | हम्मीर के शासनकाल (1326–1364 ई.) से। | S2 — Unit 2, §2.4.1, printed p.46. |
+| HIS-GUH-012 | इग्नू की ‘Northern and Western India’ इकाई के अनुसार सिसोदिया शक्ति किस शासक के शासनकाल में चरम पर पहुँची? | राणा कुंभा के शासनकाल में (1433–1468 ई.)। | S3 — Unit 24, §24.3.1, printed p.16. |
+
 ## स्रोत रजिस्टर
 
 **S1 — Rajasthan Foundation, Government of Rajasthan.** “Major Dynasties”.  
 URL: https://foundation.rajasthan.gov.in/MajorDynasties.aspx  
 प्रयुक्त स्थान: “Guhil Dynasty of Mewar”; “Chauhan Dynasty & Chauhan’s of Shakambhari”.
 
+**S2 — Indira Gandhi National Open University (IGNOU), eGyanKosh.** BHIM-162, Unit 2, “Bharatiya States I: Rajputs”, author Dr. Vikas Kumar Verma; §§2.3.2 and 2.4.1, printed pp.41–42, 46.  
+URL: https://egyankosh.ac.in/bitstream/123456789/116353/3/Unit-2.pdf
+
+**S3 — IGNOU, eGyanKosh.** Unit 24, “Northern and Western India”, §24.3.1 “The Guhilas and the Sisodias”, printed p.16.  
+URL: https://egyankosh.ac.in/bitstream/123456789/20193/1/Unit-24.pdf
+
 ## समीक्षा सीमाएँ
 
 - ये प्रश्न राजस्थान फाउंडेशन के परिचयात्मक विवरण का source-attributed paraphrase हैं; स्वतंत्र इतिहास-ग्रंथ/अभिलेख/शिलालेख समीक्षा शेष है।
 - वंश की स्थापना-तिथि, संस्थापक की पहचान और वंशावली के लिए कम-से-कम एक स्वतंत्र अकादमिक/प्राथमिक स्रोत से cross-check आवश्यक है।
+- IGNOU के इतिहास शिक्षण-मॉड्यूल अकादमिक द्वितीयक स्रोत हैं; इन्हें मूल अभिलेख का प्रत्यक्ष पाठ न मानें। स्वतंत्र इतिहासकार/अभिलेखीय समीक्षा शेष है।
+- PDF searchable text का उपयोग किया गया; screenshot/page-image tool access विफल रहा, इसलिए visual inspection का दावा नहीं है।
+- `Kalabhoja = Bappa Rawal` पहचान को स्रोत स्वयं “some scholars” तक सीमित करता है; प्रश्न में यह qualification कायम है।
+- 1303, महारावल रतन सिंह और ‘महाराणा’ उपाधि से जुड़े कथनों की स्वतंत्र समीक्षा शेष है।
 - इन्हें वास्तविक PYQ न कहें; सभी `NEEDS_REVIEW` हैं और learner के verified प्रश्नों में नहीं दिखने चाहिए।
 
 
