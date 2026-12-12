@@ -360,12 +360,12 @@ void main() {
     expect(hosts.length, 42);
     final conceptCounts = <String,int>{};
     for(final item in parallel){final key=item['concept_id'] as String;conceptCounts[key]=(conceptCounts[key]??0)+1;}
-    expect(conceptCounts[''catalog.rajasthan_geography_climate_and_environment_rainfall''],7);
-    expect(conceptCounts[''catalog.rajasthan_geography_climate_and_environment_climate_regions''],8);
-    expect(conceptCounts[''catalog.rajasthan_geography_agriculture_and_resources_irrigation''],10);
-    expect(conceptCounts[''catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry''],7);
-    expect(conceptCounts[''catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court''],10);
-    expect(conceptCounts[''catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_finance_commission''],10);
+    expect(conceptCounts['catalog.rajasthan_geography_climate_and_environment_rainfall'],7);
+    expect(conceptCounts['catalog.rajasthan_geography_climate_and_environment_climate_regions'],8);
+    expect(conceptCounts['catalog.rajasthan_geography_agriculture_and_resources_irrigation'],10);
+    expect(conceptCounts['catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry'],7);
+    expect(conceptCounts['catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court'],10);
+    expect(conceptCounts['catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_finance_commission'],10);
     for(final entry in hosts.entries){
       final item=parallel.singleWhere((candidate)=>candidate['one_liner_id']==entry.key);
       expect(item['source_url'],contains(entry.value),reason:entry.key);
