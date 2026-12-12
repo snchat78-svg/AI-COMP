@@ -11,7 +11,7 @@
 | क्रम | इस parent chapter के अंदर स्थल/उपविषय | स्थायी concept ID | प्रश्न/स्थिति |
 |---:|---|---|---|
 | 1 | कालीबंगा | `catalog.rajasthan_history_ancient_history_kalibangan` | KAL-001–KAL-311; 311 draft Q&A; NEEDS_REVIEW |
-| 2 | आहड़-बनास संस्कृति | `catalog.rajasthan_history_ancient_history_ahar_banas_culture` | AHB-001–AHB-048; 48 draft Q&A; NEEDS_REVIEW |
+| 2 | आहड़-बनास संस्कृति | `catalog.rajasthan_history_ancient_history_ahar_banas_culture` | AHB-001–AHB-057; 57 draft Q&A; NEEDS_REVIEW |
 | 3 | गणेश्वर-जोधपुरा संस्कृति | `catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture` | GJ-001–GJ-018; 18 draft Q&A; NEEDS_REVIEW |
 | 4 | बैराठ / विराटनगर | `catalog.rajasthan_history_ancient_history_bairat` | BRT-001–BRT-012; 12 draft Q&A; NEEDS_REVIEW |
 | 5 | मत्स्य जनपद | `catalog.rajasthan_history_ancient_history_matsya_janapada` | MTS-001–MTS-010; 10 draft Q&A; NEEDS_REVIEW |
@@ -736,7 +736,7 @@ The following five additions retain only details that were not already adequatel
 ## उपविषय 2 — आहड़-बनास संस्कृति
 
 **स्थायी concept ID:** `catalog.rajasthan_history_ancient_history_ahar_banas_culture`  
-**स्थिति:** DRAFTING — 48 प्राथमिक हिंदी One-Liner Q&A; सभी `NEEDS_REVIEW`।  
+**स्थिति:** DRAFTING — 57 प्राथमिक हिंदी One-Liner Q&A; सभी `NEEDS_REVIEW`।  
 **स्रोत-सावधानी:** S23 का indexed text उपलब्ध है, लेकिन मूल PDF page-image screenshot 15.6 MB file-size limit पर विफल हुआ। S24 INFLIBNET का HTML अध्याय सीधे पढ़ा गया। तिथियों में विद्वानों के अलग प्रस्ताव हैं; किसी एक range को पूरी संस्कृति का निर्विवाद काल न बताएं।
 
 ### महत्त्वपूर्ण One-Liner प्रश्नोत्तर
@@ -791,6 +791,15 @@ The following five additions retain only details that were not already adequatel
 | AHB-046 | बालाथल के मृद्भांड नमूनों के एक्स-रे विवर्तन विश्लेषण से स्थल की क्या भूमिका सुझाई गई? | विश्लेषण ने बालाथल को क्षेत्रीय व्यापारिक केंद्र होने का संकेत दिया। | अत्यंत महत्त्वपूर्ण | S24 — INFLIBNET, अध्याय 27, §4, HTML lines 117 |
 | AHB-047 | आहड़-बनास संस्कृति के महीन समूह के तन मृद्भांडों के प्रमुख पात्र-रूप कौन-से बताए गए हैं? | कोणयुक्त थालियाँ, आधार-युक्त थालियाँ और गोलाकार मटके; बाहरी सतह पर ऊँची चिपकी पट्टियों के बीच गहरी खाँचें भी बताई गई हैं। | महत्त्वपूर्ण | S24 — INFLIBNET, अध्याय 27, §4, HTML lines 118 |
 | AHB-048 | आहड़-बनास संस्कृति के महीन और मोटे मृद्भांडों के उपयोग में क्या अंतर बताया गया है? | महीन मृद्भांडों का उपयोग मुख्यतः पीने और खाने में; जबकि मोटे मृद्भांड—जैसे घड़े और हाँडियाँ—भंडारण तथा पकाने में होते थे। | महत्त्वपूर्ण | S24 — INFLIBNET, अध्याय 27, §4, HTML lines 119 |
+| AHB-049 | ASI की राष्ट्रीय महत्त्व के स्मारक एवं स्थलों की सूची में गिलूंड (भगवानपुरा) किस जिले और तहसील में दर्ज है? | राजसमंद जिले की रेलमगरा तहसील में। | अत्यंत महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-050 | ASI की सूची में गिलूंड (भगवानपुरा) प्राचीन स्थल के लगभग निर्देशांक क्या दिए गए हैं? | 25°05′ उत्तरी अक्षांश और 74°15′ पूर्वी देशांतर। | महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-051 | ASI की सूची में गिलूंड (भगवानपुरा) प्राचीन स्थल का अनुमानित विस्तार कितना बताया गया है? | लगभग 460 × 230 मीटर। | महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-052 | गिलूंड स्थल के पश्चिमी और पूर्वी भाग आसपास के खेतों से लगभग कितने ऊँचे बताए गए हैं? | पश्चिमी भाग लगभग 7 मीटर और पूर्वी भाग लगभग 14 मीटर ऊँचा था। | महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-053 | ASI की सूची में गिलूंड के Period I को ताम्रपाषाणिक मानने का पुरातात्त्विक आधार क्या बताया गया है? | लघु पाषाण उपकरणों (microliths) के साथ ताँबे की वस्तुओं की उपस्थिति। | अत्यंत महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-054 | गिलूंड के ताम्रपाषाणिक Period I में कितने संरचनात्मक उप-काल पहचाने गए थे? | चार संरचनात्मक उप-काल। | महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-055 | गिलूंड के ताम्रपाषाणिक Period I के घरों के भीतर खाना पकाने की कौन-सी दो प्रकार की संरचनाएँ मिलीं? | गोलाकार मिट्टी-लेपित ओवन और खुले मुँह वाले चूल्हे। | अत्यंत महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-056 | ASI की सूची के अनुसार गिलूंड के Period II का आरंभ लगभग कब हुआ और इसका संकेत किस मृद्भांड से मिलता है? | लगभग पहली सहस्राब्दी ईसा पूर्व के मध्य में; धूसर मृद्भांड के कटोरे और थालियाँ इसका संकेत देते हैं। | अत्यंत महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
+| AHB-057 | गिलूंड में शुंग और कुषाण काल के स्तरों से मिले किन मृद्भांडों के आधार पर बसावट का क्रम आरंभिक मध्यकाल तक माना गया है? | लाल मृद्भांड के कटोरे, Red Polished Ware के sprinklers, kaolin के कटोरे और knife-edged लाल मृद्भांड के कटोरे। | महत्त्वपूर्ण | S33 — ASI, entry 126, printed p. 167. |
 
 ### Ahar-Banas स्रोत और समीक्षा स्थिति
 
@@ -798,9 +807,10 @@ The following five additions retain only details that were not already adequatel
 - **S24:** Parth Chouhan, “Chalcolithic Cultures Northern and Central India”, e-PG Pathshala / INFLIBNET, Chapter 27, §4 “The Ahar-Banas Culture”: https://ebooks.inflibnet.ac.in/icp02/chapter/152/
 - **S30:** Vasant Shinde, Gregory L. Possehl और Shweta Sinha-Deshpande, “The Ceramic Assemblage in Protohistoric Mewar (Rajasthan), with Special Reference to Gilund and Balathal”, *Puratattva* 32 (2001–02), मुद्रित pp. 5–24. IGNCA-hosted scan from the Government of India Central Archaeological Library: https://ignca.gov.in/Asi_data/87125.pdf
 - **S32:** Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, printed p. 4, “Ancient Civilisations of Rajasthan”: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
+- **S33:** Archaeological Survey of India, *Inventory of Monuments and Sites of National Importance*, Vol. II, Part 1, Jaipur Circle (2006), entry 126 “Archaeological Sites and Remains (Gilund, Bhagwanpura)”, printed p. 167: https://ignca.gov.in/Asi_data/88329.pdf#page=186. The rendered entry-page image was inspected; the scan shows Government of India / ASI Central Archaeological Library markings.
 - **S31:** Debasri Dasgupta, “Site Catchment Analysis of the Chalcolithic Settlement of Gilund in the Banas Basin”, *Puratattva* 35 (2004–05), मुद्रित pp. 103–104. IGNCA-hosted scan: https://ignca.gov.in/Asi_data/88233.pdf
 - S23 में Ahar की अवस्थिति, R.C. Agrawal (1954–55), Tambamati, विशिष्ट pottery और अलग chronology proposals दर्ज हैं। S24 में क्षेत्रीय विस्तार, प्रमुख स्थल, Balathal chronology, settlement, economy और pottery groups का संक्षिप्त शैक्षिक संश्लेषण है।
-- S23, S24, S30, S31 और S32-आधारित प्रश्न स्वतंत्र reviewer द्वारा जाँचे जाने हैं। AHB-001–AHB-048 सभी NEEDS_REVIEW हैं; कोई PYQ/VERIFIED दावा नहीं। S30/S31/S32 के indexed text से प्रश्न लिखे गए; PDF page-image retrieval बड़े file-size के कारण असफल रहा, इसलिए दृश्य-पृष्ठ सत्यापन अभी बाकी है। AHB-016 की बालाथल-आधारित तिथि और AHB-029 की आहड़-स्थल चरण-तिथियों को अलग स्रोत/स्थल-विशिष्ट मानें। AHB-041 अब S32 में दिए उत्खनन-क्रम (1953 में अक्षयकीर्ति व्यास, बाद में आर. सी. अग्रवाल और एच. डी. सांकलिया) को उसी पुस्तक के अनुसार प्रस्तुत करता है; S23 को इस प्रश्न में विरोधी attribution के रूप में उपयोग नहीं किया गया। AHB-042 का 2600 ईसा पूर्व के बाद बढ़ते हड़प्पाई व्यापार-संपर्क वाला कथन S30 के मुद्रित पृ. 5 के Introduction से लिया गया है। AHB-043–AHB-048 में ओजियाना की टेराकोटा आकृतियाँ, बालाथल के सहायक उपग्रह स्थल और गलियाँ, मृद्भांडों का क्षेत्रीय व्यापार-संकेत, तन मृद्भांड के पात्र-रूप तथा महीन/मोटे मृद्भांडों के उपयोग शामिल हैं। ये सभी S24 के ऑनलाइन अध्याय 27, §4 के HTML पंक्ति-सूचकों से लिखे गए हैं; धार्मिक अर्थ और व्यापारिक भूमिका को स्रोत की व्याख्या के रूप में ही रखें। S30/S32 के पृष्ठ-चित्र की दृश्य जाँच और सभी नए तथ्यों की स्वतंत्र समीक्षा लंबित है।
+- S23, S24, S30, S31 और S32-आधारित प्रश्न स्वतंत्र reviewer द्वारा जाँचे जाने हैं। AHB-001–AHB-057 सभी NEEDS_REVIEW हैं; कोई PYQ/VERIFIED दावा नहीं। S30/S31/S32 के indexed text से प्रश्न लिखे गए; PDF page-image retrieval बड़े file-size के कारण असफल रहा, इसलिए दृश्य-पृष्ठ सत्यापन अभी बाकी है। AHB-016 की बालाथल-आधारित तिथि और AHB-029 की आहड़-स्थल चरण-तिथियों को अलग स्रोत/स्थल-विशिष्ट मानें। AHB-041 अब S32 में दिए उत्खनन-क्रम (1953 में अक्षयकीर्ति व्यास, बाद में आर. सी. अग्रवाल और एच. डी. सांकलिया) को उसी पुस्तक के अनुसार प्रस्तुत करता है; S23 को इस प्रश्न में विरोधी attribution के रूप में उपयोग नहीं किया गया। AHB-042 का 2600 ईसा पूर्व के बाद बढ़ते हड़प्पाई व्यापार-संपर्क वाला कथन S30 के मुद्रित पृ. 5 के Introduction से लिया गया है। AHB-043–AHB-048 में ओजियाना की टेराकोटा आकृतियाँ, बालाथल के सहायक उपग्रह स्थल और गलियाँ, मृद्भांडों का क्षेत्रीय व्यापार-संकेत, तन मृद्भांड के पात्र-रूप तथा महीन/मोटे मृद्भांडों के उपयोग शामिल हैं। ये सभी S24 के ऑनलाइन अध्याय 27, §4 के HTML पंक्ति-सूचकों से लिखे गए हैं; धार्मिक अर्थ और व्यापारिक भूमिका को स्रोत की व्याख्या के रूप में ही रखें। S30/S32 के पृष्ठ-चित्र की दृश्य जाँच और सभी नए तथ्यों की स्वतंत्र समीक्षा लंबित है।
 
 
 
@@ -909,7 +919,7 @@ The following five additions retain only details that were not already adequatel
 | Child-site | मसौदा स्थिति | शेष उच्च-प्राथमिकता कार्य |
 |---|---|---|
 | कालीबंगा | 311 Q&A drafts | primary report page/plate cross-check, unresolved source conflicts, exam mapping और independent review |
-| आहड़-बनास | 48 Q&A drafts | textbook chapter pages 145–149 से subtopic scope confirm; chronology/ pottery/ site facts independent review |
+| आहड़-बनास | 57 Q&A drafts | textbook chapter pages 145–149 से subtopic scope confirm; chronology/ pottery/ site facts independent review |
 | गणेश्वर-जोधपुरा | 18 Q&A drafts | मुख्य report page-image check, later-phase/chronology cross-check और independent review |
 | बैराठ / विराटनगर | 12 Q&A drafts | Ashokan inscription context, plan/photo verification और independent review |
 | मत्स्य जनपद | 10 Q&A drafts | सीमा-विवरण के स्रोत-भेद, पाठ्यपुस्तक/प्राथमिक संदर्भ और independent review |
@@ -967,3 +977,12 @@ The following five additions retain only details that were not already adequatel
 ## 2026-12-04 — Official exam-syllabus scope audit
 
 See [Chapter 2 official syllabus scope audit](../../../reviews/CHAPTER_2_OFFICIAL_SYLLABUS_SCOPE_AUDIT_2026-12-04.md). RPSC Senior Teacher Paper I broadly names Rajasthan ancient-civilization sites and their importance; archived RAS Prelims 2021 names prehistoric sites across Paleolithic–Bronze Age and ancient Rajasthan historical/cultural themes. Neither checked document individually enumerates the five child concepts. All 399 candidates remain NEEDS_REVIEW; the five CSV rows remain NOT_YET_MAPPED_TO_EXAM_SPECIFIC_OFFICIAL_SYLLABUS. User textbook pages 145–149 and the protected syllabus-document/hash/reviewer gates remain open.
+
+
+## 2026-12-12 — गिलूंड: ASI राष्ट्रीय महत्त्व स्थल-सूची से नया source-backed increment
+
+- मौजूदा आहड़-बनास concept में 9 हिंदी one-liner drafts जोड़े: ch2_AHB-049–057; कोई नया concept या taxonomy ID नहीं बनाया। अब AHB 57 candidate Q&A हैं।
+- स्रोत S33: ASI, Inventory of Monuments and Sites of National Importance, Vol. II, Part 1, Jaipur Circle (2006), entry 126, printed p. 167. District/tehsil, coordinates, site extent, mound heights, Period I evidence/sub-periods, cooking features, Period II dating indicator और early-medieval continuation §§1, 2, 5 से लिए गए हैं। उस page image की visual जाँच हुई है।
+- सभी 9 rows NEEDS_REVIEW हैं; PYQ या VERIFIED promotion नहीं। Global audit में पुराने 1,427 candidates और batch के बीच 0 normalized exact-stem collision तथा 0 duplicate ID मिले।
+- पहले साझा की गई book contents image Library में मिली, लेकिन actual printed pp.145–149 उपलब्ध नहीं मिले। इसलिए additional site/Janapada scope की पुष्टि लंबित है; Chapter 2 IN PROGRESS — NOT COMPLETE. Chapter 3/अगला dynasty chapter नहीं खोला गया।
+- Live DB NOT_QUERIED; कोई DB write/migration/import, reviewer approval या syllabus mapping दावा नहीं।

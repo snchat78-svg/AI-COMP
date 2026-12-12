@@ -12,12 +12,12 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1427);
-    expect(LocalQuestionBankDrafts.totalCount, 1427);
+    expect(items.length, 1436);
+    expect(LocalQuestionBankDrafts.totalCount, 1436);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
-      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 48,
+      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 57,
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
       'catalog.rajasthan_history_ancient_history_bairat': 12,
       'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
@@ -59,7 +59,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1427);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1436);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -81,7 +81,7 @@ void main() {
 
     expect(parallel.length, 872);
     expect(historyParallel.length, 156);
-    expect(399 + historyParallel.length + parallel.length, 1427);
+    expect(408 + historyParallel.length + parallel.length, 1436);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -373,6 +373,22 @@ void main() {
       expect(item['language_code'],'hi',reason:entry.key);
       expect((item['source_evidence'] as String).trim().isNotEmpty,isTrue,reason:entry.key);
       expect((item['question_text'] as String).endsWith('?'),isTrue,reason:entry.key);
+    }
+  });
+
+  test('Gilund additions use ASI entry 126 locators and stay NEEDS_REVIEW', () async {
+    final items = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_history_ancient_history_ahar_banas_culture',
+    );
+    expect(items.length, 57);
+    for (var number = 49; number <= 57; number++) {
+      final id = 'ch2_AHB-${number.toString().padLeft(3, '0')}';
+      final item = items.singleWhere((candidate) => candidate.oneLinerId == id);
+      expect(item.languageCode, 'hi');
+      expect(item.verificationStatus, 'NEEDS_REVIEW');
+      expect(item.sourceUrl, contains('ignca.gov.in/Asi_data/88329.pdf#page=186'));
+      expect(item.sourceEvidence, contains('entry 126'));
+      expect(item.sourceEvidence, contains('printed p. 167'));
     }
   });
 

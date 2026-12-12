@@ -1,3 +1,13 @@
+## 2026-12-12 — Phase 6.56 Ahar-Banas / Gilund ASI inventory increment
+
+- Start HEAD: main at 45303a504a123a454f553638d73de7ca7acdaddf; work performed on main only.
+- Added 9 Hindi one-liner drafts ch2_AHB-049–057 under the existing Ahar-Banas concept, using ASI Inventory of Monuments and Sites of National Importance, Vol. II, Part 1, Jaipur Circle (2006), entry 126, printed p.167. The rendered source-page image was visually inspected; exact evidence locators are in [the item-level audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md).
+- Duplicate audit vs all 1,427 prior candidates and within batch: 0 normalized exact-stem collisions; 0 duplicate IDs. AHB 48→57; Chapter 2 399→408; global offline inventory 1,427→1,436 (History 564, Geography 230, Polity 217, Culture 273, Economy 152); CSV concept references 1,428→1,437.
+- Updated Chapter 2 JSON, offline loader, Python/Flutter regression expectations, AHB coverage CSV, notes, coverage, study index, roadmap, registry and checkpoint. All new rows remain NEEDS_REVIEW.
+- Exact-head backend/Flutter CI for this resulting commit is pending; verify exact run IDs and APK artifact before calling this increment validated.
+- Open gates unchanged: Batch 26 RAC-DRESS-001–040 independent worksheet 40/40 PENDING; RBSE page-image gate remains unresolved. Actual user-book pp.145–149 were not in accessible Library; only the contents-spread image was found. No additional ancient-site concepts have been invented. Chapter 2 stays IN PROGRESS — NOT COMPLETE.
+- Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Do not start Batch 27, Indian GK or the next book chapter. Live DB NOT_QUERIED; no DB write/migration, PYQ status or VERIFIED promotion.
+- Next: reconcile remaining Chapter 2 site scope with actual book pp.145–149 when accessible, obtain independent review for these ASI-based drafts, retain the Batch 26 gate, and verify exact-head CI.
 ## 2026-12-12 — Phase 6.56 Luni/Banas/Mahi source-backed parallel increment
 
 - Added 18 direct source-attributed Hindi candidates to existing river concepts: 7 Luni (`RGEO-LUN-001–007`), 5 Banas (`RGEO-BAN-001–005`), 6 Mahi (`RGEO-MAH-001–006`). Asset commit [048e633](https://github.com/snchat78-svg/AI-COMP/commit/048e6332eb663013e9ce3c20ab35771541770376). Full question/source audit: [here](study-notes/RAJASTHAN_RIVERS_LUNI_BANAS_MAHI_INCREMENT_2026-12-12.md).

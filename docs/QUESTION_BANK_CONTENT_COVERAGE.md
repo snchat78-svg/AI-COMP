@@ -1,3 +1,7 @@
+## 2026-12-12 — Ahar-Banas / Gilund: 9 ASI page-located candidates
+
+Added ch2_AHB-049–057 to the existing Ahar-Banas concept from ASI Inventory of Monuments and Sites of National Importance, Vol. II, Part 1, entry 126, printed p.167. The page image was inspected; duplicate audit is clear. See [increment audit](study-notes/RAJASTHAN_AHAR_GILUND_ASI_INVENTORY_INCREMENT_2026-12-12.md). Ahar-Banas count 57; Chapter 2 count 408; offline inventory 1,436 unique candidates (History 564 / Geography 230 / Polity 217 / Art & Culture 273 / Economy 152); CSV references 1,437. All additions NEEDS_REVIEW; live DB NOT_QUERIED. Actual user-book pp.145–149 and Batch 26 independent-review gate remain unresolved. No taxonomy change or Phase transition.
+
 ## 2026-12-12 — 18 source-backed river questions and RGEO-011 correction
 
 Added 7 Luni, 5 Banas and 6 Mahi Hindi Q&A candidates to existing river concepts. Corrected RGEO-011 in place: Banas is a tributary of Chambal, supported by the direct MNIT Jaipur/RPCB Banas River Basin report (2018, printed p.5 §1.2). No taxonomy changes. Offline inventory is 1,385 unique candidates; subject totals History 555 / Geography 210 / Polity 201 / Art & Culture 273 / Economy 146; 1,386 concept references due the retained Banas→Chambal cross-reference. All candidates remain NEEDS_REVIEW; live DB NOT_QUERIED. [Full item-level source and duplicate audit](study-notes/RAJASTHAN_RIVERS_LUNI_BANAS_MAHI_INCREMENT_2026-12-12.md).

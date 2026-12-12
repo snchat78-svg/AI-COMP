@@ -21,14 +21,14 @@ class LocalQuestionBankDrafts {
 
   static const Map<String, int> _chapterTwoCountsByConcept = {
     'catalog.rajasthan_history_ancient_history_kalibangan': 311,
-    'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 48,
+    'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 57,
     'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
     'catalog.rajasthan_history_ancient_history_bairat': 12,
     'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
   };
 
   /// Total bundled draft rows across all three offline Rajasthan assets.
-  static const int totalCount = 1427;
+  static const int totalCount = 1436;
 
   static Future<List<TopicOneLinerItem>>? _cachedAll;
 
