@@ -1,3 +1,6 @@
+## 2026-12-12 — Batch 26 review-gate status refresh (counts unchanged)
+
+The official RBSE Chapter 4 indexed searchable text around printed pp.59–63 was accessible on the latest retry, but rendered PDF page screenshots for PDF indices 68–72 all failed and the standard direct HTTPS download failed. No page-image visual inspection or independent reviewer decision is recorded. All 40 `RAC-DRESS-001–040` remain `NEEDS_REVIEW`; all worksheet decisions remain PENDING. Do not start Batch 27 until this gate and topic-completeness review pass. No candidate, source, ID, status or coverage count changed in this update; the CSV is intentionally unchanged. See the [Batch 26 source-text QA and access record](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
 ## Historical direct concept-depth audit before the low-depth increment — 2026-12-11 (superseded)
 
 Three JSON assets were audited: 399 Chapter 2 + 156 History parallel + 760 parallel-subject rows = **1,315 unique Hindi candidates**. All remain NEEDS_REVIEW, all have HTTPS sources and evidence, and there are no duplicate one-liner IDs. The five subject totals are History 555 / Geography 164 / Polity & Administration 201 / Art & Culture 270 / Economy 125.
