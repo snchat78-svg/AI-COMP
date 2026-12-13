@@ -1,3 +1,7 @@
+## Previous offline-bank baseline before Class IX Adhyayan addition
+
+Before adding this batch, the offline bank contained **1,621 unique Hindi Q&A draft candidates**: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. The current total after the 74-row increment is 1,695.
+
 ## 2026-12-13 — RBSE Class IX Rajasthan Adhyayan Part-I: six-chapter One-Liner increment
 
 - Added 74 Hindi Q&A drafts `RADHYAN9-001–074` across six chapters: 15 / 13 / 11 / 14 / 12 / 9.

@@ -26,7 +26,7 @@ void main() {
 
 
     final expected = <String, int>{
-      'catalog.rajasthan_history_ancient_history_kalibangan': 312,
+      'catalog.rajasthan_history_ancient_history_kalibangan': 313,
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 58,
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 20,
       'catalog.rajasthan_history_ancient_history_bairat': 12,
@@ -462,7 +462,7 @@ void main() {
     final items = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_geography_location_and_physical_features_thar_desert',
     );
-    expect(items.length, 8);
+    expect(items.length, 10);
     final expectedHosts = <String, String>{
       'RGEO-THAR-004': 'forest.rajasthan.gov.in',
       'RGEO-THAR-005': 'forest.rajasthan.gov.in',
