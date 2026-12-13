@@ -82,7 +82,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1481);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1621);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -104,7 +104,7 @@ void main() {
 
     expect(parallel.length, 907);
     expect(historyParallel.length, 166);
-    expect(408 + historyParallel.length + parallel.length, 1481);
+    expect(408 + historyParallel.length + parallel.length, 1621);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
