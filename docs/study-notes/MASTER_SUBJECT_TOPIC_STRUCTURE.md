@@ -1,6 +1,6 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना — RBSE full-book increment 2026-12-13
 
-**2026-12-13 main snapshot:** RBSE Class X *History and Culture of Rajasthan* adds 140 source-page-located Hindi Q&A drafts. The offline Rajasthan bundle now contains **1,621 unique drafts** across 5 subjects, 30 main topic groups and 147 concepts: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. The Rajasthan CSV ledger has 1,622 candidate references, including one related-concept cross-reference. All remain `NEEDS_REVIEW`; none are PYQs or verified live DB rows. All 147 offline concepts have direct candidate coverage.
+**2026-12-13 main snapshot:** RBSE Class X *History and Culture of Rajasthan* adds 140 source-page-located Hindi Q&A drafts. The offline Rajasthan bundle now contains **1,621 unique Hindi Q&A draft candidates** across 5 subjects, 30 main topic groups and 147 concepts: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. The Rajasthan CSV ledger has 1,622 candidate references, including one related-concept cross-reference. All remain `NEEDS_REVIEW`; none are PYQs or verified live DB rows. All 147 offline concepts have direct candidate coverage.
 
 ## RBSE textbook topics added on 2026-12-13
 
@@ -14,7 +14,7 @@ Ten additional concept IDs were added to the offline catalogue: folk deities, ot
 **चयनित विषय:** राजस्थान इतिहास, राजस्थान भूगोल, राजस्थान राजव्यवस्था एवं प्रशासन, राजस्थान कला एवं संस्कृति, राजस्थान अर्थव्यवस्था  
 **कुल:** 5 विषय • 30 मुख्य topic groups • 147 उपविषय/concept IDs
 
-> वर्तमान offline Rajasthan app catalogue की exact subject/topic/subtopic labels और stable IDs `apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json` तथा `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` में canonical हैं। यह पाँच Rajasthan विषयों का 137-concept hierarchy है; यह किसी एक भर्ती परीक्षा का अंतिम या पूर्ण आधिकारिक syllabus नहीं है। परीक्षा-वार applicability उसके वर्तमान सरकारी syllabus से अलग से map होगी। इस दस्तावेज़ में नीचे मौजूद Hindi/English narrative sections पुराने working examples हैं; वे पाँच-विषय Rajasthan offline catalogue का हिस्सा नहीं हैं और broader 14-subject/340-concept navigation catalogue से अलग रखे जाएँ।
+> वर्तमान offline Rajasthan app catalogue की exact subject/topic/subtopic labels और stable IDs `apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json` तथा `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` में canonical हैं। यह पाँच Rajasthan विषयों का 147-concept hierarchy है; यह किसी एक भर्ती परीक्षा का अंतिम या पूर्ण आधिकारिक syllabus नहीं है। परीक्षा-वार applicability उसके वर्तमान सरकारी syllabus से अलग से map होगी। इस दस्तावेज़ में नीचे मौजूद Hindi/English narrative sections पुराने working examples हैं; वे पाँच-विषय Rajasthan offline catalogue का हिस्सा नहीं हैं और broader 14-subject/340-concept navigation catalogue से अलग रखे जाएँ।
 
 ## लेखन और कवरेज के स्थायी नियम
 
