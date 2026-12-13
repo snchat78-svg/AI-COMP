@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-11-27",
-  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; सभी 137 concepts मूल coverage ledger से लिए गए हैं।",
+  "generated_on": "2026-12-13",
+  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; 137 मूल concept IDs के साथ RBSE Class X History and Culture of Rajasthan से निकले 10 अतिरिक्त अध्याय-संबंधित concept IDs जोड़े गए; offline-only topic catalogue. नए online topics को server/API में प्रकाशित करने के लिए database phase approval और seed migration आवश्यक है।",
   "subjects": [
     {
       "subject_id": "राजस्थान इतिहास",
@@ -175,6 +175,15 @@
             {
               "label": "दुर्ग एवं ऐतिहासिक स्मारक",
               "concept_id": "catalog.rajasthan_history_historical_sources_forts_and_historical_monuments"
+            }
+          ]
+        },
+        {
+          "topic_name": "राजस्थान के प्रमुख व्यक्तित्व",
+          "subtopics": [
+            {
+              "label": "राजस्थान के प्रमुख व्यक्तित्व",
+              "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities"
             }
           ]
         }
@@ -489,6 +498,10 @@
             {
               "label": "मरु महोत्सव",
               "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_desert_festival"
+            },
+            {
+              "label": "अन्य प्रमुख मेले",
+              "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs"
             }
           ]
         },
@@ -518,6 +531,18 @@
             {
               "label": "लोक वाद्ययंत्र",
               "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_instruments"
+            },
+            {
+              "label": "राजस्थान के लोकगीत",
+              "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_songs"
+            },
+            {
+              "label": "लोक नाट्य",
+              "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_theatre"
+            },
+            {
+              "label": "अन्य लोक नृत्य",
+              "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_other_folk_dances"
             }
           ]
         },
@@ -547,6 +572,14 @@
             {
               "label": "थेवा कला",
               "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_thewa_art"
+            },
+            {
+              "label": "अन्य राजस्थानी चित्रशैलियाँ",
+              "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_other_painting_styles"
+            },
+            {
+              "label": "राजस्थान की लोककलाएँ",
+              "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_folk_art_forms"
             }
           ]
         },
@@ -601,6 +634,23 @@
             {
               "label": "संत एवं संप्रदाय",
               "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects"
+            },
+            {
+              "label": "लोकदेवता एवं लोकदेवियाँ",
+              "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities"
+            },
+            {
+              "label": "राजस्थानी साहित्य",
+              "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature"
+            }
+          ]
+        },
+        {
+          "topic_name": "महत्वपूर्ण पर्यटन स्थल",
+          "subtopics": [
+            {
+              "label": "जिलावार पर्यटन स्थल",
+              "concept_id": "catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places"
             }
           ]
         }
