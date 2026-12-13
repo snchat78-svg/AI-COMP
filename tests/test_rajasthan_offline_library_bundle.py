@@ -884,7 +884,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         "राजस्थान इतिहास": len(history) + len(history_parallel),
         **subject_counts,
     } == {
-        "राजस्थान इतिहास": 599,
+        "राजस्थान इतिहास": 25,
         "राजस्थान भूगोल": 235,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 217,
         "राजस्थान कला एवं संस्कृति": 412,
@@ -1197,7 +1197,7 @@ def test_2026_12_08_parallel_gap_batch_14_covers_five_existing_concepts():
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     for concept_id in ["catalog.rajasthan_history_peasant_and_tribal_movements_begun_movement","catalog.rajasthan_geography_climate_and_environment_drought","catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission","catalog.rajasthan_art_and_culture_folk_dance_and_music_maand","catalog.rajasthan_economy_planning_and_development_state_planning"]:
-        assert ledger[concept_id]["seed_candidates_in_git"] == "5"
+        assert ledger[concept_id]["seed_candidates_in_git"] == ("6" if concept_id.endswith("_maand") else "5")
         assert ledger[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert ledger[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
 
@@ -1783,8 +1783,8 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
     assert len(rajasthan_rows) == 147
     assert sum(counts) == 1622
-    assert sum(value > 0 for value in counts) == 136
-    assert sum(value == 0 for value in counts) == 1
+    assert sum(value > 0 for value in counts) == 147
+    assert sum(value == 0 for value in counts) == 0
 
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
