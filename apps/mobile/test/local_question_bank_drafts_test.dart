@@ -28,7 +28,7 @@ void main() {
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 312,
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 58,
-      'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
+      'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 20,
       'catalog.rajasthan_history_ancient_history_bairat': 12,
       'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
     };
@@ -118,7 +118,8 @@ void main() {
     expect(subjectCounts, {
       'राजस्थान भूगोल': 235,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 217,
-      'राजस्थान कला एवं संस्कृति': 297,
+      'राजस्थान कला एवं संस्कृति': 412,
+      'राजस्थान इतिहास': 25,
       'राजस्थान अर्थव्यवस्था': 158,
     });
 
