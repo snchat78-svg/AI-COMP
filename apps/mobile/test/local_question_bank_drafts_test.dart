@@ -29,8 +29,8 @@ void main() {
       'catalog.rajasthan_history_ancient_history_kalibangan': 313,
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 58,
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 20,
-      'catalog.rajasthan_history_ancient_history_bairat': 12,
-      'catalog.rajasthan_history_ancient_history_matsya_janapada': 12,
+      'catalog.rajasthan_history_ancient_history_bairat': 13,
+      'catalog.rajasthan_history_ancient_history_matsya_janapada': 13,
     };
     for (final entry in expected.entries) {
       final childItems =
