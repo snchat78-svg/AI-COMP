@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-13",
-  "description": "Rajasthan-first offline source-attributed Hindi one-liner drafts. All candidates remain NEEDS_REVIEW; they are not verified PYQs or live database rows. On 2026-12-12, 18 direct source-located questions were added across the existing Luni, Banas and Mahi River concepts; the erroneous Banas tributary relationship in RGEO-011 was corrected to the direct basin report. Batch 26's independent page-image gate remains separate and unresolved. On 2026-12-12, 42 source-attributed candidates were added within six existing concepts: rainfall (6), climate regions (6), irrigation (8), animal husbandry (6), Rajasthan High Court (8), and State Finance Commission (8). IMD rainfall normals are for 1951–2000; Output–Outcome Budget figures are FY 2026–27 targets. All additions remain NEEDS_REVIEW. On 2026-12-12, five source-located Hindi candidates (RGEO-THAR-004–008) were added to the existing Thar Desert concept using Rajasthan Forest Department's Technical Manual on Soil & Water Conservation (printed p.11) and Rajasthan State Environment Policy 2010 (printed p.16); all remain NEEDS_REVIEW. On 2026-12-13, six Rajasthan cement-industry candidates RECO-CEM-001–006 were added to the existing Cement Industry concept from the Rajasthan Department of Mines & Geology Limestone page (last updated 03-12-2026); all remain NEEDS_REVIEW. On 2026-12-13, 22 additional source-text-cross-checked candidates RAC-DRESS-041–062 extended the existing Batch 26 traditional dress and ornaments concept using official RBSE Class X Chapter 4 searchable text at printed pp.59–63. No rendered page images were obtained; all 64 remain NEEDS_REVIEW pending visual page inspection, independent review and topic-completeness approval.",
+  "description": "Rajasthan-first offline source-attributed Hindi one-liner drafts. All candidates remain NEEDS_REVIEW; they are not verified PYQs or live database rows. On 2026-12-12, 18 direct source-located questions were added across the existing Luni, Banas and Mahi River concepts; the erroneous Banas tributary relationship in RGEO-011 was corrected to the direct basin report. Batch 26's independent page-image gate remains separate and unresolved. On 2026-12-12, 42 source-attributed candidates were added within six existing concepts: rainfall (6), climate regions (6), irrigation (8), animal husbandry (6), Rajasthan High Court (8), and State Finance Commission (8). IMD rainfall normals are for 1951–2000; Output–Outcome Budget figures are FY 2026–27 targets. All additions remain NEEDS_REVIEW. On 2026-12-12, five source-located Hindi candidates (RGEO-THAR-004–008) were added to the existing Thar Desert concept using Rajasthan Forest Department's Technical Manual on Soil & Water Conservation (printed p.11) and Rajasthan State Environment Policy 2010 (printed p.16); all remain NEEDS_REVIEW. On 2026-12-13, six Rajasthan cement-industry candidates RECO-CEM-001–006 were added to the existing Cement Industry concept from the Rajasthan Department of Mines & Geology Limestone page (last updated 03-12-2026); all remain NEEDS_REVIEW. On 2026-12-13, 24 additional source-text-cross-checked candidates RAC-DRESS-041–064 extended the existing Batch 26 traditional dress and ornaments concept using official RBSE Class X Chapter 4 searchable text at printed pp.59–63. No rendered page images were obtained; all 64 remain NEEDS_REVIEW pending visual page inspection, independent review and topic-completeness approval. On 2026-12-13, two further printed-p.63 candidates RAC-DRESS-063–064 cover children's hansuli, kade, moti/loong and the name kaddulya; the subsequent najarya and solid-gold murki lines are after the printed p.63 footer on p.64 and remain excluded.",
   "items": [
     {
       "one_liner_id": "KALB-004",
@@ -13285,6 +13285,36 @@
       "language_code": "hi",
       "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=73",
       "source_evidence": "RAC-DRESS-062 — राजस्थान माध्यमिक शिक्षा बोर्ड, History and Culture of Rajasthan, Class X, Chapter 4 “Costumes and Ornaments of Rajasthan”, मुद्रित पृ. 63; ‘Ornaments’ — foot jewellery examples in the descriptive paragraph। आधिकारिक searchable PDF text से मिलान किया; page-image visual review और स्वतंत्र reviewer approval लंबित।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.88
+    },
+    {
+      "one_liner_id": "RAC-DRESS-063",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments",
+      "related_concept_ids": [],
+      "subject": "राजस्थान कला एवं संस्कृति",
+      "topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "subtopic": "पारंपरिक वेशभूषा एवं आभूषण",
+      "question_text": "पाठ्यपुस्तक के अनुसार बच्चों के गले, हाथ-पैर और कानों में कौन-से आभूषण पहने जाते थे?",
+      "answer_text": "गले में हँसुली, हाथों और पैरों में कड़े तथा कानों में मोती या लौंग।",
+      "language_code": "hi",
+      "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=73",
+      "source_evidence": "RAC-DRESS-063 — राजस्थान माध्यमिक शिक्षा बोर्ड, History and Culture of Rajasthan, Class X, Chapter 4 “Costumes and Ornaments of Rajasthan”, मुद्रित पृ. 63; ‘Ornaments’ — बच्चों के आभूषण वाले अनुच्छेद में गले की हँसुली, हाथों/पैरों के कड़े और कानों के मोती/लौंग सूचीबद्ध हैं। आधिकारिक searchable PDF text से मिलान किया; page-image visual review और स्वतंत्र reviewer approval लंबित।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.88
+    },
+    {
+      "one_liner_id": "RAC-DRESS-064",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments",
+      "related_concept_ids": [],
+      "subject": "राजस्थान कला एवं संस्कृति",
+      "topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "subtopic": "पारंपरिक वेशभूषा एवं आभूषण",
+      "question_text": "बच्चों के हाथों और पैरों में पहने जाने वाले कड़ों को क्या कहा जाता था?",
+      "answer_text": "कड़ूल्या।",
+      "language_code": "hi",
+      "source_url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=73",
+      "source_evidence": "RAC-DRESS-064 — राजस्थान माध्यमिक शिक्षा बोर्ड, History and Culture of Rajasthan, Class X, Chapter 4 “Costumes and Ornaments of Rajasthan”, मुद्रित पृ. 63; ‘Ornaments’ — बच्चों के हाथों और पैरों के कड़ों का नाम ‘kaddulya’ दिया गया है। आधिकारिक searchable PDF text से मिलान किया; page-image visual review और स्वतंत्र reviewer approval लंबित।",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.88
     }

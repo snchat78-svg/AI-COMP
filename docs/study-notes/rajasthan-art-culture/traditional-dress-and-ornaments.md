@@ -2,13 +2,13 @@
 
 **Canonical concept:** `catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments`  
 **Hierarchy:** राजस्थान कला एवं संस्कृति → भाषा, जनजातियाँ एवं परंपराएँ → पारंपरिक वेशभूषा एवं आभूषण  
-**Current state:** 62 source-located Hindi Q&A drafts; all `NEEDS_REVIEW`. Searchable RBSE text cross-check completed for all 62; visual page-image review and independent reviewer sign-off remain pending. यह first-pass expansion है, पूर्ण या independently approved topic नहीं।
+**Current state:** 64 source-located Hindi Q&A drafts; all `NEEDS_REVIEW`. Searchable RBSE text cross-check completed for all 64; visual page-image review and independent reviewer sign-off remain pending. यह first-pass expansion है, पूर्ण या independently approved topic नहीं।
 
 **2026-12-12 review-gate refresh:** the official PDF's indexed searchable text was accessible again, but screenshot requests for PDF pages 68–72 (printed pp.59–63) and the standard direct HTTPS download still failed. This remains text-only evidence, not visual QA. All 64 drafts remain `NEEDS_REVIEW`; the independent worksheet remains PENDING. See the [latest access and gate record](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
 
 ## Primary source
 
-Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, Chapter 4, “Costumes and Ornaments of Rajasthan”, printed pp.59–63 for all 62 candidate evidence locators. Official PDF: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
+Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, Chapter 4, “Costumes and Ornaments of Rajasthan”, printed pp.59–63 for all 64 candidate evidence locators. Official PDF: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
 
 नीचे हर item के साथ मुद्रित पृष्ठ और subsection locator दर्ज है। PDF का searchable text layer उपलब्ध था, लेकिन इस रन में PDF page-image/screenshot retrieval पर access error आया; visual QA लंबित है। Independent reviewer approval या exam-specific syllabus mapping का दावा नहीं है।
 
@@ -85,10 +85,16 @@ The official RBSE searchable PDF text was reopened through its indexed source re
 | RAC-DRESS-060 | ओसियां, नागदा, दिलवाड़ा और कुंभलगढ़ की मूर्तियों से किन आभूषण-रूपों के उदाहरण मिलते हैं? | कुंडल, हार, बाजूबंद, चूड़ियाँ, नूपुर और मुद्रिकाएँ। |
 | RAC-DRESS-061 | नाक के आभूषणों के लिए कौन-कौन से स्थानीय नाम सूचीबद्ध हैं? | नथ, बेसर, बारी, बोगली, कांटा, चूनी, चोप और भँवरकड़ी। |
 | RAC-DRESS-062 | पैरों में पहने जाने वाले आभूषणों में किन नामों का उल्लेख है? | कड़ा, लंगर, पायल, पायजेब, घुँघरू, नूपुर, झाँझर और नेवरी। |
+| RAC-DRESS-063 | पाठ्यपुस्तक के अनुसार बच्चों के गले, हाथ-पैर और कानों में कौन-से आभूषण पहने जाते थे? | गले में हँसुली, हाथों और पैरों में कड़े तथा कानों में मोती या लौंग। |
+| RAC-DRESS-064 | बच्चों के हाथों और पैरों में पहने जाने वाले कड़ों को क्या कहा जाता था? | कड़ूल्या। |
 
 ## Source-text QA and visual review gate
 
 All 64 Q→A entries were cross-checked against the searchable Chapter 4 text with no clear text/source contradiction found in this AI-assisted pass. Locator map: IDs 001–009 and 041–043 printed p.59; 010–014 and 044–046 p.60; 015–023 and 047–049 p.61; 024–030 and 050–058 p.62; 031–040 and 059–062 p.63. The screenshots for zero-based PDF page indices 68–72 and direct download were inaccessible, so page-image inspection and independent human sign-off remain outstanding. See [Batch 26 source-text QA report](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). All entries remain `NEEDS_REVIEW`.
+
+## 2026-12-13 — printed p.63 child-ornament completion (2 candidates)
+
+Added `RAC-DRESS-063–064` under the existing concept using the official RBSE searchable text immediately before the printed p.63 footer: children's neck/hand/leg/ear ornaments and the name `kaddulya`. Source URL fragment: `#page=73` (PDF page 73, printed p.63). Both candidates remain `NEEDS_REVIEW`. The subsequent najarya and solid-gold murki sentences occur after the printed p.63 footer and are p.64; they remain outside this pp.59–63 scope.
 
 ## Coverage checklist
 
@@ -100,7 +106,7 @@ All 64 Q→A entries were cross-checked against the searchable Chapter 4 text wi
 
 ## Review cautions
 
-1. सभी 62 items offline candidates हैं और `NEEDS_REVIEW` रहेंगे; इन्हें verified records या PYQs के रूप में प्रदर्शित न करें।
+1. सभी 64 items offline candidates हैं और `NEEDS_REVIEW` रहेंगे; इन्हें verified records या PYQs के रूप में प्रदर्शित न करें।
 2. यह RBSE पाठ्यपुस्तक का संदर्भ है; इससे हर जिले में वर्तमान प्रचलन या किसी विशेष भर्ती परीक्षा के syllabus की पुष्टि नहीं होती।
 3. पुस्तक की exercise matching table में वर्णनात्मक आभूषण सूची से स्पष्ट असंगति दिखती है। इस batch में उस table के बजाय मुद्रित pp.63–64 के descriptive paragraphs का उपयोग किया गया है।
 4. PDF text extraction हुआ, पर page images का visual inspection नहीं हो सका। Human reviewer spelling/transliteration, page images और तथ्यात्मक अर्थ जाँचे।
@@ -108,4 +114,4 @@ All 64 Q→A entries were cross-checked against the searchable Chapter 4 text wi
 
 ## Next review action
 
-इन 62 drafts की RBSE page images के साथ independent review और topic-completeness assessment करें। इसके बाद राजस्थान का एकमात्र शेष खाली concept “संत एवं संप्रदाय” लें।
+इन 64 drafts की RBSE page images के साथ independent review और topic-completeness assessment करें। इसके बाद राजस्थान का एकमात्र शेष खाली concept “संत एवं संप्रदाय” लें।

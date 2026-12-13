@@ -1,4 +1,8 @@
-**Latest snapshot:** **1,479 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 295, Economy 158. CSV references: 1,480 (one related-concept cross-reference). All remain NEEDS_REVIEW; no PYQs/live DB rows. 136/137 concepts have candidates; संत एवं संप्रदाय remains empty.
+**Latest snapshot:** **1,481 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 297, Economy 158. CSV references: 1,482 (one related-concept cross-reference). All remain NEEDS_REVIEW; no PYQs/live DB rows. 136/137 concepts have candidates; संत एवं संप्रदाय remains empty.
+
+## 2026-12-13 — Batch 26 p.63 child-ornament completion (2 additional questions)
+
+Added `RAC-DRESS-063–064` to the existing Traditional Dress & Ornaments concept. The official RBSE searchable text places the children's hansuli/kade/moti-or-loong list and the name `kaddulya` immediately before the printed p.63 footer; both locators are printed p.63 / PDF page 73. The following najarya and solid-gold murki lines occur after that footer and remain excluded as p.64. The two new candidates have distinct IDs and stems, remain `NEEDS_REVIEW`, and do not clear the page-image/independent-review gate.
 
 ## 2026-12-13 — Batch 26 RBSE pp.59–63: 22 additional questions
 

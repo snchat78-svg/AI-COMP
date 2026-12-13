@@ -1,3 +1,11 @@
+## 2026-12-13 — Batch 26 p.63 child-ornament completion and page-boundary clarification
+
+- Added two Hindi review drafts, `RAC-DRESS-063–064`, under the same Traditional Dress & Ornaments concept. Official searchable text immediately before the printed p.63 footer supports: (063) hansuli at the neck, kade on hands/legs and moti/loong in ears; (064) the name `kaddulya` for the children's hand/leg kade.
+- Both source URLs use the official RBSE PDF fragment `#page=73` (1-based PDF page 73, printed p.63). The full Hindi Q&A is recorded in the canonical topic note. The candidates have distinct IDs/stems and are guarded by Python and Flutter bundle regressions.
+- Page-boundary clarification: the printed **63** footer follows the children's common-ornament paragraph. The subsequent najarya and solid-gold murki statements occur after that footer on printed p.64 and remain deliberately excluded from this pp.59–63 increment.
+- Batch 26 now contains **64** candidates, `RAC-DRESS-001–064`. All remain `NEEDS_REVIEW`; independent reviewer worksheet decisions are PENDING for all 64. No page-image visual review or independent sign-off is claimed.
+- The page-image gate remains blocked: screenshot requests for PDF indices 68–72 failed and direct HTTPS download did not yield the PDF. No rendered page image was obtained. Do not start Batch 27 or Phase 6.57.
+
 ## 2026-12-13 — official page-image retry and exact-main CI evidence
 
 - Reopened the official RBSE textbook PDF through its indexed searchable representation; the Chapter 4 text is accessible again. This does not substitute for rendered page images.
@@ -55,6 +63,8 @@ Use this addendum worksheet after the corresponding official page images are rea
 | RAC-DRESS-060 | 63 | PENDING | — |
 | RAC-DRESS-061 | 63 | PENDING | — |
 | RAC-DRESS-062 | 63 | PENDING | — |
+| RAC-DRESS-063 | 63 | PENDING | — |
+| RAC-DRESS-064 | 63 | PENDING | — |
 
 **Gate:** all 62 candidates remain `NEEDS_REVIEW`. Readable official page images, independent item decisions, corrections and topic-completeness approval are still required before Batch 26 can clear. No Batch 27 or Phase 6.57.
 

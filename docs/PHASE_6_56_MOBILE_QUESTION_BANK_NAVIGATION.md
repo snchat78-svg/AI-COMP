@@ -1,3 +1,11 @@
+## 2026-12-13 — Phase 6.56 Batch 26 p.63 child-ornament completion
+
+- Added `RAC-DRESS-063–064` within the existing Traditional Dress & Ornaments concept: children's common ornaments (hansuli, kade, moti/loong) and the term `kaddulya`, from official RBSE searchable text immediately before the printed p.63 footer.
+- Batch 26 now contains 64 candidates. Global offline bundle is 1,481 unique candidates; parallel-subject asset 907; Art & Culture 297; coverage ledger references 1,482. All items remain NEEDS_REVIEW.
+- The p.63 footer follows the children's common-ornament paragraph. The later najarya and solid-gold murki statements are on printed p.64 and remain out of scope.
+- Page-image/independent-review acceptance is still blocked. Screenshot and download attempts yielded no rendered page images. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED. Batch 27 remains gated.
+- Next: continue supported access attempts for official RBSE pp.59–63 images, then independently review all 64 candidates and topic completeness.
+
 ## 2026-12-11 — Latest main restart: 17 direct Chambal questions + 35 low-depth increment
 
 - **Repository/branch:** `snchat78-svg/AI-COMP` / `main`. Chambal asset commit [b39af7b](https://github.com/snchat78-svg/AI-COMP/commit/b39af7b020d9541ee7babca6dc41b64cb09d83c0); Flutter offline loader/test sync commits [c0963c2](https://github.com/snchat78-svg/AI-COMP/commit/c0963c2b367130975e627e2b873b03f98e27f65d) and [f1205c2](https://github.com/snchat78-svg/AI-COMP/commit/f1205c2c1148f5a23abac58dd21121bde271fa3b).
