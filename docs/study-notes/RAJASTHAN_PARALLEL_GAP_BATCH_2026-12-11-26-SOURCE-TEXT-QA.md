@@ -1,3 +1,15 @@
+## 2026-12-13 — exact-head CI PASS; official page-image source route still blocked
+
+- Final corrected main HEAD `9afc03dfebae400999655da134c7deb9b3fc15f7` passed exact-head backend CI: [run 49079825305](https://github.com/snchat78-svg/AI-COMP/actions/runs/49079825305), **735 pytest passed / 14 warnings**, and API container image build succeeded.
+- The same exact HEAD passed Flutter CI: [run 49079825307](https://github.com/snchat78-svg/AI-COMP/actions/runs/49079825307); `flutter analyze` reported no issues, **59 mobile tests passed**, release-mode APK built (54.8 MB), artifact verification and upload succeeded. CI artifact [16661479655](https://github.com/snchat78-svg/AI-COMP/actions/runs/49079825307/artifacts/16661479655), ZIP size 25,681,108 bytes, SHA-256 `fe770d4325b8a9a6a298279e2aa93e8584bd8e1d574256b07536371832b058db`. Firebase distributable gate was skipped and CI used a placeholder because the real Firebase secret was unavailable; this is a **test APK, not a production-signed/configured distributable**.
+- Reconfirmed the primary textbook source identity through official RBSE indexed PDF text and NDLI catalogue. NDLI identifies Board of Secondary Education, Rajasthan as content provider and lists a 179-page, 46,726,879-byte open PDF requiring a PDF viewer plugin. The official RBSE contents page maps Chapter 4, Costumes and Ornaments, to printed pp.59–66.
+- Attempted official-source retrieval again: screenshot calls for PDF page indices 68–72 (printed pp.59–63) each returned access errors. Direct official PDF fetch failed in the runtime due DNS resolution failure. Official RBSE 2024–25 alternate English and Hindi textbook links also returned inaccessible/internal errors. NDLI's iframe/viewer returned no readable content or page image. No mirror, TLS bypass, or third-party copy was used.
+- **Gate remains blocked:** zero rendered page images received; independent reviewer worksheet remains PENDING for all 64 candidates. All RAC-DRESS-001–064 remain `NEEDS_REVIEW`; no visual-review or independent sign-off claim. No Batch 27 or Phase 6.57 start.
+- Live database remains `NOT_QUERIED`; migration 0038 unapplied; no question promotion, PYQ admission or live DB mutation.
+
+**Next action:** continue only the supported official RBSE/NDLI page-image access path for printed pp.59–63, then complete the independent 64-item and topic-completeness review. CI is now validated on exact main HEAD; do not rerun it absent a new code/data SHA. Keep Batch 27 / Phase 6.57 gated until reviewer sign-off.
+
+---
 ## 2026-12-13 — final pp.59–63 retrieval retry, 64-item gate and exact-head regression repair
 
 - Rechecked the official RBSE Class X *History and Culture of Rajasthan* PDF through the supported indexed searchable-text representation. The source identity/Chapter 4 text remain discoverable, but the supported viewer still failed to render zero-based PDF pages 68–72 (printed pp.59–63); the direct official HTTPS PDF download also failed. The NDLI catalogue identifies RBSE as the content provider, but its embedded viewer did not expose readable page images here. No third-party mirror, TLS bypass, or alternate-host copy was used.
