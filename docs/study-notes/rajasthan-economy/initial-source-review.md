@@ -1,7 +1,7 @@
 # राजस्थान अर्थव्यवस्था — प्रारम्भिक स्रोत-आधारित One-Liner Q&A
 
 **मुख्य स्रोत:** राजस्थान सरकार, वित्त विभाग, *Economic Review 2025-26* (English PDF; official source).  
-**स्थिति:** 20 हिंदी Q&A • सभी `NEEDS_REVIEW` • 29 नवम्बर 2026  
+**स्थिति:** 27 हिंदी Q&A • सभी `NEEDS_REVIEW` • 13 दिसम्बर 2026  
 **समय-सीमा:** जहाँ 2025-26 अग्रिम अनुमान या दिसंबर 2025 तक के आँकड़े हैं, प्रश्न/उत्तर में यह सीमा स्पष्ट रखी गई है। ये AI-लिखित paraphrases हैं, PYQ नहीं।
 
 ## कृषि एवं पशुपालन
@@ -123,3 +123,19 @@ URL: https://rising.rajasthan.gov.in/mines-and-minerals
 | RECO-EMP-005 | राजस्थान रोजगार विभाग के रोजगार-संबंधी पंजीकरण कार्य में किसका पंजीकरण शामिल है? | बेरोजगार युवाओं का। |
 
 **स्रोत:** राजस्थान Skill, Employment and Entrepreneurship Department (Employment Wing), official EEMS “Functions” list. URL: https://www.employment.livelihoods.rajasthan.gov.in/website/EEMS.aspx?qs=yRgcjo4in68%3D. Department page lists the 1959 Act/1960 Rules, Employment Market Information, self-employment assistance, fortnightly “Rajasthan Rojgar Sandesh” and registration of unemployed youth. Policy/service currentness should be rechecked at review. Stable concept ID: `catalog.rajasthan_economy_planning_and_development_employment_and_skill_development`; all five remain NEEDS_REVIEW.
+
+
+## खनिज एवं उद्योग — सीमेंट उद्योग (2026-12-13)
+
+| Draft ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RECO-CEM-001 | खान एवं भूविज्ञान विभाग के अनुसार राजस्थान के कितने जिलों में सीमेंट-ग्रेड चूना पत्थर पाया जाता है? | 33 में से 25 जिलों में। |
+| RECO-CEM-002 | खान एवं भूविज्ञान विभाग ने सीमेंट-ग्रेड चूना पत्थर के लिए किन नौ जिलों का विशेष उल्लेख किया है? | चित्तौड़गढ़, नागौर, जैसलमेर, पाली, झुंझुनूं, सिरोही, अजमेर, बाँसवाड़ा और उदयपुर। |
+| RECO-CEM-003 | राजस्थान खान एवं भूविज्ञान विभाग के 03-12-2026 को अद्यतन पृष्ठ के अनुसार राज्य में कितने प्रमुख सीमेंट संयंत्र मौजूद थे? | 23 प्रमुख सीमेंट संयंत्र। |
+| RECO-CEM-004 | उसी विभागीय विवरण में राजस्थान के प्रमुख सीमेंट संयंत्रों की वार्षिक स्थापित क्षमता कितनी बताई गई है? | 55 मिलियन टन प्रति वर्ष। |
+| RECO-CEM-005 | खान एवं भूविज्ञान विभाग के अनुसार 40 से अधिक प्रमुख सीमेंट संयंत्र स्थापित करने की संभावना किन जिलों में बताई गई है? | जैसलमेर, चित्तौड़गढ़, नागौर और झुंझुनूं में। |
+| RECO-CEM-006 | खान एवं भूविज्ञान विभाग के अनुसार देश में सीमेंट उत्पादन के मामले में राजस्थान का स्थान क्या है? | प्रथम स्थान। |
+
+**S3 — Department of Mines & Geology, Government of Rajasthan.** “Limestone” section, paragraphs 1–2; page footer: Last Update 03-12-2026. URL: https://mines.rajasthan.gov.in/dmgcms/page?menuName=7mNDHM7a6lMXQWl3OsFRH0%3B455611%3Bj3gn6G58v&theme=Red
+
+Plant count, annual capacity and production-rank candidates are dated to the page snapshot. The “more than 40” plants statement is future potential, not the existing operational plant count. All six candidates reuse the existing Cement Industry concept and remain `NEEDS_REVIEW`; this is not an independent reviewer approval, PYQ status or live database record. The conflicting all-grade limestone resource totals published by DMG and Rajasthan Foundation were deliberately excluded pending scope reconciliation.

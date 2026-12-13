@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1451);
-    expect(LocalQuestionBankDrafts.totalCount, 1451);
+    expect(items.length, 1457);
+    expect(LocalQuestionBankDrafts.totalCount, 1457);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -72,7 +72,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1451);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1457);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -92,9 +92,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 877);
+    expect(parallel.length, 883);
     expect(historyParallel.length, 166);
-    expect(408 + historyParallel.length + parallel.length, 1451);
+    expect(408 + historyParallel.length + parallel.length, 1457);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -109,9 +109,21 @@ void main() {
       'राजस्थान भूगोल': 235,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 217,
       'राजस्थान कला एवं संस्कृति': 273,
-      'राजस्थान अर्थव्यवस्था': 152,
+      'राजस्थान अर्थव्यवस्था': 158,
     });
 
+    final cementItems = await LocalQuestionBankDrafts.loadForConcept(
+      'catalog.rajasthan_economy_minerals_and_industry_cement_industry',
+    );
+    expect(cementItems.length, 10);
+    for (var number = 1; number <= 6; number++) {
+      final id = 'RECO-CEM-${number.toString().padLeft(3, '0')}';
+      final item = cementItems.singleWhere((candidate) => candidate.oneLinerId == id);
+      expect(item.languageCode, 'hi');
+      expect(item.verificationStatus, 'NEEDS_REVIEW');
+      expect(item.sourceUrl, startsWith('https://mines.rajasthan.gov.in/'));
+      expect(item.sourceEvidence, contains('अंतिम अद्यतन: 03-12-2026'));
+    }
 
     final expectedNewBatch = <String, String>{
       ...{

@@ -1,3 +1,9 @@
+## 2026-12-13 — सीमेंट उद्योग में 6 आधिकारिक-स्रोत प्रश्न
+
+Existing Rajasthan Economy → Minerals & Industry → Cement Industry concept में छह अलग Hindi Q&A candidates `RECO-CEM-001–006` जोड़े गए। स्रोत: Rajasthan Government, Department of Mines & Geology, “Limestone” section, paragraphs 1–2; page footer last updated 03-12-2026. Plant count/capacity/rank facts are date-stamped; “40+ plants” is explicitly future potential, not an existing count. Existing concept ID reused; exact/normalized-stem and ID collision scan against all 1,451 prior rows plus this batch found zero collisions. The concept now has 10 drafts; all six additions remain NEEDS_REVIEW. [Question/source/duplicate audit](study-notes/RAJASTHAN_CEMENT_INDUSTRY_INCREMENT_2026-12-13.md).
+
+**Latest offline snapshot:** 1,457 unique Hindi Q&A drafts across 5 Rajasthan subjects, 28 main topics and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 158. CSV references: 1,458 concept references (one retained RGEO-011 related-concept cross-reference). All remain NEEDS_REVIEW; no PYQs/live DB rows. 136/137 concepts have candidates; संत एवं संप्रदाय remains empty. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
+
 ## 2026-12-12 — गुहिल–सिसोदिया वंश में 10 प्रश्नों का विस्तार
 
 Existing Rajasthan History → Major Dynasties → Guhila & Sisodia concept was expanded from 2 to 12 source-attributed Hindi candidates (`HIS-GUH-003–012`). Sources: IGNOU BHIM-162 Unit 2 §§2.3.2/2.4.1 and IGNOU Unit 24 §24.3.1; searchable text and printed page/section locators used, but PDF page-image inspection was unavailable. All 10 remain NEEDS_REVIEW; independent historical review pending. [Full question/source/duplicate audit](study-notes/RAJASTHAN_GUHILA_SISODIA_INCREMENT_2026-12-12.md).
