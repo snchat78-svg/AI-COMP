@@ -1,3 +1,18 @@
+## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan Adhyayan 74-question batch; tests green)
+
+- Repository: `snchat78-svg/AI-COMP`, main branch only. Latest implementation/test-count commit: `fe6b92f7fd2451b655ac8d3e8b96671a0f2bf1d2`.
+- 74 Class IX Rajasthan Adhyayan Part-I Hindi candidates `RADHYAN9-001–074` are registered in the offline question-bank loader; 39 existing concepts used; no new subjects/topics; exact duplicate/ID preflight passed.
+- Offline draft total 1,695. All new rows remain NEEDS_REVIEW; they are not VERIFIED, PYQs, Previous Exam rows, or quiz-eligible.
+- Exact-head Python CI [49119672203](https://github.com/snchat78-svg/AI-COMP/actions/runs/49119672203) passed: 741 passed, 14 warnings; API container build passed.
+- Exact-head Flutter CI [49119672194](https://github.com/snchat78-svg/AI-COMP/actions/runs/49119672194): Dart analysis and mobile tests passed; release APK build was still in progress at last checkpoint. Recheck the run before claiming APK availability.
+- Source: 86-page RBSE Class IX Rajasthan Adhyayan Bhag-I PDF, https://rajras.in/wp-content/uploads/2016/11/Rajasthan-Adhyan-Bhag1.pdf. PDF text reader exposed the chapters; local binary download and screenshot/page-image rendering were unavailable. Chapterwise solution pages were secondary answer checks; not a full visual page-by-page audit.
+- Live DB: NOT_QUERIED / NOT_APPLIED. No SQL or production DB write. Dashboard, screens, layout, navigation, subjects and topic hierarchy unchanged.
+- Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; 6.58 and 2.2 remain BLOCKED.
+
+**NEXT ACTION:** verify the Flutter release APK step. Then continue independent page-wise content review; only after reviewer approval can records leave NEEDS_REVIEW.
+
+---
+
 ## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan Adhyayan Part-I full-book first batch added)
 
 - Repository: `snchat78-svg/AI-COMP`, main branch only. New offline asset: `apps/mobile/assets/question_bank/rajasthan_adhyayan_class9_part1_drafts.json`; IDs `RADHYAN9-001–074`.
