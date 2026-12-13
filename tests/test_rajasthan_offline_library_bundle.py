@@ -91,6 +91,7 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
         "राजस्थान राजव्यवस्था एवं प्रशासन": 217,
         "राजस्थान कला एवं संस्कृति": 412,
         "राजस्थान अर्थव्यवस्था": 158,
+        "राजस्थान इतिहास": 25,
     }
 
 
@@ -751,7 +752,7 @@ def test_2026_12_03_parallel_gap_batch_8_adds_five_existing_concepts():
         "catalog.rajasthan_history_battles_and_treaties_battle_of_khanwa": 5,
         "catalog.rajasthan_geography_climate_and_environment_soils": 6,
         "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_information_commission": 8,
-        "catalog.rajasthan_art_and_culture_folk_dance_and_music_bhavai": 5,
+        "catalog.rajasthan_art_and_culture_folk_dance_and_music_bhavai": 6,
         "catalog.rajasthan_economy_tourism_and_services_desert_tourism": 5,
     }.items():
         assert ledger[concept_id]["seed_candidates_in_git"] == str(count)
@@ -883,7 +884,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         "राजस्थान इतिहास": len(history) + len(history_parallel),
         **subject_counts,
     } == {
-        "राजस्थान इतिहास": 574,
+        "राजस्थान इतिहास": 599,
         "राजस्थान भूगोल": 235,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 217,
         "राजस्थान कला एवं संस्कृति": 412,
@@ -899,12 +900,12 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
     assert len(rajasthan_rows) == 147
     assert sum(reference_counts) == 1622
-    assert sum(count > 0 for count in reference_counts) == 136
-    assert sum(count == 0 for count in reference_counts) == 1
+    assert sum(count > 0 for count in reference_counts) == 147
+    assert sum(count == 0 for count in reference_counts) == 0
 
-    summary = "1,481 unique Hindi Q&A draft candidates"
+    summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
-        "History 574, Geography 235, Polity & Administration 217, "
+        "History 599, Geography 235, Polity & Administration 217, "
         "Art & Culture 412, Economy 158"
     )
     for relative_path in (
@@ -1101,7 +1102,7 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     expected_counts = {
-        "catalog.rajasthan_art_and_culture_painting_and_handicrafts_kishangarh_school": "8",
+        "catalog.rajasthan_art_and_culture_painting_and_handicrafts_kishangarh_school": "10",
         "catalog.rajasthan_art_and_culture_painting_and_handicrafts_bandhani_and_leheriya": "20",
     }
     for concept_id, expected_count in expected_counts.items():
@@ -1156,7 +1157,7 @@ def test_2026_12_08_parallel_gap_batch_13_covers_five_existing_concepts():
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     for concept_id in ["catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement","catalog.rajasthan_geography_climate_and_environment_natural_vegetation","catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_public_service_commission","catalog.rajasthan_art_and_culture_folk_dance_and_music_terah_taali","catalog.rajasthan_economy_tourism_and_services_wildlife_tourism"]:
-        assert ledger[concept_id]["seed_candidates_in_git"] == "5"
+        assert ledger[concept_id]["seed_candidates_in_git"] == ("7" if concept_id.endswith("terah_taali") else "5")
         assert ledger[concept_id]["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert ledger[concept_id]["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
 
@@ -1410,7 +1411,7 @@ def test_2026_12_10_parallel_gap_batch_19_adds_26_source_backed_questions():
         "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics": 5,
         "catalog.rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council": 6,
         "catalog.rajasthan_polity_and_administration_administration_and_law_district_administration": 5,
-        "catalog.rajasthan_art_and_culture_painting_and_handicrafts_mewar_school": 5,
+        "catalog.rajasthan_art_and_culture_painting_and_handicrafts_mewar_school": 7,
         "catalog.rajasthan_economy_planning_and_development_employment_and_skill_development": 5,
     }
     for concept_id, count in expected_counts.items():
@@ -1459,7 +1460,7 @@ def test_2026_12_10_batch_20_hill_forts_adds_ten_source_backed_candidates():
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     row = ledger[concept_id]
-    assert row["seed_candidates_in_git"] == "10"
+    assert row["seed_candidates_in_git"] == "15"
     assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
     assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
 
@@ -1520,7 +1521,7 @@ def test_2026_12_10_batch_21_revenue_and_haveli_candidates_use_existing_concepts
     assert len(stems) == len(set(stems)) == 1621
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
-    for concept_id, expected_count in ((list(specs)[0], "10"), (list(specs)[1], "8")):
+    for concept_id, expected_count in ((list(specs)[0], "10"), (list(specs)[1], "9")):
         row = ledger[concept_id]
         assert row["seed_candidates_in_git"] == expected_count
         assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
@@ -1623,7 +1624,7 @@ def test_2026_12_10_batch_22_police_administration_and_stepwells_use_existing_co
     assert len(stems) == len(set(stems)) == 1621
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
-    for concept_id, expected_count in ((list(specs)[0], "10"), (list(specs)[1], "10")):
+    for concept_id, expected_count in ((list(specs)[0], "10"), (list(specs)[1], "11")):
         row = ledger[concept_id]
         assert row["seed_candidates_in_git"] == expected_count
         assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
@@ -1667,7 +1668,7 @@ def test_2026_12_11_batch_24_temples_and_chhatris_use_existing_concepts_and_offi
             assert "tourism.rajasthan.gov.in" in item["source_url"]
             assert "heading" in item["source_evidence"]
     assert len([item for item in parallel if item["concept_id"] == temple_concept]) == 24
-    assert len([item for item in parallel if item["concept_id"] == chhatri_concept]) == 15
+    assert len([item for item in parallel if item["concept_id"] == chhatri_concept]) == 16
 
 
 def test_2026_12_11_batch_25_language_tribe_classification_and_public_finance_sources():
@@ -1878,7 +1879,7 @@ def test_2026_12_11_low_depth_parallel_increment_adds_35_existing_concept_candid
         "catalog.rajasthan_economy_energy_and_infrastructure_wind_energy": "4",
         "catalog.rajasthan_economy_energy_and_infrastructure_power_projects": "5",
         "catalog.rajasthan_economy_tourism_and_services_heritage_tourism": "6",
-        "catalog.rajasthan_art_and_culture_fairs_and_festivals_pushkar_fair": "6",
+        "catalog.rajasthan_art_and_culture_fairs_and_festivals_pushkar_fair": "7",
     }
     for concept_id, count in expected_counts.items():
         assert ledger[concept_id]["seed_candidates_in_git"] == count
