@@ -483,10 +483,11 @@ def test_coverage_ledger_counts_primary_and_related_concept_references():
         "RAC-DRESS-061": "नथ, बेसर, बारी, बोगली, कांटा, चूनी, चोप और भँवरकड़ी।",
         "RAC-DRESS-062": "कड़ा, लंगर, पायल, पायजेब, घुँघरू, नूपुर, झाँझर और नेवरी।",
     }
+    items_by_id = {item["one_liner_id"]: item for item in items}
     for item_id, expected_answer in expected_addendum.items():
-        assert items[item_id]["answer_text"] == expected_answer
-        assert items[item_id]["verification_status"] == "NEEDS_REVIEW"
-        assert "आधिकारिक searchable PDF text से मिलान किया" in items[item_id]["source_evidence"]
+        assert items_by_id[item_id]["answer_text"] == expected_answer
+        assert items_by_id[item_id]["verification_status"] == "NEEDS_REVIEW"
+        assert "आधिकारिक searchable PDF text से मिलान किया" in items_by_id[item_id]["source_evidence"]
 
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         rows = list(csv.DictReader(handle))
@@ -1096,7 +1097,7 @@ def test_2026_12_07_art_crafts_gap_batch_12_is_source_backed_and_hierarchical():
     assert len(new_items) == 28
     assert len({item["one_liner_id"] for item in new_items}) == 28
     assert len(parallel) == 905
-    assert len([item for item in parallel if item["subject"] == "राजस्थान कला एवं संस्कृति"]) == 273
+    assert len([item for item in parallel if item["subject"] == "राजस्थान कला एवं संस्कृति"]) == 295
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     expected_counts = {
@@ -1768,7 +1769,7 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
     with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
         ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
     row = ledger[concept_id]
-    assert row["seed_candidates_in_git"] == "64"
+    assert row["seed_candidates_in_git"] == "62"
     assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
     assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
     rajasthan_rows = [

@@ -34,7 +34,7 @@ void main() {
     final traditionalDressItems = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments',
     );
-    expect(traditionalDressItems.length, 40);
+    expect(traditionalDressItems.length, 62);
     expect(
       traditionalDressItems.singleWhere((item) => item.oneLinerId == 'RAC-DRESS-001').questionText,
       'राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?',
