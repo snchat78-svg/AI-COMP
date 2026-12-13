@@ -1,3 +1,17 @@
+## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan topic pilot — 6 One-Liners staged, migration not applied)
+
+- Repository: snchat78-svg/AI-COMP, main only. Pilot migration 0039_phase_6_56_class9_rajasthan_world_heritage_pilot.sql was committed at 07e06df560900734e5fe4256132fd096dd2a3463; source-row/hash/topic checks were added at a3ffe94475ee0615d58b5a509dba4d97861fc386. Refresh live main HEAD before any further write.
+- Pilot: six Hindi one-liner Q&A candidates RBSE9-WH-001–006 use only existing concept IDs: Rajasthan Hill Forts (1 row), and District-wise Tourist Places (5 rows). No new concept, topic, mobile asset, screen, dashboard, navigation or layout was changed.
+- Source scope: RBSE Class IX Rajasthan Ko Jano Part-I: Dharohar evam Sanskriti (2026–27), Chapter 8 “Rajasthan ki Vishwa Virasat”, printed p.78 is the curriculum context. The current RBSE PDF link is recorded in the audit note; the original PDF bytes could not be downloaded by the retrieval runtime in this work unit. The fact URLs on each candidate therefore point to relevant UNESCO World Heritage Centre records (Hill Forts, Jantar Mantar, Jaipur City); the RBSE book/page is recorded as curriculum mapping, not as a claim that the PDF was downloaded.
+- All six rows are NEEDS_REVIEW, with source URL, evidence note and SHA-256 content hash. They are not VERIFIED, not historical PYQs, and not eligible for the verified learner question list until a separate reviewer approves them. Migration uses an idempotent conflict key (concept_id, language_code, content_hash).
+- Regression test: tests/test_phase_6_56_class9_rajasthan_world_heritage_pilot.py checks six rows, valid hashes/HTTPS evidence, existing catalogue + database concept IDs, and no exact-stem duplicate against the existing offline question assets. Exact-head Actions run 49113206488 was observed in progress at this handoff; verify the completed result before calling the pilot CI-validated.
+- Live DB remains NOT_QUERIED / NOT_APPLIED; no live insertion is claimed. The previously recorded migration 0038 was also unapplied at the prior checkpoint. Do not invoke the manual DB migration workflow until the target database’s applied versions and secret target are confirmed. Offline snapshot remains 1,621 rows; the six are staged only in the SQL migration, not added to the offline bundle.
+- Phase authority is unchanged: Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. This is a bounded input-path pilot inside existing concepts, not a phase transition.
+
+**NEXT ACTION:** inspect exact-head backend CI for the migration/test commit; then, only after verifying the live DB migration history, decide on applying the staged SQL. Do not change the student dashboard or add topics.
+
+---
+
 ## Latest handoff — 2026-12-13 (Phase 6.56; RBSE full-book 140-question batch committed; review gates unchanged)
 
 - Repository: `snchat78-svg/AI-COMP`, `main` only. Latest data commits: RBSE question asset `ee0c1a86e1cbecf14cd4aab993f1621901450058`; offline topic catalogue `de6e3706900683634d3dbb2aaa11c0e7b36d3b3a`; loader counter `05275f196e7f419582a2e5f934c562618f0e612e`; regression tests `74561d88b58dce258542a2aba4dd9746a51b4abe`; unique-ID total correction `f197d5aea3d3966760012f7baecf2727952b1bb7`. Refresh live main HEAD at each new chat.

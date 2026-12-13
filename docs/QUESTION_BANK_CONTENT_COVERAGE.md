@@ -1,5 +1,12 @@
 **Latest snapshot:** **1,621 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 30 main topic groups and 147 concepts: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. The Rajasthan CSV ledger has 1,622 candidate references (one retained related-concept cross-reference). All candidates remain `NEEDS_REVIEW`; none are verified PYQs or confirmed live DB rows. All 147 offline concepts have direct candidate coverage. RBSE full-book batch `RBSE-HC-001–140` adds 140 questions; Chapter 4 now has 72 candidates including the preserved `RAC-DRESS-001–064`.
 
+## 2026-12-13 — Class IX Rajasthan One-Liner input pilot (6 SQL-staged candidates)
+
+A bounded pilot adds six Hindi candidates from the RBSE Class IX Rajasthan Ko Jano Part-I: Dharohar evam Sanskriti (2026–27), Chapter 8, using only two already-existing concepts: Hill Forts (1) and District-wise Tourist Places (5). Migration 0039_phase_6_56_class9_rajasthan_world_heritage_pilot.sql carries IDs RBSE9-WH-001–006; each row has a fact-specific UNESCO source URL, book chapter/page curriculum context, a content hash and status NEEDS_REVIEW. Existing overlaps on the six-fort list, fort terrain, Gagron, Ranthambore, Mandan, water harvesting, and the existing Keoladeo 1985 item were deliberately excluded.
+
+The official RBSE PDF URL was identified but its bytes could not be retrieved in this work unit; the question facts link directly to UNESCO records. The six SQL rows are not included in the 1,621 offline draft count, and the live database remains unqueried/unmodified. No new topic IDs or dashboard/mobile changes were made. See [the pilot audit](study-notes/RAJASTHAN_CLASS9_KNOW_I_WORLD_HERITAGE_PILOT_2026-12-13.md).
+
+
 ## 2026-12-13 — RBSE Class X History and Culture of Rajasthan: full-book first pass
 
 - The user supplied the complete scanned RBSE Class X textbook PDF. Its contents list 11 chapters, printed pp.1–168. A chapter-spanning first-pass set of **140 new Hindi one-liner Q&A drafts** `RBSE-HC-001–140` was added; every row carries the official RBSE PDF URL and printed-page locator.
