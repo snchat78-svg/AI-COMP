@@ -1,3 +1,15 @@
+## 2026-12-13 — user-supplied complete RBSE textbook and all-chapter question batch
+
+- The user supplied the complete scanned Class X *History and Culture of Rajasthan* PDF (HistorynCulture_copy.pdf; 179 PDF pages including cover/front matter). Original page images were available from the conversation attachment; the earlier access errors below describe pre-upload attempts.
+- The contents pages list all 11 chapters: History of Rajasthan: An Introduction pp.1–35; Saints and Folk Deities pp.36–47; Celebrations, Festivals and Fairs pp.48–58; Costumes and Ornaments pp.59–66; Rajasthani Painting and Folk Art pp.67–84; Architecture and Crafts pp.85–103; Folk Music pp.104–109; Folk Dances and Folk Theatre pp.110–120; Rajasthani Language and Literature pp.121–130; Important Tourist Places pp.131–158; Important Personalities pp.159–168.
+- A 140-question Hindi first-pass increment `RBSE-HC-001–140` was added, with official RBSE PDF URL, printed-page locator and `NEEDS_REVIEW` on every row. Chapter counts are 10, 17, 10, 8, 13, 13, 8, 14, 10, 22 and 15. Eight p.64 items extend Chapter 4; existing `RAC-DRESS-001–064` are preserved, giving 72 dress/ornament candidates.
+- Chapter 4 pp.59–66 were opened as page images from the uploaded PDF. This enables source-page inspection but is not independent reviewer sign-off. All 140 `RBSE-HC` rows and all 64 prior `RAC-DRESS` rows remain `NEEDS_REVIEW`; no VERIFIED or PYQ status was assigned.
+- Ten offline catalogue concepts were added: folk deities, other major fairs, other painting styles, folk-art forms, folk songs, folk theatre, other folk dances, Rajasthani literature, district-wise tourist places and important personalities. These remain offline catalogue entries and are not yet seeded to the API-backed topic list. Live DB `NOT_QUERIED`; migration 0038 unapplied; no DB writes.
+- New bundle total: **1,621** unique offline Q&A rows; History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158; 30 main topic groups and 147 offline concepts. Rajasthan coverage CSV references total 1,622 including the pre-existing related-concept cross-reference. All 147 concepts now have direct candidate coverage. Exact question stems and IDs were compared against the previous 1,481 rows and within the increment; no collisions.
+- Phase statuses unchanged: 6.56 `IN_PROGRESS`, 6.57 `PLANNED`, 6.58 `BLOCKED`, Phase 2.2 `BLOCKED`. Batch 27 / Phase 6.57 remain gated by independent Batch 26 review and topic-completeness acceptance. Exact-head CI is required for the final new head.
+
+---
+
 ## 2026-12-13 — official RBSE/NDLI retry (indexed text available; page images still blocked)
 
 - **Start HEAD:** `2d261af4292bed7a56ef7d477d24f65ce3ef944e` on `main`; this was a source-access and documentation-only work unit.
