@@ -12,8 +12,18 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1481);
-    expect(LocalQuestionBankDrafts.totalCount, 1481);
+    expect(items.length, 1621);
+    expect(LocalQuestionBankDrafts.totalCount, 1621);
+    final rbseHistoryCulture = items
+        .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
+        .toList(growable: false);
+    expect(rbseHistoryCulture.length, 140);
+    expect(rbseHistoryCulture.map((item) => item.oneLinerId).toSet().length, 140);
+    expect(rbseHistoryCulture.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(rbseHistoryCulture.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(rbseHistoryCulture.every((item) => item.sourceUrl?.contains('HistorynCulture.pdf') ?? false), isTrue);
+    expect(rbseHistoryCulture.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -34,7 +44,7 @@ void main() {
     final traditionalDressItems = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments',
     );
-    expect(traditionalDressItems.length, 64);
+    expect(traditionalDressItems.length, 72);
     expect(
       traditionalDressItems.singleWhere((item) => item.oneLinerId == 'RAC-DRESS-001').questionText,
       'राजस्थान की पारंपरिक वेशभूषा को मुख्य रूप से कौन-से कारक प्रभावित करते हैं?',
