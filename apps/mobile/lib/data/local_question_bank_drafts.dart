@@ -20,8 +20,8 @@ class LocalQuestionBankDrafts {
       'assets/question_bank/rajasthan_parallel_subjects_drafts.json';
 
   static const Map<String, int> _chapterTwoCountsByConcept = {
-    'catalog.rajasthan_history_ancient_history_kalibangan': 311,
-    'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 57,
+    'catalog.rajasthan_history_ancient_history_kalibangan': 312,
+    'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 58,
     'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
     'catalog.rajasthan_history_ancient_history_bairat': 12,
     'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
