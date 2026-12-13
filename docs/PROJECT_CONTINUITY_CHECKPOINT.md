@@ -23,19 +23,18 @@
 
 **A new conversation must resume from this GitHub checkpoint without asking the user to restate the roadmap, and must not repeat a completed phase or skip a blocked one.**
 
-## Latest handoff — 2026-12-13 (TEST-APK verified; Phase 6.56 review gate remains open)
+## Latest handoff — 2026-12-13 (TEST-APK verified; official page-image access still blocked)
 
-- Repository `snchat78-svg/AI-COMP`; work remains on `main` only. Documentation handoff HEAD before this sync: `9d977dc4bb4f3eeb59c3be31e688f5081bbd203e`.
-- Phase 6.56 `IN_PROGRESS`; Phase 6.57 `PLANNED`; Phase 6.58 and Phase 2.2 `BLOCKED`. No phase gate is cleared by this packaging result.
-- Offline catalogue snapshot remains 1,451 unique Hindi Q&A drafts across five Rajasthan subjects, 28 main topic groups and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152. CSV has 1,452 references due one retained related-concept pointer; 136/137 concepts have candidates. All candidates remain `NEEDS_REVIEW`; none are promoted to PYQ/live DB.
-- Backend content/test SHA `677a1279ba15889864b013c887ca507983e58ba9`: [run 48953108302](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108302) SUCCESS — 734 passed, 14 warnings; API image build succeeded.
-- Flutter content/test SHA `677a1279ba15889864b013c887ca507983e58ba9`: [run 48953108159](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108159) SUCCESS. Dart analysis, mobile tests, release-mode test APK build, APK non-empty verification and artifact upload all succeeded. Built APK was 54.8 MB. Uploaded artifact [16608210815](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108159/artifacts/16608210815), 25,676,103 bytes; GitHub artifact ZIP digest `sha256:3ee011063087f2ddc3e81535a25ca071598d0b2329e42b3e4ee5662aa29fc149`, expires 2026-12-26. This digest is for the uploaded artifact ZIP, not a separately measured APK binary hash.
-- The Firebase production/distributable signing gate was SKIPPED. This is a CI TEST APK only; it is not claimed as production-signed or Firebase-distributable.
-- Documentation-only exact-main HEAD `9d977dc4bb4f3eeb59c3be31e688f5081bbd203e`: [tests run 48953509434](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953509434) completed SUCCESS. The latest Flutter artifact is tied to the code/test SHA above; this docs-only commit did not alter Flutter sources or assets.
-- Earliest Phase 6.56 blocker remains Batch 26: RBSE official PDF printed pp.59–63 page images unavailable (PDF indices 68–72 screenshot requests and direct official PDF download failed); independent reviewer worksheet remains 40/40 PENDING. Searchable text alignment and page-locator tests are not visual inspection or independent review. Batch 27 Saints & Sects and Phase 6.57 must not start.
-- Live DB remains `NOT_QUERIED`; migration 0038 unapplied; no production DB writes, PYQ/VERIFIED promotions, secrets or reviewer credentials changed.
+- Repository `snchat78-svg/AI-COMP`; main-only. Documentation HEAD before this sync: `4392f1d9e0f6a54bcf84a52ae5d236d19eef3858`.
+- Phase 6.56 `IN_PROGRESS`; Phase 6.57 `PLANNED`; Phase 6.58 and Phase 2.2 `BLOCKED`.
+- Offline catalogue: 1,451 unique Hindi Q&A drafts across five Rajasthan subjects, 28 topic groups and 137 concepts (History 574, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 152); 1,452 CSV references due one retained related-concept pointer; 136/137 concepts have candidates. All remain `NEEDS_REVIEW`, not PYQs/live DB rows.
+- Backend run [48953108302](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108302) for code/test SHA `677a1279ba15889864b013c887ca507983e58ba9`: SUCCESS, 734 passed, 14 warnings; API image built.
+- Flutter run [48953108159](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108159) for the same code/test SHA: SUCCESS; Dart analysis, mobile tests, release-mode test APK build, non-empty verification and upload succeeded. APK build log: 54.8 MB. Artifact [16608210815](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108159/artifacts/16608210815), 25,676,103 bytes; ZIP digest `sha256:3ee011063087f2ddc3e81535a25ca071598d0b2329e42b3e4ee5662aa29fc149` (not a separately measured APK binary hash), expiry 2026-12-26. Firebase production signing gate SKIPPED: TEST APK only, not production-signed.
+- The previous documentation HEAD `4392f1d9e0f6a54bcf84a52ae5d236d19eef3858` has exact-head backend run [49064229333](https://github.com/snchat78-svg/AI-COMP/actions/runs/49064229333) and Flutter run [49064229257](https://github.com/snchat78-svg/AI-COMP/actions/runs/49064229257) triggered; they were still in progress at this checkpoint sync. New docs-only HEAD will trigger fresh exact-head checks.
+- Batch 26 `RAC-DRESS-001–040` remains 40/40 independent-review decisions PENDING. A further supported open of the official RBSE PDF URL on 2026-12-13 returned inaccessible/internal error; earlier page screenshots for PDF indices 68–72 and direct download also failed. No images or visual decisions were obtained. Batch 27 and Phase 6.57 remain blocked.
+- Live DB `NOT_QUERIED`; migration 0038 unapplied; no DB writes, status promotion, secret changes or question/taxonomy changes.
 
-**NEXT ACTION:** make one more supported attempt to obtain the official RBSE printed pp.59–63 page images through the source's normal HTTPS/PDF viewer path; if still inaccessible, record the access result and stop at the Batch 26 independent-review gate without starting Batch 27.
+**NEXT ACTION:** wait for the official RBSE source to become accessible through its normal HTTPS/PDF viewer route; once readable page images for printed pp.59–63 are available, complete the independent 40-item review. Do not repeat failed access paths, bypass TLS/robots, use mirrors, or start Batch 27/Phase 6.57.
 ---
 ## Migration version correction — 2026-12-12
 

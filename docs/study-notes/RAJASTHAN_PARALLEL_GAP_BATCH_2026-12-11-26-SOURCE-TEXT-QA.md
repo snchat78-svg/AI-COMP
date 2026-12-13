@@ -123,3 +123,8 @@ Use this matrix only after the corresponding readable official textbook page ima
 - [ ] The topic completeness matrix is reviewed for missing high-yield categories; a populated question count alone is not completion.
 
 **Gate record:** reviewer identity/role, date, pages inspected, all 40 item decisions, corrections applied, completeness gaps and final accept/reject decision must be recorded before clearing this gate. An inaccessible page or undecided item keeps the affected candidate at `NEEDS_REVIEW`. Do not proceed to Batch 27 until the Batch 26 gate has explicit independent sign-off.
+
+
+## 2026-12-13 — additional official URL open attempt (blocked)
+
+The official RBSE PDF URL was opened again using the normal supported HTTPS page-open path. The response was inaccessible/internal error. This did not provide searchable content or a rendered page image. No visual review or independent reviewer decision was made; all 40 worksheet entries remain PENDING and all candidates remain NEEDS_REVIEW. No alternate host, mirror, TLS bypass or security workaround was used. Resume when the official source's normal viewer/HTTPS route becomes available.
