@@ -2140,7 +2140,16 @@ def test_2026_12_13_rbse_full_book_increment_is_source_located_and_review_pendin
         for sub in group["subtopics"]
     }
     assert all(item["concept_id"] in concepts for item in rows)
-    assert all((item["subject"], item["topic"], item["subtopic"]) == (\n        next(subject["subject_label"] for subject in catalogue["subjects"]\n             if any(sub["concept_id"] == item["concept_id"] for group in subject["topic_groups"] for sub in group["subtopics"])),\n        next(group["topic_name"] for subject in catalogue["subjects"] for group in subject["topic_groups"]\n             if any(sub["concept_id"] == item["concept_id"] for sub in group["subtopics"])),\n        next(sub["label"] for subject in catalogue["subjects"] for group in subject["topic_groups"] for sub in group["subtopics"]\n             if sub["concept_id"] == item["concept_id"]),\n    ) for item in rows)\n    assert all(item["language_code"] == "hi" for item in rows)
+    for item in rows:
+        matching = [
+            (subject["subject_label"], group["topic_name"], sub["label"])
+            for subject in catalogue["subjects"]
+            for group in subject["topic_groups"]
+            for sub in group["subtopics"]
+            if sub["concept_id"] == item["concept_id"]
+        ]
+        assert matching == [(item["subject"], item["topic"], item["subtopic"])]
+    assert all(item["language_code"] == "hi" for item in rows)
     assert all(item["verification_status"] == "NEEDS_REVIEW" for item in rows)
     assert all("HistorynCulture.pdf" in item["source_url"] for item in rows)
     assert all("मुद्रित पृ." in item["source_evidence"] for item in rows)
