@@ -2,10 +2,9 @@
 
 ## 2026-12-13 — Class IX Rajasthan One-Liner input pilot (6 SQL-staged candidates)
 
-A bounded pilot adds six Hindi candidates from the RBSE Class IX Rajasthan Ko Jano Part-I: Dharohar evam Sanskriti (2026–27), Chapter 8, using only two already-existing concepts: Hill Forts (1) and District-wise Tourist Places (5). Migration 0039_phase_6_56_class9_rajasthan_world_heritage_pilot.sql carries IDs RBSE9-WH-001–006; each row has a fact-specific UNESCO source URL, book chapter/page curriculum context, a content hash and status NEEDS_REVIEW. Existing overlaps on the six-fort list, fort terrain, Gagron, Ranthambore, Mandan, water harvesting, and the existing Keoladeo 1985 item were deliberately excluded.
+A bounded pilot adds six Hindi candidates from RBSE Class IX Rajasthan Ko Jano Part-I: Dharohar evam Sanskriti (2026–27), Chapter 8, using three already-existing database concepts: Hill Forts (1), Heritage Tourism (4) and National Parks and Sanctuaries (1). Migration 0039_phase_6_56_class9_rajasthan_world_heritage_pilot.sql carries IDs RBSE9-WH-001–006; each has a UNESCO factual source URL, RBSE Chapter 8/page 78 curriculum context, evidence note, content hash and NEEDS_REVIEW status. Initial PostgreSQL test run 49113206488 found that District-wise Tourist Places is only offline-catalogue metadata and is not seeded in DB. The mapping was corrected to existing DB-seeded concepts; follow-up exact-head CI remains to be checked.
 
-The official RBSE PDF URL was identified but its bytes could not be retrieved in this work unit; the question facts link directly to UNESCO records. The six SQL rows are not included in the 1,621 offline draft count, and the live database remains unqueried/unmodified. No new topic IDs or dashboard/mobile changes were made. See [the pilot audit](study-notes/RAJASTHAN_CLASS9_KNOW_I_WORLD_HERITAGE_PILOT_2026-12-13.md).
-
+The official RBSE PDF URL was identified, but its bytes could not be retrieved in this work unit. The question fact sources are UNESCO records/reports. The six SQL rows are not included in the 1,621 offline draft count; live DB remains unqueried/unmodified. No new topic IDs or dashboard/mobile changes were made. See [the pilot audit](study-notes/RAJASTHAN_CLASS9_KNOW_I_WORLD_HERITAGE_PILOT_2026-12-13.md).
 
 ## 2026-12-13 — RBSE Class X History and Culture of Rajasthan: full-book first pass
 

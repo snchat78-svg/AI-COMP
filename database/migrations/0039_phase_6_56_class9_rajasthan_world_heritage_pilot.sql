@@ -26,7 +26,7 @@ VALUES
 ),
 (
     'RBSE9-WH-002',
-    'catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places',
+    'catalog.rajasthan_economy_tourism_and_services_heritage_tourism',
     'जयपुर के जंतर-मंतर को यूनेस्को की विश्व विरासत सूची में किस वर्ष अंकित किया गया?',
     '2010 में।',
     'hi',
@@ -38,7 +38,7 @@ VALUES
 ),
 (
     'RBSE9-WH-003',
-    'catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places',
+    'catalog.rajasthan_economy_tourism_and_services_heritage_tourism',
     'जयपुर शहर को यूनेस्को की विश्व विरासत सूची में किस वर्ष अंकित किया गया?',
     '2019 में।',
     'hi',
@@ -50,7 +50,7 @@ VALUES
 ),
 (
     'RBSE9-WH-004',
-    'catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places',
+    'catalog.rajasthan_economy_tourism_and_services_heritage_tourism',
     'यूनेस्को के अनुसार जयपुर का जंतर-मंतर मुख्यतः किस कार्य के लिए बनाया गया खगोलीय स्थल है?',
     'खगोलीय स्थितियों का नग्न आँखों से अवलोकन करने के लिए।',
     'hi',
@@ -62,7 +62,7 @@ VALUES
 ),
 (
     'RBSE9-WH-005',
-    'catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places',
+    'catalog.rajasthan_economy_tourism_and_services_heritage_tourism',
     'जयपुर के जंतर-मंतर में लगभग कितने मुख्य स्थिर खगोलीय उपकरण हैं?',
     'लगभग 20 उपकरण।',
     'hi',
@@ -74,14 +74,14 @@ VALUES
 ),
 (
     'RBSE9-WH-006',
-    'catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places',
-    'यूनेस्को के अनुसार जयपुर नगर का ऐतिहासिक नियोजन किस प्रकार के नगर-विन्यास मॉडल पर आधारित है?',
-    'ग्रिड-आयरन (Grid-iron) मॉडल पर।',
+    'catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries',
+    'केवलादेव राष्ट्रीय उद्यान प्रवासी जलपक्षियों के लिए किस कारण से महत्त्वपूर्ण है?',
+    'यह प्रवासी जलपक्षियों का प्रमुख शीतकालीन पड़ाव है।',
     'hi',
-    'https://whc.unesco.org/en/list/1605',
-    'RBSE कक्षा 9, राजस्थान को जानो भाग–1 (2026–27), अध्याय 8 ‘राजस्थान की विश्व विरासत’, मुद्रित पृ.78—विषय-संदर्भ; नगर-विन्यास UNESCO World Heritage Centre, Property 1605 से मिलान किया गया।',
+    'https://whc.unesco.org/document/162870#page=25',
+    'RBSE कक्षा 9, राजस्थान को जानो भाग–1 (2026–27), अध्याय 8 ‘राजस्थान की विश्व विरासत’, मुद्रित पृ.78—विषय-संदर्भ; UNESCO World Heritage Centre, Keoladeo National Park periodic report, section II.1, identifies the park as an important staging/wintering site for migratory waterfowl.',
     'NEEDS_REVIEW', 0.90,
-    'bb528543495c5ec2143cf5f50825b513fe4dbe0d50763517fd18359188038162',
+    '227faaafe6b12a16b8d3487c514d87b8a9c0a0d43196cdb57bed02b177d0e1a7',
     NULL
 )
 ON CONFLICT (concept_id, language_code, content_hash) DO NOTHING;

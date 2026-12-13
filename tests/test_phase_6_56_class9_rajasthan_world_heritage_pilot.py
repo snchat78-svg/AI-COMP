@@ -78,9 +78,17 @@ def test_class9_pilot_uses_only_existing_catalogue_topics() -> None:
         for group in subject["topic_groups"]:
             for subtopic in group["subtopics"]:
                 existing_concepts.add(subtopic["concept_id"])
+    concept_counts = {}
     for item, _ in rows:
         assert item.concept_id in existing_concepts
         assert f"('{item.concept_id}'" in sql_catalogue
+        concept_counts[item.concept_id] = concept_counts.get(item.concept_id, 0) + 1
+
+    assert concept_counts == {
+        "catalog.rajasthan_art_and_culture_architecture_and_heritage_hill_forts": 1,
+        "catalog.rajasthan_economy_tourism_and_services_heritage_tourism": 4,
+        "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries": 1,
+    }
 
 
 def test_class9_pilot_has_no_exact_question_stem_duplicates_in_offline_bank() -> None:

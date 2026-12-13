@@ -1,3 +1,18 @@
+## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan One-Liner pilot corrected after first Postgres FK test)
+
+- Repository: snchat78-svg/AI-COMP, main only. Pilot migration 0039 and regression test are committed; exact current main HEAD must be refreshed before any further write.
+- First exact-head backend run 49113206488 failed: five pilot rows used “District-wise Tourist Places”, which exists in the mobile offline catalogue but is not seeded in the DB concepts table. PostgreSQL correctly rejected the insert with a foreign-key violation; 717 tests passed and 22 failed. This failed run is retained as evidence. It did not touch the live database.
+- Corrected migration maps the six Class IX candidates only to three concept IDs already seeded in DB migration 0020 and present in the existing offline hierarchy: Hill Forts (1), Heritage Tourism (4), National Parks and Sanctuaries (1). No new topic IDs, subject catalogue rows, mobile assets or dashboard changes.
+- IDs RBSE9-WH-001–006 remain NEEDS_REVIEW, with official UNESCO factual source URLs, RBSE Class IX Chapter 8/page 78 curriculum context, source-evidence notes and canonical Q&A hashes.
+- Official RBSE book URL was identified, but its PDF bytes could not be downloaded by the retrieval runtime; do not claim the book PDF was downloaded. UNESCO official pages/report are used as the detailed fact sources.
+- Live DB remains NOT_QUERIED / NOT_APPLIED. Migration 0038 was also marked unapplied at the prior checkpoint. Do not dispatch the manual database migration workflow until the actual migration history and target database are confirmed.
+- Offline content bundle remains 1,621 rows; the six candidates are only staged in SQL. No app/mobile file was changed, and the dashboard, navigation and existing student-facing topic hierarchy were left untouched.
+- Phase status unchanged: Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** verify the corrected exact-head Postgres CI run; if green, leave the six candidates pending independent review. Do not modify the dashboard or apply the production migration without live DB state verification.
+
+---
+
 ## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan topic pilot — 6 One-Liners staged, migration not applied)
 
 - Repository: snchat78-svg/AI-COMP, main only. Pilot migration 0039_phase_6_56_class9_rajasthan_world_heritage_pilot.sql was committed at 07e06df560900734e5fe4256132fd096dd2a3463; source-row/hash/topic checks were added at a3ffe94475ee0615d58b5a509dba4d97861fc386. Refresh live main HEAD before any further write.
