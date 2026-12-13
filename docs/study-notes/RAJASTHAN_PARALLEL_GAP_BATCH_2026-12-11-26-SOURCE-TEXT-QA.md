@@ -1,3 +1,17 @@
+## 2026-12-13 — official RBSE/NDLI retry (indexed text available; page images still blocked)
+
+- **Start HEAD:** `2d261af4292bed7a56ef7d477d24f65ce3ef944e` on `main`; this was a source-access and documentation-only work unit.
+- Reopened the official RBSE Class X *History and Culture of Rajasthan* indexed PDF representation. Its indexed text identifies the RBSE textbook and Chapter 4, “Costumes and Ornaments of Rajasthan”; the official contents table places the chapter on printed pp.59–66. The indexed view exposed searchable text and page descriptions, but not the original readable page images. Official source: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
+- Re-requested screenshot pages for zero-based PDF indices 68–72 (printed pp.59–63). **All five requests returned access errors**; no page image was received.
+- Checked the official RBSE 2021–22 book index. Its two official Class X links resolve to the Hindi `RajasthanKiSanskrati.pdf` and English `HistorynCulture.pdf` under the same official books-2022 directory; both link-open attempts returned inaccessible/internal errors. Official index: https://rajeduboard.rajasthan.gov.in/books-2019/2021-22.htm. The already-tried official 2024–25 index/alternate links remain inaccessible as recorded above.
+- The NDLI catalogue search record still identifies Board of Secondary Education, Rajasthan as provider and the 179-page English PDF as Open; reopening the catalogue/viewer in this pass returned an access error, so no page bytes or page image were exposed. Catalogue: https://www.ndl.iitkgp.ac.in/se_document/rj_secondary_board/rajeduboard/8b6a0b85ec606b973449c4c069f7c184
+- **Outcome:** zero readable original page images; zero visual decisions; zero independent reviewer decisions. All 64 candidates `RAC-DRESS-001–064` remain `NEEDS_REVIEW`, and all 64 worksheet decisions remain PENDING. Searchable text is not a substitute for visual inspection or an independent review.
+- No candidate text/IDs/status, question inventory, CSV, topic taxonomy, tests, migration, live DB record, or phase status changed. Live DB remains `NOT_QUERIED`; migration 0038 remains unapplied. Batch 27 / Phase 6.57 remain gated. No alternate host, unofficial mirror, TLS bypass, or access-control workaround was used.
+
+**Next action:** keep to the supported official RBSE/NDLI route for readable originals of printed pp.59–63. Once provided, finish the independent 64-item review and topic-completeness approval; until then, do not start Batch 27 / Phase 6.57.
+
+---
+
 ## 2026-12-13 — exact-head CI PASS; official page-image source route still blocked
 
 - Final corrected main HEAD `9afc03dfebae400999655da134c7deb9b3fc15f7` passed exact-head backend CI: [run 49079825305](https://github.com/snchat78-svg/AI-COMP/actions/runs/49079825305), **735 pytest passed / 14 warnings**, and API container image build succeeded.
