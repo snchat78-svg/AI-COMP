@@ -1,3 +1,18 @@
+## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan six-question pilot — corrected CI green; live DB not applied)
+
+- Repository: snchat78-svg/AI-COMP, main only. Current implementation commit: 5947daad921e3b662c4d80cc9953f1aeeb6f04d6.
+- Class IX pilot IDs: RBSE9-WH-001–006. All six are source-backed Hindi One-Liner candidates mapped to existing DB-seeded topics only: Hill Forts (1), Heritage Tourism (4), National Parks and Sanctuaries (1). All remain NEEDS_REVIEW.
+- Source context: RBSE Class IX Rajasthan Ko Jano Part-I (2026–27), Chapter 8, printed p.78. Official RBSE PDF URL was identified but PDF bytes could not be downloaded during this work unit. UNESCO official fact source URLs are stored per row. Do not claim that the RBSE PDF itself was downloaded/parsed.
+- Initial integration attempt failed correctly in CI run 49113206488 because “District-wise Tourist Places” is offline-catalogue-only and absent from DB concepts. No live database was touched. Migration 0039 was corrected to use only canonical IDs already present in DB migration 0020 and the offline catalogue.
+- Corrected exact-head CI: [run 49113857736](https://github.com/snchat78-svg/AI-COMP/actions/runs/49113857736) SUCCESS on commit 5947daad921e3b662c4d80cc9953f1aeeb6f04d6. Backend/PostgreSQL suite: 739 passed, 14 warnings; API container image build succeeded.
+- Live database is still NOT_QUERIED / NOT_APPLIED. Prior checkpoint says migration 0038 was unapplied; do not dispatch/apply the production migration until actual live migration history and target database are checked. Passing CI proves the migration works against disposable CI PostgreSQL, not that it is already in the live database.
+- No apps/mobile files changed. No student dashboard, screen, navigation, layout, subject hierarchy, or topic catalogue changes. Offline draft bank remains 1,621; six new rows are SQL-staged only and not counted in that bundle.
+- Phase status unchanged: Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** inspect the live database migration history and target before considering a controlled migration apply. Keep all six records NEEDS_REVIEW until a separate reviewer approves the source and answer. Do not change the dashboard or add new topics.
+
+---
+
 ## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan One-Liner pilot corrected after first Postgres FK test)
 
 - Repository: snchat78-svg/AI-COMP, main only. Pilot migration 0039 and regression test are committed; exact current main HEAD must be refreshed before any further write.

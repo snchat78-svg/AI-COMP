@@ -56,7 +56,7 @@ The corrected test now explicitly asserts the 1 / 4 / 1 topic distribution and c
 - Destination table: `question_bank_one_liners`.
 - Every row is `NEEDS_REVIEW`. The migration does not mark any item `VERIFIED`.
 - Learner verified-list routes expose only `VERIFIED` rows. These six pending candidates are not claimed as student-visible, practice eligible, or historical PYQs.
-- Migration 0039 is committed but has not been applied to the live database. The prior checkpoint reports migration 0038 was also unapplied and live DB state `NOT_QUERIED`. The manual migration workflow was not dispatched.
+- Migration 0039 is committed but has not been applied to the live database. The prior checkpoint reports migration 0038 was also unapplied and live DB state `NOT_QUERIED`. The manual migration workflow was not dispatched. Do not apply until current live migration history and target are confirmed.
 - Offline content total remains 1,621; the six candidates are staged only in the SQL migration, not added to the offline question bundle.
 
 ## Code and validation
@@ -64,7 +64,7 @@ The corrected test now explicitly asserts the 1 / 4 / 1 topic distribution and c
 - Migration: `database/migrations/0039_phase_6_56_class9_rajasthan_world_heritage_pilot.sql`
 - Regression test: `tests/test_phase_6_56_class9_rajasthan_world_heritage_pilot.py`
 - No file under `apps/mobile/` was changed; dashboard, navigation, layout and current topic hierarchy remain untouched.
-- The corrected exact-head CI run must be checked before calling the pilot validated.
+- Corrected exact-head CI run [49113857736](https://github.com/snchat78-svg/AI-COMP/actions/runs/49113857736) passed on commit 5947daad921e3b662c4d80cc9953f1aeeb6f04d6: 739 passed, 14 warnings; API container image build succeeded. This validates migration application in disposable CI PostgreSQL only, not the live database.
 
 ## References
 
