@@ -30,7 +30,7 @@ void main() {
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 58,
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 20,
       'catalog.rajasthan_history_ancient_history_bairat': 12,
-      'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
+      'catalog.rajasthan_history_ancient_history_matsya_janapada': 12,
     };
     for (final entry in expected.entries) {
       final childItems =
@@ -206,7 +206,7 @@ void main() {
     expect(childCommission['source_evidence'], contains('23 February 2010'));
 
     final dressOrnaments = parallel.where((item) => item['concept_id'] == 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments').toList();
-    expect(dressOrnaments.length, 64);
+    expect(dressOrnaments.length, 72);
 
     // Batch 26: keep the printed-book page locator and the PDF's 1-based page
     // fragment aligned. In this source PDF, the PDF page is printed page + 10.
