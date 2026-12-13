@@ -603,3 +603,14 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Batch26 `RAC-DRESS-001–040` remains blocked on RBSE pp.59–63 page images and independent review. Phase6.56 IN_PROGRESS; Phase6.57 PLANNED; Phase6.58/2.2 BLOCKED. No Batch27/Indian GK.
 - Next: run/inspect exact-head backend and Flutter CI; then continue only existing-concept source-backed depth while separately retaining Batch26 review blocker.
 
+
+
+## 2026-12-13 — Flutter TEST-APK packaging verified; Batch 26 remains blocked
+
+- Live start HEAD `9d977dc4bb4f3eeb59c3be31e688f5081bbd203e`; docs-only synchronization committed on `main`, no branch or PR created.
+- Verified Flutter run [48953108159](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108159) for code/test SHA `677a1279ba15889864b013c887ca507983e58ba9`: analysis, mobile tests, release-mode APK build, non-empty APK verification and upload all SUCCESS. Artifact [16608210815](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108159/artifacts/16608210815) is 25,676,103 bytes; ZIP digest `sha256:3ee011063087f2ddc3e81535a25ca071598d0b2329e42b3e4ee5662aa29fc149`. Build log reports app-release.apk 54.8 MB. Firebase production signing gate SKIPPED: test APK only, not production-signed.
+- Backend run [48953108302](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953108302) for the same content/test SHA passed 734 tests with 14 warnings and built the API image. Latest docs-only HEAD `9d977dc4bb4f3eeb59c3be31e688f5081bbd203e` has exact-head tests run [48953509434](https://github.com/snchat78-svg/AI-COMP/actions/runs/48953509434) SUCCESS.
+- No content, question IDs, taxonomy, app code, live DB, migration or candidate status changed in this work unit.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED. Batch 26 remains 40/40 independent reviewer decisions PENDING because official RBSE page images for printed pp.59–63 remain inaccessible. Batch 27 and Indian GK remain out of order.
+- Next: one supported normal HTTPS/PDF-viewer attempt for the official RBSE page images; if unavailable, document the result and remain blocked. No TLS bypass, mirror or alternate host.
+
