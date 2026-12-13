@@ -52,7 +52,7 @@ void main() {
     final guhilItems = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_history_major_dynasties_guhila_and_sisodia',
     );
-    expect(guhilItems.length, 12);
+    expect(guhilItems.length, 13);
     for (var number = 3; number <= 12; number++) {
       final id = 'HIS-GUH-${number.toString().padLeft(3, '0')}';
       final item = guhilItems.singleWhere((candidate) => candidate.oneLinerId == id);
