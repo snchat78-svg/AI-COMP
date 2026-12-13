@@ -26,8 +26,8 @@ void main() {
 
 
     final expected = <String, int>{
-      'catalog.rajasthan_history_ancient_history_kalibangan': 311,
-      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 57,
+      'catalog.rajasthan_history_ancient_history_kalibangan': 312,
+      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 58,
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
       'catalog.rajasthan_history_ancient_history_bairat': 12,
       'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
@@ -102,7 +102,7 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 907);
+    expect(parallel.length, 1047);
     expect(historyParallel.length, 166);
     expect(408 + historyParallel.length + parallel.length, 1621);
 
@@ -435,7 +435,7 @@ void main() {
     final items = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture',
     );
-    expect(items.length, 57);
+    expect(items.length, 58);
     for (var number = 49; number <= 57; number++) {
       final id = 'ch2_AHB-${number.toString().padLeft(3, '0')}';
       final item = items.singleWhere((candidate) => candidate.oneLinerId == id);
