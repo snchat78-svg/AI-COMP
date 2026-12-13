@@ -1,4 +1,13 @@
-**Latest snapshot:** **1,481 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 297, Economy 158. CSV references: 1,482 (one related-concept cross-reference). All remain NEEDS_REVIEW; no PYQs/live DB rows. 136/137 concepts have candidates; संत एवं संप्रदाय remains empty.
+**Latest snapshot:** **1,621 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 30 main topic groups and 147 concepts: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. The Rajasthan CSV ledger has 1,622 candidate references (one retained related-concept cross-reference). All candidates remain `NEEDS_REVIEW`; none are verified PYQs or confirmed live DB rows. All 147 offline concepts have direct candidate coverage. RBSE full-book batch `RBSE-HC-001–140` adds 140 questions; Chapter 4 now has 72 candidates including the preserved `RAC-DRESS-001–064`.
+
+## 2026-12-13 — RBSE Class X History and Culture of Rajasthan: full-book first pass
+
+- The user supplied the complete scanned RBSE Class X textbook PDF. Its contents list 11 chapters, printed pp.1–168. A chapter-spanning first-pass set of **140 new Hindi one-liner Q&A drafts** `RBSE-HC-001–140` was added; every row carries the official RBSE PDF URL and printed-page locator.
+- Chapter distribution (Ch.1–11): **10, 17, 10, 8, 13, 13, 8, 14, 10, 22, 15**. Chapter 4 adds eight p.64 questions while preserving all prior `RAC-DRESS-001–064`, bringing that concept to 72 candidates.
+- Bundle total: **1,621** (1,481 prior +140). Subject totals: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. Offline hierarchy: 147 concepts /30 main topic groups; each now has direct candidate coverage.
+- Ten new offline concept IDs were added: folk deities, other fairs, other painting styles, folk-art forms, folk songs, folk theatre, other folk dances, Rajasthani literature, tourist places and important personalities. These are in the offline catalogue and CSV but not yet seeded into the API-backed online topic list.
+- Exact question stems and IDs were compared against the prior 1,481 records and within this increment; no collisions found. All 140 remain `NEEDS_REVIEW`; this source pass is not independent reviewer approval or PYQ verification. Live DB `NOT_QUERIED`; migration 0038 unapplied; no DB writes.
+- Phase 6.56 remains `IN_PROGRESS`; 6.57 `PLANNED`; 6.58 and Phase 2.2 `BLOCKED`. Batch 27 / Phase 6.57 remain gated by the independent Batch 26 review and topic-completeness acceptance.
 
 ## 2026-12-13 — Batch 26 p.63 child-ornament completion (2 additional questions)
 
