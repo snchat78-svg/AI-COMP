@@ -28,6 +28,7 @@ class LocalQuestionBankDrafts {
   };
 
   /// Total bundled draft rows across all three offline Rajasthan assets.
+  // 1,621 offline drafts include the RBSE-HC-001–140 full-book increment.
   static const int totalCount = 1621;
 
   static Future<List<TopicOneLinerItem>>? _cachedAll;
