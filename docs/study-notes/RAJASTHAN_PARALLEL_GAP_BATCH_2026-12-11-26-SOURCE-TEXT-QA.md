@@ -1,3 +1,12 @@
+## 2026-12-13 — official page-image retry and exact-main CI evidence
+
+- Reopened the official RBSE textbook PDF through its indexed searchable representation; the Chapter 4 text is accessible again. This does not substitute for rendered page images.
+- Requested screenshots for zero-based PDF page indices 68–72 (printed pp.59–63); all five screenshot requests returned access errors. Direct HTTPS download of the official PDF also failed. **No page image was obtained and no visual or independent review decision was made.**
+- All 62 Batch 26 candidates `RAC-DRESS-001–062` remain `NEEDS_REVIEW`; all 62 worksheet decisions remain PENDING. The text-layer cross-check is not an approval. Batch 27 / Phase 6.57 remain gated.
+- Latest main HEAD `ea7ddd9e032ecfa7d05f8b56aea86207a0449a6a`: backend run [49070561449](https://github.com/snchat78-svg/AI-COMP/actions/runs/49070561449) passed pytest and API image build; Flutter run [49070561495](https://github.com/snchat78-svg/AI-COMP/actions/runs/49070561495) passed analysis, mobile tests, release test APK build, verification and upload.
+- Test APK artifact [16657937668](https://github.com/snchat78-svg/AI-COMP/actions/runs/49070561495/artifacts/16657937668): 25,680,747 bytes; SHA-256 `c08d100359d1c83732b8d39e1b54ab19d80e3f05e940ba80e7eecf462dabc955`. Firebase distributable-signing gate was skipped; this is not production-signed.
+- Live DB was not queried or modified. No candidate was promoted and no migration was applied.
+
 ## 2026-12-13 — RBSE pp.59–63: 22 additional text-layer cross-checked questions
 
 - Reopened the searchable text layer of the official RBSE PDF at its indexed representation. The Chapter 4 text explicitly supports the additional facts in `RAC-DRESS-041–062`; the full Hindi question-answer table is recorded in the canonical [traditional dress and ornaments topic note](rajasthan-art-culture/traditional-dress-and-ornaments.md).
