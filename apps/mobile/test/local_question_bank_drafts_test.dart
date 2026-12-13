@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1621);
-    expect(LocalQuestionBankDrafts.totalCount, 1621);
+    expect(items.length, 1695);
+    expect(LocalQuestionBankDrafts.totalCount, 1695);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -82,7 +82,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1621);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1695);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -101,10 +101,19 @@ void main() {
     final historyParallel = (jsonDecode(
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
+    final adhyayan = jsonDecode(
+      await rootBundle.loadString('assets/question_bank/rajasthan_adhyayan_class9_part1_drafts.json'),
+    ) as Map<String, dynamic>;
+    final adhyayanRows = (adhyayan['items'] as List).cast<Map<String, dynamic>>();
 
     expect(parallel.length, 1047);
     expect(historyParallel.length, 166);
-    expect(408 + historyParallel.length + parallel.length, 1621);
+    expect(adhyayanRows.length, 74);
+    expect(adhyayanRows.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(adhyayanRows.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(adhyayanRows.every((item) => (item['source_url'] as String).contains('Rajasthan-Adhyan-Bhag1.pdf')), isTrue);
+    expect(adhyayanRows.map((item) => item['one_liner_id']).toSet().length, 74);
+    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length, 1695);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {

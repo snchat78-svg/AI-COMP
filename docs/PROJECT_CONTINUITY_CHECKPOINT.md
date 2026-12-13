@@ -1,3 +1,19 @@
+## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan Adhyayan Part-I full-book first batch added)
+
+- Repository: `snchat78-svg/AI-COMP`, main branch only. New offline asset: `apps/mobile/assets/question_bank/rajasthan_adhyayan_class9_part1_drafts.json`; IDs `RADHYAN9-001–074`.
+- Source book: RBSE Class IX `Rajasthan Adhyayan Bhag-I`, 86-page PDF. Printed chapter ranges: historical background 1–26; physical environment 27–36; art/culture 37–46; economy 47–70; public administration 71–79; water conservation 80–84. PDF URL: https://rajras.in/wp-content/uploads/2016/11/Rajasthan-Adhyan-Bhag1.pdf
+- Source limitation: web PDF text extraction and contents were accessible, but local binary download and screenshot/page-image rendering failed in this runtime. Chapter-wise solution pages were used for secondary answer checks; do not describe this as full visual page-by-page review.
+- Added 74 Hindi Q&A drafts: chapter counts 15 / 13 / 11 / 14 / 12 / 9. Subject counts: History 19; Geography 27; Art & Culture 6; Economy 12; Polity & Administration 10. 39 existing DB-seeded concept IDs used; no new topics/concepts.
+- Exact normalized-stem and ID checks against the previous 1,621 offline candidates found zero collisions. Two close duplicates were excluded.
+- Offline bank count: 1,621 +74 = 1,695. New asset registered in pubspec/loader; Python and Flutter regression tests updated.
+- All 74 remain NEEDS_REVIEW; not VERIFIED, PYQs, Previous Exam records or quiz-eligible. Live DB NOT_QUERIED / NOT_APPLIED. No SQL or production DB write.
+- Dashboard, screens, layout, navigation, subject hierarchy and topic catalogue unchanged. Only question data, loader registration, tests and continuity/coverage docs changed.
+- Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED; 6.58 and 2.2 BLOCKED. Exact-head CI must be checked before claiming green.
+
+**NEXT ACTION:** inspect exact-head Python and Flutter CI. Keep this batch review-pending until independent textbook/page review is complete.
+
+---
+
 ## Latest handoff — 2026-12-13 (Phase 6.56; Class IX Rajasthan six-question pilot — corrected CI green; live DB not applied)
 
 - Repository: snchat78-svg/AI-COMP, main only. Current implementation commit: 5947daad921e3b662c4d80cc9953f1aeeb6f04d6.

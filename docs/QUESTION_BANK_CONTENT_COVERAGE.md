@@ -1,4 +1,12 @@
-**Latest snapshot:** **1,621 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 30 main topic groups and 147 concepts: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. The Rajasthan CSV ledger has 1,622 candidate references (one retained related-concept cross-reference). All candidates remain `NEEDS_REVIEW`; none are verified PYQs or confirmed live DB rows. All 147 offline concepts have direct candidate coverage. RBSE full-book batch `RBSE-HC-001–140` adds 140 questions; Chapter 4 now has 72 candidates including the preserved `RAC-DRESS-001–064`.
+## 2026-12-13 — RBSE Class IX Rajasthan Adhyayan Part-I: six-chapter One-Liner increment
+
+- Added 74 Hindi Q&A drafts `RADHYAN9-001–074` across six chapters: 15 / 13 / 11 / 14 / 12 / 9.
+- Existing-topic counts: History 19, Geography 27, Art & Culture 6, Economy 12, Polity & Administration 10. All use 39 existing database-seeded concept IDs. No subject or topic created.
+- Exact normalized-stem and ID checks against all previous 1,621 offline drafts found zero collisions; two similar questions were excluded.
+- Source: 86-page RBSE Class IX `Rajasthan Adhyayan Bhag-I` PDF. Web PDF text extraction and contents were available, but local binary download and visual page screenshots were not. Chapter-wise solutions were secondary checks; all rows remain NEEDS_REVIEW.
+- Offline bank total: **1,695**. No live DB query/write; no question promotion, PYQ or quiz admission. Dashboard/navigation/topic hierarchy unchanged. Audit: [Class IX Adhyayan batch](study-notes/RAJASTHAN_ADHYAYAN_CLASS9_PART1_FULL_BOOK_BATCH_2026-12-13.md).
+
+**Latest snapshot:** **1,695 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 30 main topic groups and 147 concepts: History 618, Geography 262, Polity & Administration 227, Art & Culture 418, Economy 170. The Rajasthan CSV ledger has 1,622 candidate references (one retained related-concept cross-reference). All candidates remain `NEEDS_REVIEW`; none are verified PYQs or confirmed live DB rows. All 147 offline concepts have direct candidate coverage. RBSE full-book batch `RBSE-HC-001–140` adds 140 questions; Chapter 4 now has 72 candidates including the preserved `RAC-DRESS-001–064`.
 
 ## 2026-12-13 — Class IX Rajasthan One-Liner input pilot (6 SQL-staged candidates)
 
