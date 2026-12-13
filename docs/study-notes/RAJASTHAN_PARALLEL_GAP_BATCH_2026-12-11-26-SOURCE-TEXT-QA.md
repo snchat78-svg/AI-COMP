@@ -1,3 +1,15 @@
+## 2026-12-13 — final pp.59–63 retrieval retry, 64-item gate and exact-head regression repair
+
+- Rechecked the official RBSE Class X *History and Culture of Rajasthan* PDF through the supported indexed searchable-text representation. The source identity/Chapter 4 text remain discoverable, but the supported viewer still failed to render zero-based PDF pages 68–72 (printed pp.59–63); the direct official HTTPS PDF download also failed. The NDLI catalogue identifies RBSE as the content provider, but its embedded viewer did not expose readable page images here. No third-party mirror, TLS bypass, or alternate-host copy was used.
+- **Visual-review result: BLOCKED / zero images / zero item decisions.** All 64 candidates RAC-DRESS-001–064 remain NEEDS_REVIEW; the independent reviewer worksheet remains PENDING for all 64. Searchable text and page-fragment checks are not visual inspection or independent approval.
+- The latest official text-layer-only increment remains limited to printed p.63: RAC-DRESS-063–064 cover children's hansuli, hand/leg kade, moti/loong and the name kaddulya before the p.63 footer. The subsequent najarya and solid-gold murki lines are on printed p.64 and remain excluded.
+- **Exact-head CI result on prior content HEAD** e08dac44b537011602c22f14095c2bbe7f06bdec: backend run [49077853852](https://github.com/snchat78-svg/AI-COMP/actions/runs/49077853852) failed with **734 passed / 1 failed** because the study-notes snapshot README still had the prior 1,479-row count; Flutter run [49077853895](https://github.com/snchat78-svg/AI-COMP/actions/runs/49077853895) had clean flutter analyze but **53 passed / 6 failed**, all caused by the local loader still expecting 1,479 while assets contained 1,481. No APK was produced from that Flutter run.
+- Fixed the two observed regressions directly on main: loader totalCount now equals 1,481 (commit [31a17a9](https://github.com/snchat78-svg/AI-COMP/commit/31a17a99a02e6d9df1c0d4306e22a91d3914cf7d)); study-notes README now records Batch 26 = 64 and current subject totals/counts (commit [f562d48](https://github.com/snchat78-svg/AI-COMP/commit/f562d487cc2bb1eac85343920e9baed3276bfa1d)). Exact-head backend/Flutter CI must be rerun on the final documentation/checkpoint SHA before this repair is called validated.
+- Live DB remains NOT_QUERIED; migration 0038 remains unapplied; no draft was promoted, no PYQ admission changed and no phase gate was cleared.
+
+**Next action:** validate the final main HEAD with backend and Flutter CI; then resume the same single blocker—supported access to official printed pp.59–63 images and separate item-by-item/topic-completeness review. Do not start Batch 27 or Phase 6.57 until the 64-item gate has independent sign-off.
+
+---
 ## 2026-12-13 — Batch 26 p.63 child-ornament completion and page-boundary clarification
 
 - Added two Hindi review drafts, `RAC-DRESS-063–064`, under the same Traditional Dress & Ornaments concept. Official searchable text immediately before the printed p.63 footer supports: (063) hansuli at the neck, kade on hands/legs and moti/loong in ears; (064) the name `kaddulya` for the children's hand/leg kade.
