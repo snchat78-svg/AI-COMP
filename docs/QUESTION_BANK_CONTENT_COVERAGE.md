@@ -1,8 +1,16 @@
+**Latest snapshot:** **1,479 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 28 topic groups and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 295, Economy 158. CSV references: 1,480 (one related-concept cross-reference). All remain NEEDS_REVIEW; no PYQs/live DB rows. 136/137 concepts have candidates; संत एवं संप्रदाय remains empty.
+
+## 2026-12-13 — Batch 26 RBSE pp.59–63: 22 additional questions
+
+Added `RAC-DRESS-041–062` to the existing Traditional Dress & Ornaments concept using the official RBSE searchable text for Chapter 4, printed pp.59–63 (p.64 excluded). New facts and exact section/page locators are in [the topic note](study-notes/rajasthan-art-culture/traditional-dress-and-ornaments.md) and [the source-text QA addendum](study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). Exact IDs and normalized stems were compared with the previous 1,457 candidates and the new 22; zero collisions. All new records remain NEEDS_REVIEW. The PDF screenshot requests and standard HTTPS download failed, so visual review and independent approval remain pending.
+
+**Latest snapshot:** 1,479 unique Hindi Q&A drafts across 5 subjects, 28 topic groups and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 295, Economy 158. CSV references: 1,480 (one related-concept cross-reference). Candidate-bearing concepts: 136/137. All records remain NEEDS_REVIEW; live DB NOT_QUERIED.
+
 ## 2026-12-13 — सीमेंट उद्योग में 6 आधिकारिक-स्रोत प्रश्न
 
 Existing Rajasthan Economy → Minerals & Industry → Cement Industry concept में छह अलग Hindi Q&A candidates `RECO-CEM-001–006` जोड़े गए। स्रोत: Rajasthan Government, Department of Mines & Geology, “Limestone” section, paragraphs 1–2; page footer last updated 03-12-2026. Plant count/capacity/rank facts are date-stamped; “40+ plants” is explicitly future potential, not an existing count. Existing concept ID reused; exact/normalized-stem and ID collision scan against all 1,451 prior rows plus this batch found zero collisions. The concept now has 10 drafts; all six additions remain NEEDS_REVIEW. [Question/source/duplicate audit](study-notes/RAJASTHAN_CEMENT_INDUSTRY_INCREMENT_2026-12-13.md).
 
-**Latest offline snapshot:** 1,457 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topics and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 273, Economy 158. CSV references: 1,458 concept references (one retained RGEO-011 related-concept cross-reference). All remain NEEDS_REVIEW; no PYQs/live DB rows. 136/137 concepts have candidates; संत एवं संप्रदाय remains empty. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
+**Latest offline snapshot:** 1,479 unique Hindi Q&A draft candidates across 5 Rajasthan subjects, 28 main topics and 137 concepts: History 574, Geography 235, Polity & Administration 217, Art & Culture 295, Economy 158. CSV references: 1,480 concept references (one retained RGEO-011 related-concept cross-reference). All remain NEEDS_REVIEW; no PYQs/live DB rows. 136/137 concepts have candidates; संत एवं संप्रदाय remains empty. Phase 6.56 IN_PROGRESS; 6.57 PLANNED; 6.58/2.2 BLOCKED.
 
 ## 2026-12-12 — गुहिल–सिसोदिया वंश में 10 प्रश्नों का विस्तार
 

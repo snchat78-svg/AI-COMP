@@ -2,13 +2,13 @@
 
 **Canonical concept:** `catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments`  
 **Hierarchy:** राजस्थान कला एवं संस्कृति → भाषा, जनजातियाँ एवं परंपराएँ → पारंपरिक वेशभूषा एवं आभूषण  
-**Current state:** 40 source-located Hindi Q&A drafts; all `NEEDS_REVIEW`. Searchable RBSE text cross-check completed for all 40; visual page-image review and independent reviewer sign-off remain pending. यह first-pass expansion है, पूर्ण या independently approved topic नहीं।
+**Current state:** 62 source-located Hindi Q&A drafts; all `NEEDS_REVIEW`. Searchable RBSE text cross-check completed for all 62; visual page-image review and independent reviewer sign-off remain pending. यह first-pass expansion है, पूर्ण या independently approved topic नहीं।
 
-**2026-12-12 review-gate refresh:** the official PDF's indexed searchable text was accessible again, but screenshot requests for PDF pages 68–72 (printed pp.59–63) and the standard direct HTTPS download still failed. This remains text-only evidence, not visual QA. All 40 drafts remain `NEEDS_REVIEW`; the independent worksheet remains PENDING. See the [latest access and gate record](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
+**2026-12-12 review-gate refresh:** the official PDF's indexed searchable text was accessible again, but screenshot requests for PDF pages 68–72 (printed pp.59–63) and the standard direct HTTPS download still failed. This remains text-only evidence, not visual QA. All 64 drafts remain `NEEDS_REVIEW`; the independent worksheet remains PENDING. See the [latest access and gate record](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md).
 
 ## Primary source
 
-Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, Chapter 4, “Costumes and Ornaments of Rajasthan”, printed pp.59–63 for the current 40 candidate evidence locators. Official PDF: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
+Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Class X, Chapter 4, “Costumes and Ornaments of Rajasthan”, printed pp.59–63 for all 62 candidate evidence locators. Official PDF: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
 
 नीचे हर item के साथ मुद्रित पृष्ठ और subsection locator दर्ज है। PDF का searchable text layer उपलब्ध था, लेकिन इस रन में PDF page-image/screenshot retrieval पर access error आया; visual QA लंबित है। Independent reviewer approval या exam-specific syllabus mapping का दावा नहीं है।
 
@@ -57,21 +57,50 @@ Rajasthan Board of Secondary Education, *History and Culture of Rajasthan*, Clas
 | RAC-DRESS-039 | राजस्थान में पुरुषों के कान और हाथों में पहने जाने वाले आभूषणों के उदाहरण क्या हैं? | कानों में मुर्कियाँ, लौंग, झाले और छेलकड़ी; हाथों में बाजूबंद, कड़ा और नरमुख। |
 | RAC-DRESS-040 | बच्चों के पैरों में घुँघरू लगी पतली साँगली को क्या कहा जाता है? | झाँझरिया या झाँझरी; इसे पैजन्नी भी कहा गया है। |
 
+## 2026-12-13 — RBSE printed pp.59–63: 22 additional text-cross-checked candidates
+
+The official RBSE searchable PDF text was reopened through its indexed source representation. Added 24 non-duplicate Hindi Q&A candidates `RAC-DRESS-041–062` under the same concept. The item locators are: 041–043 p.59; 044–046 p.60; 047–049 p.61; 050–058 p.62; 059–062 p.63. The source lines support these candidate answers; exact page/source locator metadata is regression-tested. No rendered page image was obtained: requests for PDF p.69–73 (zero-based indices 68–72) and the normal direct HTTPS download failed. Thus this is AI-assisted text-layer verification only; all 64 remain `NEEDS_REVIEW` and independent reviewer worksheet decisions remain PENDING.
+
+| ID | प्रश्न | सीधा उत्तर |
+|---|---|---|
+| RAC-DRESS-041 | मुगल संपर्क के बाद राजस्थानी पगड़ी के किन नामांकित रूपों का उल्लेख मिलता है? | अटापटी अमरशाही, उदयशाही, खंजरशाही, शिवशाही, विजयशाही और शाहजहानी। |
+| RAC-DRESS-042 | पगड़ी को चमकदार बनाने के लिए किन सजावटी अलंकरणों का उपयोग किया जाता था? | तुर्रे, सरपेच, बालाबंदी, धुगधुगी, गोसपेच, पचेवाड़ी, लटकन और फतेपेच। |
+| RAC-DRESS-043 | पाठ्यपुस्तक में उच्च वर्ग के लोगों द्वारा बाँधे जाने वाले दो नाम कौन-से दिए गए हैं? | चीरा और फेंटा। |
+| RAC-DRESS-044 | सर्दियों की अंगरखियों के भीतर किस सामग्री की भराई की जाती थी? | रुई (कपास) से। |
+| RAC-DRESS-045 | सर्दियों में कंधों पर डाले जाने वाले तीन वस्त्र कौन-से बताए गए हैं? | खेस, शॉल और पामड़ी। |
+| RAC-DRESS-046 | पाश्चात्य पोशाकों के व्यापक प्रचलन के बावजूद राजस्थान की कौन-सी पोशाक अपनी पहचान बनाए हुए है? | जोधपुरी कोट। |
+| RAC-DRESS-047 | पोमचा, लहरिया और चुनरी के अतिरिक्त पाठ्यपुस्तक में रंगाई की किन अन्य शैलियों का उल्लेख है? | चौकड़ी, चौकड़ी का जाल, पतंगा और धनक। |
+| RAC-DRESS-048 | जयपुर के रंगरेज और नीलगरों द्वारा रंगे जाने वाले ‘राजशाही’ लहरिया की पहचान क्या बताई गई है? | इसमें चमकीली गुलाबी धारियाँ होती थीं। |
+| RAC-DRESS-049 | ‘समुद्र लहर’ नामक लहरिया की धारियाँ अन्य लहरिया की तुलना में कैसी होती हैं? | कुछ अधिक चौड़ी। |
+| RAC-DRESS-050 | पिपाड़, जोधपुर और पाली में बड़े एवं उभरे हुए छपाई पैटर्नों में कौन-से रंग प्रमुख बताए गए हैं? | लाल, काला, नीला और हरा। |
+| RAC-DRESS-051 | आहड़ और भीलवाड़ा में चुंदड़ी की छपाई मुख्यतः किन रंगों में की जाती है? | लाल और काले रंग में। |
+| RAC-DRESS-052 | सांगानेर की छपाई-शैली में छिपा कारीगरों का विशेष योगदान किससे जुड़ा बताया गया है? | सुंदर, सौम्य और आकर्षक रंगों के प्रयोग से। |
+| RAC-DRESS-053 | मारवाड़ का कौन-सा स्वदेशी वस्त्र सर्वोत्तम माना जाता था और किन नगरों में विशेष रूप से बनाया जाता था? | टुकरी; जालोर और मारोठ में। |
+| RAC-DRESS-054 | कपड़े से आकृति काटकर दूसरे कपड़े पर सजावटी रूप में लटकाने की विधि को क्या कहा गया है? | छतापटी (Chatapati)। |
+| RAC-DRESS-055 | सीकर और झुंझुनूं की महिलाएँ लाल गोटे वाली ओढ़नियों पर किन आकृतियों की कढ़ाई करती थीं? | ऊँट, मोर, बैल, हाथी और घोड़े। |
+| RAC-DRESS-056 | वस्त्रों की सजावटी कढ़ाई में किन तीन धागों/सामग्रियों का उल्लेख मिलता है? | रेशम, कलाबूत और चाँदी के धागे। |
+| RAC-DRESS-057 | पूर्वी और दक्षिणी राजस्थान में जटिल कढ़ाई के लिए किन टाँक विधियों का उल्लेख है? | रिवर्स बैक स्टिच, चेन स्टिच और लंबे-छोटे टाँकों की विधि। |
+| RAC-DRESS-058 | उत्तर-पश्चिम राजस्थान में लाल-काले वस्त्रों को चमकदार बनाने के लिए किस प्रकार की सजावट की जाती थी? | रेशम के मोटे टाँकों से कढ़ाई करके बीच-बीच में काँच के टुकड़े लगाए जाते थे। |
+| RAC-DRESS-059 | कम संपन्न महिलाएँ किन धातुओं से बने आभूषण पहनती थीं? | कांसा, पीतल और ताँबा; हाथीदाँत के आभूषण भी प्रचलित थे। |
+| RAC-DRESS-060 | ओसियां, नागदा, दिलवाड़ा और कुंभलगढ़ की मूर्तियों से किन आभूषण-रूपों के उदाहरण मिलते हैं? | कुंडल, हार, बाजूबंद, चूड़ियाँ, नूपुर और मुद्रिकाएँ। |
+| RAC-DRESS-061 | नाक के आभूषणों के लिए कौन-कौन से स्थानीय नाम सूचीबद्ध हैं? | नथ, बेसर, बारी, बोगली, कांटा, चूनी, चोप और भँवरकड़ी। |
+| RAC-DRESS-062 | पैरों में पहने जाने वाले आभूषणों में किन नामों का उल्लेख है? | कड़ा, लंगर, पायल, पायजेब, घुँघरू, नूपुर, झाँझर और नेवरी। |
+
 ## Source-text QA and visual review gate
 
-All 40 Q→A entries were cross-checked against the searchable Chapter 4 text with no clear text/source contradiction found in this AI-assisted pass. Locator map: IDs 001–009 printed p.59; 010–014 p.60; 015–023 p.61; 024–030 p.62; 031–040 p.63. The six corresponding PDF screenshots and direct download were inaccessible, so page-image inspection and independent human sign-off remain outstanding. See [Batch 26 source-text QA report](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). All entries remain `NEEDS_REVIEW`.
+All 64 Q→A entries were cross-checked against the searchable Chapter 4 text with no clear text/source contradiction found in this AI-assisted pass. Locator map: IDs 001–009 and 041–043 printed p.59; 010–014 and 044–046 p.60; 015–023 and 047–049 p.61; 024–030 and 050–058 p.62; 031–040 and 059–062 p.63. The screenshots for zero-based PDF page indices 68–72 and direct download were inaccessible, so page-image inspection and independent human sign-off remain outstanding. See [Batch 26 source-text QA report](../RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). All entries remain `NEEDS_REVIEW`.
 
 ## Coverage checklist
 
 - **पुरुषों की वेशभूषा:** धोती-पछेवड़ा, अंगरखी, पगड़ी, पेशागत/मौसमी पगड़ी और पगड़ी का महत्व — first-pass covered.
 - **महिलाओं की वेशभूषा:** घाघरा/लहंगा, कुर्ती-काँचली, चुंदड़ी और लहरिया — first-pass covered.
-- **वस्त्र उद्योग:** कारखाने, रंगरेज/नीलगर, पोमचा, लहरिया/मोठड़ा, बंधेज, अजरख, बगरू, अकोला, गोटा और पैचवर्क — first-pass covered.
-- **आभूषण:** प्राचीन साक्ष्य, शुंग काल, सिर/गले/कान/हाथ/कमर, दाँत, पुरुष और बच्चों के कुछ आभूषण — first-pass covered.
-- **अभी शेष:** स्थानीय/क्षेत्रीय नामों की अन्य विविधताएँ, शिल्पकार समुदाय और तकनीक, वस्तु/चित्र-साक्ष्य, समकालीन प्रयोग, topic completeness matrix, independent source verification और exam-specific syllabus mapping.
+- **वस्त्र उद्योग:** कारखाने, रंगरेज/नीलगर, पोमचा, लहरिया/मोठड़ा, अतिरिक्त रंगाई रूप, राजशाही/समुद्र लहर, क्षेत्रीय छपाई, अजरख, बगरू, अकोला, टुकरी, छतापटी, गोटा और पैचवर्क — first-pass covered.
+- **आभूषण:** प्राचीन साक्ष्य, शुंग काल, सिर/गले/कान/नाक/हाथ/कमर/पैर, दाँत, पुरुष और बच्चों के कुछ आभूषण — first-pass covered.
+- **अभी शेष:** स्थानीय/क्षेत्रीय नामों की अन्य विविधताएँ, शिल्पकार समुदाय और तकनीक की गहराई, समकालीन प्रयोग, topic completeness matrix, स्वतंत्र स्रोत-समीक्षा, readable page-image inspection और exam-specific syllabus mapping.
 
 ## Review cautions
 
-1. सभी 40 items offline candidates हैं और `NEEDS_REVIEW` रहेंगे; इन्हें verified records या PYQs के रूप में प्रदर्शित न करें।
+1. सभी 62 items offline candidates हैं और `NEEDS_REVIEW` रहेंगे; इन्हें verified records या PYQs के रूप में प्रदर्शित न करें।
 2. यह RBSE पाठ्यपुस्तक का संदर्भ है; इससे हर जिले में वर्तमान प्रचलन या किसी विशेष भर्ती परीक्षा के syllabus की पुष्टि नहीं होती।
 3. पुस्तक की exercise matching table में वर्णनात्मक आभूषण सूची से स्पष्ट असंगति दिखती है। इस batch में उस table के बजाय मुद्रित pp.63–64 के descriptive paragraphs का उपयोग किया गया है।
 4. PDF text extraction हुआ, पर page images का visual inspection नहीं हो सका। Human reviewer spelling/transliteration, page images और तथ्यात्मक अर्थ जाँचे।
@@ -79,4 +108,4 @@ All 40 Q→A entries were cross-checked against the searchable Chapter 4 text wi
 
 ## Next review action
 
-इन 40 drafts की RBSE page images के साथ independent review और topic-completeness assessment करें। इसके बाद राजस्थान का एकमात्र शेष खाली concept “संत एवं संप्रदाय” लें।
+इन 62 drafts की RBSE page images के साथ independent review और topic-completeness assessment करें। इसके बाद राजस्थान का एकमात्र शेष खाली concept “संत एवं संप्रदाय” लें।

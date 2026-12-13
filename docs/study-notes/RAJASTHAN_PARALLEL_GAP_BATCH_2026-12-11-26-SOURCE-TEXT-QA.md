@@ -1,3 +1,54 @@
+## 2026-12-13 — RBSE pp.59–63: 22 additional text-layer cross-checked questions
+
+- Reopened the searchable text layer of the official RBSE PDF at its indexed representation. The Chapter 4 text explicitly supports the additional facts in `RAC-DRESS-041–062`; the full Hindi question-answer table is recorded in the canonical [traditional dress and ornaments topic note](rajasthan-art-culture/traditional-dress-and-ornaments.md).
+- Added facts beyond the original 40 drafts: Mughal-era turban styles and adornments; upper-class cheera/phenta; winter angarkhi filling and shoulder garments; Jodhpuri coat; additional dye forms; Rajashahi/Samudra Lahar; regional printing colours; Sanganer printing; Tukari/Chatapati; Gota motifs and embroidery techniques; north-western textile decoration; and further ornament materials, sculptural forms, nose/feet ornaments and children's protective neck ornament.
+- Item locator groups: 041–043 → printed p.59; 044–046 → p.60; 047–049 → p.61; 050–058 → p.62; 059–062 → p.63. The PDF URL fragment is the PDF's 1-based page = printed page + 10.
+- Duplicate check against the complete earlier 1,457-row bundle and within the new 22 records found no exact ID or normalized-stem collision. All questions reuse the same canonical concept and official HTTPS RBSE source; all remain `NEEDS_REVIEW`.
+- The opened PDF text contains these statements in its searchable text layer (official URL below), but screenshots for zero-based PDF page indices 68–72 and the normal direct HTTPS download still failed. No rendered-page image was obtained; no visual QA or independent human decision is claimed.
+- Batch 26 independent-review worksheet is extended to 62 items, all PENDING. Live DB was not queried or modified.
+
+Official source: Rajasthan Board of Secondary Education, Class X, *History and Culture of Rajasthan*, Chapter 4, “Costumes and Ornaments of Rajasthan”: https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf
+
+| ID range | Printed page/section | Text-layer cross-check |
+|---|---|---|
+| 041–043 | p.59, Men’s Clothing | Mughal-era turban names; turban adornments; cheera and phenta |
+| 044–046 | p.60, Men’s Clothing | Cotton-stuffed winter angarkhi; khes/shawl/pamdi; Jodhpuri coat |
+| 047–049 | p.61, Textile Industry | Additional dye forms; Rajashahi bright-pink stripes; broader Samudra Lahar stripes |
+| 050–057 | p.62, Printing/Embroidery | Pali/Jodhpur/Pipad colours; Ahar/Bhilwara chunri; Sanganer printing; Tukari; Chatapati; Gota motifs; embroidery material and stitches |
+| 058 | p.62, Embroidery | Thick silk stitches and glass fragments used to brighten red-black cloth |
+| 059–062 | p.63, Ornaments | Ornament materials, sculptural forms, nose/feet ornaments |
+
+### Independent reviewer worksheet extension — all decisions pending
+
+Use this addendum worksheet after the corresponding official page images are readable. Record an independent decision for every question and note any correction; text-layer alignment is not final approval.
+
+| Candidate | Printed page | Independent decision | Reviewer note / correction |
+|---|---:|---|---|
+| RAC-DRESS-041 | 59 | PENDING | — |
+| RAC-DRESS-042 | 59 | PENDING | — |
+| RAC-DRESS-043 | 59 | PENDING | — |
+| RAC-DRESS-044 | 60 | PENDING | — |
+| RAC-DRESS-045 | 60 | PENDING | — |
+| RAC-DRESS-046 | 60 | PENDING | — |
+| RAC-DRESS-047 | 61 | PENDING | — |
+| RAC-DRESS-048 | 61 | PENDING | — |
+| RAC-DRESS-049 | 61 | PENDING | — |
+| RAC-DRESS-050 | 62 | PENDING | — |
+| RAC-DRESS-051 | 62 | PENDING | — |
+| RAC-DRESS-052 | 62 | PENDING | — |
+| RAC-DRESS-053 | 62 | PENDING | — |
+| RAC-DRESS-054 | 62 | PENDING | — |
+| RAC-DRESS-055 | 62 | PENDING | — |
+| RAC-DRESS-056 | 62 | PENDING | — |
+| RAC-DRESS-057 | 62 | PENDING | — |
+| RAC-DRESS-058 | 62 | PENDING | — |
+| RAC-DRESS-059 | 63 | PENDING | — |
+| RAC-DRESS-060 | 63 | PENDING | — |
+| RAC-DRESS-061 | 63 | PENDING | — |
+| RAC-DRESS-062 | 63 | PENDING | — |
+
+**Gate:** all 62 candidates remain `NEEDS_REVIEW`. Readable official page images, independent item decisions, corrections and topic-completeness approval are still required before Batch 26 can clear. No Batch 27 or Phase 6.57.
+
 ## 2026-12-12 — indexed PDF text available; page-image gate still blocked
 
 - A fresh supported open of the official RBSE PDF's indexed/cached text representation succeeded and exposed the searchable Chapter 4 text around printed pp.59–63. This confirms the text-layer cross-check can be revisited; it does **not** provide rendered page images or visual evidence.
@@ -44,7 +95,7 @@ No clear contradiction between the current Q→A wording and the searchable text
 
 ## Limits and pending gates
 
-1. The six relevant printed-page screenshots were requested from the PDF tool for PDF pages corresponding to printed pp.59–64. Every screenshot request returned an access error. A direct PDF download attempt also failed. The NDLI catalog entry confirms this is a 179-page English Class X textbook supplied by the Board of Secondary Education, Rajasthan, but its embedded viewer did not expose page images in this runtime.
+1. The five relevant printed-page screenshots were requested from the PDF tool for PDF pages corresponding to printed pp.59–63. Every screenshot request returned an access error. A direct PDF download attempt also failed. The NDLI catalog entry confirms this is a 179-page English Class X textbook supplied by the Board of Secondary Education, Rajasthan, but its embedded viewer did not expose page images in this runtime.
 2. Therefore no visual inspection of page layout, diagrams, spelling in the page image, or the ornament illustration has been completed.
 3. No independent human reviewer sign-off, exam-specific recruitment syllabus mapping, live DB query/import, production migration, verified-question promotion or PYQ claim is made.
 4. All 40 candidates remain `NEEDS_REVIEW`. No question, answer, ID, status, taxonomy, asset count or live data was changed during this QA pass.

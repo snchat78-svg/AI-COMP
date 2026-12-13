@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1457);
-    expect(LocalQuestionBankDrafts.totalCount, 1457);
+    expect(items.length, 1479);
+    expect(LocalQuestionBankDrafts.totalCount, 1479);
 
     final expected = <String, int>{
       'catalog.rajasthan_history_ancient_history_kalibangan': 311,
@@ -72,7 +72,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1457);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1479);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -92,9 +92,9 @@ void main() {
       await rootBundle.loadString('assets/question_bank/rajasthan_history_parallel_drafts.json'),
     ) as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 883);
+    expect(parallel.length, 905);
     expect(historyParallel.length, 166);
-    expect(408 + historyParallel.length + parallel.length, 1457);
+    expect(408 + historyParallel.length + parallel.length, 1479);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
@@ -108,7 +108,7 @@ void main() {
     expect(subjectCounts, {
       'राजस्थान भूगोल': 235,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 217,
-      'राजस्थान कला एवं संस्कृति': 273,
+      'राजस्थान कला एवं संस्कृति': 295,
       'राजस्थान अर्थव्यवस्था': 158,
     });
 
@@ -150,7 +150,7 @@ void main() {
         for (var n = 1; n <= 2; n++) 'RAC-MEE-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
         for (var n = 1; n <= 2; n++) 'RAC-GAR-${n.toString().padLeft(3, '0')}': 'sje.rajasthan.gov.in',
         for (var n = 1; n <= 18; n++) 'RECO-PF-${n.toString().padLeft(3, '0')}': 'finance.rajasthan.gov.in',
-        for (var n = 1; n <= 40; n++) 'RAC-DRESS-${n.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
+        for (var n = 1; n <= 62; n++) 'RAC-DRESS-${n.toString().padLeft(3, '0')}': 'rajeduboard.rajasthan.gov.in',
         for (var n = 1; n <= 4; n++) 'RLOC-${n.toString().padLeft(3, '0')}': 'foundation.rajasthan.gov.in',
         for (var n = 1; n <= 4; n++) 'RARG-${n.toString().padLeft(3, '0')}': 'environment.rajasthan.gov.in',
         for (var n = 1; n <= 3; n++) 'REPL-${n.toString().padLeft(3, '0')}': 'foundation.rajasthan.gov.in',
@@ -195,22 +195,22 @@ void main() {
     expect(childCommission['source_evidence'], contains('23 February 2010'));
 
     final dressOrnaments = parallel.where((item) => item['concept_id'] == 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments').toList();
-    expect(dressOrnaments.length, 40);
+    expect(dressOrnaments.length, 62);
 
     // Batch 26: keep the printed-book page locator and the PDF's 1-based page
     // fragment aligned. In this source PDF, the PDF page is printed page + 10.
-    for (var number = 1; number <= 40; number++) {
+    for (var number = 1; number <= 62; number++) {
       final candidateId = 'RAC-DRESS-${number.toString().padLeft(3, '0')}';
       final candidate = dressOrnaments.singleWhere(
         (item) => item['one_liner_id'] == candidateId,
       );
-      final printedPage = number <= 9
+      final printedPage = number <= 9 || (number >= 41 && number <= 43)
           ? 59
-          : number <= 14
+          : (number >= 10 && number <= 14) || (number >= 44 && number <= 46)
               ? 60
-              : number <= 23
+              : (number >= 15 && number <= 23) || (number >= 47 && number <= 49)
                   ? 61
-                  : number <= 30
+                  : (number >= 24 && number <= 30) || (number >= 50 && number <= 58)
                       ? 62
                       : 63;
       expect(
@@ -230,6 +230,24 @@ void main() {
       );
     }
     expect(dressOrnaments.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    final addendumAnswers = <String, String>{
+      'RAC-DRESS-041': 'अटापटी अमरशाही, उदयशाही, खंजरशाही, शिवशाही, विजयशाही और शाहजहानी।',
+      'RAC-DRESS-044': 'रुई (कपास) से।',
+      'RAC-DRESS-047': 'चौकड़ी, चौकड़ी का जाल, पतंगा और धनक।',
+      'RAC-DRESS-048': 'इसमें चमकीली गुलाबी धारियाँ होती थीं।',
+      'RAC-DRESS-053': 'टुकरी; जालोर और मारोठ में।',
+      'RAC-DRESS-054': 'छतापटी (Chatapati)।',
+      'RAC-DRESS-058': 'रेशम के मोटे टाँकों से कढ़ाई करके बीच-बीच में काँच के टुकड़े लगाए जाते थे।',
+      'RAC-DRESS-061': 'नथ, बेसर, बारी, बोगली, कांटा, चूनी, चोप और भँवरकड़ी।',
+      'RAC-DRESS-062': 'कड़ा, लंगर, पायल, पायजेब, घुँघरू, नूपुर, झाँझर और नेवरी।',
+    };
+    for (final entry in addendumAnswers.entries) {
+      final item = dressOrnaments.singleWhere((candidate) => candidate['one_liner_id'] == entry.key);
+      expect(item['answer_text'], entry.value);
+      expect(item['verification_status'], 'NEEDS_REVIEW');
+      expect(item['source_evidence'], contains('आधिकारिक searchable PDF text से मिलान किया'));
+    }
+
     expect(dressOrnaments.singleWhere((item) => item['one_liner_id'] == 'RAC-DRESS-021')['answer_text'],
       'एक ओर तिरछी धारियाँ लहरिया कहलाती हैं; दोनों ओर से आकर एक-दूसरे को काटने वाली धारियाँ मोठड़ा कहलाती हैं।');
     expect(dressOrnaments.singleWhere((item) => item['one_liner_id'] == 'RAC-DRESS-014')['answer_text'], 'सिलाई, रंगाई और छपाई।');

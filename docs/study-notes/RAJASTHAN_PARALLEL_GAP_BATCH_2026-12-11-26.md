@@ -1,3 +1,12 @@
+## 2026-12-13 — Batch 26 addendum: 22 additional RBSE pp.59–63 questions
+
+Extended the same existing traditional-dress-and-ornaments concept from 40 to **62** Hindi source-attributed candidates by adding `RAC-DRESS-041–062`. The 22 facts cover turban styles and adornments; winter garments; Jodhpuri coat; dye/printing styles; textile production and embroidery techniques; and additional ornaments. Source: official RBSE Class X *History and Culture of Rajasthan*, Chapter 4, searchable text at printed pp.59–63. New locator groups: 041–043 p.59; 044–046 p.60; 047–049 p.61; 050–058 p.62; 059–062 p.63. The official PDF text claims were cross-checked, but page images for zero-based PDF page indices 68–72 remain unavailable through screenshot/direct HTTPS; there is no visual QA or independent approval. All 62 remain NEEDS_REVIEW; the two following printed-p.64 facts were excluded from this scope.
+
+- Duplicate scan against the previous 1,457-question inventory plus new candidates: zero exact ID and normalized question-stem collisions.
+- The new 22 rows remain part of the same Batch 26 work, not Batch 27; no new taxonomy, content lane, database row or migration.
+- Offline inventory after this addition: **1,479** unique candidates: History 574, Geography 235, Polity & Administration 217, Art & Culture 295, Economy 158. Three assets: 408 + 166 + 905. Coverage CSV references: **1,480**; concept count remains 137, with 136 candidate-bearing concepts.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED; 6.58 and 2.2 BLOCKED. Keep Batch 27 and Phase 6.57 gated.
+
 # Rajasthan parallel gap batch 26 — traditional dress and ornaments
 
 **Date:** 2026-12-11  
