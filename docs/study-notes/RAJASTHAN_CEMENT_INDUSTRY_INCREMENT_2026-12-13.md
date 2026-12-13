@@ -23,7 +23,7 @@ URL: https://mines.rajasthan.gov.in/dmgcms/page?menuName=7mNDHM7a6lMXQWl3OsFRH0%
 
 Exact HTML locators:
 - Paragraph 1: total districts containing cement-grade limestone (25 out of 33) and the list of nine important districts.
-- Paragraph 2: current major cement-plant count (23), annual installed capacity (55 million tonnes), potential for more than 40 additional major plants in Jaisalmer, Chittorgarh, Nagaur and Jhunjhunu, and the State's reported national cement-production rank.
+- Paragraph 2: current major cement-plant count (23), annual installed capacity (55 million tonnes), potential to establish more than 40 major cement plants in Jaisalmer, Chittorgarh, Nagaur and Jhunjhunu, and the State's reported national cement-production rank.
 - Footer: “Last Update 03-12-2026”.
 
 The 23-plant count, 55 Mt annual capacity and production-rank statement are explicitly tied to the page's 03-12-2026 update snapshot. “More than 40” is a development potential, not an operational plant count. The page reports 21,660 million tonnes of limestone of all grades, but this fact is deliberately **not** converted to a question: Rajasthan Foundation separately reports a different limestone reserve figure (2.5 billion tonnes) in its Cement page, and scopes/date bases have not been reconciled.
