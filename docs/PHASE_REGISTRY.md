@@ -1,4 +1,18 @@
-## Latest handoff — 2026-12-13 (Phase 6.56; official page-image retry completed; Batch 26 review gate BLOCKED)
+## Latest handoff — 2026-12-13 (Phase 6.56; RBSE full-book 140-question batch committed; review gates unchanged)
+
+- Repository: `snchat78-svg/AI-COMP`, `main` only. Latest data commits: RBSE question asset `ee0c1a86e1cbecf14cd4aab993f1621901450058`; offline topic catalogue `de6e3706900683634d3dbb2aaa11c0e7b36d3b3a`; loader counter `05275f196e7f419582a2e5f934c562618f0e612e`; regression tests `74561d88b58dce258542a2aba4dd9746a51b4abe`; unique-ID total correction `f197d5aea3d3966760012f7baecf2727952b1bb7`. Refresh live main HEAD at each new chat.
+- Phase authority: Phase 6.56 `IN_PROGRESS`; Phase 6.57 `PLANNED`; Phase 6.58 `BLOCKED`; Phase 2.2 `BLOCKED`. Do not start Batch 27 / Phase 6.57 until independent Batch 26 review and topic-completeness gates pass.
+- Source: complete scanned RBSE Class X *History and Culture of Rajasthan* PDF supplied in this conversation. Its contents list 11 chapters (printed pp.1–168); Chapter 4 pp.59–66 were opened from the uploaded file as page images.
+- New batch: 140 simple Hindi Q&A drafts `RBSE-HC-001–140`, each with official RBSE PDF URL and printed-page locator. Chapter counts Ch.1–11: 10, 17, 10, 8, 13, 13, 8, 14, 10, 22, 15. Eight Chapter 4 p.64 candidates were added; existing `RAC-DRESS-001–064` were preserved, so the dress/ornament concept now has 72 candidates. No exact-stem or ID collision against the prior 1,481 rows or within this batch.
+- Offline inventory: **1,621 unique Hindi Q&A candidates** / 5 subjects / 30 main topic groups / 147 offline concepts: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. Rajasthan CSV candidate references: 1,622, including one prior related-concept cross-reference. All 147 concepts have direct candidates.
+- Ten new offline topics: folk deities, other fairs, other painting styles, folk-art forms, folk songs, folk theatre, other folk dances, Rajasthani literature, district-wise tourist places and important personalities. They are in the offline catalogue and coverage ledger only; mobile topic discovery is API-backed, so online selection awaits the separately gated DB topic-seed phase.
+- Review/DB gate: all 140 `RBSE-HC` and 64 prior `RAC-DRESS` rows remain `NEEDS_REVIEW`; independent review is pending. Page-image access is not independent approval. Live DB `NOT_QUERIED`; migration 0038 unapplied; no database writes, question promotion or PYQ admission.
+- Loader count is 1,621. Flutter tests cover 140 RBSE rows, 72 dress/ornament rows and unique ID count 1,621. Exact-head Actions checks are required; older CI on `9afc03d` does not validate this change.
+
+**NEXT ACTION:** run/inspect exact-head backend and Flutter CI and fix any failures without phase skipping. Then keep independent Batch 26 review as the next acceptance gate; do not start Phase 6.57 or seed the 10 new API topics until the approval gate is passed.
+
+---
+## Previous handoff — 2026-12-13 (superseded by RBSE full-book batch above)
 
 - **Repository:** `snchat78-svg/AI-COMP`, `main` only. Work-unit starting HEAD: `2d261af4292bed7a56ef7d477d24f65ce3ef944e`. Official-source retry audit committed directly to main as [`78fda78`](https://github.com/snchat78-svg/AI-COMP/commit/78fda78eeb400f9e561fa1907b2e436a066b1e97). Resolve live main HEAD afresh on every chat; latest validated code/content HEAD remains `9afc03dfebae400999655da134c7deb9b3fc15f7`.
 - **Canonical phase status:** Phase **6.56 IN_PROGRESS**; Phase **6.57 PLANNED**; Phase **6.58 BLOCKED**; Phase **2.2 BLOCKED**. Batch 27 / Phase 6.57 remain gated. No phase transition or acceptance-gate override.
