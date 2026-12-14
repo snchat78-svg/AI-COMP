@@ -1,3 +1,18 @@
+## Latest handoff — 2026-12-14 (Phase 6.56; APK verified; first Class IX page-image QA pass)
+
+- Live main HEAD at start of this work: `cc8beb50174899629a7d5d61e3fe282199da5cf9`. Main-only; no branch or PR created. Open PRs #146, #145 and #129 were inspected for awareness only.
+- Exact-HEAD backend run [49119960760](https://github.com/snchat78-svg/AI-COMP/actions/runs/49119960760): SUCCESS; `pytest` **741 passed, 14 warnings**, API container image build SUCCESS.
+- Exact-HEAD Flutter run [49119960734](https://github.com/snchat78-svg/AI-COMP/actions/runs/49119960734): SUCCESS; Dart analysis SUCCESS, mobile tests **59 passed**, release-mode APK build and artifact verification/upload SUCCESS. Firebase real-configuration/distributable gate was **SKIPPED**; this is a CI test APK, not a Firebase-configured production-signed distributable.
+- Verified artifact: [ai-comp-mobile-android-apk, artifact 16678269391](https://github.com/snchat78-svg/AI-COMP/actions/runs/49119960734/artifacts/16678269391), 25,700,704 bytes; uploaded ZIP SHA-256 `8a6db2f54fb9ef9fe3230d9bc2707edf5832480468d44d8239334ca0c8e13571`. Workflow log verified the APK file existed (54.8 MB) and upload completed.
+- Resumed the existing Class IX Rajasthan Adhyayan visual-QA next action. The 86-page source PDF is now readable through the supported PDF page-image viewer: TOC (zero-based PDF page 1) and six chapter-opening pages (indices 2, 28, 38, 48, 72, 81) were visually inspected. The images confirm the six chapter headings and printed page ranges: History 1–26; Physical Environment 27–36; Art & Culture 37–46; Economy 47–70; Public Administration 71–79; Water Conservation 80–84.
+- This is **chapter-structure/sample visual QA only**, not all 74 question-to-page checks, not a full page-by-page review, and not independent reviewer approval. The asset's 74 records still cite broad chapter page ranges and secondary solution pages; do not promote any record or claim the exact factual statements have been visually verified.
+- Offline draft inventory remains **1,695** (not live DB); the 74 `RADHYAN9-001–074` records remain `NEEDS_REVIEW`. Live DB NOT_QUERIED / NOT_APPLIED. No app code, dashboard, navigation, taxonomy, DB, secrets or reviewer status changed.
+- Phase 6.56 remains **IN_PROGRESS**; Phase 6.57 **PLANNED** and gated; Phase 6.58 and Phase 2.2 **BLOCKED**.
+
+**NEXT ACTION:** build an item-by-item printed-page evidence map for `RADHYAN9-001–074` from the readable PDF, checking each question and answer against its exact page before requesting independent review; do not start Phase 6.57.
+
+---
+
 # RBSE Class IX Rajasthan Adhyayan Bhag-I — One-Liner input audit
 
 **Date:** 2026-12-13 | **Repository:** `snchat78-svg/AI-COMP` | **Branch:** `main`  
