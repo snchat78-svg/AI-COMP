@@ -20,6 +20,8 @@ class LocalQuestionBankDrafts {
       'assets/question_bank/rajasthan_parallel_subjects_drafts.json';
   static const String _rajasthanAdhyayanPart1Asset =
       'assets/question_bank/rajasthan_adhyayan_class9_part1_drafts.json';
+  static const String _rajasthanKoJanoClass9Part1Asset =
+      'assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json';
 
   static const Map<String, int> _chapterTwoCountsByConcept = {
     'catalog.rajasthan_history_ancient_history_kalibangan': 312,
@@ -30,8 +32,8 @@ class LocalQuestionBankDrafts {
   };
 
   /// Total bundled draft rows across all four offline Rajasthan assets.
-  // Includes 140 RBSE Class X full-book drafts and 74 Class IX Adhyayan drafts.
-  static const int totalCount = 1695;
+  // Includes 140 RBSE Class X, 74 Rajasthan Adhyayan IX, and 13 Rajasthan Ko Jano IX drafts.
+  static const int totalCount = 1708;
 
   static Future<List<TopicOneLinerItem>>? _cachedAll;
 
@@ -90,6 +92,7 @@ class LocalQuestionBankDrafts {
       _readListAsset(_historyParallelAsset),
       _readListAsset(_parallelSubjectsAsset),
       _readListAsset(_rajasthanAdhyayanPart1Asset),
+      _readListAsset(_rajasthanKoJanoClass9Part1Asset),
     ]);
     final items = batches.expand((batch) => batch).toList(growable: false);
 

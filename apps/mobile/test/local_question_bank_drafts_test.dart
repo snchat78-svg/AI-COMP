@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1695);
-    expect(LocalQuestionBankDrafts.totalCount, 1695);
+    expect(items.length, 1708);
+    expect(LocalQuestionBankDrafts.totalCount, 1708);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -82,7 +82,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1695);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 1708);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -113,7 +113,17 @@ void main() {
     expect(adhyayanRows.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(adhyayanRows.every((item) => (item['source_url'] as String).contains('Rajasthan-Adhyan-Bhag1.pdf')), isTrue);
     expect(adhyayanRows.map((item) => item['one_liner_id']).toSet().length, 74);
-    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length, 1695);
+    final koJano = jsonDecode(
+      await rootBundle.loadString('assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json'),
+    ) as Map<String, dynamic>;
+    final koJanoRows = (koJano['items'] as List).cast<Map<String, dynamic>>();
+    expect(koJanoRows.length, 13);
+    expect(koJanoRows.map((item) => item['one_liner_id']).toSet().length, 13);
+    expect(koJanoRows.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(koJanoRows.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(koJanoRows.every((item) => (item['source_url'] as String) == 'https://rajeduboard.rajasthan.gov.in/books-2019/books-2026/cls9/rajasthanpart1.pdf'), isTrue);
+    expect(koJanoRows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
+    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length + koJanoRows.length, 1708);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {

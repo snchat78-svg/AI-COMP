@@ -1,3 +1,9 @@
+## Supplementary textbook asset — 2026-12-14
+
+RBSE Class IX *Rajasthan Ko Jano–Bhag 1: Dharohar evam Sanskriti* Chapter 1 adds 13 Hindi candidates `RKJ9-001–013` to existing concepts only. They are bundled in `apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json`, all `NEEDS_REVIEW`. The canonical CSV remains the core concept-seed coverage ledger; it is not the complete count of supplementary Class IX textbook asset rows. Item-level locators and duplicate audit: [Chapter 1 audit](study-notes/RAJASTHAN_KO_JANO_CLASS9_PART1_CHAPTER1_INCREMENT_2026-12-14.md). Current offline bundle total is 1,708; no live DB query or write occurred.
+
+---
+
 ## Latest handoff — 2026-12-14 (Phase 6.56; APK verified; first Class IX page-image QA pass)
 
 - Live main HEAD at start of this work: `cc8beb50174899629a7d5d61e3fe282199da5cf9`. Main-only; no branch or PR created. Open PRs #146, #145 and #129 were inspected for awareness only.

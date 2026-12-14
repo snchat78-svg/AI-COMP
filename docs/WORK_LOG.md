@@ -1,3 +1,19 @@
+## 2026-12-14 — RBSE Class IX Rajasthan Ko Jano Chapter 1, 13-question offline increment
+
+- Starting main HEAD `8e2a48894d8984f3f5244e8104782b80f0e8cc89`. Added separate source asset `apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json` with 13 new Hindi One-Liners `RKJ9-001–013` from the user-uploaded 94-page 2026–27 RBSE Class IX *Rajasthan Ko Jano–Bhag 1: Dharohar evam Sanskriti*.
+- All 94 pages were rendered and structure-scanned; this bounded deep review covers only Chapter 1 printed pp.1–8 (PDF pages 7–14), including text, exercise and answer key. Chapters 2–8 are not yet deeply reviewed.
+- Mapped all rows to 8 existing concept IDs in the fixed 147-concept catalogue. Exact normalized question-stem/ID preflight against 1,695 current offline records plus within batch found zero collisions; obvious overlap candidates (area, 30 March 1949, Godawan, Ghoomar, Khyaat, generic instruments/fairs) were excluded.
+- Updated mobile offline loader, asset manifest and Flutter/Python regression tests. No dashboard/login/navigation/topic/quiz behavior changes. Bundle count 1,695→1,708; subject counts History 623, Geography 265, Polity 227, Art & Culture 423, Economy 170. All new rows NEEDS_REVIEW.
+- Added item-level audit at `docs/study-notes/RAJASTHAN_KO_JANO_CLASS9_PART1_CHAPTER1_INCREMENT_2026-12-14.md`; updated README, master structure, coverage narrative, phase registry, checkpoint, roadmap and this work log. Core CSV ledger remains unchanged by design because it does not enumerate supplementary Class IX assets (including the earlier separate 74-row Adhyayan asset).
+- Starting-HEAD backend run [49212110101](https://github.com/snchat78-svg/AI-COMP/actions/runs/49212110101) failed only its stale README historical-baseline assertion (740 passed, 1 failed, 14 warnings). README now restores the historical pre-supplement 1,621 baseline in a factual historical note; rerun is required on the resulting SHA.
+- Starting-HEAD Flutter run [49212110226](https://github.com/snchat78-svg/AI-COMP/actions/runs/49212110226) passed analysis/tests/release APK verification and upload. CI artifact [16717720719](https://github.com/snchat78-svg/AI-COMP/actions/runs/49212110226/artifacts/16717720719), digest `sha256:a4c90d7e162799e9d6dc7337178d3ad50ff2a3ecd1f5a9848dfe0e07f21e7c50`; Firebase production signing gate skipped.
+- Live DB NOT_QUERIED / NOT_APPLIED; no production DB operation, migration or reviewer promotion.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED/gated; 6.58 and Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** deeply analyse Rajasthan Ko Jano Chapter 2, printed pp.9–23, and add only distinct source-located questions to existing concepts.
+
+---
+
 ## Latest handoff — 2026-12-14 (Phase 6.56; APK verified; first Class IX page-image QA pass)
 
 - Live main HEAD at start of this work: `cc8beb50174899629a7d5d61e3fe282199da5cf9`. Main-only; no branch or PR created. Open PRs #146, #145 and #129 were inspected for awareness only.

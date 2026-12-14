@@ -2159,3 +2159,48 @@ def test_2026_12_13_rbse_full_book_increment_is_source_located_and_review_pendin
     chapter_four_extension = [item for item in rows if item["one_liner_id"] >= "RBSE-HC-133"]
     assert len(chapter_four_extension) == 8
     assert all("मुद्रित पृ. 64" in item["source_evidence"] for item in chapter_four_extension)
+
+
+def test_2026_12_14_rkj_class9_chapter1_batch_is_page_located_and_review_pending():
+    """New RBSE Class IX Rajasthan Ko Jano rows stay separate, mapped, and review-gated."""
+    history, history_parallel, parallel, catalogue = _bundle()
+    adhyayan = json.loads(
+        (ASSETS / "rajasthan_adhyayan_class9_part1_drafts.json").read_text(encoding="utf-8")
+    )["items"]
+    new_batch = json.loads(
+        (ASSETS / "rajasthan_ko_jano_class9_part1_drafts.json").read_text(encoding="utf-8")
+    )["items"]
+    assert len(new_batch) == 13
+    expected_ids = {f"RKJ9-{number:03d}" for number in range(1, 14)}
+    assert {item["one_liner_id"] for item in new_batch} == expected_ids
+    assert all(item["language_code"] == "hi" for item in new_batch)
+    assert all(item["verification_status"] == "NEEDS_REVIEW" for item in new_batch)
+    assert all(item["source_url"] == "https://rajeduboard.rajasthan.gov.in/books-2019/books-2026/cls9/rajasthanpart1.pdf" for item in new_batch)
+    assert all("मुद्रित पृ." in item["source_evidence"] for item in new_batch)
+    assert all(item["question_text"].endswith("?") for item in new_batch)
+    assert all(len(item["question_text"]) <= 240 and len(item["answer_text"]) <= 240 for item in new_batch)
+
+    catalogue_ids = {
+        sub["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for sub in group["subtopics"]
+    }
+    assert all(item["concept_id"] in catalogue_ids for item in new_batch)
+    prior = [*history, *history_parallel, *parallel, *adhyayan]
+    combined = [*prior, *new_batch]
+    ids = [item["one_liner_id"] for item in combined]
+    stems = [_normalise(item["question_text"]) for item in combined]
+    assert len(prior) == 1695
+    assert len(combined) == 1708
+    assert len(ids) == len(set(ids)) == 1708
+    assert len(stems) == len(set(stems)) == 1708
+    by_id = {item["one_liner_id"]: item for item in new_batch}
+    assert by_id["RKJ9-001"]["answer_text"].startswith("1 नवम्बर 1956")
+    assert "मुद्रित पृ. 2" in by_id["RKJ9-001"]["source_evidence"]
+    assert by_id["RKJ9-004"]["answer_text"] == "प्रो. विष्णु श्रीधर वाकणकर।"
+    assert "मुद्रित पृ. 3" in by_id["RKJ9-004"]["source_evidence"]
+    assert by_id["RKJ9-005"]["answer_text"] == "कुरजां पक्षी को।"
+    assert "मुद्रित पृ. 7" in by_id["RKJ9-005"]["source_evidence"]
+    assert by_id["RKJ9-006"]["answer_text"] == "‘पातल’ महाराणा प्रताप और ‘पीथल’ पृथ्वीराज राठौड़ के लिए।"
+    assert "मुद्रित पृ. 5" in by_id["RKJ9-006"]["source_evidence"]

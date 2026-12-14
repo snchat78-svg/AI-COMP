@@ -1,6 +1,8 @@
 # मास्टर विषय–टॉपिक–उपविषय संरचना — RBSE full-book increment 2026-12-13
 
-**2026-12-13 main snapshot:** RBSE Class X *History and Culture of Rajasthan* adds 140 source-page-located Hindi Q&A drafts. The offline Rajasthan bundle now contains **1,621 unique Hindi Q&A draft candidates** across 5 subjects, 30 main topic groups and 147 concepts: History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158. The Rajasthan CSV ledger has 1,622 candidate references, including one related-concept cross-reference. All remain `NEEDS_REVIEW`; none are PYQs or verified live DB rows. All 147 offline concepts have direct candidate coverage.
+Historical core-bundle baseline: 1,621 unique Hindi Q&A draft candidates — History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158.
+
+**2026-12-14 current offline snapshot:** 1,708 unique Hindi Q&A draft candidates across 5 subjects, 30 main topic groups and 147 concepts: History 623, Geography 265, Polity & Administration 227, Art & Culture 423, Economy 170. This includes the prior 74-row Class IX Rajasthan Adhyayan supplement and the new 13-row Class IX Rajasthan Ko Jano Chapter 1 supplement; all are separate source-attributed assets and all candidates remain NEEDS_REVIEW. Chapters 2–8 of Rajasthan Ko Jano still require deep analysis.
 
 ## RBSE textbook topics added on 2026-12-13
 

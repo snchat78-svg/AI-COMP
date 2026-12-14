@@ -1,3 +1,21 @@
+## Latest handoff — 2026-12-14 (Phase 6.56; RBSE Class IX Rajasthan Ko Jano Chapter 1 increment)
+
+- Live main starting HEAD: `8e2a48894d8984f3f5244e8104782b80f0e8cc89`; main only. Existing open PRs #146, #145 and #129 inspected for awareness; no branch or PR created.
+- User-uploaded source is the separate 94-page RBSE Class IX `Rajasthan Ko Jano–Bhag 1: Dharohar evam Sanskriti` (2026–27), not the 86-page `Rajasthan Adhyayan Bhag-I` that supplied prior `RADHYAN9` rows.
+- All 94 PDF pages were rendered and visually scanned for structure; this bounded unit deeply checked Chapter 1 printed pp.1–8, including exercise and answer key. Chapters 2–8 still require item-level analysis.
+- Added 13 Hindi offline candidates `RKJ9-001–013` across existing concepts only: History +5, Geography +3, Art & Culture +5. The 13 were checked against all 1,695 existing offline candidates for normalized exact-stem and ID collisions (zero); each concept resolves to the current 147-concept catalogue. No taxonomy change.
+- Offline bundled draft count after the addition: **1,708** (History 623, Geography 265, Polity & Administration 227, Art & Culture 423, Economy 170). All 13 are `NEEDS_REVIEW`; they are not VERIFIED/PYQs/Previous Exam/quiz-eligible or live DB rows.
+- Audit: [Chapter 1 item-level source and duplicate audit](study-notes/RAJASTHAN_KO_JANO_CLASS9_PART1_CHAPTER1_INCREMENT_2026-12-14.md). New asset: `apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json`.
+- Starting-HEAD backend run [49212110101](https://github.com/snchat78-svg/AI-COMP/actions/runs/49212110101) was **FAILURE: 740 passed, 1 failed, 14 warnings**; the sole failure was the stale study-note snapshot assertion requiring the historical `1,621 unique Hindi Q&A draft candidates` baseline in `docs/study-notes/README.md`. This increment preserves that literal historical baseline; exact-head rerun is required.
+- Starting-HEAD Flutter run [49212110226](https://github.com/snchat78-svg/AI-COMP/actions/runs/49212110226) passed Dart analysis, mobile tests, release-mode APK build, APK verification and upload. Artifact [16717720719](https://github.com/snchat78-svg/AI-COMP/actions/runs/49212110226/artifacts/16717720719), 25,700,692 bytes, digest `sha256:a4c90d7e162799e9d6dc7337178d3ad50ff2a3ecd1f5a9848dfe0e07f21e7c50`; Firebase production/distributable gate SKIPPED, so this is a CI test APK, not a Firebase-configured production-signed APK.
+- Live DB NOT_QUERIED / NOT_APPLIED. No migrations, DB writes, secrets or reviewer decisions changed. Login/dashboard/navigation/catalogue/quiz/test behavior unchanged.
+- Phase 6.56 remains **IN_PROGRESS**; 6.57 **PLANNED and gated**; 6.58 and Phase 2.2 **BLOCKED**.
+
+**NEXT ACTION:** deeply analyse Chapter 2 of this uploaded textbook, printed pp.9–23, map facts to existing topics and add a non-duplicative source-located batch; keep every draft NEEDS_REVIEW.
+
+
+---
+
 ## Latest handoff — 2026-12-14 (Phase 6.56; APK verified; first Class IX page-image QA pass)
 
 - Live main HEAD at start of this work: `cc8beb50174899629a7d5d61e3fe282199da5cf9`. Main-only; no branch or PR created. Open PRs #146, #145 and #129 were inspected for awareness only.
