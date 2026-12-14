@@ -31,7 +31,7 @@ class LocalQuestionBankDrafts {
     'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
   };
 
-  /// Total bundled draft rows across all four offline Rajasthan assets.
+  /// Total bundled draft rows across all five offline Rajasthan assets.
   // Includes 140 RBSE Class X, 74 Rajasthan Adhyayan IX, and 13 Rajasthan Ko Jano IX drafts.
   static const int totalCount = 1708;
 

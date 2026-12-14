@@ -1,3 +1,19 @@
+## Verified handoff — 2026-12-14 (Phase 6.56; Rajasthan Ko Jano Chapter 1 increment validated)
+
+- Direct-main content/test/documentation commit: [`e68d7dc`](https://github.com/snchat78-svg/AI-COMP/commit/e68d7dc0caab66e1fa9a4a6a4e9cc7f1e0fc2265). Starting HEAD was `8e2a48894d8984f3f5244e8104782b80f0e8cc89`; no branch or PR created.
+- New source asset `apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json`: 13 Hindi one-liners `RKJ9-001–013`, mapped to existing concepts only; exact ID and normalized-stem collision checks against 1,695 prior rows plus the new batch found zero collisions. Detailed page locators: [Chapter 1 audit](study-notes/RAJASTHAN_KO_JANO_CLASS9_PART1_CHAPTER1_INCREMENT_2026-12-14.md).
+- All 94 pages were rendered and visually scanned for structure. Deep item-level analysis for this source in this work unit is limited to Chapter 1 printed pp.1–8, including exercise and answer key; Chapters 2–8 remain pending.
+- Current offline bank: **1,708** unique Hindi Q&A drafts across 5 subjects / 30 main topic groups / 147 concepts: History 623, Geography 265, Polity 227, Art & Culture 423, Economy 170. All new rows remain `NEEDS_REVIEW`; not PYQs, not Previous Exam rows, not verified/live DB.
+- Exact-HEAD backend [run 49217009867](https://github.com/snchat78-svg/AI-COMP/actions/runs/49217009867): **SUCCESS**, `742 passed, 14 warnings`; API container image build succeeded.
+- Exact-HEAD Flutter [run 49217009831](https://github.com/snchat78-svg/AI-COMP/actions/runs/49217009831): **SUCCESS**, Dart analysis passed, **59 mobile tests passed**, release APK build, verification and upload succeeded. The Firebase real-configuration/distributable-signing gate was **SKIPPED**.
+- Verified CI artifact [`ai-comp-mobile-android-apk`, ID 16719990279](https://github.com/snchat78-svg/AI-COMP/actions/runs/49217009831/artifacts/16719990279), size 25,704,611 bytes, uploaded ZIP digest `sha256:0ff6de80ae9402bcf3d72a5f1b9bd26e15d4aec5cb64b24fe6e6faa5501d1860`. This is a CI test APK, not a Firebase-configured production-signed distributable.
+- Only offline data/loader, manifest, tests and continuity/docs changed. No dashboard, login, navigation, concept hierarchy, Previous Exam API, production DB, migration, secret or reviewer state changed.
+- Phase 6.56 **IN_PROGRESS**; Phase 6.57 **PLANNED and gated**; Phase 6.58 and Phase 2.2 **BLOCKED**.
+
+**NEXT ACTION:** deeply analyse Chapter 2, printed pp.9–23, then add only non-duplicate, page-located Hindi drafts under existing concepts.
+
+---
+
 ## Latest handoff — 2026-12-14 (Phase 6.56; RBSE Class IX Rajasthan Ko Jano Chapter 1 increment)
 
 - Live main starting HEAD: `8e2a48894d8984f3f5244e8104782b80f0e8cc89`; main only. Existing open PRs #146, #145 and #129 inspected for awareness; no branch or PR created.

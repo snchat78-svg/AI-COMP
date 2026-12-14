@@ -78,6 +78,13 @@ Offline hierarchy 5 subjects / 30 main topic groups / 147 concepts ही रह
 - पुस्तक के दावों को पुस्तक-स्रोत के रूप में रखा गया है; जहाँ तथ्य ऐतिहासिक/पुस्तक-संदर्भित हैं, उन्हें स्वतः वर्तमान सरकारी आँकड़ा न समझें।
 - यह AI draft है, स्वतंत्र reviewer approval नहीं।
 
+## Implementation और exact-HEAD validation
+
+- Implementation commit: https://github.com/snchat78-svg/AI-COMP/commit/e68d7dc0caab66e1fa9a4a6a4e9cc7f1e0fc2265
+- Backend exact-HEAD run: https://github.com/snchat78-svg/AI-COMP/actions/runs/49217009867 — SUCCESS, 742 passed / 14 warnings.
+- Flutter exact-HEAD run: https://github.com/snchat78-svg/AI-COMP/actions/runs/49217009831 — SUCCESS, Dart analysis and 59 mobile tests passed; release APK build, verification and upload passed.
+- CI APK artifact: ID 16719990279; 25,704,611 bytes; SHA-256 `0ff6de80ae9402bcf3d72a5f1b9bd26e15d4aec5cb64b24fe6e6faa5501d1860`. Firebase configured distributable signing was SKIPPED; not production-signed.
+
 ## अगला कार्य
 
 इसी पुस्तक के **अध्याय 2, मुद्रित पृष्ठ 9–23** का गहन page-wise text/image/table analysis करके पहले मौजूदा question bank से duplicate जाँचें; फिर source-backed Hindi One-Liners उसी 147-concept hierarchy में जोड़ें। अध्याय 1–8 की पूरी deep analysis अभी पूरी नहीं है।

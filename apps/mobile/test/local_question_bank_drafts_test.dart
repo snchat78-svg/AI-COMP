@@ -10,7 +10,7 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all three assets and five Chapter 2 child sites', () async {
+  test('bundled offline Hindi drafts include all five assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
     expect(items.length, 1708);
     expect(LocalQuestionBankDrafts.totalCount, 1708);

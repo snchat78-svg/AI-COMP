@@ -1,3 +1,15 @@
+## Validation close-out — e68d7dc / commit e68d7dc
+
+- Exact content commit: https://github.com/snchat78-svg/AI-COMP/commit/e68d7dc0caab66e1fa9a4a6a4e9cc7f1e0fc2265
+- Backend exact-HEAD: https://github.com/snchat78-svg/AI-COMP/actions/runs/49217009867 — SUCCESS, 742 passed, 14 warnings; API image build SUCCESS.
+- Flutter exact-HEAD: https://github.com/snchat78-svg/AI-COMP/actions/runs/49217009831 — SUCCESS; Dart analysis SUCCESS; 59 mobile tests passed; release APK build, verification and upload SUCCESS.
+- Artifact ID 16719990279, 25,704,611 bytes, SHA-256 `0ff6de80ae9402bcf3d72a5f1b9bd26e15d4aec5cb64b24fe6e6faa5501d1860`. Firebase production/distributable signing gate SKIPPED; CI test APK only.
+- Corrected the docs snapshot's stale 1,695 current-row wording and the loader comment/test label to five loaded assets. The 1,621 core historical baseline remains explicitly labelled historical because it is asserted by the core-bundle regression.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED/gated; 6.58 and Phase 2.2 BLOCKED.
+- Next: Chapter 2 printed pp.9–23 deep review, duplicate audit and source-located draft increment.
+
+---
+
 ## 2026-12-14 — RBSE Class IX Rajasthan Ko Jano Chapter 1, 13-question offline increment
 
 - Starting main HEAD `8e2a48894d8984f3f5244e8104782b80f0e8cc89`. Added separate source asset `apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json` with 13 new Hindi One-Liners `RKJ9-001–013` from the user-uploaded 94-page 2026–27 RBSE Class IX *Rajasthan Ko Jano–Bhag 1: Dharohar evam Sanskriti*.
