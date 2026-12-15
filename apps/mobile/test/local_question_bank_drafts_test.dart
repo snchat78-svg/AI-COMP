@@ -26,10 +26,10 @@ void main() {
 
 
     final expected = <String, int>{
-      'catalog.rajasthan_history_ancient_history_kalibangan': 314,
-      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 63,
-      'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 20,
-      'catalog.rajasthan_history_ancient_history_bairat': 16,
+      'catalog.rajasthan_history_ancient_history_kalibangan': 319,
+      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 67,
+      'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 22,
+      'catalog.rajasthan_history_ancient_history_bairat': 18,
       'catalog.rajasthan_history_ancient_history_matsya_janapada': 13,
     };
     for (final entry in expected.entries) {
@@ -122,7 +122,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2054);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2067);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -516,7 +516,7 @@ void main() {
     final items = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture',
     );
-    expect(items.length, 63);
+    expect(items.length, 67);
     for (var number = 49; number <= 57; number++) {
       final id = 'ch2_AHB-${number.toString().padLeft(3, '0')}';
       final item = items.singleWhere((candidate) => candidate.oneLinerId == id);
