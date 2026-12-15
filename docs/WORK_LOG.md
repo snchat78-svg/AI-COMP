@@ -699,3 +699,10 @@ A further normal HTTPS/PDF-viewer open of the official RBSE Class X History and 
 - First exact-HEAD Flutter run [49463908130](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908130) failed during Dart analysis only: the newly updated aggregate test had two missing semicolons. The same focused test also contained the former 2,008-row sum; it now explicitly loads and checks all 33 Class X Part 2 rows and asserts 2,041 total.
 - Corrected subject attribution after reading the actual asset records: 10 History, 18 Geography, 2 Art & Culture, 3 Economy. Correct total bundle by subject: History 633, Geography 289, Polity 227, Art & Culture 719, Economy 173.
 - Corrected History notes: Inscriptions gain RKJ10P2-022–024 (3); archaeology RKJ10P2-021 is counted under its new archaeology concept. All content remains NEEDS_REVIEW.
+
+
+## 2026-12-15 — Taxonomy ledger regression correction
+
+- Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
+- Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
+- Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.

@@ -25,7 +25,7 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_181_concepts_and_1621_core_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_188_concepts_and_1621_core_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 408
     assert len(history_parallel) == 166
@@ -44,7 +44,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_181_concepts_and_1621_core_c
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 181
+    assert len(concepts) == 188
     assert len(concepts) == len(set(concepts))
 
 
@@ -898,10 +898,10 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
             if row["subject"].startswith("राजस्थान")
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
-    assert len(rajasthan_rows) == 181
+    assert len(rajasthan_rows) == 188
     assert sum(reference_counts) == 1622
     assert sum(count > 0 for count in reference_counts) == 147
-    assert sum(count == 0 for count in reference_counts) == 34
+    assert sum(count == 0 for count in reference_counts) == 41
 
     summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
@@ -1781,10 +1781,10 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
         if record["subject"].startswith("राजस्थान")
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
-    assert len(rajasthan_rows) == 181
+    assert len(rajasthan_rows) == 188
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
-    assert sum(value == 0 for value in counts) == 34
+    assert sum(value == 0 for value in counts) == 41
 
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),

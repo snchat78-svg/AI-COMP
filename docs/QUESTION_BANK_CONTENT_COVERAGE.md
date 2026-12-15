@@ -562,3 +562,10 @@ Added 42 source-attributed Hindi Q&A candidates to six existing concepts: rainfa
 - This is structural QA only. The official PDF page-image endpoint returned an inaccessible/internal error; no page images were available and no independent fact review was performed. Do not promote or claim source facts verified.
 - Exact-main CI: backend [49439599227](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599227), 742 passed / 14 warnings + API image; Flutter [49439599598](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598), analysis + 60 tests + release APK verification/upload SUCCESS. Artifact [16832319242](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598/artifacts/16832319242), 25,728,936 bytes, SHA-256 `7a1e0070c123648e4c70911fb35e87516aef27dca78bd8101ea0c4b8b4a0eb6a`; Firebase signing gate SKIPPED, CI-only APK.
 - Catalogue currently contains 34 topic groups / 181 concepts, while supplied canonical handoff says 28 / 137. No taxonomy edits made; reconcile before declaring canonical coverage complete.
+
+
+## 2026-12-15 — Taxonomy ledger regression correction
+
+- Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
+- Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
+- Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.

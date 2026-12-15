@@ -1602,3 +1602,10 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 
 **NEXT ACTION:** process Chapter 2, printed p.9 onward, page by page; keep all AI-authored material NEEDS_REVIEW until independent review.
 
+
+
+## 2026-12-15 — Taxonomy ledger regression correction
+
+- Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
+- Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
+- Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.
