@@ -1,3 +1,16 @@
+## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 2 parallel gap-fill (Phase 6.56)
+
+- Added 13 additional Hindi candidates `RKJ10P2-047–059` from a separate public third-party mirror for printed pp.9–12. The mirror bytes were **not** hash-matched to the user-uploaded PDF; the new records preserve that provenance caveat and remain `NEEDS_REVIEW`.
+- New asset: `apps/mobile/assets/question_bank/rajasthan_ko_jano_class10_part2_chapter2_parallel_drafts.json`. Candidates map to existing Ganeshwar, Kalibanga, Ahar–Banas and Bairat concepts; no taxonomy changes.
+- Duplicate screen against the prior 2,054 bundled rows: 0 ID collisions and 0 normalized exact-stem collisions. These are supplementary one-liners, not verified facts/PYQs/Previous Exam rows.
+- Offline bundle after integration: **2,067** (History 659, Geography 289, Polity 227, Art & Culture 719, Economy 173); 5 subjects / 36 topic groups / 189 concepts unchanged.
+- Added the asset to LocalQuestionBankDrafts, OfflineStudyLibraryScreen and pubspec; regression tests cover loader and topic-level visibility. No dashboard, login, navigation or layout changes.
+- PDF text layer was accessible; page-image screenshot endpoint failed. No visual page review, original-byte match, independent review, official syllabus mapping, live DB write, migration or VERIFIED/PYQ promotion is claimed.
+
+**NEXT ACTION:** authenticate this mirror against the original uploaded PDF (or obtain the original bytes), then independently review IDs 047–059 and close the Phase 6.56 examinable-point gates before Chapter 3 or Phase 6.57.
+
+---
+
 ## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 2 (Phase 6.56)
 
 - Source inspected: user-provided 119-page `Rajasthanpart2_ class 10.pdf`, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`, size 6,463,460 bytes. Chapter 2 printed pp.9–15 (PDF pp.15–21) reviewed page by page, including study points, exercises and answer key.
