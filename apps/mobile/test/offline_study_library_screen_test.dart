@@ -313,5 +313,29 @@ void main() {
     }
   });
 
+
+  test('offline library exposes Class X Part 2 Chapter 2 parallel candidates by existing topic', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final parallel = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 47 && number <= 59;
+    }).toList(growable: false);
+    expect(parallel.length, 13);
+    expect(parallel.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(parallel.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(parallel.every((item) => (item['source_url'] as String).contains('apnigovt.com')), isTrue);
+    expect(parallel.every((item) => (item['source_evidence'] as String).contains('मिलान नहीं किया गया')), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-047'), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_ancient_history_kalibangan')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-049'), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_ancient_history_ahar_banas_culture')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-054'), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_ancient_history_bairat')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-058'), isTrue);
+  });
+
+
 }
 
