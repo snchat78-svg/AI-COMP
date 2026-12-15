@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all eight assets and five Chapter 2 child sites', () async {
+  test('bundled offline Hindi drafts include all nine assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2054);
-    expect(LocalQuestionBankDrafts.totalCount, 2054);
+    expect(items.length, 2067);
+    expect(LocalQuestionBankDrafts.totalCount, 2067);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -552,6 +552,38 @@ void main() {
       expect(item.answerText.trim().isNotEmpty, isTrue);
     }
     expect(items.where((item) => item.oneLinerId.startsWith('RGEO-THAR-')).length, 5);
+  });
+
+
+  test('RBSE Class X Part 2 Chapter 2 parallel mirror candidates remain review-only', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final parallel = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 47 && number <= 59;
+    }).toList(growable: false);
+    expect(parallel.length, 13);
+    expect(parallel.map((item) => item.oneLinerId).toSet().length, 13);
+    expect(parallel.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(parallel.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(parallel.every((item) => item.sourceUrl?.contains('apnigovt.com') ?? false), isTrue);
+    expect(parallel.every((item) => item.sourceEvidence.contains('मिलान नहीं किया गया')), isTrue);
+    expect(parallel.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    expect(parallel.every((item) => item.questionText.endsWith('?')), isTrue);
+    final expectedConceptCounts = <String, int>{
+      'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 2,
+      'catalog.rajasthan_history_ancient_history_kalibangan': 5,
+      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 4,
+      'catalog.rajasthan_history_ancient_history_bairat': 2,
+    };
+    for (final entry in expectedConceptCounts.entries) {
+      expect(parallel.where((item) => item.conceptId == entry.key).length,
+          entry.value, reason: entry.key);
+    }
+    expect(parallel.singleWhere((item) => item.oneLinerId == 'RKJ10P2-049').answerText,
+        'क्रमशः 7.2 मीटर, 3.6 मीटर और 1.8 मीटर।');
+    expect(parallel.singleWhere((item) => item.oneLinerId == 'RKJ10P2-054').answerText,
+        'छह चूल्हे।');
   });
 
 }
