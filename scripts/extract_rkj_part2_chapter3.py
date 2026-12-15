@@ -77,7 +77,8 @@ def main() -> int:
             "pdf_page": index,
             "extraction_method": method,
             "chapter_markers": matches,
-            "text": extracted,
+            "raw_legacy_text": extracted,
+            "text": unicode_text,
         })
 
     payload = {
