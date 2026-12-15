@@ -267,6 +267,26 @@ void main() {
     expect((economy['topic_groups'] as List).whereType<Map>().map((group) => group['topic_name']), contains('व्यापार एवं वाणिज्य'));
   });
 
+  test('offline library exposes RBSE Class X Part 2 Chapter 2 drafts by topic', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterTwo = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 34 && number <= 46;
+    }).toList(growable: false);
+    expect(chapterTwo.length, 13);
+    expect(chapterTwo.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterTwo.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara').length, 4);
+    final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
+    final ancient = (history['topic_groups'] as List)
+        .whereType<Map>()
+        .singleWhere((group) => group['topic_name'] == 'राजस्थान के प्राचीन सभ्यता स्थल');
+    expect((ancient['subtopics'] as List).whereType<Map>().any(
+      (item) => item['concept_id'] == 'catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara',
+    ), isTrue);
+  });
+
   test('main bundled offline library includes Batch 22 Police Administration and Chand Baori Q&A', () async {
     final data = await OfflineStudyLibraryScreen.loadLibraryData();
     final police = data.itemsForConcept(

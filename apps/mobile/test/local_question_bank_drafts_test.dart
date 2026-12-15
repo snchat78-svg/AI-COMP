@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all seven assets and five Chapter 2 child sites', () async {
+  test('bundled offline Hindi drafts include all eight assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2041);
-    expect(LocalQuestionBankDrafts.totalCount, 2041);
+    expect(items.length, 2054);
+    expect(LocalQuestionBankDrafts.totalCount, 2054);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -95,9 +95,29 @@ void main() {
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_economy_trade_and_commerce_merchant_families')).length, 3);
   });
 
+  test('RBSE Class X Part 2 Chapter 2 drafts are page-located and concept-mapped', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final chapterTwo = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 34 && number <= 46;
+    }).toList(growable: false);
+    expect(chapterTwo.length, 13);
+    expect(chapterTwo.map((item) => item.oneLinerId).toSet().length, 13);
+    expect(chapterTwo.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterTwo.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(chapterTwo.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
+    expect(chapterTwo.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    expect(chapterTwo.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara')).length, 4);
+    expect(chapterTwo.where((item) => item.conceptId == 'catalog.rajasthan_history_ancient_history_kalibangan').length, 1);
+    expect(chapterTwo.where((item) => item.conceptId == 'catalog.rajasthan_history_ancient_history_ahar_banas_culture').length, 5);
+    expect(chapterTwo.where((item) => item.conceptId == 'catalog.rajasthan_history_ancient_history_bairat').length, 3);
+  });
+
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2041);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2054);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
