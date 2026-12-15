@@ -1,3 +1,18 @@
+## Verified handoff — 2026-12-15 (Phase 6.56; Rajasthan Ko Jano Class IX full-book content increment)
+
+- Main-only changes; no feature branch or PR. Source: user-uploaded 94-page RBSE Class IX Rajasthan Ko Jano, Part 1 (Dharohar evam Sanskriti), session 2026–27.
+- Full PDF sequence reviewed: Chapters 1–8 printed pp.1–86, exercises and answer keys, and reference list pp.87–88. Existing Chapter 1 asset keeps its 13 rows unchanged.
+- Added 300 new Hindi one-liner drafts RKJ9-014–314 across Chapters 2–8. Chapter counts: अध्याय 2: 61, अध्याय 3: 30, अध्याय 4: 48, अध्याय 5: 36, अध्याय 6: 41, अध्याय 7: 41, अध्याय 8: 43. Asset: apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_chapters2_8_drafts.json.
+- This source has 313 draft candidates. Offline question-bank bundle total is 2,008 (=1,708 prior +300); subject counts: History 623, Geography 271, Polity 227, Art & Culture 717, Economy 170.
+- Similarity screening excluded two near-duplicate stems (six hill forts UNESCO year; author of Prithviraj Raso). See study-notes/RAJASTHAN_KO_JANO_CLASS9_PART1_FULL_BOOK_AUDIT_2026-12-15.md.
+- Added four main topic groups (धर्म एवं दर्शन; शिक्षा एवं साहित्य; सामाजिक जीवन एवं परंपराएँ; वैज्ञानिक परंपराएँ) and the required subtopics, plus one UNESCO World Heritage subtopic. Keoladeo maps to the existing Geography → Climate & Environment → National Parks & Sanctuaries concept.
+- Loader, asset manifest, offline catalogue, tests and study-notes audit updated. All additions remain NEEDS_REVIEW; independent factual review, official exam-syllabus mapping, live DB import and Previous Exam promotion are not done.
+- Dashboard, login and navigation unchanged. Phase 6.56 remains IN_PROGRESS until CI and independent source review are completed; Phase 6.57 stays gated.
+
+NEXT ACTION: verify the updated Flutter tests and release build, then independently check source-linked historical/date/author facts before promoting any row.
+
+---
+
 **2026-12-14 RBSE कक्षा 9 — राजस्थान को जानो भाग–1, अध्याय 1:** मुद्रित पृ.1–8 के deep review से 13 प्रश्न `RKJ9-001–013` जोड़े गए। स्रोत, उत्तर-सूची मिलान, page locators और duplicate audit: [अध्याय 1 increment audit](RAJASTHAN_KO_JANO_CLASS9_PART1_CHAPTER1_INCREMENT_2026-12-14.md). सभी `NEEDS_REVIEW`; शेष अध्याय pending.
 
 ---
@@ -11,7 +26,7 @@
 **Historical pre-Class-IX-supplement baseline (kept for the core-bundle regression audit):** 1,621 unique Hindi Q&A draft candidates — History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158.
 
 
-**Current main snapshot — 2026-12-14:** **1,708 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 30 main topic groups and 147 concepts: History 623, Geography 265, Polity & Administration 227, Art & Culture 423, Economy 170. All 1,708 bundled records are `NEEDS_REVIEW`, not verified PYQs or live DB records. The Class IX Rajasthan Adhyayan Part-I addition contributes 74 Hindi candidates `RADHYAN9-001–074` across six chapters and 39 existing DB-seeded concepts; see [Class IX full-book batch and page-image QA](RAJASTHAN_ADHYAYAN_CLASS9_PART1_FULL_BOOK_BATCH_2026-12-13.md). The separate RBSE Class X full-book increment contains 140 Hindi questions `RBSE-HC-001–140` across all 11 textbook chapters; see [RBSE source QA](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). The separate Class IX Rajasthan Ko Jano Chapter 1 supplement contributes 13 additional candidates RKJ9-001–013; Chapters 2–8 are pending deep analysis. The coverage CSV is a core concept-seed ledger and does not enumerate all supplementary textbook asset rows. The coverage CSV is a concept ledger and can contain related-concept references; do not treat its row count as a unique question count.
+**Pre-increment main snapshot — 2026-12-14:** **1,708 unique Hindi Q&A draft candidates** across 5 Rajasthan subjects, 30 main topic groups and 147 concepts: History 623, Geography 265, Polity & Administration 227, Art & Culture 423, Economy 170. All 1,708 bundled records are `NEEDS_REVIEW`, not verified PYQs or live DB records. The Class IX Rajasthan Adhyayan Part-I addition contributes 74 Hindi candidates `RADHYAN9-001–074` across six chapters and 39 existing DB-seeded concepts; see [Class IX full-book batch and page-image QA](RAJASTHAN_ADHYAYAN_CLASS9_PART1_FULL_BOOK_BATCH_2026-12-13.md). The separate RBSE Class X full-book increment contains 140 Hindi questions `RBSE-HC-001–140` across all 11 textbook chapters; see [RBSE source QA](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-26-SOURCE-TEXT-QA.md). The Class IX Rajasthan Ko Jano supplement now has 13 Chapter 1 candidates RKJ9-001–013 and 300 Chapters 2–8 candidates RKJ9-014–314; all remain NEEDS_REVIEW. The coverage CSV is the core concept-seed ledger; source-specific supplement counts are recorded in the audit documents. The coverage CSV is a concept ledger and can contain related-concept references; do not treat its row count as a unique question count.
 
 
 **2026-12-12 गुहिल–सिसोदिया वंश विस्तार:** existing concept में 10 Hindi candidates `HIS-GUH-003–012` जोड़े गए; अब इस concept पर 12 drafts हैं। IGNOU BHIM-162 Unit 2 और Unit 24 के searchable text से printed page/section evidence लिया गया; PDF page-image inspection उपलब्ध नहीं हुआ। सभी NEEDS_REVIEW. [विस्तृत प्रश्न व स्रोत audit](RAJASTHAN_GUHILA_SISODIA_INCREMENT_2026-12-12.md).
