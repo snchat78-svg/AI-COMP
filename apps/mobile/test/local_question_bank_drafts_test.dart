@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all five assets and five Chapter 2 child sites', () async {
+  test('bundled offline Hindi drafts include all six assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 1708);
-    expect(LocalQuestionBankDrafts.totalCount, 1708);
+    expect(items.length, 2008);
+    expect(LocalQuestionBankDrafts.totalCount, 2008);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -82,7 +82,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 1708);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2008);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -123,7 +123,18 @@ void main() {
     expect(koJanoRows.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(koJanoRows.every((item) => (item['source_url'] as String) == 'https://rajeduboard.rajasthan.gov.in/books-2019/books-2026/cls9/rajasthanpart1.pdf'), isTrue);
     expect(koJanoRows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
-    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length + koJanoRows.length, 1708);
+    final koJanoChapters2to8 = jsonDecode(
+      await rootBundle.loadString('assets/question_bank/rajasthan_ko_jano_class9_part1_chapters2_8_drafts.json'),
+    ) as Map<String, dynamic>;
+    final koJanoChapters2to8Rows = (koJanoChapters2to8['items'] as List).cast<Map<String, dynamic>>();
+    expect(koJanoChapters2to8Rows.length, 300);
+    expect(koJanoChapters2to8Rows.map((item) => item['one_liner_id']).toSet().length, 300);
+    expect(koJanoChapters2to8Rows.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(koJanoChapters2to8Rows.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(koJanoChapters2to8Rows.every((item) => (item['source_url'] as String) == 'https://rajeduboard.rajasthan.gov.in/books-2019/books-2026/cls9/rajasthanpart1.pdf'), isTrue);
+    expect(koJanoChapters2to8Rows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
+    expect(koJanoChapters2to8Rows.map((item) => (item['source_evidence'] as String).split('अध्याय ').last.split(' |').first).toSet(), {'2','3','4','5','6','7','8'});
+    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length + koJanoRows.length + koJanoChapters2to8Rows.length, 2008);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {
