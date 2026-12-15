@@ -1,3 +1,8 @@
+## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 2
+
+- Added 13 History drafts `RKJ10P2-034–046` from printed pp.9–15; see [Chapter 2 page-wise audit](../RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER2_INCREMENT_2026-12-15.md). One new Stone Age / Bagor–Tilwara concept and existing Kalibanga, Ahar–Banas and Bairat concepts reused.
+- All 13 remain NEEDS_REVIEW; not independently verified and not actual PYQs.
+
 ## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 1
 
 - Added 10 History drafts: `RKJ10P2-001–002` and `RKJ10P2-020–027`; see [complete page-wise audit](../RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER1_INCREMENT_2026-12-15.md). Four new History concepts are recorded below; Inscriptions, Coins, Khyat & Baat and Historical Texts concepts were reused.
@@ -5,7 +10,7 @@
 
 # Rajasthan History — Complete Subject Notes Index
 
-**Subject concept count in current catalogue:** 38  
+**Subject concept count in current catalogue:** 39  
 **Subject status:** IN PROGRESS — not exam-complete  
 **Sequence:** Finish one full book chapter (with all its internal site/dynasty/etc. subtopics) before moving to the next book chapter. MCQs/tests are downstream of reviewed notes.  
 **Canonical concept inventory:** [QUESTION_BANK_CONTENT_COVERAGE.csv](../../QUESTION_BANK_CONTENT_COVERAGE.csv)
@@ -52,6 +57,7 @@
 | 36 | Historical Sources | Source Classification | `catalog.rajasthan_history_historical_sources_sources_classification` | RKJ10P2-020 (1 Class X Part 2 draft); all NEEDS_REVIEW |
 | 37 | Historical Sources | Archaeological Sources | `catalog.rajasthan_history_historical_sources_archaeological_excavations` | RKJ10P2-021 (1 Class X Part 2 draft); all NEEDS_REVIEW |
 | 38 | Historical Sources | Foreign Travellers | `catalog.rajasthan_history_historical_sources_foreign_travellers` | RKJ10P2-026–027 (2 Class X Part 2 drafts); all NEEDS_REVIEW |
+| 39 | Ancient Civilization Sites | पाषाण युगीन स्थल — बागोर एवं तिलवाड़ा | `catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara` | RKJ10P2-034–037 (4 Class X Part 2 drafts); all NEEDS_REVIEW |
 
 ## Completion rule for each topic
 

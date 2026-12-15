@@ -25,7 +25,7 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_188_concepts_and_1621_core_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_189_concepts_and_1621_core_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 408
     assert len(history_parallel) == 166
@@ -44,7 +44,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_188_concepts_and_1621_core_c
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 188
+    assert len(concepts) == 189
     assert len(concepts) == len(set(concepts))
 
 
@@ -898,10 +898,10 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
             if row["subject"].startswith("राजस्थान")
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
-    assert len(rajasthan_rows) == 188
+    assert len(rajasthan_rows) == 189
     assert sum(reference_counts) == 1622
     assert sum(count > 0 for count in reference_counts) == 147
-    assert sum(count == 0 for count in reference_counts) == 41
+    assert sum(count == 0 for count in reference_counts) == 42
 
     summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
@@ -1781,10 +1781,10 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
         if record["subject"].startswith("राजस्थान")
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
-    assert len(rajasthan_rows) == 188
+    assert len(rajasthan_rows) == 189
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
-    assert sum(value == 0 for value in counts) == 41
+    assert sum(value == 0 for value in counts) == 42
 
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
@@ -2204,3 +2204,25 @@ def test_2026_12_14_rkj_class9_chapter1_batch_is_page_located_and_review_pending
     assert "मुद्रित पृ. 7" in by_id["RKJ9-005"]["source_evidence"]
     assert by_id["RKJ9-006"]["answer_text"] == "‘पातल’ महाराणा प्रताप और ‘पीथल’ पृथ्वीराज राठौड़ के लिए।"
     assert "मुद्रित पृ. 5" in by_id["RKJ9-006"]["source_evidence"]
+
+
+def test_2026_12_15_rkj_class10_part2_chapter2_is_page_located_and_review_pending():
+    asset = json.loads(
+        (ASSETS / "rajasthan_ko_jano_class10_part2_chapter2_drafts.json").read_text(encoding="utf-8")
+    )
+    items = asset["items"]
+    expected_ids = {f"RKJ10P2-{number:03d}" for number in range(34, 47)}
+    assert {item["one_liner_id"] for item in items} == expected_ids
+    assert len({_normalise(item["question_text"]) for item in items}) == 13
+    assert all(item["language_code"] == "hi" for item in items)
+    assert all(item["verification_status"] == "NEEDS_REVIEW" for item in items)
+    assert all(item["source_file_sha256"] == "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb" for item in items)
+    assert all("PDF पृ." in item["source_evidence"] for item in items)
+    assert all("मुद्रित पृ." in item["source_evidence"] for item in items)
+    assert all(item["source_url"] == "https://rajeduboard.rajasthan.gov.in/books/left.htm" for item in items)
+    assert Counter(item["concept_id"] for item in items) == {
+        "catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara": 4,
+        "catalog.rajasthan_history_ancient_history_kalibangan": 1,
+        "catalog.rajasthan_history_ancient_history_ahar_banas_culture": 5,
+        "catalog.rajasthan_history_ancient_history_bairat": 3,
+    }

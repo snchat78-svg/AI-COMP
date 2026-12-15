@@ -1,3 +1,17 @@
+## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 2 (Phase 6.56)
+
+- Source inspected: user-provided 119-page `Rajasthanpart2_ class 10.pdf`, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`, size 6,463,460 bytes. Chapter 2 printed pp.9–15 (PDF pp.15–21) reviewed page by page, including study points, exercises and answer key.
+- Added **13** Hindi Q&A drafts `RKJ10P2-034–046`; all page-located and `NEEDS_REVIEW`. Distribution: Stone Age / Bagor–Tilwara 4, Kalibanga 1, Ahar–Banas 5, Bairat 3.
+- Added one History concept `catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara` beneath the existing topic group **राजस्थान के प्राचीन सभ्यता स्थल**. Existing concepts and topic group names were preserved.
+- Offline question-bank total **2,054** (History 646, Geography 289, Polity 227, Art & Culture 719, Economy 173). Catalogue: 5 subjects / 36 topic groups / **189 concepts**. All new rows remain `NEEDS_REVIEW`.
+- New asset is wired into LocalQuestionBankDrafts, pubspec assets, OfflineStudyLibraryScreen and Python/Flutter regression tests.
+- Duplicate check against the previous 2,041 bundled rows: zero ID collisions and zero normalized exact-stem collisions. The already-covered Ganeshwar copper association and Ahar–Banas 111-site fact were not repeated.
+- No live DB write, migration, independent review, official syllabus mapping, PYQ promotion or Previous Exam eligibility change. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/gated; 6.58 and Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** Chapter 2 printed pp.9–15 are processed in this increment. Continue only with any uncovered page facts/checklist items; do not move to Chapter 3 until the Chapter 2 coverage/review gates are satisfied.
+
+---
+
 ## Verified handoff — 2026-12-14 (Phase 6.56; Rajasthan Ko Jano Chapter 1 increment validated)
 
 - Direct-main content/test/documentation commit: [`e68d7dc`](https://github.com/snchat78-svg/AI-COMP/commit/e68d7dc0caab66e1fa9a4a6a4e9cc7f1e0fc2265). Starting HEAD was `8e2a48894d8984f3f5244e8104782b80f0e8cc89`; no branch or PR created.
