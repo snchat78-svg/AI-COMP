@@ -33,14 +33,27 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
     final historyParallelSource = await rootBundle.loadString(
       'assets/question_bank/rajasthan_history_parallel_drafts.json',
     );
+    final rajasthanKoJanoPart1Source = await rootBundle.loadString(
+      'assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json',
+    );
+    final rajasthanKoJanoChapters2to8Source = await rootBundle.loadString(
+      'assets/question_bank/rajasthan_ko_jano_class9_part1_chapters2_8_drafts.json',
+    );
 
     final catalogueRaw = jsonDecode(catalogueSource);
     final parallelRaw = jsonDecode(parallelDraftSource);
     final historyRaw = jsonDecode(historyDraftSource);
     final historyParallelRaw = jsonDecode(historyParallelSource);
+    final rajasthanKoJanoPart1Raw = jsonDecode(rajasthanKoJanoPart1Source);
+    final rajasthanKoJanoChapters2to8Raw =
+        jsonDecode(rajasthanKoJanoChapters2to8Source);
     if (catalogueRaw is! Map || catalogueRaw['subjects'] is! List ||
         parallelRaw is! Map || parallelRaw['items'] is! List ||
-        historyRaw is! List || historyParallelRaw is! List) {
+        historyRaw is! List || historyParallelRaw is! List ||
+        rajasthanKoJanoPart1Raw is! Map ||
+        rajasthanKoJanoPart1Raw['items'] is! List ||
+        rajasthanKoJanoChapters2to8Raw is! Map ||
+        rajasthanKoJanoChapters2to8Raw['items'] is! List) {
       throw const FormatException('राजस्थान offline study data का प्रारूप सही नहीं है।');
     }
 
@@ -56,6 +69,12 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
           .whereType<Map>()
           .map((row) => Map<String, dynamic>.from(row)),
       ...(parallelRaw['items'] as List)
+          .whereType<Map>()
+          .map((row) => Map<String, dynamic>.from(row)),
+      ...(rajasthanKoJanoPart1Raw['items'] as List)
+          .whereType<Map>()
+          .map((row) => Map<String, dynamic>.from(row)),
+      ...(rajasthanKoJanoChapters2to8Raw['items'] as List)
           .whereType<Map>()
           .map((row) => Map<String, dynamic>.from(row)),
     ];
