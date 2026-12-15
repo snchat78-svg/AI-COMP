@@ -9,6 +9,8 @@
 - Detailed item inventory and mapping: [Chapter 3 increment audit](docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER3_INCREMENT_2026-12-15.md).
 - No independent reviewer approval, visual page review, exam-specific official syllabus mapping, verified/PYQ/Previous Exam promotion, migration or live DB write is claimed. Phase 6.56 remains IN_PROGRESS. The separate Chapter 2 mirror candidates RKJ10P2-047–059 are still not byte-authenticated to the uploaded PDF and remain a review gate.
 
+- **CI:** Backend run [49545430599](https://github.com/snchat78-svg/AI-COMP/actions/runs/49545430599) on main commit `26f5f35a7dc8b28c17fd8e76616037f374ac756a` succeeded: **744 passed, 14 warnings**, API container image built. Flutter run [49545421935](https://github.com/snchat78-svg/AI-COMP/actions/runs/49545421935) on mobile code commit `b47472f12c0bf1915b51891f2c982da3233caae6`: Dart analysis and mobile tests passed; release-mode test APK build/artifact verification was still in progress when this note was written. No production-signed APK is claimed.
+
 **NEXT ACTION:** independently review IDs RKJ10P2-060–114 and reconcile RKJ10P2-047–059 against the uploaded binary before starting Chapter 4; do not advance Phase 6.57 or promote any draft until the review gates close.
 
 ---
