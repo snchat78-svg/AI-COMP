@@ -14,7 +14,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-from pypdf import PdfReader\nfrom krutidev_unicode import to_unicode
+from pypdf import PdfReader
+from krutidev_unicode import to_unicode
 
 EXPECTED_SHA256 = "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
 EXPECTED_SIZE = 6_463_460
@@ -70,7 +71,8 @@ def main() -> int:
             if len(ocr_text) > len(extracted):
                 extracted = ocr_text
                 method = "hindi-ocr-fallback"
-        unicode_text = to_unicode(extracted, keep_english=True)\n        matches = [m.group(1) for m in CHAPTER_MARKER.finditer(unicode_text)]
+        unicode_text = to_unicode(extracted, keep_english=True)
+        matches = [m.group(1) for m in CHAPTER_MARKER.finditer(unicode_text)]
         pages.append({
             "pdf_page": index,
             "extraction_method": method,
