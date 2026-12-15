@@ -337,5 +337,43 @@ void main() {
   });
 
 
+
+  test('offline library exposes RBSE Class X Part 2 Chapter 3 drafts under mapped history concepts', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterThree = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 60 && number <= 114;
+    }).toList(growable: false);
+    expect(chapterThree.length, 55);
+    expect(chapterThree.map((item) => item['one_liner_id']).toSet().length, 55);
+    expect(chapterThree.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterThree.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(chapterThree.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
+    expect(chapterThree.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-060'), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_major_dynasties_gurjara_pratihara')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-062'), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_battles_and_treaties_battle_of_kasindra')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-069'), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_battles_and_treaties_battles_of_tarain')
+        .any((item) => item['one_liner_id'] == 'RKJ10P2-070'), isTrue);
+    final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
+    final groups = (history['topic_groups'] as List).whereType<Map>().toList();
+    final dynasties = groups.singleWhere((group) => group['topic_name'] == 'प्रमुख राजवंश');
+    final battles = groups.singleWhere((group) => group['topic_name'] == 'युद्ध एवं संधियाँ');
+    final medieval = groups.singleWhere((group) => group['topic_name'] == 'मध्यकालीन राजस्थान');
+    expect((dynasties['subtopics'] as List).whereType<Map>().any(
+      (item) => item['concept_id'] == 'catalog.rajasthan_history_major_dynasties_gurjara_pratihara',
+    ), isTrue);
+    expect((battles['subtopics'] as List).whereType<Map>().any(
+      (item) => item['concept_id'] == 'catalog.rajasthan_history_battles_and_treaties_battle_of_giri_sumel',
+    ), isTrue);
+    expect((medieval['subtopics'] as List).whereType<Map>().any(
+      (item) => item['concept_id'] == 'catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance',
+    ), isTrue);
+  });
+
 }
 
