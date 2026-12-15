@@ -1,3 +1,23 @@
+## Verified handoff — 2026-12-15 (Phase 6.56; Rajasthan Ko Jano full-book content + offline display)
+
+- Latest verified code HEAD before this documentation commit: `58761b0daa2ebbeacb3fb566ed1f4f96c1168212`; all work is directly on `main`.
+- User-uploaded RBSE Class IX *Rajasthan Ko Jano, Part 1 (Dharohar evam Sanskriti)* PDF: 94 physical PDF pages. Chapters 1–8, printed pp.1–86, exercises/answer keys and reference pages pp.87–88 reviewed.
+- Preserved the prior Chapter 1 asset with 13 rows `RKJ9-001–013`. Added 300 Hindi One-Liner drafts for Chapters 2–8, IDs `RKJ9-014–314` (one ID gap after duplicate screening). Source-specific total: **313**.
+- Chapter counts: Ch2=61, Ch3=30, Ch4=48, Ch5=36, Ch6=41, Ch7=41, Ch8=43.
+- New batch asset: `apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_chapters2_8_drafts.json`. All 300 rows include question/answer, subject/topic/subtopic/concept ID, chapter, printed page, section heading, source URL, importance and `NEEDS_REVIEW`.
+- Similarity screen across the prior 1,708 bundled rows excluded two duplicate/near-duplicate stems. Final 300 IDs are globally unique; no exact duplicate within batch or against existing drafts. All 300 mappings resolve to the catalogue and all page references fall within their chapter's printed page range.
+- Added four topic groups: धर्म एवं दर्शन, शिक्षा एवं साहित्य, सामाजिक जीवन एवं परंपराएँ, वैज्ञानिक परंपराएँ; added 33 subtopics across these groups plus one यूनेस्को विश्व धरोहर स्थल एवं संरक्षण subtopic under स्थापत्य एवं विरासत. Catalogue is now 34 main topic groups / 181 concepts. Keoladeo maps to the pre-existing geography concept.
+- Local Question Bank loader, `pubspec.yaml`, offline catalogue and regression tests include the new asset. `OfflineStudyLibraryScreen.loadLibraryData()` now also reads the 13 Chapter 1 and 300 Chapter 2–8 rows, making all 313 questions accessible by topic/subtopic in the offline study view. New offline-screen test checks 313 rows, the folk-deities concept and the Rishi/hermitage concept.
+- Offline question-bank bundle total: **2,008** (=1,708 prior +300). Offline Study Library view loads 1,621 pre-existing core rows +313 Rajasthan Ko Jano rows; other supplementary draft assets remain available through the question-bank loader.
+- CI for code HEAD `58761b0`: backend [run 49439149578](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439149578) **SUCCESS** (pytest and API container image); Flutter [run 49439149541](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439149541): Dart analysis and mobile tests **SUCCESS**; release APK build is **IN_PROGRESS** at handoff time, verification/upload pending, no APK artifact published yet. Firebase distributable-signing gate was skipped.
+- All 300 new questions remain `NEEDS_REVIEW`; no independent fact-review, official exam-syllabus alignment, live DB import or Previous Exam promotion is claimed.
+- No dashboard, login, navigation or visual-layout change. Offline library data-loading code was extended to surface the new question content.
+- **Phase 6.56 remains IN_PROGRESS** until the APK workflow is resolved and subject-matter review is completed; Phase 6.57 stays gated.
+
+**NEXT ACTION:** inspect the result of Flutter workflow run 49439149541 and verify/upload its APK if the build succeeds; then independently review source-linked historical dates, names and technical facts before any row is promoted from NEEDS_REVIEW.
+
+---
+
 ## Verified handoff — 2026-12-15 (Phase 6.56; Rajasthan Ko Jano Class IX full-book content increment)
 
 - Main-only changes; no feature branch or PR. Source: user-uploaded 94-page RBSE Class IX Rajasthan Ko Jano, Part 1 (Dharohar evam Sanskriti), session 2026–27.

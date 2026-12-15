@@ -42,7 +42,7 @@
 - पुस्तक-आधारित दावे उसी पुस्तक से लिए गए हैं; अलग historical fact-check और official exam-syllabus mapping अभी नहीं हुई है।
 - तिथियों, लेखक-ग्रंथ जोड़ों, स्थापत्य विवरणों और अन्य ऐतिहासिक तथ्यों की विषय-विशेषज्ञ समीक्षा आवश्यक है।
 - सभी नए प्रश्न NEEDS_REVIEW रहेंगे। Live DB queried/imported नहीं हुई; कोई प्रश्न quiz या Previous Exam pool में promote नहीं हुआ।
-- Dashboard, login, navigation या user-facing screens नहीं बदली गईं।
+- Dashboard, login, navigation या visual layout नहीं बदले गए। Offline Study Library का data loader अब Chapter 1 के 13 और Chapters 2–8 के 300 प्रश्न भी पढ़ता है; concept-wise display का Flutter regression test pass है।
 
 ## मुख्य फाइलें
 
@@ -52,3 +52,10 @@
 - apps/mobile/lib/data/local_question_bank_drafts.dart
 - apps/mobile/test/local_question_bank_drafts_test.dart
 - apps/mobile/pubspec.yaml
+
+
+## Offline display integration and CI verification
+
+- `OfflineStudyLibraryScreen.loadLibraryData()` now loads both `rajasthan_ko_jano_class9_part1_drafts.json` and `rajasthan_ko_jano_class9_part1_chapters2_8_drafts.json`. The offline study topic screen receives their 313 question rows through `itemsForConcept()`.
+- A new widget test asserts all 313 textbook rows are available, `RKJ9-014` appears under the folk-deities concept, 11 rows appear under the Rishi/hermitage concept, and all four new main topics appear in the catalogue.
+- On code HEAD `58761b0daa2ebbeacb3fb566ed1f4f96c1168212`, backend pytest and API container image workflow [49439149578](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439149578) succeeded. Flutter analyze and mobile tests in [49439149541](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439149541) succeeded. Release APK build was still in progress at the time of this audit update; verification/upload had not completed and no artifact was available. The Firebase distributable-signing gate was skipped.
