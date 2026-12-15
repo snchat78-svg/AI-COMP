@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-15",
   "description": "राजस्थान के पाँच विषयों का offline concept catalogue; 137 मूल concept IDs के साथ RBSE Class X History and Culture of Rajasthan से निकले 10 अतिरिक्त अध्याय-संबंधित concept IDs जोड़े गए; offline-only topic catalogue. नए online topics को server/API में प्रकाशित करने के लिए database phase approval और seed migration आवश्यक है।",
   "subjects": [
     {
@@ -605,6 +605,10 @@
             {
               "label": "छतरियाँ एवं स्मारक",
               "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_cenotaphs_and_chhatris"
+            },
+            {
+              "label": "यूनेस्को विश्व धरोहर स्थल एवं संरक्षण",
+              "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_unesco_world_heritage_sites"
             }
           ]
         },
@@ -651,6 +655,158 @@
             {
               "label": "जिलावार पर्यटन स्थल",
               "concept_id": "catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places"
+            }
+          ]
+        },
+        {
+          "topic_name": "धर्म एवं दर्शन",
+          "subtopics": [
+            {
+              "label": "वैदिक परंपरा एवं धार्मिक अभिलेख",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_vedic_traditions_and_inscriptions"
+            },
+            {
+              "label": "प्रमुख ऋषि एवं तपस्थलियाँ",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_rishis_and_hermitages"
+            },
+            {
+              "label": "शैव एवं नाथ संप्रदाय",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_shaiva_and_nath_traditions"
+            },
+            {
+              "label": "शाक्त परंपरा एवं शक्तिपीठ",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_shakta_traditions"
+            },
+            {
+              "label": "वैष्णव संप्रदाय एवं पीठ",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_vaishnava_sampradayas"
+            },
+            {
+              "label": "जैन दर्शन एवं तेरापंथ",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_jainism_and_terapanth"
+            },
+            {
+              "label": "भक्ति आंदोलन एवं निर्गुण संत",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_bhakti_and_nirgun_saints"
+            },
+            {
+              "label": "विश्नोई एवं रामस्नेही संप्रदाय",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_vishnoi_and_ramsnehi"
+            },
+            {
+              "label": "सूफी परंपरा",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_sufi_tradition"
+            }
+          ]
+        },
+        {
+          "topic_name": "शिक्षा एवं साहित्य",
+          "subtopics": [
+            {
+              "label": "पारंपरिक शिक्षा प्रणालियाँ एवं शिक्षाकेन्द्र",
+              "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_traditional_education_centres"
+            },
+            {
+              "label": "राजस्थान का साहित्य वर्गीकरण",
+              "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_literature_classification"
+            },
+            {
+              "label": "ख्यात एवं बात साहित्य",
+              "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_khyat_and_baat"
+            },
+            {
+              "label": "जैन एवं संत साहित्य",
+              "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_jain_and_saint_literature"
+            },
+            {
+              "label": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+              "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts"
+            },
+            {
+              "label": "राजस्थानी भाषा एवं बोलियाँ",
+              "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_rajasthani_language_and_dialects"
+            },
+            {
+              "label": "फारसी साहित्यिक स्रोत",
+              "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_persian_literary_sources"
+            }
+          ]
+        },
+        {
+          "topic_name": "सामाजिक जीवन एवं परंपराएँ",
+          "subtopics": [
+            {
+              "label": "वर्ण एवं जाति व्यवस्था",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_varna_and_caste_system"
+            },
+            {
+              "label": "परिवार व्यवस्था",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_family_system"
+            },
+            {
+              "label": "जन्म एवं विवाह संस्कार",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_birth_and_marriage_rituals"
+            },
+            {
+              "label": "सामाजिक कुरीतियाँ एवं सुधार",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_social_evils_and_reform"
+            },
+            {
+              "label": "पारंपरिक वेशभूषा एवं पगड़ियाँ",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_clothing"
+            },
+            {
+              "label": "आभूषण एवं पारंपरिक शिल्प",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_ornaments_and_crafts"
+            },
+            {
+              "label": "राजस्थानी खान-पान",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_cuisine"
+            },
+            {
+              "label": "मनोरंजन एवं कठपुतली कला",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_entertainment_and_puppetry"
+            },
+            {
+              "label": "पारंपरिक खेल",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_games"
+            }
+          ]
+        },
+        {
+          "topic_name": "वैज्ञानिक परंपराएँ",
+          "subtopics": [
+            {
+              "label": "प्राचीन कृषि विज्ञान एवं शुष्क भूमि प्रबंधन",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_ancient_agriculture_and_dryland"
+            },
+            {
+              "label": "प्राचीन नगर नियोजन एवं ज्यामिति",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_ancient_urban_planning"
+            },
+            {
+              "label": "धातुकर्म एवं जस्ता निष्कर्षण",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_metallurgy_and_zinc"
+            },
+            {
+              "label": "गणितीय एवं खगोल विज्ञान: ब्रह्मगुप्त",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_brahmagupta_mathematics"
+            },
+            {
+              "label": "वेधशालाएँ एवं जंतर-मंतर",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_observatories_and_jantar_mantar"
+            },
+            {
+              "label": "पर्यावरण-अनुकूल स्थापत्य एवं ध्वनि विज्ञान",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_climate_and_acoustic_architecture"
+            },
+            {
+              "label": "जल अभियांत्रिकी एवं जल संरक्षण",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_hydraulic_engineering_and_water"
+            },
+            {
+              "label": "पारंपरिक वस्त्र एवं प्राकृतिक रंग विज्ञान",
+              "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_textile_and_natural_dyes"
             }
           ]
         }
