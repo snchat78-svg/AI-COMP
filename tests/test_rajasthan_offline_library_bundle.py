@@ -1814,7 +1814,7 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
         if record["subject"].startswith("राजस्थान")
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
-    assert len(rajasthan_rows) == 189
+    assert len(rajasthan_rows) == 196
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
     assert sum(value == 0 for value in counts) == 49
