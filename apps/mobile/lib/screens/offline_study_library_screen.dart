@@ -47,6 +47,7 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
     );
     final rajasthanKoJanoClass10Part2Chapter2ParallelSource = await rootBundle.loadString(
       'assets/question_bank/rajasthan_ko_jano_class10_part2_chapter2_parallel_drafts.json',
+      'assets/question_bank/rajasthan_ko_jano_class10_part2_chapter3_drafts.json',
     );
 
     final catalogueRaw = jsonDecode(catalogueSource);
