@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all nine assets and the original five Chapter 2 site concepts', () async {
+  test('bundled offline Hindi drafts include all ten assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2067);
-    expect(LocalQuestionBankDrafts.totalCount, 2067);
+    expect(items.length, 2122);
+    expect(LocalQuestionBankDrafts.totalCount, 2122);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -120,9 +120,44 @@ void main() {
     expect(chapterTwo.where((item) => item.conceptId == 'catalog.rajasthan_history_ancient_history_bairat').length, 3);
   });
 
+
+  test('RBSE Class X Part 2 Chapter 3 drafts are source-located, unique and mapped to canonical topics', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final chapterThree = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 60 && number <= 114;
+    }).toList(growable: false);
+    expect(chapterThree.length, 55);
+    expect(chapterThree.map((item) => item.oneLinerId).toSet().length, 55);
+    expect(chapterThree.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(chapterThree.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterThree.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
+    expect(chapterThree.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(chapterThree.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
+    expect(chapterThree.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    expect(chapterThree.every((item) => item.questionText.endsWith('?')), isTrue);
+    expect(chapterThree.every((item) => !item.questionText.contains('किस इतिहासकार') &&
+        !item.questionText.contains('किस लेखक') &&
+        !item.questionText.contains('किस स्रोत के अनुसार')), isTrue);
+    final expectedNewConceptCounts = <String, int>{
+      'catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance': 2,
+      'catalog.rajasthan_history_major_dynasties_gurjara_pratihara': 3,
+      'catalog.rajasthan_history_battles_and_treaties_battle_of_kasindra': 1,
+      'catalog.rajasthan_history_battles_and_treaties_battles_of_tarain': 2,
+      'catalog.rajasthan_history_battles_and_treaties_battle_of_bhutala': 1,
+      'catalog.rajasthan_history_battles_and_treaties_battle_of_sarangpur': 1,
+      'catalog.rajasthan_history_battles_and_treaties_battle_of_giri_sumel': 2,
+    };
+    for (final entry in expectedNewConceptCounts.entries) {
+      expect(chapterThree.where((item) => item.conceptId == entry.key).length,
+          entry.value, reason: entry.key);
+    }
+  });
+
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2067);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2122);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
