@@ -692,3 +692,10 @@ A further normal HTTPS/PDF-viewer open of the official RBSE Class X History and 
 - Phase 6.56 IN_PROGRESS; 6.57 PLANNED/gated; 6.58 and 2.2 BLOCKED. Exact-head CI pending.
 
 **NEXT ACTION:** start Chapter 2 at printed p.9 and continue page-by-page with existing topic/subtopic mapping first.
+
+
+## CI regression correction — 2026-12-15
+
+- First exact-HEAD Flutter run [49463908130](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908130) failed during Dart analysis only: the newly updated aggregate test had two missing semicolons. The same focused test also contained the former 2,008-row sum; it now explicitly loads and checks all 33 Class X Part 2 rows and asserts 2,041 total.
+- Corrected subject attribution after reading the actual asset records: 10 History, 18 Geography, 2 Art & Culture, 3 Economy. Correct total bundle by subject: History 633, Geography 289, Polity 227, Art & Culture 719, Economy 173.
+- Corrected History notes: Inscriptions gain RKJ10P2-022–024 (3); archaeology RKJ10P2-021 is counted under its new archaeology concept. All content remains NEEDS_REVIEW.

@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all seven assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2041)
-    expect(LocalQuestionBankDrafts.totalCount, 2041)
+    expect(items.length, 2041);
+    expect(LocalQuestionBankDrafts.totalCount, 2041);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -149,7 +149,17 @@ void main() {
     expect(koJanoChapters2to8Rows.every((item) => (item['source_url'] as String) == 'https://rajeduboard.rajasthan.gov.in/books-2019/books-2026/cls9/rajasthanpart1.pdf'), isTrue);
     expect(koJanoChapters2to8Rows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
     expect(koJanoChapters2to8Rows.map((item) => (item['source_evidence'] as String).split('अध्याय ').last.split(' |').first).toSet(), {'2','3','4','5','6','7','8'});
-    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length + koJanoRows.length + koJanoChapters2to8Rows.length, 2008);
+    final classTenPart2 = jsonDecode(
+      await rootBundle.loadString('assets/question_bank/rajasthan_ko_jano_class10_part2_chapter1_drafts.json'),
+    ) as Map<String, dynamic>;
+    final classTenPart2Rows = (classTenPart2['items'] as List).cast<Map<String, dynamic>>();
+    expect(classTenPart2Rows.length, 33);
+    expect(classTenPart2Rows.map((item) => item['one_liner_id']).toSet().length, 33);
+    expect(classTenPart2Rows.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(classTenPart2Rows.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(classTenPart2Rows.every((item) => (item['source_evidence'] as String).contains('PDF पृ.')), isTrue);
+    expect(classTenPart2Rows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
+    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length + koJanoRows.length + koJanoChapters2to8Rows.length + classTenPart2Rows.length, 2041);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {

@@ -816,9 +816,9 @@ The Quiz card now appears above the API connection card. Updated the existing di
 ## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 1 (Phase 6.56)
 
 - User-uploaded 119-page PDF `Rajasthanpart2_ class 10.pdf`, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`, visually reviewed for printed pp.1–8 (PDF pp.7–14).
-- Added 33 Hindi Q&A drafts `RKJ10P2-001–033` from printed pp.1–6: History 12, Geography 18, Economy 3. Printed pp.7–8 are chapter summary/exercises; they were checked against earlier facts and yielded no non-duplicate additions.
+- Added 33 Hindi Q&A drafts `RKJ10P2-001–033` from printed pp.1–6: History 10, Geography 18, Art & Culture 2, Economy 3. Printed pp.7–8 are chapter summary/exercises; they were checked against earlier facts and yielded no non-duplicate additions.
 - Added seven offline concepts (two new topic groups): History regional names, source classification, archaeological sources, foreign travellers; Geography river-basin classification and other saline lakes; Economy merchant communities/trading houses. Catalogue is now **5 subjects / 36 topic groups / 188 concepts**.
-- Existing 2,008-row bundle screened: 0 ID collisions and 0 normalized exact-stem collisions. New offline bundle total **2,041** (History 635, Geography 289, Polity 227, Art & Culture 717, Economy 173). All 33 remain `NEEDS_REVIEW`.
+- Existing 2,008-row bundle screened: 0 ID collisions and 0 normalized exact-stem collisions. New offline bundle total **2,041** (History 633, Geography 289, Polity 227, Art & Culture 719, Economy 173). All 33 remain `NEEDS_REVIEW`.
 - New asset is included in LocalQuestionBankDrafts, pubspec assets and OfflineStudyLibraryScreen; regression tests cover totals, page locators and concept mappings. Dashboard, login, Previous Exam and quiz behavior unchanged.
 - `source_url` points to the public RBSE book-index page, not a claimed direct PDF URL; exact uploaded-file digest and PDF/printed-page locators are stored on every row.
 - No live DB writes/migrations, independent reviewer approval, official exam-syllabus mapping or VERIFIED/PYQ promotion. Phase 6.56 IN_PROGRESS; 6.57 PLANNED/gated; 6.58 and Phase 2.2 BLOCKED.
