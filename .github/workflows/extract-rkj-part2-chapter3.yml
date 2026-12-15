@@ -33,7 +33,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install PDF parser
-        run: python -m pip install --disable-pip-version-check pypdf==5.1.0
+        run: python -m pip install --disable-pip-version-check pypdf==5.1.0 krutidev-unicode
 
       - name: Verify original PDF and extract searchable text
         run: |
