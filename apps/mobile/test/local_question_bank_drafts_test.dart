@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all six assets and five Chapter 2 child sites', () async {
+  test('bundled offline Hindi drafts include all seven assets and five Chapter 2 child sites', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2008);
-    expect(LocalQuestionBankDrafts.totalCount, 2008);
+    expect(items.length, 2041)
+    expect(LocalQuestionBankDrafts.totalCount, 2041)
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -80,9 +80,24 @@ void main() {
     expect(coinHoard.sourceEvidence.contains('printed p. 21'), isTrue);
   });
 
+  test('RBSE Class X Part 2 Chapter 1 drafts retain page locators and correct topic mappings', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final classTen = items.where((item) => item.oneLinerId.startsWith('RKJ10P2-')).toList(growable: false);
+    expect(classTen.length, 33);
+    expect(classTen.map((item) => item.oneLinerId).toSet().length, 33);
+    expect(classTen.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(classTen.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(classTen.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
+    expect(classTen.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    expect(classTen.every((item) => item.sourceUrl == 'https://rajeduboard.rajasthan.gov.in/books/left.htm'), isTrue);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_historical_regions_historical_regional_names')).length, 2);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification')).length, 3);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_economy_trade_and_commerce_merchant_families')).length, 3);
+  });
+
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2008);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2041);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);

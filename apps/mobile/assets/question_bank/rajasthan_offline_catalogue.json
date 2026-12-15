@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-15",
-  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; 137 मूल concept IDs के साथ RBSE Class X History and Culture of Rajasthan से निकले 10 अतिरिक्त अध्याय-संबंधित concept IDs जोड़े गए; offline-only topic catalogue. नए online topics को server/API में प्रकाशित करने के लिए database phase approval और seed migration आवश्यक है।",
+  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है.",
   "subjects": [
     {
       "subject_id": "राजस्थान इतिहास",
@@ -175,6 +175,18 @@
             {
               "label": "दुर्ग एवं ऐतिहासिक स्मारक",
               "concept_id": "catalog.rajasthan_history_historical_sources_forts_and_historical_monuments"
+            },
+            {
+              "label": "इतिहास के स्रोतों का वर्गीकरण",
+              "concept_id": "catalog.rajasthan_history_historical_sources_sources_classification"
+            },
+            {
+              "label": "पुरातात्विक उत्खनन एवं अवशेष",
+              "concept_id": "catalog.rajasthan_history_historical_sources_archaeological_excavations"
+            },
+            {
+              "label": "विदेशी यात्रियों के विवरण",
+              "concept_id": "catalog.rajasthan_history_historical_sources_foreign_travellers"
             }
           ]
         },
@@ -184,6 +196,15 @@
             {
               "label": "राजस्थान के प्रमुख व्यक्तित्व",
               "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities"
+            }
+          ]
+        },
+        {
+          "topic_name": "ऐतिहासिक प्रदेश एवं क्षेत्रीय नाम",
+          "subtopics": [
+            {
+              "label": "ऐतिहासिक भौगोलिक प्रदेश",
+              "concept_id": "catalog.rajasthan_history_historical_regions_historical_regional_names"
             }
           ]
         }
@@ -244,6 +265,10 @@
             {
               "label": "आंतरिक अपवाह",
               "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_inland_drainage"
+            },
+            {
+              "label": "अपवाह बेसिन एवं नदी वर्गीकरण",
+              "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification"
             }
           ]
         },
@@ -269,6 +294,10 @@
             {
               "label": "इंदिरा गांधी नहर",
               "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_indira_gandhi_canal"
+            },
+            {
+              "label": "अन्य खारे पानी की झीलें",
+              "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_saline_lakes"
             }
           ]
         },
@@ -922,6 +951,15 @@
             {
               "label": "लोक वित्त की मूल बातें",
               "concept_id": "catalog.rajasthan_economy_planning_and_development_public_finance_basics"
+            }
+          ]
+        },
+        {
+          "topic_name": "व्यापार एवं वाणिज्य",
+          "subtopics": [
+            {
+              "label": "व्यापारी समुदाय एवं व्यापारिक घराने",
+              "concept_id": "catalog.rajasthan_economy_trade_and_commerce_merchant_families"
             }
           ]
         }

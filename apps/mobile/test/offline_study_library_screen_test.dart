@@ -251,6 +251,22 @@ void main() {
     ]));
   });
 
+  test('main bundled offline library exposes Class X Part 2 Chapter 1 questions by topic', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final classTenRows = data.questions.where((item) => (item['one_liner_id'] as String).startsWith('RKJ10P2-')).toList(growable: false);
+    expect(classTenRows.length, 33);
+    expect(classTenRows.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(classTenRows.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(classTenRows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_historical_regions_historical_regional_names').length, 2);
+    expect(data.itemsForConcept('catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification').length, 3);
+    expect(data.itemsForConcept('catalog.rajasthan_economy_trade_and_commerce_merchant_families').length, 3);
+    final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
+    expect((history['topic_groups'] as List).whereType<Map>().map((group) => group['topic_name']), contains('ऐतिहासिक प्रदेश एवं क्षेत्रीय नाम'));
+    final economy = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान अर्थव्यवस्था');
+    expect((economy['topic_groups'] as List).whereType<Map>().map((group) => group['topic_name']), contains('व्यापार एवं वाणिज्य'));
+  });
+
   test('main bundled offline library includes Batch 22 Police Administration and Chand Baori Q&A', () async {
     final data = await OfflineStudyLibraryScreen.loadLibraryData();
     final police = data.itemsForConcept(

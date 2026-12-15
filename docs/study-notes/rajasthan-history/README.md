@@ -1,6 +1,11 @@
+## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 1
+
+- Added 12 History drafts: `RKJ10P2-001–002`, `RKJ10P2-020–027` and `RKJ10P2-029`; see [complete page-wise audit](../RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER1_INCREMENT_2026-12-15.md). Four new History concepts are recorded below; Inscriptions, Coins, Khyat & Baat and Historical Texts concepts were reused.
+- All are NEEDS_REVIEW; not official PYQs and not independently reviewed.
+
 # Rajasthan History — Complete Subject Notes Index
 
-**Subject concept count in current catalogue:** 34  
+**Subject concept count in current catalogue:** 38  
 **Subject status:** IN PROGRESS — not exam-complete  
 **Sequence:** Finish one full book chapter (with all its internal site/dynasty/etc. subtopics) before moving to the next book chapter. MCQs/tests are downstream of reviewed notes.  
 **Canonical concept inventory:** [QUESTION_BANK_CONTENT_COVERAGE.csv](../../QUESTION_BANK_CONTENT_COVERAGE.csv)
@@ -39,10 +44,14 @@
 | 28 | Freedom Movement and Integration | Freedom Fighters | `catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters` | [5 Batch 16 drafts](freedom-movement-and-integration.md#स्वतंत्रता-सेनानी-batch-16); all NEEDS_REVIEW |
 | 29 | Freedom Movement and Integration | Matsya Union | `catalog.rajasthan_history_freedom_movement_and_integration_matsya_union` | [5 Batch 16 drafts](freedom-movement-and-integration.md#मत्स्य-संघ-batch-16); all NEEDS_REVIEW |
 | 30 | Freedom Movement and Integration | Formation of Greater Rajasthan | `catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan` | [5 Batch 16 drafts](freedom-movement-and-integration.md#वृहद-राजस्थान-का-गठन-batch-16); all NEEDS_REVIEW |
-| 31 | Historical Sources | Inscriptions | `catalog.rajasthan_history_historical_sources_inscriptions` | 5 Batch 17 drafts; [notes](historical-sources.md#अभिलेख); all NEEDS_REVIEW |
-| 32 | Historical Sources | Coins | `catalog.rajasthan_history_historical_sources_coins` | 5 Batch 17 drafts; [notes](historical-sources.md#सिक्के); all NEEDS_REVIEW |
+| 31 | Historical Sources | Inscriptions | `catalog.rajasthan_history_historical_sources_inscriptions` | 5 Batch 17 + RKJ10P2-021–024 (4) drafts; [notes](historical-sources.md#अभिलेख); all NEEDS_REVIEW |
+| 32 | Historical Sources | Coins | `catalog.rajasthan_history_historical_sources_coins` | 5 Batch 17 + RKJ10P2-025 (1) draft; [notes](historical-sources.md#सिक्के); all NEEDS_REVIEW |
 | 33 | Historical Sources | Copper Plates | `catalog.rajasthan_history_historical_sources_copper_plates` | 5 Batch 17 drafts; [notes](historical-sources.md#ताम्रपत्र); all NEEDS_REVIEW |
 | 34 | Historical Sources | Forts and Historical Monuments | `catalog.rajasthan_history_historical_sources_forts_and_historical_monuments` | 5 Batch 17 drafts; [notes](historical-sources.md#दुर्ग-एवं-ऐतिहासिक-स्मारक); all NEEDS_REVIEW |
+| 35 | Historical Regional Names | ऐतिहासिक भौगोलिक प्रदेश | `catalog.rajasthan_history_historical_regions_historical_regional_names` | RKJ10P2-001–002 (2 Class X Part 2 drafts); all NEEDS_REVIEW |
+| 36 | Historical Sources | Source Classification | `catalog.rajasthan_history_historical_sources_sources_classification` | RKJ10P2-020 (1 Class X Part 2 draft); all NEEDS_REVIEW |
+| 37 | Historical Sources | Archaeological Sources | `catalog.rajasthan_history_historical_sources_archaeological_excavations` | RKJ10P2-021 (1 Class X Part 2 draft); all NEEDS_REVIEW |
+| 38 | Historical Sources | Foreign Travellers | `catalog.rajasthan_history_historical_sources_foreign_travellers` | RKJ10P2-026–027 (2 Class X Part 2 drafts); all NEEDS_REVIEW |
 
 ## Completion rule for each topic
 

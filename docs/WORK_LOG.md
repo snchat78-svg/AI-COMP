@@ -678,3 +678,17 @@ A further normal HTTPS/PDF-viewer open of the official RBSE Class X History and 
 - Official PDF viewer inaccessible; no page images obtained and source attachment not mounted. No mirror or TLS bypass. All drafts remain NEEDS_REVIEW.
 - Supplied run handoff states 28 topics/137 concepts; live catalogue contains 34/181. No taxonomy changes made; discrepancy is recorded for reconciliation.
 - Phase 6.56 IN_PROGRESS; 6.57 PLANNED/gated; 6.58 and 2.2 BLOCKED. Next: obtain readable official PDF page images and independently fact-check this batch.
+
+
+## 2026-12-15 — RBSE कक्षा 10 Rajasthan Ko Jano Part 2, Chapter 1 (Phase 6.56)
+
+- Start main HEAD `28b51400a38334d79b37b1ff9986a95e0d224671`; direct main-only work, no branch/PR. Open PRs #146/#145/#129 inspected earlier for awareness.
+- Visually inspected uploaded PDF printed pp.1–8 (PDF pp.7–14); source file SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`.
+- Added 33 page-located Hindi drafts `RKJ10P2-001–033` from printed pp.1–6. Page distribution: p1=2, p2=7, p3=10, p4=6, p5=4, p6=4. pp.7–8 summary/exercises generated no non-duplicate additions.
+- Added seven offline concepts and two topic groups. Existing IDs preserved; catalogue 36 groups / 188 concepts.
+- Added asset to local draft loader, pubspec and offline study library; tests updated for 2,041 total and new page/concept mapping.
+- Prior 2,008 drafts: zero ID collision and zero normalized exact-stem collision. All new drafts NEEDS_REVIEW; no live DB, migration, review decision, syllabus mapping, PYQ or Previous Exam promotion.
+- Expected offline count 2,041 (History 635, Geography 289, Polity 227, Art & Culture 717, Economy 173). source_url is the RBSE book index, not asserted to be a direct file URL. Exact uploaded-file hash and page locator retained per item.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED/gated; 6.58 and 2.2 BLOCKED. Exact-head CI pending.
+
+**NEXT ACTION:** start Chapter 2 at printed p.9 and continue page-by-page with existing topic/subtopic mapping first.
