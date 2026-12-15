@@ -6,7 +6,7 @@
 - **आकार:** 6,463,460 bytes
 - **पृष्ठ:** 119
 - **SHA-256:** `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`
-- **GitHub binary status:** **PDF bytes इस repository में stored नहीं हैं।** इस session के connected GitHub functions UTF-8 text/JSON content commit कर सकते हैं, पर स्थानीय binary file का raw upload operation उपलब्ध नहीं कराते। यह manifest PDF file नहीं है और इसे PDF upload नहीं माना जाना चाहिए।
+- **GitHub binary status:** **मूल PDF repository में stored है:** `docs/sources/Rajasthanpart2_ class 10.pdf` (main branch)। Git blob SHA: `1c195da61367a7ee76a378908a33b2a492071516`; file size और SHA-256 ऊपर दिए गए मानों से मेल खाते हैं।
 - **RBSE official book index:** https://rajeduboard.rajasthan.gov.in/books/left.htm
 - **वैकल्पिक public viewer:** https://docs.aglasem.com/view/1aba3560-e50d-11f1-bd54-0aa932765c8b — third-party link; इस copy और user-uploaded file के byte-for-byte identical होने की पुष्टि नहीं की गई है।
 
@@ -18,6 +18,15 @@
 - **Parallel asset:** `apps/mobile/assets/question_bank/rajasthan_ko_jano_class10_part2_chapter2_parallel_drafts.json`, IDs `RKJ10P2-047–059`. Each record carries the mirror URL and printed-page locator.
 - The PDF text layer was readable, but the page screenshot endpoint returned an error. These are text-grounded candidates only, not visually reviewed or independently approved. All remain `NEEDS_REVIEW`.
 
+## Chapter 3 extraction — exact uploaded binary
+
+- **Chapter:** अध्याय 3 — “मुस्लिम आक्रमणों का प्रतिरोध व मेवाड़ का उत्कर्ष”.
+- **Scope:** printed pp.16–28 / PDF pp.22–34. Searchable Unicode Hindi text was extracted from all 119 pages after detecting the legacy Kruti Dev text encoding; weak text-layer pages have OCR fallback in the reproducible helper.
+- **Extraction code:** `scripts/extract_rkj_part2_chapter3.py`; workflow: `.github/workflows/extract-rkj-part2-chapter3.yml`.
+- **Question asset:** `apps/mobile/assets/question_bank/rajasthan_ko_jano_class10_part2_chapter3_drafts.json`, IDs `RKJ10P2-060–114` (55 Hindi one-liner candidates).
+- **Source integrity:** each item carries the exact uploaded PDF SHA-256, PDF page and printed page. All entries are `NEEDS_REVIEW`; text extraction is not a visual page review or independent historical fact approval.
+- **Taxonomy:** 7 concepts were added under 3 existing topic groups; no new main topic group was created.
+
 ## पुनः उपयोग का नियम
 
 इसी uploaded PDF की पहचान के लिए SHA-256 का मिलान करें। किसी public mirror या replacement edition को तभी वही source मानें जब उसके downloaded bytes का hash इस hash से match हो। अलग edition, page numbering या answer key को चुपचाप substitute न करें।
@@ -25,6 +34,7 @@
 ## Processing checkpoints
 
 - Chapter 1: printed pp.1–8 / PDF pp.7–14; 33 drafts `RKJ10P2-001–033`.
-- Chapter 2: printed pp.9–15 / PDF pp.15–21; 13 drafts `RKJ10P2-034–046`.
+- Chapter 2: printed pp.9–15 / PDF pp.15–21; 13 original-file drafts `RKJ10P2-034–046`, plus 13 mirror-only gap-fill candidates `RKJ10P2-047–059` (not byte-authenticated).
+- Chapter 3: printed pp.16–28 / PDF pp.22–34; 55 drafts `RKJ10P2-060–114` (source-located on relevant text pages and exercises).
 - प्रति प्रश्न asset में uploaded-file SHA-256, PDF page, printed page और section heading दर्ज हैं।
 - सभी generated Q&A items `NEEDS_REVIEW` हैं; independent factual review आवश्यक है।
