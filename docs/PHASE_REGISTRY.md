@@ -1575,3 +1575,15 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 - Phase 6.56 remains IN_PROGRESS. Ten Police Administration and ten Stepwells / Chand Baori candidates added under existing concept IDs; all remain NEEDS_REVIEW.
 - Batch 22 exact-head backend/mobile regression and documentation commit validation is pending. Do not report it green until both workflows pass on that exact SHA and the release-mode test APK is verified/uploaded.
 - Remaining Rajasthan gaps include RTI & Citizen Services, Women & Child Commissions, temples, chhatris/monuments, dialects, tribes and the remaining Economy concept. Continue without taxonomy changes and do not advance Phase 6.57 early.
+
+## 2026-12-15 — Phase 6.56 exact-main CI and source QA handoff
+
+- Current main HEAD: `74f83758a9217401a14c960cd6e0886b3317c9b0`; prior code/content HEAD: `58761b0daa2ebbeacb3fb566ed1f4f96c1168212`. Open PRs #146/#145/#129 inspected only; main-only work preserved.
+- Exact-head backend run [49439599227](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599227): **742 passed, 14 warnings**, API image build SUCCESS. Exact-head Flutter run [49439599598](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598): analyze SUCCESS, **60 tests passed**, release APK build/verification/upload SUCCESS.
+- CI test artifact [16832319242](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598/artifacts/16832319242), 25,728,936 bytes, SHA-256 `7a1e0070c123648e4c70911fb35e87516aef27dca78bd8101ea0c4b8b4a0eb6a`. Firebase real-config distributable gate SKIPPED; not a production-signed APK.
+- Chapter 2–8 batch structural QA: 300 rows, unique IDs/stems, all 300 concept IDs resolve with exact taxonomy labels, all printed pages fall within chapter ranges, all HTTPS/source provenance/Hindi/NEEDS_REVIEW checks pass. No source-fact review.
+- Official RBSE PDF page-image endpoint inaccessible in the supported viewer; search produced no accessible PDF result and the original attachment was not mounted. Visual QA and independent review remain blocked; no bypass/mirror used.
+- Catalogue state on main is 5 subjects / 34 topic groups / 181 concepts; the current run instruction states 28/137 as canonical. Treat as an unresolved hierarchy discrepancy; do not add/remove concepts or claim canonical alignment until reconciled.
+- Phase 6.56 **IN_PROGRESS**; Phase 6.57 **PLANNED/gated**; Phase 6.58 and Phase 2.2 **BLOCKED**. No live DB, migrations, secrets or review states changed.
+
+**Next:** secure normal official PDF page-image access, then independently review source facts. Do not promote any candidate yet.

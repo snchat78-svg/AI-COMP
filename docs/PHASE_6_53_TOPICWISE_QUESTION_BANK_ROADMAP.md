@@ -1241,3 +1241,14 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Duplicate scan across all existing bundle rows and new batch: 0 ID collisions and 0 normalized exact-stem collisions. No live DB, migration, PYQ/verified promotion, exam-profile mapping or quiz-eligibility change.
 - Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED; Phase 6.58 and Phase 2.2 BLOCKED. Batch 26 page-image/independent review gate remains 40/40 pending; Batch 27 remains blocked.
 - Exact-head backend/Flutter CI for the latest main state is pending. **Next:** validate this exact main SHA and update the checkpoint/registry after observed results; do not skip any gate.
+
+## 2026-12-15 — Phase 6.56 continuation: CI resolved; independent source review still blocked
+
+- The previously pending Flutter build from code HEAD `58761b0` has since completed successfully; current docs-only main HEAD `74f83758` also has exact-head checks green. Backend [49439599227](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599227): 742 passed / 14 warnings + API image. Flutter [49439599598](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598): Dart analysis + 60 tests + release-mode APK verification/upload all passed.
+- CI APK [16832319242](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598/artifacts/16832319242), ZIP SHA-256 `7a1e0070c123648e4c70911fb35e87516aef27dca78bd8101ea0c4b8b4a0eb6a`; Firebase distributable gate SKIPPED, so not a production distributable.
+- 300 Chapter 2–8 rows pass structural integrity checks (IDs/stems unique, taxonomy labels resolve, printed page ranges valid, Hindi/HTTPS/source locator/NEEDS_REVIEW). This does not verify the underlying facts.
+- Normal official PDF viewer access failed with an inaccessible/internal error; no page image was received. The source attachment was not available in the run container. Do not mark visual QA or independent review complete.
+- Current offline catalogue says 34 topic groups / 181 concepts, whereas the supplied canonical handoff says 28 / 137. No taxonomy edits made; discrepancy remains open. No later phase may start.
+- Phase 6.56 remains IN_PROGRESS; 6.57 remains PLANNED and gated; 6.58 and 2.2 remain BLOCKED.
+
+**Next:** retry official page-image viewing only through the normal supported endpoint; after readable images are available, independently fact-check the batch and record item-level decisions.

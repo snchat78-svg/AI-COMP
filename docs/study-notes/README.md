@@ -430,3 +430,10 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - [Language, Tribes & Traditions](rajasthan-art-culture/language-tribes-and-traditions.md): dialect and limited official scheduled-tribe list drafts; all NEEDS_REVIEW.
 - [Public Finance](rajasthan-economy/public-finance.md): dated FY 2026–27 B.E. data; all NEEDS_REVIEW.
 - [Batch 24 source QA](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-11-24-SOURCE-QA.md): text cross-check only; visual/independent QA pending.
+
+## 2026-12-15 — Rajasthan Ko Jano full-book QA handoff
+
+- The 300 Chapter 2–8 candidates pass structural checks for unique IDs/stems, existing concept resolution with matching subject/topic/subtopic labels, printed page ranges, Hindi, HTTPS source and `NEEDS_REVIEW`.
+- Official PDF page-image access was attempted normally but the viewer returned an inaccessible/internal error. No page images or independent fact review; all 300 remain NEEDS_REVIEW.
+- Exact-main CI and artifact evidence: backend [49439599227](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599227), 742 passed / 14 warnings; Flutter [49439599598](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598), 60 tests + analyze + release APK verify/upload passed. CI artifact [16832319242](https://github.com/snchat78-svg/AI-COMP/actions/runs/49439599598/artifacts/16832319242), SHA-256 `7a1e0070c123648e4c70911fb35e87516aef27dca78bd8101ea0c4b8b4a0eb6a`; Firebase distributable gate skipped.
+- Current catalogue has 34 topic groups / 181 concepts; supplied handoff states 28 / 137. No hierarchy change made; this remains an explicit reconciliation item.
