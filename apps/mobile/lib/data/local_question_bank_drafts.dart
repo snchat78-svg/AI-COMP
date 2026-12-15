@@ -35,6 +35,7 @@ class LocalQuestionBankDrafts {
     'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 18,
     'catalog.rajasthan_history_ancient_history_bairat': 12,
     'catalog.rajasthan_history_ancient_history_matsya_janapada': 10,
+    'catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara': 4,
   };
 
   /// Total bundled draft rows across all eight offline Rajasthan assets.

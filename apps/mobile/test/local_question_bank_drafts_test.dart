@@ -26,10 +26,10 @@ void main() {
 
 
     final expected = <String, int>{
-      'catalog.rajasthan_history_ancient_history_kalibangan': 313,
-      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 58,
+      'catalog.rajasthan_history_ancient_history_kalibangan': 314,
+      'catalog.rajasthan_history_ancient_history_ahar_banas_culture': 63,
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 20,
-      'catalog.rajasthan_history_ancient_history_bairat': 13,
+      'catalog.rajasthan_history_ancient_history_bairat': 16,
       'catalog.rajasthan_history_ancient_history_matsya_janapada': 13,
     };
     for (final entry in expected.entries) {
@@ -82,7 +82,11 @@ void main() {
 
   test('RBSE Class X Part 2 Chapter 1 drafts retain page locators and correct topic mappings', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    final classTen = items.where((item) => item.oneLinerId.startsWith('RKJ10P2-')).toList(growable: false);
+    final classTen = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 1 && number <= 33;
+    }).toList(growable: false);
     expect(classTen.length, 33);
     expect(classTen.map((item) => item.oneLinerId).toSet().length, 33);
     expect(classTen.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
@@ -110,6 +114,7 @@ void main() {
     expect(chapterTwo.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
     expect(chapterTwo.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara')).length, 4);
+    expect(LocalQuestionBankDrafts.countForConcept('catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara'), 4);
     expect(chapterTwo.where((item) => item.conceptId == 'catalog.rajasthan_history_ancient_history_kalibangan').length, 1);
     expect(chapterTwo.where((item) => item.conceptId == 'catalog.rajasthan_history_ancient_history_ahar_banas_culture').length, 5);
     expect(chapterTwo.where((item) => item.conceptId == 'catalog.rajasthan_history_ancient_history_bairat').length, 3);
@@ -511,7 +516,7 @@ void main() {
     final items = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_history_ancient_history_ahar_banas_culture',
     );
-    expect(items.length, 58);
+    expect(items.length, 63);
     for (var number = 49; number <= 57; number++) {
       final id = 'ch2_AHB-${number.toString().padLeft(3, '0')}';
       final item = items.singleWhere((candidate) => candidate.oneLinerId == id);

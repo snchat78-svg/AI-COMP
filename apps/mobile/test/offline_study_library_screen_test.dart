@@ -253,7 +253,11 @@ void main() {
 
   test('main bundled offline library exposes Class X Part 2 Chapter 1 questions by topic', () async {
     final data = await OfflineStudyLibraryScreen.loadLibraryData();
-    final classTenRows = data.questions.where((item) => (item['one_liner_id'] as String).startsWith('RKJ10P2-')).toList(growable: false);
+    final classTenRows = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 1 && number <= 33;
+    }).toList(growable: false);
     expect(classTenRows.length, 33);
     expect(classTenRows.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(classTenRows.every((item) => item['language_code'] == 'hi'), isTrue);
