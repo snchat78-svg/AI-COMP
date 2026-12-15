@@ -1,3 +1,18 @@
+## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 3 (Phase 6.56)
+
+- मूल PDF repository में उपलब्ध है: docs/sources/Rajasthanpart2_ class 10.pdf; 6,463,460 bytes; SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb. Extractor ने 119-page PDF का text layer पढ़ा और legacy Kruti Dev text को Unicode Hindi में बदला; Chapter 3 printed pp.16–28 / PDF pp.22–34.
+- Added **55** Hindi one-liner candidates RKJ10P2-060–114, under the existing subject Rajasthan History. Relevant PDF/printed page and section locators plus exact file hash are recorded in every item. Question stems do not ask for historian/author/source identity.
+- Added **7** concepts under **3 existing topic groups**: one under Medieval Rajasthan, one under Major Dynasties and five under Battles & Treaties. No new main topic group or dashboard/navigation change.
+- Preflight against the prior **2,067** offline drafts: **0 ID collisions / 0 normalized exact-stem collisions**; no within-batch duplicates; all concept IDs resolve. The 7 new concepts bring the canonical offline catalogue to **5 subjects / 36 topic groups / 196 concepts**.
+- Offline question-bank total: **2,122** (History **714**, Geography **289**, Polity & Administration **227**, Art & Culture **719**, Economy **173**). All 55 new rows remain NEEDS_REVIEW.
+- Wired into LocalQuestionBankDrafts, offline library asset loading, pubspec, Flutter loader/screen tests and Python bundle validation. Added new rows in QUESTION_BANK_CONTENT_COVERAGE.csv with core seed count 0; these are supplementary offline drafts, not DB seeds.
+- Detailed item inventory and mapping: [Chapter 3 increment audit](docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER3_INCREMENT_2026-12-15.md).
+- No independent reviewer approval, visual page review, exam-specific official syllabus mapping, verified/PYQ/Previous Exam promotion, migration or live DB write is claimed. Phase 6.56 remains IN_PROGRESS. The separate Chapter 2 mirror candidates RKJ10P2-047–059 are still not byte-authenticated to the uploaded PDF and remain a review gate.
+
+**NEXT ACTION:** independently review IDs RKJ10P2-060–114 and reconcile RKJ10P2-047–059 against the uploaded binary before starting Chapter 4; do not advance Phase 6.57 or promote any draft until the review gates close.
+
+---
+
 ## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 2 (Phase 6.56)
 
 - Source inspected: user-provided 119-page `Rajasthanpart2_ class 10.pdf`, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`, size 6,463,460 bytes. Chapter 2 printed pp.9–15 (PDF pp.15–21) reviewed page by page, including study points, exercises and answer key.
