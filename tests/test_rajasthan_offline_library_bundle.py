@@ -25,7 +25,7 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_189_concepts_and_1621_core_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_196_concepts_and_1621_core_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 408
     assert len(history_parallel) == 166
@@ -44,7 +44,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_189_concepts_and_1621_core_c
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 189
+    assert len(concepts) == 196
     assert len(concepts) == len(set(concepts))
 
 
@@ -242,6 +242,39 @@ def test_2026_11_29_parallel_batch_uses_topic_specific_source_domains():
     assert "foundation.rajasthan.gov.in" in items["RECO-018"]["source_url"]
 
 
+
+
+def test_2026_12_15_rkj_class10_part2_chapter3_adds_55_hindi_review_only_candidates():
+    asset = ASSETS / "rajasthan_ko_jano_class10_part2_chapter3_drafts.json"
+    payload = json.loads(asset.read_text(encoding="utf-8"))
+    items = payload["items"]
+    assert len(items) == 55
+    assert [item["one_liner_id"] for item in items] == [
+        f"RKJ10P2-{number:03d}" for number in range(60, 115)
+    ]
+    assert len({item["concept_id"] for item in items}) >= 10
+    assert all(item["language_code"] == "hi" for item in items)
+    assert all(item["verification_status"] == "NEEDS_REVIEW" for item in items)
+    assert all("4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb" in item["source_evidence"] for item in items)
+    assert all("PDF पृ." in item["source_evidence"] and "मुद्रित पृ." in item["source_evidence"] for item in items)
+    assert all(not any(term in item["question_text"] for term in ("किस इतिहासकार", "किस लेखक", "किस स्रोत के अनुसार")) for item in items)
+
+    _, _, _, catalogue = _bundle()
+    concepts = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    assert all(item["concept_id"] in concepts for item in items)
+    counts = Counter(item["concept_id"] for item in items)
+    assert counts["catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance"] == 2
+    assert counts["catalog.rajasthan_history_major_dynasties_gurjara_pratihara"] == 3
+    assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_kasindra"] == 1
+    assert counts["catalog.rajasthan_history_battles_and_treaties_battles_of_tarain"] == 2
+    assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_bhutala"] == 1
+    assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_sarangpur"] == 1
+    assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_giri_sumel"] == 2
 
 def test_2026_11_29_history_parallel_batch_uses_major_dynasty_concepts():
     history, history_parallel, parallel, _ = _bundle()
@@ -898,10 +931,10 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
             if row["subject"].startswith("राजस्थान")
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
-    assert len(rajasthan_rows) == 189
+    assert len(rajasthan_rows) == 196
     assert sum(reference_counts) == 1622
     assert sum(count > 0 for count in reference_counts) == 147
-    assert sum(count == 0 for count in reference_counts) == 42
+    assert sum(count == 0 for count in reference_counts) == 49
 
     summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
@@ -1784,7 +1817,7 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
     assert len(rajasthan_rows) == 189
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
-    assert sum(value == 0 for value in counts) == 42
+    assert sum(value == 0 for value in counts) == 49
 
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
