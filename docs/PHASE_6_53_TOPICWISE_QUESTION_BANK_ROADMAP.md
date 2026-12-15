@@ -1288,3 +1288,14 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
 - Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
 - Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.
+
+
+## 2026-12-15 — Phase 6.56 parallel mirror gap-fill: RBSE Class X Part 2, Chapter 2
+
+- Added 13 supplementary Hindi candidates `RKJ10P2-047–059` from a separate third-party public PDF mirror for printed pp.9–12. Original uploaded PDF bytes were unavailable in the active Library/repository workspace; the mirror was not hash-matched to the uploaded SHA-256 and is explicitly not treated as the same binary source.
+- Questions cover Ganeshwar exchange/agricultural impact; Kalibanga street-width hierarchy, drainage flow, fortified-area social strata, dietary evidence and pre-Harappan wall thickness; Ahar shared hearths, house walls/roofs and ornaments; and Bairat rock-shelter tools plus Painted Grey Ware sequence.
+- All rows map to existing concept IDs. Cross-asset screen of 2,054 earlier rows found zero ID collisions and zero normalized exact-stem collisions. No taxonomy, DB, migration, Previous Exam, PYQ or verified status changed.
+- Offline bundle becomes 2,067 candidates (History 659, Geography 289, Polity 227, Art & Culture 719, Economy 173). Both LocalQuestionBankDrafts and OfflineStudyLibraryScreen include the new asset; regression coverage checks topic visibility.
+- PDF text parsing was available; page screenshot endpoint failed. No visual review, hash identity, independent fact review or official syllabus mapping is claimed. Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains PLANNED/gated; 6.58 and Phase 2.2 remain BLOCKED.
+
+**NEXT ACTION:** obtain original PDF bytes or a hash-matched copy, independently review the mirror-derived candidates and their point mappings, then complete Chapter 2 coverage/reviewer gates. Do not advance to Chapter 3 or Phase 6.57 before these gates pass.
