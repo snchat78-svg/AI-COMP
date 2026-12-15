@@ -1,3 +1,18 @@
+## Verified handoff — 2026-12-15 (Phase 6.56; Rajasthan Ko Jano Class IX full-book content increment)
+
+- Main-only changes; no feature branch or PR. Source: user-uploaded 94-page RBSE Class IX Rajasthan Ko Jano, Part 1 (Dharohar evam Sanskriti), session 2026–27.
+- Full PDF sequence reviewed: Chapters 1–8 printed pp.1–86, exercises and answer keys, and reference list pp.87–88. Existing Chapter 1 asset keeps its 13 rows unchanged.
+- Added 300 new Hindi one-liner drafts RKJ9-014–314 across Chapters 2–8. Chapter counts: अध्याय 2: 61, अध्याय 3: 30, अध्याय 4: 48, अध्याय 5: 36, अध्याय 6: 41, अध्याय 7: 41, अध्याय 8: 43. Asset: apps/mobile/assets/question_bank/rajasthan_ko_jano_class9_part1_chapters2_8_drafts.json.
+- This source has 313 draft candidates. Offline question-bank bundle total is 2,008 (=1,708 prior +300); subject counts: History 623, Geography 271, Polity 227, Art & Culture 717, Economy 170.
+- Similarity screening excluded two near-duplicate stems (six hill forts UNESCO year; author of Prithviraj Raso). See study-notes/RAJASTHAN_KO_JANO_CLASS9_PART1_FULL_BOOK_AUDIT_2026-12-15.md.
+- Added four main topic groups (धर्म एवं दर्शन; शिक्षा एवं साहित्य; सामाजिक जीवन एवं परंपराएँ; वैज्ञानिक परंपराएँ) and the required subtopics, plus one UNESCO World Heritage subtopic. Keoladeo maps to the existing Geography → Climate & Environment → National Parks & Sanctuaries concept.
+- Loader, asset manifest, offline catalogue, tests and study-notes audit updated. All additions remain NEEDS_REVIEW; independent factual review, official exam-syllabus mapping, live DB import and Previous Exam promotion are not done.
+- Dashboard, login and navigation unchanged. Phase 6.56 remains IN_PROGRESS until CI and independent source review are completed; Phase 6.57 stays gated.
+
+NEXT ACTION: verify the updated Flutter tests and release build, then independently check source-linked historical/date/author facts before promoting any row.
+
+---
+
 ## Verified handoff — 2026-12-14 (Phase 6.56; Rajasthan Ko Jano Chapter 1 increment validated)
 
 - Direct-main content/test/documentation commit: [`e68d7dc`](https://github.com/snchat78-svg/AI-COMP/commit/e68d7dc0caab66e1fa9a4a6a4e9cc7f1e0fc2265). Starting HEAD was `8e2a48894d8984f3f5244e8104782b80f0e8cc89`; no branch or PR created.
