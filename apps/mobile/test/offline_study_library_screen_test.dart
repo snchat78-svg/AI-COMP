@@ -222,6 +222,35 @@ void main() {
   });
 
 
+  test('main bundled offline library exposes all Rajasthan Ko Jano Class IX questions by concept', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final koJanoRows = data.questions
+        .where((item) => (item['one_liner_id'] as String).startsWith('RKJ9-'))
+        .toList(growable: false);
+
+    expect(koJanoRows.length, 313);
+    expect(data.itemsForConcept(
+      'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities',
+    ).any((item) => item['one_liner_id'] == 'RKJ9-014'), isTrue);
+    expect(data.itemsForConcept(
+      'catalog.rajasthan_art_and_culture_religion_and_philosophy_rishis_and_hermitages',
+    ).length, 11);
+
+    final artCulture = data.subjects.singleWhere(
+      (subject) => subject['subject_label'] == 'राजस्थान कला एवं संस्कृति',
+    );
+    final newTopicNames = (artCulture['topic_groups'] as List)
+        .whereType<Map>()
+        .map((group) => group['topic_name'])
+        .toSet();
+    expect(newTopicNames, containsAll([
+      'धर्म एवं दर्शन',
+      'शिक्षा एवं साहित्य',
+      'सामाजिक जीवन एवं परंपराएँ',
+      'वैज्ञानिक परंपराएँ',
+    ]));
+  });
+
   test('main bundled offline library includes Batch 22 Police Administration and Chand Baori Q&A', () async {
     final data = await OfflineStudyLibraryScreen.loadLibraryData();
     final police = data.itemsForConcept(
