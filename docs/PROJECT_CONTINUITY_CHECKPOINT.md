@@ -9,9 +9,9 @@
 - Exact normalized stem preflight against all 2,374 previous offline rows: **zero matches**; new batch IDs and stems unique.
 - Exact-source extraction text layer used. Chapter 6 rendered page-image QA completed for all nine pages (160 dpi); independent historian review remains pending. All drafts remain review-only; no VERIFIED/PYQ/Previous Exam/quiz promotion. Live DB NOT_QUERIED/NOT_APPLIED; no migration, dashboard/UI/login/navigation changes.
 - Chapter 6 extraction/render workflow: `.github/workflows/extract-rkj-part2-chapter6.yml`; run #49741102149 succeeded, artifact #16971752886 (SHA-256 `d4be39cb8a066d4bd919e3fa69656f6b65c69be05acf4e11d86e69aba45e66a8`).
-- Latest exact-HEAD CI status is being checked after the final Chapter 6 exercise-row and handoff updates.
+- CI verification on the Chapter 6 integration: backend pytest run #49743263963 **SUCCESS — 753 passed, 14 warnings**; Flutter run #49743258879 has **Dart analysis SUCCESS and mobile client tests SUCCESS**. The release-mode APK build step is still **IN_PROGRESS** (Firebase distributable-signing gate skipped because real signing configuration is not available in this workflow); do not claim a signed/production APK or full workflow success until the build/artifact steps finish.
 
-**NEXT ACTION:** verify current backend and Flutter Actions after the offline-screen integration fixes; complete independent historical fact-review and official exam-syllabus/PYQ mapping for IDs RKJ10P2-367–490, then continue Phase 6.57 only after review gates close. Keep dashboard and live DB untouched.
+**NEXT ACTION:** complete independent historical fact-review and official exam-syllabus/actual-PYQ mapping for IDs RKJ10P2-367–490; then continue Phase 6.57 only after review gates close. Re-check run #49743258879 only for APK packaging/artifact status; no APK signing or production release claim. Keep dashboard and live DB untouched.
 
 ---
 
