@@ -1,3 +1,15 @@
+## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 6
+
+- Chapter 5 increment completed immediately before this work: 106 candidates, IDs RKJ10P2-261–366. Chapter 6 processed from the repository-stored exact source PDF.
+- Chapter 6 source boundary: printed pp.54–62 / PDF pp.60–68; source SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; exact-source text layer used; rendered-page visual QA and independent subject review remain pending.
+- Added **118** Hindi Q→A offline draft candidates, IDs RKJ10P2-367–484, across 10 new concepts under the existing History topic **स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण**. No duplicate main topic created.
+- Preflight against 2,374 prior offline drafts: **zero normalized exact-stem matches and zero ID collisions**. Updated source asset, catalogue, loader, pubspec, offline library regression tests and Python tests. Bundle total: **2,492** rows; all Chapter 6 candidates NEEDS_REVIEW.
+- No dashboard/UI, login, navigation, quiz eligibility, Previous Exam or live DB changes. Do not promote to VERIFIED/PYQ until page-image and independent review are complete.
+
+**NEXT ACTION:** visual/source review of Chapter 6 IDs RKJ10P2-367–484, run exact-HEAD backend/Flutter CI, then continue roadmap review gates before publication.
+
+---
+
 ## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 3 (Phase 6.56)
 
 - मूल PDF repository में उपलब्ध है: docs/sources/Rajasthanpart2_ class 10.pdf; 6,463,460 bytes; SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb. Extractor ने 119-page PDF का text layer पढ़ा और legacy Kruti Dev text को Unicode Hindi में बदला; Chapter 3 printed pp.16–28 / PDF pp.22–34.
