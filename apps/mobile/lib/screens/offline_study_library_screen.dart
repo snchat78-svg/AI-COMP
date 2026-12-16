@@ -110,6 +110,7 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
         .whereType<Map>()
         .map((row) => Map<String, dynamic>.from(row))
         .toList(growable: false);
+    // Keep every bundled Class X Part 2 chapter in the same offline dataset so topic/subtopic filtering sees its questions.
     final questions = <Map<String, dynamic>>[
       ...historyRaw
           .whereType<Map>()
