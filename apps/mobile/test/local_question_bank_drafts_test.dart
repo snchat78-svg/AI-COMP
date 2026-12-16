@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all thirteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2495);
-    expect(LocalQuestionBankDrafts.totalCount, 2495);
+    expect(items.length, 2498);
+    expect(LocalQuestionBankDrafts.totalCount, 2498);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -216,7 +216,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2495);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2498);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -686,10 +686,10 @@ void main() {
     final chapterSix = items.where((item) {
       final id = item.oneLinerId;
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 487;
+      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 490;
     }).toList(growable: false);
-    expect(chapterSix.length, 121);
-    expect(chapterSix.map((item) => item.oneLinerId).toSet().length, 121);
+    expect(chapterSix.length, 124);
+    expect(chapterSix.map((item) => item.oneLinerId).toSet().length, 124);
     expect(chapterSix.every((item) => item.languageCode == 'hi'), isTrue);
     expect(chapterSix.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
     expect(chapterSix.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
@@ -708,6 +708,9 @@ void main() {
       'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_tantya_tope',
       'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_leaders_nature',
       'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_consequences',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_kota',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_auwa_erinpura',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_leaders_nature',
     ]) {
       expect(chapterSix.any((item) => item.conceptId == conceptId), isTrue, reason: conceptId);
       expect((await LocalQuestionBankDrafts.loadForConcept(conceptId)).isNotEmpty, isTrue);
