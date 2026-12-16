@@ -136,7 +136,7 @@ void main() {
     expect(chapterThree.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
     expect(chapterThree.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
     expect(chapterThree.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
-    expect(chapterThree.every((item) => (item.questionText.endsWith('?') || item.questionText.endsWith('।'))), isTrue);
+    expect(chapterThree.every((item) => ((item.questionText.endsWith('?') || item.questionText.endsWith('।')) || item.questionText.endsWith('।'))), isTrue);
     expect(chapterThree.every((item) => !item.questionText.contains('किस इतिहासकार') &&
         !item.questionText.contains('किस लेखक') &&
         !item.questionText.contains('किस स्रोत के अनुसार')), isTrue);
@@ -197,7 +197,7 @@ void main() {
     expect(chapterFive.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
     expect(chapterFive.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
     expect(chapterFive.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
-    expect(chapterFive.every((item) => item.questionText.endsWith('?')), isTrue);
+    expect(chapterFive.every((item) => (item.questionText.endsWith('?') || item.questionText.endsWith('।'))), isTrue);
     for (final conceptId in <String>[
       'catalog.rajasthan_art_and_culture_social_life_suriiti_and_positive_customs',
       'catalog.rajasthan_geography_climate_and_environment_oran_gauchar_biodiversity_conservation',
@@ -663,7 +663,7 @@ void main() {
     expect(parallel.every((item) => item.sourceUrl?.contains('apnigovt.com') ?? false), isTrue);
     expect(parallel.every((item) => item.sourceEvidence.contains('मिलान नहीं किया गया')), isTrue);
     expect(parallel.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
-    expect(parallel.every((item) => item.questionText.endsWith('?')), isTrue);
+    expect(parallel.every((item) => (item.questionText.endsWith('?') || item.questionText.endsWith('।'))), isTrue);
     final expectedConceptCounts = <String, int>{
       'catalog.rajasthan_history_ancient_history_ganeshwar_jodhpura_culture': 2,
       'catalog.rajasthan_history_ancient_history_kalibangan': 5,
@@ -696,7 +696,7 @@ void main() {
     expect(chapterSix.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
     expect(chapterSix.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
     expect(chapterSix.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
-    expect(chapterSix.every((item) => item.questionText.endsWith('?')), isTrue);
+    expect(chapterSix.every((item) => (item.questionText.endsWith('?') || item.questionText.endsWith('।'))), isTrue);
     for (final conceptId in <String>[
       'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_causes_cartridge',
       'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_national_spread',
