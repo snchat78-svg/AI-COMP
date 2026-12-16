@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all ten assets and the original five Chapter 2 site concepts', () async {
+  test('bundled offline Hindi drafts include all eleven assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2157);
-    expect(LocalQuestionBankDrafts.totalCount, 2157);
+    expect(items.length, 2258);
+    expect(LocalQuestionBankDrafts.totalCount, 2258);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -158,9 +158,32 @@ void main() {
     }
   });
 
+
+  test('RBSE Class X Part 2 Chapter 4 drafts are source-located and mapped to canonical topics', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final chapterFour = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 150 && number <= 250;
+    }).toList(growable: false);
+    expect(chapterFour.length, 101);
+    expect(chapterFour.map((item) => item.oneLinerId).toSet().length, 101);
+    expect(chapterFour.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(chapterFour.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterFour.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    expect(chapterFour.every((item) => item.sourceFileSha256 == '4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb'), isTrue);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_states_jhalawar')).length, 2);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_states_bharatpur')).length, 3);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_social_reform_sati_abolition')).length, 5);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_modern_education_education_in_princely_states')).length, 11);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_welfare_public_welfare_measures')).length, 13);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories')).length, 5);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries')).length, 6);
+  });
+
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2157);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2258);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);

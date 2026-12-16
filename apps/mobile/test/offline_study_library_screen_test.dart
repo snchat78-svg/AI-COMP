@@ -90,6 +90,32 @@ OfflineStudyLibraryData _fixture() {
     });
   }
   return OfflineStudyLibraryData(subjects: subjects, questions: items);
+
+  test('offline library exposes RBSE Class X Part 2 Chapter 4 drafts by riyasat and reform topics', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterFour = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 150 && number <= 250;
+    }).toList(growable: false);
+    expect(chapterFour.length, 101);
+    expect(chapterFour.map((item) => item['one_liner_id']).toSet().length, 101);
+    expect(chapterFour.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(chapterFour.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterFour.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_princely_states_jhalawar').length, 2);
+    expect(data.itemsForConcept('catalog.rajasthan_history_social_reform_sati_abolition').length, 5);
+    expect(data.itemsForConcept('catalog.rajasthan_history_modern_education_education_in_princely_states').length, 11);
+    expect(data.itemsForConcept('catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries').length, 6);
+    final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
+    final groups = (history['topic_groups'] as List).whereType<Map>().toList();
+    expect(groups.any((group) => group['topic_name'] == 'राजपूताना की प्रमुख रियासतें एवं ठिकाने'), isTrue);
+    expect(groups.any((group) => group['topic_name'] == 'रियासतों में सामाजिक सुधार'), isTrue);
+    expect(groups.any((group) => group['topic_name'] == 'रियासतों में आधुनिक शिक्षा का प्रसार'), isTrue);
+    expect(groups.any((group) => group['topic_name'] == 'रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य'), isTrue);
+    expect(groups.any((group) => group['topic_name'] == 'रियासतों की कला, स्थापत्य एवं साहित्य'), isTrue);
+  });
+
 }
 
 Future<void> _pumpLibrary(WidgetTester tester) async {

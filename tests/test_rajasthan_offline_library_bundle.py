@@ -25,7 +25,7 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_196_concepts_and_1621_core_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_224_concepts_and_1621_core_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 408
     assert len(history_parallel) == 166
@@ -44,7 +44,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_196_concepts_and_1621_core_c
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 196
+    assert len(concepts) == 224
     assert len(concepts) == len(set(concepts))
 
 
@@ -2262,3 +2262,44 @@ def test_2026_12_15_rkj_class10_part2_chapter2_is_page_located_and_review_pendin
         "catalog.rajasthan_history_ancient_history_ahar_banas_culture": 5,
         "catalog.rajasthan_history_ancient_history_bairat": 3,
     }
+
+
+def test_2026_12_16_rkj_class10_part2_chapter4_adds_101_hindi_review_only_candidates():
+    asset = ASSETS / "rajasthan_ko_jano_class10_part2_chapter4_drafts.json"
+    payload = json.loads(asset.read_text(encoding="utf-8"))
+    items = payload["items"]
+    assert len(items) == 101
+    assert [item["one_liner_id"] for item in items] == [
+        f"RKJ10P2-{number:03d}" for number in range(150, 251)
+    ]
+    assert len({_normalise(item["question_text"]) for item in items}) == 101
+    assert all(item["language_code"] == "hi" for item in items)
+    assert all(item["verification_status"] == "NEEDS_REVIEW" for item in items)
+    assert all(item["chapter_number"] == 4 for item in items)
+    assert all(item["chapter_title"] == "राजस्थान की प्रमुख रियासतें" for item in items)
+    assert all(item["source_file_sha256"] == "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb" for item in items)
+    assert all("PDF पृ." in item["source_evidence"] and "मुद्रित पृ." in item["source_evidence"] for item in items)
+    assert all(item["source_url"].startswith("https://") for item in items)
+    _, _, _, catalogue = _bundle()
+    concepts = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    assert all(item["concept_id"] in concepts for item in items)
+    counts = Counter(item["concept_id"] for item in items)
+    expected = {
+        "catalog.rajasthan_history_princely_states_rajputana_overview": 2, "catalog.rajasthan_history_princely_states_jhalawar": 2, "catalog.rajasthan_history_princely_states_bharatpur": 3,
+        "catalog.rajasthan_history_princely_states_shahpura": 1, "catalog.rajasthan_history_princely_states_alwar": 1, "catalog.rajasthan_history_princely_states_karauli": 2,
+        "catalog.rajasthan_history_princely_states_sirohi": 3, "catalog.rajasthan_history_princely_states_kishangarh": 2, "catalog.rajasthan_history_princely_states_pratapgarh": 1,
+        "catalog.rajasthan_history_princely_states_tonk": 1, "catalog.rajasthan_history_princely_states_vagad": 3, "catalog.rajasthan_history_princely_states_dholpur": 1,
+        "catalog.rajasthan_history_princely_states_lawa_thikana": 1, "catalog.rajasthan_history_princely_states_neemrana_thikana": 1, "catalog.rajasthan_history_princely_states_kushalgarh_thikana": 1,
+        "catalog.rajasthan_history_princely_states_ajmer_merwara": 2,
+        "catalog.rajasthan_history_social_reform_sati_abolition": 5, "catalog.rajasthan_history_social_reform_samadhi_regulation": 2, "catalog.rajasthan_history_social_reform_female_infanticide_and_tyag": 3,
+        "catalog.rajasthan_history_social_reform_arya_samaj_and_reform": 4, "catalog.rajasthan_history_social_reform_child_marriage_and_sharda_act": 3,
+        "catalog.rajasthan_history_modern_education_education_in_princely_states": 11, "catalog.rajasthan_history_modern_education_female_education": 2, "catalog.rajasthan_history_modern_education_missionary_education": 3,
+        "catalog.rajasthan_history_princely_welfare_public_welfare_measures": 13, "catalog.rajasthan_history_princely_welfare_administrative_reforms": 5,
+        "catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories": 5, "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries": 6
+    }
+    assert counts == expected

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-15",
-  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है.",
+  "generated_on": "2026-12-16",
+  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है. Chapter 4 (RBSE Class X Rajasthan Ko Jano Part 2, printed pp.29–37) adds five offline History topic groups and 28 canonical concepts.",
   "subjects": [
     {
       "subject_id": "राजस्थान इतिहास",
@@ -237,6 +237,143 @@
             {
               "label": "ऐतिहासिक भौगोलिक प्रदेश",
               "concept_id": "catalog.rajasthan_history_historical_regions_historical_regional_names"
+            }
+          ]
+        },
+        {
+          "topic_name": "राजपूताना की प्रमुख रियासतें एवं ठिकाने",
+          "subtopics": [
+            {
+              "label": "राजपूताना का रियासती स्वरूप",
+              "concept_id": "catalog.rajasthan_history_princely_states_rajputana_overview"
+            },
+            {
+              "label": "झालावाड़ रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_jhalawar"
+            },
+            {
+              "label": "भरतपुर रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_bharatpur"
+            },
+            {
+              "label": "शाहपुरा रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_shahpura"
+            },
+            {
+              "label": "अलवर रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_alwar"
+            },
+            {
+              "label": "करौली रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_karauli"
+            },
+            {
+              "label": "सिरोही रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_sirohi"
+            },
+            {
+              "label": "किशनगढ़ रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_kishangarh"
+            },
+            {
+              "label": "प्रतापगढ़ रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_pratapgarh"
+            },
+            {
+              "label": "टोंक रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_tonk"
+            },
+            {
+              "label": "वागड़ (डूंगरपुर-बाँसवाड़ा)",
+              "concept_id": "catalog.rajasthan_history_princely_states_vagad"
+            },
+            {
+              "label": "धौलपुर रियासत",
+              "concept_id": "catalog.rajasthan_history_princely_states_dholpur"
+            },
+            {
+              "label": "लावा ठिकाना",
+              "concept_id": "catalog.rajasthan_history_princely_states_lawa_thikana"
+            },
+            {
+              "label": "नीमराना ठिकाना",
+              "concept_id": "catalog.rajasthan_history_princely_states_neemrana_thikana"
+            },
+            {
+              "label": "कुशलगढ़ ठिकाना",
+              "concept_id": "catalog.rajasthan_history_princely_states_kushalgarh_thikana"
+            },
+            {
+              "label": "अजमेर-मेरवाड़ा",
+              "concept_id": "catalog.rajasthan_history_princely_states_ajmer_merwara"
+            }
+          ]
+        },
+        {
+          "topic_name": "रियासतों में सामाजिक सुधार",
+          "subtopics": [
+            {
+              "label": "सती प्रथा का उन्मूलन",
+              "concept_id": "catalog.rajasthan_history_social_reform_sati_abolition"
+            },
+            {
+              "label": "समाधि प्रथा का नियमन",
+              "concept_id": "catalog.rajasthan_history_social_reform_samadhi_regulation"
+            },
+            {
+              "label": "कन्या वध निषेध एवं त्याग",
+              "concept_id": "catalog.rajasthan_history_social_reform_female_infanticide_and_tyag"
+            },
+            {
+              "label": "आर्य समाज एवं सुधार सभाएँ",
+              "concept_id": "catalog.rajasthan_history_social_reform_arya_samaj_and_reform"
+            },
+            {
+              "label": "बाल विवाह एवं शारदा एक्ट",
+              "concept_id": "catalog.rajasthan_history_social_reform_child_marriage_and_sharda_act"
+            }
+          ]
+        },
+        {
+          "topic_name": "रियासतों में आधुनिक शिक्षा का प्रसार",
+          "subtopics": [
+            {
+              "label": "आधुनिक पश्चिमी शिक्षा",
+              "concept_id": "catalog.rajasthan_history_modern_education_education_in_princely_states"
+            },
+            {
+              "label": "महिला शिक्षा",
+              "concept_id": "catalog.rajasthan_history_modern_education_female_education"
+            },
+            {
+              "label": "मिशनरी शिक्षा",
+              "concept_id": "catalog.rajasthan_history_modern_education_missionary_education"
+            }
+          ]
+        },
+        {
+          "topic_name": "रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य",
+          "subtopics": [
+            {
+              "label": "लोककल्याणकारी कार्य",
+              "concept_id": "catalog.rajasthan_history_princely_welfare_public_welfare_measures"
+            },
+            {
+              "label": "प्रशासनिक सुधार",
+              "concept_id": "catalog.rajasthan_history_princely_welfare_administrative_reforms"
+            }
+          ]
+        },
+        {
+          "topic_name": "रियासतों की कला, स्थापत्य एवं साहित्य",
+          "subtopics": [
+            {
+              "label": "स्थापत्य एवं वेधशालाएँ",
+              "concept_id": "catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories"
+            },
+            {
+              "label": "साहित्य एवं पुस्तकालय",
+              "concept_id": "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries"
             }
           ]
         }
