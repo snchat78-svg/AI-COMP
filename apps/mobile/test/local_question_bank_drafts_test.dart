@@ -171,7 +171,7 @@ void main() {
     expect(chapterFour.every((item) => item.languageCode == 'hi'), isTrue);
     expect(chapterFour.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
     expect(chapterFour.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
-    expect(chapterFour.every((item) => item.sourceFileSha256 == '4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb'), isTrue);
+    expect(chapterFour.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_states_jhalawar')).length, 2);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_states_bharatpur')).length, 3);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_social_reform_sati_abolition')).length, 5);

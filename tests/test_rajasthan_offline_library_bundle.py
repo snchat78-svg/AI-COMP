@@ -2300,6 +2300,12 @@ def test_2026_12_16_rkj_class10_part2_chapter4_adds_101_hindi_review_only_candid
         "catalog.rajasthan_history_social_reform_arya_samaj_and_reform": 4, "catalog.rajasthan_history_social_reform_child_marriage_and_sharda_act": 3,
         "catalog.rajasthan_history_modern_education_education_in_princely_states": 11, "catalog.rajasthan_history_modern_education_female_education": 2, "catalog.rajasthan_history_modern_education_missionary_education": 3,
         "catalog.rajasthan_history_princely_welfare_public_welfare_measures": 13, "catalog.rajasthan_history_princely_welfare_administrative_reforms": 5,
-        "catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories": 5, "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries": 6
+        "catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories": 5, "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries": 6,
+        "catalog.rajasthan_history_medieval_rajasthan_mewar": 2,
+        "catalog.rajasthan_history_medieval_rajasthan_marwar": 2,
+        "catalog.rajasthan_history_medieval_rajasthan_amber_jaipur": 3,
+        "catalog.rajasthan_history_medieval_rajasthan_jaisalmer": 1,
+        "catalog.rajasthan_history_medieval_rajasthan_bikaner": 1,
+        "catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota": 3
     }
     assert counts == expected
