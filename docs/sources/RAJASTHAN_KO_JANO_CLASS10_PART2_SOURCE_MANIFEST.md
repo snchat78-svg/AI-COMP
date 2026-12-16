@@ -48,3 +48,9 @@
 - 10 new subtopic concepts integrated into existing subject/topic groups. Existing concepts reused where appropriate.
 - Duplicate check against previous 2,268 offline rows found no exact stem or ID collision after one similar prompt was reworded.
 - Offline total becomes 2,372. Live DB and verified Previous Exam pool unchanged. Independent fact review and exact-head CI remain gates.
+
+
+## Chapter 5 exercise coverage refinement — 2026-12-16
+
+- Added exercise objective items 4 and 6 as `RKJ10P2-365–366`, source-located to printed p.52 / PDF p.58 and checked against the answer key at printed p.53 / PDF p.59.
+- Chapter 5 draft count 106; global offline bundle 2,374; both new items remain `NEEDS_REVIEW`.

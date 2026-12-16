@@ -20,11 +20,11 @@
 
 ## दर्ज कार्य
 
-- **104 हिन्दी one-liner draft प्रश्न**, IDs `RKJ10P2-261` से `RKJ10P2-364` तक।
+- **106 हिन्दी one-liner draft प्रश्न**, IDs `RKJ10P2-261` से `RKJ10P2-366` तक।
 - प्रत्येक रिकॉर्ड में उत्तर, विषय/मुख्य टॉपिक/उप-विषय, importance score, मुद्रित/PDF page, section heading, source URL और SHA-256 evidence है।
 - **10 नए canonical subtopic concepts** मौजूदा topic groups में जोड़े गए; जहाँ उपयुक्त था वहाँ पहले से मौजूद लोकदेवता, जल-संरक्षण, परिवार, पशुपालन, प्राकृतिक वनस्पति और हस्तशिल्प concepts पुनः उपयोग किए गए।
 - पूर्ववर्ती 2,268 offline rows के विरुद्ध ID तथा exact normalized-stem जाँच में collision/duplicate नहीं मिला। एक मिलता-जुलता आतिथ्य-गीत प्रश्न अलग प्रश्न से बदला गया।
-- Offline question bundle कुल **2,372** rows का हो गया; Chapter 5 JSON, loader, Flutter asset manifest और regression tests अपडेट किए गए।
+- Offline question bundle कुल **2,374** rows का हो गया; Chapter 5 JSON, loader, Flutter asset manifest और regression tests अपडेट किए गए।
 
 ## Review और सुरक्षा स्थिति
 
@@ -36,3 +36,9 @@
 2. 104 candidates की स्वतंत्र तथ्य-समीक्षा करके आवश्यक सुधार करना।
 3. स्वीकृत समीक्षा के बाद ही Phase 6.57 publication/seed gate पर जाना; dashboard/live database इस increment में न बदलना।
 4. इसके बाद roadmap के अनुसार Chapter 6 का स्रोत-परीक्षण और प्रश्न निर्माण शुरू करना।
+
+
+## अभ्यास-पृष्ठ के objective प्रश्नों का अतिरिक्त कवरेज
+
+- मुद्रित पृष्ठ 52 / PDF पृष्ठ 58 के वस्तुनिष्ठ प्रश्न 4 और 6 को अलग one-liners के रूप में जोड़ा गया: खेजड़ली कथन की वक्ता अमृता देवी बिश्नोई; और ग्रामीण आत्मनिर्भरता में स्थानीय शिल्प व कारीगरों के हुनर की भूमिका। दोनों का उत्तर-कुंजी पृष्ठ 53 / PDF 59 से मिलान किया गया।
+- कुल Chapter 5 candidates अब 106 हैं; ID सीमा `RKJ10P2-261–RKJ10P2-366`; कुल offline bundle 2,374। सभी अभी `NEEDS_REVIEW` हैं।

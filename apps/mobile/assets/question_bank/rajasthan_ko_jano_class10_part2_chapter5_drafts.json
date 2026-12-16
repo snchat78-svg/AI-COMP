@@ -2094,6 +2094,46 @@
       "pdf_page_number": 48,
       "section_heading": "लोक देवताओं की ओरण-बणी और जीव दया",
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
+    },
+    {
+      "one_liner_id": "RKJ10P2-365",
+      "concept_id": "catalog.rajasthan_art_and_culture_social_life_suriiti_and_positive_customs",
+      "subject": "राजस्थान कला एवं संस्कृति",
+      "topic": "सामाजिक जीवन एवं परंपराएँ",
+      "subtopic": "सुरीतियाँ एवं लोक-संस्कार",
+      "question_text": "‘सिर साठे रूंख रहे, तो भी सस्तो जाण’ यह अमर कथन पर्यावरण रक्षा के लिए किसने कहा था?",
+      "answer_text": "अमृता देवी बिश्नोई ने।",
+      "language_code": "hi",
+      "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
+      "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 5 — अभ्यासार्थ प्रश्न, वस्तुनिष्ठ प्रश्न 4; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 58 / मुद्रित पृ. 52। मूल पृष्ठ scan और उत्तर-कुंजी (PDF पृ.59 / मुद्रित पृ.53) से मिलान किया गया। स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.99,
+      "chapter_number": 5,
+      "chapter_title": "राजस्थान की प्रेरक परम्पराएँ (सु-रीतियाँ)",
+      "printed_page": 52,
+      "pdf_page_number": 58,
+      "section_heading": "अभ्यासार्थ प्रश्न — वस्तुनिष्ठ प्रश्न 4",
+      "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
+    },
+    {
+      "one_liner_id": "RKJ10P2-366",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_handicraft_industry",
+      "subject": "राजस्थान अर्थव्यवस्था",
+      "topic": "खनिज एवं उद्योग",
+      "subtopic": "हस्तशिल्प उद्योग",
+      "question_text": "पाठ के अनुसार प्राचीन एवं मध्यकालीन ग्रामीण अर्थव्यवस्था को आत्मनिर्भर बनाने का मुख्य आधार क्या था?",
+      "answer_text": "स्थानीय शिल्प कलाएँ और विभिन्न कारीगरों का हुनर।",
+      "language_code": "hi",
+      "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
+      "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 5 — अभ्यासार्थ प्रश्न, वस्तुनिष्ठ प्रश्न 6; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 58 / मुद्रित पृ. 52। मूल पृष्ठ scan और उत्तर-कुंजी (PDF पृ.59 / मुद्रित पृ.53) से मिलान किया गया। स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.99,
+      "chapter_number": 5,
+      "chapter_title": "राजस्थान की प्रेरक परम्पराएँ (सु-रीतियाँ)",
+      "printed_page": 52,
+      "pdf_page_number": 58,
+      "section_heading": "अभ्यासार्थ प्रश्न — वस्तुनिष्ठ प्रश्न 6",
+      "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     }
   ]
 }

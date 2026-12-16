@@ -12,9 +12,9 @@ EXPECTED_SHA256 = "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329e
 def test_class10_part2_chapter5_drafts_have_complete_source_provenance():
     payload = json.loads(ASSET.read_text(encoding="utf-8"))
     rows = payload["items"]
-    assert len(rows) == 104
+    assert len(rows) == 106
     ids = [row["one_liner_id"] for row in rows]
-    assert ids == [f"RKJ10P2-{number}" for number in range(261, 365)]
+    assert ids == [f"RKJ10P2-{number}" for number in range(261, 367)]
     assert len(set(ids)) == len(ids)
     assert payload["source_sha256"] == EXPECTED_SHA256
     assert payload["pdf_page_range"] == [44, 59]

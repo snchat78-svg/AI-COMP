@@ -1,3 +1,10 @@
+## 2026-12-16 — Chapter 5 exercise coverage refinement
+
+- अभ्यास के वस्तुनिष्ठ प्रश्न 4 और 6 को source page/answer-key evidence सहित जोड़ा: `RKJ10P2-365` (अमृता देवी बिश्नोई—खेजड़ली कथन) और `RKJ10P2-366` (स्थानीय शिल्प/कारीगर हुनर—ग्रामीण आत्मनिर्भरता)। दोनों PDF पृ.58 / मुद्रित पृ.52 से; उत्तर-कुंजी PDF पृ.59 से मिलान।
+- Chapter 5 कुल 106 drafts (`RKJ10P2-261–366`); offline bundle कुल 2,374; all `NEEDS_REVIEW`.
+
+---
+
 ## 2026-12-16 — Class 10 Rajasthan Ko Jano Part 2, Chapter 5 increment
 
 - Source identity: `docs/sources/Rajasthanpart2_ class 10.pdf`, 119 pages, 6,463,460 bytes, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`.
