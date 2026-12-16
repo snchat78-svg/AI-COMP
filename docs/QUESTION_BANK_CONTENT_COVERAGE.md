@@ -1,3 +1,16 @@
+## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 6 (Phase 6.56)
+
+- Chapter 6: **1857 का स्वतंत्रता संग्राम एवं राजस्थान**, printed pp.54–62 / PDF pp.60–68 of `docs/sources/Rajasthanpart2_ class 10.pdf` (SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`).
+- Added **121 Hindi one-liner candidates** `RKJ10P2-367–487` across ten new subtopics under the existing History topic **स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण**. No duplicate main topic. All `NEEDS_REVIEW`.
+- Distribution: causes/cartridge 16; national spread 10; Rajasthan cantonments 9; Nasirabad–Neemuch 13; other princely states 10; Erinpura–Auwa–Chelawas 19; Kota 15; Tantya Tope 10; revolt nature/leaders 4; consequences 15.
+- Nine source page renders completed and visually checked. Independent historian review and exam-specific syllabus mapping are pending. No PYQ/verified/Previous Exam/quiz promotion and no live DB write.
+- Offline bundle now **2,495 candidates / 13 assets**, 5 subjects / 41 main topic groups / 244 concepts. Chapter 6 source asset is wired in LocalQuestionBankDrafts, OfflineStudyLibraryScreen and pubspec. Regression tests added/updated.
+- Full audit: [Chapter 6 increment audit](docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER6_INCREMENT_2026-12-16.md).
+
+**NEXT ACTION:** finish Python and Flutter CI fixes, then independent historical fact-review and separate official exam-syllabus/PYQ mapping before any promotion.
+
+---
+
 ## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 3 (Phase 6.56)
 
 - मूल PDF repository में उपलब्ध है: docs/sources/Rajasthanpart2_ class 10.pdf; 6,463,460 bytes; SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb. Extractor ने 119-page PDF का text layer पढ़ा और legacy Kruti Dev text को Unicode Hindi में बदला; Chapter 3 printed pp.16–28 / PDF pp.22–34.
