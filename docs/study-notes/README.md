@@ -1,6 +1,6 @@
 ## 2026-12-16 — RBSE Class X Part 2, Chapter 6
 
-- [अध्याय 6 audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER6_INCREMENT_2026-12-16.md): 118 Hindi source-located one-liner drafts, IDs RKJ10P2-367–RKJ10P2-484, under ten concepts in the existing 1857 history topic. All NEEDS_REVIEW; page-image and independent review pending.
+- [अध्याय 6 audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER6_INCREMENT_2026-12-16.md): 121 Hindi source-located one-liner drafts, IDs RKJ10P2-367–RKJ10P2-487, under ten concepts in the existing 1857 history topic. All NEEDS_REVIEW; page-image QA complete (all nine pages); independent history review pending.
 
 - Exact Chapter4 CI status: backend run [49720348401](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720348401) **SUCCESS** (pytest + API container image). Flutter run [49720177840](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720177840) has **Dart analysis + mobile tests SUCCESS**; release-mode APK build remained **IN_PROGRESS** at last check. Firebase distributable-signing gate SKIPPED; do not label this a production-signed APK.
 
