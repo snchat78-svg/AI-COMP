@@ -611,3 +611,10 @@ Added 42 source-attributed Hindi Q&A candidates to six existing concepts: rainfa
 - Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
 - Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
 - Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.
+
+
+## 2026-12-16 — Chapter 7: राजस्थान में राजनैतिक संघर्ष और जन आंदोलन
+
+- Added 186 source-located Hindi drafts `RKJ10P2-491–676` from original PDF pp.69–91 / printed pp.63–85; extraction/render [run 49802917594](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594) succeeded.
+- 15 concepts are covered; 9 new taxonomy subtopics were added under existing History topic groups and 6 existing concepts reused. CSV rows for new concepts retain `seed_candidates_in_git=0` because the candidates live in a source-specific offline asset, not the core DB seed set.
+- Exact normalized question-stem match against previous 2,498 offline candidates: 0. All 186 remain NEEDS_REVIEW; independent fact review and exam-specific syllabus mapping pending.
