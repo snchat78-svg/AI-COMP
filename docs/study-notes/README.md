@@ -1,17 +1,14 @@
-## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 3 (Phase 6.56)
+## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 3 expansion (Phase 6.56)
 
-- मूल PDF repository में उपलब्ध है: docs/sources/Rajasthanpart2_ class 10.pdf; 6,463,460 bytes; SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb. Extractor ने 119-page PDF का text layer पढ़ा और legacy Kruti Dev text को Unicode Hindi में बदला; Chapter 3 printed pp.16–28 / PDF pp.22–34.
-- Added **55** Hindi one-liner candidates RKJ10P2-060–114, under the existing subject Rajasthan History. Relevant PDF/printed page and section locators plus exact file hash are recorded in every item. Question stems do not ask for historian/author/source identity.
-- Added **7** concepts under **3 existing topic groups**: one under Medieval Rajasthan, one under Major Dynasties and five under Battles & Treaties. No new main topic group or dashboard/navigation change.
-- Preflight against the prior **2,067** offline drafts: **0 ID collisions / 0 normalized exact-stem collisions**; no within-batch duplicates; all concept IDs resolve. The 7 new concepts bring the canonical offline catalogue to **5 subjects / 36 topic groups / 196 concepts**.
-- Offline question-bank total: **2,122** (History **714**, Geography **289**, Polity & Administration **227**, Art & Culture **719**, Economy **173**). All 55 new rows remain NEEDS_REVIEW.
-- Wired into LocalQuestionBankDrafts, offline library asset loading, pubspec, Flutter loader/screen tests and Python bundle validation. Added new rows in QUESTION_BANK_CONTENT_COVERAGE.csv with core seed count 0; these are supplementary offline drafts, not DB seeds.
-- Detailed item inventory and mapping: [Chapter 3 increment audit](docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER3_INCREMENT_2026-12-15.md).
-- No independent reviewer approval, visual page review, exam-specific official syllabus mapping, verified/PYQ/Previous Exam promotion, migration or live DB write is claimed. Phase 6.56 remains IN_PROGRESS. The separate Chapter 2 mirror candidates RKJ10P2-047–059 are still not byte-authenticated to the uploaded PDF and remain a review gate.
+- मूल 119-पृष्ठ PDF `docs/sources/Rajasthanpart2_ class 10.pdf` repository में उपलब्ध है; size 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`। Extraction pipeline ने hash/size verify किए और Kruti Dev text को Unicode Hindi में बदला। Text extraction हुआ है; rendered-page visual review नहीं।
+- पहले के 55 प्रश्न `RKJ10P2-060–114` के बाद **35 अतिरिक्त page-located Hindi one-liners `RKJ10P2-115–149`** जुड़े। Chapter 3 total **90** candidates।
+- Duplicate preflight: previous 2,122 offline draft rows के विरुद्ध 0 ID collision और 0 normalized exact-stem collision; new 35 भी आपस में unique। सभी question rows `NEEDS_REVIEW` हैं।
+- 35 additions existing 6 concepts में map हुए; कोई नया subject/topic group/concept नहीं। Offline catalogue: 5 subjects / 36 topic groups / 196 concepts।
+- Offline question-bank total **2,157** (History **749**, Geography **289**, Polity & Administration **227**, Art & Culture **719**, Economy **173**)। Existing loader और Python/Flutter regression tests updated; dashboard/layout/login/navigation नहीं बदले।
+- Independent subject-matter review, visual page review, official exam-syllabus/PYQ mapping, Previous Exam promotion, migration या live DB write नहीं हुआ। Phase 6.56 **IN_PROGRESS**; Phase 6.57 gated; Phase 6.58 और Phase 2.2 blocked।
+- New content commit के backend और Flutter CI results अभी **PENDING** हैं। Starting HEAD पर पुराने green checks इस नए commit को validate नहीं करते।
 
-- **CI:** Backend run [49545430599](https://github.com/snchat78-svg/AI-COMP/actions/runs/49545430599) on main commit `26f5f35a7dc8b28c17fd8e76616037f374ac756a` succeeded: **744 passed, 14 warnings**, API container image built. Flutter run [49545421935](https://github.com/snchat78-svg/AI-COMP/actions/runs/49545421935) on mobile code commit `b47472f12c0bf1915b51891f2c982da3233caae6`: Dart analysis and mobile tests passed; release-mode test APK build/artifact verification was still in progress when this note was written. No production-signed APK is claimed.
-
-**NEXT ACTION:** independently review IDs RKJ10P2-060–114 and reconcile RKJ10P2-047–059 against the uploaded binary before starting Chapter 4; do not advance Phase 6.57 or promote any draft until the review gates close.
+**NEXT ACTION:** exact-commit backend/Flutter CI verify करें; फिर Chapter 3 IDs 060–149 का page-image और independent fact review पूरा करें; Chapter 2 mirror-only IDs 047–059 को original PDF से authenticate करें। इन gates से पहले Chapter 4/Phase 6.57 न शुरू करें।
 
 ---
 

@@ -343,10 +343,10 @@ void main() {
     final chapterThree = data.questions.where((item) {
       final id = item['one_liner_id'] as String? ?? '';
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 60 && number <= 114;
+      return id.startsWith('RKJ10P2-') && number >= 60 && number <= 149;
     }).toList(growable: false);
-    expect(chapterThree.length, 55);
-    expect(chapterThree.map((item) => item['one_liner_id']).toSet().length, 55);
+    expect(chapterThree.length, 90);
+    expect(chapterThree.map((item) => item['one_liner_id']).toSet().length, 90);
     expect(chapterThree.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(chapterThree.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(chapterThree.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);

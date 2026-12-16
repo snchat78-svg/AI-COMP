@@ -244,13 +244,13 @@ def test_2026_11_29_parallel_batch_uses_topic_specific_source_domains():
 
 
 
-def test_2026_12_15_rkj_class10_part2_chapter3_adds_55_hindi_review_only_candidates():
+def test_2026_12_16_rkj_class10_part2_chapter3_contains_90_hindi_review_only_candidates():
     asset = ASSETS / "rajasthan_ko_jano_class10_part2_chapter3_drafts.json"
     payload = json.loads(asset.read_text(encoding="utf-8"))
     items = payload["items"]
-    assert len(items) == 55
+    assert len(items) == 90
     assert [item["one_liner_id"] for item in items] == [
-        f"RKJ10P2-{number:03d}" for number in range(60, 115)
+        f"RKJ10P2-{number:03d}" for number in range(60, 150)
     ]
     assert len({item["concept_id"] for item in items}) >= 10
     assert all(item["language_code"] == "hi" for item in items)
@@ -269,12 +269,15 @@ def test_2026_12_15_rkj_class10_part2_chapter3_adds_55_hindi_review_only_candida
     assert all(item["concept_id"] in concepts for item in items)
     counts = Counter(item["concept_id"] for item in items)
     assert counts["catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance"] == 2
-    assert counts["catalog.rajasthan_history_major_dynasties_gurjara_pratihara"] == 3
-    assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_kasindra"] == 1
-    assert counts["catalog.rajasthan_history_battles_and_treaties_battles_of_tarain"] == 2
+    assert counts["catalog.rajasthan_history_major_dynasties_gurjara_pratihara"] == 4
+    assert counts["catalog.rajasthan_history_major_dynasties_chauhan"] == 14
+    assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_kasindra"] == 2
+    assert counts["catalog.rajasthan_history_battles_and_treaties_battles_of_tarain"] == 4
     assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_bhutala"] == 1
     assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_sarangpur"] == 1
     assert counts["catalog.rajasthan_history_battles_and_treaties_battle_of_giri_sumel"] == 2
+    assert counts["catalog.rajasthan_history_medieval_rajasthan_mewar"] == 44
+    assert counts["catalog.rajasthan_history_medieval_rajasthan_marwar"] == 8
 
 def test_2026_11_29_history_parallel_batch_uses_major_dynasty_concepts():
     history, history_parallel, parallel, _ = _bundle()

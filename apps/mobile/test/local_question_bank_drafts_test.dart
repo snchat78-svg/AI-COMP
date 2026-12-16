@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all ten assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2122);
-    expect(LocalQuestionBankDrafts.totalCount, 2122);
+    expect(items.length, 2157);
+    expect(LocalQuestionBankDrafts.totalCount, 2157);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -126,10 +126,10 @@ void main() {
     final chapterThree = items.where((item) {
       final id = item.oneLinerId;
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 60 && number <= 114;
+      return id.startsWith('RKJ10P2-') && number >= 60 && number <= 149;
     }).toList(growable: false);
-    expect(chapterThree.length, 55);
-    expect(chapterThree.map((item) => item.oneLinerId).toSet().length, 55);
+    expect(chapterThree.length, 90);
+    expect(chapterThree.map((item) => item.oneLinerId).toSet().length, 90);
     expect(chapterThree.every((item) => item.languageCode == 'hi'), isTrue);
     expect(chapterThree.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
     expect(chapterThree.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
@@ -140,16 +140,19 @@ void main() {
     expect(chapterThree.every((item) => !item.questionText.contains('किस इतिहासकार') &&
         !item.questionText.contains('किस लेखक') &&
         !item.questionText.contains('किस स्रोत के अनुसार')), isTrue);
-    final expectedNewConceptCounts = <String, int>{
+    final expectedChapterThreeConceptCounts = <String, int>{
       'catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance': 2,
-      'catalog.rajasthan_history_major_dynasties_gurjara_pratihara': 3,
-      'catalog.rajasthan_history_battles_and_treaties_battle_of_kasindra': 1,
-      'catalog.rajasthan_history_battles_and_treaties_battles_of_tarain': 2,
+      'catalog.rajasthan_history_major_dynasties_gurjara_pratihara': 4,
+      'catalog.rajasthan_history_major_dynasties_chauhan': 14,
+      'catalog.rajasthan_history_battles_and_treaties_battle_of_kasindra': 2,
+      'catalog.rajasthan_history_battles_and_treaties_battles_of_tarain': 4,
       'catalog.rajasthan_history_battles_and_treaties_battle_of_bhutala': 1,
       'catalog.rajasthan_history_battles_and_treaties_battle_of_sarangpur': 1,
       'catalog.rajasthan_history_battles_and_treaties_battle_of_giri_sumel': 2,
+      'catalog.rajasthan_history_medieval_rajasthan_mewar': 44,
+      'catalog.rajasthan_history_medieval_rajasthan_marwar': 8,
     };
-    for (final entry in expectedNewConceptCounts.entries) {
+    for (final entry in expectedChapterThreeConceptCounts.entries) {
       expect(chapterThree.where((item) => item.conceptId == entry.key).length,
           entry.value, reason: entry.key);
     }
@@ -157,7 +160,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2122);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2157);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);

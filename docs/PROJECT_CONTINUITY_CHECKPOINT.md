@@ -1,3 +1,19 @@
+## Latest handoff — 2026-12-16 (Phase 6.56; Chapter 3 expanded to 90 candidates)
+
+- Repo: `snchat78-svg/AI-COMP`, main only. Starting HEAD: `b9c05249f74e5fe9f20b537f19502b08dbc581eb`; no branch/PR created.
+- Source: `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`. Chapter 3 printed pp.16–28 / PDF pp.22–34. This supplement used extracted Unicode text from printed pp.17–26; it is not a page-image visual audit.
+- Added 35 Hindi Q&A `RKJ10P2-115–149` to the existing JSON asset alongside original `RKJ10P2-060–114`; Chapter 3 total 90. Topic mapping: Chauhan +7, Gurjara-Pratihara +1, Kasindra +1, Tarain +2, Mewar +19, Marwar +5. Existing catalogue only; no hierarchy expansion.
+- Duplicate preflight on the previous 2,122 offline drafts: 0 ID collisions / 0 normalized exact-stem collisions; chapter IDs/stems unique. New rows page-located and hash-attributed; all `NEEDS_REVIEW`.
+- Expected offline total now 2,157 (History 749, Geography 289, Polity 227, Art & Culture 719, Economy 173); 5 subjects / 36 topic groups / 196 concepts.
+- Updated existing Chapter 3 asset, loader total-count guard, backend/Python + Flutter regression assertions, detailed Chapter 3 audit, study-notes README and this continuity checkpoint. No dashboard/UI/layout/login/quiz/Previous Exam code change.
+- Starting-HEAD CI baseline only: backend [49545430599](https://github.com/snchat78-svg/AI-COMP/actions/runs/49545430599) passed (744 tests, 14 warnings); Flutter [49545421935](https://github.com/snchat78-svg/AI-COMP/actions/runs/49545421935) passed and uploaded test APK artifact [16883220942](https://github.com/snchat78-svg/AI-COMP/actions/runs/49545421935/artifacts/16883220942), 25,749,104 bytes. It is a CI test APK, not production-signed. **New commit CI pending**.
+- Gates: no independent fact-reviewer approval; no rendered page-image visual review; no official syllabus/PYQ mapping; Chapter 2 mirror batch `RKJ10P2-047–059` is not byte-authenticated to original PDF; live DB NOT_QUERIED/NOT_APPLIED; no migration or promotion to VERIFIED/PYQ/Previous Exam.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 and Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** verify the backend + Flutter Actions for the exact new commit; then independently review Chapter 3 IDs 060–149 against visual PDF pages and authenticate/review Chapter 2 IDs 047–059 against the exact original source. Do not start Chapter 4/Phase 6.57 before these gates close.
+
+---
+
 ## 2026-12-15 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 2 (Phase 6.56)
 
 - Source inspected: user-provided 119-page `Rajasthanpart2_ class 10.pdf`, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`, size 6,463,460 bytes. Chapter 2 printed pp.9–15 (PDF pp.15–21) reviewed page by page, including study points, exercises and answer key.
