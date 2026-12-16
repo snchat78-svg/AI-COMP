@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-16",
-  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है. Chapter 4 (RBSE Class X Rajasthan Ko Jano Part 2, printed pp.29–37) adds five offline History topic groups and 28 canonical concepts.",
+  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है. Chapter 4 (RBSE Class X Rajasthan Ko Jano Part 2, printed pp.29–37) adds five offline History topic groups and 28 canonical concepts. Chapter 7: नौ नए subtopics; राजस्थान में राजनीतिक संघर्ष, जन आंदोलन और प्रजामंडल प्रश्नों के लिए। सभी drafts NEEDS_REVIEW.",
   "subjects": [
     {
       "subject_id": "राजस्थान इतिहास",
@@ -165,6 +165,41 @@
             {
               "label": "प्रजामंडल आंदोलन",
               "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements"
+            },
+            {
+              "label": "अलवर एवं मेव किसान आंदोलन",
+              "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_alwar_meo_movement",
+              "description": "अलवर के नीमूचाणा और मेव किसान आंदोलन से संबंधित।"
+            },
+            {
+              "label": "मारवाड़ किसान आंदोलन",
+              "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_marwar_peasant_movement",
+              "description": "मारवाड़ हितकारिणी सभा, लागत और किसान संघर्ष से संबंधित।"
+            },
+            {
+              "label": "सीकर एवं शेखावाटी किसान आंदोलन",
+              "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_shekhawati_peasant_movement",
+              "description": "सीकर ठिकाने, पंचपाणे और शेखावाटी किसान आंदोलनों से संबंधित।"
+            },
+            {
+              "label": "बीकानेर किसान आंदोलन",
+              "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bikaner_peasant_movement",
+              "description": "गंगनहर, महाजन, दूधवाखारा और रायसिंहनगर किसान संघर्ष से संबंधित।"
+            },
+            {
+              "label": "बूंदी किसान आंदोलन",
+              "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bundi_peasant_movement",
+              "description": "डाबी किसान सम्मेलन और नानक भील के बलिदान से संबंधित।"
+            },
+            {
+              "label": "गोविंद गुरु एवं मानगढ़ आंदोलन",
+              "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_govind_guru_mangarh",
+              "description": "सम्प सभा, भगत पंथ, धूणी और मानगढ़ आंदोलन से संबंधित।"
+            },
+            {
+              "label": "मीणा एवं मेर प्रतिरोध आंदोलन",
+              "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_meena_mer_resistance",
+              "description": "जहाजपुर मीणा विद्रोह और मेर प्रतिरोध से संबंधित।"
             }
           ]
         },
@@ -226,6 +261,16 @@
             {
               "label": "1857 के परिणाम एवं महत्व",
               "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_consequences"
+            },
+            {
+              "label": "जनजागृति, प्रेस एवं साहित्यिक चेतना",
+              "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_public_awareness_press_literature",
+              "description": "जनजागृति, समाचार-पत्रों और साहित्यिक राष्ट्रीय चेतना से संबंधित।"
+            },
+            {
+              "label": "महिला स्वतंत्रता सेनानी",
+              "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_women_freedom_fighters",
+              "description": "राजस्थान की महिला स्वतंत्रता सेनानियों और उनके योगदान से संबंधित।"
             }
           ]
         },
