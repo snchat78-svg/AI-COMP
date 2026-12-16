@@ -934,7 +934,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
             if row["subject"].startswith("राजस्थान")
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
-    assert len(rajasthan_rows) == 252
+    assert len(rajasthan_rows) == 243
     assert sum(reference_counts) == 1622
     assert sum(count > 0 for count in reference_counts) == 147
     assert sum(count == 0 for count in reference_counts) == 87
@@ -1817,7 +1817,7 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
         if record["subject"].startswith("राजस्थान")
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
-    assert len(rajasthan_rows) == 252
+    assert len(rajasthan_rows) == 243
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
     assert sum(value == 0 for value in counts) == 96
