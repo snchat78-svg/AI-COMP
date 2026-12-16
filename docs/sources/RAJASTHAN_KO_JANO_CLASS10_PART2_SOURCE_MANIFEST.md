@@ -54,3 +54,13 @@
 
 - Added exercise objective items 4 and 6 as `RKJ10P2-365–366`, source-located to printed p.52 / PDF p.58 and checked against the answer key at printed p.53 / PDF p.59.
 - Chapter 5 draft count 106; global offline bundle 2,374; both new items remain `NEEDS_REVIEW`.
+
+
+## Chapter 7 processing checkpoint — 2026-12-16
+
+- Original PDF identity unchanged: 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.63–85 / PDF pp.69–91.
+- Exact-source extraction/render workflow [run 49802917594](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594) succeeded; artifact [17004265257](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594/artifacts/17004265257) contains all 23 page images and extracted text.
+- Added 186 Hindi one-liner drafts `RKJ10P2-491–676`, mapped to 15 concepts (six reused and nine newly added subtopics); all remain `NEEDS_REVIEW`.
+- Normalized exact-stem and ID-collision check against previous 2,498 offline rows: zero exact stem matches, zero ID collisions. Semantic near-duplicate and independent fact review remain open.
+- Chapter 7 study points, exercises and objective answer key were included. No live DB import/migration or VERIFIED/PYQ promotion.
+
