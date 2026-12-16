@@ -934,10 +934,10 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
             if row["subject"].startswith("राजस्थान")
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
-    assert len(rajasthan_rows) == 196
+    assert len(rajasthan_rows) == 224
     assert sum(reference_counts) == 1622
     assert sum(count > 0 for count in reference_counts) == 147
-    assert sum(count == 0 for count in reference_counts) == 49
+    assert sum(count == 0 for count in reference_counts) == 77
 
     summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
@@ -1817,10 +1817,10 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
         if record["subject"].startswith("राजस्थान")
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
-    assert len(rajasthan_rows) == 196
+    assert len(rajasthan_rows) == 224
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
-    assert sum(value == 0 for value in counts) == 49
+    assert sum(value == 0 for value in counts) == 77
 
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
@@ -2264,7 +2264,7 @@ def test_2026_12_15_rkj_class10_part2_chapter2_is_page_located_and_review_pendin
     }
 
 
-def test_2026_12_16_rkj_class10_part2_chapter4_adds_101_hindi_review_only_candidates():
+def test_2026_12_16_rkj_class10_part2_chapter4_adds_111_hindi_review_only_candidates():
     asset = ASSETS / "rajasthan_ko_jano_class10_part2_chapter4_drafts.json"
     payload = json.loads(asset.read_text(encoding="utf-8"))
     items = payload["items"]
@@ -2272,7 +2272,7 @@ def test_2026_12_16_rkj_class10_part2_chapter4_adds_101_hindi_review_only_candid
     assert [item["one_liner_id"] for item in items] == [
         f"RKJ10P2-{number:03d}" for number in range(150, 261)
     ]
-    assert len({_normalise(item["question_text"]) for item in items}) == 101
+    assert len({_normalise(item["question_text"]) for item in items}) == 111
     assert all(item["language_code"] == "hi" for item in items)
     assert all(item["verification_status"] == "NEEDS_REVIEW" for item in items)
     assert all(item["chapter_number"] == 4 for item in items)
