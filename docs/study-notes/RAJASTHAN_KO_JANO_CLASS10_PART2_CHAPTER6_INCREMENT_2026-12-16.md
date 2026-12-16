@@ -36,6 +36,11 @@
 - **क्रांति का स्वरूप एवं प्रमुख क्रांतिकारी:** 5 प्रश्न।
 - **1857 के परिणाम एवं महत्व:** 15 प्रश्न।
 
+## CI स्थिति
+
+- CI verification on the Chapter 6 integration: backend pytest run #49743263963 **SUCCESS — 753 passed, 14 warnings**; Flutter run #49743258879 has **Dart analysis SUCCESS and mobile client tests SUCCESS**. The release-mode APK build step is still **IN_PROGRESS** (Firebase distributable-signing gate skipped because real signing configuration is not available in this workflow); do not claim a signed/production APK or full workflow success until the build/artifact steps finish.
+
+
 ## Review और publication gates
 
 - सभी 124 नए प्रश्न `NEEDS_REVIEW` हैं। कोई प्रश्न `VERIFIED`, PYQ, Previous Exam या quiz-eligible नहीं है।
