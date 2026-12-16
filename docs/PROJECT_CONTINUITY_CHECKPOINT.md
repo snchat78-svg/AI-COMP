@@ -1,3 +1,20 @@
+## Latest handoff — 2026-12-16 (Phase 6.56; RBSE Class X Part 2 Chapter 6 added)
+
+- Repo: `snchat78-svg/AI-COMP`, main branch only. Previous content increment was Chapter 5; Chapter 6 source PDF is `docs/sources/Rajasthanpart2_ class 10.pdf`.
+- Exact source identity: 119 PDF pages; 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`. Chapter 6 **1857 का स्वतंत्रता संग्राम एवं राजस्थान**: printed pp.54–62 / PDF pp.60–68.
+- Added **118 Hindi Q→A candidates**, IDs `RKJ10P2-367–RKJ10P2-484`, with PDF/printed page locators, section headings and exact source hash; all `NEEDS_REVIEW`.
+- Added ten concepts under existing subject/topic: राजस्थान इतिहास → स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण. Reused existing topic; no duplicate main group.
+- Coverage: 1857 की पृष्ठभूमि, कारण एवं कारतूस विवाद (16); क्रांति की योजना एवं अखिल भारतीय प्रसार (10); राजस्थान की सैनिक छावनियाँ एवं अधिकारी (9); नसीराबाद एवं नीमच का विद्रोह (12); अन्य रियासतों में विद्रोह एवं जनभागीदारी (10); एरिनपुरा, आऊवा एवं चेलावास (18); कोटा का जनविद्रोह (14); तांत्या टोपे का राजस्थान अभियान (10); क्रांति का स्वरूप एवं प्रमुख क्रांतिकारी (4); 1857 के परिणाम एवं महत्व (15).
+- Previous offline bundle: 2,374 rows / 12 assets. Current bundle: **2,492 rows / 13 assets**. Chapter 6 asset wired into LocalQuestionBankDrafts and pubspec; updated offline catalogue, Python regression, Flutter loader/offline-library tests, coverage CSV, roadmap and study-note audit.
+- Exact normalized stem preflight against all 2,374 previous offline rows: **zero matches**; new batch IDs and stems unique.
+- Exact-source extraction text layer used. Chapter 6 page-image visual QA is pending; independent historian review pending. All drafts remain review-only; no VERIFIED/PYQ/Previous Exam/quiz promotion. Live DB NOT_QUERIED/NOT_APPLIED; no migration, dashboard/UI/login/navigation changes.
+- Chapter 6 extraction/render workflow: `.github/workflows/extract-rkj-part2-chapter6.yml`; workflow run/artifact status to be confirmed after this push.
+- Exact-HEAD CI for complete Chapter 6 integration is pending.
+
+**NEXT ACTION:** verify backend and Flutter Actions on the integration commit; inspect Chapter 6 rendered page-image artifact, independently review IDs RKJ10P2-367–484, then continue Phase 6.57 only after review gates close. Keep dashboard and live DB untouched.
+
+---
+
 ## 2026-12-16 — Chapter 5 exercise coverage refinement
 
 - अभ्यास के वस्तुनिष्ठ प्रश्न 4 और 6 को source page/answer-key evidence सहित जोड़ा: `RKJ10P2-365` (अमृता देवी बिश्नोई—खेजड़ली कथन) और `RKJ10P2-366` (स्थानीय शिल्प/कारीगर हुनर—ग्रामीण आत्मनिर्भरता)। दोनों PDF पृ.58 / मुद्रित पृ.52 से; उत्तर-कुंजी PDF पृ.59 से मिलान।
