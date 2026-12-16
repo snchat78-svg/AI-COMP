@@ -42,13 +42,21 @@ jobs:
             "docs/sources/Rajasthanpart2_ class 10.pdf" \
             "$RUNNER_TEMP/rkj-part2-chapter5-extraction"
 
-      - name: Upload exact-source extraction for Chapter 5 research
+      - name: Render exact-source Chapter 5 PDF pages for visual QA
+        run: |
+          mkdir -p "$RUNNER_TEMP/rkj-part2-chapter5-extraction/page-images"
+          pdftoppm -f 44 -l 59 -r 135 -jpeg -jpegopt quality=78 \
+            "docs/sources/Rajasthanpart2_ class 10.pdf" \
+            "$RUNNER_TEMP/rkj-part2-chapter5-extraction/page-images/page"
+
+      - name: Upload exact-source extraction and page images
         uses: actions/upload-artifact@v4
         with:
-          name: rkj-part2-chapter5-exact-source-extraction
+          name: rkj-part2-chapter5-text-and-page-images
           path: |
             ${{ runner.temp }}/rkj-part2-chapter5-extraction/all_pages.txt
             ${{ runner.temp }}/rkj-part2-chapter5-extraction/all_pages.json
             ${{ runner.temp }}/rkj-part2-chapter5-extraction/chapter_marker_index.txt
+            ${{ runner.temp }}/rkj-part2-chapter5-extraction/page-images/*.jpg
           if-no-files-found: error
           retention-days: 5
