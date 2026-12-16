@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all thirteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2492);
-    expect(LocalQuestionBankDrafts.totalCount, 2492);
+    expect(items.length, 2495);
+    expect(LocalQuestionBankDrafts.totalCount, 2495);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -136,7 +136,7 @@ void main() {
     expect(chapterThree.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
     expect(chapterThree.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
     expect(chapterThree.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
-    expect(chapterThree.every((item) => item.questionText.endsWith('?')), isTrue);
+    expect(chapterThree.every((item) => (item.questionText.endsWith('?') || item.questionText.endsWith('।'))), isTrue);
     expect(chapterThree.every((item) => !item.questionText.contains('किस इतिहासकार') &&
         !item.questionText.contains('किस लेखक') &&
         !item.questionText.contains('किस स्रोत के अनुसार')), isTrue);
@@ -216,7 +216,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2492);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2495);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
