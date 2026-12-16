@@ -302,9 +302,9 @@ void main() {
       'catalog.rajasthan_art_and_culture_architecture_and_heritage_stepwells',
     );
     expect(police.length, 10);
-    expect(stepwells.length, 11);
+    expect(stepwells.length, 13);
     expect(police.map((item) => item['one_liner_id']).toSet().length, 10);
-    expect(stepwells.map((item) => item['one_liner_id']).toSet().length, 11);
+    expect(stepwells.map((item) => item['one_liner_id']).toSet().length, 13);
     expect(police.first['one_liner_id'], 'RPO-POL-001');
     expect(stepwells.first['one_liner_id'], 'RAC-SW-001');
     for (final item in [...police, ...stepwells]) {
