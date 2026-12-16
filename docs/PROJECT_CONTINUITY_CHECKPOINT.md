@@ -1,3 +1,15 @@
+## 2026-12-16 — Class 10 Rajasthan Ko Jano Part 2, Chapter 5 increment
+
+- Source identity: `docs/sources/Rajasthanpart2_ class 10.pdf`, 119 pages, 6,463,460 bytes, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`.
+- Chapter 5: printed pp.38–53 / PDF pp.44–59. Exact-source extraction and all 16 rendered page scans completed; final workflow run `49730888957`, workflow commit `141c467d134fa14e0cfabd2214ad15a40eb86515`.
+- Added 104 Hindi one-liner drafts, IDs `RKJ10P2-261–RKJ10P2-364`, all `NEEDS_REVIEW`; 10 new canonical subtopic concepts were integrated into existing topic groups.
+- Exact normalized-stem and ID check against the prior 2,268 offline draft rows found no exact duplicate/ID collision after one similar hospitality-song prompt was reworded.
+- Offline bundle count is 2,372. Chapter 5 JSON, catalogue, loader, pubspec asset registration and regression tests updated together.
+- Audit: `docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER5_INCREMENT_2026-12-16.md`.
+- Phase 6.56 content integration is pending exact-head CI and independent fact review. Do not mark VERIFIED, do not publish to live DB/Previous Exam or quiz pool, and do not change dashboard. Next: validate CI, review candidates, then proceed to Chapter 6.
+
+---
+
 ## CI update — 2026-12-16
 
 - **Exact code/test validation:** Backend run [49720348401](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720348401) on code/test commit `95e5c48b8ca32da2b8cb8959507164da127043b1` **SUCCESS**; pytest step and API container image build both passed. Flutter run [49720177840](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720177840) on mobile/test commit `0863dd4bee5c91ef68c818e24b404f65e7bd4023`: Dart analysis and mobile client tests **SUCCESS**; release-mode APK build **IN_PROGRESS** when last checked. Firebase distributable-signing gate **SKIPPED**. Do not claim a published/production APK until build, verification and artifact upload finish.

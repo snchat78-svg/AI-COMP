@@ -219,6 +219,11 @@
             {
               "label": "विदेशी यात्रियों के विवरण",
               "concept_id": "catalog.rajasthan_history_historical_sources_foreign_travellers"
+            },
+            {
+              "label": "वंशावली लेखन परंपरा",
+              "concept_id": "catalog.rajasthan_history_historical_sources_genealogy_writing",
+              "description": "राव, भाट और जग्गा समुदाय की हस्तलिखित वंशावली पोथियाँ/बहियाँ।"
             }
           ]
         },
@@ -496,6 +501,11 @@
             {
               "label": "राष्ट्रीय उद्यान एवं अभयारण्य",
               "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries"
+            },
+            {
+              "label": "ओरण, गोचर एवं जैव-विविधता संरक्षण",
+              "concept_id": "catalog.rajasthan_geography_climate_and_environment_oran_gauchar_biodiversity_conservation",
+              "description": "ओरण, गोचर, पाड़त भूमि, पक्षी एवं वन्यजीव संरक्षण की सामुदायिक व्यवस्थाएँ।"
             }
           ]
         },
@@ -894,6 +904,11 @@
             {
               "label": "सूफी परंपरा",
               "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_sufi_tradition"
+            },
+            {
+              "label": "डोळी भूमि एवं धार्मिक अनुदान",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_doli_land",
+              "description": "मंदिरों एवं धार्मिक संस्थाओं के निर्वाह हेतु कर-मुक्त डोळी भूमि।"
             }
           ]
         },
@@ -968,6 +983,36 @@
             {
               "label": "पारंपरिक खेल",
               "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_games"
+            },
+            {
+              "label": "सुरीतियाँ एवं लोक-संस्कार",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_suriiti_and_positive_customs",
+              "description": "सुरीति का अर्थ, सामाजिक लोक-संस्कार और कल्याणकारी परंपराएँ।"
+            },
+            {
+              "label": "अतिथि सत्कार एवं मनुहार",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_hospitality_and_welcome",
+              "description": "मनुहार, अतिथि-सत्कार, विदाई-भेंट और अभाव में भी स्वागत।"
+            },
+            {
+              "label": "नारी सम्मान एवं सुरक्षा",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_women_respect_and_safety",
+              "description": "नारी सम्मान, सुरक्षा, त्याग और लोक-चेतना में महिला नेतृत्व।"
+            },
+            {
+              "label": "वचन-पालन एवं आण",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_vow_and_aan_tradition",
+              "description": "वचन-पालन, सौगंध/आण और सामाजिक नैतिक अनुशासन।"
+            },
+            {
+              "label": "धर्म-भाई एवं सामाजिक समरसता",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_dharam_bhai_and_social_harmony",
+              "description": "धर्म-भाई, मायरा/भात और जाति-पार सामाजिक आत्मीयता।"
+            },
+            {
+              "label": "लावण/लाह एवं सामुदायिक श्रम",
+              "concept_id": "catalog.rajasthan_art_and_culture_social_life_lavan_lah_community_cooperation",
+              "description": "लावण/लाह, पड़ोसी सहायता और सामूहिक श्रम-सहयोग।"
             }
           ]
         },
@@ -1129,6 +1174,11 @@
             {
               "label": "व्यापारी समुदाय एवं व्यापारिक घराने",
               "concept_id": "catalog.rajasthan_economy_trade_and_commerce_merchant_families"
+            },
+            {
+              "label": "हुंडी एवं साख-आधारित वित्त",
+              "concept_id": "catalog.rajasthan_economy_trade_and_commerce_hundi_credit",
+              "description": "साख-पत्र, दूरस्थ भुगतान और हुंडी पर आधारित परंपरागत वित्तीय व्यवस्था।"
             }
           ]
         }

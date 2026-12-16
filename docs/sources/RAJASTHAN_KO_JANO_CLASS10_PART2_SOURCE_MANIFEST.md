@@ -38,3 +38,13 @@
 - Chapter 3: printed pp.16–28 / PDF pp.22–34; 55 drafts `RKJ10P2-060–114` (source-located on relevant text pages and exercises).
 - प्रति प्रश्न asset में uploaded-file SHA-256, PDF page, printed page और section heading दर्ज हैं।
 - सभी generated Q&A items `NEEDS_REVIEW` हैं; independent factual review आवश्यक है।
+
+
+## Chapter 5 processing checkpoint — 2026-12-16
+
+- Original PDF identity unchanged: 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.38–53 / PDF pp.44–59.
+- Extraction workflow `.github/workflows/extract-rkj-part2-chapter5.yml` succeeded; final visual-QA run `49730888957` rendered source pages 44–59 for review.
+- 104 Hindi one-liner drafts `RKJ10P2-261–RKJ10P2-364`, all `NEEDS_REVIEW`, each with PDF/printed page and section locator.
+- 10 new subtopic concepts integrated into existing subject/topic groups. Existing concepts reused where appropriate.
+- Duplicate check against previous 2,268 offline rows found no exact stem or ID collision after one similar prompt was reworded.
+- Offline total becomes 2,372. Live DB and verified Previous Exam pool unchanged. Independent fact review and exact-head CI remain gates.
