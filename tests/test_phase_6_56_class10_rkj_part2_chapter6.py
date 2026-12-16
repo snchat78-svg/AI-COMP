@@ -33,9 +33,9 @@ def normalized_stem(value: str) -> str:
 def test_class10_part2_chapter6_drafts_have_complete_source_provenance():
     payload = json.loads(ASSET.read_text(encoding="utf-8"))
     rows = payload["items"]
-    assert len(rows) == 118
+    assert len(rows) == 121
     ids = [row["one_liner_id"] for row in rows]
-    assert ids == [f"RKJ10P2-{number}" for number in range(367, 485)]
+    assert ids == [f"RKJ10P2-{number}" for number in range(367, 488)]
     assert len(set(ids)) == len(ids)
     assert payload["source_sha256"] == EXPECTED_SHA256
     assert payload["pdf_page_range"] == [60, 68]
