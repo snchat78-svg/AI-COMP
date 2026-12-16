@@ -2,9 +2,19 @@
 
 Historical core-bundle baseline: 1,621 unique Hindi Q&A draft candidates — History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158.
 
-**2026-12-16 current offline snapshot:** 2,268 unique Hindi Q&A draft candidates across 5 subjects, 41 main topic groups and 224 concepts: History 860, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes 74 Class IX Rajasthan Adhyayan candidates, the Class IX Rajasthan Ko Jano supplements and 260 Class X Part 2 Chapter 1–4 candidates (33 + 26 Chapter 2 + 90 Chapter 3 + 111 Chapter 4). All remain source-attributed offline drafts and NEEDS_REVIEW; Chapter 2 mirror-only IDs 047–059 remain unverified against the uploaded source binary.
+**2026-12-16 current offline snapshot:** 2,495 unique Hindi Q&A draft candidates across 5 subjects, 41 main topic groups and 244 concepts: History 1,087, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes 74 Class IX Rajasthan Adhyayan candidates, the Class IX Rajasthan Ko Jano supplements and 487 Class X Part 2 Chapter 1–6 candidates (33 + 26 Chapter 2 + 90 Chapter 3 + 111 Chapter 4 + 106 Chapter 5 + 121 Chapter 6). All remain source-attributed offline drafts and NEEDS_REVIEW; Chapter 2 mirror-only IDs 047–059 remain unverified against the uploaded source binary.
 
 
+
+## RBSE Class X Rajasthan Ko Jano Part 2 — Chapter 6 added 2026-12-16
+
+**अध्याय:** 1857 का स्वतंत्रता संग्राम एवं राजस्थान • मुद्रित pp.54–62 / PDF pp.60–68.  
+**Question IDs:** `RKJ10P2-367–487` (121 Hindi Q&A candidates; all `NEEDS_REVIEW`).
+
+**Existing topic group:** स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण. Ten new subtopics: कारण/कारतूस, अखिल भारतीय प्रसार, राजस्थान छावनियाँ, नसीराबाद-नीमच, अन्य रियासतें, एरिनपुरा-आऊवा-चेलावास, कोटा, तांत्या टोपे, स्वरूप/नेता, परिणाम. The existing topic group was reused; no duplicate main group was created.
+
+Source PDF SHA-256: `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`. Nine rendered source pages were visually checked. Independent history-specialist review and exam-specific official syllabus mapping remain pending; all 121 drafts are review-only and not PYQ/verified.
+Full audit: [Chapter 6 increment audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER6_INCREMENT_2026-12-16.md).
 
 ## RBSE Class X Rajasthan Ko Jano Part 2 — Chapter 4 added 2026-12-16
 
@@ -31,9 +41,9 @@ Ten additional concept IDs were added to the offline catalogue: folk deities, ot
 **स्थिति:** वर्तमान offline Rajasthan hierarchy index • 16 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
 **चयनित विषय:** राजस्थान इतिहास, राजस्थान भूगोल, राजस्थान राजव्यवस्था एवं प्रशासन, राजस्थान कला एवं संस्कृति, राजस्थान अर्थव्यवस्था  
-**कुल:** 5 विषय • 41 मुख्य topic groups • 224 उपविषय/concept IDs
+**कुल:** 5 विषय • 41 मुख्य topic groups • 244 उपविषय/concept IDs
 
-> वर्तमान offline Rajasthan app catalogue की exact subject/topic/subtopic labels और stable IDs `apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json` तथा `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` में canonical हैं। यह पाँच Rajasthan विषयों का 147-concept hierarchy है; यह किसी एक भर्ती परीक्षा का अंतिम या पूर्ण आधिकारिक syllabus नहीं है। परीक्षा-वार applicability उसके वर्तमान सरकारी syllabus से अलग से map होगी। इस दस्तावेज़ में नीचे मौजूद Hindi/English narrative sections पुराने working examples हैं; वे पाँच-विषय Rajasthan offline catalogue का हिस्सा नहीं हैं और broader 14-subject/340-concept navigation catalogue से अलग रखे जाएँ।
+> वर्तमान offline Rajasthan app catalogue की exact subject/topic/subtopic labels और stable IDs `apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json` तथा `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` में canonical हैं। यह पाँच Rajasthan विषयों का 244-concept offline catalogue है; यह किसी एक भर्ती परीक्षा का अंतिम या पूर्ण आधिकारिक syllabus नहीं है। परीक्षा-वार applicability उसके वर्तमान सरकारी syllabus से अलग से map होगी। इस दस्तावेज़ में नीचे मौजूद Hindi/English narrative sections पुराने working examples हैं; वे पाँच-विषय Rajasthan offline catalogue का हिस्सा नहीं हैं और broader 14-subject/340-concept navigation catalogue से अलग रखे जाएँ।
 
 ## लेखन और कवरेज के स्थायी नियम
 
