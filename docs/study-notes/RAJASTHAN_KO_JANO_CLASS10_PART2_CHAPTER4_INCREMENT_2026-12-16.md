@@ -10,12 +10,12 @@
 
 ## परिणाम
 
-- **101 हिंदी One-Liner Q&A** जोड़े गए: `RKJ10P2-150–250`.
+- **111 हिंदी One-Liner Q&A** जोड़े गए: `RKJ10P2-150–260`. मुद्रित पृ.37 के अभ्यासार्थ प्रश्नों और अतिलघूत्तरात्मक/लघूत्तरात्मक प्रश्नों से भी पूरक items जोड़े गए।
 - सभी प्रश्नों में मुद्रित पृष्ठ, PDF पृष्ठ, section heading, source URL और source SHA-256 दर्ज हैं।
 - हर रिकॉर्ड `NEEDS_REVIEW` है। ये प्रश्न अभी VERIFIED/PYQ/Previous Exam/live database records नहीं हैं।
-- पुराने **2,157** offline candidates से तुलना: **0 ID collisions**, **0 normalized exact-question-stem collisions**; इस Chapter 4 batch में भी 101 unique IDs और 101 unique stems हैं।
+- पुराने **2,157** offline candidates से तुलना: **0 ID collisions**, **0 normalized exact-question-stem collisions**; इस Chapter 4 batch में भी 111 unique IDs और 111 unique stems हैं।
 - Chapter 4 ने **5 topic groups और 28 नए canonical offline concepts** जोड़े। पहले से मौजूद Mewar, Marwar, Amber-Jaipur, Jaisalmer, Bikaner और Bundi-Kota concepts reuse किए गए।
-- कुल offline bank **2,258** candidates: History 850, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. Catalogue: 5 subjects / 41 topic groups / 224 concepts.
+- कुल offline bank **2,268** candidates: History 860, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. Catalogue: 5 subjects / 41 topic groups / 224 concepts.
 - प्रश्न source PDF की extracted text layer से तैयार किए गए। Kruti Dev text को Unicode Hindi में बदला गया। **इस increment में rendered-page visual review नहीं हुआ**; इसे image-level page verification या independent fact-review न माना जाए।
 
 ## पृष्ठ-दर-पृष्ठ वितरण
@@ -25,22 +25,23 @@
 | 29 | 35 | 13 |
 | 30 | 36 | 17 |
 | 31 | 37 | 9 |
-| 32 | 38 | 13 |
-| 33 | 39 | 16 |
-| 34 | 40 | 16 |
-| 35 | 41 | 10 |
-| 36 | 42 | 7 |
+| 32 | 38 | 16 |
+| 33 | 39 | 19 |
+| 34 | 40 | 17 |
+| 35 | 41 | 11 |
+| 36 | 42 | 8 |
+| 37 | 43 | 1 |
 
 ## Topic-wise प्रश्न संख्या
 
-| मुख्य टॉपिक | प्रश्न |
+| मुख्य टॉपिक / existing parent | प्रश्न |
 |---|---:|
 | राजपूताना की प्रमुख रियासतें एवं ठिकाने | 27 |
-| मध्यकालीन राजस्थान | 12 |
-| रियासतों में सामाजिक सुधार | 17 |
-| रियासतों में आधुनिक शिक्षा का प्रसार | 16 |
-| रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य | 18 |
-| रियासतों की कला, स्थापत्य एवं साहित्य | 11 |
+| मध्यकालीन राजस्थान | 14 |
+| रियासतों में सामाजिक सुधार | 20 |
+| रियासतों में आधुनिक शिक्षा का प्रसार | 19 |
+| रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य | 19 |
+| रियासतों की कला, स्थापत्य एवं साहित्य | 12 |
 
 ## Concept mapping
 
@@ -49,8 +50,8 @@
 | राजपूताना की प्रमुख रियासतें एवं ठिकाने | राजपूताना का रियासती स्वरूप | `catalog.rajasthan_history_princely_states_rajputana_overview` | 2 |
 | मध्यकालीन राजस्थान | मेवाड़ | `catalog.rajasthan_history_medieval_rajasthan_mewar` | 2 |
 | मध्यकालीन राजस्थान | मारवाड़ | `catalog.rajasthan_history_medieval_rajasthan_marwar` | 2 |
-| मध्यकालीन राजस्थान | आमेर-जयपुर | `catalog.rajasthan_history_medieval_rajasthan_amber_jaipur` | 3 |
-| मध्यकालीन राजस्थान | जैसलमेर | `catalog.rajasthan_history_medieval_rajasthan_jaisalmer` | 1 |
+| मध्यकालीन राजस्थान | आमेर-जयपुर | `catalog.rajasthan_history_medieval_rajasthan_amber_jaipur` | 4 |
+| मध्यकालीन राजस्थान | जैसलमेर | `catalog.rajasthan_history_medieval_rajasthan_jaisalmer` | 2 |
 | मध्यकालीन राजस्थान | बीकानेर | `catalog.rajasthan_history_medieval_rajasthan_bikaner` | 1 |
 | मध्यकालीन राजस्थान | बूंदी एवं कोटा | `catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota` | 3 |
 | राजपूताना की प्रमुख रियासतें एवं ठिकाने | झालावाड़ रियासत | `catalog.rajasthan_history_princely_states_jhalawar` | 2 |
@@ -70,16 +71,16 @@
 | राजपूताना की प्रमुख रियासतें एवं ठिकाने | अजमेर-मेरवाड़ा | `catalog.rajasthan_history_princely_states_ajmer_merwara` | 2 |
 | रियासतों में सामाजिक सुधार | सती प्रथा का उन्मूलन | `catalog.rajasthan_history_social_reform_sati_abolition` | 5 |
 | रियासतों में सामाजिक सुधार | समाधि प्रथा का नियमन | `catalog.rajasthan_history_social_reform_samadhi_regulation` | 2 |
-| रियासतों में सामाजिक सुधार | कन्या वध निषेध एवं त्याग | `catalog.rajasthan_history_social_reform_female_infanticide_and_tyag` | 3 |
+| रियासतों में सामाजिक सुधार | कन्या वध निषेध एवं त्याग | `catalog.rajasthan_history_social_reform_female_infanticide_and_tyag` | 6 |
 | रियासतों में सामाजिक सुधार | आर्य समाज एवं सुधार सभाएँ | `catalog.rajasthan_history_social_reform_arya_samaj_and_reform` | 4 |
 | रियासतों में सामाजिक सुधार | बाल विवाह एवं शारदा एक्ट | `catalog.rajasthan_history_social_reform_child_marriage_and_sharda_act` | 3 |
-| रियासतों में आधुनिक शिक्षा का प्रसार | आधुनिक पश्चिमी शिक्षा | `catalog.rajasthan_history_modern_education_education_in_princely_states` | 11 |
+| रियासतों में आधुनिक शिक्षा का प्रसार | आधुनिक पश्चिमी शिक्षा | `catalog.rajasthan_history_modern_education_education_in_princely_states` | 12 |
 | रियासतों में आधुनिक शिक्षा का प्रसार | महिला शिक्षा | `catalog.rajasthan_history_modern_education_female_education` | 2 |
-| रियासतों में आधुनिक शिक्षा का प्रसार | मिशनरी शिक्षा | `catalog.rajasthan_history_modern_education_missionary_education` | 3 |
-| रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य | लोककल्याणकारी कार्य | `catalog.rajasthan_history_princely_welfare_public_welfare_measures` | 13 |
+| रियासतों में आधुनिक शिक्षा का प्रसार | मिशनरी शिक्षा | `catalog.rajasthan_history_modern_education_missionary_education` | 5 |
+| रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य | लोककल्याणकारी कार्य | `catalog.rajasthan_history_princely_welfare_public_welfare_measures` | 14 |
 | रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य | प्रशासनिक सुधार | `catalog.rajasthan_history_princely_welfare_administrative_reforms` | 5 |
 | रियासतों की कला, स्थापत्य एवं साहित्य | स्थापत्य एवं वेधशालाएँ | `catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories` | 5 |
-| रियासतों की कला, स्थापत्य एवं साहित्य | साहित्य एवं पुस्तकालय | `catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries` | 6 |
+| रियासतों की कला, स्थापत्य एवं साहित्य | साहित्य एवं पुस्तकालय | `catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries` | 7 |
 
 ## पूर्ण प्रश्न–उत्तर सूची
 
@@ -186,13 +187,24 @@
 | RKJ10P2-248 | 36 | साहित्य एवं पुस्तकालय | मारवाड़ के महाराजा जसवंतसिंह का मंत्री और प्रसिद्ध ख्यात लेखक कौन था? | मुहणोत नैणसी। |
 | RKJ10P2-249 | 36 | साहित्य एवं पुस्तकालय | मुहणोत नैणसी की किन दो रचनाओं को राजस्थान के इतिहास, समाज और अर्थव्यवस्था के अध्ययन में महत्वपूर्ण माना गया है? | ‘नैणसी री ख्यात’ और ‘जोधपुर रा परगना री विगत’। |
 | RKJ10P2-250 | 36 | साहित्य एवं पुस्तकालय | मारवाड़ के शासक अजीतसिंह द्वारा रचित किन्हीं दो ग्रंथों के नाम बताइए? | ‘गुणसागर’, ‘दुर्गापाठ भाषा’ और ‘निर्वाण दुहा’ में से कोई दो। |
+| RKJ10P2-251 | 37 | जैसलमेर | पुस्तक के अभ्यास-प्रश्न में कौन-सा रियासत–शासक युग्म सही सुमेलित नहीं है? | जैसलमेर — मिर्जा राजा जयसिंह। |
+| RKJ10P2-252 | 35 | आमेर-जयपुर | भारतीय परंपरा के अनुकूल अश्वमेध यज्ञ करने वाले अंतिम हिन्दू नरेश कौन थे? | सवाई जयसिंह द्वितीय। |
+| RKJ10P2-253 | 32 | कन्या वध निषेध एवं त्याग | राजपूताना की विवाह परंपरा में ‘त्याग’ से क्या अभिप्राय था? | विवाह के अवसर पर चारण, भाट और ढोली को दी जाने वाली बड़ी धनराशि। |
+| RKJ10P2-254 | 32 | कन्या वध निषेध एवं त्याग | 1844 ईस्वी में किन तीन रियासतों ने कन्या वध को गैर-कानूनी घोषित किया? | जयपुर, जोधपुर और उदयपुर ने। |
+| RKJ10P2-255 | 32 | कन्या वध निषेध एवं त्याग | 1837 ईस्वी में बीकानेर के सामन्तों ने कन्या वध के संबंध में कौन-सी प्रतिज्ञा की थी? | कन्या वध रोकने की प्रतिज्ञा। |
+| RKJ10P2-256 | 33 | आधुनिक पश्चिमी शिक्षा | स्वतंत्रता से पहले अजमेर-मेरवाड़ा क्षेत्र में कौन-से दो इंटरमीडिएट कॉलेज खुल चुके थे और कब? | सनातन धर्म कॉलेज, ब्यावर (1929 ई.) और डी.ए.वी. कॉलेज, अजमेर (1942 ई.)। |
+| RKJ10P2-257 | 33 | मिशनरी शिक्षा | 1854 ईस्वी में हेनरी लॉरेन्स ने माउंट आबू में किसके लिए स्कूल की स्थापना की थी? | अनाथ और सैनिकों के बच्चों को शिक्षा देने के लिए। |
+| RKJ10P2-258 | 33 | मिशनरी शिक्षा | सिरोही दरबार की ओर से अंग्रेजी शिक्षा के प्रसार के लिए स्कूल किस वर्ष खोला गया? | 1879 ईस्वी में। |
+| RKJ10P2-259 | 34 | लोककल्याणकारी कार्य | महाराणा भूपाल सिंह ने प्रजा को कष्ट पहुँचाने वाली किन छोटी लागतों/करों को समाप्त किया? | सिवा विवाह, चंवरी, नाता और घर-झूँपी जैसी लागतों को। |
+| RKJ10P2-260 | 36 | साहित्य एवं पुस्तकालय | बीकानेर के अनूपसिंह ने गीत गोविन्द पर कौन-सी प्रसिद्ध टीका लिखी थी? | ‘अनूपोदय’ टीका। |
 
 ## Integration और QA
 
 - New asset: `apps/mobile/assets/question_bank/rajasthan_ko_jano_class10_part2_chapter4_drafts.json`.
 - Asset LocalQuestionBankDrafts तथा OfflineStudyLibraryScreen में wired है; `pubspec.yaml` में bundle entry जोड़ी गई।
-- Catalogue में पाँच नया groups और 28 concept IDs जोड़े; topic → subtopic hierarchy के भीतर रखा।
-- Python bundle test तथा Flutter loader/offline-screen tests में Chapter 4 count, page/hash attribution, review status और concept mapping की assertions जोड़ी गईं।
+- Catalogue में पाँच नए groups और 28 concept IDs जोड़े; existing concepts पर रियासतों की संबद्ध सामग्री रखी।
+- Python bundle test तथा Flutter loader/offline-screen tests में 111 Chapter 4 rows, page/hash attribution, review status और concept mapping की assertions जोड़ी गईं।
+- चार stems को source fidelity के लिए साफ किया गया; 10 practice-page coverage questions IDs 251–260 में जोड़े गए।
 - Dashboard, login, navigation design, quiz/Previous Exam behaviour या screen layout नहीं बदले गए।
 - कोई production DB query/write, SQL migration, syllabus promotion, question verification या reviewer approval नहीं किया गया।
 
@@ -200,16 +212,17 @@
 
 - Chapter 3 exact implementation commit `f907371b98ae4c3b1d13fc5b20b10998e94cb685`: backend run [49717468974](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717468974) **SUCCESS**; Flutter run [49717469034](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717469034) **SUCCESS**.
 - Chapter 4 integration commit: [`4203a707`](https://github.com/snchat78-svg/AI-COMP/commit/4203a707b838d3ea5d4423c6e9491c3dbe7c826e).
-- Chapter 4 QA correction commit: [`35d2d2b7`](https://github.com/snchat78-svg/AI-COMP/commit/35d2d2b7cb290123e99e7765b1bbb88f55e32059): Python test में reused concept mappings की 6 missing assertions जोड़ीं और Flutter test में model के मौजूद sourceEvidence field को assert किया।
-- Chapter 4 question-stem refinement commit: [`cbfdc60e`](https://github.com/snchat78-svg/AI-COMP/commit/cbfdc60e5d3e83f3a07de2dca28a85325e13571a): वागड़ के जिले, अलवर स्कूल, 1918 महामारी और कुम्भा मंदिर प्रश्नों के stems को source के अनुरूप स्पष्ट किया।
-- **Chapter 4 की अंतिम code commit पर Backend/Flutter CI: PENDING**; पुराने SUCCESS runs final Chapter 4 commit को validate नहीं करते।
+- Test correction commit: [`35d2d2b7`](https://github.com/snchat78-svg/AI-COMP/commit/35d2d2b7cb290123e99e7765b1bbb88f55e32059).
+- Question-stem refinement commit: [`cbfdc60e`](https://github.com/snchat78-svg/AI-COMP/commit/cbfdc60e5d3e83f3a07de2dca28a85325e13571a).
+- Practice-page gap-fill and Flutter test-placement fix: [`5299f871`](https://github.com/snchat78-svg/AI-COMP/commit/5299f8719eef96cbc7d58a83073bb8dde9f12f46).
+- **Chapter 4 final code commit Backend/Flutter CI: PENDING**. Initial runs identified and the correction commits addressed two test issues: expected counts for six reused concepts; invalid model getter; plus the Flutter offline-screen test's placement had to be moved into main() from the data fixture. Earlier PASS runs do not validate the final Chapter4 code commit.
 
 ## Open review gates
 
-1. सभी 101 records का rendered PDF page-image check और historical date/name/answer का independent subject-matter review।
+1. सभी 111 records का rendered PDF page-image check और historical date/name/answer का independent subject-matter review।
 2. Chapter 2 mirror-only IDs `RKJ10P2-047–059` अब भी uploaded original PDF से byte-authenticated नहीं हैं; उन्हें original source transcription न कहा जाए।
 3. Chapter 3 IDs `RKJ10P2-060–149` का visual page review और independent historical fact review लंबित है।
 4. Current official recruitment exam syllabus mapping, PYQ proof, VERIFIED status, Previous Exam eligibility और live DB migration अभी नहीं किए गए।
 5. Phase 6.56 **IN_PROGRESS**; Phase 6.57 **PLANNED/GATED**; Phase 6.58 और Phase 2.2 **BLOCKED**।
 
-**अगला सटीक कार्य:** final Chapter 4 commit पर Backend और Flutter Actions verify करें। उसके बाद printed pp.29–37 के 101 questions का page-image/independent fact review करें; साथ में Chapter 2 mirror gap और Chapter 3 review gates भी close करें। इन gates से पहले Phase 6.57 या Phase 2.2 न शुरू करें।
+**अगला सटीक कार्य:** final Chapter 4 commit पर Backend और Flutter Actions verify करें। उसके बाद printed pp.29–37 के 111 questions का page-image/independent fact review करें; साथ में Chapter 2 mirror gap और Chapter 3 review gates भी close करें। इन gates से पहले Phase 6.57 या Phase 2.2 न शुरू करें।

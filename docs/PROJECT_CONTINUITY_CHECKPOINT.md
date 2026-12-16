@@ -1,3 +1,21 @@
+## Latest handoff — 2026-12-16 (Phase 6.56; RBSE Class X Part 2 Chapter 4 expanded to 111 candidates)
+
+- Repo: `snchat78-svg/AI-COMP`, main only. Chapter4 integration commit [4203a707](https://github.com/snchat78-svg/AI-COMP/commit/4203a707b838d3ea5d4423c6e9491c3dbe7c826e); corrective test commit [35d2d2b7](https://github.com/snchat78-svg/AI-COMP/commit/35d2d2b7cb290123e99e7765b1bbb88f55e32059); source-stem refinement [cbfdc60e](https://github.com/snchat78-svg/AI-COMP/commit/cbfdc60e5d3e83f3a07de2dca28a85325e13571a); exercise-page gap-fill and Flutter test-placement fix [5299f871](https://github.com/snchat78-svg/AI-COMP/commit/5299f8719eef96cbc7d58a83073bb8dde9f12f46).
+- Source: `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.29–37 / PDF pp.35–43. Text layer extracted/Unicode decoded; no rendered-page image review yet.
+- Added **111 Hindi candidates `RKJ10P2-150–260`**. IDs 251–260 cover the textbook's printed p.37 objective/short-answer practice points as well as facts from the chapter narrative. All are `NEEDS_REVIEW`.
+- Chapter4 taxonomy: 5 new topic groups / 28 new concepts, with six already-existing riyasat concepts reused. No duplicate main topic was created.
+- Duplicate preflight vs previous 2,157 offline records: 0 ID collisions / 0 normalized exact-stem collisions; 111 unique Chapter4 stems and IDs.
+- Offline bundle expected total **2,268** (History 860, Geography 289, Polity 227, Art & Culture 719, Economy 173); 5 subjects / 41 topic groups / 224 concepts.
+- Updated asset, loader fixed total, catalogue, offline screen integration, pubspec, Python + Flutter tests. Dashboard/UI/layout/login/navigation/quiz/Previous Exam unchanged; no live DB query/write, migration, or promotion to VERIFIED.
+- Previous Chapter3 exact commit [backend run 49717468974](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717468974) SUCCESS; [Flutter run 49717469034](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717469034) SUCCESS.
+- Chapter4 CI history: initial commit 4203a707 exposed a missing set of six reused-concept expectations (backend) and a non-existent getter in Flutter test; follow-up commit 35d2d2b7 fixed those. The next Flutter analyze run exposed a dead-code warning because the new offline-library test had been inserted into `_fixture()`; commit 5299f871 moved it into `main()`, added practice IDs 251–260, and updated counts. **Final commit exact-HEAD CI pending.**
+- Review gates: no visual page-image QA or independent reviewer approval for the 111; no official exam-specific syllabus/PYQ mapping; Chapter2 mirror IDs 047–059 remain not byte-authenticated; Chapter3 IDs 060–149 visual/fact review pending; live DB NOT_QUERIED/NOT_APPLIED.
+- Phase 6.56 IN_PROGRESS; Phase 6.57 PLANNED/GATED; Phase 6.58 / Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** verify backend and Flutter Actions on the final Chapter4 code commit; then run page-image/independent review of IDs 150–260 and clear Chapter2 mirror and Chapter3 review gates. No Phase 6.57/production database activation until all gates close.
+
+---
+
 ## Latest handoff — 2026-12-16 (Phase 6.56; RBSE Class X Part 2 Chapter 4 added)
 
 - Repo: `snchat78-svg/AI-COMP`, main branch only. Chapter 4 integration commit [4203a707](https://github.com/snchat78-svg/AI-COMP/commit/4203a707b838d3ea5d4423c6e9491c3dbe7c826e); corrective test commit [35d2d2b7](https://github.com/snchat78-svg/AI-COMP/commit/35d2d2b7cb290123e99e7765b1bbb88f55e32059); question-stem refinement commit [cbfdc60e](https://github.com/snchat78-svg/AI-COMP/commit/cbfdc60e5d3e83f3a07de2dca28a85325e13571a).

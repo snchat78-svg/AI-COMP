@@ -1,5 +1,19 @@
 ## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 4: राजस्थान की प्रमुख रियासतें (Phase 6.56)
 
+- Source PDF: `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.29–37 / PDF pp.35–43.
+- Added **111 Hindi Q&A drafts `RKJ10P2-150–260`**. The last 10 questions cover the objective/short-answer exercise on printed p.37 along with the page-wise narrative facts.
+- 28 new concepts and 5 topic groups; six existing state concepts reused. ID collision 0; normalized exact-stem collision vs previous 2,157 drafts 0; no within-batch duplicate stems.
+- All rows remain `NEEDS_REVIEW`; text extraction, not rendered-page visual review. No independent approval/PYQ/Previous Exam/live DB claim.
+- Offline bank total **2,268**: History 860, Geography 289, Polity 227, Art & Culture 719, Economy 173; 5 subjects / 41 topic groups / 224 concepts.
+- Audit and full question inventory: [Chapter 4 increment audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER4_INCREMENT_2026-12-16.md). Loader/catalogue/offline screen/asset manifest/Python + Flutter tests integrated. Dashboard and UX unchanged.
+- Chapter3 exact-commit CI backend [49717468974](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717468974) and Flutter [49717469034](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717469034) both SUCCESS. Chapter4 final code HEAD CI is pending; earlier failures were test-only defects documented in the audit.
+
+**NEXT ACTION:** confirm final Chapter4 backend and Flutter CI, then page-image and independent review for all 111 rows; resolve Chapter2 mirror and Chapter3 review gates before Phase 6.57.
+
+---
+
+## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 4: राजस्थान की प्रमुख रियासतें (Phase 6.56)
+
 - Source of record: repository PDF `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.29–37 / PDF pp.35–43.
 - Added **101 Hindi Q&A drafts `RKJ10P2-150–250`** across five topic groups: राजपूताना की प्रमुख रियासतें एवं ठिकाने, सामाजिक सुधार, आधुनिक शिक्षा, लोककल्याण/प्रशासन, कला/स्थापत्य/साहित्य.
 - 28 new concept IDs plus 6 existing riyasat concepts reused. Exact ID collision 0; normalized exact-stem collision against prior 2,157 drafts 0; Chapter4 internal duplicate stems 0.

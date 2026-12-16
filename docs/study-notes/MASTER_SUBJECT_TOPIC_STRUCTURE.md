@@ -2,14 +2,14 @@
 
 Historical core-bundle baseline: 1,621 unique Hindi Q&A draft candidates — History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158.
 
-**2026-12-16 current offline snapshot:** 2,258 unique Hindi Q&A draft candidates across 5 subjects, 41 main topic groups and 224 concepts: History 850, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes 74 Class IX Rajasthan Adhyayan candidates, the Class IX Rajasthan Ko Jano supplements and 250 Class X Part 2 Chapter 1–4 candidates (33 + 26 Chapter 2 + 90 Chapter 3 + 101 Chapter 4). All remain source-attributed offline drafts and NEEDS_REVIEW; Chapter 2 mirror-only IDs 047–059 remain unverified against the uploaded source binary.
+**2026-12-16 current offline snapshot:** 2,268 unique Hindi Q&A draft candidates across 5 subjects, 41 main topic groups and 224 concepts: History 860, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes 74 Class IX Rajasthan Adhyayan candidates, the Class IX Rajasthan Ko Jano supplements and 260 Class X Part 2 Chapter 1–4 candidates (33 + 26 Chapter 2 + 90 Chapter 3 + 111 Chapter 4). All remain source-attributed offline drafts and NEEDS_REVIEW; Chapter 2 mirror-only IDs 047–059 remain unverified against the uploaded source binary.
 
 
 
 ## RBSE Class X Rajasthan Ko Jano Part 2 — Chapter 4 added 2026-12-16
 
 **अध्याय:** राजस्थान की प्रमुख रियासतें • मुद्रित pp.29–37 / PDF pp.35–43.  
-**Question IDs:** `RKJ10P2-150–250` (101 Hindi Q&A candidates; all NEEDS_REVIEW).
+**Question IDs:** `RKJ10P2-150–260` (111 Hindi Q&A candidates; all NEEDS_REVIEW).
 
 **नए main topic groups और अवधारणाएँ:**
 
