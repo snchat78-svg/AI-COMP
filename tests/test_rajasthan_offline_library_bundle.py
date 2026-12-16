@@ -2268,9 +2268,9 @@ def test_2026_12_16_rkj_class10_part2_chapter4_adds_101_hindi_review_only_candid
     asset = ASSETS / "rajasthan_ko_jano_class10_part2_chapter4_drafts.json"
     payload = json.loads(asset.read_text(encoding="utf-8"))
     items = payload["items"]
-    assert len(items) == 101
+    assert len(items) == 111
     assert [item["one_liner_id"] for item in items] == [
-        f"RKJ10P2-{number:03d}" for number in range(150, 251)
+        f"RKJ10P2-{number:03d}" for number in range(150, 261)
     ]
     assert len({_normalise(item["question_text"]) for item in items}) == 101
     assert all(item["language_code"] == "hi" for item in items)
@@ -2296,15 +2296,15 @@ def test_2026_12_16_rkj_class10_part2_chapter4_adds_101_hindi_review_only_candid
         "catalog.rajasthan_history_princely_states_tonk": 1, "catalog.rajasthan_history_princely_states_vagad": 3, "catalog.rajasthan_history_princely_states_dholpur": 1,
         "catalog.rajasthan_history_princely_states_lawa_thikana": 1, "catalog.rajasthan_history_princely_states_neemrana_thikana": 1, "catalog.rajasthan_history_princely_states_kushalgarh_thikana": 1,
         "catalog.rajasthan_history_princely_states_ajmer_merwara": 2,
-        "catalog.rajasthan_history_social_reform_sati_abolition": 5, "catalog.rajasthan_history_social_reform_samadhi_regulation": 2, "catalog.rajasthan_history_social_reform_female_infanticide_and_tyag": 3,
+        "catalog.rajasthan_history_social_reform_sati_abolition": 5, "catalog.rajasthan_history_social_reform_samadhi_regulation": 2, "catalog.rajasthan_history_social_reform_female_infanticide_and_tyag": 6,
         "catalog.rajasthan_history_social_reform_arya_samaj_and_reform": 4, "catalog.rajasthan_history_social_reform_child_marriage_and_sharda_act": 3,
-        "catalog.rajasthan_history_modern_education_education_in_princely_states": 11, "catalog.rajasthan_history_modern_education_female_education": 2, "catalog.rajasthan_history_modern_education_missionary_education": 3,
-        "catalog.rajasthan_history_princely_welfare_public_welfare_measures": 13, "catalog.rajasthan_history_princely_welfare_administrative_reforms": 5,
-        "catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories": 5, "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries": 6,
+        "catalog.rajasthan_history_modern_education_education_in_princely_states": 12, "catalog.rajasthan_history_modern_education_female_education": 2, "catalog.rajasthan_history_modern_education_missionary_education": 4,
+        "catalog.rajasthan_history_princely_welfare_public_welfare_measures": 14, "catalog.rajasthan_history_princely_welfare_administrative_reforms": 5,
+        "catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories": 5, "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries": 7,
         "catalog.rajasthan_history_medieval_rajasthan_mewar": 2,
         "catalog.rajasthan_history_medieval_rajasthan_marwar": 2,
-        "catalog.rajasthan_history_medieval_rajasthan_amber_jaipur": 3,
-        "catalog.rajasthan_history_medieval_rajasthan_jaisalmer": 1,
+        "catalog.rajasthan_history_medieval_rajasthan_amber_jaipur": 4,
+        "catalog.rajasthan_history_medieval_rajasthan_jaisalmer": 2,
         "catalog.rajasthan_history_medieval_rajasthan_bikaner": 1,
         "catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota": 3
     }
