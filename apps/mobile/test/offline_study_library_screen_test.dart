@@ -409,10 +409,10 @@ void main() {
     final chapterSix = data.questions.where((item) {
       final id = item['one_liner_id'] as String? ?? '';
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 484;
+      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 487;
     }).toList(growable: false);
-    expect(chapterSix.length, 118);
-    expect(chapterSix.map((item) => item['one_liner_id']).toSet().length, 118);
+    expect(chapterSix.length, 121);
+    expect(chapterSix.map((item) => item['one_liner_id']).toSet().length, 121);
     expect(chapterSix.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(chapterSix.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(chapterSix.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
