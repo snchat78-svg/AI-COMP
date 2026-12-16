@@ -46,7 +46,7 @@ def test_class10_part2_chapter6_drafts_have_complete_source_provenance():
         assert row["chapter_number"] == 6
         assert row["language_code"] == "hi"
         assert row["verification_status"] == "NEEDS_REVIEW"
-        assert row["question_text"].endswith("?")
+        assert row["question_text"].endswith(("?", "।"))
         assert row["answer_text"].strip()
         assert row["source_file_sha256"] == EXPECTED_SHA256
         assert row["source_url"].startswith("https://")
