@@ -937,7 +937,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
     assert len(rajasthan_rows) == 243
     assert sum(reference_counts) == 1622
     assert sum(count > 0 for count in reference_counts) == 147
-    assert sum(count == 0 for count in reference_counts) == 87
+    assert sum(count == 0 for count in reference_counts) == 96
 
     summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
