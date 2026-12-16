@@ -175,10 +175,10 @@ void main() {
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_states_jhalawar')).length, 2);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_states_bharatpur')).length, 3);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_social_reform_sati_abolition')).length, 5);
-    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_modern_education_education_in_princely_states')).length, 11);
-    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_welfare_public_welfare_measures')).length, 13);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_modern_education_education_in_princely_states')).length, 12);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_welfare_public_welfare_measures')).length, 14);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories')).length, 5);
-    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries')).length, 6);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries')).length, 7);
   });
 
   test('local draft IDs are unique and never marked verified', () async {
