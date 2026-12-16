@@ -404,6 +404,18 @@ void main() {
   });
 
 
+  test('offline library exposes RBSE Class X Part 2 Chapter 5 drafts', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterFive = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 261 && number <= 366;
+    }).toList(growable: false);
+    expect(chapterFive.length, 106);
+    expect(chapterFive.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(chapterFive.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+  });
+
   test('offline library exposes RBSE Class X Part 2 Chapter 6 under mapped 1857 history subtopics', () async {
     final data = await OfflineStudyLibraryScreen.loadLibraryData();
     final chapterSix = data.questions.where((item) {
