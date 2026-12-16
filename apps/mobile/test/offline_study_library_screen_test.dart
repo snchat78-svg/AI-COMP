@@ -403,5 +403,40 @@ void main() {
     expect(groups.any((group) => group['topic_name'] == 'रियासतों की कला, स्थापत्य एवं साहित्य'), isTrue);
   });
 
+
+  test('offline library exposes RBSE Class X Part 2 Chapter 6 under mapped 1857 history subtopics', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterSix = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 484;
+    }).toList(growable: false);
+    expect(chapterSix.length, 118);
+    expect(chapterSix.map((item) => item['one_liner_id']).toSet().length, 118);
+    expect(chapterSix.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(chapterSix.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterSix.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_auwa_erinpura').length, 18);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_kota').length, 14);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_tantya_tope').length, 10);
+    final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
+    final group = (history['topic_groups'] as List).whereType<Map>()
+        .singleWhere((item) => item['topic_name'] == 'स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण');
+    final labels = (group['subtopics'] as List).whereType<Map>()
+        .map((item) => item['label']).toSet();
+    expect(labels, containsAll([
+      '1857 की पृष्ठभूमि, कारण एवं कारतूस विवाद',
+      'क्रांति की योजना एवं अखिल भारतीय प्रसार',
+      'राजस्थान की सैनिक छावनियाँ एवं अधिकारी',
+      'नसीराबाद एवं नीमच का विद्रोह',
+      'अन्य रियासतों में विद्रोह एवं जनभागीदारी',
+      'एरिनपुरा, आऊवा एवं चेलावास',
+      'कोटा का जनविद्रोह',
+      'तांत्या टोपे का राजस्थान अभियान',
+      'क्रांति का स्वरूप एवं प्रमुख क्रांतिकारी',
+      '1857 के परिणाम एवं महत्व',
+    ]));
+  });
+
 }
 
