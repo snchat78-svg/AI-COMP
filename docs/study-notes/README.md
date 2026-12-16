@@ -535,3 +535,11 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - First exact-HEAD Flutter run [49463908130](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908130) failed during Dart analysis only: the newly updated aggregate test had two missing semicolons. The same focused test also contained the former 2,008-row sum; it now explicitly loads and checks all 33 Class X Part 2 rows and asserts 2,041 total.
 - Corrected subject attribution after reading the actual asset records: 10 History, 18 Geography, 2 Art & Culture, 3 Economy. Correct total bundle by subject: History 633, Geography 289, Polity 227, Art & Culture 719, Economy 173.
 - Corrected History notes: Inscriptions gain RKJ10P2-022–024 (3); archaeology RKJ10P2-021 is counted under its new archaeology concept. All content remains NEEDS_REVIEW.
+
+
+## RBSE Class X Rajasthan Ko Jano Part 2 — Chapter 7 — 2026-12-16
+
+- [अध्याय 7 — राजस्थान में राजनैतिक संघर्ष और जन आंदोलन (186 Hindi draft one-liners)](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER7_INCREMENT_2026-12-16.md)
+- स्रोत: मूल PDF पृ.69–91 / मुद्रित पृ.63–85; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`.
+- IDs `RKJ10P2-491–676`; 15 canonical concepts; नौ नए subtopics मौजूदा History topic groups में जोड़े गए। सभी NEEDS_REVIEW.
+- Exact-source extraction/render [run 49802917594](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594); 23 page images और exercise answer-key check complete.
