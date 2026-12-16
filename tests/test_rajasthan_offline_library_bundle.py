@@ -2298,7 +2298,7 @@ def test_2026_12_16_rkj_class10_part2_chapter4_adds_111_hindi_review_only_candid
         "catalog.rajasthan_history_princely_states_ajmer_merwara": 2,
         "catalog.rajasthan_history_social_reform_sati_abolition": 5, "catalog.rajasthan_history_social_reform_samadhi_regulation": 2, "catalog.rajasthan_history_social_reform_female_infanticide_and_tyag": 6,
         "catalog.rajasthan_history_social_reform_arya_samaj_and_reform": 4, "catalog.rajasthan_history_social_reform_child_marriage_and_sharda_act": 3,
-        "catalog.rajasthan_history_modern_education_education_in_princely_states": 12, "catalog.rajasthan_history_modern_education_female_education": 2, "catalog.rajasthan_history_modern_education_missionary_education": 4,
+        "catalog.rajasthan_history_modern_education_education_in_princely_states": 12, "catalog.rajasthan_history_modern_education_female_education": 2, "catalog.rajasthan_history_modern_education_missionary_education": 5,
         "catalog.rajasthan_history_princely_welfare_public_welfare_measures": 14, "catalog.rajasthan_history_princely_welfare_administrative_reforms": 5,
         "catalog.rajasthan_history_princely_cultural_heritage_architecture_and_observatories": 5, "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries": 7,
         "catalog.rajasthan_history_medieval_rajasthan_mewar": 2,
