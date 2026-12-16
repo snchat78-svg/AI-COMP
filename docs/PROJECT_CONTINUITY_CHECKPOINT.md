@@ -1,3 +1,9 @@
+## CI update — 2026-12-16
+
+- **Exact code/test validation:** Backend run [49720348401](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720348401) on code/test commit `95e5c48b8ca32da2b8cb8959507164da127043b1` **SUCCESS**; pytest step and API container image build both passed. Flutter run [49720177840](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720177840) on mobile/test commit `0863dd4bee5c91ef68c818e24b404f65e7bd4023`: Dart analysis and mobile client tests **SUCCESS**; release-mode APK build **IN_PROGRESS** when last checked. Firebase distributable-signing gate **SKIPPED**. Do not claim a published/production APK until build, verification and artifact upload finish.
+
+---
+
 ## Latest handoff — 2026-12-16 (Phase 6.56; RBSE Class X Part 2 Chapter 4 expanded to 111 candidates)
 
 - Repo: `snchat78-svg/AI-COMP`, main only. Chapter4 integration commit [4203a707](https://github.com/snchat78-svg/AI-COMP/commit/4203a707b838d3ea5d4423c6e9491c3dbe7c826e); corrective test commit [35d2d2b7](https://github.com/snchat78-svg/AI-COMP/commit/35d2d2b7cb290123e99e7765b1bbb88f55e32059); source-stem refinement [cbfdc60e](https://github.com/snchat78-svg/AI-COMP/commit/cbfdc60e5d3e83f3a07de2dca28a85325e13571a); exercise-page gap-fill and Flutter test-placement fix [5299f871](https://github.com/snchat78-svg/AI-COMP/commit/5299f8719eef96cbc7d58a83073bb8dde9f12f46).

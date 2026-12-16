@@ -1,3 +1,5 @@
+- Exact Chapter4 CI status: backend run [49720348401](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720348401) **SUCCESS** (pytest + API container image). Flutter run [49720177840](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720177840) has **Dart analysis + mobile tests SUCCESS**; release-mode APK build remained **IN_PROGRESS** at last check. Firebase distributable-signing gate SKIPPED; do not label this a production-signed APK.
+
 ## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 4: राजस्थान की प्रमुख रियासतें (Phase 6.56)
 
 - Source PDF: `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.29–37 / PDF pp.35–43.

@@ -217,6 +217,11 @@
 - Practice-page gap-fill and Flutter test-placement fix: [`5299f871`](https://github.com/snchat78-svg/AI-COMP/commit/5299f8719eef96cbc7d58a83073bb8dde9f12f46).
 - **Chapter 4 final code commit Backend/Flutter CI: PENDING**. Initial runs identified and the correction commits addressed two test issues: expected counts for six reused concepts; invalid model getter; plus the Flutter offline-screen test's placement had to be moved into main() from the data fixture. Earlier PASS runs do not validate the final Chapter4 code commit.
 
+## Verified CI state
+
+- Backend run [49720348401](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720348401) on code/test commit `95e5c48b8ca32da2b8cb8959507164da127043b1`: **SUCCESS** (pytest and API container image build).
+- Flutter run [49720177840](https://github.com/snchat78-svg/AI-COMP/actions/runs/49720177840) on mobile/test commit `0863dd4bee5c91ef68c818e24b404f65e7bd4023`: Dart analysis and mobile client tests **SUCCESS**; release-mode APK build **IN_PROGRESS** at last check. Firebase distributable-signing gate was SKIPPED. No production-signed APK is claimed.
+
 ## Open review gates
 
 1. सभी 111 records का rendered PDF page-image check और historical date/name/answer का independent subject-matter review।
