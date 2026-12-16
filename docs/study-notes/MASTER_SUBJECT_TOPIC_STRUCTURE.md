@@ -2,14 +2,14 @@
 
 Historical core-bundle baseline: 1,621 unique Hindi Q&A draft candidates — History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158.
 
-**2026-12-16 current offline snapshot:** 2,495 unique Hindi Q&A draft candidates across 5 subjects, 41 main topic groups and 244 concepts: History 1,087, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes 74 Class IX Rajasthan Adhyayan candidates, the Class IX Rajasthan Ko Jano supplements and 487 Class X Part 2 Chapter 1–6 candidates (33 + 26 Chapter 2 + 90 Chapter 3 + 111 Chapter 4 + 106 Chapter 5 + 121 Chapter 6). All remain source-attributed offline drafts and NEEDS_REVIEW; Chapter 2 mirror-only IDs 047–059 remain unverified against the uploaded source binary.
+**2026-12-16 current offline snapshot:** 2,498 unique Hindi Q&A draft candidates across 5 subjects, 41 main topic groups and 244 concepts: History 1,090, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes 74 Class IX Rajasthan Adhyayan candidates, the Class IX Rajasthan Ko Jano supplements and 490 Class X Part 2 Chapter 1–6 candidates (33 + 26 Chapter 2 + 90 Chapter 3 + 111 Chapter 4 + 106 Chapter 5 + 124 Chapter 6). All remain source-attributed offline drafts and NEEDS_REVIEW; Chapter 2 mirror-only IDs 047–059 remain unverified against the uploaded source binary.
 
 
 
 ## RBSE Class X Rajasthan Ko Jano Part 2 — Chapter 6 added 2026-12-16
 
 **अध्याय:** 1857 का स्वतंत्रता संग्राम एवं राजस्थान • मुद्रित pp.54–62 / PDF pp.60–68.  
-**Question IDs:** `RKJ10P2-367–487` (121 Hindi Q&A candidates; all `NEEDS_REVIEW`).
+**Question IDs:** `RKJ10P2-367–490` (124 Hindi Q&A candidates; all `NEEDS_REVIEW`).
 
 **Existing topic group:** स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण. Ten new subtopics: कारण/कारतूस, अखिल भारतीय प्रसार, राजस्थान छावनियाँ, नसीराबाद-नीमच, अन्य रियासतें, एरिनपुरा-आऊवा-चेलावास, कोटा, तांत्या टोपे, स्वरूप/नेता, परिणाम. The existing topic group was reused; no duplicate main group was created.
 
