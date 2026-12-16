@@ -2,8 +2,8 @@
 
 - Chapter 5 increment completed immediately before this work: 106 candidates, IDs RKJ10P2-261–366. Chapter 6 processed from the repository-stored exact source PDF.
 - Chapter 6 source boundary: printed pp.54–62 / PDF pp.60–68; source SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; exact-source text layer used; rendered-page visual QA completed for all nine pages; independent subject review remains pending.
-- Added **121** Hindi Q→A offline draft candidates, IDs RKJ10P2-367–487, across 10 new concepts under the existing History topic **स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण**. No duplicate main topic created.
-- Preflight against 2,374 prior offline drafts: **zero normalized exact-stem matches and zero ID collisions**. Updated source asset, catalogue, loader, pubspec, offline library regression tests and Python tests. Bundle total: **2,495** rows; all Chapter 6 candidates NEEDS_REVIEW.
+- Added **124** Hindi Q→A offline draft candidates, IDs RKJ10P2-367–490, across 10 new concepts under the existing History topic **स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण**. No duplicate main topic created.
+- Preflight against 2,374 prior offline drafts: **zero normalized exact-stem matches and zero ID collisions**. Updated source asset, catalogue, loader, pubspec, offline library regression tests and Python tests. Bundle total: **2,498** rows; all Chapter 6 candidates NEEDS_REVIEW.
 - No dashboard/UI, login, navigation, quiz eligibility, Previous Exam or live DB changes. Do not promote to VERIFIED/PYQ until page-image and independent review are complete.
 
 **NEXT ACTION:** independent history review of Chapter 6 IDs RKJ10P2-367–487, run exact-HEAD backend/Flutter CI, then continue roadmap review gates before publication.
