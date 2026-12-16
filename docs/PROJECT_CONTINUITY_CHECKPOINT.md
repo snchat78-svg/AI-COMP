@@ -942,3 +942,15 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
 - Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
 - Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.
+
+
+## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 7
+
+- स्रोत `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; अध्याय **राजस्थान में राजनैतिक संघर्ष और जन आंदोलन**, PDF pp.69–91 / printed pp.63–85. अध्याय 8 PDF p.92 / printed p.86 से शुरू होता है।
+- Exact-source extraction/render [run 49802917594](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594) SUCCESS; artifact [17004265257](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594/artifacts/17004265257) में 23 page images और extracted text हैं।
+- Added **186 Hindi draft one-liners** `RKJ10P2-491–676`, mapped to 15 concepts. Distribution: जनजागृति/प्रेस/साहित्य 11; स्वतंत्रता सेनानी 35; महिला 9; बिजौलिया 18; बेगूँ 7; अलवर/मेव 7; मारवाड़ 7; सीकर/शेखावाटी 8; बीकानेर 7; बूंदी 2; जनजातीय प्रतिरोध 6; गोविंद गुरु/मानगढ़ 11; एकी 7; मीणा/मेर 6; प्रजामंडल 45।
+- Existing concepts reused; nine missing subtopics added under the existing History topics. Previous 2,498 offline candidates के विरुद्ध normalized exact-stem match = 0; ID conflicts = 0. Semantic near-duplicate review remains pending.
+- Integrated asset, catalogue, loader, pubspec and regression tests. Offline bank target is now **2,684** rows (2,498 + 186). Dashboard/login/quiz flow unchanged.
+- All 186 remain `NEEDS_REVIEW`; no DB seed/import/migration, no VERIFIED/PYQ promotion and no Previous Exam eligibility change. Independent historical review and official exam-syllabus mapping are pending.
+
+**NEXT ACTION:** inspect exact-HEAD Flutter/backend CI for the Chapter 7 integration and repair failures; then start Chapter 8 at PDF p.92 / printed p.86 from the same original PDF. Keep generated drafts review-only pending independent fact review.
