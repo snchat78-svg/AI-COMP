@@ -717,6 +717,47 @@ void main() {
     }
   });
 
+
+  test('RBSE Class X Part 2 Chapter 7 drafts are source-located, unique and mapped to canonical concepts', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final chapterSeven = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 491 && number <= 676;
+    }).toList(growable: false);
+    expect(chapterSeven.length, 186);
+    expect(chapterSeven.map((item) => item.oneLinerId).toSet().length, 186);
+    expect(chapterSeven.first.oneLinerId, 'RKJ10P2-491');
+    expect(chapterSeven.last.oneLinerId, 'RKJ10P2-676');
+    expect(chapterSeven.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(chapterSeven.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterSeven.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
+    expect(chapterSeven.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(chapterSeven.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
+    expect(chapterSeven.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    expect(chapterSeven.every((item) => item.questionText.endsWith('?') || item.questionText.endsWith('।')), isTrue);
+    for (final conceptId in <String>[
+      'catalog.rajasthan_history_freedom_movement_and_integration_public_awareness_press_literature',
+      'catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters',
+      'catalog.rajasthan_history_freedom_movement_and_integration_women_freedom_fighters',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_begun_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_alwar_meo_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_marwar_peasant_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_shekhawati_peasant_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_bikaner_peasant_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_bundi_peasant_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_tribal_resistance',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_govind_guru_mangarh',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_eki_movement',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_meena_mer_resistance',
+      'catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements',
+    ]) {
+      expect(chapterSeven.any((item) => item.conceptId == conceptId), isTrue, reason: conceptId);
+      expect((await LocalQuestionBankDrafts.loadForConcept(conceptId)).isNotEmpty, isTrue, reason: conceptId);
+    }
+  });
+
 }
 
 
