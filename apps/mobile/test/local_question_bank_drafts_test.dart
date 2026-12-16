@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all twelve assets and the original five Chapter 2 site concepts', () async {
+  test('bundled offline Hindi drafts include all thirteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2374);
-    expect(LocalQuestionBankDrafts.totalCount, 2374);
+    expect(items.length, 2492);
+    expect(LocalQuestionBankDrafts.totalCount, 2492);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -216,7 +216,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2374);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2492);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -678,6 +678,40 @@ void main() {
         'क्रमशः 7.2 मीटर, 3.6 मीटर और 1.8 मीटर।');
     expect(parallel.singleWhere((item) => item.oneLinerId == 'RKJ10P2-054').answerText,
         'छह चूल्हे।');
+  });
+
+
+  test('RBSE Class X Part 2 Chapter 6 drafts are source-located, unique and mapped to canonical concepts', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final chapterSix = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 484;
+    }).toList(growable: false);
+    expect(chapterSix.length, 118);
+    expect(chapterSix.map((item) => item.oneLinerId).toSet().length, 118);
+    expect(chapterSix.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(chapterSix.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterSix.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
+    expect(chapterSix.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(chapterSix.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
+    expect(chapterSix.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    expect(chapterSix.every((item) => item.questionText.endsWith('?')), isTrue);
+    for (final conceptId in <String>[
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_causes_cartridge',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_national_spread',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_cantonments',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_nasirabad_neemuch',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_other_states',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_auwa_erinpura',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_kota',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_tantya_tope',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_leaders_nature',
+      'catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_consequences',
+    ]) {
+      expect(chapterSix.any((item) => item.conceptId == conceptId), isTrue, reason: conceptId);
+      expect((await LocalQuestionBankDrafts.loadForConcept(conceptId)).isNotEmpty, isTrue);
+    }
   });
 
 }
