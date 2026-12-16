@@ -686,10 +686,10 @@ void main() {
     final chapterSix = items.where((item) {
       final id = item.oneLinerId;
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 484;
+      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 487;
     }).toList(growable: false);
-    expect(chapterSix.length, 118);
-    expect(chapterSix.map((item) => item.oneLinerId).toSet().length, 118);
+    expect(chapterSix.length, 121);
+    expect(chapterSix.map((item) => item.oneLinerId).toSet().length, 121);
     expect(chapterSix.every((item) => item.languageCode == 'hi'), isTrue);
     expect(chapterSix.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
     expect(chapterSix.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
