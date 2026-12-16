@@ -720,3 +720,11 @@ A further normal HTTPS/PDF-viewer open of the official RBSE Class X History and 
 - Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
 - Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
 - Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.
+
+
+## 2026-12-16 — AI-COMP Chapter 7 source import
+
+- Exact-source extraction/render [49802917594](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594) succeeded for original PDF pp.69–91.
+- Added 186 Hindi draft one-liners `RKJ10P2-491–676` over 15 concepts; nine new subtopics under the existing History topic groups. Source SHA, PDF page, printed page and section locators are recorded per row.
+- Exercise and answer-key coverage included. Normalized exact-stem match against prior 2,498 offline rows: 0; ID collisions: 0. All remain NEEDS_REVIEW. No live DB/PYQ/VERIFIED promotion.
+- Chapter 7 asset is wired to offline catalogue, loader, pubspec and regression tests. Target bundle count: 2,684; exact-HEAD CI is next validation gate.
