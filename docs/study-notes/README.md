@@ -1,3 +1,17 @@
+## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 4: राजस्थान की प्रमुख रियासतें (Phase 6.56)
+
+- Source of record: repository PDF `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.29–37 / PDF pp.35–43.
+- Added **101 Hindi Q&A drafts `RKJ10P2-150–250`** across five topic groups: राजपूताना की प्रमुख रियासतें एवं ठिकाने, सामाजिक सुधार, आधुनिक शिक्षा, लोककल्याण/प्रशासन, कला/स्थापत्य/साहित्य.
+- 28 new concept IDs plus 6 existing riyasat concepts reused. Exact ID collision 0; normalized exact-stem collision against prior 2,157 drafts 0; Chapter4 internal duplicate stems 0.
+- All rows are `NEEDS_REVIEW`; text extraction was used, not rendered-page image review or independent subject-matter approval.
+- Offline bank now **2,258** rows: History 850, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173; 5 subjects / 41 topic groups / 224 concepts.
+- Full audit/inventory: [Chapter 4 source and duplicate audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER4_INCREMENT_2026-12-16.md). Loader, catalogue, offline screen, pubspec, Python and Flutter regression tests updated. Dashboard/UI/login/navigation/quiz/Previous Exam unchanged.
+- Chapter3 exact-commit CI is green: backend [49717468974](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717468974) SUCCESS; Flutter [49717469034](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717469034) SUCCESS. Chapter4 final-HEAD CI is pending at this entry; first Chapter4 checks found two test assertion defects, corrected in later commits.
+
+**NEXT ACTION:** confirm backend + Flutter Actions on the final Chapter4 code HEAD, then independently review all 101 Chapter4 records and clear the Chapter2 mirror and Chapter3 review gates before Phase 6.57.
+
+---
+
 ## 2026-12-16 — RBSE Class X Rajasthan Ko Jano Part 2, Chapter 3 expansion (Phase 6.56)
 
 - मूल 119-पृष्ठ PDF `docs/sources/Rajasthanpart2_ class 10.pdf` repository में उपलब्ध है; size 6,463,460 bytes; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`। Extraction pipeline ने hash/size verify किए और Kruti Dev text को Unicode Hindi में बदला। Text extraction हुआ है; rendered-page visual review नहीं।
@@ -6,7 +20,7 @@
 - 35 additions existing 6 concepts में map हुए; कोई नया subject/topic group/concept नहीं। Offline catalogue: 5 subjects / 36 topic groups / 196 concepts।
 - Offline question-bank total **2,157** (History **749**, Geography **289**, Polity & Administration **227**, Art & Culture **719**, Economy **173**)। Existing loader और Python/Flutter regression tests updated; dashboard/layout/login/navigation नहीं बदले।
 - Independent subject-matter review, visual page review, official exam-syllabus/PYQ mapping, Previous Exam promotion, migration या live DB write नहीं हुआ। Phase 6.56 **IN_PROGRESS**; Phase 6.57 gated; Phase 6.58 और Phase 2.2 blocked।
-- New content commit के backend और Flutter CI results अभी **PENDING** हैं। Starting HEAD पर पुराने green checks इस नए commit को validate नहीं करते।
+- Chapter 3 exact implementation commit `f907371b98ae4c3b1d13fc5b20b10998e94cb685` पर backend run [49717468974](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717468974) और Flutter run [49717469034](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717469034) दोनों **SUCCESS** हैं। ये Chapter 3 commit validate करते हैं, Chapter 4 को नहीं।
 
 **NEXT ACTION:** exact-commit backend/Flutter CI verify करें; फिर Chapter 3 IDs 060–149 का page-image और independent fact review पूरा करें; Chapter 2 mirror-only IDs 047–059 को original PDF से authenticate करें। इन gates से पहले Chapter 4/Phase 6.57 न शुरू करें।
 

@@ -2,7 +2,24 @@
 
 Historical core-bundle baseline: 1,621 unique Hindi Q&A draft candidates — History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158.
 
-**2026-12-15 current offline snapshot:** 2,122 unique Hindi Q&A draft candidates across 5 subjects, 36 main topic groups and 196 concepts: History 714, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes the 74-row Class IX Rajasthan Adhyayan supplement, the Class IX Rajasthan Ko Jano supplements and 114 Class X Part 2 Chapter 1–3 rows (33 + 13 + 13 + 55). All remain separate source-attributed offline drafts and NEEDS_REVIEW; the Chapter 2 mirror-only 13 rows remain unverified against the uploaded source binary.
+**2026-12-16 current offline snapshot:** 2,258 unique Hindi Q&A draft candidates across 5 subjects, 41 main topic groups and 224 concepts: History 850, Geography 289, Polity & Administration 227, Art & Culture 719, Economy 173. This includes 74 Class IX Rajasthan Adhyayan candidates, the Class IX Rajasthan Ko Jano supplements and 250 Class X Part 2 Chapter 1–4 candidates (33 + 26 Chapter 2 + 90 Chapter 3 + 101 Chapter 4). All remain source-attributed offline drafts and NEEDS_REVIEW; Chapter 2 mirror-only IDs 047–059 remain unverified against the uploaded source binary.
+
+
+
+## RBSE Class X Rajasthan Ko Jano Part 2 — Chapter 4 added 2026-12-16
+
+**अध्याय:** राजस्थान की प्रमुख रियासतें • मुद्रित pp.29–37 / PDF pp.35–43.  
+**Question IDs:** `RKJ10P2-150–250` (101 Hindi Q&A candidates; all NEEDS_REVIEW).
+
+**नए main topic groups और अवधारणाएँ:**
+
+- राजपूताना की प्रमुख रियासतें एवं ठिकाने — 16 नए concepts; Mewar, Marwar, Amber-Jaipur, Jaisalmer, Bikaner और Bundi-Kota existing concepts reuse हुए।
+- रियासतों में सामाजिक सुधार — 5 concepts.
+- रियासतों में आधुनिक शिक्षा का प्रसार — 3 concepts.
+- रियासतों के लोककल्याणकारी एवं प्रशासनिक कार्य — 2 concepts.
+- रियासतों की कला, स्थापत्य एवं साहित्य — 2 concepts.
+
+कुल 5 नए topic groups और 28 नए concept IDs। Full audit: [Chapter 4 increment audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER4_INCREMENT_2026-12-16.md). सभी rows `NEEDS_REVIEW`; text extraction हुआ, page-image visual review नहीं।
 
 ## RBSE textbook topics added on 2026-12-13
 
@@ -11,10 +28,10 @@ The supplied scanned Class X textbook was processed in a chapter-spanning first 
 Ten additional concept IDs were added to the offline catalogue: folk deities, other fairs, other painting styles, folk-art forms, folk songs, folk theatre, other folk dances, Rajasthani literature, district-wise tourist places and Rajasthan personalities. These new topics are not selectable in the API-backed online topic navigation until the separately gated DB topic-seed phase is approved. No live DB writes were made.
 
 
-**स्थिति:** वर्तमान offline Rajasthan hierarchy index • 13 दिसम्बर 2026  
+**स्थिति:** वर्तमान offline Rajasthan hierarchy index • 16 दिसम्बर 2026  
 **स्रोत:** `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` की canonical concept सूची  
 **चयनित विषय:** राजस्थान इतिहास, राजस्थान भूगोल, राजस्थान राजव्यवस्था एवं प्रशासन, राजस्थान कला एवं संस्कृति, राजस्थान अर्थव्यवस्था  
-**कुल:** 5 विषय • 30 मुख्य topic groups • 147 उपविषय/concept IDs
+**कुल:** 5 विषय • 41 मुख्य topic groups • 224 उपविषय/concept IDs
 
 > वर्तमान offline Rajasthan app catalogue की exact subject/topic/subtopic labels और stable IDs `apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json` तथा `docs/QUESTION_BANK_CONTENT_COVERAGE.csv` में canonical हैं। यह पाँच Rajasthan विषयों का 147-concept hierarchy है; यह किसी एक भर्ती परीक्षा का अंतिम या पूर्ण आधिकारिक syllabus नहीं है। परीक्षा-वार applicability उसके वर्तमान सरकारी syllabus से अलग से map होगी। इस दस्तावेज़ में नीचे मौजूद Hindi/English narrative sections पुराने working examples हैं; वे पाँच-विषय Rajasthan offline catalogue का हिस्सा नहीं हैं और broader 14-subject/340-concept navigation catalogue से अलग रखे जाएँ।
 

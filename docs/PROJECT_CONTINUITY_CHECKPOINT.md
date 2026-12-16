@@ -1,3 +1,21 @@
+## Latest handoff — 2026-12-16 (Phase 6.56; RBSE Class X Part 2 Chapter 4 added)
+
+- Repo: `snchat78-svg/AI-COMP`, main branch only. Chapter 4 integration commit [4203a707](https://github.com/snchat78-svg/AI-COMP/commit/4203a707b838d3ea5d4423c6e9491c3dbe7c826e); corrective test commit [35d2d2b7](https://github.com/snchat78-svg/AI-COMP/commit/35d2d2b7cb290123e99e7765b1bbb88f55e32059); question-stem refinement commit [cbfdc60e](https://github.com/snchat78-svg/AI-COMP/commit/cbfdc60e5d3e83f3a07de2dca28a85325e13571a).
+- Source: `docs/sources/Rajasthanpart2_ class 10.pdf`, 6,463,460 bytes, SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`; printed pp.29–37 / PDF pp.35–43. Text layer extracted and Unicode-decoded; no rendered-page image review yet.
+- Added **101 Hindi candidates `RKJ10P2-150–250`** to `apps/mobile/assets/question_bank/rajasthan_ko_jano_class10_part2_chapter4_drafts.json`. Every row is page-located/hash-attributed and remains `NEEDS_REVIEW`.
+- Chapter4 mapping: 5 new topic groups / 28 new concepts (Rajputana states & thikanas; social reform; modern education; public welfare/admin; architecture/literature). Six existing riyasat concepts also reused: Mewar, Marwar, Amber-Jaipur, Jaisalmer, Bikaner, Bundi-Kota.
+- Duplicate preflight vs previous 2,157 offline records: 0 ID collisions / 0 normalized exact-stem collisions; 101 unique IDs and stems within Chapter 4.
+- Offline bundle expected total **2,258** (History 850, Geography 289, Polity 227, Art & Culture 719, Economy 173); 5 subjects / 41 topic groups / 224 concepts.
+- Updated offline catalogue, loader count guard, OfflineStudyLibraryScreen, pubspec asset, Python and Flutter tests. No dashboard/UI/layout/login/quiz/Previous Exam change; no live DB write or migration.
+- Chapter 3 exact-commit CI backend [49717468974](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717468974) SUCCESS; Flutter [49717469034](https://github.com/snchat78-svg/AI-COMP/actions/runs/49717469034) SUCCESS.
+- Initial Chapter4 CI on commit 4203a707 failed: one Python expected-map omission and one invalid Dart model getter assertion. Both test defects were corrected in 35d2d2b7; four question stems were then aligned more precisely with the PDF in cbfdc60e. **CI on final code HEAD is pending**.
+- Review gates: Chapter4 101 rows have not had visual page-image QA or independent reviewer approval; no exam-specific official syllabus/PYQ mapping; all NEEDS_REVIEW. Chapter2 mirror batch 047–059 is not byte-authenticated; Chapter3 060–149 visual/fact review pending; live DB NOT_QUERIED/NOT_APPLIED.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 and Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** verify Backend + Flutter Actions on the final Chapter4 code HEAD; then page-image/independent review of Chapter4 150–250 and finish Chapter2 mirror + Chapter3 review gates. Do not start Phase 6.57/Phase 2.2 before the reviews are closed.
+
+---
+
 ## Latest handoff — 2026-12-16 (Phase 6.56; Chapter 3 expanded to 90 candidates)
 
 - Repo: `snchat78-svg/AI-COMP`, main only. Starting HEAD: `b9c05249f74e5fe9f20b537f19502b08dbc581eb`; no branch/PR created.
