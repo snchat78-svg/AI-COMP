@@ -421,16 +421,17 @@ void main() {
     final chapterSix = data.questions.where((item) {
       final id = item['one_liner_id'] as String? ?? '';
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 487;
+      return id.startsWith('RKJ10P2-') && number >= 367 && number <= 490;
     }).toList(growable: false);
-    expect(chapterSix.length, 121);
-    expect(chapterSix.map((item) => item['one_liner_id']).toSet().length, 121);
+    expect(chapterSix.length, 124);
+    expect(chapterSix.map((item) => item['one_liner_id']).toSet().length, 124);
     expect(chapterSix.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(chapterSix.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(chapterSix.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
-    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_auwa_erinpura').length, 19);
-    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_kota').length, 15);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_auwa_erinpura').length, 20);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_kota').length, 16);
     expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_tantya_tope').length, 10);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_leaders_nature').length, 5);
     final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
     final group = (history['topic_groups'] as List).whereType<Map>()
         .singleWhere((item) => item['topic_name'] == 'स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण');
