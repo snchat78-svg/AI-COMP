@@ -416,8 +416,8 @@ void main() {
     expect(chapterSix.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(chapterSix.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(chapterSix.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
-    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_auwa_erinpura').length, 18);
-    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_kota').length, 14);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_auwa_erinpura').length, 19);
+    expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_kota').length, 15);
     expect(data.itemsForConcept('catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_tantya_tope').length, 10);
     final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
     final group = (history['topic_groups'] as List).whereType<Map>()
