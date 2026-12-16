@@ -451,5 +451,38 @@ void main() {
     ]));
   });
 
+
+  test('offline library exposes RBSE Class X Part 2 Chapter 7 under mapped public-awakening, regional-peasant and tribal subtopics', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterSeven = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 491 && number <= 676;
+    }).toList(growable: false);
+    expect(chapterSeven.length, 186);
+    expect(chapterSeven.map((item) => item['one_liner_id']).toSet().length, 186);
+    expect(chapterSeven.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(chapterSeven.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterSeven.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement').length, greaterThanOrEqualTo(18));
+    expect(data.itemsForConcept('catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements').length, greaterThanOrEqualTo(45));
+    expect(data.itemsForConcept('catalog.rajasthan_history_peasant_and_tribal_movements_govind_guru_mangarh').length, 11);
+    expect(data.itemsForConcept('catalog.rajasthan_history_peasant_and_tribal_movements_meena_mer_resistance').length, 6);
+    final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
+    final movementGroup = (history['topic_groups'] as List).whereType<Map>()
+        .singleWhere((item) => item['topic_name'] == 'किसान एवं जनजातीय आंदोलन');
+    final movementLabels = (movementGroup['subtopics'] as List).whereType<Map>()
+        .map((item) => item['label']).toSet();
+    expect(movementLabels, containsAll([
+      'अलवर एवं मेव किसान आंदोलन','मारवाड़ किसान आंदोलन','सीकर एवं शेखावाटी किसान आंदोलन',
+      'बीकानेर किसान आंदोलन','बूंदी किसान आंदोलन','गोविंद गुरु एवं मानगढ़ आंदोलन','मीणा एवं मेर प्रतिरोध आंदोलन',
+    ]));
+    final freedomGroup = (history['topic_groups'] as List).whereType<Map>()
+        .singleWhere((item) => item['topic_name'] == 'स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण');
+    final freedomLabels = (freedomGroup['subtopics'] as List).whereType<Map>()
+        .map((item) => item['label']).toSet();
+    expect(freedomLabels, containsAll(['जनजागृति, प्रेस एवं साहित्यिक चेतना','महिला स्वतंत्रता सेनानी']));
+  });
+
 }
 
