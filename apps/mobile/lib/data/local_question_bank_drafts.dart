@@ -38,6 +38,8 @@ class LocalQuestionBankDrafts {
       'assets/question_bank/rajasthan_ko_jano_class10_part2_chapter5_drafts.json';
   static const String _rajasthanKoJanoClass10Part2Chapter6Asset =
       'assets/question_bank/rajasthan_ko_jano_class10_part2_chapter6_drafts.json';
+  static const String _rajasthanKoJanoClass10Part2Chapter7Asset =
+      'assets/question_bank/rajasthan_ko_jano_class10_part2_chapter7_drafts.json';
 
   static const Map<String, int> _chapterTwoCountsByConcept = {
     'catalog.rajasthan_history_ancient_history_kalibangan': 312,
@@ -48,9 +50,9 @@ class LocalQuestionBankDrafts {
     'catalog.rajasthan_history_ancient_history_stone_age_sites_bagor_tilwara': 4,
   };
 
-  /// Total bundled draft rows across all thirteen offline Rajasthan assets.
-  // Includes Class IX supplements and 482 Class X Part 2 Chapter 1–6 rows.
-  static const int totalCount = 2498;
+  /// Total bundled draft rows across all fourteen offline Rajasthan assets.
+  // Includes Class IX supplements and 668 Class X Part 2 Chapter 1–7 rows.
+  static const int totalCount = 2684;
 
   static Future<List<TopicOneLinerItem>>? _cachedAll;
 
@@ -118,6 +120,7 @@ class LocalQuestionBankDrafts {
       _readListAsset(_rajasthanKoJanoClass10Part2Chapter4Asset),
       _readListAsset(_rajasthanKoJanoClass10Part2Chapter5Asset),
       _readListAsset(_rajasthanKoJanoClass10Part2Chapter6Asset),
+      _readListAsset(_rajasthanKoJanoClass10Part2Chapter7Asset),
     ]);
     final items = batches.expand((batch) => batch).toList(growable: false);
 
