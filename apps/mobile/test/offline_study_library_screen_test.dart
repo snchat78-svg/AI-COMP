@@ -484,5 +484,36 @@ void main() {
     expect(freedomLabels, containsAll(['जनजागृति, प्रेस एवं साहित्यिक चेतना','महिला स्वतंत्रता सेनानी']));
   });
 
+  test('offline library exposes Class X Part 2 Chapter 9 across economy, geography and polity', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterNine = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 863;
+    }).toList(growable: false);
+    expect(chapterNine.length, 187);
+    expect(chapterNine.map((item) => item['one_liner_id']).toSet().length, 187);
+    expect(chapterNine.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(chapterNine.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterNine.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(data.itemsForConcept('catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue').length, 21);
+    expect(data.itemsForConcept('catalog.rajasthan_economy_agriculture_and_livestock_land_revenue_collection').length, 6);
+    expect(data.itemsForConcept('catalog.rajasthan_economy_minerals_and_industry_glass_and_chemical_industries').length, 9);
+    expect(data.itemsForConcept('catalog.rajasthan_economy_trade_and_commerce_export_commodities').length, 2);
+    expect(data.itemsForConcept('catalog.rajasthan_polity_and_administration_state_government_governor').length, 22);
+    expect(data.itemsForConcept('catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj').length, 3);
+
+    final economy = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान अर्थव्यवस्था');
+    final groups = (economy['topic_groups'] as List).whereType<Map>().toList();
+    final agriculture = groups.singleWhere((group) => group['topic_name'] == 'कृषि एवं पशुपालन');
+    final industries = groups.singleWhere((group) => group['topic_name'] == 'खनिज एवं उद्योग');
+    final trade = groups.singleWhere((group) => group['topic_name'] == 'व्यापार एवं वाणिज्य');
+    expect((agriculture['subtopics'] as List).whereType<Map>().map((item) => item['label']), contains('भूमि वर्गीकरण एवं ऐतिहासिक लगान व्यवस्था'));
+    expect((industries['subtopics'] as List).whereType<Map>().map((item) => item['label']), containsAll([
+      'कृषि-आधारित उद्योग','काँच एवं रासायनिक उद्योग','ऊन एवं इंजीनियरिंग उद्योग','लघु एवं कुटीर उद्योग'
+    ]));
+    expect((trade['subtopics'] as List).whereType<Map>().map((item) => item['label']), contains('राजस्थान की प्रमुख निर्यात वस्तुएँ'));
+  });
+
 }
 
