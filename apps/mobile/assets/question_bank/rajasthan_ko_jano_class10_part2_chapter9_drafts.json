@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-17",
-  "description": "RBSE कक्षा 10 राजस्थान को जानो भाग 2, अध्याय 9 के 204 हिन्दी source-located one-liner drafts। Narrative coverage, अभ्यास/उत्तरतालिका और अतिरिक्त उच्च-महत्व के उप-विषय शामिल; दोहराए गए अभ्यास variants हटाए गए। सभी प्रश्न NEEDS_REVIEW हैं; कोई item VERIFIED/PYQ या quiz-eligible नहीं है।",
+  "description": "RBSE कक्षा 10 राजस्थान को जानो भाग 2, अध्याय 9 के 201 हिन्दी source-located one-liner drafts। Narrative coverage, अभ्यास/उत्तरतालिका और अतिरिक्त उच्च-महत्व के उप-विषय शामिल; दोहराए गए अभ्यास तथा अर्थ-समान प्रश्न हटाए गए। सभी प्रश्न NEEDS_REVIEW हैं; कोई item VERIFIED/PYQ या quiz-eligible नहीं है।",
   "source_file": "docs/sources/Rajasthanpart2_ class 10.pdf",
   "source_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb",
   "pdf_page_range": [
@@ -221,7 +221,7 @@
       "subject": "राजस्थान अर्थव्यवस्था",
       "topic": "कृषि एवं पशुपालन",
       "subtopic": "भूमि वर्गीकरण एवं ऐतिहासिक लगान व्यवस्था",
-      "question_text": "तालाब के पास या तालाब से संबंधित भूमि का पारंपरिक नाम क्या था?",
+      "question_text": "तालाब की भूमि का पारंपरिक नाम क्या था?",
       "answer_text": "तलाई।",
       "language_code": "hi",
       "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
@@ -1881,8 +1881,8 @@
       "subject": "राजस्थान अर्थव्यवस्था",
       "topic": "खनिज एवं उद्योग",
       "subtopic": "हस्तशिल्प उद्योग",
-      "question_text": "कोटा डोरिया किस क्षेत्र की प्रसिद्ध हस्तनिर्मित वस्तु है?",
-      "answer_text": "वस्त्र/कपड़ा।",
+      "question_text": "कोटा डोरिया राजस्थान की किस प्रकार की प्रसिद्ध हस्तकला/वस्त्र परंपरा है?",
+      "answer_text": "कपड़ा/वस्त्र की प्रसिद्ध परंपरा।",
       "language_code": "hi",
       "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
       "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 9 — “राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य”; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 102 / मुद्रित पृ. 96; खंड: हस्तकला। मूल repository PDF की Unicode text-layer extraction; Chapter 9 के PDF पृ.100–108 के सभी नौ rendered page images से page/section locator की visual QA की गई। स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
@@ -2161,8 +2161,8 @@
       "subject": "राजस्थान अर्थव्यवस्था",
       "topic": "कृषि एवं पशुपालन",
       "subtopic": "प्रमुख सिंचाई परियोजनाएँ",
-      "question_text": "भाखड़ा-नांगल नहरों से राजस्थान के किन जिलों को सिंचाई अथवा बिजली लाभ मिलता बताया गया है?",
-      "answer_text": "श्रीगंगानगर, बीकानेर, चूरू, झुंझुनूँ और सीकर।",
+      "question_text": "भाखड़ा-नांगल परियोजना से किन जिलों को बिजली प्राप्त होती है?",
+      "answer_text": "गंगानगर, बीकानेर, चूरू, झुंझुनूँ और सीकर को।",
       "language_code": "hi",
       "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
       "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 9 — “राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य”; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 103 / मुद्रित पृ. 97; खंड: भाखड़ा-नांगल परियोजना। मूल repository PDF की Unicode text-layer extraction; Chapter 9 के PDF पृ.100–108 के सभी नौ rendered page images से page/section locator की visual QA की गई। स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
@@ -3781,26 +3781,6 @@
       "subject": "राजस्थान अर्थव्यवस्था",
       "topic": "कृषि एवं पशुपालन",
       "subtopic": "प्रमुख सिंचाई परियोजनाएँ",
-      "question_text": "भाखड़ा-नांगल परियोजना से किन जिलों को बिजली प्राप्त होती है?",
-      "answer_text": "गंगानगर, बीकानेर, चूरू, झुंझुनूँ और सीकर को।",
-      "language_code": "hi",
-      "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
-      "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 9 — “राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य”; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 103 / मुद्रित पृ. 97; खंड: भाखड़ा-नांगल परियोजना। मूल repository PDF की Unicode text-layer extraction और अध्याय 9 के नौ rendered page images से page/section locator मिलान; स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
-      "verification_status": "NEEDS_REVIEW",
-      "importance_score": 0.97,
-      "chapter_number": 9,
-      "chapter_title": "राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य",
-      "printed_page": 97,
-      "pdf_page_number": 103,
-      "section_heading": "भाखड़ा-नांगल परियोजना",
-      "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
-    },
-    {
-      "one_liner_id": "RKJ10P2-866",
-      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_major_irrigation_projects",
-      "subject": "राजस्थान अर्थव्यवस्था",
-      "topic": "कृषि एवं पशुपालन",
-      "subtopic": "प्रमुख सिंचाई परियोजनाएँ",
       "question_text": "पोंग बाँध परियोजना का मुख्य उद्देश्य इंदिरा गांधी नहर को क्या उपलब्ध कराना है?",
       "answer_text": "वर्षभर जल उपलब्ध कराना।",
       "language_code": "hi",
@@ -3816,7 +3796,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-867",
+      "one_liner_id": "RKJ10P2-866",
       "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_major_irrigation_projects",
       "subject": "राजस्थान अर्थव्यवस्था",
       "topic": "कृषि एवं पशुपालन",
@@ -3836,7 +3816,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-868",
+      "one_liner_id": "RKJ10P2-867",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3856,7 +3836,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-869",
+      "one_liner_id": "RKJ10P2-868",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3876,7 +3856,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-870",
+      "one_liner_id": "RKJ10P2-869",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3896,7 +3876,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-871",
+      "one_liner_id": "RKJ10P2-870",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3916,7 +3896,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-872",
+      "one_liner_id": "RKJ10P2-871",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3936,7 +3916,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-873",
+      "one_liner_id": "RKJ10P2-872",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3956,7 +3936,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-874",
+      "one_liner_id": "RKJ10P2-873",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3976,7 +3956,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-875",
+      "one_liner_id": "RKJ10P2-874",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -3996,7 +3976,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-876",
+      "one_liner_id": "RKJ10P2-875",
       "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "राज्य सरकार",
@@ -4016,7 +3996,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-877",
+      "one_liner_id": "RKJ10P2-876",
       "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "स्थानीय स्वशासन",
@@ -4036,7 +4016,7 @@
       "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
     },
     {
-      "one_liner_id": "RKJ10P2-878",
+      "one_liner_id": "RKJ10P2-877",
       "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council",
       "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "topic": "स्थानीय स्वशासन",
@@ -4048,46 +4028,6 @@
       "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 9 — “राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य”; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 106 / मुद्रित पृ. 100; खंड: नगर निकायों की संरचना। मूल repository PDF की Unicode text-layer extraction और अध्याय 9 के नौ rendered page images से page/section locator मिलान; स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.97,
-      "chapter_number": 9,
-      "chapter_title": "राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य",
-      "printed_page": 100,
-      "pdf_page_number": 106,
-      "section_heading": "नगर निकायों की संरचना",
-      "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
-    },
-    {
-      "one_liner_id": "RKJ10P2-879",
-      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council",
-      "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
-      "topic": "स्थानीय स्वशासन",
-      "subtopic": "नगर निगम एवं नगर परिषद",
-      "question_text": "नगर निगम, नगर परिषद और नगरपालिका के वार्ड पार्षद किसके द्वारा चुने जाते हैं?",
-      "answer_text": "जनता द्वारा प्रत्यक्ष निर्वाचन से।",
-      "language_code": "hi",
-      "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
-      "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 9 — “राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य”; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 106 / मुद्रित पृ. 100; खंड: नगर निकायों की संरचना। मूल repository PDF की Unicode text-layer extraction और अध्याय 9 के नौ rendered page images से page/section locator मिलान; स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
-      "verification_status": "NEEDS_REVIEW",
-      "importance_score": 0.97,
-      "chapter_number": 9,
-      "chapter_title": "राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य",
-      "printed_page": 100,
-      "pdf_page_number": 106,
-      "section_heading": "नगर निकायों की संरचना",
-      "source_file_sha256": "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb"
-    },
-    {
-      "one_liner_id": "RKJ10P2-880",
-      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council",
-      "subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
-      "topic": "स्थानीय स्वशासन",
-      "subtopic": "नगर निगम एवं नगर परिषद",
-      "question_text": "नगरपालिका के निर्वाचित अध्यक्ष का पदनाम क्या होता है?",
-      "answer_text": "अध्यक्ष।",
-      "language_code": "hi",
-      "source_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/Rajasthanpart2_%20class%2010.pdf",
-      "source_evidence": "RBSE कक्षा 10, राजस्थान को जानो भाग 2, अध्याय 9 — “राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य”; मूल PDF SHA-256 4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb; PDF पृ. 106 / मुद्रित पृ. 100; खंड: नगर निकायों की संरचना। मूल repository PDF की Unicode text-layer extraction और अध्याय 9 के नौ rendered page images से page/section locator मिलान; स्वतंत्र विषय-विशेषज्ञ समीक्षा लंबित।",
-      "verification_status": "NEEDS_REVIEW",
-      "importance_score": 0.95,
       "chapter_number": 9,
       "chapter_title": "राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य",
       "printed_page": 100,
