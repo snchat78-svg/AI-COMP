@@ -1,3 +1,12 @@
+## 2026-12-17 — RBSE Class X Part 2, Chapter 10
+
+- [अध्याय 10 audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER10_INCREMENT_2026-12-17.md): **146 unique Hindi question-answer drafts**, IDs RKJ10P2-878–1023, printed pp.103–112 / PDF pp.109–118. Mapped to 22 concepts across the five existing subjects and 41 parent topic groups; 16 new subtopics within existing groups; all NEEDS_REVIEW.
+- Extraction + page-render workflow [#50057045209](https://github.com/snchat78-svg/AI-COMP/actions/runs/50057045209) SUCCESS; artifact #17117923627. Preflight against all 2,885 previous offline rows: 0 ID collisions, 0 normalized exact-stem collisions; within Chapter 10: 0 exact duplicates.
+- Question asset, catalogue, coverage ledger, offline loaders, pubspec asset registration, Python/Flutter regressions are wired. Bundle: **3,031 rows / 16 JSON assets**. No live DB write, dashboard/login/navigation change, VERIFIED/PYQ/Previous Exam promotion.
+- **NEXT ACTION:** independent fact review + official syllabus mapping for Chapter 10; verify Python/Flutter CI on final main HEAD. Chapter 8 (printed pp.86–93 / PDF pp.92–99) remains extraction/render-only; its question integration is still pending.
+
+---
+
 ## 2026-12-17 — RBSE Class X Part 2, Chapter 9
 
 - [अध्याय 9 audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER9_INCREMENT_2026-12-17.md): **201 unique Hindi question-answer drafts**, IDs RKJ10P2-677–877, printed pp.94–102 / PDF pp.100–108. Mapped across 27 concepts in Economy, Geography and Polity/Administration. Seven new supplementary subtopics under existing groups; all NEEDS_REVIEW.
