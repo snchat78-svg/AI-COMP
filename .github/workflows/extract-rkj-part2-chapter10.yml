@@ -60,3 +60,5 @@ jobs:
             ${{ runner.temp }}/rkj-part2-chapter10-extraction/page-images/*.jpg
           if-no-files-found: error
           retention-days: 5
+
+# Keep this workflow independently rerunnable after source or workflow edits.
