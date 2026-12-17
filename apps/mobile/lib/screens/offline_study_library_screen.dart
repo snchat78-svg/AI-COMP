@@ -66,6 +66,9 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
     final rajasthanKoJanoClass10Part2Chapter9Source = await rootBundle.loadString(
       'assets/question_bank/rajasthan_ko_jano_class10_part2_chapter9_drafts.json',
     );
+    final rajasthanKoJanoClass10Part2Chapter10Source = await rootBundle.loadString(
+      'assets/question_bank/rajasthan_ko_jano_class10_part2_chapter10_drafts.json',
+    );
 
     final catalogueRaw = jsonDecode(catalogueSource);
     final parallelRaw = jsonDecode(parallelDraftSource);
@@ -92,6 +95,8 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
         jsonDecode(rajasthanKoJanoClass10Part2Chapter7Source);
     final rajasthanKoJanoClass10Part2Chapter9Raw =
         jsonDecode(rajasthanKoJanoClass10Part2Chapter9Source);
+    final rajasthanKoJanoClass10Part2Chapter10Raw =
+        jsonDecode(rajasthanKoJanoClass10Part2Chapter10Source);
     if (catalogueRaw is! Map || catalogueRaw['subjects'] is! List ||
         parallelRaw is! Map || parallelRaw['items'] is! List ||
         historyRaw is! List || historyParallelRaw is! List ||
@@ -116,7 +121,9 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
         rajasthanKoJanoClass10Part2Chapter7Raw is! Map ||
         rajasthanKoJanoClass10Part2Chapter7Raw['items'] is! List ||
         rajasthanKoJanoClass10Part2Chapter9Raw is! Map ||
-        rajasthanKoJanoClass10Part2Chapter9Raw['items'] is! List) {
+        rajasthanKoJanoClass10Part2Chapter9Raw['items'] is! List ||
+        rajasthanKoJanoClass10Part2Chapter10Raw is! Map ||
+        rajasthanKoJanoClass10Part2Chapter10Raw['items'] is! List) {
       throw const FormatException('राजस्थान offline study data का प्रारूप सही नहीं है।');
     }
 
@@ -166,6 +173,9 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
           .whereType<Map>()
           .map((row) => Map<String, dynamic>.from(row)),
       ...(rajasthanKoJanoClass10Part2Chapter9Raw['items'] as List)
+          .whereType<Map>()
+          .map((row) => Map<String, dynamic>.from(row)),
+      ...(rajasthanKoJanoClass10Part2Chapter10Raw['items'] as List)
           .whereType<Map>()
           .map((row) => Map<String, dynamic>.from(row)),
     ];
