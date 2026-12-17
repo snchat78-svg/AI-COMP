@@ -489,18 +489,18 @@ void main() {
     final chapterNine = data.questions.where((item) {
       final id = item['one_liner_id'] as String? ?? '';
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 850;
+      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 880;
     }).toList(growable: false);
-    expect(chapterNine.length, 174);
-    expect(chapterNine.map((item) => item['one_liner_id']).toSet().length, 174);
+    expect(chapterNine.length, 204);
+    expect(chapterNine.map((item) => item['one_liner_id']).toSet().length, 204);
     expect(chapterNine.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(chapterNine.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(chapterNine.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
-    expect(data.itemsForConcept('catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue').length, 19);
+    expect(data.itemsForConcept('catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue').length, 21);
     expect(data.itemsForConcept('catalog.rajasthan_economy_agriculture_and_livestock_land_revenue_collection').length, 6);
-    expect(data.itemsForConcept('catalog.rajasthan_economy_minerals_and_industry_glass_and_chemical_industries').length, 8);
+    expect(data.itemsForConcept('catalog.rajasthan_economy_minerals_and_industry_glass_and_chemical_industries').length, 9);
     expect(data.itemsForConcept('catalog.rajasthan_economy_trade_and_commerce_export_commodities').length, 2);
-    expect(data.itemsForConcept('catalog.rajasthan_polity_and_administration_state_government_governor').length, 20);
+    expect(data.itemsForConcept('catalog.rajasthan_polity_and_administration_state_government_governor').length, 25);
     expect(data.itemsForConcept('catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj').length, 3);
 
     final economy = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान अर्थव्यवस्था');
