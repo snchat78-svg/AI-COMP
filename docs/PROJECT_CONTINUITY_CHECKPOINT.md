@@ -1,3 +1,18 @@
+## Live reconciliation — 2026-12-17 (main HEAD 85b0c26c2ccf)
+
+- Live repository default branch confirmed as `main`; no branch or PR created. Open PRs are awareness-only (#146 and any other currently open PRs); none is used as an implementation lane.
+- Reconciled the checkpoint, phase registry, continuity standard, Phase 6.53 roadmap, coverage narrative/CSV and study-notes index. The checkpoint/roadmap/coverage narrative are stale at Chapter 6 (2,498 offline draft rows / 13 assets); they do not yet record the later Chapter 7/8 extraction-only work visible in Actions.
+- Live HEAD commit: `85b0c26c2ccfe8fdb5f6c2c543c218b037a732bc` ([commit](https://github.com/snchat78-svg/AI-COMP/commit/85b0c26c2ccfe8fdb5f6c2c543c218b037a732bc)). Exact-HEAD Actions query returned only the scheduled `official-answer-key-verification` run #49819954135, SUCCESS. This is not backend pytest or Flutter validation.
+- Recent extraction evidence: Chapter 8 run #49810066791 SUCCESS on this HEAD, artifact #17005522402 (`rkj-part2-chapter8-text-and-page-images`, 3,725,264 bytes); Chapter 7 run #49802917594 SUCCESS on older commit `05e8d5bed2f4d20767fe54a2e80a51d3927fd7b8`, artifact #17004265257. These artifacts establish extraction/page-render workflow completion only, not question integration, visual human QA, independent review, or release APK readiness.
+- Latest verified Flutter artifact is from run #49805623971 on older commit `4c8b558f215f8ce3a4d1b66e6ea1f353376c4982`, artifact #17004264932; it is not exact-HEAD evidence. No exact-HEAD backend/Flutter runs or exact-HEAD APK were found.
+- The supplied next-action handoff for Batch 18 says page-image QA of the five Geography concepts (RGEO-NMM, RGEO-ENR, RGEO-TRI, RGEO-TRN, RGEO-URB) remains inaccessible. The current tracked checkpoint/roadmap do not contain a Batch 18 audit entry, so no reliable page list/artifact locator could be established from the tracked handoff. No unsupported screenshot route was substituted and no visual QA/reviewer approval is claimed. Keep all associated drafts NEEDS_REVIEW.
+- Existing Phase states remain: 6.56 IN_PROGRESS; 6.57 PLANNED and gated; 6.58 BLOCKED; Phase 2.2 BLOCKED by operational official-source reachability. Previous Exam remains verified-history-only; no paper/key ingestion or PYQ eligibility change is inferred from external fallback links.
+- No production DB, migration, secrets, reviewer state, dashboard, authentication or app behavior changed in this reconciliation.
+
+**NEXT ACTION:** recover the exact Batch 18 page locator/render artifact from its source audit and perform image-based QA for those five Geography concepts; if the supported page-image route remains unavailable, log the specific endpoint/artifact failure and move only to a separately source-backed, duplicate-screened Rajasthan coverage gap.
+  
+---
+
 ## Latest handoff — 2026-12-16 (Phase 6.56; RBSE Class X Part 2 Chapter 6 added)
 
 - Repo: `snchat78-svg/AI-COMP`, main branch only. Previous content increment was Chapter 5; Chapter 6 source PDF is `docs/sources/Rajasthanpart2_ class 10.pdf`.
