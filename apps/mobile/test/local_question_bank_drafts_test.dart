@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all fourteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2684);
-    expect(LocalQuestionBankDrafts.totalCount, 2684);
+    expect(items.length, 2871);
+    expect(LocalQuestionBankDrafts.totalCount, 2871);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -214,9 +214,44 @@ void main() {
     }
   });
 
+  test('RBSE Class X Part 2 Chapter 9 drafts cover economy, irrigation and governance concepts', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final chapterNine = items.where((item) {
+      final id = item.oneLinerId;
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 863;
+    }).toList(growable: false);
+    expect(chapterNine.length, 187);
+    expect(chapterNine.map((item) => item.oneLinerId).toSet().length, 187);
+    expect(chapterNine.first.oneLinerId, 'RKJ10P2-677');
+    expect(chapterNine.last.oneLinerId, 'RKJ10P2-863');
+    expect(chapterNine.every((item) => item.chapterNumber == 9), isTrue);
+    expect(chapterNine.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(chapterNine.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterNine.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
+    expect(chapterNine.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(chapterNine.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
+    expect(chapterNine.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    final chapterNineConcepts = <String>[
+      'catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue',
+      'catalog.rajasthan_economy_agriculture_and_livestock_land_revenue_collection',
+      'catalog.rajasthan_economy_minerals_and_industry_mining_economy',
+      'catalog.rajasthan_economy_minerals_and_industry_glass_and_chemical_industries',
+      'catalog.rajasthan_economy_minerals_and_industry_wool_and_engineering_industries',
+      'catalog.rajasthan_economy_trade_and_commerce_export_commodities',
+      'catalog.rajasthan_polity_and_administration_state_government_governor',
+      'catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj',
+    ];
+    for (final conceptId in chapterNineConcepts) {
+      expect(chapterNine.any((item) => item.conceptId == conceptId), isTrue, reason: conceptId);
+      expect((await LocalQuestionBankDrafts.loadForConcept(conceptId)).isNotEmpty, isTrue, reason: conceptId);
+    }
+    expect(chapterNine.where((item) => item.conceptId == 'catalog.rajasthan_polity_and_administration_state_government_governor').length, 22);
+  });
+
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2684);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2871);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
