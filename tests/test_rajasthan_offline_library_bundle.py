@@ -25,7 +25,7 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_253_concepts_and_1621_core_candidates():
+def test_rajasthan_offline_bundle_has_five_subjects_260_concepts_and_1621_core_candidates():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 408
     assert len(history_parallel) == 166
@@ -44,7 +44,7 @@ def test_rajasthan_offline_bundle_has_five_subjects_253_concepts_and_1621_core_c
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 253
+    assert len(concepts) == 260
     assert len(concepts) == len(set(concepts))
 
 
