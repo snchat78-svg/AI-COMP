@@ -1,3 +1,15 @@
+## नवीनतम handoff — 2026-12-17 (Phase 6.56; RBSE कक्षा 10 Part 2 Chapter 10 integrated)
+
+- मुख्य repo `snchat78-svg/AI-COMP`, branch `main`; source `docs/sources/Rajasthanpart2_ class 10.pdf` (SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`). Chapter 10 **प्रगतिशील राजस्थान**, मुद्रित पृ.103–112 / PDF पृ.109–118.
+- 146 Hindi offline question-answer drafts IDs `RKJ10P2-878–RKJ10P2-1023`; all `NEEDS_REVIEW`, each with PDF/printed page and section evidence. 0 ID collisions / 0 normalized exact-stem duplicate against previous 2,885 records; 0 internal duplicate stems.
+- Mapped into 22 concepts under existing 5 subjects and 41 parent topic groups; 16 new subtopics, no parent group additions. Offline bundle now 3,031 rows / 16 JSON assets / catalogue 276 concepts.
+- GitHub Action extraction/render run [#50057045209 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50057045209), artifact #17117923627. Offline asset, catalogue, coverage CSV, loader, offline-study data loader, pubspec and tests updated. Audit: `docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER10_INCREMENT_2026-12-17.md`.
+- Live DB NOT_QUERIED/NOT_WRITTEN; no migration, no VERIFIED/PYQ/Previous Exam or quiz promotion; dashboard/login/navigation untouched. Independent reviewer + exam syllabus mapping pending. Year-sensitive scheme/budget figures need current official cross-check.
+- **Roadmap state:** Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED/GATED; Phase 6.58 and Phase 2.2 BLOCKED. Chapter 8 remains a separate backfill gap (printed pp.86–93 / PDF pp.92–99: extraction/render only, question integration still pending). User explicitly prioritized Chapter 10, so do not claim Chapter 8 complete.
+- **NEXT ACTION:** run/verify Python and Flutter question-bank regression + backend/Flutter CI on final `main` HEAD; then independent fact review and official-syllabus mapping for Chapter 10. Next content backfill: Chapter 8 question extraction, duplicate screen and offline integration.
+
+---
+
 ## 2026-12-17 — RBSE कक्षा 10 राजस्थान को जानो भाग 2, अध्याय 9 (Phase 6.56)
 
 - स्रोत: repository में सुरक्षित `docs/sources/Rajasthanpart2_ class 10.pdf`; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`. अध्याय 9 **राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य** — मुद्रित पृ.94–102 / PDF पृ.100–108; अध्याय 10 PDF पृ.109 से शुरू.
@@ -8,7 +20,7 @@
 - Extraction/render workflow [run #50008790967 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50008790967), artifact #17094847391. प्रश्न और page locators का विस्तृत record: [अध्याय 9 audit](docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER9_INCREMENT_2026-12-17.md).
 - सभी rows NEEDS_REVIEW; स्वतंत्र विषय-विशेषज्ञ समीक्षा, official exam-syllabus mapping और PYQ सत्यापन बाकी. Phase 6.56 IN_PROGRESS; Phase 6.57 planned/gated; Phase 6.58 और Phase 2.2 blocked. Code CI final main HEAD पर अलग से verify करना है.
 
-**NEXT ACTION:** final-main backend/Flutter CI जाँचें; फिर Chapter 9 के 201 प्रश्नों का स्वतंत्र fact review और official syllabus mapping करें. Chapter 8 का पिछला काम केवल extraction/render था—उसके printed pp.86–93 / PDF pp.92–99 के प्रश्नों का extraction, deduplication और offline integration पूरा करें; उसके बाद ही Chapter 10 शुरू करें.
+**UPDATED HANDOFF:** Chapter 10 को उपयोगकर्ता की स्पष्ट प्राथमिकता पर शुरू करके offline integrate कर दिया गया है (146 candidates, RKJ10P2-878–1023). Chapter 8 अभी extraction/render-only backfill gap है; उसके प्रश्नों का duplicate-screened offline integration बाकी है. Chapter 9 और 10 के independent review तथा official syllabus mapping भी बाकी हैं.
 
 ---
 
