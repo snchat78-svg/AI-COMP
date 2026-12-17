@@ -10,10 +10,10 @@ import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('bundled offline Hindi drafts include all fifteen assets and the original five Chapter 2 site concepts', () async {
+  test('bundled offline Hindi drafts include all sixteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2885);
-    expect(LocalQuestionBankDrafts.totalCount, 2885);
+    expect(items.length, 3031);
+    expect(LocalQuestionBankDrafts.totalCount, 3031);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -251,7 +251,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2885);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 3031);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
@@ -790,6 +790,54 @@ void main() {
     ]) {
       expect(chapterSeven.any((item) => item.conceptId == conceptId), isTrue, reason: conceptId);
       expect((await LocalQuestionBankDrafts.loadForConcept(conceptId)).isNotEmpty, isTrue, reason: conceptId);
+    }
+  });
+
+
+  test('RBSE Class X Part 2 Chapter 10 drafts are source-located, unique and mapped to offline concepts', () async {
+    final items = await LocalQuestionBankDrafts.loadAll();
+    final chapterTen = items.where((item) {
+      final number = int.tryParse(item.oneLinerId.split('-').last) ?? 0;
+      return item.oneLinerId.startsWith('RKJ10P2-') && number >= 878 && number <= 1023;
+    }).toList(growable: false);
+    expect(chapterTen.length, 146);
+    expect(chapterTen.map((item) => item.oneLinerId).toSet().length, 146);
+    expect(chapterTen.first.oneLinerId, 'RKJ10P2-878');
+    expect(chapterTen.last.oneLinerId, 'RKJ10P2-1023');
+    expect(chapterTen.every((item) => item.languageCode == 'hi'), isTrue);
+    expect(chapterTen.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterTen.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
+    expect(chapterTen.every((item) => item.sourceEvidence.contains('अध्याय 10')), isTrue);
+    expect(chapterTen.every((item) => item.sourceEvidence.contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(chapterTen.every((item) => item.sourceEvidence.contains('PDF पृ.')), isTrue);
+    expect(chapterTen.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
+    final expected = <String, int>{
+      'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_dnt_nt_snt_communities': 21,
+      'catalog.rajasthan_economy_trade_and_commerce_banjara_traditional_trade': 6,
+      'catalog.rajasthan_economy_minerals_and_industry_gadia_lohar_iron_craft': 5,
+      'catalog.rajasthan_economy_agriculture_and_livestock_rabari_pastoral_economy': 5,
+      'catalog.rajasthan_art_and_culture_folk_dance_and_music_kalbelia_dance': 6,
+      'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities': 5,
+      'catalog.rajasthan_polity_and_administration_administration_and_law_nomadic_community_welfare': 24,
+      'catalog.rajasthan_economy_planning_and_development_panch_gaurav_program': 14,
+      'catalog.rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes': 3,
+      'catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan': 5,
+      'catalog.rajasthan_economy_energy_and_infrastructure_solar_energy': 7,
+      'catalog.rajasthan_economy_energy_and_infrastructure_road_and_rail_infrastructure': 3,
+      'catalog.rajasthan_economy_energy_and_infrastructure_civil_aviation_and_air_connectivity': 3,
+      'catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing': 4,
+      'catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters': 6,
+      'catalog.rajasthan_economy_minerals_and_industry_mining_economy': 5,
+      'catalog.rajasthan_geography_climate_and_environment_natural_vegetation': 3,
+      'catalog.rajasthan_economy_planning_and_development_sports_and_youth_development': 4,
+      'catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes': 6,
+      'catalog.rajasthan_economy_planning_and_development_health_services_and_arogya': 4,
+      'catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare': 3,
+      'catalog.rajasthan_economy_planning_and_development_tribal_and_minority_development': 4,
+    };
+    for (final entry in expected.entries) {
+      expect(chapterTen.where((item) => item.conceptId == entry.key).length, entry.value, reason: entry.key);
+      expect((await LocalQuestionBankDrafts.loadForConcept(entry.key)).length, greaterThanOrEqualTo(entry.value), reason: entry.key);
     }
   });
 
