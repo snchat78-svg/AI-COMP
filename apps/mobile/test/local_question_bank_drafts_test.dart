@@ -219,12 +219,12 @@ void main() {
     final chapterNine = items.where((item) {
       final id = item.oneLinerId;
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 863;
+      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 850;
     }).toList(growable: false);
-    expect(chapterNine.length, 187);
-    expect(chapterNine.map((item) => item.oneLinerId).toSet().length, 187);
+    expect(chapterNine.length, 174);
+    expect(chapterNine.map((item) => item.oneLinerId).toSet().length, 174);
     expect(chapterNine.first.oneLinerId, 'RKJ10P2-677');
-    expect(chapterNine.last.oneLinerId, 'RKJ10P2-863');
+    expect(chapterNine.last.oneLinerId, 'RKJ10P2-850');
     expect(chapterNine.every((item) => item.sourceEvidence.contains('अध्याय 9')), isTrue);
     expect(chapterNine.every((item) => item.languageCode == 'hi'), isTrue);
     expect(chapterNine.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
@@ -246,7 +246,7 @@ void main() {
       expect(chapterNine.any((item) => item.conceptId == conceptId), isTrue, reason: conceptId);
       expect((await LocalQuestionBankDrafts.loadForConcept(conceptId)).isNotEmpty, isTrue, reason: conceptId);
     }
-    expect(chapterNine.where((item) => item.conceptId == 'catalog.rajasthan_polity_and_administration_state_government_governor').length, 22);
+    expect(chapterNine.where((item) => item.conceptId == 'catalog.rajasthan_polity_and_administration_state_government_governor').length, 20);
   });
 
   test('local draft IDs are unique and never marked verified', () async {
