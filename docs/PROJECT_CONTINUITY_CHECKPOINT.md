@@ -1,3 +1,17 @@
+## 2026-12-17 — RBSE कक्षा 10 राजस्थान को जानो भाग 2, अध्याय 9 (Phase 6.56)
+
+- स्रोत: repository में सुरक्षित `docs/sources/Rajasthanpart2_ class 10.pdf`; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`. अध्याय 9 **राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य** — मुद्रित पृ.94–102 / PDF पृ.100–108; अध्याय 10 PDF पृ.109 से शुरू.
+- **201 हिन्दी प्रश्नोत्तर** जोड़े, IDs `RKJ10P2-677–877`; 3 विषयों और 27 concepts में: अर्थव्यवस्था 119, भूगोल 18, राजव्यवस्था/प्रशासन 64. सभी `NEEDS_REVIEW`.
+- सात नए subtopics तीन मौजूदा Economy topic groups के भीतर जोड़े; कोई नया parent topic group नहीं. Offline catalogue अब **5 subjects / 41 topic groups / 260 concepts**. Coverage CSV में सात supplementary concepts जोड़े; core DB seed count 0 और live DB `NOT_QUERIED_LIVE_DB`.
+- Duplicate preflight: पिछले 2,684 offline rows के विरुद्ध 0 ID collisions, 0 normalized exact-stem collisions; Chapter 9 batch में 0 exact duplicate stems. Offline bundle कुल **2,885 rows / 15 JSON assets**.
+- Asset loader, `OfflineStudyLibraryScreen`, `pubspec.yaml`, Python bundle test, Flutter loader test और offline-library screen test सभी Chapter 9 के लिए अपडेट किए गए. Dashboard, login, navigation, quiz/Previous Exam eligibility और live DB नहीं बदले.
+- Extraction/render workflow [run #50008790967 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50008790967), artifact #17094847391. प्रश्न और page locators का विस्तृत record: [अध्याय 9 audit](docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER9_INCREMENT_2026-12-17.md).
+- सभी rows NEEDS_REVIEW; स्वतंत्र विषय-विशेषज्ञ समीक्षा, official exam-syllabus mapping और PYQ सत्यापन बाकी. Phase 6.56 IN_PROGRESS; Phase 6.57 planned/gated; Phase 6.58 और Phase 2.2 blocked. Code CI final main HEAD पर अलग से verify करना है.
+
+**NEXT ACTION:** final-main backend/Flutter CI जाँचें; फिर Chapter 9 के 201 प्रश्नों का स्वतंत्र fact review और official syllabus mapping करें. Chapter 8 का पिछला काम केवल extraction/render था—उसके printed pp.86–93 / PDF pp.92–99 के प्रश्नों का extraction, deduplication और offline integration पूरा करें; उसके बाद ही Chapter 10 शुरू करें.
+
+---
+
 ## Live reconciliation — 2026-12-17 (main HEAD 85b0c26c2ccf)
 
 - Live repository default branch confirmed as `main`; no branch or PR created. Open PRs are awareness-only (#146 and any other currently open PRs); none is used as an implementation lane.
