@@ -515,5 +515,38 @@ void main() {
     expect((trade['subtopics'] as List).whereType<Map>().map((item) => item['label']), contains('राजस्थान की प्रमुख निर्यात वस्तुएँ'));
   });
 
+
+  test('offline library exposes all Chapter 10 candidates in their canonical topic concepts', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final chapterTen = data.questions.where((item) {
+      final id = item['one_liner_id'] as String? ?? '';
+      final number = int.tryParse(id.split('-').last) ?? 0;
+      return id.startsWith('RKJ10P2-') && number >= 878 && number <= 1023;
+    }).toList(growable: false);
+    expect(chapterTen.length, 146);
+    expect(chapterTen.map((item) => item['one_liner_id']).toSet().length, 146);
+    expect(chapterTen.every((item) => item['language_code'] == 'hi'), isTrue);
+    expect(chapterTen.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
+    expect(chapterTen.every((item) => (item['source_evidence'] as String).contains('अध्याय 10')), isTrue);
+    expect(chapterTen.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
+    expect(chapterTen.every((item) => (item['source_evidence'] as String).contains('PDF पृ.')), isTrue);
+    expect(chapterTen.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
+    expect(chapterTen.where((item) => item['concept_id'] == 'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_dnt_nt_snt_communities').length, 21);
+    expect(chapterTen.where((item) => item['concept_id'] == 'catalog.rajasthan_polity_and_administration_administration_and_law_nomadic_community_welfare').length, 24);
+    expect(chapterTen.where((item) => item['concept_id'] == 'catalog.rajasthan_economy_planning_and_development_panch_gaurav_program').length, 14);
+    expect(chapterTen.where((item) => item['concept_id'] == 'catalog.rajasthan_art_and_culture_folk_dance_and_music_kalbelia_dance').length, 6);
+
+    final culture = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान कला एवं संस्कृति');
+    final cultureGroups = (culture['topic_groups'] as List).whereType<Map>().toList();
+    final communities = cultureGroups.singleWhere((group) => group['topic_name'] == 'भाषा, जनजातियाँ एवं परंपराएँ');
+    final nomadic = (communities['subtopics'] as List).whereType<Map>().map((item) => item['label']).toSet();
+    expect(nomadic, contains('विमुक्त, घुमंतू एवं अर्ध-घुमंतू समुदाय'));
+
+    final economy = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान अर्थव्यवस्था');
+    final economyGroups = (economy['topic_groups'] as List).whereType<Map>().toList();
+    final planning = economyGroups.singleWhere((group) => group['topic_name'] == 'योजना एवं विकास');
+    expect((planning['subtopics'] as List).whereType<Map>().map((item) => item['label']), contains('पंच गौरव कार्यक्रम एवं जिला नियोजन'));
+  });
+
 }
 
