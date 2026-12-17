@@ -934,10 +934,10 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
             if row["subject"].startswith("राजस्थान")
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
-    assert len(rajasthan_rows) == 243
+    assert len(rajasthan_rows) == 250
     assert sum(reference_counts) == 1622
     assert sum(count > 0 for count in reference_counts) == 147
-    assert sum(count == 0 for count in reference_counts) == 96
+    assert sum(count == 0 for count in reference_counts) == 103
 
     summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
@@ -1817,10 +1817,10 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
         if record["subject"].startswith("राजस्थान")
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
-    assert len(rajasthan_rows) == 243
+    assert len(rajasthan_rows) == 250
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
-    assert sum(value == 0 for value in counts) == 96
+    assert sum(value == 0 for value in counts) == 103
 
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
@@ -2309,3 +2309,30 @@ def test_2026_12_16_rkj_class10_part2_chapter4_adds_111_hindi_review_only_candid
         "catalog.rajasthan_history_medieval_rajasthan_bundi_and_kota": 3
     }
     assert counts == expected
+
+
+def test_chapter9_supplementary_concepts_are_covered_as_offline_review_pending():
+    asset_path = ASSETS / "rajasthan_ko_jano_class10_part2_chapter9_drafts.json"
+    chapter9 = json.loads(asset_path.read_text(encoding="utf-8"))["items"]
+    counts = Counter(item["concept_id"] for item in chapter9)
+    expected = {
+        "catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue": 21,
+        "catalog.rajasthan_economy_agriculture_and_livestock_land_revenue_collection": 6,
+        "catalog.rajasthan_economy_minerals_and_industry_agro_based_industries": 7,
+        "catalog.rajasthan_economy_minerals_and_industry_glass_and_chemical_industries": 9,
+        "catalog.rajasthan_economy_minerals_and_industry_wool_and_engineering_industries": 10,
+        "catalog.rajasthan_economy_minerals_and_industry_cottage_and_small_industries": 6,
+        "catalog.rajasthan_economy_trade_and_commerce_export_commodities": 2,
+    }
+    assert {key: counts[key] for key in expected} == expected
+    with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(
+        encoding="utf-8", newline=""
+    ) as handle:
+        ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
+    for concept_id, count in expected.items():
+        row = ledger[concept_id]
+        assert row["seed_candidates_in_git"] == "0"
+        assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+        assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+        assert f"{count} candidate(s)" in row["next_action"]
+        assert "NEEDS_REVIEW" in row["next_action"]
