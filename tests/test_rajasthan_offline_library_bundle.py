@@ -2368,7 +2368,7 @@ def test_chapter10_candidates_are_source_located_deduplicated_and_offline_mapped
     assert len(chapter10) == 146
     ids = [item["one_liner_id"] for item in chapter10]
     assert ids == [f"RKJ10P2-{number}" for number in range(878, 1024)]
-    stems = [re.sub(r"[^\\w]+", " ", unicodedata.normalize("NFKC", item["question_text"]).casefold()).strip() for item in chapter10]
+    stems = [_normalise(item["question_text"]) for item in chapter10]
     assert len(set(stems)) == 146
     assert dict(Counter(item["concept_id"] for item in chapter10)) == expected
     assert all(item["verification_status"] == "NEEDS_REVIEW" for item in chapter10)
