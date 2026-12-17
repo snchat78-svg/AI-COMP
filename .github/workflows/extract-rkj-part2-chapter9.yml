@@ -1,0 +1,63 @@
+name: extract-rkj-part2-chapter9-source
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-rkj-part2-chapter9.yml"
+      - "scripts/extract_rkj_part2_chapter3.py"
+      - "docs/sources/Rajasthanpart2_ class 10.pdf"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rkj-part2-chapter9-source-extract
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout exact source revision
+        uses: actions/checkout@v4
+
+      - name: Install Hindi OCR support
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned PDF extraction dependencies
+        run: python -m pip install --disable-pip-version-check pypdf==5.1.0 krutidev-unicode
+
+      - name: Verify original PDF and extract all pages
+        run: |
+          python scripts/extract_rkj_part2_chapter3.py \
+            "docs/sources/Rajasthanpart2_ class 10.pdf" \
+            "$RUNNER_TEMP/rkj-part2-chapter9-extraction"
+
+      - name: Render exact-source Chapter 9 pages for visual QA
+        run: |
+          mkdir -p "$RUNNER_TEMP/rkj-part2-chapter9-extraction/page-images"
+          pdftoppm -f 100 -l 108 -r 165 -jpeg -jpegopt quality=88 \
+            "docs/sources/Rajasthanpart2_ class 10.pdf" \
+            "$RUNNER_TEMP/rkj-part2-chapter9-extraction/page-images/page"
+
+      - name: Upload exact-source extraction and Chapter 9 page images
+        uses: actions/upload-artifact@v4
+        with:
+          name: rkj-part2-chapter9-text-and-page-images
+          path: |
+            ${{ runner.temp }}/rkj-part2-chapter9-extraction/all_pages.txt
+            ${{ runner.temp }}/rkj-part2-chapter9-extraction/all_pages.json
+            ${{ runner.temp }}/rkj-part2-chapter9-extraction/chapter_marker_index.txt
+            ${{ runner.temp }}/rkj-part2-chapter9-extraction/page-images/*.jpg
+          if-no-files-found: error
+          retention-days: 5
