@@ -2336,3 +2336,66 @@ def test_chapter9_supplementary_concepts_are_covered_as_offline_review_pending()
         assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
         assert f"{count} candidate(s)" in row["next_action"]
         assert "NEEDS_REVIEW" in row["next_action"]
+
+
+def test_chapter10_candidates_are_source_located_deduplicated_and_offline_mapped():
+    asset_path = ASSETS / "rajasthan_ko_jano_class10_part2_chapter10_drafts.json"
+    chapter10 = json.loads(asset_path.read_text(encoding="utf-8"))["items"]
+    expected = {
+        "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_dnt_nt_snt_communities": 21,
+        "catalog.rajasthan_economy_trade_and_commerce_banjara_traditional_trade": 6,
+        "catalog.rajasthan_economy_minerals_and_industry_gadia_lohar_iron_craft": 5,
+        "catalog.rajasthan_economy_agriculture_and_livestock_rabari_pastoral_economy": 5,
+        "catalog.rajasthan_art_and_culture_folk_dance_and_music_kalbelia_dance": 6,
+        "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities": 5,
+        "catalog.rajasthan_polity_and_administration_administration_and_law_nomadic_community_welfare": 24,
+        "catalog.rajasthan_economy_planning_and_development_panch_gaurav_program": 14,
+        "catalog.rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes": 3,
+        "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan": 5,
+        "catalog.rajasthan_economy_energy_and_infrastructure_solar_energy": 7,
+        "catalog.rajasthan_economy_energy_and_infrastructure_road_and_rail_infrastructure": 3,
+        "catalog.rajasthan_economy_energy_and_infrastructure_civil_aviation_and_air_connectivity": 3,
+        "catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing": 4,
+        "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters": 6,
+        "catalog.rajasthan_economy_minerals_and_industry_mining_economy": 5,
+        "catalog.rajasthan_geography_climate_and_environment_natural_vegetation": 3,
+        "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development": 4,
+        "catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes": 6,
+        "catalog.rajasthan_economy_planning_and_development_health_services_and_arogya": 4,
+        "catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare": 3,
+        "catalog.rajasthan_economy_planning_and_development_tribal_and_minority_development": 4,
+    }
+    assert len(chapter10) == 146
+    ids = [item["one_liner_id"] for item in chapter10]
+    assert ids == [f"RKJ10P2-{number}" for number in range(878, 1024)]
+    stems = [re.sub(r"[^\\w]+", " ", unicodedata.normalize("NFKC", item["question_text"]).casefold()).strip() for item in chapter10]
+    assert len(set(stems)) == 146
+    assert dict(Counter(item["concept_id"] for item in chapter10)) == expected
+    assert all(item["verification_status"] == "NEEDS_REVIEW" for item in chapter10)
+    assert all(item["language_code"] == "hi" for item in chapter10)
+    assert all(item["chapter_number"] == 10 for item in chapter10)
+    assert all(item["source_file_sha256"] == "4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb" for item in chapter10)
+    assert all(109 <= item["pdf_page_number"] <= 118 for item in chapter10)
+    assert all(item["printed_page"] == item["pdf_page_number"] - 6 for item in chapter10)
+    with (ROOT / "apps" / "mobile" / "assets" / "question_bank" / "rajasthan_offline_catalogue.json").open(encoding="utf-8") as handle:
+        catalogue = json.load(handle)
+    concept_ids = {
+        subtopic["concept_id"]
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for subtopic in group["subtopics"]
+    }
+    assert set(expected).issubset(concept_ids)
+    with (ROOT / "docs" / "QUESTION_BANK_CONTENT_COVERAGE.csv").open(encoding="utf-8", newline="") as handle:
+        ledger = {row["concept_id"]: row for row in csv.DictReader(handle)}
+    for concept_id, count in expected.items():
+        row = ledger[concept_id]
+        assert row["verified_count_live_db"] == "NOT_QUERIED_LIVE_DB"
+        assert row["coverage_status"] == "PENDING_INDEPENDENT_REVIEW"
+        assert f"Chapter 10 increment +{count}" in row["next_action"]
+        assert "NEEDS_REVIEW" in row["next_action"]
+    loader = (ROOT / "apps" / "mobile" / "lib" / "data" / "local_question_bank_drafts.dart").read_text(encoding="utf-8")
+    screen_loader = (ROOT / "apps" / "mobile" / "lib" / "screens" / "offline_study_library_screen.dart").read_text(encoding="utf-8")
+    pubspec = (ROOT / "apps" / "mobile" / "pubspec.yaml").read_text(encoding="utf-8")
+    asset_name = "rajasthan_ko_jano_class10_part2_chapter10_drafts.json"
+    assert asset_name in loader and asset_name in screen_loader and asset_name in pubspec
