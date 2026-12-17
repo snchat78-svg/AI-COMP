@@ -1,3 +1,14 @@
+## 2026-12-17 — Chapter 10: प्रगतिशील राजस्थान (Phase 6.56)
+
+- Added 146 Hindi offline Q&A candidates `RKJ10P2-878–1023` from source PDF printed pp.103–112 / PDF pp.109–118. 22 mapped concepts, 16 new subtopics under existing topic groups; zero parent-group additions. All `NEEDS_REVIEW`.
+- Existing offline bundle now 3,031 rows / 16 assets; catalogue 5 subjects / 41 parent groups / 276 concepts. Duplicate check against preceding 2,885 rows: 0 ID collisions / 0 normalized exact-stem collisions; no within-batch duplicates.
+- Extraction/render run #50057045209 SUCCESS; artifact #17117923627. Chapter 10 asset, catalogue, CSV coverage, Dart loaders, pubspec and Python/Flutter tests updated; full audit in `docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER10_INCREMENT_2026-12-17.md`.
+- Review gates remain open: subject-matter validation, official exam-syllabus mapping, time-sensitive scheme figure cross-check. No live DB writes or PYQ/verified promotion.
+- Chapter 8 remains extraction/render-only and is still pending offline question integration; it was not skipped as complete. It was deferred because the user explicitly requested Chapter 10 first.
+- **NEXT ACTION:** final-main-head CI check + independent review; then Chapter 8 backfill. Phase 6.56 IN_PROGRESS, 6.57 PLANNED/GATED, 6.58 and Phase 2.2 BLOCKED.
+
+---
+
 ## 2026-12-17 — RBSE कक्षा 10 राजस्थान को जानो भाग 2, अध्याय 9 (Phase 6.56)
 
 - स्रोत: repository में सुरक्षित `docs/sources/Rajasthanpart2_ class 10.pdf`; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`. अध्याय 9 **राजस्थान का आर्थिक एवं राजनीतिक परिदृश्य** — मुद्रित पृ.94–102 / PDF पृ.100–108; अध्याय 10 PDF पृ.109 से शुरू.
@@ -8,7 +19,7 @@
 - Extraction/render workflow [run #50008790967 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50008790967), artifact #17094847391. प्रश्न और page locators का विस्तृत record: [अध्याय 9 audit](docs/study-notes/RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER9_INCREMENT_2026-12-17.md).
 - सभी rows NEEDS_REVIEW; स्वतंत्र विषय-विशेषज्ञ समीक्षा, official exam-syllabus mapping और PYQ सत्यापन बाकी. Phase 6.56 IN_PROGRESS; Phase 6.57 planned/gated; Phase 6.58 और Phase 2.2 blocked. Code CI final main HEAD पर अलग से verify करना है.
 
-**NEXT ACTION:** final-main backend/Flutter CI जाँचें; फिर Chapter 9 के 201 प्रश्नों का स्वतंत्र fact review और official syllabus mapping करें. Chapter 8 का पिछला काम केवल extraction/render था—उसके printed pp.86–93 / PDF pp.92–99 के प्रश्नों का extraction, deduplication और offline integration पूरा करें; उसके बाद ही Chapter 10 शुरू करें.
+**UPDATED HANDOFF:** Chapter 10 को उपयोगकर्ता की स्पष्ट प्राथमिकता पर शुरू करके offline integrate कर दिया गया है (146 candidates, RKJ10P2-878–1023). Chapter 8 अभी extraction/render-only backfill gap है; उसके प्रश्नों का duplicate-screened offline integration बाकी है. Chapter 9 और 10 के independent review तथा official syllabus mapping भी बाकी हैं.
 
 ---
 
