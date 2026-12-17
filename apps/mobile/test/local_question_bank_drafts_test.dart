@@ -335,7 +335,7 @@ void main() {
     final cementItems = await LocalQuestionBankDrafts.loadForConcept(
       'catalog.rajasthan_economy_minerals_and_industry_cement_industry',
     );
-    expect(cementItems.length, 10);
+    expect(cementItems.length, 15);
     for (var number = 1; number <= 6; number++) {
       final id = 'RECO-CEM-${number.toString().padLeft(3, '0')}';
       final item = cementItems.singleWhere((candidate) => candidate.oneLinerId == id);
