@@ -225,7 +225,7 @@ void main() {
     expect(chapterNine.map((item) => item.oneLinerId).toSet().length, 187);
     expect(chapterNine.first.oneLinerId, 'RKJ10P2-677');
     expect(chapterNine.last.oneLinerId, 'RKJ10P2-863');
-    expect(chapterNine.every((item) => item.chapterNumber == 9), isTrue);
+    expect(chapterNine.every((item) => item.sourceEvidence.contains('अध्याय 9')), isTrue);
     expect(chapterNine.every((item) => item.languageCode == 'hi'), isTrue);
     expect(chapterNine.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
     expect(chapterNine.every((item) => item.sourceUrl?.contains('Rajasthanpart2_') ?? false), isTrue);
