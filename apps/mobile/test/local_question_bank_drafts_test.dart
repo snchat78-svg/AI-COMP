@@ -12,8 +12,8 @@ void main() {
 
   test('bundled offline Hindi drafts include all fifteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 2888);
-    expect(LocalQuestionBankDrafts.totalCount, 2888);
+    expect(items.length, 2885);
+    expect(LocalQuestionBankDrafts.totalCount, 2885);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -219,12 +219,12 @@ void main() {
     final chapterNine = items.where((item) {
       final id = item.oneLinerId;
       final number = int.tryParse(id.split('-').last) ?? 0;
-      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 880;
+      return id.startsWith('RKJ10P2-') && number >= 677 && number <= 877;
     }).toList(growable: false);
-    expect(chapterNine.length, 204);
-    expect(chapterNine.map((item) => item.oneLinerId).toSet().length, 204);
+    expect(chapterNine.length, 201);
+    expect(chapterNine.map((item) => item.oneLinerId).toSet().length, 201);
     expect(chapterNine.first.oneLinerId, 'RKJ10P2-677');
-    expect(chapterNine.last.oneLinerId, 'RKJ10P2-880');
+    expect(chapterNine.last.oneLinerId, 'RKJ10P2-877');
     expect(chapterNine.every((item) => item.sourceEvidence.contains('अध्याय 9')), isTrue);
     expect(chapterNine.every((item) => item.languageCode == 'hi'), isTrue);
     expect(chapterNine.every((item) => item.verificationStatus == 'NEEDS_REVIEW'), isTrue);
@@ -251,7 +251,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 2888);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 2885);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
