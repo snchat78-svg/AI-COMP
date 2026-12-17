@@ -492,7 +492,7 @@ void main() {
       return id.startsWith('RKJ10P2-') && number >= 677 && number <= 850;
     }).toList(growable: false);
     expect(chapterNine.length, 174);
-    expect(chapterNine.map((item) => item['one_liner_id']).toSet().length, 187);
+    expect(chapterNine.map((item) => item['one_liner_id']).toSet().length, 174);
     expect(chapterNine.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(chapterNine.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(chapterNine.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
