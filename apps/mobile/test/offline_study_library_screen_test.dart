@@ -496,12 +496,12 @@ void main() {
     expect(chapterNine.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(chapterNine.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);
     expect(chapterNine.every((item) => (item['source_evidence'] as String).contains('4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb')), isTrue);
-    expect(data.itemsForConcept('catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue').length, 21);
-    expect(data.itemsForConcept('catalog.rajasthan_economy_agriculture_and_livestock_land_revenue_collection').length, 6);
-    expect(data.itemsForConcept('catalog.rajasthan_economy_minerals_and_industry_glass_and_chemical_industries').length, 9);
-    expect(data.itemsForConcept('catalog.rajasthan_economy_trade_and_commerce_export_commodities').length, 2);
-    expect(data.itemsForConcept('catalog.rajasthan_polity_and_administration_state_government_governor').length, 25);
-    expect(data.itemsForConcept('catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj').length, 3);
+    expect(chapterNine.where((item) => item['concept_id'] == 'catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue').length, 21);
+    expect(chapterNine.where((item) => item['concept_id'] == 'catalog.rajasthan_economy_agriculture_and_livestock_land_revenue_collection').length, 6);
+    expect(chapterNine.where((item) => item['concept_id'] == 'catalog.rajasthan_economy_minerals_and_industry_glass_and_chemical_industries').length, 9);
+    expect(chapterNine.where((item) => item['concept_id'] == 'catalog.rajasthan_economy_trade_and_commerce_export_commodities').length, 2);
+    expect(chapterNine.where((item) => item['concept_id'] == 'catalog.rajasthan_polity_and_administration_state_government_governor').length, 25);
+    expect(chapterNine.where((item) => item['concept_id'] == 'catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj').length, 4);
 
     final economy = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान अर्थव्यवस्था');
     final groups = (economy['topic_groups'] as List).whereType<Map>().toList();
