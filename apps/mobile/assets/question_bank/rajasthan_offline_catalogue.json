@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-17",
-  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है. Chapter 4 (RBSE Class X Rajasthan Ko Jano Part 2, printed pp.29–37) adds five offline History topic groups and 28 canonical concepts. Chapter 7: नौ नए subtopics; राजस्थान में राजनीतिक संघर्ष, जन आंदोलन और प्रजामंडल प्रश्नों के लिए। सभी drafts NEEDS_REVIEW. Chapter 9 adds seven subtopics under the existing Rajasthan economy groups for historical land/revenue systems, agro-based, glass/chemical, wool/engineering, cottage industries and export commodities; all new Chapter 9 questions remain NEEDS_REVIEW.",
+  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है. Chapter 4 (RBSE Class X Rajasthan Ko Jano Part 2, printed pp.29–37) adds five offline History topic groups and 28 canonical concepts. Chapter 7: नौ नए subtopics; राजस्थान में राजनीतिक संघर्ष, जन आंदोलन और प्रजामंडल प्रश्नों के लिए। सभी drafts NEEDS_REVIEW. Chapter 9 adds seven subtopics under the existing Rajasthan economy groups for historical land/revenue systems, agro-based, glass/chemical, wool/engineering, cottage industries and export commodities; all new Chapter 9 questions remain NEEDS_REVIEW. Chapter 10 'प्रगतिशील राजस्थान' questions are mapped to the existing subject/topic groups; no parent topic group added.",
   "subjects": [
     {
       "subject_id": "राजस्थान इतिहास",
@@ -557,6 +557,10 @@
             {
               "label": "अन्य खारे पानी की झीलें",
               "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_saline_lakes"
+            },
+            {
+              "label": "भूजल संरक्षण एवं जल जीवन मिशन",
+              "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan"
             }
           ]
         },
@@ -739,6 +743,10 @@
             {
               "label": "सूचना का अधिकार एवं नागरिक सेवाएँ",
               "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_rti_and_citizen_services"
+            },
+            {
+              "label": "विमुक्त एवं घुमंतू समुदाय कल्याण",
+              "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_nomadic_community_welfare"
             }
           ]
         },
@@ -939,6 +947,10 @@
             {
               "label": "राजस्थानी साहित्य",
               "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature"
+            },
+            {
+              "label": "विमुक्त, घुमंतू एवं अर्ध-घुमंतू समुदाय",
+              "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_dnt_nt_snt_communities"
             }
           ]
         },
@@ -1172,6 +1184,14 @@
               "label": "परंपरागत लगान-वसूली एवं कर",
               "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_land_revenue_collection",
               "description": "लाटा, कूँता, उपज-आधारित लगान और ऐतिहासिक करों से संबंधित।"
+            },
+            {
+              "label": "रेबारी समुदाय एवं अर्ध-घुमंतू पशुपालन",
+              "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_rabari_pastoral_economy"
+            },
+            {
+              "label": "कृषि एवं पशुपालक कल्याण योजनाएँ",
+              "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes"
             }
           ]
         },
@@ -1217,6 +1237,14 @@
               "label": "लघु एवं कुटीर उद्योग",
               "concept_id": "catalog.rajasthan_economy_minerals_and_industry_cottage_and_small_industries",
               "description": "रंगाई-छपाई, गोटा, बंधेज, रस्सी और ग्रामोद्योग से संबंधित।"
+            },
+            {
+              "label": "गाड़िया लोहार एवं पारंपरिक लौह शिल्प",
+              "concept_id": "catalog.rajasthan_economy_minerals_and_industry_gadia_lohar_iron_craft"
+            },
+            {
+              "label": "औद्योगिक नीतियाँ, MSME एवं क्लस्टर",
+              "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters"
             }
           ]
         },
@@ -1238,6 +1266,14 @@
             {
               "label": "सड़क एवं रेल आधारभूत संरचना",
               "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_road_and_rail_infrastructure"
+            },
+            {
+              "label": "नागरिक उड्डयन एवं हवाई संपर्क",
+              "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_civil_aviation_and_air_connectivity"
+            },
+            {
+              "label": "नगरीय विकास एवं आवासन",
+              "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing"
             }
           ]
         },
@@ -1280,6 +1316,30 @@
             {
               "label": "लोक वित्त की मूल बातें",
               "concept_id": "catalog.rajasthan_economy_planning_and_development_public_finance_basics"
+            },
+            {
+              "label": "पंच गौरव कार्यक्रम एवं जिला नियोजन",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_panch_gaurav_program"
+            },
+            {
+              "label": "खेल एवं युवा विकास",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development"
+            },
+            {
+              "label": "शिक्षा एवं छात्रवृत्ति कार्यक्रम",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes"
+            },
+            {
+              "label": "स्वास्थ्य सेवाएँ एवं आरोग्य योजना",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_health_services_and_arogya"
+            },
+            {
+              "label": "सामाजिक सुरक्षा एवं बाल कल्याण",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare"
+            },
+            {
+              "label": "आदिम जनजाति एवं अल्पसंख्यक विकास",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_tribal_and_minority_development"
             }
           ]
         },
@@ -1299,6 +1359,10 @@
               "label": "राजस्थान की प्रमुख निर्यात वस्तुएँ",
               "concept_id": "catalog.rajasthan_economy_trade_and_commerce_export_commodities",
               "description": "आभूषण, वस्त्र, संगमरमर कलाकृतियों, खनिज और इंजीनियरिंग उत्पादों के निर्यात से संबंधित।"
+            },
+            {
+              "label": "बंजारा समुदाय एवं पारंपरिक व्यापार",
+              "concept_id": "catalog.rajasthan_economy_trade_and_commerce_banjara_traditional_trade"
             }
           ]
         }
