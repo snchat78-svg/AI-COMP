@@ -1,3 +1,12 @@
+## 2026-12-17 — RBSE Class X Part 2, Chapter 9
+
+- [अध्याय 9 audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER9_INCREMENT_2026-12-17.md): **201 unique Hindi question-answer drafts**, IDs RKJ10P2-677–877, printed pp.94–102 / PDF pp.100–108. Mapped across 27 concepts in Economy, Geography and Polity/Administration. Seven new supplementary subtopics under existing groups; all NEEDS_REVIEW.
+- Extraction workflow [#50008790967](https://github.com/snchat78-svg/AI-COMP/actions/runs/50008790967) SUCCESS; rendered text/page-image artifact #17094847391. Exact-stem collision preflight against 2,684 previous drafts: 0; within Chapter 9: 0.
+- Loader, offline study library, pubspec, Python/Flutter regressions and coverage ledger updated. No live DB write/PYQ/VERIFIED promotion. Final-main code CI status must be checked after current documentation sync.
+- **NEXT ACTION:** independent review + official syllabus mapping, then backfill Chapter 8 (printed pp.86–93 / PDF pp.92–99; extraction-only so far) before Chapter 10.
+
+---
+
 ## 2026-12-16 — RBSE Class X Part 2, Chapter 6
 
 - [अध्याय 6 audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER6_INCREMENT_2026-12-16.md): 124 Hindi source-located one-liner drafts, IDs RKJ10P2-367–RKJ10P2-490, under ten concepts in the existing 1857 history topic. All NEEDS_REVIEW; page-image QA complete (all nine pages); independent history review pending.
