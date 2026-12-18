@@ -1,3 +1,17 @@
+## 2026-12-18 — exact-main-head CI/APK verification (Phase 6.56 remains IN_PROGRESS)
+
+- Reconciled live default branch `main`; tested source HEAD: [`d9c8b9a6212fd309b66871d682cc9bca55b40197`](https://github.com/snchat78-svg/AI-COMP/commit/d9c8b9a6212fd309b66871d682cc9bca55b40197). No branch, PR, production DB, migration, secret, reviewer credential, or candidate-status change was made.
+- Exact-HEAD backend workflow [#50060086353](https://github.com/snchat78-svg/AI-COMP/actions/runs/50060086353) **SUCCESS**: pytest job completed successfully and API container image built. No test-count figure is recorded here because the retrieved job summary did not expose a reliable count.
+- Exact-HEAD Flutter workflow [#50060086371](https://github.com/snchat78-svg/AI-COMP/actions/runs/50060086371) **SUCCESS**: Dart analysis reported “No issues found”; mobile test step passed; release-mode test APK built (55.0 MB), verified non-empty and uploaded. Firebase distributable configuration gate was **SKIPPED**, so this is a CI test APK, not a verified production-signed/Firebase-configured distributable.
+- Artifact: [ai-comp-mobile-android-apk #17120980474](https://github.com/snchat78-svg/AI-COMP/actions/runs/50060086371/artifacts/17120980474), 25,855,065-byte ZIP; artifact ZIP SHA-256 `bce89a25b7f785d10095d1db9ca2e1ad332ebd220db46d49464c35c9b9632b36`. This digest identifies the uploaded artifact archive, not a separately measured APK digest.
+- Open PRs #145, #146 and #129 were inspected for awareness only; none was used as an implementation lane. Default branch remains `main`.
+- Reconciled the current chapter-10 handoff: 3,031 offline rows / 16 assets / 5 subjects / 41 parent groups / 276 concepts; all AI-generated candidates remain `NEEDS_REVIEW`. No verified/PYQ/Previous Exam or live-DB promotion is inferred.
+- Batch 18 page-image QA is still blocked: the tracked handoff does not provide a reproducible page-render artifact/page locator for the five RGEO concepts, and the previously reported screenshot endpoint remains inaccessible. No unsupported endpoint, mirror or TLS bypass was attempted; no visual QA or independent review is claimed.
+- Phase states unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED** by operational official-source reachability. Previous Exam lists remain empty until eligible official paper bytes, matching final key, extracted four-option question, answer consistency, question number and independently supported topic mapping are verified.
+- **NEXT ACTION:** recover the supported Batch 18 page-render artifact and exact five-concept page locators, then perform image-based QA; if the endpoint remains inaccessible, record the precise failure and proceed only with a separately source-backed Rajasthan coverage gap.
+
+---
+
 ## 2026-12-17 — RBSE Class X Part 2, Chapter 10
 
 - [अध्याय 10 audit](RAJASTHAN_KO_JANO_CLASS10_PART2_CHAPTER10_INCREMENT_2026-12-17.md): **146 unique Hindi question-answer drafts**, IDs RKJ10P2-878–1023, printed pp.103–112 / PDF pp.109–118. Mapped to 22 concepts across the five existing subjects and 41 parent topic groups; 16 new subtopics within existing groups; all NEEDS_REVIEW.
