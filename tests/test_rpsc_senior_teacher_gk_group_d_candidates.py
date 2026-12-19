@@ -56,6 +56,7 @@ def test_answer_option_sequence_and_disputed_key_flags_are_explicit():
     for n, expected in enumerate(EXPECTED_OPTIONS, start=1):
         row = rows[n - 1]
         assert row["answer_option_number"] == expected, n
+        assert row["answer_option_label"] == f"विकल्प {expected}", n
         if n in DISPUTED:
             assert row["answer_key_status"] == "CONFLICTING_REPRODUCTIONS_REVIEW_REQUIRED"
             assert row["alternative_answer_option_reported"] is not None
