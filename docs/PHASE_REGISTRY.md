@@ -1,3 +1,17 @@
+## 2026-12-19 — RPSC Senior Teacher 2025 GK Group-D manual PYQ intake (Phase 6.56 remains IN_PROGRESS)
+
+- Source: user-uploaded `docs/sources/rpse gk .pdf`; RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I General Knowledge, Group-D; exam date 16 July 2026; Paper Code OD / Booklet SST-26; 32 PDF pages; 100 MCQs; 200 marks. SHA-256: `b4b120957e68d9b844fccc555e1859a6fc783598ba1bff9be21384ff5fe52a0f`.
+- Added page-wise extraction workflow `.github/workflows/extract-rpse-gk-manual-paper.yml`. Run [50497649317 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50497649317): 32/32 page images rendered and Hindi+English OCR/text extraction completed. Artifact [17312979977](https://github.com/snchat78-svg/AI-COMP/actions/runs/50497649317/artifacts/17312979977) expires 26 Dec 2026.
+- Created 100 question records for Old Papers candidate lane, each with Hindi question summary, subject/topic/subtopic, answer option, Hindi answer and solution, original PDF page reference and key provenance. Files: `docs/study-notes/hindi/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_QA.md`, `docs/sources/manual-paper-intake/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_CANDIDATES.json`, and audit `docs/study-notes/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_INGESTION_AUDIT_2026-12-19.md`.
+- Matching answer-key evidence currently comes from third-party reproductions that identify themselves as reproducing RPSC's key; a direct RPSC-hosted model/final key PDF was not found in this pass. Do not treat these as final-key verified. Reproductions conflict on Q19, Q37, Q38, Q63 and Q65; solution explanations also diverge on Q2/Q14/Q83. Competing choices and notes are kept explicitly in the candidate ledger.
+- Topic/subtopic labels are assigned in Hindi, while canonical catalogue IDs are left unassigned until the multi-subject General Knowledge / Educational Psychology taxonomy is reviewed; the existing offline catalogue only defines the five Rajasthan subjects. No invented global topic IDs.
+- Regression: `tests/test_rpsc_senior_teacher_gk_group_d_candidates.py` validates 100 unique records, question/page mapping, Hindi answer/solution fields, answer-key sequence, discrepancy flags and candidate-only trust status.
+- **No live DB write, migration, VERIFIED promotion, quiz eligibility or learner-facing Previous Exam import.** All 100 stay `NEEDS_REVIEW`; One-Liner Q&A remains separate.
+- Existing status unchanged: **Phase 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 and Phase 2.2 BLOCKED**. This manual intake does not close unrelated Phase 6.56 review/device/release gates.
+- **NEXT ACTION:** exact-main-head backend CI; obtain the direct primary RPSC key and resolve the five conflicting answers; independent review of subject/topic mapping and Hindi solutions; then only consider the existing gated Old Papers/Previous Exam import.
+ 
+---
+
 ## 2026-12-19 — RPSC JLO Paper-IV Hindi-English PYQ source intake (Phase 6.56 remains IN_PROGRESS)
 
 - Source: user-uploaded RPSC Junior Legal Officer (Jaipur Development Authority Department) Competitive Examination 2025, Paper-IV — General Hindi and General English; exam date 2026-07-27; booklet LJJ-26 / paper code 42; 24 pages; 150 questions; 50 marks. Exact source path: docs/sources/manual-paper-intake/ rpsc hindi english.pdf. SHA-256: 966e3f7c38d83cc97d326eba6edfbfa5c4fbef7caf72f326ac90512ebc5ee8b9.
