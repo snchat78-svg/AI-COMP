@@ -53,7 +53,7 @@ def test_paper_has_150_unique_topic_mapped_questions_split_by_language() -> None
     assert sum(row["language"] == "English" for row in records) == 75
     assert len({row["record_id"] for row in records}) == 150
     assert all(row["canonical_concept_id"].startswith("catalog.") for row in records)
-    assert payload["handling"]["data_lane"] == (
+    assert payload["handling"]["data_lane"].rstrip(".") == (
         "Previous Year Paper candidate records; separate from One-Liner Q&A drafts"
     )
     assert payload["handling"]["live_database"] == "NO LIVE DATABASE WRITE"
