@@ -10,7 +10,8 @@
 - Exam: Senior Teacher (Secondary Education Department) Competitive Examination 2025.
 - Paper: Paper-I — General Knowledge, Group-D.
 - Exam date printed/confirmed across matching paper records: 16 July 2026.
-- Cover identifiers: Paper Code OD; booklet SST-26; barcode 2071393.
+- Cover identifiers visually checked against PDF page 1 image: Paper Code OD; booklet SST-26; barcode 2071393; exam title/year 2025; exam date 16 July 2026; 100 questions; 200 marks; duration 2 hours + 10 minutes extra.
+- The OMR has options 1–4 for answer choices and option 5 explicitly means “Question not attempted”; answer option numbers in the candidate ledger refer only to keyed choices 1–4. Numeric option labels are retained (not A–D).
 - PDF: 32 pages; 100 MCQs; maximum marks 200. Questions are on PDF pages 2–31; page 32 is rough-work space.
 - GitHub source: `docs/sources/rpse gk .pdf`.
 - SHA-256: `b4b120957e68d9b844fccc555e1859a6fc783598ba1bff9be21384ff5fe52a0f`.
@@ -34,6 +35,7 @@
   - Q2: one explanation site identifies Bhil, while matching RPSC-key reproductions identify Kalbelia.
   - Q14: one explainer says 1 July 1953, while the reproduced key points to option 3 (1 January 1954).
   - Q83: one solution page gives Groundnut/Guar, while two key reproductions give the option containing Soybean/Gram/Total Pulses.
+- The paper's fifth OMR bubble is “Question not attempted”; it is not a fifth answer-key choice. Candidate answer labels therefore retain the numeric choices 1–4.
 - These conflicts are not silently resolved. They remain review flags.
 
 ## 4. Files created/updated for this increment
