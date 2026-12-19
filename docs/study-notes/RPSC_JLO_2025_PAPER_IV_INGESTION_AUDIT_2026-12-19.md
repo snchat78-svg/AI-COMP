@@ -56,7 +56,8 @@ The file's cover details, bilingual question pages and page count were checked a
 
 - Added tests/test_rpsc_jlo_paper_iv_candidates.py to assert 150 unique questions, 75/75 language split, all PDF page references, exact option-number agreement with the RPSC Model Answer Key, Hindi answer notes, and proposed taxonomy status.
 - Candidate dataset validation completed after correcting the initial field mapping: 150 unique records; all have a topic concept, answer option, Hindi answer note, paper page and key URL; 26 records use the four proposed taxonomy nodes.
-- **Exact-head CI:** [tests workflow run 50493065162](https://github.com/snchat78-svg/AI-COMP/actions/runs/50493065162) is the acceptance run for HEAD c89bb655f9819dacdcdc9eec528e4c52cecbbb75. It was queued at the time this audit was written; do not mark the new regression test as CI-passed until the workflow is checked again.
+- **Initial CI attempt:** [run 50493065162](https://github.com/snchat78-svg/AI-COMP/actions/runs/50493065162) reported 758 passed / 1 failed / 14 warnings. The single failure was a full-string assertion differing only by a trailing period in the data-lane description; dataset, model-key options and page-reference checks were not the cause. The assertion was corrected.
+- **Corrected exact code/test head:** 71ec1141210c0b770eaaf09ada3d36837e216f9c — [tests workflow run 50493219389](https://github.com/snchat78-svg/AI-COMP/actions/runs/50493219389) **SUCCESS**: 759 passed, 14 warnings; API container image build also succeeded. Later changes to phase/audit notes are documentation-only.
 
 ## 7. Next gated work
 
