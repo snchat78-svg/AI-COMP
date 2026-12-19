@@ -1,0 +1,136 @@
+name: extract-rpse-gk-manual-paper
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-rpse-gk-manual-paper.yml"
+      - "docs/sources/rpse gk .pdf"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rpse-gk-manual-paper-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout uploaded paper
+        uses: actions/checkout@v4
+
+      - name: Install PDF rendering and Hindi-English OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned PDF parser
+        run: python -m pip install --disable-pip-version-check pypdf==5.1.0
+
+      - name: Extract each page and render visual review images
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib
+          import json
+          import subprocess
+          from pathlib import Path
+          from pypdf import PdfReader
+
+          source = Path("docs/sources/rpse gk .pdf")
+          out = Path("paper-extraction")
+          images = out / "page-images"
+          images.mkdir(parents=True, exist_ok=True)
+          if not source.is_file():
+              raise SystemExit(f"Missing source PDF: {source}")
+
+          payload = source.read_bytes()
+          reader = PdfReader(str(source), strict=False)
+          if reader.is_encrypted:
+              raise SystemExit("Encrypted PDF: no password was supplied.")
+          if not reader.pages:
+              raise SystemExit("PDF contains no pages.")
+
+          subprocess.run(
+              ["pdftoppm", "-r", "150", "-jpeg", "-jpegopt", "quality=85",
+               str(source), str(images / "page")],
+              check=True,
+          )
+          rendered = sorted(images.glob("page-*.jpg"))
+          if len(rendered) != len(reader.pages):
+              raise SystemExit(f"Rendered {len(rendered)} images for {len(reader.pages)} pages.")
+
+          page_records = []
+          chunks = []
+          for page_no, page in enumerate(reader.pages, start=1):
+              text = (page.extract_text() or "").strip()
+              method = "pypdf-text"
+              if len(text) < 80:
+                  image_path = rendered[page_no - 1]
+                  result = subprocess.run(
+                      ["tesseract", str(image_path), "stdout", "-l", "hin+eng", "--psm", "3"],
+                      check=True, capture_output=True, text=True,
+                  )
+                  ocr_text = result.stdout.strip()
+                  if len(ocr_text) > len(text):
+                      text = ocr_text
+                      method = "tesseract-hin+eng"
+              page_records.append({
+                  "pdf_page": page_no,
+                  "method": method,
+                  "characters": len(text),
+                  "likely_question_page": any(token in text.lower() for token in ["question", "प्रश्न", "निर्देश", "answer", "उत्तर"]),
+              })
+              chunks.append(f"\n\n===== PDF PAGE {page_no} | {method} | {len(text)} chars =====\n{text}")
+
+          (out / "all_pages.txt").write_text("".join(chunks), encoding="utf-8")
+          (out / "page_extraction_manifest.json").write_text(
+              json.dumps({
+                  "source_path": str(source),
+                  "file_name": source.name,
+                  "size_bytes": len(payload),
+                  "sha256": hashlib.sha256(payload).hexdigest(),
+                  "pdf_pages": len(reader.pages),
+                  "rendered_page_images": len(rendered),
+                  "pages": page_records,
+              }, ensure_ascii=False, indent=2),
+              encoding="utf-8",
+          )
+          print(f"PDF pages: {len(reader.pages)}")
+          print(f"PDF SHA-256: {hashlib.sha256(payload).hexdigest()}")
+          print(f"Rendered page images: {len(rendered)}")
+          print(f"Text/OCR records: {len(page_records)}")
+          print(f"Total extracted characters: {sum(item['characters'] for item in page_records)}")
+          PY
+
+      - name: Upload extraction text, manifest and rendered pages
+        uses: actions/upload-artifact@v4
+        with:
+          name: rpse-gk-paper-text-and-page-images
+          path: |
+            paper-extraction/all_pages.txt
+            paper-extraction/page_extraction_manifest.json
+            paper-extraction/page-images/*.jpg
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Publish extraction summary
+        if: always()
+        run: |
+          {
+            echo "## RPSE/RPSC GK manual paper extraction"
+            echo
+            echo "Source: docs/sources/rpse gk .pdf"
+            echo "The artifact contains page-wise text/OCR, the SHA-256 manifest and rendered page images."
+            echo "Extraction is evidence only; answers/topic mappings still require review and must not be auto-promoted to verified Previous Exam."
+          } >> "$GITHUB_STEP_SUMMARY"
