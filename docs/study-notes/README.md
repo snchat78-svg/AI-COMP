@@ -575,3 +575,10 @@ The catalogue has 137 concepts: 35 candidate-bearing and 102 still empty. Every 
 - स्रोत: मूल PDF पृ.69–91 / मुद्रित पृ.63–85; SHA-256 `4835aaa8f21359c9bd8bc3a4ae8da10cb9ef9704afc1a8cfd3c6796a3329eebb`.
 - IDs `RKJ10P2-491–676`; 15 canonical concepts; नौ नए subtopics मौजूदा History topic groups में जोड़े गए। सभी NEEDS_REVIEW.
 - Exact-source extraction/render [run 49802917594](https://github.com/snchat78-svg/AI-COMP/actions/runs/49802917594); 23 page images और exercise answer-key check complete.
+
+## RPSC Senior Teacher 2025 — GK Group-D (16 July 2026)
+
+- Hindi topic-wise questions and solutions: [RPSC Senior Teacher GK Group-D](hindi/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_QA.md) — 100 question candidates, all NEEDS_REVIEW.
+- Machine-readable Previous Year Paper ledger: [candidate JSON](../sources/manual-paper-intake/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_CANDIDATES.json).
+- Intake audit: [source, key discrepancies and gates](RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_INGESTION_AUDIT_2026-12-19.md).
+- The source PDF remains at `docs/sources/rpse gk .pdf`. No live DB write or learner-facing Previous Exam import has occurred.
