@@ -498,3 +498,22 @@ Book Chapter 2 now holds 358 primary Hindi Q&A drafts in one parent file: Kaliba
 
 - [Language, Tribes & Traditions](rajasthan-art-culture/language-tribes-and-traditions.md): dialect and official-list classification drafts; no unsupported cultural generalisations.
 - [Public Finance](rajasthan-economy/public-finance.md): Finance Department definitions and FY 2026–27 B.E. estimates.
+
+
+## 2026-12-19 — RPSC JLO Paper-IV topic-mapping overlay (proposed seed additions)
+
+RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025, Paper-IV includes Hindi questions 1–75 and English questions 76–150. The question-wise map and model-key answer notes are recorded separately in:
+- `hindi/RPSC_JLO_2025_PAPER_IV_TOPICWISE_QA.md`
+- `english/RPSC_JLO_2025_PAPER_IV_TOPICWISE_QA.md`
+- Machine-readable source-linked records: `../sources/manual-paper-intake/RPSC_JLO_2025_PAPER_IV_TOPICWISE_CANDIDATES.json`
+
+The following topic nodes are needed to represent questions actually present in this Paper-IV syllabus. They are **proposed catalogue additions only**, and must not be treated as live/API-selectable concepts until a separately reviewed seed migration is approved and applied:
+
+| Subject | Main topic | Proposed subtopic | Proposed stable concept ID | Question references |
+|---|---|---|---|---|
+| हिंदी भाषा | व्याकरण | अव्यय एवं उसके भेद | `catalog.hindi_grammar_avyay` | 5, 61, 62, 70 |
+| हिंदी भाषा | भाषा-प्रयोग एवं साहित्य | विराम-चिह्न | `catalog.hindi_usage_and_literature_punctuation_marks` | 3, 7, 44, 54, 73 |
+| हिंदी भाषा | शब्द-भंडार | पारिभाषिक शब्दावली | `catalog.hindi_vocabulary_technical_terminology` | 26, 38, 41, 68, 69 |
+| अंग्रेज़ी भाषा | व्याकरण | Determiners | `catalog.english_grammar_determiners` | 86, 90, 94, 102, 111, 115, 127, 137, 141–143, 147 |
+
+**Boundary:** these four proposed nodes support the Paper-IV mapping; they do not expand or silently rewrite the existing approved 5-subject Rajasthan offline catalogue. RPSC exam-specific applicability belongs to this paper mapping, not to every recruitment profile. See the machine-readable dataset for each question's existing/proposed taxonomy status, page locator and model-key option number.
