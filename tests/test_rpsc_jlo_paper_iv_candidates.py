@@ -104,7 +104,7 @@ def test_proposed_taxonomy_nodes_are_not_misrepresented_as_live_concepts() -> No
     proposed = {
         row["canonical_concept_id"]
         for row in records
-        if row["taxonomy_status"] == "PROPOSED_CONCEPT_REQUIRES_DB_SEED"
+        if row["taxonomy_status"] == "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED"
     }
     assert proposed == {
         "catalog.hindi_grammar_avyay",
@@ -113,7 +113,7 @@ def test_proposed_taxonomy_nodes_are_not_misrepresented_as_live_concepts() -> No
         "catalog.english_grammar_determiners",
     }
     assert all(
-        row["taxonomy_status"] == "PROPOSED_CONCEPT_REQUIRES_DB_SEED"
+        row["taxonomy_status"] == "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED"
         for row in records
         if row["canonical_concept_id"] in proposed
     )
