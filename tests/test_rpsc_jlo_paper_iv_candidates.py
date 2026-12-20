@@ -93,6 +93,10 @@ def test_every_answer_matches_the_rpsc_official_model_key_and_has_page_provenanc
         assert row["question_summary_hi"].strip(), number
         assert row["answer_in_hindi"].strip(), number
         assert re.search(r"[\u0900-\u097F]", row["answer_in_hindi"]), number
+        if row["language"] == "English":
+            selected_hindi_option = row["options_hi"][expected_option - 1]["text"]
+            assert row["answer_in_hindi"] == f"विकल्प {expected_option} — {selected_hindi_option}", number
+            assert row["answer_model_key_text_original"].strip(), number
 
 
 def test_proposed_taxonomy_nodes_are_not_misrepresented_as_live_concepts() -> None:
