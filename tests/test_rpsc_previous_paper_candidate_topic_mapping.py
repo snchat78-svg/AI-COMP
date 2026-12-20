@@ -49,6 +49,8 @@ def test_all_250_source_questions_have_canonical_subject_topic_subtopic_mappings
             row["canonical_subtopic"],
         ) == seeded[concept_id], row["record_id"]
         assert row["canonical_mapping_status"] == "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+        assert all(related in seeded for related in row.get("related_concept_ids", []))
+        assert row["canonical_concept_id"] not in row.get("related_concept_ids", [])
         assert row["candidate_status"] == "NEEDS_REVIEW"
         assert row["previous_year_paper_lane"] == (
             "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM"
