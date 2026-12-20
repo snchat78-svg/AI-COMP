@@ -945,7 +945,7 @@ void main() {
         ],
       ),
     ));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('राजस्थान इतिहास'));
 
     expect(find.text('Previous Exam Papers'), findsOneWidget);
     expect(find.text('राजस्थान इतिहास'), findsOneWidget);
