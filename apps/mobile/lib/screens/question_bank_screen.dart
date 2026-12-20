@@ -1286,7 +1286,7 @@ class _PreviousExamSubjectsScreenState extends State<PreviousExamSubjectsScreen>
         future: _subjectsFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
+            return const Center(child: Text('पुराने प्रश्नों के विषय लोड हो रहे हैं…'));
           }
           final subjects = snapshot.data ?? widget.subjects;
           if (subjects.isEmpty) {
