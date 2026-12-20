@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:ai_comp_mobile/data/local_previous_paper_candidates.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
   test('bundled RPSC previous-paper candidates contain 250 mapped review-only MCQs', () async {
