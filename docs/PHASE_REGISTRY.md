@@ -1,3 +1,13 @@
+## 2026-12-20 — Senior Teacher Q1–Q100 full Hindi text/options batch
+
+- Added full Hindi stem plus four answer options for all 100 RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I General Knowledge (Group-D), booklet SST-26 / code OD questions to `docs/sources/manual-paper-intake/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_CANDIDATES.json`.
+- Preserved question number, exam/year/paper, PDF page, existing topic/subtopic labels and the already recorded model-key answer candidate. Every row remains `NEEDS_REVIEW` with `VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW`; no live DB or verified-history import.
+- Independent taxonomy is not complete: canonical concept IDs remain null pending multi-subject GK/Educational Psychology catalogue review. This is not yet the learner-facing Previous Exam list.
+- Source page recheck corrected Q53 option 2 wording. Q100 answer note conflicts with the option text selected by the model-key candidate; the record is explicitly flagged for answer adjudication, and no option/answer was silently changed.
+- CI status for the preceding code/data head is being tracked separately; this content-only update also requires the next exact-head tests.
+- **NEXT ACTION:** independently proofread all 100 transcribed stems/options, resolve flagged answer/explanation issues, approve canonical topic taxonomy, and then start JLO Paper-IV Q1–Q150 full text/options extraction (Hindi translation for English-language questions).
+
+---
 ## 2026-12-20 — Text-first PYQ correction and learner PDF fallback removal
 
 - User requirement reconfirmed: do not show whole-paper PDF/answer-key PDF links as the learner-facing answer. Extract the question paper into Hindi question + options + Hindi answer records, each linked to exact exam/recruitment/year/paper/shift/question number/page and one canonical topic/subtopic.
