@@ -3312,7 +3312,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=12",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "दिए गए passive वाक्य का active voice रूप।"
+      "question_summary_hi": "दिए गए passive वाक्य का active voice रूप।",
+      "question_text_en": "Transform the given sentence into active voice. Choose from the options given — This speed limit is to be introduced gradually.",
+      "question_text_hi": "दिए गए वाक्य को कर्तृवाच्य में बदलिए। मूल वाक्य: “This speed limit is to be introduced gradually.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The authorities are to be introduced this speed limit gradually."
+        },
+        {
+          "key": "2",
+          "text": "The authorities are to introduce this speed limit gradually."
+        },
+        {
+          "key": "3",
+          "text": "This speed limit is to introduced gradually."
+        },
+        {
+          "key": "4",
+          "text": "The authorities introduce this speed limit gradually."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अधिकारियों को यह गति-सीमा धीरे-धीरे लागू किया जाना है।"
+        },
+        {
+          "key": "2",
+          "text": "अधिकारियों को यह गति-सीमा धीरे-धीरे लागू करनी है।"
+        },
+        {
+          "key": "3",
+          "text": "इस गति-सीमा को धीरे-धीरे लागू किया जाना है।"
+        },
+        {
+          "key": "4",
+          "text": "अधिकारी यह गति-सीमा धीरे-धीरे लागू करते हैं।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 76, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-077",
@@ -3332,7 +3375,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=12",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Smoke filled the room’ का passive रूप।"
+      "question_summary_hi": "‘Smoke filled the room’ का passive रूप।",
+      "question_text_en": "Choose the correct passive of the given sentence — Smoke filled the room.",
+      "question_text_hi": "दिए गए वाक्य का सही कर्मवाच्य चुनिए। मूल वाक्य: “Smoke filled the room.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Smoke in the room had been filled."
+        },
+        {
+          "key": "2",
+          "text": "The room filled in smoke."
+        },
+        {
+          "key": "3",
+          "text": "The room was being filled by smoke."
+        },
+        {
+          "key": "4",
+          "text": "The room was filled with smoke."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कमरे में धुआँ भर दिया गया था।"
+        },
+        {
+          "key": "2",
+          "text": "कमरा धुएँ से भर गया।"
+        },
+        {
+          "key": "3",
+          "text": "कमरा धुएँ से भरा जा रहा था।"
+        },
+        {
+          "key": "4",
+          "text": "कमरा धुएँ से भर गया था।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 77, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-078",
@@ -3352,7 +3438,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=12",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘I’d like someone to clear away this rubbish’ का passive रूप।"
+      "question_summary_hi": "‘I’d like someone to clear away this rubbish’ का passive रूप।",
+      "question_text_en": "Select the correct passive voice option — I’d like someone to clear away this rubbish.",
+      "question_text_hi": "वाक्य को सही कर्मवाच्य में बदलिए। मूल वाक्य: “I’d like someone to clear away this rubbish.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "I will like if this rubbish would be cleared away."
+        },
+        {
+          "key": "2",
+          "text": "I’d like this rubbish to be cleared away."
+        },
+        {
+          "key": "3",
+          "text": "I’d like the rubbish should be cleared away."
+        },
+        {
+          "key": "4",
+          "text": "I’d like to clear away this rubbish."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मुझे अच्छा लगेगा यदि यह कचरा हटाया जाए।"
+        },
+        {
+          "key": "2",
+          "text": "मैं चाहूँगा कि यह कचरा हटा दिया जाए।"
+        },
+        {
+          "key": "3",
+          "text": "मैं चाहूँगा कि कचरा हटाया जाना चाहिए।"
+        },
+        {
+          "key": "4",
+          "text": "मैं यह कचरा हटाना चाहूँगा।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 78, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-079",
@@ -3372,7 +3501,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=12",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘The committee agreed to support the idea’ का passive रूप।"
+      "question_summary_hi": "‘The committee agreed to support the idea’ का passive रूप।",
+      "question_text_en": "Choose the appropriate passive voice transform — The committee agreed to support the idea.",
+      "question_text_hi": "दिए गए वाक्य का उचित कर्मवाच्य रूप चुनिए। मूल वाक्य: “The committee agreed to support the idea.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It would be agreed by the committee to support the idea."
+        },
+        {
+          "key": "2",
+          "text": "It is agreed to support the idea."
+        },
+        {
+          "key": "3",
+          "text": "It was agreed that the idea will have to be supported."
+        },
+        {
+          "key": "4",
+          "text": "It was agreed to support the idea."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "समिति द्वारा विचार का समर्थन करने पर सहमति व्यक्त की जाएगी।"
+        },
+        {
+          "key": "2",
+          "text": "विचार का समर्थन करने पर सहमति है।"
+        },
+        {
+          "key": "3",
+          "text": "यह सहमति हुई कि विचार का समर्थन करना होगा।"
+        },
+        {
+          "key": "4",
+          "text": "विचार का समर्थन करने पर सहमति व्यक्त की गई।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 79, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-080",
@@ -3392,7 +3564,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=12",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘These TV sets are made by a Japanese firm’ का active रूप।"
+      "question_summary_hi": "‘These TV sets are made by a Japanese firm’ का active रूप।",
+      "question_text_en": "Choose the correct active voice transform — These TV sets are made by a Japanese firm.",
+      "question_text_hi": "दिए गए वाक्य का सही कर्तृवाच्य रूप चुनिए। मूल वाक्य: “These TV sets are made by a Japanese firm.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A Japanese firm made these TV sets."
+        },
+        {
+          "key": "2",
+          "text": "These TV sets are being made by a Japanese firm."
+        },
+        {
+          "key": "3",
+          "text": "The Japanese firm has made these TV sets."
+        },
+        {
+          "key": "4",
+          "text": "A Japanese firm makes these TV sets."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एक जापानी कंपनी ने ये टीवी सेट बनाए।"
+        },
+        {
+          "key": "2",
+          "text": "ये टीवी सेट एक जापानी कंपनी द्वारा बनाए जा रहे हैं।"
+        },
+        {
+          "key": "3",
+          "text": "जापानी कंपनी ने ये टीवी सेट बनाए हैं।"
+        },
+        {
+          "key": "4",
+          "text": "एक जापानी कंपनी ये टीवी सेट बनाती है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 80, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-081",
@@ -3412,7 +3627,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=13",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "चार phrasal verbs को उनके अर्थों से मिलाना।"
+      "question_summary_hi": "चार phrasal verbs को उनके अर्थों से मिलाना।",
+      "question_text_en": "Match List I with List II and select the correct option: (A) come round; (B) carry on; (C) go back on; (D) set in. Meanings: (i) break a promise; (ii) regain consciousness; (iii) begin (of bad weather/habits etc.); (iv) continue work.",
+      "question_text_hi": "सूची-I के अंग्रेज़ी वाक्यांशों का सूची-II में दिए अर्थों से मिलान करके सही कूट चुनिए। मूल वाक्यांश और अर्थ नीचे अंग्रेज़ी में दिए हैं।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(iii), (B)-(iv), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(ii), (C)-(i), (D)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(ii), (B)-(iv), (C)-(iii), (D)-(i)"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-आरंभ होना; B-काम जारी रखना; C-वादा तोड़ना; D-होश में आना।"
+        },
+        {
+          "key": "2",
+          "text": "A-होश में आना; B-काम जारी रखना; C-वादा तोड़ना; D-खराब मौसम/आदत आदि शुरू होना।"
+        },
+        {
+          "key": "3",
+          "text": "A-काम जारी रखना; B-होश में आना; C-वादा तोड़ना; D-खराब मौसम/आदत आदि शुरू होना।"
+        },
+        {
+          "key": "4",
+          "text": "A-होश में आना; B-काम जारी रखना; C-खराब मौसम/आदत आदि शुरू होना; D-वादा तोड़ना।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 81, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-082",
@@ -3432,7 +3690,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=13",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘If he ___, he’ll get there in time’ में सही verb form।"
+      "question_summary_hi": "‘If he ___, he’ll get there in time’ में सही verb form।",
+      "question_text_en": "Fill in the blank with the correct verb form — If he ........ he’ll get there in time.",
+      "question_text_hi": "सही क्रिया-रूप से रिक्त स्थान भरिए। मूल वाक्य: “If he ........ he’ll get there in time.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "walked"
+        },
+        {
+          "key": "2",
+          "text": "would walk"
+        },
+        {
+          "key": "3",
+          "text": "walks"
+        },
+        {
+          "key": "4",
+          "text": "was walking"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चलता (भूतकाल)"
+        },
+        {
+          "key": "2",
+          "text": "चलेगा"
+        },
+        {
+          "key": "3",
+          "text": "चलता है"
+        },
+        {
+          "key": "4",
+          "text": "चल रहा था"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 82, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-083",
@@ -3452,7 +3753,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=13",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘It is unpleasant if someone laughs at you’ का passive रूप।"
+      "question_summary_hi": "‘It is unpleasant if someone laughs at you’ का passive रूप।",
+      "question_text_en": "Transform the following sentence into passive voice — It is unpleasant if someone laughs at you.",
+      "question_text_hi": "दिए गए वाक्य को कर्मवाच्य में बदलिए। मूल वाक्य: “It is unpleasant if someone laughs at you.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It is unpleasant to laugh at."
+        },
+        {
+          "key": "2",
+          "text": "If you are being laughed, it is unpleasant."
+        },
+        {
+          "key": "3",
+          "text": "If you are being laughed at, is unpleasant."
+        },
+        {
+          "key": "4",
+          "text": "Being laughed at is unpleasant."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हँसी उड़ाया जाना अप्रिय है।"
+        },
+        {
+          "key": "2",
+          "text": "यदि आप पर हँसा जा रहा हो, तो यह अप्रिय है।"
+        },
+        {
+          "key": "3",
+          "text": "यदि आपका मज़ाक उड़ाया जा रहा हो, तो अप्रिय है।"
+        },
+        {
+          "key": "4",
+          "text": "आप पर हँसा जाना अप्रिय है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 83, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-084",
@@ -3472,7 +3816,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=13",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘She has been invited to the party’ का active रूप।"
+      "question_summary_hi": "‘She has been invited to the party’ का active रूप।",
+      "question_text_en": "Choose the correct active voice — She has been invited to the party.",
+      "question_text_hi": "दिए गए वाक्य का सही कर्तृवाच्य रूप चुनिए। मूल वाक्य: “She has been invited to the party.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Someone has invited her to the party."
+        },
+        {
+          "key": "2",
+          "text": "Someone invited her to the party."
+        },
+        {
+          "key": "3",
+          "text": "People had invited her to the party."
+        },
+        {
+          "key": "4",
+          "text": "Someone invites her to the party."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "किसी ने उसे पार्टी में आमंत्रित किया है।"
+        },
+        {
+          "key": "2",
+          "text": "किसी ने उसे पार्टी में आमंत्रित किया।"
+        },
+        {
+          "key": "3",
+          "text": "लोगों ने उसे पार्टी में आमंत्रित किया था।"
+        },
+        {
+          "key": "4",
+          "text": "कोई उसे पार्टी में आमंत्रित करता है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 84, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-085",
@@ -3492,7 +3879,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=13",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "परदे वाले वाक्य में उपयुक्त coordinating conjunction।"
+      "question_summary_hi": "परदे वाले वाक्य में उपयुक्त coordinating conjunction।",
+      "question_text_en": "Choose the correct coordinator — Did you buy those curtains .......... do you make your own?",
+      "question_text_hi": "वाक्य को पूरा करने के लिए सही समुच्चयबोधक चुनिए। मूल वाक्य: “Did you buy those curtains .......... do you make your own?”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "but"
+        },
+        {
+          "key": "2",
+          "text": "unless"
+        },
+        {
+          "key": "3",
+          "text": "or"
+        },
+        {
+          "key": "4",
+          "text": "and"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लेकिन"
+        },
+        {
+          "key": "2",
+          "text": "जब तक नहीं"
+        },
+        {
+          "key": "3",
+          "text": "या"
+        },
+        {
+          "key": "4",
+          "text": "और"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 85, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-086",
@@ -3512,7 +3942,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=13",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "तीन वाक्यों में determiner के सही प्रयोग का चयन।"
+      "question_summary_hi": "तीन वाक्यों में determiner के सही प्रयोग का चयन।",
+      "question_text_en": "Read the sentences and choose the ones with the correct use of determiners: (i) There was a man in the lift. (ii) I wish I’d brought an umbrella. (iii) All doctor would say she didn’t know what she was doing.",
+      "question_text_hi": "नीचे दिए वाक्यों में निर्धारकों (Determiners) का सही प्रयोग पहचानिए। मूल अंग्रेज़ी वाक्य सुरक्षित रखे गए हैं।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (ii) is correct."
+        },
+        {
+          "key": "2",
+          "text": "(ii) and (iii) are correct."
+        },
+        {
+          "key": "3",
+          "text": "Only (i) is correct."
+        },
+        {
+          "key": "4",
+          "text": "(i) and (ii) are correct."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (ii) सही है।"
+        },
+        {
+          "key": "2",
+          "text": "(ii) और (iii) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "(i) और (ii) सही हैं।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 86, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-087",
@@ -3532,7 +4005,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=14",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Let’s not say anything…’ का indirect speech रूप।"
+      "question_summary_hi": "‘Let’s not say anything…’ का indirect speech रूप।",
+      "question_text_en": "Transform the following sentence from direct speech into indirect speech — He said, “Let’s not say anything about it till we hear more facts.”",
+      "question_text_hi": "प्रत्यक्ष कथन को अप्रत्यक्ष कथन में बदलिए। मूल कथन: “Let’s not say anything about it till we hear more facts.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He suggested that they should not say anything till they heard more facts."
+        },
+        {
+          "key": "2",
+          "text": "He requested not to say anything about it till they hear more facts."
+        },
+        {
+          "key": "3",
+          "text": "He suggested that they would not say anything till they hear more facts."
+        },
+        {
+          "key": "4",
+          "text": "He suggested that they should not say anything about facts."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने सुझाव दिया कि अधिक तथ्य सुनने तक उन्हें इस बारे में कुछ नहीं कहना चाहिए।"
+        },
+        {
+          "key": "2",
+          "text": "उसने अनुरोध किया कि अधिक तथ्य सुनने तक इस बारे में कुछ न कहा जाए।"
+        },
+        {
+          "key": "3",
+          "text": "उसने सुझाव दिया कि अधिक तथ्य सुनने तक वे कुछ नहीं कहेंगे।"
+        },
+        {
+          "key": "4",
+          "text": "उसने सुझाव दिया कि उन्हें तथ्यों के बारे में कुछ नहीं कहना चाहिए।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 87, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-088",
@@ -3552,7 +4068,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=14",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Gild the lily’ मुहावरे का अर्थ।"
+      "question_summary_hi": "‘Gild the lily’ मुहावरे का अर्थ।",
+      "question_text_en": "Choose the correct meaning of the idiom — Gild the lily.",
+      "question_text_hi": "‘Gild the lily’ मुहावरे का सही अर्थ चुनिए।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "to preserve a flower in a book."
+        },
+        {
+          "key": "2",
+          "text": "to destroy something valuable by accident."
+        },
+        {
+          "key": "3",
+          "text": "to improve or decorate something that is already perfect and therefore spoil it."
+        },
+        {
+          "key": "4",
+          "text": "to decorate a flower to make it more beautiful."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "किसी फूल को पुस्तक में सुरक्षित रखना।"
+        },
+        {
+          "key": "2",
+          "text": "किसी मूल्यवान चीज़ को गलती से नष्ट कर देना।"
+        },
+        {
+          "key": "3",
+          "text": "जो चीज़ पहले से पूर्ण/सुंदर हो उसे और सजाने-सुधारने की कोशिश करके बिगाड़ देना।"
+        },
+        {
+          "key": "4",
+          "text": "फूल को अधिक सुंदर बनाने के लिए सजाना।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 88, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-089",
@@ -3572,7 +4131,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=14",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Don’t come tomorrow…’ का indirect speech रूप।"
+      "question_summary_hi": "‘Don’t come tomorrow…’ का indirect speech रूप।",
+      "question_text_en": "Transform the following sentence from direct to indirect speech — He said, “Don’t come tomorrow as I won’t be here.”",
+      "question_text_hi": "प्रत्यक्ष कथन को अप्रत्यक्ष कथन में बदलिए। मूल कथन: “Don’t come tomorrow as I won’t be here.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He told her if she didn’t come the next day as he wouldn’t be there."
+        },
+        {
+          "key": "2",
+          "text": "He told her not to come the next day as he wouldn’t be there."
+        },
+        {
+          "key": "3",
+          "text": "He told her not to come that day as she wouldn’t be there."
+        },
+        {
+          "key": "4",
+          "text": "He told her to not come the next day as I wouldn’t be there."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने उससे कहा कि यदि वह अगले दिन नहीं आएगी, तो वह वहाँ नहीं होगा।"
+        },
+        {
+          "key": "2",
+          "text": "उसने उससे कहा कि अगले दिन न आए, क्योंकि वह वहाँ नहीं होगा।"
+        },
+        {
+          "key": "3",
+          "text": "उसने उससे कहा कि उस दिन न आए, क्योंकि वह वहाँ नहीं होगी।"
+        },
+        {
+          "key": "4",
+          "text": "उसने उससे कहा कि अगले दिन न आए, क्योंकि मैं वहाँ नहीं होऊँगा।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 89, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-090",
@@ -3592,7 +4194,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=14",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "photographs वाले वाक्य में सही determiners।"
+      "question_summary_hi": "photographs वाले वाक्य में सही determiners।",
+      "question_text_en": "Fill in the blanks with the correct determiners — I did not take .......... photographs but Ann took ..........",
+      "question_text_hi": "सही निर्धारकों से रिक्त स्थान भरिए। मूल वाक्य: “I did not take .......... photographs but Ann took ..........”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "any, any"
+        },
+        {
+          "key": "2",
+          "text": "some, any"
+        },
+        {
+          "key": "3",
+          "text": "the few, some"
+        },
+        {
+          "key": "4",
+          "text": "any, some"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोई नहीं, कोई नहीं"
+        },
+        {
+          "key": "2",
+          "text": "कुछ, कोई"
+        },
+        {
+          "key": "3",
+          "text": "कुछ गिने-चुने, कुछ"
+        },
+        {
+          "key": "4",
+          "text": "कोई नहीं, कुछ"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 90, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-091",
@@ -3612,7 +4257,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=14",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘It’s time the children ___ in bed’ में सही verb form।"
+      "question_summary_hi": "‘It’s time the children ___ in bed’ में सही verb form।",
+      "question_text_en": "Fill in the blank with the correct tense — It’s time the children ............ in bed.",
+      "question_text_hi": "सही काल-रूप से रिक्त स्थान भरिए। मूल वाक्य: “It’s time the children ............ in bed.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "are"
+        },
+        {
+          "key": "2",
+          "text": "were"
+        },
+        {
+          "key": "3",
+          "text": "were been"
+        },
+        {
+          "key": "4",
+          "text": "had been"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हैं"
+        },
+        {
+          "key": "2",
+          "text": "होते/हो जाएँ (भूतकाल रूप)"
+        },
+        {
+          "key": "3",
+          "text": "हो चुके थे"
+        },
+        {
+          "key": "4",
+          "text": "रहे थे"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 91, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-092",
@@ -3632,7 +4320,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=14",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Who wrote it?’ का passive रूप।"
+      "question_summary_hi": "‘Who wrote it?’ का passive रूप।",
+      "question_text_en": "Choose the correct passive transform — Who wrote it?",
+      "question_text_hi": "दिए गए प्रश्न का सही कर्मवाच्य रूप चुनिए। मूल प्रश्न: “Who wrote it?”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "By whom it was written?"
+        },
+        {
+          "key": "2",
+          "text": "Who was it written by?"
+        },
+        {
+          "key": "3",
+          "text": "Who it was written by?"
+        },
+        {
+          "key": "4",
+          "text": "It had been written by who?"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह किसके द्वारा लिखा गया था? (अशुद्ध शब्द-क्रम)"
+        },
+        {
+          "key": "2",
+          "text": "यह किसके द्वारा लिखा गया था?"
+        },
+        {
+          "key": "3",
+          "text": "यह किसके द्वारा लिखा गया था? (अशुद्ध शब्द-क्रम)"
+        },
+        {
+          "key": "4",
+          "text": "यह किसके द्वारा लिखा गया था? (अशुद्ध प्रश्न-रचना)"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 92, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-093",
@@ -3652,7 +4383,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘He ___ sad’ में सही verb form।"
+      "question_summary_hi": "‘He ___ sad’ में सही verb form।",
+      "question_text_en": "Fill in the blank with the correct tense — He ............ sad.",
+      "question_text_hi": "सही काल-रूप से रिक्त स्थान भरिए। मूल वाक्य: “He ............ sad.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "has been seeming"
+        },
+        {
+          "key": "2",
+          "text": "seems"
+        },
+        {
+          "key": "3",
+          "text": "was seeming"
+        },
+        {
+          "key": "4",
+          "text": "is seeming"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दिखाई देता रहा है"
+        },
+        {
+          "key": "2",
+          "text": "दिखाई देता है / लगता है"
+        },
+        {
+          "key": "3",
+          "text": "दिखाई दे रहा था"
+        },
+        {
+          "key": "4",
+          "text": "दिखाई दे रहा है"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 93, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-094",
@@ -3672,7 +4446,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "dishwasher/electricity वाले वाक्य में उपयुक्त मात्रा-सूचक पद।"
+      "question_summary_hi": "dishwasher/electricity वाले वाक्य में उपयुक्त मात्रा-सूचक पद।",
+      "question_text_en": "Choose the appropriate determiners — A dishwasher uses ........ amount of electricity. (i) a huge (ii) a large (iii) more (iv) a tremendous.",
+      "question_text_hi": "उचित निर्धारक चुनिए। वाक्य: “A dishwasher uses ........ amount of electricity.” (i) बहुत अधिक (a huge), (ii) बड़ी (a large), (iii) अधिक (more), (iv) बहुत विशाल (a tremendous)।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i), (ii) and (iv) are correct"
+        },
+        {
+          "key": "2",
+          "text": "(i) and (ii) are correct"
+        },
+        {
+          "key": "3",
+          "text": "(ii) and (iii) are correct"
+        },
+        {
+          "key": "4",
+          "text": "(i), (ii), (iii) and (iv) are correct"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i), (ii) और (iv) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(i) और (ii) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "(ii) और (iii) सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "(i), (ii), (iii) और (iv) सभी सही हैं।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 94, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-095",
@@ -3692,7 +4509,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Let’s wait till he finishes his work’ वाला सही वाक्य।"
+      "question_summary_hi": "‘Let’s wait till he finishes his work’ वाला सही वाक्य।",
+      "question_text_en": "Which one of the following sentences is correct?",
+      "question_text_hi": "निम्नलिखित में से कौन-सा वाक्य सही है?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Let’s wait until he will finish his work."
+        },
+        {
+          "key": "2",
+          "text": "Let’s wait until he would finish his work."
+        },
+        {
+          "key": "3",
+          "text": "Let’s wait till he finished his work."
+        },
+        {
+          "key": "4",
+          "text": "Let’s wait till he finishes his work."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चलो तब तक प्रतीक्षा करें जब तक वह अपना काम पूरा करेगा।"
+        },
+        {
+          "key": "2",
+          "text": "चलो तब तक प्रतीक्षा करें जब तक वह अपना काम पूरा करता।"
+        },
+        {
+          "key": "3",
+          "text": "चलो तब तक प्रतीक्षा करें जब तक उसने काम पूरा किया।"
+        },
+        {
+          "key": "4",
+          "text": "चलो तब तक प्रतीक्षा करें जब तक वह अपना काम पूरा कर ले।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 95, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-096",
@@ -3712,7 +4572,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "चार वर्ष पूरे होने तक अध्ययन की अवधि बताने वाला सही रूप।"
+      "question_summary_hi": "चार वर्ष पूरे होने तक अध्ययन की अवधि बताने वाला सही रूप।",
+      "question_text_en": "Choose the correct verb form — When George gets his degree, he ........ studying for four years.",
+      "question_text_hi": "सही क्रिया-रूप चुनिए। मूल वाक्य: “When George gets his degree, he ........ studying for four years.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "will be"
+        },
+        {
+          "key": "2",
+          "text": "has been"
+        },
+        {
+          "key": "3",
+          "text": "will have been"
+        },
+        {
+          "key": "4",
+          "text": "had been"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "होगा"
+        },
+        {
+          "key": "2",
+          "text": "रहा है"
+        },
+        {
+          "key": "3",
+          "text": "चार वर्षों से पढ़ाई करता आ रहा होगा"
+        },
+        {
+          "key": "4",
+          "text": "रहा था"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 96, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-097",
@@ -3732,7 +4635,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘He asked her if she liked it…’ का direct speech रूप।"
+      "question_summary_hi": "‘He asked her if she liked it…’ का direct speech रूप।",
+      "question_text_en": "Choose the correct direct speech transform — He asked her if she liked it and she said that she did.",
+      "question_text_hi": "अप्रत्यक्ष कथन को प्रत्यक्ष कथन में बदलिए। मूल वाक्य: “He asked her if she liked it and she said that she did.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He said, “Does she like it?” He said, “Yes”."
+        },
+        {
+          "key": "2",
+          "text": "He said, “Did you like it?” She said, “Yes”."
+        },
+        {
+          "key": "3",
+          "text": "He said, “Do you like it?” She said, “Yes”."
+        },
+        {
+          "key": "4",
+          "text": "He said, “Do I like it?” I said, “Yes”."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने कहा, “क्या उसे यह पसंद है?” उसने कहा, “हाँ।”"
+        },
+        {
+          "key": "2",
+          "text": "उसने कहा, “क्या तुम्हें यह पसंद आया?” उसने कहा, “हाँ।”"
+        },
+        {
+          "key": "3",
+          "text": "उसने कहा, “क्या तुम्हें यह पसंद है?” उसने कहा, “हाँ।”"
+        },
+        {
+          "key": "4",
+          "text": "उसने कहा, “क्या मुझे यह पसंद है?” मैंने कहा, “हाँ।”"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 97, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-098",
@@ -3752,7 +4698,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘He was found guilty ___ he was punished’ में सही जोड़ने वाला पद।"
+      "question_summary_hi": "‘He was found guilty ___ he was punished’ में सही जोड़ने वाला पद।",
+      "question_text_en": "Fill in the blank with the correct option — He was found guilty ............ he was punished.",
+      "question_text_hi": "सही विकल्प से रिक्त स्थान भरिए। मूल वाक्य: “He was found guilty ............ he was punished.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "for"
+        },
+        {
+          "key": "2",
+          "text": "because"
+        },
+        {
+          "key": "3",
+          "text": "yet"
+        },
+        {
+          "key": "4",
+          "text": "therefore"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "क्योंकि/के लिए"
+        },
+        {
+          "key": "2",
+          "text": "क्योंकि"
+        },
+        {
+          "key": "3",
+          "text": "फिर भी"
+        },
+        {
+          "key": "4",
+          "text": "इसलिए"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 98, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-099",
@@ -3772,7 +4761,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Do you know the doctor?’ का indirect speech रूप।"
+      "question_summary_hi": "‘Do you know the doctor?’ का indirect speech रूप।",
+      "question_text_en": "Choose the correct indirect speech — She said to me, “Do you know the doctor?”",
+      "question_text_hi": "प्रत्यक्ष कथन को अप्रत्यक्ष कथन में बदलिए। मूल कथन: “She said to me, ‘Do you know the doctor?’”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "She asked me if I had known the doctor."
+        },
+        {
+          "key": "2",
+          "text": "She asked me if I knew the doctor."
+        },
+        {
+          "key": "3",
+          "text": "She asked me whether you knew the doctor."
+        },
+        {
+          "key": "4",
+          "text": "She asked me if the doctor is known to me."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने मुझसे पूछा कि क्या मैं डॉक्टर को पहले से जानता था।"
+        },
+        {
+          "key": "2",
+          "text": "उसने मुझसे पूछा कि क्या मैं डॉक्टर को जानता हूँ/था।"
+        },
+        {
+          "key": "3",
+          "text": "उसने मुझसे पूछा कि क्या तुम डॉक्टर को जानते थे।"
+        },
+        {
+          "key": "4",
+          "text": "उसने मुझसे पूछा कि क्या डॉक्टर मेरे द्वारा जाना जाता है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 99, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-100",
@@ -3792,7 +4824,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘out of her mind with grief’ के समान अर्थ वाला idiom।"
+      "question_summary_hi": "‘out of her mind with grief’ के समान अर्थ वाला idiom।",
+      "question_text_en": "Replace the underlined expression with the correct option — When I saw her, she was out of her mind with grief.",
+      "question_text_hi": "रेखांकित मुहावरेदार अभिव्यक्ति का उपयुक्त विकल्प चुनिए। मूल वाक्य: “When I saw her, she was out of her mind with grief.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "hand in glove"
+        },
+        {
+          "key": "2",
+          "text": "beside herself"
+        },
+        {
+          "key": "3",
+          "text": "heart and soul"
+        },
+        {
+          "key": "4",
+          "text": "besides herself"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मिलीभगत में"
+        },
+        {
+          "key": "2",
+          "text": "दुःख से आपे से बाहर / अत्यंत व्याकुल"
+        },
+        {
+          "key": "3",
+          "text": "पूरे मन से"
+        },
+        {
+          "key": "4",
+          "text": "उसके अतिरिक्त"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 100, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-101",
@@ -3812,7 +4887,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "आग से हुई क्षति और किसी के घायल न होने वाले वाक्य में सही verb forms।"
+      "question_summary_hi": "आग से हुई क्षति और किसी के घायल न होने वाले वाक्य में सही verb forms।",
+      "question_text_en": "Fill in the blanks with appropriate tense forms — The house ........ (damage) by fire yesterday. No one ........ (be) injured.",
+      "question_text_hi": "उचित काल-रूपों से रिक्त स्थान भरिए। मूल वाक्य: “The house ........ (damage) by fire yesterday. No one ........ (be) injured.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "was damaged, has been"
+        },
+        {
+          "key": "2",
+          "text": "has been, is"
+        },
+        {
+          "key": "3",
+          "text": "is damaged, is"
+        },
+        {
+          "key": "4",
+          "text": "was damaged, was"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "क्षतिग्रस्त किया गया था, घायल हो चुका है"
+        },
+        {
+          "key": "2",
+          "text": "क्षतिग्रस्त हुआ है, है"
+        },
+        {
+          "key": "3",
+          "text": "क्षतिग्रस्त होता है, है"
+        },
+        {
+          "key": "4",
+          "text": "क्षतिग्रस्त हुआ था, घायल हुआ था"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 101, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-102",
@@ -3832,7 +4950,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "Queen Elizabeth और ‘one’ से जुड़े वाक्यों का सही मूल्यांकन।"
+      "question_summary_hi": "Queen Elizabeth और ‘one’ से जुड़े वाक्यों का सही मूल्यांकन।",
+      "question_text_en": "Read the sentences and choose the grammatically correct option (usage of determiner): (A) Queen Elizabeth had dinner with President Obama. (B) It is easy to lose his temper when one is criticised.",
+      "question_text_hi": "निर्धारक (Determiner) के प्रयोग के आधार पर व्याकरण की दृष्टि से सही विकल्प चुनिए। मूल अंग्रेज़ी कथन (A) और (B) सुरक्षित हैं।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both the sentences (A) and (B) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Sentence (B) is correct, (A) is incorrect"
+        },
+        {
+          "key": "3",
+          "text": "Sentence (A) is correct, (B) is incorrect"
+        },
+        {
+          "key": "4",
+          "text": "Both the sentences (A) and (B) are incorrect"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और B दोनों वाक्य सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "B सही है, A गलत है।"
+        },
+        {
+          "key": "3",
+          "text": "A सही है, B गलत है।"
+        },
+        {
+          "key": "4",
+          "text": "A और B दोनों गलत हैं।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 102, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-103",
@@ -3852,7 +5013,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘You can play with these cubs quite safely’ का passive रूप।"
+      "question_summary_hi": "‘You can play with these cubs quite safely’ का passive रूप।",
+      "question_text_en": "Transform the following sentence into passive voice — You can play with these cubs quite safely.",
+      "question_text_hi": "दिए गए वाक्य को कर्मवाच्य में बदलिए। मूल वाक्य: “You can play with these cubs quite safely.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "These cubs can be played with quite safely."
+        },
+        {
+          "key": "2",
+          "text": "These cubs can be played safely."
+        },
+        {
+          "key": "3",
+          "text": "These cubs must be played quite safely."
+        },
+        {
+          "key": "4",
+          "text": "Those cubs can be played with quite safely."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इन शावकों के साथ सुरक्षित रूप से खेला जा सकता है।"
+        },
+        {
+          "key": "2",
+          "text": "इन शावकों को सुरक्षित रूप से खेला जा सकता है।"
+        },
+        {
+          "key": "3",
+          "text": "इन शावकों के साथ सुरक्षित रूप से खेलना आवश्यक है।"
+        },
+        {
+          "key": "4",
+          "text": "उन शावकों के साथ सुरक्षित रूप से खेला जा सकता है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 103, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-104",
@@ -3872,7 +5076,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Bicycles must not be left in the hall’ का active रूप।"
+      "question_summary_hi": "‘Bicycles must not be left in the hall’ का active रूप।",
+      "question_text_en": "Choose the correct active voice transform — Bicycles must not be left in the hall.",
+      "question_text_hi": "दिए गए वाक्य का सही कर्तृवाच्य रूप चुनिए। मूल वाक्य: “Bicycles must not be left in the hall.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "People needn’t leave bicycles in hall."
+        },
+        {
+          "key": "2",
+          "text": "People must not leave bicycles in the hall."
+        },
+        {
+          "key": "3",
+          "text": "People shouldn’t leave bicycles in the hall."
+        },
+        {
+          "key": "4",
+          "text": "People oughtn’t to leave bicycles in hall."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लोगों को हॉल में साइकिलें छोड़ने की आवश्यकता नहीं है।"
+        },
+        {
+          "key": "2",
+          "text": "लोगों को हॉल में साइकिलें नहीं छोड़नी चाहिए।"
+        },
+        {
+          "key": "3",
+          "text": "लोगों को हॉल में साइकिलें नहीं छोड़नी चाहिए।"
+        },
+        {
+          "key": "4",
+          "text": "लोगों को हॉल में साइकिलें नहीं छोड़नी चाहिए।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 104, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-105",
@@ -3892,7 +5139,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "champagne वाले conditional sentence में सही verb forms।"
+      "question_summary_hi": "champagne वाले conditional sentence में सही verb forms।",
+      "question_text_en": "Fill in the blanks with the correct tense form — If you ........ champagne with every meal, you ........ tired of it soon.",
+      "question_text_hi": "सही काल-रूप से रिक्त स्थान भरिए। मूल वाक्य: “If you ........ champagne with every meal, you ........ tired of it soon.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "drink, would get"
+        },
+        {
+          "key": "2",
+          "text": "had drunk, will get"
+        },
+        {
+          "key": "3",
+          "text": "will drink, would have got"
+        },
+        {
+          "key": "4",
+          "text": "drank, would get"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पीते हो, जल्द ऊब जाओगे (काल-संगति जाँचें)"
+        },
+        {
+          "key": "2",
+          "text": "पी चुके थे, हो जाओगे"
+        },
+        {
+          "key": "3",
+          "text": "पियोगे, ऊब चुके होते"
+        },
+        {
+          "key": "4",
+          "text": "पीते, ऊब जाते"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 105, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-106",
@@ -3912,7 +5202,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "परीक्षा में सफल होने की बात वाले reported speech का direct रूप।"
+      "question_summary_hi": "परीक्षा में सफल होने की बात वाले reported speech का direct रूप।",
+      "question_text_en": "Choose the correct direct speech — She exclaimed with delight that she had passed the exam.",
+      "question_text_hi": "अप्रत्यक्ष कथन को प्रत्यक्ष कथन में बदलिए। मूल वाक्य: “She exclaimed with delight that she had passed the exam.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "She exclaimed, “Bravo! I had passed the exam.”"
+        },
+        {
+          "key": "2",
+          "text": "She said, “Hurrah! I’ve passed the exam.”"
+        },
+        {
+          "key": "3",
+          "text": "She said, “Alas! I’ve passed the exam.”"
+        },
+        {
+          "key": "4",
+          "text": "She said, happily, “Hurrah! She passes the exam.”"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने प्रसन्नता से कहा, “वाह! मैंने परीक्षा पास कर ली थी।”"
+        },
+        {
+          "key": "2",
+          "text": "उसने कहा, “हुर्रे! मैंने परीक्षा पास कर ली है।”"
+        },
+        {
+          "key": "3",
+          "text": "उसने कहा, “हाय! मैंने परीक्षा पास कर ली है।”"
+        },
+        {
+          "key": "4",
+          "text": "उसने खुशी से कहा, “हुर्रे! वह परीक्षा पास करती है।”"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 106, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-107",
@@ -3932,7 +5265,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "अतीत में पूरी न हुई अपेक्षा/सलाह दर्शाने वाला modal।"
+      "question_summary_hi": "अतीत में पूरी न हुई अपेक्षा/सलाह दर्शाने वाला modal।",
+      "question_text_en": "Fill in the blank with the correct modal verb — You ........ have been more careful (a past obligation that was not fulfilled).",
+      "question_text_hi": "सही सहायक क्रिया (Modal Verb) चुनिए। आशय है—बीते समय में ऐसा कर्तव्य जिसे पूरा नहीं किया गया: “You ........ have been more careful.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "could"
+        },
+        {
+          "key": "2",
+          "text": "should"
+        },
+        {
+          "key": "3",
+          "text": "need to"
+        },
+        {
+          "key": "4",
+          "text": "would"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सकते थे"
+        },
+        {
+          "key": "2",
+          "text": "करना चाहिए था"
+        },
+        {
+          "key": "3",
+          "text": "आवश्यकता है"
+        },
+        {
+          "key": "4",
+          "text": "करते"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 107, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-108",
@@ -3952,7 +5328,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "घंटी बजने और काम पूरा होने वाले वाक्य में सही tense forms।"
+      "question_summary_hi": "घंटी बजने और काम पूरा होने वाले वाक्य में सही tense forms।",
+      "question_text_en": "Supply the correct tense forms — When the bell ........ (ring), we ........ (finish) our work.",
+      "question_text_hi": "कोष्ठक में दी गई क्रियाओं के सही काल-रूप भरिए। मूल वाक्य: “When the bell ........ (ring), we ........ (finish) our work.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "rang, had finished"
+        },
+        {
+          "key": "2",
+          "text": "rang, have finished"
+        },
+        {
+          "key": "3",
+          "text": "rings, have finished"
+        },
+        {
+          "key": "4",
+          "text": "was ringing, have finished"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बजी, पूरा कर चुके थे"
+        },
+        {
+          "key": "2",
+          "text": "बजी, पूरा कर चुके हैं"
+        },
+        {
+          "key": "3",
+          "text": "बजती है, पूरा कर चुके हैं"
+        },
+        {
+          "key": "4",
+          "text": "बज रही थी, पूरा कर चुके हैं"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 108, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-109",
@@ -3972,7 +5391,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "लंबे वाक्य में principal/main clause की पहचान।"
+      "question_summary_hi": "लंबे वाक्य में principal/main clause की पहचान।",
+      "question_text_en": "Find the Principal or Main Clause — Whenever he heard the question, the old man who lived in that house, answered that the Earth is flat.",
+      "question_text_hi": "दिए गए जटिल वाक्य में प्रधान/मुख्य उपवाक्य पहचानिए। मूल अंग्रेज़ी वाक्य सुरक्षित है।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "the old man ........ answered"
+        },
+        {
+          "key": "2",
+          "text": "who lived in that house"
+        },
+        {
+          "key": "3",
+          "text": "that the Earth is flat"
+        },
+        {
+          "key": "4",
+          "text": "Whenever he heard the question"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वह बूढ़ा व्यक्ति … उत्तर देता था।"
+        },
+        {
+          "key": "2",
+          "text": "जो उस घर में रहता था।"
+        },
+        {
+          "key": "3",
+          "text": "कि पृथ्वी चपटी है।"
+        },
+        {
+          "key": "4",
+          "text": "जब भी उसने प्रश्न सुना।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 109, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-110",
@@ -3992,7 +5454,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘at sixes and sevens’ का अर्थ।"
+      "question_summary_hi": "‘at sixes and sevens’ का अर्थ।",
+      "question_text_en": "Replace the underlined idiom with the correct meaning — All the things in the room were at sixes and sevens.",
+      "question_text_hi": "रेखांकित मुहावरे ‘at sixes and sevens’ का सही अर्थ चुनिए। मूल वाक्य: “All the things in the room were at sixes and sevens.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "in disorder"
+        },
+        {
+          "key": "2",
+          "text": "in danger"
+        },
+        {
+          "key": "3",
+          "text": "disputed"
+        },
+        {
+          "key": "4",
+          "text": "in proper order"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अव्यवस्थित / अस्त-व्यस्त"
+        },
+        {
+          "key": "2",
+          "text": "खतरे में"
+        },
+        {
+          "key": "3",
+          "text": "विवादित"
+        },
+        {
+          "key": "4",
+          "text": "व्यवस्थित"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 110, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-111",
@@ -4012,7 +5517,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "black hair और fisherman वाले वाक्य में सही determiner।"
+      "question_summary_hi": "black hair और fisherman वाले वाक्य में सही determiner।",
+      "question_text_en": "Fill in the blanks with the correct determiners — She has ........ black hair. The fisherman used ........ hair to tie the feather to the hook.",
+      "question_text_hi": "सही निर्धारकों से रिक्त स्थान भरिए। मूल वाक्य: “She has ........ black hair. The fisherman used ........ hair to tie the feather to the hook.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a, a"
+        },
+        {
+          "key": "2",
+          "text": "any, a"
+        },
+        {
+          "key": "3",
+          "text": "zero determiner, a"
+        },
+        {
+          "key": "4",
+          "text": "zero determiner, any"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एक, एक"
+        },
+        {
+          "key": "2",
+          "text": "कोई, एक"
+        },
+        {
+          "key": "3",
+          "text": "पहले रिक्त स्थान पर कोई निर्धारक नहीं, दूसरे पर ‘एक’"
+        },
+        {
+          "key": "4",
+          "text": "पहले रिक्त स्थान पर कोई निर्धारक नहीं, दूसरे पर ‘कोई’"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 111, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-112",
@@ -4032,7 +5580,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "cancer/early detection वाले वाक्य में सही subordinate conjunction।"
+      "question_summary_hi": "cancer/early detection वाले वाक्य में सही subordinate conjunction।",
+      "question_text_en": "Supply the appropriate subordinate conjunction — He had cancer ........ it was detected at an early age.",
+      "question_text_hi": "वाक्य का अर्थ पूरा करने के लिए उचित अधीनस्थ समुच्चयबोधक चुनिए। मूल वाक्य: “He had cancer ........ it was detected at an early age.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "but"
+        },
+        {
+          "key": "2",
+          "text": "although"
+        },
+        {
+          "key": "3",
+          "text": "since"
+        },
+        {
+          "key": "4",
+          "text": "for"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लेकिन"
+        },
+        {
+          "key": "2",
+          "text": "हालाँकि"
+        },
+        {
+          "key": "3",
+          "text": "क्योंकि/चूँकि"
+        },
+        {
+          "key": "4",
+          "text": "क्योंकि"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 112, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-113",
@@ -4052,7 +5643,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘March forward, now!’ आदेश का indirect speech रूप।"
+      "question_summary_hi": "‘March forward, now!’ आदेश का indirect speech रूप।",
+      "question_text_en": "Transform into indirect speech — The captain said to the army, “March forward, now!”",
+      "question_text_hi": "प्रत्यक्ष आदेश को अप्रत्यक्ष कथन में बदलिए। मूल आदेश: “March forward, now!”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The captain ordered the army to march forward then."
+        },
+        {
+          "key": "2",
+          "text": "The captain ordered the army to march forward."
+        },
+        {
+          "key": "3",
+          "text": "The captain told the army to march forward."
+        },
+        {
+          "key": "4",
+          "text": "The captain ordered the army that they march forward then."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कप्तान ने सेना को उसी समय आगे बढ़ने का आदेश दिया।"
+        },
+        {
+          "key": "2",
+          "text": "कप्तान ने सेना को आगे बढ़ने का आदेश दिया।"
+        },
+        {
+          "key": "3",
+          "text": "कप्तान ने सेना से आगे बढ़ने को कहा।"
+        },
+        {
+          "key": "4",
+          "text": "कप्तान ने सेना को आदेश दिया कि वे तब आगे बढ़ें।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 113, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-114",
@@ -4072,7 +5706,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=18",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "दिए चार वाक्यों में जो passive voice में नहीं हैं, उनका चयन।"
+      "question_summary_hi": "दिए चार वाक्यों में जो passive voice में नहीं हैं, उनका चयन।",
+      "question_text_en": "Which of the following sentences are not in passive voice? (i) Free transport was not included in the contract. (ii) Dirt covered the walls of her flat. (iii) The building was illuminated by thousands of lights. (iv) Blood covered her right hand.",
+      "question_text_hi": "निम्नलिखित में से कौन-से वाक्य कर्मवाच्य में नहीं हैं? चारों मूल अंग्रेज़ी वाक्य सुरक्षित हैं।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(ii) and (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(ii) and (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i) and (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(iii) and (iv)"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(ii) और (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(ii) और (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i) और (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(iii) और (iv)"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 114, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-115",
@@ -4092,7 +5769,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=18",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "information और advice के पहले उपयुक्त article का चयन।"
+      "question_summary_hi": "information और advice के पहले उपयुक्त article का चयन।",
+      "question_text_en": "Fill in the blanks — I need ........ information and ........ advice.",
+      "question_text_hi": "रिक्त स्थानों में सही articles/निर्धारक भरिए। मूल वाक्य: “I need ........ information and ........ advice.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "an, the"
+        },
+        {
+          "key": "2",
+          "text": "a, a"
+        },
+        {
+          "key": "3",
+          "text": "the, an"
+        },
+        {
+          "key": "4",
+          "text": "zero article, zero article"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एक, वह"
+        },
+        {
+          "key": "2",
+          "text": "एक, एक"
+        },
+        {
+          "key": "3",
+          "text": "वह, एक"
+        },
+        {
+          "key": "4",
+          "text": "दोनों स्थानों पर article नहीं आएगा"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 115, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-116",
@@ -4112,7 +5832,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=18",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "वचन/प्रतिज्ञा का भाव व्यक्त करने वाला modal।"
+      "question_summary_hi": "वचन/प्रतिज्ञा का भाव व्यक्त करने वाला modal।",
+      "question_text_en": "Choose the correct modal verb — If he passes the examination, he ........ have a new bicycle (expression of promise).",
+      "question_text_hi": "सही Modal Verb चुनिए। वाक्य में वचन/आश्वासन का भाव है: “If he passes the examination, he ........ have a new bicycle.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "would"
+        },
+        {
+          "key": "2",
+          "text": "shall"
+        },
+        {
+          "key": "3",
+          "text": "will"
+        },
+        {
+          "key": "4",
+          "text": "ought to"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "होता"
+        },
+        {
+          "key": "2",
+          "text": "होगा/प्राप्त करेगा"
+        },
+        {
+          "key": "3",
+          "text": "होगा/प्राप्त करेगा"
+        },
+        {
+          "key": "4",
+          "text": "चाहिए"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 116, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-117",
@@ -4132,7 +5895,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=18",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘he had had to rush home’ वाले indirect कथन का direct रूप।"
+      "question_summary_hi": "‘he had had to rush home’ वाले indirect कथन का direct रूप।",
+      "question_text_en": "Choose the correct direct speech — He said that after the lecture he had had to rush home.",
+      "question_text_hi": "अप्रत्यक्ष कथन का सही प्रत्यक्ष रूप चुनिए। मूल वाक्य: “He said that after the lecture he had had to rush home.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He said, “After the lecture, I will have to rush home.”"
+        },
+        {
+          "key": "2",
+          "text": "He said, “After the lecture I have to rush home.”"
+        },
+        {
+          "key": "3",
+          "text": "He said, “After the lecture I had to rush home.”"
+        },
+        {
+          "key": "4",
+          "text": "He said, “After the lecture, I would have to go home.”"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने कहा, “व्याख्यान के बाद मुझे घर जल्दी जाना पड़ेगा।”"
+        },
+        {
+          "key": "2",
+          "text": "उसने कहा, “व्याख्यान के बाद मुझे घर जाना पड़ता है।”"
+        },
+        {
+          "key": "3",
+          "text": "उसने कहा, “व्याख्यान के बाद मुझे घर जाना पड़ा।”"
+        },
+        {
+          "key": "4",
+          "text": "उसने कहा, “व्याख्यान के बाद मुझे घर जाना पड़ेगा।”"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 117, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-118",
@@ -4152,7 +5958,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=18",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘I was angry ___ I kept quiet’ में सही conjunction।"
+      "question_summary_hi": "‘I was angry ___ I kept quiet’ में सही conjunction।",
+      "question_text_en": "Fill in the blank with the correct option — I was angry ............ I kept quiet.",
+      "question_text_hi": "सही समुच्चयबोधक से रिक्त स्थान भरिए। मूल वाक्य: “I was angry ............ I kept quiet.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "else"
+        },
+        {
+          "key": "2",
+          "text": "or"
+        },
+        {
+          "key": "3",
+          "text": "nor"
+        },
+        {
+          "key": "4",
+          "text": "still"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अन्यथा"
+        },
+        {
+          "key": "2",
+          "text": "या"
+        },
+        {
+          "key": "3",
+          "text": "और न ही"
+        },
+        {
+          "key": "4",
+          "text": "फिर भी"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 118, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-119",
@@ -4172,7 +6021,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=18",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Tom exclaimed that he was very clever’ का direct रूप।"
+      "question_summary_hi": "‘Tom exclaimed that he was very clever’ का direct रूप।",
+      "question_text_en": "Choose the correct direct speech — Tom exclaimed that he was very clever.",
+      "question_text_hi": "अप्रत्यक्ष कथन को प्रत्यक्ष कथन में बदलिए। मूल वाक्य: “Tom exclaimed that he was very clever.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tom exclaimed, “How clever he was.”"
+        },
+        {
+          "key": "2",
+          "text": "Tom said, “How clever I was.”"
+        },
+        {
+          "key": "3",
+          "text": "Tom said, “I am clever.”"
+        },
+        {
+          "key": "4",
+          "text": "Tom said, “How clever I am!”"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टॉम ने कहा, “वह कितना चतुर था!”"
+        },
+        {
+          "key": "2",
+          "text": "टॉम ने कहा, “मैं कितना चतुर था!”"
+        },
+        {
+          "key": "3",
+          "text": "टॉम ने कहा, “मैं चतुर हूँ।”"
+        },
+        {
+          "key": "4",
+          "text": "टॉम ने कहा, “मैं कितना चतुर हूँ!”"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 119, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-120",
@@ -4192,7 +6084,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=19",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "एक साथ चल रही तीन क्रियाओं के लिए सही verb forms।"
+      "question_summary_hi": "एक साथ चल रही तीन क्रियाओं के लिए सही verb forms।",
+      "question_text_en": "Put the correct forms of verbs in the blanks — While I ........ (sow) the seeds, Harry ........ (dig) up potatoes and George ........ (pick) plums.",
+      "question_text_hi": "कोष्ठक में दी गई क्रियाओं के सही रूप चुनिए। मूल वाक्य: “While I ........ (sow) the seeds, Harry ........ (dig) up potatoes and George ........ (pick) plums.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "was sowing, is digging, was picking"
+        },
+        {
+          "key": "2",
+          "text": "was sowing, was digging, was picking"
+        },
+        {
+          "key": "3",
+          "text": "sowed, digged, is picking"
+        },
+        {
+          "key": "4",
+          "text": "sowed, was digging, was picking"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बो रहा था, खोद रहा है, तोड़ रहा था"
+        },
+        {
+          "key": "2",
+          "text": "बो रहा था, खोद रहा था, तोड़ रहा था"
+        },
+        {
+          "key": "3",
+          "text": "बोया, खोदा, तोड़ रहा है"
+        },
+        {
+          "key": "4",
+          "text": "बोया, खोद रहा था, तोड़ रहा था"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 120, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-121",
@@ -4212,7 +6147,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=19",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Do as I tell you’ का indirect speech रूप।"
+      "question_summary_hi": "‘Do as I tell you’ का indirect speech रूप।",
+      "question_text_en": "Change direct to indirect speech — He said to his servant, “Do as I tell you.”",
+      "question_text_hi": "प्रत्यक्ष आदेश को अप्रत्यक्ष कथन में बदलिए। मूल कथन: “Do as I tell you.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He asked his servant if he did as he told him."
+        },
+        {
+          "key": "2",
+          "text": "He told his servant to do as he told him."
+        },
+        {
+          "key": "3",
+          "text": "He ordered his servant to do as I told him."
+        },
+        {
+          "key": "4",
+          "text": "He ordered his servant to do as he told him."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने सेवक से पूछा कि क्या उसने वैसा किया जैसा उसने कहा था।"
+        },
+        {
+          "key": "2",
+          "text": "उसने अपने सेवक को वैसा करने को कहा जैसा उसने उसे बताया था।"
+        },
+        {
+          "key": "3",
+          "text": "उसने सेवक को आदेश दिया कि वैसा करे जैसा मैंने उसे बताया था।"
+        },
+        {
+          "key": "4",
+          "text": "उसने अपने सेवक को वैसा करने का आदेश दिया जैसा उसने उसे बताया था।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 121, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-122",
@@ -4232,7 +6210,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=19",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "अतीत की क्षमता दर्शाने वाला modal।"
+      "question_summary_hi": "अतीत की क्षमता दर्शाने वाला modal।",
+      "question_text_en": "Supply the appropriate modal verb — My grandfather was a very clever man. He ........ speak five languages.",
+      "question_text_hi": "उचित Modal Verb भरिए। मूल वाक्य: “My grandfather was a very clever man. He ........ speak five languages.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "will"
+        },
+        {
+          "key": "2",
+          "text": "can"
+        },
+        {
+          "key": "3",
+          "text": "could"
+        },
+        {
+          "key": "4",
+          "text": "shall"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भविष्य में करेगा"
+        },
+        {
+          "key": "2",
+          "text": "सकता है"
+        },
+        {
+          "key": "3",
+          "text": "सकता था"
+        },
+        {
+          "key": "4",
+          "text": "करेगा/चाहिए"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 122, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-123",
@@ -4252,7 +6273,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=19",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Did you have a good trip?’ का indirect speech रूप।"
+      "question_summary_hi": "‘Did you have a good trip?’ का indirect speech रूप।",
+      "question_text_en": "Transform direct speech into indirect speech — My friends said to me, “Did you have a good trip?”",
+      "question_text_hi": "प्रत्यक्ष प्रश्न को अप्रत्यक्ष कथन में बदलिए। मूल प्रश्न: “Did you have a good trip?”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "My friends wondered that if I’d had a good trip."
+        },
+        {
+          "key": "2",
+          "text": "My friends wondered that if I had a good trip."
+        },
+        {
+          "key": "3",
+          "text": "My friends wondered if I’d had a good trip."
+        },
+        {
+          "key": "4",
+          "text": "My friends wondered if I had a good trip."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेरे मित्रों ने आश्चर्य किया कि क्या मेरी यात्रा अच्छी रही थी।"
+        },
+        {
+          "key": "2",
+          "text": "मेरे मित्रों ने आश्चर्य किया कि क्या मेरी यात्रा अच्छी रही।"
+        },
+        {
+          "key": "3",
+          "text": "मेरे मित्रों ने पूछा/जानना चाहा कि क्या मेरी यात्रा अच्छी रही थी।"
+        },
+        {
+          "key": "4",
+          "text": "मेरे मित्रों ने पूछा/जानना चाहा कि क्या मेरी यात्रा अच्छी रही।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 123, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-124",
@@ -4272,7 +6336,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=19",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘It’s time…’ वाले चार वाक्यों में गलत वाक्य की पहचान।"
+      "question_summary_hi": "‘It’s time…’ वाले चार वाक्यों में गलत वाक्य की पहचान।",
+      "question_text_en": "Read the following sentences and choose the correct option — (A) It’s time we went. (B) It’s time for us to go. (C) It’s time we were leaving. (D) It’s time we go.",
+      "question_text_hi": "निम्नलिखित वाक्यों को पढ़कर सही विकल्प चुनिए।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A) & (B) are incorrect"
+        },
+        {
+          "key": "2",
+          "text": "Only (B) is incorrect"
+        },
+        {
+          "key": "3",
+          "text": "Only (C) is incorrect"
+        },
+        {
+          "key": "4",
+          "text": "Only (D) is incorrect"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) और (B) गलत हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B) गलत है।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (C) गलत है।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (D) गलत है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 124, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-125",
@@ -4292,7 +6399,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=19",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘You will succeed ___ you work hard’ में सही conjunction।"
+      "question_summary_hi": "‘You will succeed ___ you work hard’ में सही conjunction।",
+      "question_text_en": "Fill in the blank with the correct option — You will succeed .......... you work hard.",
+      "question_text_hi": "सही विकल्प से रिक्त स्थान भरिए। मूल वाक्य: “You will succeed .......... you work hard.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "though"
+        },
+        {
+          "key": "2",
+          "text": "if"
+        },
+        {
+          "key": "3",
+          "text": "that"
+        },
+        {
+          "key": "4",
+          "text": "unless"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हालाँकि"
+        },
+        {
+          "key": "2",
+          "text": "यदि"
+        },
+        {
+          "key": "3",
+          "text": "कि"
+        },
+        {
+          "key": "4",
+          "text": "जब तक नहीं"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 125, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-126",
@@ -4312,7 +6462,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=20",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘He asked if I would mind coming early’ का direct speech रूप।"
+      "question_summary_hi": "‘He asked if I would mind coming early’ का direct speech रूप।",
+      "question_text_en": "Choose the appropriate direct speech — He asked if I would mind coming early.",
+      "question_text_hi": "अप्रत्यक्ष प्रश्न का उपयुक्त प्रत्यक्ष रूप चुनिए। मूल वाक्य: “He asked if I would mind coming early.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "“Would you mind not coming early”, she said."
+        },
+        {
+          "key": "2",
+          "text": "He asked, “Will you come early?”"
+        },
+        {
+          "key": "3",
+          "text": "“Would he mind coming early?”, he said."
+        },
+        {
+          "key": "4",
+          "text": "“Would you mind coming early?”, he said."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने कहा, “क्या तुम्हें जल्दी न आने पर आपत्ति होगी?”"
+        },
+        {
+          "key": "2",
+          "text": "उसने पूछा, “क्या तुम जल्दी आओगे?”"
+        },
+        {
+          "key": "3",
+          "text": "उसने कहा, “क्या उसे जल्दी आने पर आपत्ति होगी?”"
+        },
+        {
+          "key": "4",
+          "text": "उसने कहा, “क्या तुम्हें जल्दी आने पर आपत्ति होगी?”"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 126, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-127",
@@ -4332,7 +6525,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=20",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "Tom के वर्णन वाले वाक्य में who/that/whose का सही क्रम।"
+      "question_summary_hi": "Tom के वर्णन वाले वाक्य में who/that/whose का सही क्रम।",
+      "question_text_en": "Supply the correct determiners: Who was Tom? (i) The man ........ was passing underneath; (ii) The man ........ / ........ the mat fell on; (iii) The man ........ hat was knocked off.",
+      "question_text_hi": "सही संबंधवाचक सर्वनाम/निर्धारक चुनकर रिक्त स्थान भरिए। मूल प्रश्न और वाक्यांश अंग्रेज़ी में सुरक्षित हैं।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i) who (ii) whose (iii) that/whom"
+        },
+        {
+          "key": "2",
+          "text": "(i) whom (ii) that/whom (iii) whose"
+        },
+        {
+          "key": "3",
+          "text": "(i) who (ii) that/whom (iii) whom"
+        },
+        {
+          "key": "4",
+          "text": "(i) who (ii) that/whom (iii) whose"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i) जो (who), (ii) जिसका (whose), (iii) वह/जिसे (that/whom)"
+        },
+        {
+          "key": "2",
+          "text": "(i) जिसे (whom), (ii) जिसे/वह (that/whom), (iii) जिसका (whose)"
+        },
+        {
+          "key": "3",
+          "text": "(i) जो (who), (ii) जिसे/वह (that/whom), (iii) जिसे (whom)"
+        },
+        {
+          "key": "4",
+          "text": "(i) जो (who), (ii) जिसे/वह (that/whom), (iii) जिसका (whose)"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 127, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-128",
@@ -4352,7 +6588,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=20",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘She says, “Coffee is ready”’ का indirect रूप।"
+      "question_summary_hi": "‘She says, “Coffee is ready”’ का indirect रूप।",
+      "question_text_en": "Choose the correct indirect speech — She says, “Coffee is ready.”",
+      "question_text_hi": "प्रत्यक्ष कथन को अप्रत्यक्ष कथन में बदलिए। मूल कथन: “She says, ‘Coffee is ready.’”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "She says that coffee is ready."
+        },
+        {
+          "key": "2",
+          "text": "She said that coffee was ready."
+        },
+        {
+          "key": "3",
+          "text": "She says that coffee was ready."
+        },
+        {
+          "key": "4",
+          "text": "She said that coffee is ready."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वह कहती है कि कॉफी तैयार है।"
+        },
+        {
+          "key": "2",
+          "text": "उसने कहा कि कॉफी तैयार थी।"
+        },
+        {
+          "key": "3",
+          "text": "वह कहती है कि कॉफी तैयार थी।"
+        },
+        {
+          "key": "4",
+          "text": "उसने कहा कि कॉफी तैयार है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 128, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-129",
@@ -4372,7 +6651,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=20",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Not a word was spoken by him’ का active रूप।"
+      "question_summary_hi": "‘Not a word was spoken by him’ का active रूप।",
+      "question_text_en": "Choose the correct active transform — Not a word was spoken by him.",
+      "question_text_hi": "दिए गए वाक्य का सही कर्तृवाच्य रूप चुनिए। मूल वाक्य: “Not a word was spoken by him.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He didn’t spoke a word."
+        },
+        {
+          "key": "2",
+          "text": "He does not spoke a word."
+        },
+        {
+          "key": "3",
+          "text": "He didn’t speak not a word."
+        },
+        {
+          "key": "4",
+          "text": "He did not speak a word."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने एक शब्द भी नहीं बोला। (गलत क्रिया-रूप)"
+        },
+        {
+          "key": "2",
+          "text": "वह एक शब्द नहीं बोलता है। (गलत क्रिया-रूप)"
+        },
+        {
+          "key": "3",
+          "text": "उसने एक शब्द भी नहीं बोला। (दोहरा निषेध)"
+        },
+        {
+          "key": "4",
+          "text": "उसने एक शब्द भी नहीं बोला।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 129, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-130",
@@ -4392,7 +6714,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=20",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Why don’t you play the guitar anymore?’ का indirect रूप।"
+      "question_summary_hi": "‘Why don’t you play the guitar anymore?’ का indirect रूप।",
+      "question_text_en": "Transform into indirect speech — “Why don’t you play the guitar anymore?” I asked.",
+      "question_text_hi": "प्रत्यक्ष प्रश्न को अप्रत्यक्ष कथन में बदलिए। मूल प्रश्न: “Why don’t you play the guitar anymore?” I asked.",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "I asked him why not he played the guitar anymore."
+        },
+        {
+          "key": "2",
+          "text": "I said to him why he not played the guitar anymore?"
+        },
+        {
+          "key": "3",
+          "text": "I asked him if he did not play the guitar anymore."
+        },
+        {
+          "key": "4",
+          "text": "I asked him why he did not play the guitar anymore."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मैंने उससे पूछा कि वह अब गिटार क्यों नहीं बजाता। (अशुद्ध शब्द-क्रम)"
+        },
+        {
+          "key": "2",
+          "text": "मैंने उससे कहा कि वह अब गिटार क्यों नहीं बजाता?"
+        },
+        {
+          "key": "3",
+          "text": "मैंने उससे पूछा कि क्या वह अब गिटार नहीं बजाता।"
+        },
+        {
+          "key": "4",
+          "text": "मैंने उससे पूछा कि वह अब गिटार क्यों नहीं बजाता।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 130, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-131",
@@ -4412,7 +6777,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=20",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "since ten o’clock के साथ सही tense।"
+      "question_summary_hi": "since ten o’clock के साथ सही tense।",
+      "question_text_en": "Complete the sentence with the correct tense — Seema and Ashok ........ (play) since ten O’clock.",
+      "question_text_hi": "सही काल-रूप चुनिए। मूल वाक्य: “Seema and Ashok ........ (play) since ten O’clock.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "have played"
+        },
+        {
+          "key": "2",
+          "text": "play"
+        },
+        {
+          "key": "3",
+          "text": "have been playing"
+        },
+        {
+          "key": "4",
+          "text": "played"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "खेल चुके हैं"
+        },
+        {
+          "key": "2",
+          "text": "खेलते हैं"
+        },
+        {
+          "key": "3",
+          "text": "खेलते आ रहे हैं"
+        },
+        {
+          "key": "4",
+          "text": "खेले"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 131, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-132",
@@ -4432,7 +6840,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "दो यात्रियों से मुलाकात के अर्थ में सही phrasal verb।"
+      "question_summary_hi": "दो यात्रियों से मुलाकात के अर्थ में सही phrasal verb।",
+      "question_text_en": "Fill in the blank with a suitable phrasal verb — In my journey, I ........ two pilgrims.",
+      "question_text_hi": "उचित phrasal verb से रिक्त स्थान भरिए। मूल वाक्य: “In my journey, I ........ two pilgrims.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "fell back"
+        },
+        {
+          "key": "2",
+          "text": "fell in"
+        },
+        {
+          "key": "3",
+          "text": "fell down"
+        },
+        {
+          "key": "4",
+          "text": "fell in with"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पीछे हट गया"
+        },
+        {
+          "key": "2",
+          "text": "पंक्ति में शामिल हुआ"
+        },
+        {
+          "key": "3",
+          "text": "गिर पड़ा"
+        },
+        {
+          "key": "4",
+          "text": "संयोग से मिला / साथ हो गया"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 132, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-133",
@@ -4452,7 +6903,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘They say he was a spy’ का passive रूप।"
+      "question_summary_hi": "‘They say he was a spy’ का passive रूप।",
+      "question_text_en": "Transform the active sentence into passive voice — They say he was a spy.",
+      "question_text_hi": "दिए गए वाक्य को कर्मवाच्य में बदलिए। मूल वाक्य: “They say he was a spy.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He was a spy said by them."
+        },
+        {
+          "key": "2",
+          "text": "They say he had been a spy."
+        },
+        {
+          "key": "3",
+          "text": "He is said to have been a spy."
+        },
+        {
+          "key": "4",
+          "text": "They say a spy had been by him."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वे उसे जासूस कहते थे। (अशुद्ध रचना)"
+        },
+        {
+          "key": "2",
+          "text": "वे कहते हैं कि वह जासूस था।"
+        },
+        {
+          "key": "3",
+          "text": "कहा जाता है कि वह जासूस रहा था।"
+        },
+        {
+          "key": "4",
+          "text": "वे कहते हैं कि जासूस उसके द्वारा था।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 133, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-134",
@@ -4472,7 +6966,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Burglars broke into the house’ का passive रूप।"
+      "question_summary_hi": "‘Burglars broke into the house’ का passive रूप।",
+      "question_text_en": "Transform the sentence into passive voice — Burglars broke into the house.",
+      "question_text_hi": "दिए गए वाक्य को कर्मवाच्य में बदलिए। मूल वाक्य: “Burglars broke into the house.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The house was broken by burglars."
+        },
+        {
+          "key": "2",
+          "text": "The house had been broken into by burglars."
+        },
+        {
+          "key": "3",
+          "text": "The house was broken into by burglars."
+        },
+        {
+          "key": "4",
+          "text": "The house has been broken into by burglars."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चोरों ने घर तोड़ा।"
+        },
+        {
+          "key": "2",
+          "text": "चोरों द्वारा घर में सेंध लगाई गई थी।"
+        },
+        {
+          "key": "3",
+          "text": "चोरों द्वारा घर में सेंध लगाई गई।"
+        },
+        {
+          "key": "4",
+          "text": "चोरों द्वारा घर में सेंध लगाई जा चुकी है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 134, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-135",
@@ -4492,7 +7029,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘How is butter made?’ का active रूप।"
+      "question_summary_hi": "‘How is butter made?’ का active रूप।",
+      "question_text_en": "Transform the sentence into active voice — How is butter made?",
+      "question_text_hi": "दिए गए वाक्य का कर्तृवाच्य रूप चुनिए। मूल वाक्य: “How is butter made?”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "How does butter make?"
+        },
+        {
+          "key": "2",
+          "text": "How they made butter?"
+        },
+        {
+          "key": "3",
+          "text": "How do they make butter?"
+        },
+        {
+          "key": "4",
+          "text": "How they make butter?"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मक्खन कैसे बनाता है?"
+        },
+        {
+          "key": "2",
+          "text": "उन्होंने मक्खन कैसे बनाया?"
+        },
+        {
+          "key": "3",
+          "text": "वे मक्खन कैसे बनाते हैं?"
+        },
+        {
+          "key": "4",
+          "text": "वे मक्खन कैसे बनाते हैं? (अशुद्ध प्रश्न-रचना)"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 135, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-136",
@@ -4512,7 +7092,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘I ___ staying here till Sunday’ में सही tense।"
+      "question_summary_hi": "‘I ___ staying here till Sunday’ में सही tense।",
+      "question_text_en": "Fill in the blank with the correct tense — I ............ staying here till Sunday.",
+      "question_text_hi": "सही काल-रूप से रिक्त स्थान भरिए। मूल वाक्य: “I ............ staying here till Sunday.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "will be"
+        },
+        {
+          "key": "2",
+          "text": "was"
+        },
+        {
+          "key": "3",
+          "text": "would have been"
+        },
+        {
+          "key": "4",
+          "text": "had been"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रहूँगा"
+        },
+        {
+          "key": "2",
+          "text": "था"
+        },
+        {
+          "key": "3",
+          "text": "रहा होता"
+        },
+        {
+          "key": "4",
+          "text": "रहा था"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 136, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-137",
@@ -4532,7 +7155,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "‘He has hardly any money’ के समान अर्थ वाला वाक्य।"
+      "question_summary_hi": "‘He has hardly any money’ के समान अर्थ वाला वाक्य।",
+      "question_text_en": "Which sentence means “He has hardly any money”?",
+      "question_text_hi": "कौन-सा वाक्य “उसके पास लगभग पैसे नहीं हैं” का अर्थ देता है?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He has few money."
+        },
+        {
+          "key": "2",
+          "text": "He has the little money."
+        },
+        {
+          "key": "3",
+          "text": "He has little money."
+        },
+        {
+          "key": "4",
+          "text": "He has a little money."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसके पास थोड़े पैसे हैं (money के साथ अशुद्ध प्रयोग)।"
+        },
+        {
+          "key": "2",
+          "text": "उसके पास वह थोड़ा पैसा है।"
+        },
+        {
+          "key": "3",
+          "text": "उसके पास बहुत कम पैसा है।"
+        },
+        {
+          "key": "4",
+          "text": "उसके पास थोड़ा-सा पैसा है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 137, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-138",
@@ -4552,7 +7218,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "असाधारण/आश्चर्यजनक काम करने का अर्थ देने वाला idiom।"
+      "question_summary_hi": "असाधारण/आश्चर्यजनक काम करने का अर्थ देने वाला idiom।",
+      "question_text_en": "Which idiom means ‘to do some remarkable or surprising thing’?",
+      "question_text_hi": "कौन-सा मुहावरा ‘कोई उल्लेखनीय या आश्चर्यजनक काम करना’ का अर्थ देता है?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He stands well with his master."
+        },
+        {
+          "key": "2",
+          "text": "He was all eyes to see what Ram did."
+        },
+        {
+          "key": "3",
+          "text": "He will never set the Thames on fire."
+        },
+        {
+          "key": "4",
+          "text": "He tried his hand at farming."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसके अपने मालिक से अच्छे संबंध हैं।"
+        },
+        {
+          "key": "2",
+          "text": "राम ने क्या किया, यह देखने के लिए वह पूरी तरह ध्यान लगाए था।"
+        },
+        {
+          "key": "3",
+          "text": "वह कभी कोई असाधारण/आश्चर्यजनक काम नहीं करेगा।"
+        },
+        {
+          "key": "4",
+          "text": "उसने खेती में हाथ आजमाया।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 138, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-139",
@@ -4572,7 +7281,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Reena is slow ___ she is sure’ में सही conjunction।"
+      "question_summary_hi": "‘Reena is slow ___ she is sure’ में सही conjunction।",
+      "question_text_en": "Complete the sentence by choosing the correct option — Reena is slow ............ she is sure.",
+      "question_text_hi": "सही समुच्चयबोधक चुनकर वाक्य पूरा कीजिए। मूल वाक्य: “Reena is slow ............ she is sure.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "and"
+        },
+        {
+          "key": "2",
+          "text": "for"
+        },
+        {
+          "key": "3",
+          "text": "also"
+        },
+        {
+          "key": "4",
+          "text": "but"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "और"
+        },
+        {
+          "key": "2",
+          "text": "क्योंकि"
+        },
+        {
+          "key": "3",
+          "text": "भी"
+        },
+        {
+          "key": "4",
+          "text": "लेकिन"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 139, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-140",
@@ -4592,7 +7344,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘His wife needs tactful handling’ का passive रूप।"
+      "question_summary_hi": "‘His wife needs tactful handling’ का passive रूप।",
+      "question_text_en": "Transform the sentence into passive voice — His wife needs tactful handling.",
+      "question_text_hi": "दिए गए वाक्य को कर्मवाच्य में बदलिए। मूल वाक्य: “His wife needs tactful handling.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tactful handling is to be needed by his wife."
+        },
+        {
+          "key": "2",
+          "text": "His wife is needed tactful handling."
+        },
+        {
+          "key": "3",
+          "text": "His wife needed to be handled."
+        },
+        {
+          "key": "4",
+          "text": "His wife needs to be handled tactfully."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसकी पत्नी को कुशलतापूर्वक संभाले जाने की आवश्यकता है। (अशुद्ध रचना)"
+        },
+        {
+          "key": "2",
+          "text": "उसकी पत्नी को कुशल व्यवहार की आवश्यकता है।"
+        },
+        {
+          "key": "3",
+          "text": "उसकी पत्नी को संभालना आवश्यक था।"
+        },
+        {
+          "key": "4",
+          "text": "उसकी पत्नी को कुशलतापूर्वक संभालने की आवश्यकता है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 140, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-141",
@@ -4612,7 +7407,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "‘Don’t let ___ one in…see ___ body’ में सही determiners।"
+      "question_summary_hi": "‘Don’t let ___ one in…see ___ body’ में सही determiners।",
+      "question_text_en": "Choose the correct determiners — Don’t let ............ one in. I’m too busy to see ............ body.",
+      "question_text_hi": "सही निर्धारकों से रिक्त स्थान भरिए। मूल वाक्य: “Don’t let ............ one in. I’m too busy to see ............ body.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "any, any"
+        },
+        {
+          "key": "2",
+          "text": "some, some"
+        },
+        {
+          "key": "3",
+          "text": "any, some"
+        },
+        {
+          "key": "4",
+          "text": "some, any"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "किसी को भी, किसी को भी"
+        },
+        {
+          "key": "2",
+          "text": "कुछ, कुछ"
+        },
+        {
+          "key": "3",
+          "text": "किसी को भी, किसी व्यक्ति को"
+        },
+        {
+          "key": "4",
+          "text": "किसी को, किसी को भी"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 141, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-142",
@@ -4632,7 +7470,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "possessive forms वाले चार वाक्यों का सही मूल्यांकन।"
+      "question_summary_hi": "possessive forms वाले चार वाक्यों का सही मूल्यांकन।",
+      "question_text_en": "Read the sentences in terms of determiners and choose the correct option — (i) This book is mine. (ii) Those books are yours. (iii) That book is hers. (iv) That idea of your is excellent.",
+      "question_text_hi": "निर्धारकों/स्वामित्व-सूचक रूपों के प्रयोग के आधार पर सही वाक्य-समूह चुनिए। मूल अंग्रेज़ी वाक्य सुरक्षित हैं।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i), (ii) and (iii) are correct"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii) and (iv) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (i) and (ii) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (i) is correct"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i), (ii) और (iii) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii) और (iv) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) और (ii) सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (i) सही है।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 142, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-143",
@@ -4652,7 +7533,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "‘___ of John’s sisters are tall’ में सही determiner।"
+      "question_summary_hi": "‘___ of John’s sisters are tall’ में सही determiner।",
+      "question_text_en": "Fill in the blank with the correct determiner — ............ of John’s sisters are tall.",
+      "question_text_hi": "सही निर्धारक से रिक्त स्थान भरिए। मूल वाक्य: “............ of John’s sisters are tall.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Each"
+        },
+        {
+          "key": "2",
+          "text": "Both"
+        },
+        {
+          "key": "3",
+          "text": "Every"
+        },
+        {
+          "key": "4",
+          "text": "Any"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रत्येक"
+        },
+        {
+          "key": "2",
+          "text": "दोनों"
+        },
+        {
+          "key": "3",
+          "text": "हर एक"
+        },
+        {
+          "key": "4",
+          "text": "कोई भी"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 143, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-144",
@@ -4672,7 +7596,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Would you like to go on a trip…?’ का indirect speech रूप।"
+      "question_summary_hi": "‘Would you like to go on a trip…?’ का indirect speech रूप।",
+      "question_text_en": "Transform the sentence from direct to indirect speech — The teacher said to Govind, “Would you like to go on a trip to Kashmir?”",
+      "question_text_hi": "प्रत्यक्ष प्रश्न को अप्रत्यक्ष कथन में बदलिए। मूल कथन: “Would you like to go on a trip to Kashmir?”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The teacher asked Govind that would he like to go on a trip to Kashmir."
+        },
+        {
+          "key": "2",
+          "text": "The teacher asked Govind if he liked to go on a trip to Kashmir."
+        },
+        {
+          "key": "3",
+          "text": "The teacher asked Govind if he would have liked to go on a trip to Kashmir."
+        },
+        {
+          "key": "4",
+          "text": "The teacher asked Govind if he would like to go on a trip to Kashmir."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शिक्षक ने गोविंद से पूछा कि क्या वह कश्मीर-यात्रा पर जाना पसंद करेगा। (अशुद्ध शब्द-क्रम)"
+        },
+        {
+          "key": "2",
+          "text": "शिक्षक ने गोविंद से पूछा कि क्या उसे कश्मीर-यात्रा पर जाना पसंद था।"
+        },
+        {
+          "key": "3",
+          "text": "शिक्षक ने गोविंद से पूछा कि क्या वह कश्मीर-यात्रा पर जाना पसंद कर चुका होता।"
+        },
+        {
+          "key": "4",
+          "text": "शिक्षक ने गोविंद से पूछा कि क्या वह कश्मीर-यात्रा पर जाना चाहेगा।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 144, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-145",
@@ -4692,7 +7659,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "द्वितीय conditional वाले direct कथन का indirect रूप।"
+      "question_summary_hi": "द्वितीय conditional वाले direct कथन का indirect रूप।",
+      "question_text_en": "Transform the sentence from direct into indirect speech — She said, “If I had any money, I would buy you a drink.”",
+      "question_text_hi": "प्रत्यक्ष कथन को अप्रत्यक्ष कथन में बदलिए। मूल कथन: “If I had any money, I would buy you a drink.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "She said if she had had any money, she would have bought me a drink."
+        },
+        {
+          "key": "2",
+          "text": "She said if she had any money, she would buy me a drink."
+        },
+        {
+          "key": "3",
+          "text": "She said if she has any money, she would have buy me a drink."
+        },
+        {
+          "key": "4",
+          "text": "She said if she had had any money, she could have bought me a drink."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने कहा कि यदि उसके पास पैसे होते, तो वह मुझे पेय पिलाती।"
+        },
+        {
+          "key": "2",
+          "text": "उसने कहा कि यदि उसके पास पैसे होते, तो वह मुझे पेय पिलाती।"
+        },
+        {
+          "key": "3",
+          "text": "उसने कहा कि यदि उसके पास पैसे हैं, तो वह मुझे पेय पिला चुकी होती।"
+        },
+        {
+          "key": "4",
+          "text": "उसने कहा कि यदि उसके पास पैसे होते, तो वह मुझे पेय पिला सकती थी।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 145, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-146",
@@ -4712,7 +7722,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=23",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘Ajay requested him to wait there till he returned’ का direct रूप।"
+      "question_summary_hi": "‘Ajay requested him to wait there till he returned’ का direct रूप।",
+      "question_text_en": "Choose the correct direct speech — Ajay requested him to wait there till he returned.",
+      "question_text_hi": "अप्रत्यक्ष अनुरोध का सही प्रत्यक्ष कथन चुनिए। मूल वाक्य: “Ajay requested him to wait there till he returned.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ajay asked him, “Can you wait there, till I return.”"
+        },
+        {
+          "key": "2",
+          "text": "Ajay said to him, “Please wait here till I return.”"
+        },
+        {
+          "key": "3",
+          "text": "Ajay said, “Please wait till I return.”"
+        },
+        {
+          "key": "4",
+          "text": "Ajay said to him, “Please wait there till I return.”"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजय ने उससे पूछा, “क्या तुम वहाँ मेरे लौटने तक प्रतीक्षा कर सकते हो?”"
+        },
+        {
+          "key": "2",
+          "text": "अजय ने उससे कहा, “कृपया यहाँ मेरे लौटने तक प्रतीक्षा करो।”"
+        },
+        {
+          "key": "3",
+          "text": "अजय ने कहा, “कृपया मेरे लौटने तक प्रतीक्षा करो।”"
+        },
+        {
+          "key": "4",
+          "text": "अजय ने उससे कहा, “कृपया वहाँ मेरे लौटने तक प्रतीक्षा करो।”"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 146, PDF पृष्ठ 23",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-147",
@@ -4732,7 +7785,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=23",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
-      "question_summary_hi": "‘a black and a white cat’ तथा ‘a black and white cat’ के अर्थांतर की पहचान।"
+      "question_summary_hi": "‘a black and a white cat’ तथा ‘a black and white cat’ के अर्थांतर की पहचान।",
+      "question_text_en": "Read the sentences and choose the option that indicates their correct meaning — (A) She has a black and a white cat. (B) She has a black and white cat.",
+      "question_text_hi": "दोनों अंग्रेज़ी वाक्यों के अर्थ में अंतर के अनुसार सही विकल्प चुनिए।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A) and (B) mean the same."
+        },
+        {
+          "key": "2",
+          "text": "(A) means she has one cat partly black and partly white."
+        },
+        {
+          "key": "3",
+          "text": "(A) means she has two cats, one black and the other white. (B) means she has one cat partly black and partly white."
+        },
+        {
+          "key": "4",
+          "text": "(B) means she has two cats, one black and the other white."
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B) का अर्थ समान है।"
+        },
+        {
+          "key": "2",
+          "text": "(A) का अर्थ है कि उसके पास एक बिल्ली है जो कुछ काली और कुछ सफेद है।"
+        },
+        {
+          "key": "3",
+          "text": "(A) का अर्थ है कि उसके पास दो बिल्लियाँ हैं—एक काली और दूसरी सफेद; (B) का अर्थ है कि उसके पास एक काली-सफेद रंग की बिल्ली है।"
+        },
+        {
+          "key": "4",
+          "text": "(B) का अर्थ है कि उसके पास दो बिल्लियाँ हैं—एक काली और दूसरी सफेद।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 147, PDF पृष्ठ 23",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-148",
@@ -4752,7 +7848,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=23",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘put up’ phrase के सही प्रयोग वाले वाक्यों का चयन।"
+      "question_summary_hi": "‘put up’ phrase के सही प्रयोग वाले वाक्यों का चयन।",
+      "question_text_en": "Which sentences correctly use the phrase ‘put up’? (i) Who put you up on this mischief? (ii) We shall be happy to put you up when you come to town. (iii) The auctioneer has just put up a pair of porcelain vases. (iv) I could not put up for his insolence.",
+      "question_text_hi": "‘Put up’ वाक्यांश के सही प्रयोग वाले वाक्यों का चयन कीजिए। चारों मूल वाक्य अंग्रेज़ी में सुरक्षित हैं।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(ii) and (iii) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (iv) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (ii) is correct"
+        },
+        {
+          "key": "4",
+          "text": "(i) and (iii) are correct"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(ii) और (iii) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (iv) सही है।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (ii) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "(i) और (iii) सही हैं।"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 148, PDF पृष्ठ 23",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-149",
@@ -4772,7 +7911,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=23",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘on tenterhooks’ का अर्थ।"
+      "question_summary_hi": "‘on tenterhooks’ का अर्थ।",
+      "question_text_en": "Choose the correct option — If someone is “on tenterhooks”, they are —",
+      "question_text_hi": "“On tenterhooks” मुहावरे का सही अर्थ चुनिए।",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "in a state of painful suspense or anxiety"
+        },
+        {
+          "key": "2",
+          "text": "camping in the wilderness"
+        },
+        {
+          "key": "3",
+          "text": "hanging clothes up to dry"
+        },
+        {
+          "key": "4",
+          "text": "torturing someone for information"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तीव्र बेचैनी, चिंता या तनावपूर्ण प्रतीक्षा की स्थिति में"
+        },
+        {
+          "key": "2",
+          "text": "जंगल में डेरा डाले हुए"
+        },
+        {
+          "key": "3",
+          "text": "कपड़े सुखाने के लिए टाँगते हुए"
+        },
+        {
+          "key": "4",
+          "text": "जानकारी पाने के लिए किसी को यातना देते हुए"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 149, PDF पृष्ठ 23",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-150",
@@ -4792,7 +7974,50 @@
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=23",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
-      "question_summary_hi": "‘He gave them no money ___ did he help them’ में सही conjunction।"
+      "question_summary_hi": "‘He gave them no money ___ did he help them’ में सही conjunction।",
+      "question_text_en": "Fill in the blank with the correct coordinating conjunction — He gave them no money ........ did he help them in any way.",
+      "question_text_hi": "सही समन्वयबोधक समुच्चयबोधक से रिक्त स्थान भरिए। मूल वाक्य: “He gave them no money ........ did he help them in any way.”",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "or"
+        },
+        {
+          "key": "2",
+          "text": "nor"
+        },
+        {
+          "key": "3",
+          "text": "but"
+        },
+        {
+          "key": "4",
+          "text": "and"
+        }
+      ],
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "या"
+        },
+        {
+          "key": "2",
+          "text": "और न ही"
+        },
+        {
+          "key": "3",
+          "text": "लेकिन"
+        },
+        {
+          "key": "4",
+          "text": "और"
+        }
+      ],
+      "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General English, प्रश्न 150, PDF पृष्ठ 23",
+      "question_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_WITH_HINDI_TRANSLATION_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_HINDI_TRANSLATION_AND_OCR_CROSS_CHECK",
+      "question_display_policy": "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     }
   ],
   "transcription_batches": [
@@ -4805,6 +8030,19 @@
       "language": "Hindi",
       "quality_gate": "NEEDS_INDEPENDENT_REVIEW",
       "note": "Hindi question text and the four numbered content options were transcribed from the rendered source pages. The fifth OMR marking is the common Question not attempted response and is not a content option. Existing model-key answer fields are unchanged. Q25 option 1 and Q74 idiom wording were rechecked on enlarged page images and corrected."
+    },
+    {
+      "batch_id": "RPSC-JLO25-P4-EN-Q076-Q150",
+      "completed_on": "2026-12-20",
+      "full_question_text_count": 75,
+      "full_option_sets_count": 75,
+      "translated_question_text_count": 75,
+      "translated_option_sets_count": 75,
+      "source_page_range": "PDF pages 12-23",
+      "source_language": "English",
+      "learner_language": "Hindi",
+      "quality_gate": "NEEDS_INDEPENDENT_REVIEW",
+      "note": "Original English stems/options are preserved alongside Hindi learner-facing translations. Because this is an English-language exam section, the original English must remain visible for grammar/usage questions; Hindi translations are explanatory and must not replace or rewrite the tested English. The fifth OMR marker is not a content option. Existing model-key answer fields are unchanged."
     }
   ]
 }
