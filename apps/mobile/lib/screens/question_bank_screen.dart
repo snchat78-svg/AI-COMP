@@ -539,16 +539,22 @@ class _TopicQuestionBankDetailScreenState
       }
     });
 
+    // Start both local candidate loading and the authenticated verified-history
+    // request immediately. The local asset must not delay the server request.
+    final localFuture = reset
+        ? LocalPreviousPaperCandidates.loadForConcept(widget.topic.conceptId)
+            .catchError((_) => const <LocalPreviousPaperCandidate>[])
+        : Future.value(const <LocalPreviousPaperCandidate>[]);
+    final pageFuture = widget.api.getPreviousYearQuestionPage(
+      widget.topic.conceptId,
+      subjectId: widget.topic.subject,
+      limit: _pageSize,
+      offset: offset,
+    );
+
+    final localCandidates = await localFuture;
+    if (!mounted) return;
     if (reset) {
-      List<LocalPreviousPaperCandidate> localCandidates = const [];
-      try {
-        localCandidates = await LocalPreviousPaperCandidates.loadForConcept(
-          widget.topic.conceptId,
-        );
-      } catch (_) {
-        // The live verified-history endpoint can still return approved records.
-      }
-      if (!mounted) return;
       setState(() {
         _localPreviousCandidates = localCandidates;
         _localPreviousLoaded = true;
@@ -556,12 +562,7 @@ class _TopicQuestionBankDetailScreenState
     }
 
     try {
-      final page = await widget.api.getPreviousYearQuestionPage(
-        widget.topic.conceptId,
-        subjectId: widget.topic.subject,
-        limit: _pageSize,
-        offset: offset,
-      );
+      final page = await pageFuture;
       if (!mounted) return;
       setState(() {
         _previousQuestions =
