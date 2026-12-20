@@ -1,3 +1,13 @@
+## 2026-12-20 — Text-first PYQ correction and continuation handoff
+
+- Learner requirement: old questions must be extracted from the actual source papers as Hindi question text + options + Hindi answers, classified into the matching subject/topic/subtopic. The source label must name the exact exam/recruitment/year/paper/shift and question number (e.g. “पटवार परीक्षा 2015 — प्रश्न 34” only where source identity supports it).
+- Fixed mobile Previous Exam empty-state behavior: removed hard-coded RSSB CET 2024 A15/A11/A17/B23 PDF and answer-key PDF cards; the empty state is now text-only. The old link-opening widget test was replaced with a no-PDF-links test.
+- Permanent requirement is in docs/QUESTION_BANK_PRODUCT_CONTRACT.md; detailed inventory and exact continuation steps are in docs/study-notes/PYQ_TEXT_INGESTION_BACKLOG_2026-12-20.md.
+- Current source intake: RPSC JLO Paper-IV 2025 — 150 candidates; RPSC Senior Teacher GK Group-D 2025 — 100 candidates. Both ledgers contain Hindi summaries/answer drafts and source-page references, not yet every full original stem and printed option. Page OCR/render artifacts exist as 17311261447 and 17312979977; expiry 2026-12-26.
+- No candidate data imported to live DB, no status promoted to VERIFIED, and no old-paper API trust gate weakened. Senior Teacher answers match its official Model Answer Key 100/100; the key is not final. JLO final key is not located. Independent review and taxonomy gates remain open.
+- **Resume here:** build per-question full Hindi text/options from Senior Teacher PDF pages Q1–Q100 and match existing answer candidate by paper + question number; visual-check OCR; then process JLO Q1–Q150. Keep all records NEEDS_REVIEW until final-key, mapping and independent-review checks pass. Verify Flutter tests on exact main head after current UI correction.
+
+---
 ## 2026-12-20 — RPSC original Model Answer Key verification (Phase 6.56 remains IN_PROGRESS)
 
 - Located the [RPSC-hosted Model Answer Key PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf) for Senior Teacher (Sec. Edu. Deptt.) Comp. Exam 2025, General Knowledge (Group-D); exam date 16 July 2026; model-key issue date 06 August 2026.
