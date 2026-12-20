@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../api/ai_comp_api_client.dart';
 import '../data/local_question_bank_drafts.dart';
+import '../data/local_previous_paper_candidates.dart';
 import '../data/question_bank_content_sync.dart';
 import '../localization/question_bank_labels.dart';
 import '../models/preparation_models.dart';
@@ -290,6 +291,8 @@ class _TopicQuestionBankDetailScreenState
   List<TopicOneLinerItem> _pendingOneLiners = const [];
   List<TopicOneLinerItem> _allPendingOneLiners = const [];
   List<PreviousYearQuestion> _previousQuestions = const [];
+  List<LocalPreviousPaperCandidate> _localPreviousCandidates = const [];
+  bool _localPreviousLoaded = false;
   int _oneLinerOffset = 0;
   int _pendingOneLinerOffset = 0;
   int _previousOffset = 0;
@@ -527,12 +530,31 @@ class _TopicQuestionBankDetailScreenState
       _previousLoading = true;
       if (reset) {
         _previousQuestions = const [];
+        _localPreviousCandidates = const [];
+        _localPreviousLoaded = false;
         _previousOffset = 0;
         _previousLoaded = false;
         _previousHasMore = false;
         _previousError = null;
       }
     });
+
+    if (reset) {
+      List<LocalPreviousPaperCandidate> localCandidates = const [];
+      try {
+        localCandidates = await LocalPreviousPaperCandidates.loadForConcept(
+          widget.topic.conceptId,
+        );
+      } catch (_) {
+        // The live verified-history endpoint can still return approved records.
+      }
+      if (!mounted) return;
+      setState(() {
+        _localPreviousCandidates = localCandidates;
+        _localPreviousLoaded = true;
+      });
+    }
+
     try {
       final page = await widget.api.getPreviousYearQuestionPage(
         widget.topic.conceptId,
@@ -554,15 +576,17 @@ class _TopicQuestionBankDetailScreenState
       if (!mounted) return;
       setState(() {
         _previousLoading = false;
-        _previousLoaded = _previousQuestions.isNotEmpty;
-        _previousError = 'पिछले वर्षों के सत्यापित प्रश्न लोड नहीं हो सके। पुनः प्रयास करें।';
+        _previousLoaded = true;
+        _previousError =
+            'ऑनलाइन सत्यापित पुराने प्रश्न अभी लोड नहीं हो सके। नीचे उपलब्ध समीक्षा-लंबित स्रोत प्रश्न पढ़े जा सकते हैं।';
       });
     } catch (_) {
       if (!mounted) return;
       setState(() {
         _previousLoading = false;
-        _previousLoaded = _previousQuestions.isNotEmpty;
-        _previousError = 'पिछले वर्षों के सत्यापित प्रश्न लोड नहीं हो सके। कनेक्शन जाँचकर पुनः प्रयास करें।';
+        _previousLoaded = true;
+        _previousError =
+            'ऑनलाइन सत्यापित पुराने प्रश्न लोड नहीं हो सके। कनेक्शन जाँचकर पुनः प्रयास करें।';
       });
     }
   }
@@ -806,39 +830,82 @@ class _TopicQuestionBankDetailScreenState
   }
 
   Widget _buildPreviousQuestions() {
-    if (!_previousLoaded && _previousLoading) {
+    final candidates = _localPreviousCandidates;
+    final verified = _previousQuestions;
+    if (!_localPreviousLoaded && !_previousLoaded && _previousLoading) {
       return const Center(child: CircularProgressIndicator());
     }
-    if (_previousError != null && _previousQuestions.isEmpty) {
+    if (candidates.isEmpty && verified.isEmpty) {
+      if (_previousError != null || _previousLoaded) {
+        return _buildPreviousPaperEmptyState();
+      }
+      if (_previousLoading) {
+        return const Center(child: CircularProgressIndicator());
+      }
       return _buildPreviousPaperEmptyState();
     }
-    if (_previousLoaded && _previousQuestions.isEmpty) {
-      return _buildPreviousPaperEmptyState();
-    }
+
     return Column(
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
-          child: Align(
-            alignment: Alignment.centerLeft,
-            child: Text(
-              '${_previousQuestions.length} सत्यापित पुराने प्रश्न लोड हुए',
-              style: Theme.of(context).textTheme.bodySmall,
+        if (candidates.isNotEmpty) ...[
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: Text(
+                '${candidates.length} स्रोत-आधारित पुराने प्रश्न • समीक्षा लंबित',
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                      fontWeight: FontWeight.bold,
+                    ),
+              ),
             ),
           ),
-        ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+            child: Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: Theme.of(context).colorScheme.secondaryContainer,
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: const Text(
+                'ये प्रश्न अपलोड किए गए मूल प्रश्नपत्रों से निकाले गए हैं और संबंधित विषय-उपविषय से जोड़े गए हैं। इनकी स्वतंत्र जाँच बाकी है। दिखाया गया उत्तर RPSC की मॉडल उत्तर-कुंजी पर आधारित अस्थायी उत्तर है, अंतिम उत्तर-कुंजी नहीं। इन्हें अभी VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।',
+              ),
+            ),
+          ),
+        ],
+        if (verified.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 4, 16, 6),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: Text(
+                '${verified.length} सत्यापित पुराने प्रश्न',
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                      fontWeight: FontWeight.bold,
+                    ),
+              ),
+            ),
+          ),
         if (_previousError != null)
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Text(_previousError!),
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+            child: Text(
+              _previousError!,
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
           ),
         Expanded(
           child: ListView.separated(
             padding: const EdgeInsets.all(16),
-            itemCount: _previousQuestions.length,
+            itemCount: candidates.length + verified.length,
             separatorBuilder: (_, __) => const SizedBox(height: 10),
             itemBuilder: (context, index) {
-              final item = _previousQuestions[index];
+              if (index < candidates.length) {
+                return _buildReviewPendingPreviousQuestion(candidates[index]);
+              }
+              final item = verified[index - candidates.length];
               final shiftText = item.examShift == null || item.examShift!.isEmpty
                   ? ''
                   : ' • पारी ${item.examShift}';
@@ -912,12 +979,115 @@ class _TopicQuestionBankDetailScreenState
                 : OutlinedButton.icon(
                     onPressed: () => _loadPreviousQuestions(),
                     icon: const Icon(Icons.expand_more),
-                    label: const Text('और पुराने प्रश्न देखें'),
+                    label: const Text('और सत्यापित पुराने प्रश्न देखें'),
                   ),
           ),
       ],
     );
   }
+
+  Widget _buildReviewPendingPreviousQuestion(
+    LocalPreviousPaperCandidate item,
+  ) {
+    final answerOption = item.modelKeyOptionText;
+    final answerMessage = item.answerReviewFlag.isNotEmpty
+        ? 'उत्तर की स्वतंत्र समीक्षा लंबित है। मॉडल-कुंजी में विकल्प ${item.modelKeyOptionNumber} दिया गया है।'
+        : 'RPSC मॉडल उत्तर-कुंजी के अनुसार अस्थायी उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption';
+    return Card(
+      key: ValueKey('pyq-candidate-${item.candidateId}'),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              'समीक्षा लंबित • ${item.examName}',
+              style: Theme.of(context).textTheme.labelLarge?.copyWith(
+                    fontWeight: FontWeight.bold,
+                    color: Theme.of(context).colorScheme.secondary,
+                  ),
+            ),
+            const SizedBox(height: 5),
+            Text(
+              '${item.paperName} • ${item.examDate} • प्रश्न ${item.questionNumber} • PDF पृष्ठ ${item.pdfPage}',
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+            const SizedBox(height: 12),
+            Text(
+              item.questionTextHindi,
+              style: Theme.of(context).textTheme.titleMedium,
+            ),
+            if (item.originalQuestionTextEnglish != null) ...[
+              const SizedBox(height: 8),
+              Text(
+                'मूल अंग्रेज़ी प्रश्न: ${item.originalQuestionTextEnglish}',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+            const SizedBox(height: 10),
+            for (final option in item.optionsHindi)
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 4),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('${option.key}. ${option.text}'),
+                    if (option.originalEnglishText != null)
+                      Padding(
+                        padding: const EdgeInsets.only(left: 18, top: 2),
+                        child: Text(
+                          'मूल विकल्प: ${option.originalEnglishText}',
+                          style: Theme.of(context).textTheme.bodySmall,
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            const Divider(height: 24),
+            Text(
+              answerMessage,
+              style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                    fontWeight: FontWeight.bold,
+                  ),
+            ),
+            if (item.answerReviewFlag.isNotEmpty) ...[
+              const SizedBox(height: 5),
+              Text(
+                item.answerReviewFlag,
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ] else if (item.answerInHindi.isNotEmpty) ...[
+              const SizedBox(height: 5),
+              Text(
+                'उत्तर/व्याख्या: ${item.answerInHindi}',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+            if (item.explanationHindi != null &&
+                item.explanationHindi!.isNotEmpty &&
+                item.answerReviewFlag.isEmpty) ...[
+              const SizedBox(height: 5),
+              Text(
+                item.explanationHindi!,
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+            const SizedBox(height: 8),
+            Text(
+              '${item.answerKeyLabel}. अंतिम उत्तर-कुंजी की पुष्टि बाकी।',
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+            const SizedBox(height: 4),
+            SelectableText(
+              'स्रोत: ${item.sourceReference}',
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
 }
 
 class _QuestionBankMessage extends StatelessWidget {
