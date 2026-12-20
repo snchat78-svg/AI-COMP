@@ -285,7 +285,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                             return Card(
                               child: ExpansionTile(
                                 key: PageStorageKey<String>(
-                                  'question-bank-main-topic-${group.key}',
+                                  '${widget.previousPapersOnly ? 'previous-exam' : 'question-bank'}-main-topic-${group.key}',
                                 ),
                                 initiallyExpanded: widget.previousPapersOnly ||
                                     _searchQuery.isNotEmpty || groups.length == 1,
