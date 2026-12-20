@@ -1,3 +1,15 @@
+## 2026-12-20 — Text-first PYQ correction and learner PDF fallback removal
+
+- User requirement reconfirmed: do not show whole-paper PDF/answer-key PDF links as the learner-facing answer. Extract the question paper into Hindi question + options + Hindi answer records, each linked to exact exam/recruitment/year/paper/shift/question number/page and one canonical topic/subtopic.
+- Removed the hard-coded RSSB CET 2024 A15/A11/A17/B23 direct-PDF fallback from apps/mobile/lib/screens/question_bank_screen.dart. Empty Previous Exam topics now show a text-only explanation and retry action when applicable.
+- Replaced the old link-opening test with a Flutter widget test that asserts the empty topic shows no “Master Paper”, “प्रश्नपत्र PDF” or “अंतिम उत्तर-कुंजी” content. CI still needs to execute on the exact resulting main head.
+- Added the permanent Text-first PYQ requirements to docs/QUESTION_BANK_PRODUCT_CONTRACT.md and detailed source backlog to docs/study-notes/PYQ_TEXT_INGESTION_BACKLOG_2026-12-20.md.
+- Source audit: two existing RPSC source PDFs have 250 candidate records (JLO Paper-IV 2025: 150; Senior Teacher GK Group-D 2025: 100). Those ledgers currently contain topic-wise Hindi summaries/answer notes, not fully segmented original MCQ stems and all options. Page-wise OCR and rendered page images are present in workflow artifacts 17311261447 and 17312979977; the artifacts expire 2026-12-26.
+- Trust boundary: Senior Teacher's official model key matches candidate options 100/100 but is not a final key; JLO only has a located model key, with final key not located. Senior Teacher taxonomy is pending review; JLO has four proposed concepts. All existing candidate rows remain review-only. No live DB import, VERIFIED promotion, quiz eligibility or Previous Exam data insertion is claimed.
+- Existing verified historical API and official paper/key trust gates were not relaxed.
+- **NEXT ACTION:** create full original question + all options text records from Senior Teacher Q1–Q100, visually check against page renders, join answers by paper identity + question number, and leave candidates NEEDS_REVIEW. Then process JLO Q1–Q150. Do not use a paper-level link as a substitute.
+
+---
 ## 2026-12-20 — RPSC original Model Answer Key verification (Phase 6.56 remains IN_PROGRESS)
 
 - Located the [RPSC-hosted Model Answer Key PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf) for Senior Teacher (Sec. Edu. Deptt.) Comp. Exam 2025, General Knowledge (Group-D); exam date 16 July 2026; model-key issue date 06 August 2026.
