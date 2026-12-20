@@ -1122,7 +1122,7 @@
       "options_hi": [
         {
           "key": "1",
-          "text": "तुम इसी समय खाना हो जाओ ताकि गाड़ी मिल जाए।"
+          "text": "तुम इसी समय रवाना हो जाओ ताकि गाड़ी मिल जाए।"
         },
         {
           "key": "2",
@@ -1140,7 +1140,8 @@
       "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General Hindi, प्रश्न 25, PDF पृष्ठ 5",
       "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
       "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
-      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK",
+      "transcription_review_note": "PDF page 5 image enlarged and rechecked; option 1 reads 'रवाना हो जाओ'."
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-026",
@@ -3225,7 +3226,7 @@
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
       "taxonomy_status": "EXISTING_CANONICAL_CONCEPT",
       "question_summary_hi": "‘तूती बोलना’ मुहावरे का अर्थ।",
-      "question_text_hi": "‘तृती बोलना’ मुहावरे का निकटतम अर्थ है —",
+      "question_text_hi": "‘तूती बोलना’ मुहावरे का निकटतम अर्थ है —",
       "options_hi": [
         {
           "key": "1",
@@ -3247,7 +3248,8 @@
       "source_reference": "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025 — Paper-IV, General Hindi, प्रश्न 74, PDF पृष्ठ 11",
       "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
       "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
-      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK",
+      "transcription_review_note": "PDF page 11 image enlarged and rechecked; idiom is printed as 'तूती बोलना'."
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-075",
@@ -4802,7 +4804,7 @@
       "source_page_range": "PDF pages 2-11",
       "language": "Hindi",
       "quality_gate": "NEEDS_INDEPENDENT_REVIEW",
-      "note": "Hindi question text and the four numbered content options were transcribed from the rendered source pages. The fifth OMR marking is the common Question not attempted response and is not a content option. Existing model-key answer fields are unchanged."
+      "note": "Hindi question text and the four numbered content options were transcribed from the rendered source pages. The fifth OMR marking is the common Question not attempted response and is not a content option. Existing model-key answer fields are unchanged. Q25 option 1 and Q74 idiom wording were rechecked on enlarged page images and corrected."
     }
   ]
 }
