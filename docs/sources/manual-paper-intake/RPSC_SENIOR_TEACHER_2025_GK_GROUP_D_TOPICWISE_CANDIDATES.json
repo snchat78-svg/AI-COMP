@@ -104,7 +104,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q1; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q1; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित को सुमेलित कीजिए:\nसूची A (आभूषण): (i) बेसर (ii) पोत (iii) टोटी (iv) दामणा।\nसूची B (पहना जाने वाला शरीर का अंग): (a) उँगली (b) कान (c) गला (d) नाक।\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d)"
+        },
+        {
+          "key": "2",
+          "text": "(i)-(c), (ii)-(d), (iii)-(a), (iv)-(b)"
+        },
+        {
+          "key": "3",
+          "text": "(i)-(b), (ii)-(a), (iii)-(d), (iv)-(c)"
+        },
+        {
+          "key": "4",
+          "text": "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 1, PDF पृष्ठ 2",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q002",
@@ -145,7 +168,30 @@
           "url": "https://ich.unesco.org/en/RL/kalbeliya-folk-songs-and-dances-of-rajasthan-00340",
           "evidence": "Describes Kalbelia songs and dances as part of the Kalbelia community's traditional life."
         }
-      ]
+      ],
+      "question_text_hi": "निम्न में से कौन-सी जाति 'ढोल नृत्य' से संबंधित नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सरगड़ा"
+        },
+        {
+          "key": "2",
+          "text": "माली"
+        },
+        {
+          "key": "3",
+          "text": "कालबेलिया"
+        },
+        {
+          "key": "4",
+          "text": "भील"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 2, PDF पृष्ठ 2",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q003",
@@ -174,7 +220,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q3; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q3; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित त्योहारों को संबंधित महीनों से सुमेलित कीजिए:\nA. मकर संक्रांति; B. नवरात्रि; C. आखा तीज; D. गुरु पूर्णिमा।\nमहीने: (i) आषाढ़ (ii) वैशाख (iii) आसोज (iv) माघ।\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-iv, B-iii, C-ii, D-i"
+        },
+        {
+          "key": "2",
+          "text": "A-iii, B-ii, C-iv, D-i"
+        },
+        {
+          "key": "3",
+          "text": "A-ii, B-i, C-iii, D-iv"
+        },
+        {
+          "key": "4",
+          "text": "A-i, B-iv, C-ii, D-iii"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 3, PDF पृष्ठ 2",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q004",
@@ -203,7 +272,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q4; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q4; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "ब्यावर में निवासरत, क्रांतिकारी गतिविधियों में आर्थिक सहयोग करने वाले भामाशाह दामोदरदास राठी का जन्म कहाँ हुआ था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ब्यावर"
+        },
+        {
+          "key": "2",
+          "text": "जैतारण"
+        },
+        {
+          "key": "3",
+          "text": "पोकरण"
+        },
+        {
+          "key": "4",
+          "text": "ओसियां"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 4, PDF पृष्ठ 3",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q005",
@@ -232,7 +324,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q5; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q5; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्न में से कौन-सा विकल्प हीरालाल शास्त्री के लेखन से संबंधित नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "'प्रयास' एवं 'विद्यार्थी जीवन' (समाचार-पत्र)"
+        },
+        {
+          "key": "2",
+          "text": "प्रत्यक्ष जीवन शास्त्र (आत्मकथा)"
+        },
+        {
+          "key": "3",
+          "text": "प्रलय प्रतीक्षा नमो: नम: (गीत)"
+        },
+        {
+          "key": "4",
+          "text": "केहर-प्रकाश (काव्य-संग्रह)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 5, PDF पृष्ठ 3",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q006",
@@ -261,7 +376,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q6; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q6; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के संविधान का कौन-सा अनुच्छेद राज्यपाल को अपने विवेकानुसार कार्य करने का अवसर उपलब्ध करवाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 159"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 162"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 163"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 164"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 6, PDF पृष्ठ 3",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q007",
@@ -290,7 +428,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q7; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q7; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्न में से कौन-सी राजस्थानी 'पवाड़ा साहित्य' की विशेषताएँ हैं?\nA. उत्पत्ति का आधार लोकगीत\nB. मौखिक परंपरा\nC. संगीत एवं नृत्य का अभिन्न साहचर्य\nD. वीर-चरित्र कथा एवं उपदेशात्मक प्रवृत्ति\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A एवं B"
+        },
+        {
+          "key": "2",
+          "text": "केवल B एवं C"
+        },
+        {
+          "key": "3",
+          "text": "केवल A, B एवं C"
+        },
+        {
+          "key": "4",
+          "text": "सभी A, B, C एवं D"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 7, PDF पृष्ठ 3",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q008",
@@ -319,7 +480,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q8; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q8; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "राजस्थान विधानसभा—प्रक्रिया नियम के अनुसार, लोकहित के किसी विषय पर चर्चा हेतु प्रस्ताव की सूचना लिखित रूप में निम्नलिखित में से किसे संबोधित की जाएगी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रमुख सचिव, राजस्थान विधानसभा को"
+        },
+        {
+          "key": "2",
+          "text": "अध्यक्ष, राजस्थान विधानसभा को"
+        },
+        {
+          "key": "3",
+          "text": "कैबिनेट मंत्री, संबंधित विभाग को"
+        },
+        {
+          "key": "4",
+          "text": "मुख्यमंत्री, राजस्थान को"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 8, PDF पृष्ठ 4",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q009",
@@ -348,7 +532,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q9; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q9; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "राजस्थान उच्च न्यायालय के न्यायाधीश के स्थानांतरण के संदर्भ में राष्ट्रपति के लिए क्या आवश्यक है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारत के मुख्य न्यायमूर्ति की सलाह"
+        },
+        {
+          "key": "2",
+          "text": "भारत के मुख्य न्यायमूर्ति का परामर्श"
+        },
+        {
+          "key": "3",
+          "text": "भारत के मुख्य न्यायमूर्ति की राय"
+        },
+        {
+          "key": "4",
+          "text": "भारत के मुख्य न्यायमूर्ति की अनुशंसा"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 9, PDF पृष्ठ 4",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q010",
@@ -377,7 +584,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q10; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q10; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "3 मार्च, 1952 से 1 नवंबर, 1952 तक मुख्यमंत्री के रूप में अपने कार्यकाल के दौरान टीकाराम पालीवाल ने निम्नलिखित में से किस विभाग का कार्यभार नहीं संभाला?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गृह"
+        },
+        {
+          "key": "2",
+          "text": "सामान्य प्रशासन"
+        },
+        {
+          "key": "3",
+          "text": "वित्त"
+        },
+        {
+          "key": "4",
+          "text": "आयोजना"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 10, PDF पृष्ठ 4",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q011",
@@ -406,7 +636,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q11; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q11; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्न में से कौन-सा भारत के संविधान की बारहवीं अनुसूची के अंतर्गत आता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पंचायतों की अधिकारिता"
+        },
+        {
+          "key": "2",
+          "text": "राज्य सूची"
+        },
+        {
+          "key": "3",
+          "text": "लोकसभा में सीटों का आवंटन"
+        },
+        {
+          "key": "4",
+          "text": "नगरपालिकाओं की अधिकारिता"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 11, PDF पृष्ठ 5",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q012",
@@ -435,7 +688,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q12; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q12; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नांकित में से राजस्थान में किस संभागीय आयुक्त के क्षेत्राधिकार में अधिकतम संख्या में जिले हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संभागीय आयुक्त, जयपुर"
+        },
+        {
+          "key": "2",
+          "text": "संभागीय आयुक्त, जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "संभागीय आयुक्त, उदयपुर"
+        },
+        {
+          "key": "4",
+          "text": "संभागीय आयुक्त, भरतपुर"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 12, PDF पृष्ठ 5",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q013",
@@ -464,7 +740,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q13; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q13; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के संविधान में राजस्थान लोक सेवा आयोग की कितनी सदस्य संख्या उल्लिखित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तीन"
+        },
+        {
+          "key": "2",
+          "text": "सात"
+        },
+        {
+          "key": "3",
+          "text": "दस"
+        },
+        {
+          "key": "4",
+          "text": "संविधान में सदस्य संख्या उल्लिखित नहीं है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 13, PDF पृष्ठ 5",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q014",
@@ -493,7 +792,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q14; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q14; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "राजस्थान पंचायत राज अधिनियम, 1953 कब लागू हुआ था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1 जून, 1953"
+        },
+        {
+          "key": "2",
+          "text": "1 जुलाई, 1953"
+        },
+        {
+          "key": "3",
+          "text": "1 जनवरी, 1954"
+        },
+        {
+          "key": "4",
+          "text": "1 जुलाई, 1954"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 14, PDF पृष्ठ 5",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q015",
@@ -522,7 +844,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q15; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q15; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "राजस्थान लोकायुक्त तथा उप-लोकायुक्त अधिनियम, 1973 की निम्नलिखित में से किस धारा के अंतर्गत लोकायुक्त एवं उप-लोकायुक्त न्यास या लाभ का कोई पद धारण नहीं करेगा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धारा 2"
+        },
+        {
+          "key": "2",
+          "text": "धारा 3"
+        },
+        {
+          "key": "3",
+          "text": "धारा 4"
+        },
+        {
+          "key": "4",
+          "text": "धारा 5"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 15, PDF पृष्ठ 6",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q016",
@@ -551,7 +896,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q16; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q16; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "अप्रैल 2026 में, राजस्थान में साझा संसाधनों (चारागाह, जल स्रोत, वन, वेटलैंड्स आदि) के संरक्षण और बेहतर उपयोग को लेकर आयोजित 'राजस्थान शामलात अधिवेशन 2026' का आयोजन कहाँ किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयपुर में"
+        },
+        {
+          "key": "2",
+          "text": "नागौर में"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर में"
+        },
+        {
+          "key": "4",
+          "text": "डूंगरपुर में"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 16, PDF पृष्ठ 6",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q017",
@@ -580,7 +948,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q17; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q17; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "मई 2026 में, देश के प्रथम पंचगव्य चिकित्सा पाठ्यक्रम की कक्षाओं का विधिवत रूप से शुभारंभ कहाँ किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जोधपुर जिले के मोकलावास में स्थित गौ संवर्द्धन आश्रम में"
+        },
+        {
+          "key": "2",
+          "text": "अजमेर जिले के पुष्कर में स्थित श्री पुष्कर गौ आदि पशु संवर्द्धन आश्रम में"
+        },
+        {
+          "key": "3",
+          "text": "जयपुर जिले के सांगानेर में स्थित श्री गोपाल गौ संवर्द्धन आश्रम में"
+        },
+        {
+          "key": "4",
+          "text": "नागौर जिले के डेगाना में स्थित गौ संवर्द्धन आश्रम में"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 17, PDF पृष्ठ 6",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q018",
@@ -609,7 +1000,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q18; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q18; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "इनमें से कौन राजस्थान के राज्य निर्वाचन आयुक्त नहीं रहे हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इन्द्रजीत खन्ना"
+        },
+        {
+          "key": "2",
+          "text": "राम लुभाया"
+        },
+        {
+          "key": "3",
+          "text": "प्रेमसिंह मेहरा"
+        },
+        {
+          "key": "4",
+          "text": "नागेन्द्र सिंह"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 18, PDF पृष्ठ 6",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q019",
@@ -638,7 +1052,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q19; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q19; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "राजस्थान सरकार, राजस्व विभाग (ग्रुप-6) के दिनांक 29/04/2026 के परिपत्र के अनुसार, खातेदार के पास भूमि तक पहुँच मार्ग उपलब्ध नहीं होने पर, राजकीय भूमि की पट्टी (अधिकतम चौड़ाई 20 फीट), पहुँच मार्ग प्रयोजन हेतु कृषि भूमि की प्रचलित डी.एल.सी. की कितने गुना दर से भुगतान करने पर आवंटित की जाएगी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दो"
+        },
+        {
+          "key": "2",
+          "text": "चार"
+        },
+        {
+          "key": "3",
+          "text": "तीन"
+        },
+        {
+          "key": "4",
+          "text": "अनुमोदित कृषि भूमि दर के बराबर"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 19, PDF पृष्ठ 7",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q020",
@@ -667,7 +1104,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q20; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q20; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा संगठन अप्रैल 2026 में जयपुर में हुए जीआईटीबी (GITB) के 15वें संस्करण का संयुक्त आयोजक नहीं था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पर्यटन विभाग, राजस्थान सरकार"
+        },
+        {
+          "key": "2",
+          "text": "पर्यटन मंत्रालय, भारत सरकार"
+        },
+        {
+          "key": "3",
+          "text": "फेडरेशन ऑफ इंडियन चैम्बर्स ऑफ कॉमर्स एंड इंडस्ट्री"
+        },
+        {
+          "key": "4",
+          "text": "फेडरेशन ऑफ इंडियन एक्सपोर्ट ऑर्गेनाइजेशन"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 20, PDF पृष्ठ 7",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q021",
@@ -696,7 +1156,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q21; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q21; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "अप्रैल 2026 में जयपुर में फेडरेशन ऑफ ऑटोमोबाइल डीलर्स एसोसिएशन द्वारा आयोजित 'व्यापार राजस्थान' कार्यक्रम की थीम क्या थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विकसित राजस्थान मोबिलिटी मिशन"
+        },
+        {
+          "key": "2",
+          "text": "स्पीडिंग टुवार्ड्स विकसित राजस्थान"
+        },
+        {
+          "key": "3",
+          "text": "डिजिटल व्हील्स फॉर विकसित राजस्थान"
+        },
+        {
+          "key": "4",
+          "text": "गिविंग व्हील्स टू विकसित राजस्थान"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 21, PDF पृष्ठ 7",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q022",
@@ -725,7 +1208,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q22; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q22; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "जर्नलिस्ट वेलफेयर ट्रस्ट और यूनाइटेड प्रेस क्लब द्वारा अप्रैल-मई 2026 में आयोजित जर्नलिस्ट प्रीमियर लीग के लिए निम्न कथनों पर विचार कीजिए:\nकथन A: यह जर्नलिस्ट प्रीमियर लीग का द्वितीय संस्करण था, जिसका आयोजन जयपुर में किया गया।\nकथन B: इसके फाइनल में राजस्थान ने हरियाणा को 5 विकेट से हराया।\nसही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A तथा B दोनों कथन सत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "A तथा B दोनों कथन असत्य हैं"
+        },
+        {
+          "key": "3",
+          "text": "कथन A असत्य तथा कथन B सत्य है"
+        },
+        {
+          "key": "4",
+          "text": "कथन A सत्य तथा कथन B असत्य है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 22, PDF पृष्ठ 8",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q023",
@@ -754,7 +1260,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q23; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q23; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "20 अप्रैल, 2026 को भारतीय सेना की सप्त शक्ति कमांड ने अनुसंधान एवं विकास तथा तकनीकी नवाचारों के क्षेत्र में सहयोग के लिए किस संस्थान के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारतीय सूचना प्रौद्योगिकी संस्थान, कोटा"
+        },
+        {
+          "key": "2",
+          "text": "भारतीय प्रौद्योगिकी संस्थान, जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "मालवीय राष्ट्रीय प्रौद्योगिकी संस्थान, जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "बिरला इंस्टीट्यूट ऑफ टेक्नोलॉजी एंड साइंस, पिलानी"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 23, PDF पृष्ठ 8",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q024",
@@ -783,7 +1312,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q24; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q24; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "ऑल इंडिया फेडरेशन ऑफ मोटर व्हीकल्स डिपार्टमेंट टेक्निकल ऑफिसर्स एसोसिएशन द्वारा अप्रैल 2026 में बेंगलुरु (कर्नाटक) में आयोजित 'एक्सीलेंस अवार्ड 2026' कार्यक्रम में राजस्थान के किस व्यक्ति को 'नेशनल रोड सेफ्टी एक्सीलेंस अवार्ड 2026' से सम्मानित किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इंस्पेक्टर दिनेश सिंह"
+        },
+        {
+          "key": "2",
+          "text": "इंस्पेक्टर रविन्द्र सिंह"
+        },
+        {
+          "key": "3",
+          "text": "इंस्पेक्टर दिलीप सिंह"
+        },
+        {
+          "key": "4",
+          "text": "इंस्पेक्टर रणधीर सिंह"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 24, PDF पृष्ठ 9",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q025",
@@ -812,7 +1364,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q25; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q25; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "मई 2026 में किसने पुस्तक 'माटी राजस्थान री' का विमोचन किया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजस्थान के मुख्यमंत्री ने"
+        },
+        {
+          "key": "2",
+          "text": "माटी कला बोर्ड के अध्यक्ष ने"
+        },
+        {
+          "key": "3",
+          "text": "राजस्थान विधानसभा के अध्यक्ष ने"
+        },
+        {
+          "key": "4",
+          "text": "राजस्थान के राज्यपाल ने"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 25, PDF पृष्ठ 9",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q026",
@@ -841,7 +1416,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q26; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q26; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित पर विचार कीजिए:\nA. कुरील\nB. केर्माडेक\nC. टोंगा\nD. मिंडानाओ\nउपर्युक्त में से कितने महासागरीय गर्त दक्षिण प्रशांत महासागर में हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल एक"
+        },
+        {
+          "key": "2",
+          "text": "केवल दो"
+        },
+        {
+          "key": "3",
+          "text": "केवल तीन"
+        },
+        {
+          "key": "4",
+          "text": "सभी चार"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 26, PDF पृष्ठ 9",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q027",
@@ -870,7 +1468,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q27; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q27; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "अप्रैल 2026 में जयपुर के एसएमएस स्टेडियम में राजस्थान एथलेटिक्स एसोसिएशन द्वारा आयोजित इंडियन एथलेटिक्स सीरीज-2 में पुरुषों की ऊँची कूद में 2.05 मीटर की छलांग लगाकर प्रथम स्थान किसने प्राप्त किया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सुनील कुमार"
+        },
+        {
+          "key": "2",
+          "text": "सुशील थोरी"
+        },
+        {
+          "key": "3",
+          "text": "हिमांशु यादव"
+        },
+        {
+          "key": "4",
+          "text": "मुकुल देव"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 27, PDF पृष्ठ 9",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q028",
@@ -899,7 +1520,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q28; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q28; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "पीटभूमि पारिस्थितिकी-तंत्र के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\nA. ये पृथ्वी के लगभग 10 प्रतिशत भू-भाग पर आवरित हैं।\nB. जलवायु परिवर्तन को कम करने के लिए इनकी रक्षा करना महत्वपूर्ण है।\nC. स्थानीय रूप से ये पानी को विनियमित और शुद्ध करने में मदद करते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A"
+        },
+        {
+          "key": "2",
+          "text": "केवल A और C"
+        },
+        {
+          "key": "3",
+          "text": "केवल B और C"
+        },
+        {
+          "key": "4",
+          "text": "A, B और C"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 28, PDF पृष्ठ 10",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q029",
@@ -928,7 +1572,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q29; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q29; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "'संचार' किस आर्थिक क्रिया के अंतर्गत आता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "द्वितीयक"
+        },
+        {
+          "key": "2",
+          "text": "प्राथमिक"
+        },
+        {
+          "key": "3",
+          "text": "चतुर्थक"
+        },
+        {
+          "key": "4",
+          "text": "तृतीयक"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 29, PDF पृष्ठ 10",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q030",
@@ -957,7 +1624,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q30; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q30; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "UNFPA की विश्व जनसंख्या स्थिति रिपोर्ट-2025 के अनुसार, वर्ष 2025 में भारत की कुल प्रजनन दर क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1.6%"
+        },
+        {
+          "key": "2",
+          "text": "1.9%"
+        },
+        {
+          "key": "3",
+          "text": "1.0%"
+        },
+        {
+          "key": "4",
+          "text": "2.1%"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 30, PDF पृष्ठ 10",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q031",
@@ -986,7 +1676,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q31; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q31; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सी तापजन्य वायुदाब पेटियाँ हैं?\nA. भूमध्यरेखीय न्यून वायुदाब पेटी\nB. उप-ध्रुवीय न्यून वायुदाब पेटी\nC. उपोष्ण उच्च वायुदाब पेटी\nD. ध्रुवीय उच्च वायुदाब पेटी\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और B"
+        },
+        {
+          "key": "2",
+          "text": "A और D"
+        },
+        {
+          "key": "3",
+          "text": "B और D"
+        },
+        {
+          "key": "4",
+          "text": "B और C"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 31, PDF पृष्ठ 10",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q032",
@@ -1015,7 +1728,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q32; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q32; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "'बार्दोइसिला'/'बोर्डोइसिला' संबंधित है—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आम्र वर्षा"
+        },
+        {
+          "key": "2",
+          "text": "फूलों की बौछार"
+        },
+        {
+          "key": "3",
+          "text": "नॉर वेस्टर्स"
+        },
+        {
+          "key": "4",
+          "text": "लू"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 32, PDF पृष्ठ 11",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q033",
@@ -1044,7 +1780,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q33; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q33; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "कौन-सा एक सुमेलित नहीं है?\nनदी — सहायक नदी",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सिन्धु — श्योक"
+        },
+        {
+          "key": "2",
+          "text": "गोदावरी — मंजरा"
+        },
+        {
+          "key": "3",
+          "text": "कावेरी — पूर्णा"
+        },
+        {
+          "key": "4",
+          "text": "कृष्णा — मूसी"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 33, PDF पृष्ठ 11",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q034",
@@ -1073,7 +1832,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q34; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q34; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "सिमलीपाल जैवमण्डल संरक्षण क्षेत्र (बायोस्फियर रिजर्व) भारत के किस राज्य में स्थित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पश्चिमी बंगाल"
+        },
+        {
+          "key": "2",
+          "text": "झारखंड"
+        },
+        {
+          "key": "3",
+          "text": "कर्नाटक"
+        },
+        {
+          "key": "4",
+          "text": "ओडिशा"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 34, PDF पृष्ठ 11",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q035",
@@ -1102,7 +1884,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q35; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q35; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कर नीचे दिए कूट से सही उत्तर का चयन कीजिए।\nसूची-I (पर्वत श्रेणी): A. लद्दाख; B. पीर पंजाल; C. वृहद हिमालय; D. जास्कर।\nसूची-II (दर्रे): (i) बनिहाल; (ii) जोजिला; (iii) फोतु ला; (iv) खारदुंग ला।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-iii, B-ii, C-i, D-iv"
+        },
+        {
+          "key": "2",
+          "text": "A-i, B-iv, C-iii, D-ii"
+        },
+        {
+          "key": "3",
+          "text": "A-iv, B-iii, C-ii, D-i"
+        },
+        {
+          "key": "4",
+          "text": "A-iv, B-i, C-ii, D-iii"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 35, PDF पृष्ठ 11",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q036",
@@ -1131,7 +1936,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q36; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q36; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "आर्थिक सर्वेक्षण 2025-26 के अनुसार, भारत में तिलहन विकास के संबंध में निम्न कथनों पर विचार कीजिए:\nA. 2014-15 और 2024-25 के मध्य तिलहन के अंतर्गत क्षेत्रफल में 22 प्रतिशत से अधिक वृद्धि हुई।\nB. 2014-15 और 2024-25 के मध्य तिलहन उत्पादकता में लगभग 31 प्रतिशत वृद्धि हुई।\nसही विकल्प चुनें।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल B सही है"
+        },
+        {
+          "key": "3",
+          "text": "A और B दोनों सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "A और B दोनों गलत हैं"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 36, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q037",
@@ -1160,7 +1988,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q37; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q37; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्न कथनों का अध्ययन कीजिए और नीचे दिए गए कूटों का प्रयोग करते हुए सही उत्तर चुनिए:\n(a) 2024 में वस्तुओं के वैश्विक निर्यात में भारत का अंश 2.2 प्रतिशत था।\n(b) 2024 में वस्तुओं के वैश्विक आयात में भारत का अंश 2.8 प्रतिशत था।\n(c) 2024 में वैश्विक निर्यात में भारत का स्थान 18वाँ था।\n(d) 2024 में वैश्विक आयात में भारत का स्थान 10वाँ था।\nकूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (b) और (c) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (a) और (b) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (c) और (d) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "(a), (b), (c) और (d) सभी सही हैं"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 37, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q038",
@@ -1189,7 +2040,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q38; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q38; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "30 नवम्बर, 2025 तक भारत में कुल स्थापित विद्युत उत्पादन क्षमता में नवीकरणीय ऊर्जा का प्रतिशत भाग कितना था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "45.05%"
+        },
+        {
+          "key": "2",
+          "text": "52.80%"
+        },
+        {
+          "key": "3",
+          "text": "49.83%"
+        },
+        {
+          "key": "4",
+          "text": "21.0%"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 38, PDF पृष्ठ 12",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q039",
@@ -1218,7 +2092,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q39; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q39; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "आर्थिक सर्वेक्षण 2025-26 के अनुसार, वर्ष 2024-25 में भारत द्वारा निम्न यूरोपीय संघ (EU) देशों को निर्यात किया गया:\n(a) नीदरलैंड (b) जर्मनी (c) फ्रांस (d) इटली।\nनिर्यातों के मूल्य के घटते क्रम को दर्शाने वाला सही क्रम चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(d), (c), (b), (a)"
+        },
+        {
+          "key": "2",
+          "text": "(a), (b), (c), (d)"
+        },
+        {
+          "key": "3",
+          "text": "(c), (a), (d), (b)"
+        },
+        {
+          "key": "4",
+          "text": "(b), (c), (a), (d)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 39, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q040",
@@ -1247,7 +2144,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q40; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q40; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "केंद्रीय बजट 2025-26 में घोषित राष्ट्रीय विनिर्माण मिशन के विषय में निम्न में से कौन-सा/से सत्य है/हैं?\n(i) इसने सकल घरेलू उत्पाद में विनिर्माण क्षेत्र का योगदान 2023 के 12.9 प्रतिशत से बढ़ाकर 2047 में 25 प्रतिशत करने का लक्ष्य निर्धारित किया है।\n(ii) मिशन का एक और लक्ष्य 2047 तक 143 मिलियन रोजगार का सृजन करना है।\nकूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (i) सत्य है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (ii) सत्य है"
+        },
+        {
+          "key": "3",
+          "text": "(i) और (ii) दोनों सत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "न तो (i) और न ही (ii) सत्य है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 40, PDF पृष्ठ 13",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q041",
@@ -1276,7 +2196,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q41; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q41; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत की संविधान सभा में डॉ. बी.आर. अम्बेडकर ने अपना प्रथम औपचारिक उद्बोधन किस तारीख को दिया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "13 दिसम्बर, 1946"
+        },
+        {
+          "key": "2",
+          "text": "16 दिसम्बर, 1946"
+        },
+        {
+          "key": "3",
+          "text": "17 दिसम्बर, 1946"
+        },
+        {
+          "key": "4",
+          "text": "15 दिसम्बर, 1946"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 41, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q042",
@@ -1305,7 +2248,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q42; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q42; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "डॉ. बी.आर. अम्बेडकर निम्नलिखित में से किसकी अध्यक्षता वाली मौलिक अधिकार उप-समिति से सम्बद्ध थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जवाहरलाल नेहरू"
+        },
+        {
+          "key": "2",
+          "text": "वल्लभभाई पटेल"
+        },
+        {
+          "key": "3",
+          "text": "जे.बी. कृपलानी"
+        },
+        {
+          "key": "4",
+          "text": "राजेन्द्र प्रसाद"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 42, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q043",
@@ -1334,7 +2300,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q43; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q43; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "सूची-I और सूची-II को सुमेलित कीजिए।\nसूची-I (सेवाओं का उपखण्ड): (i) व्यावसायिक सेवाएँ; (ii) संचार सेवाएँ; (iii) बैंकिंग एवं बीमा सेवाएँ।\nसूची-II (वृद्धि का मुख्य कारण): (a) दूरसंचार क्षेत्र का विस्तार; (b) उद्योग एवं व्यवसाय क्षेत्र का विस्तार; (c) सूचना-प्रौद्योगिकी क्षेत्र का विस्तार।\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i)-(a), (ii)-(b), (iii)-(c)"
+        },
+        {
+          "key": "2",
+          "text": "(i)-(b), (ii)-(c), (iii)-(a)"
+        },
+        {
+          "key": "3",
+          "text": "(i)-(c), (ii)-(a), (iii)-(b)"
+        },
+        {
+          "key": "4",
+          "text": "(i)-(a), (ii)-(c), (iii)-(b)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 43, PDF पृष्ठ 14",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q044",
@@ -1363,7 +2352,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q44; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q44; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत में नागरिकता से संबंधित प्रावधानों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n(I) भारत के संविधान के अनुच्छेद 5 में प्रयुक्त 'प्रत्येक व्यक्ति' शब्द में केवल प्राकृतिक (स्वाभाविक) व्यक्ति शामिल हैं, निगमों और कंपनियों जैसी कानूनी संस्थाएँ नहीं।\n(II) अनुच्छेद 5 के अंतर्गत भारत का नागरिक होने के लिए पहली अनिवार्य पूर्वशर्त यह है कि व्यक्ति का भारत के राज्य क्षेत्र में अधिवास होना चाहिए।\nसही उत्तर चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (I) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (II) सही है"
+        },
+        {
+          "key": "3",
+          "text": "(I) एवं (II) दोनों सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "न तो (I), न ही (II) सही है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 44, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q045",
@@ -1392,7 +2404,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q45; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q45; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "समता के मूल अधिकार के संदर्भ में, संविधान के अनुच्छेद 18 के न्यायिक निर्वचन से संबंधित निम्नांकित कथनों पर विचार कीजिए:\n(I) पद्म पुरस्कार अलंकरण कुलीनता की उपाधियाँ नहीं हैं और न ही अनुच्छेद 18 का उल्लंघन हैं।\n(II) ये पुरस्कार/अलंकरण प्राप्तकर्ता के नाम के पहले या बाद में प्रयोग किए जा सकते हैं।\nसही उत्तर चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (I) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (II) सही है"
+        },
+        {
+          "key": "3",
+          "text": "(I) व (II) दोनों सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "न तो (I), न ही (II) सही है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 45, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q046",
@@ -1421,7 +2456,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q46; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q46; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नांकित में से कौन अजमेर मेरवाड़ा से भारतीय संविधान सभा के सदस्य थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हरिभाऊ उपाध्याय"
+        },
+        {
+          "key": "2",
+          "text": "गोकुललाल असावा"
+        },
+        {
+          "key": "3",
+          "text": "बी.के. कौल"
+        },
+        {
+          "key": "4",
+          "text": "मुकुट बिहारीलाल भार्गव"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 46, PDF पृष्ठ 15",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q047",
@@ -1450,7 +2508,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q47; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q47; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के राष्ट्रपति को संविधान द्वारा निम्नांकित में से कौन-सी एक भूमिका प्रदान नहीं की गई है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संघ के रक्षा बलों का सर्वोच्च कमांडर"
+        },
+        {
+          "key": "2",
+          "text": "भारत सरकार का औपचारिक कार्यपालिका-प्रधान"
+        },
+        {
+          "key": "3",
+          "text": "संसद का एक अंग"
+        },
+        {
+          "key": "4",
+          "text": "संसद के दोनों सदनों की संयुक्त बैठक का सभापति"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 47, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q048",
@@ -1479,7 +2560,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q48; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q48; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "लोकसभा में प्रक्रिया तथा कार्य-संचालन नियमों के अनुसार, नियम 377 किससे संबंधित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सदन को स्थगित करने या बैठक को निलंबित करने की अध्यक्ष की शक्ति से"
+        },
+        {
+          "key": "2",
+          "text": "संवैधानिक संशोधनों पर चर्चा को सुगम बनाने से"
+        },
+        {
+          "key": "3",
+          "text": "किसी ऐसे विषय को उठाने से जो व्यवस्था का प्रश्न न हो"
+        },
+        {
+          "key": "4",
+          "text": "व्यक्तिगत, आर्थिक या प्रत्यक्ष हित के आधार पर किसी सदस्य के मत पर आपत्ति से"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 48, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q049",
@@ -1508,7 +2612,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q49; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q49; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के संविधान के अनुच्छेद 75(1) के अधीन प्रधानमंत्री होता है:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चयनित"
+        },
+        {
+          "key": "2",
+          "text": "मनोनीत"
+        },
+        {
+          "key": "3",
+          "text": "नियुक्त"
+        },
+        {
+          "key": "4",
+          "text": "निर्वाचित"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 49, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q050",
@@ -1537,7 +2664,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q50; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q50; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के संविधान के अनुच्छेद 51-क के अंतर्गत इनमें से कौन-सा मूल कर्तव्य 'नहीं' है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वैज्ञानिक दृष्टिकोण का विकास"
+        },
+        {
+          "key": "2",
+          "text": "सार्वजनिक संपत्ति की सुरक्षा"
+        },
+        {
+          "key": "3",
+          "text": "देश की रक्षा करना"
+        },
+        {
+          "key": "4",
+          "text": "लोक स्वास्थ्य में सुधार"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 50, PDF पृष्ठ 16",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q051",
@@ -1566,7 +2716,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q51; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q51; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के संविधान के कौन-से अनुच्छेद में यह स्पष्ट उल्लिखित है कि उच्चतम न्यायालय द्वारा घोषित विधि सभी न्यायालयों पर आबद्धकर है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 139"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 139-क"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 140"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 141"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 51, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q052",
@@ -1595,7 +2768,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q52; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q52; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के संविधान के निम्नलिखित में से किस अनुच्छेद के प्रावधानों के अंतर्गत राष्ट्रपति निर्वाचन आयोग से परामर्श के पश्चात प्रादेशिक आयुक्तों की नियुक्ति कर सकेगा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 324(1)"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 324(2)"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 324(3)"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 324(4)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 52, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q053",
@@ -1624,7 +2820,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q53; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q53; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा पंचशील के पाँच सिद्धांतों में सम्मिलित नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पारस्परिक गैर-आक्रामकता"
+        },
+        {
+          "key": "2",
+          "text": "घरेलू मामलों में पारस्परिक हस्तक्षेप"
+        },
+        {
+          "key": "3",
+          "text": "समानता और पारस्परिक लाभ"
+        },
+        {
+          "key": "4",
+          "text": "शांतिपूर्ण सह-अस्तित्व"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 53, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q054",
@@ -1653,7 +2872,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q54; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q54; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के संविधान के सौवें संशोधन का सम्बन्ध भारत के किस पड़ोसी देश से है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाकिस्तान"
+        },
+        {
+          "key": "2",
+          "text": "बांग्लादेश"
+        },
+        {
+          "key": "3",
+          "text": "श्रीलंका"
+        },
+        {
+          "key": "4",
+          "text": "मालदीव"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 54, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q055",
@@ -1682,7 +2924,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q55; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q55; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "भारत के निम्नलिखित उप-राष्ट्रपतियों में से किसका कार्यकाल सबसे कम रहा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आर. वेंकटरमण"
+        },
+        {
+          "key": "2",
+          "text": "वी.वी. गिरि"
+        },
+        {
+          "key": "3",
+          "text": "कृष्णकांत"
+        },
+        {
+          "key": "4",
+          "text": "जगदीप धनखड़"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 55, PDF पृष्ठ 17",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q056",
@@ -1711,7 +2976,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q56; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q56; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सी शिक्षा मनोविज्ञान की प्रकृति है?\nA. अनुप्रयुक्त\nB. मानकात्मक\nC. सकारात्मक\nD. वैज्ञानिक\nसही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B और D"
+        },
+        {
+          "key": "2",
+          "text": "A, C और D"
+        },
+        {
+          "key": "3",
+          "text": "A, B और C"
+        },
+        {
+          "key": "4",
+          "text": "B, C और D"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 56, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q057",
@@ -1740,7 +3028,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q57; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q57; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "शैक्षिक मनोविज्ञान के संबंध में निम्नलिखित कथनों को पढ़िए:\nS1: शैक्षिक मनोविज्ञान प्रभावी शिक्षण विधियों में योगदान देता है।\nS2: यह कक्षा के वातावरण की अनदेखी करता है और केवल सिद्धांत पर ध्यान केंद्रित करता है।\nसही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "S1 और S2 दोनों सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "S1 और S2 दोनों गलत हैं"
+        },
+        {
+          "key": "3",
+          "text": "S1 सही है, किन्तु S2 गलत है"
+        },
+        {
+          "key": "4",
+          "text": "S1 गलत है, किन्तु S2 सही है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 57, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q058",
@@ -1769,7 +3080,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q58; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q58; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नांकित में से कौन 'ऑर्गनाइजेशन ऑफ द पेट्रोलियम एक्सपोर्टिंग कंट्रीज' (ओपेक) का संस्थापक सदस्य नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सऊदी अरब"
+        },
+        {
+          "key": "2",
+          "text": "वेनेजुएला"
+        },
+        {
+          "key": "3",
+          "text": "द यूनाइटेड अरब अमीरात"
+        },
+        {
+          "key": "4",
+          "text": "कुवैत"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 58, PDF पृष्ठ 18",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q059",
@@ -1798,7 +3132,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q59; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q59; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "एरिक्सन के सिद्धांत में 'उद्योग बनाम हीनता' चरण के पहले और बाद में क्रमशः कौन-से मनो-सामाजिक चरण आते हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पहल बनाम ग्लानि और आत्मीयता बनाम अलगाव"
+        },
+        {
+          "key": "2",
+          "text": "पहल बनाम ग्लानि और पहचान बनाम भूमिका भ्रम"
+        },
+        {
+          "key": "3",
+          "text": "स्वायत्तता बनाम लज्जा और पहचान बनाम भूमिका भ्रम"
+        },
+        {
+          "key": "4",
+          "text": "पहचान बनाम भूमिका भ्रम और आत्मीयता बनाम अलगाव"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 59, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q060",
@@ -1827,7 +3184,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q60; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q60; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "विकासात्मक प्रक्रिया में, जब विकास प्रभावशाली अनुभवों की प्रतिक्रिया में परिवर्तन के लिए खुला होता है, तो उसे कहा जाता है:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्थिरता"
+        },
+        {
+          "key": "2",
+          "text": "लचीलापन"
+        },
+        {
+          "key": "3",
+          "text": "प्रकृति"
+        },
+        {
+          "key": "4",
+          "text": "जीवन प्रत्याशा"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 60, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q061",
@@ -1856,7 +3236,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q61; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q61; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "अभिकथन (A): जन्म से पूर्व एवं जन्म के पश्चात दोनों ही अवस्थाओं में, जीवन, शारीरिक विकास में दिशात्मक अनुक्रम के नियमों का पालन करता है।\nकारण (R): शरीर के केंद्रीय अक्ष से छोरों की ओर विकास की प्रक्रिया आगे बढ़ती है, जिसे सिफेलो-कॉडल नियम के नाम से जाना जाता है।\nसही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) एवं (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है"
+        },
+        {
+          "key": "2",
+          "text": "(A) एवं (R) दोनों सत्य हैं, किन्तु (R), (A) की सही व्याख्या नहीं है"
+        },
+        {
+          "key": "3",
+          "text": "(A) सत्य है, किन्तु (R) असत्य है"
+        },
+        {
+          "key": "4",
+          "text": "(A) असत्य है, किन्तु (R) सत्य है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 61, PDF पृष्ठ 19",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q062",
@@ -1885,7 +3288,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q62; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q62; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा परोक्ष पुनर्बलन का उदाहरण नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ईमानदारी के लिए मित्र को पुरस्कार मिलते देखना"
+        },
+        {
+          "key": "2",
+          "text": "अच्छे व्यवहार के लिए स्वयं पुरस्कार प्राप्त करना"
+        },
+        {
+          "key": "3",
+          "text": "किसी को प्रशंसा मिलते देखकर उसके व्यवहार की नकल करना"
+        },
+        {
+          "key": "4",
+          "text": "अच्छे व्यवहार के लिए दूसरे को प्रशंसा मिलते देख वैसा व्यवहार अपनाना"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 62, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q063",
@@ -1914,7 +3340,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q63; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q63; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा तत्व शास्त्रीय अनुबंधन की मूल प्रक्रिया से संबंधित नहीं है, जो अनुबंधन की प्रक्रिया को पूरा करता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अधिगम-रहित उद्दीपक"
+        },
+        {
+          "key": "2",
+          "text": "अनैच्छिक प्रतिक्रिया"
+        },
+        {
+          "key": "3",
+          "text": "अनुबंधित उद्दीपक"
+        },
+        {
+          "key": "4",
+          "text": "तटस्थ उद्दीपक"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 63, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q064",
@@ -1943,7 +3392,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q64; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q64; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "अधिगम के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अधिगम एक प्रक्रिया है, उत्पाद नहीं"
+        },
+        {
+          "key": "2",
+          "text": "अधिगम के कारण होने वाले व्यवहारगत परिवर्तन अनुकूल या प्रतिकूल हो सकते हैं"
+        },
+        {
+          "key": "3",
+          "text": "मूल प्रवृत्तियाँ एवं प्रतिवर्त क्रियाएँ अधिगम नहीं हैं"
+        },
+        {
+          "key": "4",
+          "text": "अधिगम में अस्थायी और स्थायी दोनों प्रकार के परिवर्तन शामिल होते हैं"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 64, PDF पृष्ठ 20",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q065",
@@ -1972,7 +3444,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q65; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q65; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित कथनों को पढ़ें:\nA: अस्वीकरण वास्तविकता को स्वीकार करने से सचेत रूप से इंकार करना है।\nB: यह व्यक्ति को दुश्चिन्ता से बचाता है।\nसही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और B दोनों सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "A और B दोनों गलत हैं"
+        },
+        {
+          "key": "3",
+          "text": "A गलत है, किन्तु B सही है"
+        },
+        {
+          "key": "4",
+          "text": "A सही है, किन्तु B गलत है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 65, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q066",
@@ -2001,7 +3496,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q66; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q66; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "ऑलपोर्ट के शीलगुण सिद्धांत से निम्नलिखित व्यक्तित्व शीलगुणों की श्रेणियों को उनके उदाहरणों के साथ सुमेलित कीजिए:\n(i) कार्डिनल शीलगुण\n(ii) केन्द्रीय शीलगुण\n(iii) गौण शीलगुण\n(a) शेरिल को पारंपरिक कपड़े पसंद हैं\n(b) महात्मा गांधी का अहिंसावाद\n(c) एंजेला एक निष्ठावान लड़की है\n(d) अनिष्का चॉकलेट्स पसंद करती है\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iii)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(ii)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(ii), (c)-(iii), (d)-(i)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 66, PDF पृष्ठ 21",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q067",
@@ -2030,7 +3548,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q67; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q67; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "थर्स्टन ने अपने प्राथमिक मानसिक क्षमताओं के सिद्धांत में निम्नलिखित में से किन मानसिक क्षमताओं का उल्लेख नहीं किया है?\n(a) मौखिक समझ\n(b) संख्यात्मक क्षमताएँ\n(c) साहचर्यात्मक क्षमताएँ\n(d) स्थानिक संबंध\n(e) प्रात्यक्षिक गति\n(f) शब्द प्रवाह\n(g) उच्च स्तरीय कौशल\n(h) स्मृति\n(i) आगमनात्मक तर्क\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (a) एवं (h)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (d) एवं (e)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (c) एवं (g)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (f) एवं (i)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 67, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q068",
@@ -2059,7 +3600,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q68; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q68; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "व्यक्तित्व मापन की प्रक्षेपी तकनीकों के बारे में निम्नलिखित में से कौन-सा कथन गलत है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रक्षेपी तकनीकें कई मायनों में मनोमितीय परीक्षणों से भिन्न होती हैं"
+        },
+        {
+          "key": "2",
+          "text": "उद्दीपक अपेक्षाकृत या पूर्ण रूप से संरचित होते हैं और स्पष्ट रूप से परिभाषित होते हैं"
+        },
+        {
+          "key": "3",
+          "text": "विषय की प्रतिक्रियाएँ न तो सही होती हैं, न ही गलत"
+        },
+        {
+          "key": "4",
+          "text": "प्रक्षेपी तकनीकों का अंकन एवं व्याख्या कभी-कभी व्यक्तिनिष्ठ होती हैं"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 68, PDF पृष्ठ 22",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q069",
@@ -2088,7 +3652,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q69; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q69; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "ग्राहम वॉल्स के अनुसार, सृजनात्मकता के निम्नलिखित चरणों को उनके कार्यों के साथ सुमेलित कीजिए:\n(a) प्रेरणा (इंस्पिरेशन)\n(b) तैयारी (प्रिपरेशन)\n(c) ऊष्मायन (इन्क्यूबेशन)\n(d) सत्यापन (वेरिफिकेशन)\n(i) व्यक्ति को समाधानों के बारे में अचानक सूझ प्राप्त हो जाती है।\n(ii) व्यक्ति समस्या के बारे में सचेत रूप से नहीं सोचता है, लेकिन रचनात्मक प्रक्रियाएँ अचेतन रूप से चलती रहती हैं।\n(iii) व्यक्ति समस्या को समझने का प्रयास करता है।\n(iv) व्यक्ति समस्या के समाधान का मूल्यांकन करने का प्रयास करता है।\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 69, PDF पृष्ठ 23",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q070",
@@ -2117,7 +3704,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q70; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q70; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "मेयर-सेलोवी के संवेगात्मक बुद्धि के प्रतिमान में भावनाओं के प्रत्यक्षीकरण के तुरंत बाद कौन-सा घटक आता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भावनाओं को समझना"
+        },
+        {
+          "key": "2",
+          "text": "भावनाओं का उपयोग कर विचारों को सुगम बनाना"
+        },
+        {
+          "key": "3",
+          "text": "भावनाओं को व्यक्त करना"
+        },
+        {
+          "key": "4",
+          "text": "भावनाओं का प्रबंधन करना"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 70, PDF पृष्ठ 23",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q071",
@@ -2146,7 +3756,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q71; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q71; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "किस सिद्धांत के अनुसार अभिप्रेरणा, जैविक आवश्यकताओं द्वारा आंतरिक संतुलन बनाए रखने के लिए संचालित होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उपलब्धि अभिप्रेरणा सिद्धांत"
+        },
+        {
+          "key": "2",
+          "text": "आंतरिक अभिप्रेरणा सिद्धांत"
+        },
+        {
+          "key": "3",
+          "text": "प्रणोद न्यूनीकरण सिद्धांत"
+        },
+        {
+          "key": "4",
+          "text": "सामाजिक आग्रह सिद्धांत"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 71, PDF पृष्ठ 24",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q072",
@@ -2175,7 +3808,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q72; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q72; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "एक शिक्षक विद्यार्थियों के एक समूह में 'प्रतिक्रिया समय' में भिन्नता का पता लगाने का प्रयास कर रहा है। इस प्रकार की वैयक्तिक भिन्नता को किस श्रेणी में वर्गीकृत किया जा सकता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मानसिक भिन्नताएँ"
+        },
+        {
+          "key": "2",
+          "text": "भावनात्मक भिन्नताएँ"
+        },
+        {
+          "key": "3",
+          "text": "शारीरिक क्षमता में भिन्नताएँ"
+        },
+        {
+          "key": "4",
+          "text": "अभिवृत्ति में भिन्नताएँ"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 72, PDF पृष्ठ 24",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q073",
@@ -2204,7 +3860,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q73; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q73; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा कथन आंतरिक अभिप्रेरणा के संबंध में सही नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चुनौती का संबंध इस बात से है कि कोई व्यक्ति किसी नई चुनौती से मिलने वाले रोमांच का कितना आनंद लेता है"
+        },
+        {
+          "key": "2",
+          "text": "आनंद का संबंध उस सुख से है जो किसी व्यक्ति को कार्य करने से प्राप्त होता है"
+        },
+        {
+          "key": "3",
+          "text": "निपुणता उस उपलब्धि की अनुभूति से संबंधित है जो किसी व्यक्ति को किसी कठिन कार्य को सफलतापूर्वक पूरा करने पर प्राप्त होती है"
+        },
+        {
+          "key": "4",
+          "text": "प्रतिपुष्टि और प्रशंसा को आंतरिक अभिप्रेरणा के उदाहरणों के रूप में संदर्भित किया जा सकता है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 73, PDF पृष्ठ 24",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q074",
@@ -2233,7 +3912,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q74; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q74; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा 21वीं सदी के कौशलों के जीवन कौशलों में सम्मिलित नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पहल"
+        },
+        {
+          "key": "2",
+          "text": "नेतृत्व"
+        },
+        {
+          "key": "3",
+          "text": "नवाचार"
+        },
+        {
+          "key": "4",
+          "text": "अनुकूलन"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 74, PDF पृष्ठ 25",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q075",
@@ -2262,7 +3964,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q75; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q75; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-से 21वीं सदी के कौशलों के 4Cs के अवयव हैं?\nA. आलोचनात्मक चिन्तन\nB. गणना\nC. सहयोग\nD. सम्प्रेषण\nE. तनाव से निपटना\nसही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B और C"
+        },
+        {
+          "key": "2",
+          "text": "A, C और D"
+        },
+        {
+          "key": "3",
+          "text": "A, B और D"
+        },
+        {
+          "key": "4",
+          "text": "A, D और E"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 75, PDF पृष्ठ 25",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q076",
@@ -2291,7 +4016,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q76; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q76; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "नीचे दो कथन दिए गए हैं:\n(A): समावेशी शिक्षा केवल दिव्यांगों को मुख्य धारा में शामिल करने तक सीमित है।\n(B): समावेशी शिक्षा का अर्थ है सभी को अपनाना।\nसही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) एवं (B) दोनों सत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "(A) एवं (B) दोनों असत्य हैं"
+        },
+        {
+          "key": "3",
+          "text": "(A) सत्य है, किन्तु (B) असत्य है"
+        },
+        {
+          "key": "4",
+          "text": "(A) असत्य है, किन्तु (B) सत्य है"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 76, PDF पृष्ठ 25",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q077",
@@ -2320,7 +4068,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q77; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q77; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से राजस्थान के किस जिले में मानसून (जून-सितम्बर 2025) के दौरान सर्वाधिक वर्षा अंकित की गई?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भीलवाड़ा"
+        },
+        {
+          "key": "2",
+          "text": "धौलपुर"
+        },
+        {
+          "key": "3",
+          "text": "झालावाड़"
+        },
+        {
+          "key": "4",
+          "text": "सवाई माधोपुर"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 77, PDF पृष्ठ 26",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q078",
@@ -2349,7 +4120,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q78; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q78; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए।\nसूची-I (नदियाँ): A. साबरमती; B. लूणी; C. सोम; D. माही।\nसूची-II (सहायक नदियाँ): (i) बाण्डी; (ii) चाप; (iii) सारनी; (iv) माजम।\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-(iv), B-(iii), C-(ii), D-(i)"
+        },
+        {
+          "key": "2",
+          "text": "A-(iii), B-(iv), C-(i), D-(ii)"
+        },
+        {
+          "key": "3",
+          "text": "A-(iv), B-(i), C-(iii), D-(ii)"
+        },
+        {
+          "key": "4",
+          "text": "A-(ii), B-(iv), C-(i), D-(iii)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 78, PDF पृष्ठ 26",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q079",
@@ -2378,7 +4172,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q79; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q79; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "वन विभाग, राजस्थान के प्रशासनिक प्रतिवेदन 2024-25 के अनुसार, राजस्थान के भौगोलिक क्षेत्रफल के सापेक्ष कुल वनावरण एवं वृक्षावरण कितना प्रतिशत है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "7.84%"
+        },
+        {
+          "key": "2",
+          "text": "9.60%"
+        },
+        {
+          "key": "3",
+          "text": "8.00%"
+        },
+        {
+          "key": "4",
+          "text": "6.40%"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 79, PDF पृष्ठ 26",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q080",
@@ -2407,7 +4224,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q80; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q80; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा अरावली शिखर रघुनाथगढ़ से नीचा और बैराठ से ऊँचा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भानगढ़"
+        },
+        {
+          "key": "2",
+          "text": "बाबाई"
+        },
+        {
+          "key": "3",
+          "text": "सिरावास"
+        },
+        {
+          "key": "4",
+          "text": "जयगढ़"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 80, PDF पृष्ठ 26",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q081",
@@ -2436,7 +4276,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q81; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q81; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कर, नीचे दिए गए कूट से सही उत्तर का चयन कीजिए।\nसूची-I (पशुधन): A. बकरी; B. ऊँट; C. भेड़; D. भैंस।\nसूची-II (नस्ल): (i) खेरी; (ii) भदावरी; (iii) गोमठ; (iv) लोही।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-(iv), B-(iii), C-(i), D-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "A-(iii), B-(iv), C-(ii), D-(i)"
+        },
+        {
+          "key": "3",
+          "text": "A-(iii), B-(i), C-(iv), D-(ii)"
+        },
+        {
+          "key": "4",
+          "text": "A-(iv), B-(i), C-(iii), D-(ii)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 81, PDF पृष्ठ 27",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q082",
@@ -2465,7 +4328,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q82; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q82; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "जनगणना-2011 के अनुसार, राजस्थान में जनसंख्या की वृद्धि दर (2001-2011) सर्वाधिक एवं न्यूनतम क्रमशः किस जिला युग्म में रही?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जैसलमेर और झुंझुनूं"
+        },
+        {
+          "key": "2",
+          "text": "गंगानगर और बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "बाड़मेर और गंगानगर"
+        },
+        {
+          "key": "4",
+          "text": "झुंझुनूं और जैसलमेर"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 82, PDF पृष्ठ 27",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q083",
@@ -2494,7 +4380,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q83; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q83; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित फसलों पर विचार कीजिए:\nA. सोयाबीन\nB. मूँगफली\nC. चना\nD. ग्वार\nE. कुल दलहन\n2023-24 में उपर्युक्त में से राजस्थान, भारत में किन फसलों के उत्पादन में तृतीय स्थान पर रहा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और B"
+        },
+        {
+          "key": "2",
+          "text": "A, C और E"
+        },
+        {
+          "key": "3",
+          "text": "B, C, D और E"
+        },
+        {
+          "key": "4",
+          "text": "B और D"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 83, PDF पृष्ठ 27",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q084",
@@ -2523,7 +4432,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q84; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q84; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "कांकानी औद्योगिक क्षेत्र स्थित है—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बालोतरा"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "4",
+          "text": "फलोदी"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 84, PDF पृष्ठ 28",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q085",
@@ -2552,7 +4484,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q85; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q85; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "कौन-सा सुमेलित नहीं है?\nपर्यटक स्थल — अवस्थिति",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "करणीमाता मंदिर — देशनोक"
+        },
+        {
+          "key": "2",
+          "text": "सम — जैसलमेर"
+        },
+        {
+          "key": "3",
+          "text": "आयड़ संग्रहालय — कोटा"
+        },
+        {
+          "key": "4",
+          "text": "बालसमंद झील — जोधपुर"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 85, PDF पृष्ठ 28",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q086",
@@ -2581,7 +4536,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q86; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q86; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "राजस्थान के किस राजवंश के बारे में 'हम्मीर महाकाव्य' से उपयोगी जानकारी मिलती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रणथम्भौर के चौहान"
+        },
+        {
+          "key": "2",
+          "text": "जैसलमेर के भाटी"
+        },
+        {
+          "key": "3",
+          "text": "उदयपुर के सिसोदिया"
+        },
+        {
+          "key": "4",
+          "text": "जयपुर के कच्छवाहा"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 86, PDF पृष्ठ 28",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q087",
@@ -2610,7 +4588,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q87; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q87; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "जलालुद्दीन खिलजी ने निम्न में से कौन-से दुर्गों पर अधिकार नहीं किया?\nA. मंदावर\nB. झायन\nC. रणथम्भौर\nD. चित्तौड़\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A और B"
+        },
+        {
+          "key": "2",
+          "text": "केवल C और D"
+        },
+        {
+          "key": "3",
+          "text": "केवल A, B और C"
+        },
+        {
+          "key": "4",
+          "text": "A, B, C और D"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 87, PDF पृष्ठ 28",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q088",
@@ -2639,7 +4640,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q88; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q88; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए:\nA. यह जनजाति मुख्यतः डूंगरपुर व बाँसवाड़ा जिलों में निवास करती है।\nB. इनके गाँव की सबसे छोटी इकाई 'फलाँ' कहलाती है।\nC. ये केवल गेहूँ तथा मक्का की खेती करते हैं।\nउपर्युक्त में से कौन-सा/से कथन 'डामोर' के संदर्भ में सही है/हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A और B"
+        },
+        {
+          "key": "2",
+          "text": "केवल B"
+        },
+        {
+          "key": "3",
+          "text": "केवल B और C"
+        },
+        {
+          "key": "4",
+          "text": "केवल A"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 88, PDF पृष्ठ 28",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q089",
@@ -2668,7 +4692,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q89; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q89; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "अकबर ने 1572 ई. में जोधपुर किसे सौंपा था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मानसिंह (जयपुर)"
+        },
+        {
+          "key": "2",
+          "text": "रामसिंह (मारवाड़)"
+        },
+        {
+          "key": "3",
+          "text": "जयसिंह (जयपुर)"
+        },
+        {
+          "key": "4",
+          "text": "रायसिंह (बीकानेर)"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 89, PDF पृष्ठ 29",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q090",
@@ -2697,7 +4744,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q90; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q90; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "हल्दीघाटी युद्ध के पश्चात् मेवाड़ पर विजय हेतु 1577 से 1579 ई. तक अकबर ने कितनी बार सैनिक अभियान किए थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एक"
+        },
+        {
+          "key": "2",
+          "text": "दो"
+        },
+        {
+          "key": "3",
+          "text": "तीन"
+        },
+        {
+          "key": "4",
+          "text": "चार"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 90, PDF पृष्ठ 29",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q091",
@@ -2726,7 +4796,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q91; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 2 for Q91; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "1857 के विद्रोह के दौरान, धौलपुर, ग्वालियर एवं इंदौर के क्रांतिकारियों ने मिलकर धौलपुर राज्य की तोपों से निम्न स्थानों में से कहाँ पर आक्रमण किया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मथुरा"
+        },
+        {
+          "key": "2",
+          "text": "आगरा"
+        },
+        {
+          "key": "3",
+          "text": "भरतपुर"
+        },
+        {
+          "key": "4",
+          "text": "डीग"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 91, PDF पृष्ठ 29",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q092",
@@ -2755,7 +4848,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q92; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q92; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "1918 ई. में धौलपुर में प्रथम बार आर्य समाज ने 'स्वशासन' के लिए किसके नेतृत्व में आन्दोलन प्रारंभ किया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्वामी श्रद्धानन्द"
+        },
+        {
+          "key": "2",
+          "text": "चाँदकरण शारदा"
+        },
+        {
+          "key": "3",
+          "text": "ज्वाला प्रसाद"
+        },
+        {
+          "key": "4",
+          "text": "यमुना प्रसाद वर्मा"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 92, PDF पृष्ठ 29",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q093",
@@ -2784,7 +4900,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q93; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q93; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "1301 ई. में रणथम्भौर में हम्मीर की किस रानी के नेतृत्व में जौहर हुआ?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रंगदेवी"
+        },
+        {
+          "key": "2",
+          "text": "कर्मावती"
+        },
+        {
+          "key": "3",
+          "text": "पद्मिनी"
+        },
+        {
+          "key": "4",
+          "text": "सूर्यदेवी"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 93, PDF पृष्ठ 29",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q094",
@@ -2813,7 +4952,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q94; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q94; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित में से कौन-सा/से 'सम्प सभा' का/के उद्देश्य था/थे?\nA. मादक द्रव्यों का परित्याग\nB. बेठ-बेगार का विरोध\nC. स्वदेशी को प्रोत्साहन\nसही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A"
+        },
+        {
+          "key": "2",
+          "text": "केवल B"
+        },
+        {
+          "key": "3",
+          "text": "केवल B और C"
+        },
+        {
+          "key": "4",
+          "text": "सभी A, B और C"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 94, PDF पृष्ठ 30",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q095",
@@ -2842,7 +5004,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q95; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q95; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "किस रियासती शासक ने राजस्थान की रियासतों के शासकों से संविधान निर्मात्री सभा में शामिल होने का आह्वान किया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीकानेर के महाराजाधिराज शार्दुल सिंह"
+        },
+        {
+          "key": "2",
+          "text": "जयपुर के महाराजाधिराज सवाई मानसिंह"
+        },
+        {
+          "key": "3",
+          "text": "जोधपुर के महाराजाधिराज हनवंत सिंह"
+        },
+        {
+          "key": "4",
+          "text": "भरतपुर के महाराजा बृजेन्द्र सिंह"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 95, PDF पृष्ठ 30",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q096",
@@ -2871,7 +5056,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q96; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q96; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "राव जोधा ने हड़बूजी की शक्ति से प्रभावित होकर उन्हें कौन-सा गाँव भेंट स्वरूप प्रदान किया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भुण्डेल"
+        },
+        {
+          "key": "2",
+          "text": "हरभजमाल"
+        },
+        {
+          "key": "3",
+          "text": "बेंगटी"
+        },
+        {
+          "key": "4",
+          "text": "रूणेचा"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 96, PDF पृष्ठ 30",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q097",
@@ -2900,7 +5108,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q97; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q97; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नलिखित राज्यों में से किसमें सबसे अंत में प्रजामंडल की स्थापना हुई?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बाँसवाड़ा"
+        },
+        {
+          "key": "2",
+          "text": "प्रतापगढ़"
+        },
+        {
+          "key": "3",
+          "text": "कुशलगढ़"
+        },
+        {
+          "key": "4",
+          "text": "झालावाड़"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 97, PDF पृष्ठ 30",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q098",
@@ -2929,7 +5160,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q98; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q98; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "अबुल फ़जल के अनुसार बख्तरबंद दुर्ग कौन-सा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कुंभलगढ़"
+        },
+        {
+          "key": "2",
+          "text": "अचलगढ़"
+        },
+        {
+          "key": "3",
+          "text": "रणथम्भौर"
+        },
+        {
+          "key": "4",
+          "text": "चित्तौड़"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 98, PDF पृष्ठ 31",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q099",
@@ -2958,7 +5212,30 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q99; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 4 for Q99; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "महाराणा जगतसिंह प्रथम के काल में निर्मित चित्रकला की मेवाड़ी शैली के संदर्भ में निम्नलिखित में से कौन-से कथन सही हैं?\nI. इस काल में साहबदीन द्वारा 'भागवत' और 'आर्ष रामायण' का चित्रण किया गया था।\nII. चित्रकार मनोहर ने 1649 ई. में रामायण का चित्रण किया।\nIII. चित्रों में गहरे लाल रंग (हिंगलू) का अत्यधिक प्रयोग किया गया।\nसही उत्तर चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल I और II"
+        },
+        {
+          "key": "2",
+          "text": "केवल II और III"
+        },
+        {
+          "key": "3",
+          "text": "केवल I और III"
+        },
+        {
+          "key": "4",
+          "text": "I, II और III"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 99, PDF पृष्ठ 31",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     },
     {
       "record_id": "RPSC-ST25-GD-Q100",
@@ -2987,7 +5264,39 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q100; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 1 for Q100; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "question_text_hi": "निम्नांकित संत साहित्य को सुमेलित कीजिए:\nसंत: A. रामचरण; B. चरणदास; C. नाभादास; D. दादू।\nसाहित्य: (i) संत सुधासार; (ii) शब्द प्रकाश; (iii) धर्म जहाज; (iv) भक्तमाल।\nसही उत्तर चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-ii, B-iii, C-iv, D-i"
+        },
+        {
+          "key": "2",
+          "text": "A-iii, B-iv, C-i, D-ii"
+        },
+        {
+          "key": "3",
+          "text": "A-i, B-ii, C-iii, D-iv"
+        },
+        {
+          "key": "4",
+          "text": "A-iv, B-iii, C-ii, D-i"
+        }
+      ],
+      "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 100, PDF पृष्ठ 31",
+      "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
     }
-  ]
+  ],
+  "transcription_batch": {
+    "batch_id": "RPSC-ST25-GD-Q001-Q100",
+    "completed_on": "2026-12-20",
+    "full_question_text_count": 100,
+    "full_option_sets_count": 100,
+    "source_page_range": "PDF pages 2-31",
+    "transcription_quality_gate": "NEEDS_INDEPENDENT_REVIEW",
+    "note": "Four answer choices are preserved per question. The printed fifth OMR bubble is the common 'अनुत्तरित प्रश्न' choice, not a content option. The original paper page render is the source of truth. Existing model-key answer fields have not been changed."
+  }
 }
