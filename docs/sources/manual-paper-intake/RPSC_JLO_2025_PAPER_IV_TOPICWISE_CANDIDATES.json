@@ -112,7 +112,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संधि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-002",
@@ -159,7 +163,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-003",
@@ -178,7 +186,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q3, PDF p.2",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=2",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "जिस वाक्य में विराम-चिह्नों का असंगत प्रयोग है, उसकी पहचान।",
       "question_text_hi": "निम्नलिखित में से किस वाक्य में सभी विराम-चिह्नों का असंगत प्रयोग हुआ है?",
       "options_hi": [
@@ -206,7 +214,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "भाषा प्रयोग एवं साहित्य",
+      "canonical_subtopic": "विराम-चिह्न",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-004",
@@ -253,7 +265,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-005",
@@ -272,7 +288,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q5, PDF p.2",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=2",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "संबंधसूचक अव्यय के बिना बने वाक्य की पहचान।",
       "question_text_hi": "किस वाक्य में संबंधसूचक अव्यय का प्रयोग नहीं हुआ है?",
       "options_hi": [
@@ -300,7 +316,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "अव्यय एवं उसके भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-006",
@@ -347,7 +367,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संधि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-007",
@@ -366,7 +390,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q7, PDF p.2",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=2",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "उपविराम के चिह्न की पहचान।",
       "question_text_hi": "‘उपविराम’ का चिह्न है —",
       "options_hi": [
@@ -394,7 +418,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "भाषा प्रयोग एवं साहित्य",
+      "canonical_subtopic": "विराम-चिह्न",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-008",
@@ -441,7 +469,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "उपसर्ग",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-009",
@@ -488,7 +520,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "वाक्य भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-010",
@@ -535,7 +571,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "अनेक शब्दों के लिए एक शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-011",
@@ -582,7 +622,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "वाक्य शुद्धि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-012",
@@ -629,7 +673,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "तत्सम और तद्भव",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-013",
@@ -676,7 +724,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "वाच्य",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-014",
@@ -723,7 +775,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-015",
@@ -770,7 +826,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "पर्यायवाची शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-016",
@@ -817,7 +877,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "तत्सम और तद्भव",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-017",
@@ -864,7 +928,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "समास",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-018",
@@ -911,7 +979,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "तत्सम और तद्भव",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-019",
@@ -958,7 +1030,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "मुहावरे",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-020",
@@ -1005,7 +1081,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "कारक",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-021",
@@ -1052,7 +1132,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "तत्सम और तद्भव",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-022",
@@ -1099,7 +1183,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "विलोम शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-023",
@@ -1146,7 +1234,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "तत्सम और तद्भव",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-024",
@@ -1193,7 +1285,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "प्रत्यय",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-025",
@@ -1241,7 +1337,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "वाक्य भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-026",
@@ -1260,7 +1360,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q26, PDF p.5",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=5",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "संगत अंग्रेज़ी–हिंदी पारिभाषिक शब्द-युग्म।",
       "question_text_hi": "अंग्रेजी के हिन्दी पारिभाषिक शब्द की दृष्टि से संगत विकल्प है —",
       "options_hi": [
@@ -1288,7 +1388,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "शब्द भंडार",
+      "canonical_subtopic": "पारिभाषिक शब्दावली",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-027",
@@ -1335,7 +1439,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-028",
@@ -1382,7 +1490,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-029",
@@ -1429,7 +1541,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "लोकोक्तियाँ",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-030",
@@ -1476,7 +1592,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संधि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-031",
@@ -1523,7 +1643,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "विलोम शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-032",
@@ -1570,7 +1694,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-033",
@@ -1617,7 +1745,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "पर्यायवाची शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-034",
@@ -1664,7 +1796,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "वाक्य शुद्धि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-035",
@@ -1711,7 +1847,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "क्रिया एवं काल",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-036",
@@ -1758,7 +1898,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "वाक्य भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-037",
@@ -1805,7 +1949,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "लोकोक्तियाँ",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-038",
@@ -1824,7 +1972,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q38, PDF p.6",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=6",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "असंगत पारिभाषिक शब्द-युग्म की पहचान।",
       "question_text_hi": "पारिभाषिक शब्दों के हिन्दी रूप की दृष्टि से असंगत विकल्प है —",
       "options_hi": [
@@ -1852,7 +2000,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "शब्द भंडार",
+      "canonical_subtopic": "पारिभाषिक शब्दावली",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-039",
@@ -1899,7 +2051,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "अनेक शब्दों के लिए एक शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-040",
@@ -1946,7 +2102,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-041",
@@ -1965,7 +2125,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q41, PDF p.7",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=7",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "DEBARRED का हिंदी पारिभाषिक अर्थ।",
       "question_text_hi": "‘DEBARRED’ पारिभाषिक शब्द का हिन्दी अर्थ है —",
       "options_hi": [
@@ -1993,7 +2153,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "शब्द भंडार",
+      "canonical_subtopic": "पारिभाषिक शब्दावली",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-042",
@@ -2040,7 +2204,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "वाक्य भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-043",
@@ -2087,7 +2255,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "क्रिया एवं काल",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-044",
@@ -2106,7 +2278,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q44, PDF p.7",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=7",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "रेखांकित ‘है’ के बाद उपयुक्त विराम-चिह्न।",
       "question_text_hi": "“विश्वम्भर की अवस्था अब पचास वर्ष के लगभग है। शिखा को छोड़ उसके सिर के बाल छोटे-छोटे हैं।” उक्त वाक्य में रेखांकित ‘हैं’ के बाद निम्नलिखित में से किस विराम-चिह्न का प्रयोग होना चाहिए?",
       "options_hi": [
@@ -2134,7 +2306,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "भाषा प्रयोग एवं साहित्य",
+      "canonical_subtopic": "विराम-चिह्न",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-045",
@@ -2181,7 +2357,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-046",
@@ -2228,7 +2408,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "समास",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-047",
@@ -2275,7 +2459,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "वाक्य भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-048",
@@ -2322,7 +2510,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "मुहावरे",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-049",
@@ -2369,7 +2561,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-050",
@@ -2416,7 +2612,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "श्रुतिसम भिन्नार्थक",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-051",
@@ -2463,7 +2663,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-052",
@@ -2510,7 +2714,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "उपसर्ग",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-053",
@@ -2557,7 +2765,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "क्रिया एवं काल",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-054",
@@ -2576,7 +2788,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q54, PDF p.9",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=9",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "अल्पविराम का असंगत प्रयोग वाले वाक्य की पहचान।",
       "question_text_hi": "निम्नलिखित में से कौनसे वाक्य में अल्प विराम का असंगत प्रयोग है?",
       "options_hi": [
@@ -2604,7 +2816,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "भाषा प्रयोग एवं साहित्य",
+      "canonical_subtopic": "विराम-चिह्न",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-055",
@@ -2651,7 +2867,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "प्रत्यय",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-056",
@@ -2698,7 +2918,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संधि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-057",
@@ -2745,7 +2969,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-058",
@@ -2792,7 +3020,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "वाक्य शुद्धि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-059",
@@ -2839,7 +3071,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "पर्यायवाची शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-060",
@@ -2886,7 +3122,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "क्रिया एवं काल",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-061",
@@ -2905,7 +3145,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q61, PDF p.10",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=10",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "क्रिया-विशेषण का प्रयोग न होने वाले वाक्य की पहचान।",
       "question_text_hi": "निम्नलिखित में से किस वाक्य में क्रिया-विशेषण का प्रयोग नहीं हुआ है?",
       "options_hi": [
@@ -2933,7 +3173,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "अव्यय एवं उसके भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-062",
@@ -2952,7 +3196,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q62, PDF p.10",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=10",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "विस्मयादिबोधक अव्यय के अर्थ-भेद का असंगत युग्म।",
       "question_text_hi": "निम्नलिखित में से विस्मयादिबोधक अव्यय की दृष्टि से असंगत विकल्प है —",
       "options_hi": [
@@ -2980,7 +3224,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "अव्यय एवं उसके भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-063",
@@ -3027,7 +3275,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "क्रिया एवं काल",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-064",
@@ -3074,7 +3326,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-065",
@@ -3121,7 +3377,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "वाक्य शुद्धि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-066",
@@ -3168,7 +3428,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "श्रुतिसम भिन्नार्थक",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-067",
@@ -3215,7 +3479,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-068",
@@ -3234,7 +3502,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q68, PDF p.11",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=11",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "MISAPPROPRIATION का हिंदी पारिभाषिक शब्द।",
       "question_text_hi": "MISAPPROPRIATION के लिए सही पारिभाषिक शब्द का चयन कीजिए —",
       "options_hi": [
@@ -3262,7 +3530,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "शब्द भंडार",
+      "canonical_subtopic": "पारिभाषिक शब्दावली",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-069",
@@ -3281,7 +3553,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q69, PDF p.11",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=11",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "METHOD का हिंदी पारिभाषिक शब्द न होने वाला विकल्प।",
       "question_text_hi": "‘METHOD’ का हिन्दी पारिभाषिक शब्द नहीं है —",
       "options_hi": [
@@ -3309,7 +3581,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "शब्द भंडार",
+      "canonical_subtopic": "पारिभाषिक शब्दावली",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-070",
@@ -3328,7 +3604,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q70, PDF p.11",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=11",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "निपात रहित वाक्य की पहचान।",
       "question_text_hi": "निपात रहित वाक्य है —",
       "options_hi": [
@@ -3356,7 +3632,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "अव्यय एवं उसके भेद",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-071",
@@ -3403,7 +3683,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-072",
@@ -3450,7 +3734,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "विलोम शब्द",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-073",
@@ -3469,7 +3757,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q73, PDF p.11",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=11",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "प्रश्नवाचक चिह्न का सही प्रयोग वाले वाक्य की पहचान।",
       "question_text_hi": "निम्नलिखित में से किस वाक्य में प्रश्नवाचक चिह्न का सही प्रयोग हुआ है?",
       "options_hi": [
@@ -3497,7 +3785,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "हिन्दी",
+      "canonical_topic": "भाषा प्रयोग एवं साहित्य",
+      "canonical_subtopic": "विराम-चिह्न",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-074",
@@ -3545,7 +3837,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "मुहावरे",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-075",
@@ -3592,7 +3888,11 @@
       "candidate_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
-      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW"
+      "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
+      "canonical_subject": "Hindi",
+      "canonical_topic": "Usage and Literature",
+      "canonical_subtopic": "वाक्य शुद्धि",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-076",
@@ -3661,7 +3961,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — The authorities are to introduce this speed limit gradually.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-077",
@@ -3730,7 +4034,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — The room was filled with smoke.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-078",
@@ -3799,7 +4107,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — I’d like this rubbish to be cleared away.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-079",
@@ -3868,7 +4180,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — It was agreed to support the idea.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-080",
@@ -3937,7 +4253,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — A Japanese firm makes these TV sets.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-081",
@@ -4006,7 +4326,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — come round = होश में आना; carry on = जारी रखना; go back on = वादा तोड़ना; set in = शुरू होना।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-082",
@@ -4075,7 +4399,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — walks।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-083",
@@ -4144,7 +4472,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — Being laughed at is unpleasant.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-084",
@@ -4213,7 +4545,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — Someone has invited her to the party.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-085",
@@ -4282,7 +4618,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — or।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-086",
@@ -4301,7 +4641,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q86, PDF p.13",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=13",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "तीन वाक्यों में determiner के सही प्रयोग का चयन।",
       "question_text_en": "Read the sentences and choose the ones with the correct use of determiners: (i) There was a man in the lift. (ii) I wish I’d brought an umbrella. (iii) All doctor would say she didn’t know what she was doing.",
       "question_text_hi": "नीचे दिए वाक्यों में निर्धारकों (Determiners) का सही प्रयोग पहचानिए। मूल अंग्रेज़ी वाक्य सुरक्षित रखे गए हैं।",
@@ -4351,7 +4691,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — कथन (i) और (ii) सही हैं।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-087",
@@ -4420,7 +4764,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — He suggested that they should not say anything until they heard more facts.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-088",
@@ -4489,7 +4837,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — पहले से पूर्ण/सुंदर वस्तु को अनावश्यक सजाकर बिगाड़ देना।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-089",
@@ -4558,7 +4910,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — He told her not to come the next day as he wouldn’t be there.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-090",
@@ -4577,7 +4933,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q90, PDF p.14",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=14",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "photographs वाले वाक्य में सही determiners।",
       "question_text_en": "Fill in the blanks with the correct determiners — I did not take .......... photographs but Ann took ..........",
       "question_text_hi": "सही निर्धारकों से रिक्त स्थान भरिए। मूल वाक्य: “I did not take .......... photographs but Ann took ..........”",
@@ -4627,7 +4983,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — any, some।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-091",
@@ -4696,7 +5056,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — were।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-092",
@@ -4765,7 +5129,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — Who was it written by?",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-093",
@@ -4834,7 +5202,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — seems।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-094",
@@ -4853,7 +5225,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q94, PDF p.15",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=15",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "dishwasher/electricity वाले वाक्य में उपयुक्त मात्रा-सूचक पद।",
       "question_text_en": "Choose the appropriate determiners — A dishwasher uses ........ amount of electricity. (i) a huge (ii) a large (iii) more (iv) a tremendous.",
       "question_text_hi": "उचित निर्धारक चुनिए। वाक्य: “A dishwasher uses ........ amount of electricity.” (i) बहुत अधिक (a huge), (ii) बड़ी (a large), (iii) अधिक (more), (iv) बहुत विशाल (a tremendous)।",
@@ -4903,7 +5275,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — a huge, a large और a tremendous amount वाले कथन सही हैं।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-095",
@@ -4972,7 +5348,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — finishes his work।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-096",
@@ -5041,7 +5421,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — will have been (studying)।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-097",
@@ -5110,7 +5494,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — He said, “Do you like it?” She said, “Yes.”",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-098",
@@ -5179,7 +5567,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — therefore।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-099",
@@ -5248,7 +5640,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — She asked me if I knew the doctor.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-100",
@@ -5317,7 +5713,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — beside herself।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-101",
@@ -5386,7 +5786,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — was damaged, was।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-102",
@@ -5405,7 +5809,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q102, PDF p.16",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=16",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "Queen Elizabeth और ‘one’ से जुड़े वाक्यों का सही मूल्यांकन।",
       "question_text_en": "Read the sentences and choose the grammatically correct option (usage of determiner): (A) Queen Elizabeth had dinner with President Obama. (B) It is easy to lose his temper when one is criticised.",
       "question_text_hi": "निर्धारक (Determiner) के प्रयोग के आधार पर व्याकरण की दृष्टि से सही विकल्प चुनिए। मूल अंग्रेज़ी कथन (A) और (B) सुरक्षित हैं।",
@@ -5455,7 +5859,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — कथन (A) सही और (B) गलत।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-103",
@@ -5524,7 +5932,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — These cubs can be played with quite safely.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-104",
@@ -5593,7 +6005,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — People must not leave bicycles in the hall.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-105",
@@ -5662,7 +6078,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — drank, would get।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-106",
@@ -5731,7 +6151,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — She said, “Hurrah! I’ve passed the exam.”",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-107",
@@ -5800,7 +6224,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — should।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Modals",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-108",
@@ -5869,7 +6297,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — rang, had finished।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-109",
@@ -5938,7 +6370,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — the old man … answered।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-110",
@@ -6007,7 +6443,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — अव्यवस्थित स्थिति में।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-111",
@@ -6026,7 +6466,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q111, PDF p.17",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=17",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "black hair और fisherman वाले वाक्य में सही determiner।",
       "question_text_en": "Fill in the blanks with the correct determiners — She has ........ black hair. The fisherman used ........ hair to tie the feather to the hook.",
       "question_text_hi": "सही निर्धारकों से रिक्त स्थान भरिए। मूल वाक्य: “She has ........ black hair. The fisherman used ........ hair to tie the feather to the hook.”",
@@ -6076,7 +6516,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — zero determiner, a।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-112",
@@ -6145,7 +6589,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — although।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-113",
@@ -6214,7 +6662,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — The captain ordered the army to march forward then.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-114",
@@ -6283,7 +6735,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — कथन (ii) और (iv)।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-115",
@@ -6302,7 +6758,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q115, PDF p.18",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=18",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "information और advice के पहले उपयुक्त article का चयन।",
       "question_text_en": "Fill in the blanks — I need ........ information and ........ advice.",
       "question_text_hi": "रिक्त स्थानों में सही articles/निर्धारक भरिए। मूल वाक्य: “I need ........ information and ........ advice.”",
@@ -6352,7 +6808,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — दोनों स्थानों पर zero article।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-116",
@@ -6421,7 +6881,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — shall।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Modals",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-117",
@@ -6490,7 +6954,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — “After the lecture, I had to rush home.”",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-118",
@@ -6559,7 +7027,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — still।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-119",
@@ -6628,7 +7100,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — Tom said, “How clever I am!”",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-120",
@@ -6697,7 +7173,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — was sowing, was digging, was picking।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-121",
@@ -6766,7 +7246,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — He ordered his servant to do as he told him.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-122",
@@ -6835,7 +7319,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — could।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Modals",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-123",
@@ -6904,7 +7392,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — My friends wondered if I’d had a good trip.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-124",
@@ -6973,7 +7465,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — केवल कथन (D) गलत है।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-125",
@@ -7042,7 +7538,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — if।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-126",
@@ -7111,7 +7611,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — “Would you mind coming early?” he said.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-127",
@@ -7130,7 +7634,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q127, PDF p.20",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=20",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "Tom के वर्णन वाले वाक्य में who/that/whose का सही क्रम।",
       "question_text_en": "Supply the correct determiners: Who was Tom? (i) The man ........ was passing underneath; (ii) The man ........ / ........ the mat fell on; (iii) The man ........ hat was knocked off.",
       "question_text_hi": "सही संबंधवाचक सर्वनाम/निर्धारक चुनकर रिक्त स्थान भरिए। मूल प्रश्न और वाक्यांश अंग्रेज़ी में सुरक्षित हैं।",
@@ -7180,7 +7684,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — who; that/whom; whose।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-128",
@@ -7249,7 +7757,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — She says that coffee is ready.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-129",
@@ -7318,7 +7830,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — He did not speak a word.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-130",
@@ -7387,7 +7903,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — I asked him why he did not play the guitar anymore.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-131",
@@ -7456,7 +7976,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — have been playing।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-132",
@@ -7525,7 +8049,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — fell in with।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-133",
@@ -7594,7 +8122,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — He is said to have been a spy.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-134",
@@ -7663,7 +8195,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — The house was broken into by burglars.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-135",
@@ -7732,7 +8268,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — How do they make butter?",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-136",
@@ -7801,7 +8341,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — will be (staying)।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Tenses",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-137",
@@ -7820,7 +8364,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q137, PDF p.21",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=21",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "‘He has hardly any money’ के समान अर्थ वाला वाक्य।",
       "question_text_en": "Which sentence means “He has hardly any money”?",
       "question_text_hi": "कौन-सा वाक्य “उसके पास लगभग पैसे नहीं हैं” का अर्थ देता है?",
@@ -7870,7 +8414,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — He has little money.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-138",
@@ -7939,7 +8487,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — set the Thames on fire।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-139",
@@ -8008,7 +8560,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — but।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-140",
@@ -8077,7 +8633,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — His wife needs to be handled tactfully.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Active and Passive Voice",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-141",
@@ -8096,7 +8656,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q141, PDF p.22",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "‘Don’t let ___ one in…see ___ body’ में सही determiners।",
       "question_text_en": "Choose the correct determiners — Don’t let ............ one in. I’m too busy to see ............ body.",
       "question_text_hi": "सही निर्धारकों से रिक्त स्थान भरिए। मूल वाक्य: “Don’t let ............ one in. I’m too busy to see ............ body.”",
@@ -8146,7 +8706,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — any, any।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-142",
@@ -8165,7 +8729,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q142, PDF p.22",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "possessive forms वाले चार वाक्यों का सही मूल्यांकन।",
       "question_text_en": "Read the sentences in terms of determiners and choose the correct option — (i) This book is mine. (ii) Those books are yours. (iii) That book is hers. (iv) That idea of your is excellent.",
       "question_text_hi": "निर्धारकों/स्वामित्व-सूचक रूपों के प्रयोग के आधार पर सही वाक्य-समूह चुनिए। मूल अंग्रेज़ी वाक्य सुरक्षित हैं।",
@@ -8215,7 +8779,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — कथन (i), (ii), (iii) सही हैं।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-143",
@@ -8234,7 +8802,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q143, PDF p.22",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=22",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "‘___ of John’s sisters are tall’ में सही determiner।",
       "question_text_en": "Fill in the blank with the correct determiner — ............ of John’s sisters are tall.",
       "question_text_hi": "सही निर्धारक से रिक्त स्थान भरिए। मूल वाक्य: “............ of John’s sisters are tall.”",
@@ -8284,7 +8852,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — Both।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-144",
@@ -8353,7 +8925,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 4 — The teacher asked Govind if he would like to go on a trip to Kashmir.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-145",
@@ -8422,7 +8998,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — She said if she had had any money, she would have bought me a drink.",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-146",
@@ -8491,7 +9071,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — Ajay said to him, “Please wait here till I return.”",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Direct and Indirect Speech",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-147",
@@ -8510,7 +9094,7 @@
       "paper_reference": "RPSC JLO (JDA Dept.) Comp. Exam-2025, Paper-IV, Q147, PDF p.23",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page=23",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/F77CFC4B-721F-4F3D-AC46-80E9732AEC85.pdf",
-      "taxonomy_status": "PROPOSED_CONCEPT_REQUIRES_DB_SEED",
+      "taxonomy_status": "SEEDED_IN_MIGRATION_0040_NOT_LIVE_APPLIED",
       "question_summary_hi": "‘a black and a white cat’ तथा ‘a black and white cat’ के अर्थांतर की पहचान।",
       "question_text_en": "Read the sentences and choose the option that indicates their correct meaning — (A) She has a black and a white cat. (B) She has a black and white cat.",
       "question_text_hi": "दोनों अंग्रेज़ी वाक्यों के अर्थ में अंतर के अनुसार सही विकल्प चुनिए।",
@@ -8560,7 +9144,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 3 — पहले में दो बिल्लियाँ; दूसरे में एक काली-सफेद बिल्ली।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण",
+      "canonical_subtopic": "Determiners",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-148",
@@ -8629,7 +9217,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — कथन (ii) और (iii) सही हैं।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-149",
@@ -8698,7 +9290,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 1 — गहरी बेचैनी/अनिश्चितता में होना।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Idioms and Phrases",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-150",
@@ -8767,7 +9363,11 @@
       "live_database_write": false,
       "solution_status": "HINDI_ANSWER_NOTE_FROM_MODEL_KEY_CANDIDATE_NEEDS_INDEPENDENT_REVIEW",
       "answer_model_key_text_original": "विकल्प 2 — nor।",
-      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW"
+      "answer_language_status": "HINDI_ANSWER_FROM_TRANSLATED_KEYED_OPTION_NEEDS_BILINGUAL_REVIEW",
+      "canonical_subject": "English",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Clauses and Sentences",
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
     }
   ],
   "transcription_batches": [
