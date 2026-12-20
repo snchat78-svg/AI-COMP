@@ -131,7 +131,10 @@
       "canonical_subject": "Rajasthan Art and Culture",
       "canonical_topic": "Language, Tribes and Traditions",
       "canonical_subtopic": "Traditional Dress and Ornaments",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_art_and_culture_social_life_ornaments_and_crafts"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q002",
@@ -199,7 +202,10 @@
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
       "canonical_topic": "लोक नृत्य एवं संगीत",
       "canonical_subtopic": "ढोल नृत्य एवं संबंधित समुदाय",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_art_and_culture_folk_dance_and_music_other_folk_dances"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q003",
@@ -255,7 +261,10 @@
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
       "canonical_topic": "मेले एवं त्योहार",
       "canonical_subtopic": "प्रमुख त्योहार एवं पंचांग",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q004",
@@ -311,7 +320,10 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Freedom Movement and Integration",
       "canonical_subtopic": "Freedom Fighters",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q005",
@@ -367,7 +379,11 @@
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
       "canonical_topic": "शिक्षा एवं साहित्य",
       "canonical_subtopic": "प्रमुख साहित्यकार एवं साहित्यिक योगदान",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+        "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q006",
@@ -423,7 +439,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Federal and State Government",
       "canonical_subtopic": "Governor",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q007",
@@ -479,7 +496,11 @@
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
       "canonical_topic": "शिक्षा एवं साहित्य",
       "canonical_subtopic": "प्रमुख साहित्यकार एवं साहित्यिक योगदान",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_art_and_culture_education_and_literature_literature_classification",
+        "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q008",
@@ -535,7 +556,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "State Government",
       "canonical_subtopic": "State Legislature",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q009",
@@ -591,7 +613,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "State Government",
       "canonical_subtopic": "Rajasthan High Court",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q010",
@@ -647,7 +670,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "State Government",
       "canonical_subtopic": "Chief Minister and Council of Ministers",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q011",
@@ -703,7 +727,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Constitution Basics",
       "canonical_subtopic": "Schedules and Amendments",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q012",
@@ -759,7 +784,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Administration and Law",
       "canonical_subtopic": "District Administration",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q013",
@@ -815,7 +841,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Constitutional and Statutory Bodies",
       "canonical_subtopic": "RPSC",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q014",
@@ -871,7 +898,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Local Self-Government",
       "canonical_subtopic": "Panchayati Raj",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q015",
@@ -927,7 +955,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Constitutional and Statutory Bodies",
       "canonical_subtopic": "Lokayukta",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q016",
@@ -983,7 +1012,10 @@
       "canonical_subject": "राजस्थान भूगोल",
       "canonical_topic": "जलवायु एवं पर्यावरण",
       "canonical_subtopic": "साझा संसाधन एवं पर्यावरण संरक्षण",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_geography_climate_and_environment_oran_gauchar_biodiversity_conservation"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q017",
@@ -1039,7 +1071,10 @@
       "canonical_subject": "Rajasthan Economy",
       "canonical_topic": "Agriculture and Livestock",
       "canonical_subtopic": "Animal Husbandry",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_geography_agriculture_and_resources_livestock"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q018",
@@ -1095,7 +1130,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Constitutional and Statutory Bodies",
       "canonical_subtopic": "State Election Commission",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q019",
@@ -1151,7 +1187,8 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Administration and Law",
       "canonical_subtopic": "Revenue Administration",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q020",
@@ -1207,7 +1244,8 @@
       "canonical_subject": "Rajasthan Economy",
       "canonical_topic": "Tourism and Services",
       "canonical_subtopic": "Heritage Tourism",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q021",
@@ -1263,7 +1301,10 @@
       "canonical_subject": "Rajasthan Economy",
       "canonical_topic": "Minerals and Industry",
       "canonical_subtopic": "Industrial Areas",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q022",
@@ -1319,7 +1360,10 @@
       "canonical_subject": "राजस्थान समसामयिकी",
       "canonical_topic": "खेल एवं युवा",
       "canonical_subtopic": "खेल प्रतियोगिताएँ एवं एथलेटिक्स",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q023",
@@ -1375,7 +1419,8 @@
       "canonical_subject": "भारतीय समसामयिकी",
       "canonical_topic": "रक्षा एवं विज्ञान",
       "canonical_subtopic": "रक्षा अनुसंधान एवं संस्थागत सहयोग",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q024",
@@ -1431,7 +1476,8 @@
       "canonical_subject": "राजस्थान समसामयिकी",
       "canonical_topic": "पुरस्कार एवं सम्मान",
       "canonical_subtopic": "पुरस्कार एवं सम्मान",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q025",
@@ -1487,7 +1533,11 @@
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
       "canonical_topic": "शिक्षा एवं साहित्य",
       "canonical_subtopic": "प्रमुख साहित्यकार एवं साहित्यिक योगदान",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature",
+        "catalog.rajasthan_art_and_culture_education_and_literature_literature_classification"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q026",
@@ -1543,7 +1593,8 @@
       "canonical_subject": "भारतीय भूगोल",
       "canonical_topic": "भौतिक भूगोल",
       "canonical_subtopic": "महासागरीय गर्त एवं महासागरीय स्थलाकृति",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q027",
@@ -1599,7 +1650,10 @@
       "canonical_subject": "राजस्थान समसामयिकी",
       "canonical_topic": "खेल एवं युवा",
       "canonical_subtopic": "खेल प्रतियोगिताएँ एवं एथलेटिक्स",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q028",
@@ -1655,7 +1709,8 @@
       "canonical_subject": "General Science",
       "canonical_topic": "Environment and Space",
       "canonical_subtopic": "Ecosystem",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q029",
@@ -1711,7 +1766,8 @@
       "canonical_subject": "भारतीय अर्थव्यवस्था",
       "canonical_topic": "आर्थिक क्षेत्र",
       "canonical_subtopic": "सेवा क्षेत्र एवं सेवा उप-क्षेत्र",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q030",
@@ -1767,7 +1823,8 @@
       "canonical_subject": "Indian Geography",
       "canonical_topic": "Economic and Human Geography",
       "canonical_subtopic": "Population Distribution",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q031",
@@ -1823,7 +1880,8 @@
       "canonical_subject": "भारतीय भूगोल",
       "canonical_topic": "भौतिक भूगोल",
       "canonical_subtopic": "वायुदाब पेटियाँ",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q032",
@@ -1879,7 +1937,8 @@
       "canonical_subject": "भारतीय भूगोल",
       "canonical_topic": "जलवायु एवं अपवाह",
       "canonical_subtopic": "स्थानीय आँधियाँ एवं मौसमी पवनें",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q033",
@@ -1935,7 +1994,8 @@
       "canonical_subject": "Indian Geography",
       "canonical_topic": "Climate and Drainage",
       "canonical_subtopic": "Major River Systems",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q034",
@@ -1991,7 +2051,10 @@
       "canonical_subject": "General Science",
       "canonical_topic": "Environment and Space",
       "canonical_subtopic": "Biodiversity",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q035",
@@ -2047,7 +2110,8 @@
       "canonical_subject": "Indian Geography",
       "canonical_topic": "Physical Geography",
       "canonical_subtopic": "Indian Himalayan Region",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q036",
@@ -2103,7 +2167,8 @@
       "canonical_subject": "Indian Geography",
       "canonical_topic": "Resources and Agriculture",
       "canonical_subtopic": "Major Crops",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q037",
@@ -2159,7 +2224,8 @@
       "canonical_subject": "भारतीय अर्थव्यवस्था",
       "canonical_topic": "विदेश व्यापार",
       "canonical_subtopic": "वैश्विक व्यापार एवं वस्तु निर्यात",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q038",
@@ -2215,7 +2281,8 @@
       "canonical_subject": "Indian Geography",
       "canonical_topic": "Resources and Agriculture",
       "canonical_subtopic": "Energy Resources",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q039",
@@ -2271,7 +2338,8 @@
       "canonical_subject": "भारतीय अर्थव्यवस्था",
       "canonical_topic": "विदेश व्यापार",
       "canonical_subtopic": "वैश्विक व्यापार एवं वस्तु निर्यात",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q040",
@@ -2327,7 +2395,8 @@
       "canonical_subject": "Indian Geography",
       "canonical_topic": "Economic and Human Geography",
       "canonical_subtopic": "Industrial Regions",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q041",
@@ -2383,7 +2452,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Constitution Basics",
       "canonical_subtopic": "Making of the Constitution",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q042",
@@ -2439,7 +2509,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Rights and Duties",
       "canonical_subtopic": "Fundamental Rights",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q043",
@@ -2495,7 +2566,8 @@
       "canonical_subject": "भारतीय अर्थव्यवस्था",
       "canonical_topic": "आर्थिक क्षेत्र",
       "canonical_subtopic": "सेवा क्षेत्र एवं सेवा उप-क्षेत्र",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q044",
@@ -2551,7 +2623,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Constitution Basics",
       "canonical_subtopic": "Citizenship",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q045",
@@ -2607,7 +2680,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Rights and Duties",
       "canonical_subtopic": "Fundamental Rights",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q046",
@@ -2663,7 +2737,11 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Constitution Basics",
       "canonical_subtopic": "Making of the Constitution",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_princely_states_rajputana_overview",
+        "catalog.rajasthan_history_princely_states_ajmer_merwara"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q047",
@@ -2719,7 +2797,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Union Government",
       "canonical_subtopic": "President and Vice President",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q048",
@@ -2775,7 +2854,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Union Government",
       "canonical_subtopic": "Parliament",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q049",
@@ -2831,7 +2911,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Union Government",
       "canonical_subtopic": "Prime Minister and Council of Ministers",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q050",
@@ -2887,7 +2968,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Rights and Duties",
       "canonical_subtopic": "Fundamental Duties",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q051",
@@ -2943,7 +3025,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Union Government",
       "canonical_subtopic": "Supreme Court",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q052",
@@ -2999,7 +3082,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Democracy and Institutions",
       "canonical_subtopic": "Election Commission",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q053",
@@ -3056,7 +3140,8 @@
       "canonical_subject": "अंतरराष्ट्रीय संबंध",
       "canonical_topic": "विदेश नीति",
       "canonical_subtopic": "विदेश नीति एवं पंचशील सिद्धांत",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q054",
@@ -3112,7 +3197,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Constitution Basics",
       "canonical_subtopic": "Schedules and Amendments",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q055",
@@ -3168,7 +3254,8 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Union Government",
       "canonical_subtopic": "President and Vice President",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q056",
@@ -3224,7 +3311,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "स्वरूप एवं आधार",
       "canonical_subtopic": "शिक्षा मनोविज्ञान की प्रकृति एवं विशेषताएँ",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q057",
@@ -3280,7 +3368,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "शिक्षण-अधिगम प्रक्रिया",
       "canonical_subtopic": "शिक्षण-अधिगम में शिक्षा मनोविज्ञान की भूमिका",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q058",
@@ -3336,7 +3425,8 @@
       "canonical_subject": "अंतरराष्ट्रीय संबंध",
       "canonical_topic": "अंतरराष्ट्रीय संगठन",
       "canonical_subtopic": "अंतरराष्ट्रीय संगठन",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q059",
@@ -3392,7 +3482,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "विकास एवं वृद्धि",
       "canonical_subtopic": "विकासात्मक मनोविज्ञान",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q060",
@@ -3448,7 +3539,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "विकास एवं वृद्धि",
       "canonical_subtopic": "विकासात्मक मनोविज्ञान",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q061",
@@ -3504,7 +3596,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "विकास एवं वृद्धि",
       "canonical_subtopic": "विकासात्मक मनोविज्ञान",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q062",
@@ -3560,7 +3653,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "अधिगम",
       "canonical_subtopic": "अधिगम के सिद्धांत",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q063",
@@ -3616,7 +3710,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "अधिगम",
       "canonical_subtopic": "अधिगम के सिद्धांत",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q064",
@@ -3672,7 +3767,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "अधिगम",
       "canonical_subtopic": "अधिगम के सिद्धांत",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q065",
@@ -3728,7 +3824,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "व्यक्तित्व",
       "canonical_subtopic": "व्यक्तित्व एवं व्यक्तित्व मापन",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q066",
@@ -3784,7 +3881,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "व्यक्तित्व",
       "canonical_subtopic": "व्यक्तित्व एवं व्यक्तित्व मापन",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q067",
@@ -3840,7 +3938,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
       "canonical_subtopic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q068",
@@ -3896,7 +3995,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "व्यक्तित्व",
       "canonical_subtopic": "व्यक्तित्व एवं व्यक्तित्व मापन",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q069",
@@ -3952,7 +4052,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "सृजनात्मकता",
       "canonical_subtopic": "सृजनात्मकता",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q070",
@@ -4008,7 +4109,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "संवेग एवं भावनाएँ",
       "canonical_subtopic": "संवेगात्मक बुद्धिमत्ता",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q071",
@@ -4064,7 +4166,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "अभिप्रेरणा",
       "canonical_subtopic": "अभिप्रेरणा",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q072",
@@ -4120,7 +4223,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
       "canonical_subtopic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q073",
@@ -4176,7 +4280,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "अभिप्रेरणा",
       "canonical_subtopic": "अभिप्रेरणा",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q074",
@@ -4232,7 +4337,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "जीवन एवं करियर कौशल",
       "canonical_subtopic": "21वीं सदी के कौशल",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q075",
@@ -4288,7 +4394,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "जीवन एवं करियर कौशल",
       "canonical_subtopic": "21वीं सदी के कौशल",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q076",
@@ -4344,7 +4451,8 @@
       "canonical_subject": "शिक्षा मनोविज्ञान",
       "canonical_topic": "समावेशी शिक्षा",
       "canonical_subtopic": "समावेशी शिक्षा",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q077",
@@ -4400,7 +4508,11 @@
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Climate and Environment",
       "canonical_subtopic": "Rainfall",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_geography_climate_and_environment_climate_regions",
+        "catalog.rajasthan_geography_climate_and_environment_drought"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q078",
@@ -4456,7 +4568,10 @@
       "canonical_subject": "राजस्थान भूगोल",
       "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
       "canonical_subtopic": "राजस्थान की नदियाँ एवं सहायक नदियाँ",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q079",
@@ -4512,7 +4627,8 @@
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Climate and Environment",
       "canonical_subtopic": "Natural Vegetation",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q080",
@@ -4568,7 +4684,10 @@
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Location and Physical Features",
       "canonical_subtopic": "Aravalli Range",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_geography_location_and_physical_features_location_and_extent"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q081",
@@ -4624,7 +4743,10 @@
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Agriculture and Resources",
       "canonical_subtopic": "Livestock",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q082",
@@ -4680,7 +4802,8 @@
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Population and Human Geography",
       "canonical_subtopic": "Census 2011 Basics",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q083",
@@ -4736,7 +4859,10 @@
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Agriculture and Resources",
       "canonical_subtopic": "Major Crops",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_economy_agriculture_and_livestock_agriculture_patterns"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q084",
@@ -4792,7 +4918,8 @@
       "canonical_subject": "Rajasthan Economy",
       "canonical_topic": "Minerals and Industry",
       "canonical_subtopic": "Industrial Areas",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q085",
@@ -4848,7 +4975,10 @@
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
       "canonical_topic": "महत्वपूर्ण पर्यटन स्थल",
       "canonical_subtopic": "जिलावार पर्यटन स्थल एवं संग्रहालय",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_economy_tourism_and_services_heritage_tourism"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q086",
@@ -4904,7 +5034,10 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Major Dynasties",
       "canonical_subtopic": "Chauhan",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q087",
@@ -4960,7 +5093,8 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Historical Sources",
       "canonical_subtopic": "Forts and Historical Monuments",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q088",
@@ -5016,7 +5150,8 @@
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Population and Human Geography",
       "canonical_subtopic": "Tribes and Distribution",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q089",
@@ -5072,7 +5207,10 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Medieval Rajasthan",
       "canonical_subtopic": "Marwar",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_princely_states_rajputana_overview"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q090",
@@ -5128,7 +5266,8 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Battles and Treaties",
       "canonical_subtopic": "Battle of Haldighati",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q091",
@@ -5184,7 +5323,10 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Freedom Movement and Integration",
       "canonical_subtopic": "Revolt of 1857 in Rajasthan",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_other_states"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q092",
@@ -5240,7 +5382,10 @@
       "canonical_subject": "Indian History",
       "canonical_topic": "Modern India",
       "canonical_subtopic": "Socio-Religious Reform",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_social_reform_arya_samaj_and_reform"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q093",
@@ -5296,7 +5441,8 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Major Dynasties",
       "canonical_subtopic": "Chauhan",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q094",
@@ -5352,7 +5498,8 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Peasant and Tribal Movements",
       "canonical_subtopic": "Tribal Resistance",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q095",
@@ -5408,7 +5555,10 @@
       "canonical_subject": "राजस्थान इतिहास",
       "canonical_topic": "राजपूताना की रियासतें",
       "canonical_subtopic": "रियासतें एवं संविधान सभा में प्रतिनिधित्व",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_princely_states_rajputana_overview"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q096",
@@ -5464,7 +5614,10 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Major Dynasties",
       "canonical_subtopic": "Rathore",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities"
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q097",
@@ -5520,7 +5673,8 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Peasant and Tribal Movements",
       "canonical_subtopic": "Praja Mandal Movements",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q098",
@@ -5576,7 +5730,8 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Historical Sources",
       "canonical_subtopic": "Forts and Historical Monuments",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q099",
@@ -5632,7 +5787,8 @@
       "canonical_subject": "Rajasthan Art and Culture",
       "canonical_topic": "Painting and Handicrafts",
       "canonical_subtopic": "Mewar School",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": []
     },
     {
       "record_id": "RPSC-ST25-GD-Q100",
@@ -5693,7 +5849,10 @@
       "canonical_subject": "Rajasthan Art and Culture",
       "canonical_topic": "Language, Tribes and Traditions",
       "canonical_subtopic": "Saints and Sects",
-      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW"
+      "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "related_concept_ids": [
+        "catalog.rajasthan_art_and_culture_education_and_literature_jain_and_saint_literature"
+      ]
     }
   ],
   "transcription_batch": {
