@@ -887,6 +887,15 @@ void main() {
 
     expect(find.text('Previous Exam — राजस्थान भूगोल'), findsOneWidget);
     expect(find.textContaining('समीक्षा बाकी'), findsNothing);
+    await pumpUntilFound(tester, find.text('नदियाँ एवं अपवाह तंत्र'));
+    expect(
+      requests,
+      contains('/api/v1/learners/learner-1/question-bank/topics'),
+    );
+    if (find.text('लूणी नदी').evaluate().isEmpty) {
+      await tester.tap(find.text('नदियाँ एवं अपवाह तंत्र').last);
+      await tester.pumpAndSettle();
+    }
     await pumpUntilFound(tester, find.text('लूणी नदी'));
     await tester.tap(find.text('लूणी नदी').last);
     await pumpUntilFound(
@@ -953,6 +962,12 @@ void main() {
     expect(find.text('राजस्थान भूगोल'), findsOneWidget);
 
     await tester.tap(find.text('राजस्थान इतिहास'));
+    await pumpUntilFound(tester, find.text('Previous Exam — राजस्थान इतिहास'));
+    await pumpUntilFound(tester, find.text('नदियाँ एवं अपवाह तंत्र'));
+    if (find.text('प्राचीन इतिहास').evaluate().isEmpty) {
+      await tester.tap(find.text('नदियाँ एवं अपवाह तंत्र').last);
+      await tester.pumpAndSettle();
+    }
     await pumpUntilFound(tester, find.text('प्राचीन इतिहास'));
 
     expect(find.text('Previous Exam — राजस्थान इतिहास'), findsOneWidget);
