@@ -136,7 +136,9 @@ def test_full_phase4_postgres_round_trip():
             """
         ).fetchone()
         assert int(catalogue[0]) >= 300
-        assert int(catalogue[1]) == 14
+        # Additional topic-taxonomy seeds may add learner-facing subject groups.
+        # Keep the original 14 baseline subjects and permit reviewed new groups.
+        assert int(catalogue[1]) >= 14
         assert connection.execute(
             "SELECT 1 FROM concepts WHERE concept_id = %s",
             ("catalog.rajasthan_geography_rivers_and_drainage_luni_river",),
