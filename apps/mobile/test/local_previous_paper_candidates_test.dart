@@ -44,6 +44,19 @@ void main() {
     expect(items, isEmpty);
   });
 
+  test('related concept mapping exposes one PYQ in both applicable topics', () async {
+    const primary =
+        'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments';
+    const related =
+        'catalog.rajasthan_art_and_culture_social_life_ornaments_and_crafts';
+
+    final mainItems = await LocalPreviousPaperCandidates.loadForConcept(primary);
+    final relatedItems = await LocalPreviousPaperCandidates.loadForConcept(related);
+
+    expect(mainItems.any((item) => item.questionNumber == 1), isTrue);
+    expect(relatedItems.any((item) => item.questionNumber == 1), isTrue);
+  });
+
   test('topic filter finds the JLO/Senior Teacher candidates assigned to Rathore history', () async {
     const concept = 'catalog.rajasthan_history_major_dynasties_rathore';
 
