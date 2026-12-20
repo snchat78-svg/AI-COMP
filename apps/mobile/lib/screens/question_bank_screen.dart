@@ -49,20 +49,90 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
   Future<List<QuestionBankTopic>> _loadAllTopics() async {
     const pageSize = 100;
     const maximumTopics = 10000;
-    final topics = <QuestionBankTopic>[];
+    final topicsById = <String, QuestionBankTopic>{};
     var offset = 0;
-    while (offset <= 100000 && topics.length < maximumTopics) {
-      final page = await widget.api.getQuestionBankTopics(
-        widget.subjectId,
-        examId: widget.examId,
-        limit: pageSize,
-        offset: offset,
-      );
-      if (page.isEmpty) break;
-      topics.addAll(page);
-      offset += page.length;
-      if (page.length < pageSize) break;
+
+    try {
+      while (offset <= 100000 && topicsById.length < maximumTopics) {
+        final page = await widget.api.getQuestionBankTopics(
+          widget.subjectId,
+          examId: widget.examId,
+          limit: pageSize,
+          offset: offset,
+        );
+        if (page.isEmpty) break;
+        for (final topic in page) {
+          topicsById[topic.conceptId] = topic;
+        }
+        offset += page.length;
+        if (page.length < pageSize) break;
+      }
+    } on ApiException {
+      if (!widget.previousPapersOnly) rethrow;
+      // The bundled, source-located review lane remains browsable offline.
     }
+
+    if (widget.previousPapersOnly) {
+      try {
+        final candidates = await LocalPreviousPaperCandidates.loadAll();
+        void addLocalTopic({
+          required String conceptId,
+          required String subject,
+          required String topic,
+          required String subtopic,
+          required String label,
+        }) {
+          if (subject.trim().toLowerCase() != widget.subjectId.trim().toLowerCase()) {
+            return;
+          }
+          topicsById.putIfAbsent(
+            conceptId,
+            () => QuestionBankTopic(
+              conceptId: conceptId,
+              label: label.isNotEmpty ? label : subtopic,
+              subject: subject,
+              topic: topic.isEmpty ? null : topic,
+              subtopic: subtopic.isEmpty ? null : subtopic,
+              verifiedOneLinerCount: 0,
+              pendingOneLinerCount: 0,
+            ),
+          );
+        }
+
+        for (final item in candidates) {
+          addLocalTopic(
+            conceptId: item.conceptId,
+            subject: item.subject,
+            topic: item.topic,
+            subtopic: item.subtopic,
+            label: item.subtopic,
+          );
+          for (final related in item.relatedTopics) {
+            addLocalTopic(
+              conceptId: related.conceptId,
+              subject: related.subject,
+              topic: related.topic,
+              subtopic: related.subtopic,
+              label: related.label,
+            );
+          }
+        }
+      } catch (_) {
+        // Keep the API result if the local asset cannot be read.
+      }
+    }
+
+    final topics = topicsById.values.toList(growable: false);
+    topics.sort((a, b) {
+      final topicCompare = (a.topic ?? '').toLowerCase().compareTo(
+            (b.topic ?? '').toLowerCase(),
+          );
+      if (topicCompare != 0) return topicCompare;
+      final subtopicCompare = (a.subtopic ?? a.label).toLowerCase().compareTo(
+            (b.subtopic ?? b.label).toLowerCase(),
+          );
+      return subtopicCompare != 0 ? subtopicCompare : a.conceptId.compareTo(b.conceptId);
+    });
     return topics;
   }
 
@@ -1143,7 +1213,7 @@ class _QuestionBankMessage extends StatelessWidget {
 }
 
 
-class PreviousExamSubjectsScreen extends StatelessWidget {
+class PreviousExamSubjectsScreen extends StatefulWidget {
   const PreviousExamSubjectsScreen({
     super.key,
     required this.api,
@@ -1154,42 +1224,109 @@ class PreviousExamSubjectsScreen extends StatelessWidget {
   final List<QuestionBankSubject> subjects;
 
   @override
+  State<PreviousExamSubjectsScreen> createState() =>
+      _PreviousExamSubjectsScreenState();
+}
+
+class _PreviousExamSubjectsScreenState extends State<PreviousExamSubjectsScreen> {
+  late final Future<List<QuestionBankSubject>> _subjectsFuture =
+      _loadSubjectsWithCandidates();
+
+  Future<List<QuestionBankSubject>> _loadSubjectsWithCandidates() async {
+    final merged = <String, QuestionBankSubject>{
+      for (final subject in widget.subjects) subject.subjectId: subject,
+    };
+    final localConceptsBySubject = <String, Set<String>>{};
+
+    try {
+      final candidates = await LocalPreviousPaperCandidates.loadAll();
+      for (final item in candidates) {
+        localConceptsBySubject
+            .putIfAbsent(item.subject, () => <String>{})
+            .add(item.conceptId);
+        for (final related in item.relatedTopics) {
+          localConceptsBySubject
+              .putIfAbsent(related.subject, () => <String>{})
+              .add(related.conceptId);
+        }
+      }
+    } catch (_) {
+      return widget.subjects;
+    }
+
+    for (final entry in localConceptsBySubject.entries) {
+      final existing = merged[entry.key];
+      final localCount = entry.value.length;
+      if (existing == null) {
+        merged[entry.key] = QuestionBankSubject(
+          subjectId: entry.key,
+          subjectLabel: entry.key,
+          conceptCount: localCount,
+        );
+      } else if (localCount > existing.conceptCount) {
+        merged[entry.key] = QuestionBankSubject(
+          subjectId: existing.subjectId,
+          subjectLabel: existing.subjectLabel,
+          conceptCount: localCount,
+        );
+      }
+    }
+
+    final result = merged.values.toList(growable: false);
+    result.sort((a, b) => questionBankHindiLabel(a.subjectLabel)
+        .compareTo(questionBankHindiLabel(b.subjectLabel)));
+    return result;
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Previous Exam Papers')),
-      body: subjects.isEmpty
-          ? const Center(
+      body: FutureBuilder<List<QuestionBankSubject>>(
+        future: _subjectsFuture,
+        builder: (context, snapshot) {
+          if (snapshot.connectionState == ConnectionState.waiting) {
+            return const Center(child: CircularProgressIndicator());
+          }
+          final subjects = snapshot.data ?? widget.subjects;
+          if (subjects.isEmpty) {
+            return const Center(
               child: Text('अभी कोई विषय उपलब्ध नहीं है। कनेक्शन ताज़ा करके फिर प्रयास करें।'),
-            )
-          : ListView.separated(
-              padding: const EdgeInsets.all(16),
-              itemCount: subjects.length,
-              separatorBuilder: (_, __) => const SizedBox(height: 8),
-              itemBuilder: (context, index) {
-                final subject = subjects[index];
-                return Card(
-                  elevation: 0,
-                  child: ListTile(
-                    key: ValueKey('previous-exam-subject-${subject.subjectId}'),
-                    leading: const CircleAvatar(
-                      child: Icon(Icons.history_edu_rounded),
-                    ),
-                    title: Text(questionBankHindiLabel(subject.subjectLabel)),
-                    subtitle: Text('${subject.conceptCount} विषय • आधिकारिक पुराने प्रश्न'),
-                    trailing: const Icon(Icons.chevron_right_rounded),
-                    onTap: () => Navigator.of(context).push<void>(
-                      MaterialPageRoute(
-                        builder: (_) => QuestionBankScreen(
-                          api: api,
-                          subjectId: subject.subjectId,
-                          previousPapersOnly: true,
-                        ),
+            );
+          }
+          return ListView.separated(
+            padding: const EdgeInsets.all(16),
+            itemCount: subjects.length,
+            separatorBuilder: (_, __) => const SizedBox(height: 8),
+            itemBuilder: (context, index) {
+              final subject = subjects[index];
+              return Card(
+                elevation: 0,
+                child: ListTile(
+                  key: ValueKey('previous-exam-subject-${subject.subjectId}'),
+                  leading: const CircleAvatar(
+                    child: Icon(Icons.history_edu_rounded),
+                  ),
+                  title: Text(questionBankHindiLabel(subject.subjectLabel)),
+                  subtitle: Text(
+                    '${subject.conceptCount} विषय • स्रोत-आधारित पुराने प्रश्न',
+                  ),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => Navigator.of(context).push<void>(
+                    MaterialPageRoute(
+                      builder: (_) => QuestionBankScreen(
+                        api: widget.api,
+                        subjectId: subject.subjectId,
+                        previousPapersOnly: true,
                       ),
                     ),
                   ),
-                );
-              },
-            ),
+                ),
+              );
+            },
+          );
+        },
+      ),
     );
   }
 }
