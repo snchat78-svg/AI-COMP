@@ -88,7 +88,7 @@ def test_hindi_note_covers_all_questions_and_keeps_review_guardrails():
     note = NOTE.read_text(encoding="utf-8")
     assert note.count("### प्रश्न ") == 100
     assert "NEEDS_REVIEW" in note
-    assert "सीधे verified/learner-facing Previous Exam" in note
+    assert "learner-facing Previous Exam में import नहीं किया गया" in note
     assert "100/100" in note
     assert "D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf" in note
     for n in range(1, 101):

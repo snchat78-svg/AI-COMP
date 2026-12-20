@@ -119,7 +119,7 @@
       "answer_option_number": 3,
       "answer_option_label": "विकल्प 3",
       "answer_in_hindi": "कालबेलिया।",
-      "solution_hi": "जालौर क्षेत्र का ढोल नृत्य सरगड़ा, माली, भील और ढोली समुदायों से जुड़ा है। कालबेलिया समुदाय इस नृत्य से संबद्ध नहीं माना गया है।",
+      "solution_hi": "राजस्थान बोर्ड की कक्षा 10 की History and Culture of Rajasthan पुस्तक जालौर के ढोल नृत्य को ढोली और भील जातियों के पुरुषों द्वारा विवाह अवसर पर किया जाने वाला नृत्य बताती है। उसी पुस्तक में कालबेलिया समुदाय के अलग लोकनृत्यों (जैसे इंदोणी, पनिहारी, बागड़िया और शंकरिया) का उल्लेख है। इसलिए दिए गए प्रश्न में ढोल नृत्य से संबंधित नहीं मानी गई जाति कालबेलिया है। RPSC की आधिकारिक मॉडल कुंजी विकल्प 3 की पुष्टि करती है।",
       "paper_pdf_page": 2,
       "paper_reference": "RPSC Senior Teacher (Sec. Edu. Dept.) Comp. Exam-2025, Paper-I GK Group-D, Q2, PDF p.2",
       "paper_page_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/rpse%20gk%20.pdf#page=2",
@@ -133,7 +133,19 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "answer_key_reproduction_source_url": "https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/",
-      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q2; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key."
+      "answer_key_verification_note": "RPSC official Model Answer Key issued 2026-08-06 lists option 3 for Q2; this matches the candidate ledger. This is a model/provisional key, not confirmation of a final key.",
+      "solution_supporting_sources": [
+        {
+          "title": "Board of Secondary Education Rajasthan, History and Culture of Rajasthan, Class X — Dhol Dance and Kalbelia dances",
+          "url": "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=122",
+          "evidence": "Printed page 112: Dhol Dance entry says it is performed by Dholi and Bhil men; later text lists Kalbelia community dances separately."
+        },
+        {
+          "title": "UNESCO — Kalbelia folk songs and dances of Rajasthan",
+          "url": "https://ich.unesco.org/en/RL/kalbeliya-folk-songs-and-dances-of-rajasthan-00340",
+          "evidence": "Describes Kalbelia songs and dances as part of the Kalbelia community's traditional life."
+        }
+      ]
     },
     {
       "record_id": "RPSC-ST25-GD-Q003",

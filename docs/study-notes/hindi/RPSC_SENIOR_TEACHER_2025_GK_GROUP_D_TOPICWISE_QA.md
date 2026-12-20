@@ -52,7 +52,9 @@
 
 **उत्तर (RPSC की आधिकारिक Model Answer Key, 06-08-2026 के अनुसार): विकल्प 3 — कालबेलिया।**
 
-**समाधान:** जालौर क्षेत्र का ढोल नृत्य सरगड़ा, माली, भील और ढोली समुदायों से जुड़ा है। कालबेलिया समुदाय इस नृत्य से संबद्ध नहीं माना जाता। RPSC की आधिकारिक Model Answer Key विकल्प 3 की पुष्टि करती है।
+**समाधान:** राजस्थान बोर्ड की कक्षा 10 की History and Culture of Rajasthan पुस्तक के अनुसार जालौर का ढोल नृत्य विवाह अवसर पर ढोली और भील जातियों के पुरुषों द्वारा किया जाता है। उसी पुस्तक में कालबेलिया समुदाय के अलग लोकनृत्यों (इंदोणी, पनिहारी, बागड़िया और शंकरिया) का उल्लेख है। इसलिए इस प्रश्न में ढोल नृत्य से संबंधित नहीं मानी गई जाति कालबेलिया है। RPSC की आधिकारिक Model Answer Key विकल्प 3 की पुष्टि करती है।
+
+**स्रोत:** [RBSE कक्षा 10 — History and Culture of Rajasthan, Folk Dance, Dhol Dance (PDF पृष्ठ 112)](https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=122); [UNESCO — Kalbelia folk songs and dances of Rajasthan](https://ich.unesco.org/en/RL/kalbeliya-folk-songs-and-dances-of-rajasthan-00340)।
 
 **सत्यापन नोट:** एक coaching solution page पर विकल्प 4 की व्याख्या मिलती है। यह explanation-level disagreement है, official model-key disagreement नहीं। स्वतंत्र subject review अभी बाकी है।
 

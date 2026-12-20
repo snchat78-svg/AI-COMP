@@ -8,6 +8,12 @@
 - **No final-answer-key status is claimed; no live DB write, migration, VERIFIED promotion, quiz eligibility or Previous Exam import.** Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 and Phase 2.2 remain BLOCKED.
 - **NEXT ACTION:** independent subject/factual review of Hindi solutions and approved topic taxonomy; check the RPSC Final Answer Key when officially released; only then consider the gated Previous Exam import.
 
+
+### Follow-up review on 2026-12-20
+
+- Added RBSE textbook + UNESCO supporting references to Q2 and corrected its explanation: the RBSE text identifies Dholi and Bhil men for Jalore Dhol dance and separately lists Kalbelia community dances.
+- Q14's exact 1 January 1954 commencement date and Q83's 2023-24 national-rank statement remain fact-review holds; the official model key confirms answer choices only, not the full explanation.
+- First new-head backend run reported 761 passed / 1 failed. The sole failure was a stale test assertion expecting old Previous Exam wording; the assertion has now been updated to check the new explicit no-import statement.
 ---
 ## 2026-12-19 — RPSC Senior Teacher 2025 GK Group-D manual PYQ intake (Phase 6.56 remains IN_PROGRESS)
 

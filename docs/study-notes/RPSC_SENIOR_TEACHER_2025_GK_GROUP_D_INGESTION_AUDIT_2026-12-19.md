@@ -1,3 +1,8 @@
+## Independent source-review findings — Q2/Q14/Q83
+
+- **Q2 (Dhol dance / Kalbelia):** corrected the Hindi explanation to match the RBSE Class X History and Culture of Rajasthan textbook. It explicitly says Jalore Dhol dance is performed by Dholi and Bhil men and separately lists Kalbelia dances. UNESCO independently describes Kalbelia folk songs/dances as the community's own tradition. The answer option remains model-key confirmed; solution remains NEEDS_REVIEW.
+- **Q14 (Rajasthan Panchayat Act, 1953 commencement):** official Rajasthan State Finance Commission records establish that the Rajasthan Panchayat Act, 1953 was enacted and that the separate 1959 Act enabled the three-tier Panchayati Raj structure. They do not, in the material checked here, independently establish the 1 January 1954 commencement date. Keep that date explanation under reviewer hold until the original commencement notification/Gazette is located.
+- **Q83 (2023-24 crop-production ranks):** the official RPSC model key confirms option 2, but an official primary comparative all-India rank table for the exact 2023-24 reporting year has not yet been independently paired with this question. Keep the explanation under reviewer hold; do not mark it fact-verified.
 ## 2026-12-20 — Primary RPSC Model Answer Key located; 100/100 options verified
 
 - Official source: [RPSC Model Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2025, G.K. Group-D](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf). The PDF is hosted on the rpsc.rajasthan.gov.in domain; its header states exam date 16-07-2026 and Model Answer Key issue date 06-08-2026.
