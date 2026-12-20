@@ -9,10 +9,10 @@
 
 | Source paper | Candidate count | Existing content | Current limitation |
 |---|---:|---|---|
-| RPSC Senior Teacher (Secondary Education Department) Competitive Exam 2025, Paper-I — General Knowledge, Group-D, Booklet SST-26 / Code OD | 100 | Hindi question summaries, answer option, Hindi answer/solution draft, PDF page, model-key provenance and topic/subtopic labels | Full original MCQ stems/options are in the page-wise OCR artifact, not yet fully segmented into per-question records. Canonical taxonomy IDs and independent subject review remain pending. Official model key matches 100/100 options, but it is not a final key. |
-| RPSC Junior Legal Officer (JDA Department) Competitive Exam 2025, Paper-IV — General Hindi and General English, Booklet LJJ-26 / Code 42 | 150 | Hindi question summaries, answer option, Hindi answer note, PDF page, model-key provenance and topic/subtopic mapping | Full original stems/options are in the page-wise OCR artifact, not yet fully segmented into per-question records. Four proposed taxonomy concepts need review/seed. Only the RPSC model key has been located; final-key verification and independent Hindi/English review remain pending. |
+| RPSC Senior Teacher (Secondary Education Department) Competitive Exam 2025, Paper-I — General Knowledge, Group-D, Booklet SST-26 / Code OD | 100 | Full Hindi question text + all four options for Q1–Q100, exam/question/page references, topic/subtopic labels and Hindi answer/solution drafts | All 100 are review-only; `canonical_concept_id` is null on all rows pending approved GK/Educational Psychology taxonomy. The official key is a model key, not final. Q100 has a flagged answer-note vs keyed-option conflict. |
+| RPSC Junior Legal Officer (JDA Department) Competitive Exam 2025, Paper-IV — General Hindi and General English, Booklet LJJ-26 / Code 42 | 150 | Q1–Q75: full Hindi stems + four options. Q76–Q150: original English stems/options plus Hindi translations. All have exam/question/page references and Hindi answer notes. | All 150 are `NEEDS_REVIEW` / `CANDIDATE_ONLY`. 124 use existing canonical concepts; 26 records rely on four proposed concept IDs that still need taxonomy DB seeds/approval. Only the RPSC model key is located; final key and independent Hindi/English review remain pending. |
 
-The two paper ledgers currently contain **250 candidate records**, not 250 approved/verified PYQs. Senior Teacher Q1–Q100 now additionally include the full Hindi question text and all four options, while JLO Q1–Q150 still have summary/answer candidates pending full stem and option extraction.
+The two paper ledgers currently contain **250 complete text candidate records**, not 250 approved/verified PYQs. All 250 have one question stem and all four numbered content options. The JLO English section also preserves source English and provides Hindi translations. The fifth OMR bubble (Question not attempted) is intentionally not stored as a content option.
 
 ## Extraction evidence already available
 
@@ -48,6 +48,18 @@ The two paper ledgers currently contain **250 candidate records**, not 250 appro
 - Q53 option 2 was corrected after page-image recheck. Q100 has an explicit `NEEDS_REVIEW_MODEL_KEY_OPTION_TEXT_CONFLICT` warning because its answer note does not match the current keyed option text; the key option was not silently altered.
 - No live DB import, VERIFIED status, Previous Exam API admission or quiz eligibility has been granted.
 
+## Completed text extraction batch — JLO Paper-IV Q1–Q150 (2026-12-20)
+
+- Q1–Q75 (PDF pp.2–11): manually transcribed Hindi question stems and all four numbered content options.
+- Q76–Q150 (PDF pp.12–23): preserved each original English stem and all four original English options, and added Hindi instruction/stem translations plus Hindi option glosses. English grammar examples/options are retained in source English so the tested grammar is not silently rewritten.
+- Each record includes an exact RPSC JLO exam/year/Paper-IV/language/question-number/PDF-page source reference.
+- Q25 option 1 (“रवाना हो जाओ”) and Q74 idiom (“तूती बोलना”) were checked against enlarged page images and corrected.
+- All 150 JLO records now explicitly have `candidate_status=NEEDS_REVIEW`, `previous_year_paper_lane=CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`, and full-text/options review statuses. The RPSC key remains model-only; no final key was located.
+- 124 records reference existing canonical concepts; 26 records require review/seed for four proposed concepts: Hindi punctuation, Hindi अव्यय, Hindi technical terminology, and English determiners.
+- No live DB import, VERIFIED status, Previous Exam API admission or quiz eligibility has been granted.
+
+**Combined extraction count:** Senior Teacher GK Group-D Q1–Q100 (100) + JLO Paper-IV Q1–Q150 (150) = **250/250 source questions with full four-option text candidates**. All 250 remain in review-only lanes.
+
 ## Exact next checkpoint
 
-First independently proofread Senior Teacher Q1–Q100 against the rendered source pages, adjudicate the Q100 answer-text/key mismatch and confirm any disputed explanation. Then approve canonical taxonomy IDs; only after that, process JLO Paper-IV Q1–Q150 by extracting full stems and all choices, translating English items into Hindi without changing meaning, and matching answer candidates by exact question number. Keep all records in a review-only candidate lane until final-key, taxonomy and independent-review gates pass.
+Independently proofread all 250 extracted stems/options against the rendered page images (including the JLO English-to-Hindi glosses); resolve the Senior Teacher Q100 answer-text/key mismatch and any other answer disputes; check every answer against the original paper and a final key if RPSC issues one; approve/seed the 100 Senior Teacher GK/Educational Psychology mappings and the four proposed JLO concepts; then build the question-first learner API/UI path that returns Hindi question, options, answer and exact source label. Keep every row review-only until the content, key, taxonomy and independent-review gates pass.
