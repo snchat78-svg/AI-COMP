@@ -32,6 +32,12 @@ The two paper ledgers currently contain **250 complete text candidate records**,
 7. Only after independent content review and the final-key gates, import eligible rows through the existing verified-history repository/API. Do not weaken the existing /question-bank/previous-papers trust gates.
 8. Add Flutter/API acceptance tests proving that text question cards appear for eligible records and that empty topic states never show whole-paper PDF links.
 
+## JLO English-section Hindi answer text — 2026-12-20
+
+- For Q76–Q150, each selected option now has a learner-facing Hindi answer string in `answer_in_hindi`, constructed from the corresponding Hindi option gloss and the RPSC model-key option number.
+- The previous answer-key wording is retained in `answer_model_key_text_original` for audit; original English question/option text also remains intact.
+- These answer strings remain provisional/model-key-derived and marked for bilingual review. They are not independently verified or final-key-confirmed.
+
 ## Mobile correction already committed on 2026-12-20
 
 - Removed the hard-coded RSSB CET 2024 A15/A11/A17/B23 paper-PDF and answer-key-PDF fallback cards from apps/mobile/lib/screens/question_bank_screen.dart.
