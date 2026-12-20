@@ -1,3 +1,19 @@
+## CI note — 2026-12-20
+
+- Backend workflow run 50587292801 completed successfully: pytest and API container image build both passed on the preceding source-data head.
+- Flutter mobile run 50587450067 failed at `flutter analyze` because one old test assertion still referenced undefined `newTitle`. That exact leftover assertion was corrected in commit `1aa495d323538ca3ba1204fee9727d82351beb4c`; the new exact-head Flutter run must be checked before marking the mobile test as passed.
+- The Flutter widget test step was skipped in the failed run because analysis stopped first. Do not report mobile tests as passed until a subsequent run completes.
+
+## 2026-12-20 — Both uploaded RPSC paper text batches completed (250 questions; review pending)
+
+- The two uploaded RPSC papers now have full question stems and all four numbered content choices in their candidate ledgers: Senior Teacher GK Group-D 2025 Q1–Q100 (Hindi), and JLO Paper-IV 2025 Q1–Q75 (Hindi) plus Q76–Q150 (English source preserved with Hindi translations).
+- All 250 records remain candidate-only, not VERIFIED. JLO rows now explicitly say `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, and `live_database_write=false`; Senior Teacher rows also remain `NEEDS_REVIEW` and candidate-only.
+- The model keys are not final keys. No learner-facing previous-exam DB import or verified-history promotion was done.
+- Taxonomy: Senior Teacher has 100 rows with no canonical concept ID pending reviewed GK/Educational Psychology taxonomy. JLO has 124 existing canonical concept references plus 26 rows using four proposed concepts still needing catalogue seed/approval.
+- Review flags: Senior Teacher Q100 answer-note text conflicts with the model-key selected option; preserve the warning until adjudicated. Q53 wording was checked on the PDF page. JLO Q25 and Q74 text were corrected after enlarged page rechecks. All 250 still need independent text/options/answer review; English option glosses need bilingual review.
+- **NEXT ACTION:** independently proofread all extracted question/option records, resolve key conflicts, approve/seed taxonomy, then wire eligible records into the topic-filtered question-first learner API/UI. Do not expose review-only candidates as verified previous questions.
+
+---
 ## 2026-12-20 — Senior Teacher Q1–Q100 full Hindi text/options batch
 
 - Added full Hindi stem plus four answer options for all 100 RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I General Knowledge (Group-D), booklet SST-26 / code OD questions to `docs/sources/manual-paper-intake/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_CANDIDATES.json`.
