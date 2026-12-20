@@ -1,3 +1,11 @@
+## 2026-12-20 — Senior Teacher Q1–Q100 text extraction completed (review pending)
+
+- The Senior Teacher GK Group-D candidate ledger now has full Hindi question stems and all four printed answer options for Q1–Q100, plus exam/year/paper/question number/PDF page references and existing Hindi answer notes.
+- All 100 remain candidate-only and `NEEDS_REVIEW`; all are visually transcribed but awaiting independent proofreading. Official key is a model key, not a final key. Canonical concept IDs remain null awaiting taxonomy approval.
+- Q53 option 2 wording was corrected after rechecking PDF p.17. Q100 carries an answer-text vs keyed-option mismatch flag; do not import its answer until a reviewer resolves it.
+- JLO Paper-IV Q1–Q150 is the next paper to process; its 150 records currently contain Hindi summaries and model-key answer notes but not complete stems/options.
+- No live DB writes, VERIFIED promotion, quiz eligibility or Previous Exam API import were performed.
+
 ## 2026-12-20 — Text-first PYQ correction and continuation handoff
 
 - Learner requirement: old questions must be extracted from the actual source papers as Hindi question text + options + Hindi answers, classified into the matching subject/topic/subtopic. The source label must name the exact exam/recruitment/year/paper/shift and question number (e.g. “पटवार परीक्षा 2015 — प्रश्न 34” only where source identity supports it).
