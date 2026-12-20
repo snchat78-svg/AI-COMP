@@ -5,6 +5,7 @@ import 'package:ai_comp_mobile/api/ai_comp_api_client.dart';
 import 'package:ai_comp_mobile/models/preparation_models.dart';
 import 'package:ai_comp_mobile/screens/question_bank_screen.dart';
 import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
+import 'package:ai_comp_mobile/data/local_previous_paper_candidates.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -953,6 +954,94 @@ void main() {
     expect(find.text('प्राचीन इतिहास'), findsOneWidget);
   });
 
+
+  testWidgets('Previous Exam shows topic-mapped source candidates separately as review-pending',
+      (tester) async {
+    LocalPreviousPaperCandidates.primeForTests([
+      const LocalPreviousPaperCandidate(
+        candidateId: 'TEST-RPSC-PATWAR-2015-Q12',
+        conceptId: 'topic-luni',
+        subject: 'राजस्थान भूगोल',
+        topic: 'नदियाँ एवं अपवाह तंत्र',
+        subtopic: 'लूणी नदी',
+        questionNumber: 12,
+        questionTextHindi: 'लूणी नदी का उद्गम स्थल कौन-सा है?',
+        optionsHindi: [
+          LocalPreviousPaperOption(key: '1', text: 'नाग पहाड़'),
+          LocalPreviousPaperOption(key: '2', text: 'अरावली पर्वतमाला'),
+          LocalPreviousPaperOption(key: '3', text: 'विंध्याचल'),
+          LocalPreviousPaperOption(key: '4', text: 'मालवा का पठार'),
+        ],
+        modelKeyOptionNumber: 2,
+        answerInHindi: 'विकल्प 2 — अरावली पर्वतमाला।',
+        examName: 'पटवार भर्ती परीक्षा 2015',
+        examYear: 2015,
+        examDate: '2015',
+        paperName: 'पटवार लिखित परीक्षा',
+        pdfPage: 3,
+        sourceLabel: 'पटवार भर्ती परीक्षा 2015 — प्रश्न 12',
+        sourceReference: 'पटवार भर्ती परीक्षा 2015 — प्रश्न 12, PDF पृष्ठ 3',
+        sourcePdfUrl: 'https://github.com/snchat78-svg/AI-COMP/blob/main/paper.pdf#page=3',
+        answerKeyLabel: 'आधिकारिक मॉडल उत्तर-कुंजी',
+        answerKeyStatus: 'MODEL_KEY_ONLY_FINAL_KEY_NOT_LOCATED',
+        reviewStatus: 'NEEDS_REVIEW',
+        previousYearPaperLane: 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+        liveDatabaseWrite: false,
+      ),
+    ]);
+    addTearDown(LocalPreviousPaperCandidates.resetForTests);
+
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 0,
+            'total_count': 0,
+            'has_more': false,
+          },
+        });
+      }
+      if (request.url.path.endsWith('/question-bank/one-liners') ||
+          request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 0,
+            'total_count': 0,
+            'has_more': false,
+          },
+        });
+      }
+      return jsonResponse(
+        {'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}},
+        500,
+      );
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    await tester.pumpWidget(MaterialApp(
+      home: TopicQuestionBankDetailScreen(
+        api: api,
+        topic: QuestionBankTopic.fromJson(topicRow('topic-luni', 'लूणी नदी')),
+        enableContentSync: false,
+        initialTabIndex: 1,
+      ),
+    ));
+
+    await pumpUntilFound(tester, find.text('लूणी नदी का उद्गम स्थल कौन-सा है?'));
+    expect(find.textContaining('समीक्षा लंबित'), findsWidgets);
+    expect(find.textContaining('पटवार भर्ती परीक्षा 2015'), findsWidgets);
+    expect(find.textContaining('विकल्प 2 — अरावली पर्वतमाला।'), findsOneWidget);
+    expect(find.textContaining('अंतिम उत्तर-कुंजी'), findsNothing);
+    expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
+  });
 
   testWidgets('empty Previous Exam topic shows text-only status and no PDF links',
       (tester) async {
