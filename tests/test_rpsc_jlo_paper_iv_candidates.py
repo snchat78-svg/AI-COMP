@@ -52,6 +52,25 @@ def test_paper_has_150_unique_topic_mapped_questions_split_by_language() -> None
     assert sum(row["language"] == "Hindi" for row in records) == 75
     assert sum(row["language"] == "English" for row in records) == 75
     assert len({row["record_id"] for row in records}) == 150
+    for row in records:
+        assert row["question_text_hi"].strip()
+        assert len(row["options_hi"]) == 4
+        assert [option["key"] for option in row["options_hi"]] == ["1", "2", "3", "4"]
+        assert all(option["text"].strip() for option in row["options_hi"])
+        assert row["source_reference"].startswith(
+            "RPSC Junior Legal Officer (JDA Department) Competitive Examination 2025"
+        )
+        assert f"प्रश्न {row['question_number']}" in row["source_reference"]
+        assert f"PDF पृष्ठ {row['paper_pdf_page']}" in row["source_reference"]
+        assert row["candidate_status"] == "NEEDS_REVIEW"
+        assert row["previous_year_paper_lane"] == "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM"
+        assert row["live_database_write"] is False
+        assert row["question_text_status"].startswith("VISUALLY_TRANSCRIBED")
+        assert row["options_text_status"].startswith("VISUALLY_TRANSCRIBED")
+        if row["language"] == "English":
+            assert row["question_text_en"].strip()
+            assert len(row["options_en"]) == 4
+            assert row["question_display_policy"] == "PRESERVE_ENGLISH_TEST_TEXT_AND_OPTIONS_WITH_HINDI_TRANSLATION"
     assert all(row["canonical_concept_id"].startswith("catalog.") for row in records)
     assert payload["handling"]["data_lane"].rstrip(".") == (
         "Previous Year Paper candidate records; separate from One-Liner Q&A drafts"
