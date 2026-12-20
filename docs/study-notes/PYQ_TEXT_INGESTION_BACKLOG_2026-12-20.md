@@ -66,6 +66,19 @@ The two paper ledgers currently contain **250 complete text candidate records**,
 
 **Combined extraction count:** Senior Teacher GK Group-D Q1–Q100 (100) + JLO Paper-IV Q1–Q150 (150) = **250/250 source questions with full four-option text candidates**. All 250 remain in review-only lanes.
 
+## 2026-12-20 — Primary/related topic mapping and offline Previous Exam navigation
+
+- All 250 source questions are bundled in `apps/mobile/assets/question_bank/rpsc_previous_year_question_candidates.json`, with the Hindi stem, four options, source exam/year/paper/question number/PDF page, provisional model-key answer and review-only flags.
+- Every row has one primary canonical concept mapping. Senior Teacher Q1–Q100 has 100/100 primary mappings; JLO Q1–Q150 uses the canonical concepts and four previously missing JLO concepts now seeded by migration. The migration also seeds 17 additional canonical topics needed for explicit cross-topic links.
+- Added 32 secondary related-topic links across 27 Senior Teacher questions. The same original question can appear from a second genuinely related subtopic without duplicating its record. Example: Senior Teacher Q1 about ornaments is discoverable under both traditional dress/ornaments and ornaments/traditional crafts.
+- The mobile reader filters by primary or related concept ID. Previous Exam subject list and subject topic list now merge online catalogue data with bundled local candidate subjects/topics when the live taxonomy API has not yet been migrated or cannot be reached.
+- "छतरियाँ एवं स्मारक" deliberately has no candidate from these two uploaded papers. The test asserts that unrelated questions do not appear there.
+- Added tests for all 250 source records, all four options, canonical primary/related IDs, English-source preservation, candidate-only status, and mobile filtering. Python tests and Docker build passed on main head `3c69e8b96b1d0ed6033fe69a03923dc0cadc08ee`; Flutter analyze passed, but two subject-navigation widget tests failed because `pumpAndSettle` waited on the new FutureBuilder spinner. Replaced the spinner with stable loading text in commit `b4b37939942f5ee848093c603227ed259e64443e`; verify new mobile CI before claiming pass.
+- Subject identifiers in the newly seeded migration and candidate bundle are normalized to existing canonical subject names so the app does not create duplicate Hindi/English subject groups. Display labels still go through the Hindi label mapper.
+- **Important boundary:** migration 0040 has been committed but is not applied to the live database; candidate records are not written to the verified historical question tables. All 250 stay `NEEDS_REVIEW`, all use provisional/model-key answer status, and none are test/quiz eligible. No verified-history trust gate was relaxed.
+
+**Resume:** check CI for commit `b4b37939942f5ee848093c603227ed259e64443e`; fix any remaining navigation/render tests. Then configure and apply the taxonomy migration through the approved DB migration workflow, complete source proofread/final-key/answer adjudication, and add only fully verified questions to the existing historical paper tables/API.
+
 ## Exact next checkpoint
 
 Independently proofread all 250 extracted stems/options against the rendered page images (including the JLO English-to-Hindi glosses); resolve the Senior Teacher Q100 answer-text/key mismatch and any other answer disputes; check every answer against the original paper and a final key if RPSC issues one; approve/seed the 100 Senior Teacher GK/Educational Psychology mappings and the four proposed JLO concepts; then build the question-first learner API/UI path that returns Hindi question, options, answer and exact source label. Keep every row review-only until the content, key, taxonomy and independent-review gates pass.
