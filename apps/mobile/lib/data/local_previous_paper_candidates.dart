@@ -1,0 +1,231 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+
+class LocalPreviousPaperOption {
+  const LocalPreviousPaperOption({
+    required this.key,
+    required this.text,
+    this.originalEnglishText,
+  });
+
+  final String key;
+  final String text;
+  final String? originalEnglishText;
+
+  factory LocalPreviousPaperOption.fromJson(Map<String, dynamic> json, {String? originalEnglishText}) {
+    return LocalPreviousPaperOption(
+      key: _readString(json['key']),
+      text: _readString(json['text']),
+      originalEnglishText: originalEnglishText,
+    );
+  }
+}
+
+class LocalPreviousPaperCandidate {
+  const LocalPreviousPaperCandidate({
+    required this.candidateId,
+    required this.conceptId,
+    required this.subject,
+    required this.topic,
+    required this.subtopic,
+    required this.questionNumber,
+    required this.questionTextHindi,
+    required this.optionsHindi,
+    required this.modelKeyOptionNumber,
+    required this.answerInHindi,
+    required this.examName,
+    required this.examYear,
+    required this.examDate,
+    required this.paperName,
+    required this.pdfPage,
+    required this.sourceLabel,
+    required this.sourceReference,
+    required this.sourcePdfUrl,
+    required this.answerKeyLabel,
+    required this.answerKeyStatus,
+    required this.reviewStatus,
+    required this.previousYearPaperLane,
+    required this.liveDatabaseWrite,
+    this.originalQuestionTextEnglish,
+    this.optionsEnglish = const [],
+    this.explanationHindi,
+    this.answerReviewFlag = '',
+  });
+
+  final String candidateId;
+  final String conceptId;
+  final String subject;
+  final String topic;
+  final String subtopic;
+  final int questionNumber;
+  final String questionTextHindi;
+  final List<LocalPreviousPaperOption> optionsHindi;
+  final int modelKeyOptionNumber;
+  final String answerInHindi;
+  final String examName;
+  final int examYear;
+  final String examDate;
+  final String paperName;
+  final int pdfPage;
+  final String sourceLabel;
+  final String sourceReference;
+  final String sourcePdfUrl;
+  final String answerKeyLabel;
+  final String answerKeyStatus;
+  final String reviewStatus;
+  final String previousYearPaperLane;
+  final bool liveDatabaseWrite;
+  final String? originalQuestionTextEnglish;
+  final List<String> optionsEnglish;
+  final String? explanationHindi;
+  final String answerReviewFlag;
+
+  String get modelKeyOptionText {
+    final index = modelKeyOptionNumber - 1;
+    if (index < 0 || index >= optionsHindi.length) return '';
+    return optionsHindi[index].text;
+  }
+
+  factory LocalPreviousPaperCandidate.fromJson(Map<String, dynamic> json) {
+    final rawOptions = json['options_hi'];
+    if (rawOptions is! List) {
+      throw const FormatException('Previous-paper candidate options_hi must be a list.');
+    }
+    final englishRaw = json['options_en'];
+    final englishOptions = englishRaw is List
+        ? englishRaw
+            .whereType<Map>()
+            .map((value) => _readString(Map<String, dynamic>.from(value)['text']))
+            .toList(growable: false)
+        : const <String>[];
+    final hindiOptions = rawOptions.whereType<Map>().map((value) {
+      final option = Map<String, dynamic>.from(value);
+      final key = _readString(option['key']);
+      final index = int.tryParse(key);
+      return LocalPreviousPaperOption.fromJson(
+        option,
+        originalEnglishText: index != null && index > 0 && index <= englishOptions.length
+            ? englishOptions[index - 1]
+            : null,
+      );
+    }).toList(growable: false);
+
+    return LocalPreviousPaperCandidate(
+      candidateId: _readString(json['candidate_id']),
+      conceptId: _readString(json['concept_id']),
+      subject: _readString(json['canonical_subject']),
+      topic: _readString(json['canonical_topic']),
+      subtopic: _readString(json['canonical_subtopic']),
+      questionNumber: _readInt(json['question_number']),
+      questionTextHindi: _readString(json['question_text_hi']),
+      optionsHindi: hindiOptions,
+      modelKeyOptionNumber: _readInt(json['model_key_option_number']),
+      answerInHindi: _readString(json['answer_in_hindi']),
+      examName: _readString(json['exam_name']),
+      examYear: _readInt(json['exam_year']),
+      examDate: _readString(json['exam_date']),
+      paperName: _readString(json['paper_name']),
+      pdfPage: _readInt(json['pdf_page']),
+      sourceLabel: _readString(json['source_label']),
+      sourceReference: _readString(json['source_reference']),
+      sourcePdfUrl: _readString(json['source_pdf_url']),
+      answerKeyLabel: _readString(json['answer_key_label']),
+      answerKeyStatus: _readString(json['answer_key_status']),
+      reviewStatus: _readString(json['review_status']),
+      previousYearPaperLane: _readString(json['previous_year_paper_lane']),
+      liveDatabaseWrite: json['live_database_write'] == true,
+      originalQuestionTextEnglish: _optionalString(json['original_question_text_en']),
+      optionsEnglish: englishOptions,
+      explanationHindi: _optionalString(json['explanation_hi']),
+      answerReviewFlag: _readString(json['answer_review_flag']),
+    );
+  }
+}
+
+class LocalPreviousPaperCandidates {
+  LocalPreviousPaperCandidates._();
+
+  static const String _assetPath =
+      'assets/question_bank/rpsc_previous_year_question_candidates.json';
+
+  static Future<List<LocalPreviousPaperCandidate>>? _cachedAll;
+
+  @visibleForTesting
+  static void primeForTests(List<LocalPreviousPaperCandidate> items) {
+    _cachedAll = Future.value(List.unmodifiable(items));
+  }
+
+  @visibleForTesting
+  static void resetForTests() {
+    _cachedAll = null;
+  }
+
+  static Future<List<LocalPreviousPaperCandidate>> loadAll() {
+    return _cachedAll ??= _readAsset();
+  }
+
+  static Future<List<LocalPreviousPaperCandidate>> loadForConcept(
+    String conceptId,
+  ) async {
+    final items = await loadAll();
+    return items
+        .where((item) => item.conceptId == conceptId)
+        .toList(growable: false);
+  }
+
+  static Future<List<LocalPreviousPaperCandidate>> _readAsset() async {
+    final decoded = jsonDecode(await rootBundle.loadString(_assetPath));
+    if (decoded is! Map<String, dynamic> || decoded['items'] is! List) {
+      throw const FormatException('Previous-paper candidate asset has an invalid structure.');
+    }
+    if (decoded['candidate_count'] != 250 ||
+        decoded['review_status'] != 'NEEDS_REVIEW' ||
+        decoded['live_database_write'] != false ||
+        decoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('Previous-paper candidate asset review guard is invalid.');
+    }
+
+    final rows = (decoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    final ids = rows.map((item) => item.candidateId).toSet();
+    if (rows.length != 250 ||
+        ids.length != rows.length ||
+        rows.any((item) =>
+            item.candidateId.isEmpty ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.examName.isEmpty ||
+            item.paperName.isEmpty ||
+            item.sourceReference.isEmpty ||
+            item.sourcePdfUrl.startsWith('https://') != true ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException(
+        'Previous-paper candidates must be unique, complete, four-option, source-located and review-only.',
+      );
+    }
+    return List.unmodifiable(rows);
+  }
+}
+
+String _readString(Object? value) => value is String ? value.trim() : '';
+
+String? _optionalString(Object? value) {
+  if (value is! String || value.trim().isEmpty) return null;
+  return value.trim();
+}
+
+int _readInt(Object? value) => value is int ? value : int.tryParse('${value ?? ''}') ?? 0;
