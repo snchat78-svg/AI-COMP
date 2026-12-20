@@ -287,7 +287,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                                 key: PageStorageKey<String>(
                                   'question-bank-main-topic-${group.key}',
                                 ),
-                                initiallyExpanded:
+                                initiallyExpanded: widget.previousPapersOnly ||
                                     _searchQuery.isNotEmpty || groups.length == 1,
                                 leading: const CircleAvatar(
                                   child: Icon(Icons.menu_book_outlined),
