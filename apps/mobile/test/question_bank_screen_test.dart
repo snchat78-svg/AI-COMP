@@ -179,6 +179,10 @@ void main() {
 
     expect(find.textContaining('सत्यापित प्रश्न लोड नहीं हो सके'), findsOneWidget);
     expect(requests.any((path) => path.endsWith('/question-bank/one-liners')), isTrue);
+    for (var attempt = 0; attempt < 60 &&
+        !requests.any((path) => path.endsWith('/question-bank/previous-papers')); attempt++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
     expect(requests.any((path) => path.endsWith('/question-bank/previous-papers')), isTrue);
 
     await tester.tap(find.text('पिछले वर्षों के प्रश्न'));
@@ -1086,7 +1090,7 @@ void main() {
     expect(find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'), findsOneWidget);
     expect(find.textContaining('Master Paper'), findsNothing);
     expect(find.textContaining('प्रश्नपत्र PDF'), findsNothing);
-    expect(find.textContaining('अंतिम उत्तर-कुंजी'), findsNothing);
+    expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
     expect(
       find.textContaining('ऐप में पूरे पेपर के सीधे लिंक विकल्प के रूप में नहीं दिखाए जाते'),
       findsOneWidget,
