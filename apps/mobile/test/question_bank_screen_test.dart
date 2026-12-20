@@ -181,9 +181,9 @@ void main() {
     expect(requests.any((path) => path.endsWith('/question-bank/previous-papers')), isTrue);
 
     await tester.tap(find.text('पिछले वर्षों के प्रश्न'));
-    await pumpUntilFound(tester, find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'));
+    await pumpUntilFound(tester, find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'));
 
-    expect(find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'), findsOneWidget);
+    expect(find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'), findsOneWidget);
   });
 
   testWidgets('displays separate verified one-liner and historical lists', (tester) async {
@@ -256,10 +256,10 @@ void main() {
     expect(find.textContaining('सत्यापित स्रोत-साक्ष्य'), findsOneWidget);
 
     await tester.tap(find.text('पिछले वर्षों के प्रश्न'));
-    await pumpUntilFound(tester, find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'));
+    await pumpUntilFound(tester, find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'));
     await tester.pump(const Duration(milliseconds: 400));
     await tester.pump();
-    expect(find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'), findsOneWidget);
+    expect(find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'), findsOneWidget);
     expect(find.textContaining('लूणी नदी किस दिशा में बहती है?'), findsNothing);
   });
   testWidgets('exam-scoped topic browsing does not drop the selected exam ID', (tester) async {
@@ -885,7 +885,7 @@ void main() {
     await tester.tap(find.text('लूणी नदी').last);
     await pumpUntilFound(
       tester,
-      find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'),
+      find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'),
     );
 
     expect(find.text('पिछले वर्षों के प्रश्न'), findsOneWidget);
@@ -954,9 +954,8 @@ void main() {
   });
 
 
-  testWidgets('empty Previous Exam topic shows official RSSB papers and opens the selected source',
+  testWidgets('empty Previous Exam topic shows text-only status and no PDF links',
       (tester) async {
-    final openedUrls = <Uri>[];
     final mock = MockClient((request) async {
       if (request.url.path.endsWith('/question-bank/one-liners') ||
           request.url.path.endsWith('/question-bank/pending-one-liners') ||
@@ -964,8 +963,11 @@ void main() {
         return jsonResponse({
           'items': [],
           'pagination': {
-            'limit': 100, 'offset': 0, 'returned': 0,
-            'total_count': 0, 'has_more': false,
+            'limit': 100,
+            'offset': 0,
+            'returned': 0,
+            'total_count': 0,
+            'has_more': false,
           },
         });
       }
@@ -984,35 +986,22 @@ void main() {
         topic: QuestionBankTopic.fromJson(topicRow('topic-luni', 'लूणी नदी')),
         enableContentSync: false,
         initialTabIndex: 1,
-        launchExternalUrl: (uri) async {
-          openedUrls.add(uri);
-          return true;
-        },
       ),
     ));
+
     await pumpUntilFound(
       tester,
-      find.text('अभी इस topic के सत्यापित पुराने प्रश्न उपलब्ध नहीं हैं'),
+      find.text('${newTitle}'),
     );
 
-    expect(find.text('Master Paper A15'), findsOneWidget);
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('official-final-key-B23')),
-      320,
-      scrollable: find.byType(Scrollable).last,
+    expect(find.text(newTitle), findsOneWidget);
+    expect(find.textContaining('Master Paper'), findsNothing);
+    expect(find.textContaining('प्रश्नपत्र PDF'), findsNothing);
+    expect(find.textContaining('अंतिम उत्तर-कुंजी'), findsNothing);
+    expect(
+      find.textContaining('ऐप में प्रश्नपत्र PDF के सीधे लिंक नहीं दिखाए जाते'),
+      findsOneWidget,
     );
-    expect(find.byKey(const ValueKey('official-final-key-B23')), findsOneWidget);
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('official-paper-A11')),
-      320,
-      scrollable: find.byType(Scrollable).last,
-    );
-    await tester.tap(find.byKey(const ValueKey('official-paper-A11')));
-    await tester.pump();
-
-    expect(openedUrls, hasLength(1));
-    expect(openedUrls.single.toString(),
-        'https://rssb.rajasthan.gov.in/storage/questionpaper_item/1732105313.pdf');
   });
 
   testWidgets('keeps verified-question and study-note failures clearly separated', (tester) async {
