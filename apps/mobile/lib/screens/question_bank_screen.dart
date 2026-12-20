@@ -82,7 +82,11 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
           required String subtopic,
           required String label,
         }) {
-          if (subject.trim().toLowerCase() != widget.subjectId.trim().toLowerCase()) {
+          final candidateSubjectLabel =
+              questionBankHindiLabel(subject).trim().toLowerCase();
+          final selectedSubjectLabel =
+              questionBankHindiLabel(widget.subjectId).trim().toLowerCase();
+          if (candidateSubjectLabel != selectedSubjectLabel) {
             return;
           }
           topicsById.putIfAbsent(
