@@ -218,7 +218,11 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
               future: _topicsFuture,
               builder: (context, snapshot) {
                 if (snapshot.connectionState == ConnectionState.waiting) {
-                  return const Center(child: CircularProgressIndicator());
+                  return Center(
+                    child: widget.previousPapersOnly
+                        ? const Text('विषय और उप-विषय लोड हो रहे हैं…')
+                        : const CircularProgressIndicator(),
+                  );
                 }
                 if (snapshot.hasError) {
                   return _QuestionBankMessage(
@@ -1272,10 +1276,9 @@ class _PreviousExamSubjectsScreenState extends State<PreviousExamSubjectsScreen>
       }
     }
 
-    final result = merged.values.toList(growable: false);
-    result.sort((a, b) => questionBankHindiLabel(a.subjectLabel)
-        .compareTo(questionBankHindiLabel(b.subjectLabel)));
-    return result;
+    // Keep the API catalogue first so established subjects stay visible;
+    // append additional local-only subjects after the server-provided list.
+    return merged.values.toList(growable: false);
   }
 
   @override
