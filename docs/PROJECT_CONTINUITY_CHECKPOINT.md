@@ -1,3 +1,18 @@
+## CI note — 2026-12-20
+
+- Backend workflow run 50587292801 completed successfully: pytest and API container image build both passed on the preceding source-data head.
+- Flutter mobile run 50587450067 failed at `flutter analyze` because one old test assertion still referenced undefined `newTitle`. That exact leftover assertion was corrected in commit `1aa495d323538ca3ba1204fee9727d82351beb4c`; the new exact-head Flutter run must be checked before marking the mobile test as passed.
+- The Flutter widget test step was skipped in the failed run because analysis stopped first. Do not report mobile tests as passed until a subsequent run completes.
+
+## 2026-12-20 — 250 PYQ text records extracted from both uploaded RPSC papers (review pending)
+
+- Senior Teacher 2025 GK Group-D: Q1–Q100 now have full Hindi stems + four options, with exam/year/paper/question/page references and existing answer notes.
+- RPSC JLO 2025 Paper-IV: Q1–Q75 have full Hindi stems + four options; Q76–Q150 preserve original English stems/options and include Hindi translations/glosses. Every item carries exact exam/year/paper/question/page provenance.
+- Combined: 250/250 source questions have text candidates and all four numbered choices. The fifth OMR “Question not attempted” bubble is not a fifth content answer choice.
+- All remain review-only candidates. JLO has explicit `NEEDS_REVIEW`, no live DB writes and no verified Previous Exam admission. RPSC model keys are not final keys. Senior Teacher Q100 answer text/key option mismatch is flagged. Senior Teacher taxonomy remains pending; JLO has 124 existing concepts and 26 records depending on four proposed concepts needing seeds.
+- No learner-facing verified PYQ DB import has occurred. Existing PDF fallback UI removal remains a separate mobile correction.
+- **Resume here:** independently proofread all 250 stems/options and JLO translations, review all answer explanations/model keys and the Q100 conflict, approve taxonomy, then implement topic-wise Hindi question cards/API admission only for fully reviewed verified records.
+
 ## 2026-12-20 — Senior Teacher Q1–Q100 text extraction completed (review pending)
 
 - The Senior Teacher GK Group-D candidate ledger now has full Hindi question stems and all four printed answer options for Q1–Q100, plus exam/year/paper/question number/PDF page references and existing Hindi answer notes.
