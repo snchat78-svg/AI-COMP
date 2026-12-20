@@ -1250,9 +1250,16 @@ class _PreviousExamSubjectsScreenState extends State<PreviousExamSubjectsScreen>
   Future<void> _loadLocalCandidateSubjects() async {
     try {
       final candidates = await LocalPreviousPaperCandidates.loadAll();
-      final merged = <String, QuestionBankSubject>{
-        for (final subject in _subjects) subject.subjectId: subject,
-      };
+      String displayKey(String value) =>
+          questionBankHindiLabel(value).trim().toLowerCase();
+
+      final merged = <String, QuestionBankSubject>{};
+      for (final subject in _subjects) {
+        merged.putIfAbsent(
+          displayKey(subject.subjectLabel),
+          () => subject,
+        );
+      }
       final localConceptsBySubject = <String, Set<String>>{};
 
       for (final item in candidates) {
@@ -1267,16 +1274,17 @@ class _PreviousExamSubjectsScreenState extends State<PreviousExamSubjectsScreen>
       }
 
       for (final entry in localConceptsBySubject.entries) {
-        final existing = merged[entry.key];
+        final key = displayKey(entry.key);
+        final existing = merged[key];
         final localCount = entry.value.length;
         if (existing == null) {
-          merged[entry.key] = QuestionBankSubject(
+          merged[key] = QuestionBankSubject(
             subjectId: entry.key,
-            subjectLabel: entry.key,
+            subjectLabel: questionBankHindiLabel(entry.key),
             conceptCount: localCount,
           );
         } else if (localCount > existing.conceptCount) {
-          merged[entry.key] = QuestionBankSubject(
+          merged[key] = QuestionBankSubject(
             subjectId: existing.subjectId,
             subjectLabel: existing.subjectLabel,
             conceptCount: localCount,
