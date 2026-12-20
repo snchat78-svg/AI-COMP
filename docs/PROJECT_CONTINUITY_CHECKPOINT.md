@@ -1,3 +1,10 @@
+## Latest CI status — 2026-12-20
+
+- Flutter mobile run `50588146057` on commit `6e666422d3103523bd8b46e37b66b18752537e03`: `flutter analyze` passed and all mobile tests passed, including the revised no-whole-paper-links empty-state test. The release-mode test APK build was still in progress at the last check; the real-Firebase-configuration gate was skipped, so do not claim a distributable Firebase-configured APK.
+- Backend run `50588146043` on the same source/UI correction commit completed successfully: full `pytest` suite and API container image build passed.
+- Added regression assertions in `tests/test_rpsc_senior_teacher_gk_group_d_candidates.py` and `tests/test_rpsc_jlo_paper_iv_candidates.py` for full stems, all four options, source provenance, review-only guardrails, and Hindi answer text for the JLO English section. Latest exact-head backend run `50588378669` (commit `fc2e1b687853722cffb5b2805bf799d02bb84b60`) was queued/in progress at the last check; record its final outcome before treating those new assertions as CI-verified.
+- An earlier mobile run failed its wording assertion before the text correction; that assertion and UI wording have now been fixed, and the subsequent mobile run passed analyze and tests. Historical failed run IDs remain for audit.
+
 ## CI note — 2026-12-20
 
 - Backend workflow run 50587292801 completed successfully: pytest and API container image build both passed on the preceding source-data head.
