@@ -3,6 +3,31 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+class LocalPreviousPaperTopic {
+  const LocalPreviousPaperTopic({
+    required this.conceptId,
+    required this.label,
+    required this.subject,
+    required this.topic,
+    required this.subtopic,
+  });
+
+  final String conceptId;
+  final String label;
+  final String subject;
+  final String topic;
+  final String subtopic;
+
+  factory LocalPreviousPaperTopic.fromJson(Map<String, dynamic> json) =>
+      LocalPreviousPaperTopic(
+        conceptId: _readString(json['concept_id']),
+        label: _readString(json['label']),
+        subject: _readString(json['subject']),
+        topic: _readString(json['topic']),
+        subtopic: _readString(json['subtopic']),
+      );
+}
+
 class LocalPreviousPaperOption {
   const LocalPreviousPaperOption({
     required this.key,
@@ -28,6 +53,7 @@ class LocalPreviousPaperCandidate {
     required this.candidateId,
     required this.conceptId,
     this.relatedConceptIds = const [],
+    this.relatedTopics = const [],
     required this.subject,
     required this.topic,
     required this.subtopic,
@@ -58,6 +84,7 @@ class LocalPreviousPaperCandidate {
   final String candidateId;
   final String conceptId;
   final List<String> relatedConceptIds;
+  final List<LocalPreviousPaperTopic> relatedTopics;
   final String subject;
   final String topic;
   final String subtopic;
@@ -118,6 +145,7 @@ class LocalPreviousPaperCandidate {
       candidateId: _readString(json['candidate_id']),
       conceptId: _readString(json['concept_id']),
       relatedConceptIds: _readStringList(json['related_concept_ids']),
+      relatedTopics: _readMapList(json['related_topics']).map(LocalPreviousPaperTopic.fromJson).toList(growable: false),
       subject: _readString(json['canonical_subject']),
       topic: _readString(json['canonical_topic']),
       subtopic: _readString(json['canonical_subtopic']),
@@ -229,6 +257,10 @@ String _readString(Object? value) => value is String ? value.trim() : '';
 List<String> _readStringList(Object? value) => value is List
     ? value.whereType<String>().map((item) => item.trim()).where((item) => item.isNotEmpty).toList(growable: false)
     : const <String>[];
+
+List<Map<String, dynamic>> _readMapList(Object? value) => value is List
+    ? value.whereType<Map>().map((item) => Map<String, dynamic>.from(item)).toList(growable: false)
+    : const <Map<String, dynamic>>[];
 
 String? _optionalString(Object? value) {
   if (value is! String || value.trim().isEmpty) return null;
