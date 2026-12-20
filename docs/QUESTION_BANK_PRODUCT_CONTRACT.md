@@ -33,6 +33,18 @@ This is a separate section for actual published examination papers, navigable by
 - Source/network failures must be visible in operational status. They must not create fake records, silently claim that the latest papers are current, remove already valid historical papers, or cause unofficial mirrors to be presented as official.
 - A newly published paper being added to Previous Year Papers does **not** automatically make its questions approved One-Liners. Paper history and the curated topic-wise Q&A bank are separate products. Content may be separately proposed for the One-Liner bank only through its source, deduplication, topic-mapping and independent-review process.
 
+### C. Text-first Previous Year Question display
+
+The learner-facing Previous Year Papers experience is question-first, not document-link-first.
+
+- Do not show direct whole-paper PDF or answer-key PDF buttons as a substitute for questions in a topic/subtopic screen or its empty state. Original paper and key files remain provenance and reviewer evidence, not the learner-facing answer.
+- Extract each question into its own structured text record. Preserve the original question wording, all printed options, original question number, paper/booklet identity and source page. Where English wording is the source, retain it and provide a Hindi learner-facing translation; do not silently change the tested meaning.
+- Show the Hindi question, options and correct answer in the app. The visible source label must identify the actual recruitment/exam, year, paper/stage, shift/group where applicable and question number, e.g. “पटवार परीक्षा 2015 — प्रश्न 34” only when that exact provenance is established.
+- Map every question to one reviewed canonical Subject → Topic → Subtopic. Do not guess a concept ID, create a duplicate parent topic or place a question in a merely similar topic. Unresolved mappings stay in the review queue.
+- Keep OCR/extraction candidates and model/provisional-answer-key records separate from verified Previous Exam questions. A model key can support a clearly labelled review candidate, but it is not a final answer key. Such a record must remain NEEDS_REVIEW and must not enter verified history, repeat counts, quiz eligibility or the learner-facing verified Previous Exam list.
+- Import/promote a Previous Exam record only after the original paper is matched to its answer key, the applicable final key is checked, all options and the correct answer are resolved, the exam metadata and question number are preserved, the canonical topic mapping is approved and required independent review is complete.
+- A paper PDF can remain available to authorised reviewers/admins as source evidence. It must not be the learner-facing fallback when the topic has no extracted questions.
+
 ## 2. Automatic update behaviour and its limits
 
 The intended user experience is that new official papers show up in Previous Year Papers without manual paper uploads by the learner. This depends on the registered official sources being reachable, the scheduled/workflow discovery succeeding and each candidate passing required integrity/review gates. The system must report blocked/failed discovery honestly; it must never promise that the latest paper has been fetched when no evidence exists.
