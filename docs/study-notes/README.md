@@ -1,3 +1,11 @@
+## 2026-12-20 — RPSC Senior Teacher 2025 GK Group-D key verification
+
+- [Hindi topic-wise questions and solutions](hindi/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_QA.md): 100 questions; all option numbers checked against the official RPSC Model Answer Key (100/100 match).
+- [Ingestion audit](RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_INGESTION_AUDIT_2026-12-19.md): source identity, key provenance, historical conflicts and remaining subject-review gates.
+- [Official RPSC Model Answer Key PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf) (issued 06-08-2026; model/provisional, not final).
+- All records remain NEEDS_REVIEW; no Previous Exam/live-database import.
+
+---
 ## 2026-12-18 — exact-main-head CI/APK verification (Phase 6.56 remains IN_PROGRESS)
 
 - Reconciled live default branch `main`; tested source HEAD: [`d9c8b9a6212fd309b66871d682cc9bca55b40197`](https://github.com/snchat78-svg/AI-COMP/commit/d9c8b9a6212fd309b66871d682cc9bca55b40197). No branch, PR, production DB, migration, secret, reviewer credential, or candidate-status change was made.

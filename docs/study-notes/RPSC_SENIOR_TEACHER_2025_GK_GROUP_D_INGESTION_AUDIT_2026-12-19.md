@@ -1,3 +1,11 @@
+## 2026-12-20 — Primary RPSC Model Answer Key located; 100/100 options verified
+
+- Official source: [RPSC Model Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2025, G.K. Group-D](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf). The PDF is hosted on the rpsc.rajasthan.gov.in domain; its header states exam date 16-07-2026 and Model Answer Key issue date 06-08-2026.
+- Compared all question numbers Q1–Q100 in the official PDF against the candidate JSON: **100/100 option numbers match, 0 mismatches, 0 deleted entries**.
+- Secondary reproduction disagreements on Q19/Q37/Q38/Q63/Q65 are resolved for the Model Answer Key: RPSC confirms the candidate ledger's existing options (Q19=1, Q37=1, Q38=3, Q63=2, Q65=1). Alternative secondary options remain in the ledger for audit history.
+- Q2/Q14/Q83 explanation/factual-source disagreements still need subject review. All 100 Hindi solutions remain drafts even though answer choices now match the official model key.
+- Candidate ledger now records the RPSC PDF as primary answer-key source, prior reproduced sources as secondary provenance, and official model-key confirmation status for all 100 records.
+- **This is a Model/Provisional Key, not a Final Answer Key.** No VERIFIED promotion, taxonomy approval, live DB write, migration, quiz eligibility or learner-facing Previous Exam import was made. Every record remains NEEDS_REVIEW.
 # RPSC Senior Teacher 2025 GK Group-D — Paper intake & topicwise solution audit
 
 **Work date:** 2026-12-19  
@@ -27,16 +35,12 @@
 
 ## 3. Key provenance and unresolved differences
 
-- Matching answer-key reproduction: [RISE Civil Services — RPSC Senior Teacher Group-D](https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/). It identifies 100 questions and says answers are from RPSC's answer key. The visible page exposes a Q1–Q100 key sequence.
-- Comparison source: [GK Group-D answer-key PDF reproduction](https://rojgarresultpress.com/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-D-1-Press.pdf). This is a secondary reproduction, not an RPSC-hosted URL.
-- Search did not identify a direct RPSC-hosted 2025 Group-D Model Answer Key PDF URL in this pass. Consequently records use `RPSC_KEY_REPRODUCTION_NOT_PRIMARY_PDF`, not OFFICIAL_FINAL_KEY_VERIFIED.
-- The answer-key reproductions disagree on Q19, Q37, Q38, Q63 and Q65. The candidate ledger preserves the RISE-reproduced answer option and stores the competing option from the second reproduction; these five entries are `CONFLICTING_REPRODUCTIONS_REVIEW_REQUIRED`.
-- Additional solution-page disagreements:
-  - Q2: one explanation site identifies Bhil, while matching RPSC-key reproductions identify Kalbelia.
-  - Q14: one explainer says 1 July 1953, while the reproduced key points to option 3 (1 January 1954).
-  - Q83: one solution page gives Groundnut/Guar, while two key reproductions give the option containing Soybean/Gram/Total Pulses.
+- The initial intake used the [RISE Civil Services reproduction](https://risecivils.com/pyq/2nd-grade/2025/groupd-gk/en/) and [a second PDF reproduction](https://rojgarresultpress.com/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-D-1-Press.pdf); these remain secondary audit sources.
+- The primary source has now been located: [RPSC official Model Answer Key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf), issue date 06-08-2026. It is hosted on the RPSC domain and explicitly identifies GK Group-D, exam date 16-07-2026.
+- All 100 official RPSC Model Answer Key options were compared with the ledger: 100 matches, 0 mismatches, 0 deleted entries. The five secondary-reproduction conflicts (Q19, Q37, Q38, Q63, Q65) are resolved at model-key level in favour of the existing candidate options; alternative values remain in the ledger.
+- Explanation/factual disagreements remain for Q2 (community explanation), Q14 (statutory date), and Q83 (crop-production group). Explanations for Q19/Q37/Q38/Q63/Q65 also remain subject-review drafts.
 - The paper's fifth OMR bubble is “Question not attempted”; it is not a fifth answer-key choice. Candidate answer labels therefore retain the numeric choices 1–4.
-- These conflicts are not silently resolved. They remain review flags.
+- No final answer key was confirmed in this review. The Model Answer Key must not be described as final.
 
 ## 4. Files created/updated for this increment
 
@@ -58,7 +62,7 @@
 
 - Each question has a Hindi subject/topic/subtopic path.
 - No new global core concept IDs were invented. Canonical catalogue IDs remain unassigned for this paper overlay until the wider General Knowledge/Educational Psychology taxonomy is reviewed.
-- All 100 records are `NEEDS_REVIEW`; solution text is `AI_SOLUTION_DRAFT_NEEDS_SUBJECT_REVIEW`.
+- All 100 records remain `NEEDS_REVIEW`; answer choices now match the official RPSC Model Answer Key, while solution text remains `AI_SOLUTION_DRAFT_NEEDS_SUBJECT_REVIEW`.
 - No live DB write, schema migration, VERIFIED promotion, answer-key finality claim, quiz eligibility or learner-facing Previous Exam import was performed.
 - The Old Papers content is staged separately from the One-Liner Q&A lane.
 
@@ -66,8 +70,7 @@
 
 - New regression test ensures 100 unique question numbers, correct page locators, complete Hindi solution fields, candidate-only status and explicit dispute flags.
 - Next gated tasks:
-  1. Find and link the primary RPSC-hosted Model/Final Answer Key for Group-D.
-  2. Resolve Q19, Q37, Q38, Q63 and Q65 against that document; also inspect Q2/Q14/Q83 explanatory discrepancies.
-  3. Subject reviewer checks of historical, polity, economics, geography, current-affairs and educational-psychology explanations.
-  4. Review paper-specific taxonomy mapping and assign only existing or approved concept IDs.
-  5. Only then use the Previous Exam import/verification pipeline.
+  1. Track whether RPSC publishes a Final Answer Key; update the ledger only from an official final source.
+  2. Complete subject review of all Hindi solutions, prioritising Q2/Q14/Q19/Q37/Q38/Q63/Q65/Q83 and cite primary facts/statistics.
+  3. Review paper-specific subject/topic/subtopic mapping and assign only existing or approved concept IDs.
+  4. Run the reviewed Previous Exam import/verification pipeline only after final-key and independent-review gates are satisfied.

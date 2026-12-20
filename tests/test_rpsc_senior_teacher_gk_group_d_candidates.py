@@ -17,6 +17,8 @@ PAGE_RANGES = (
     (81, 83, 27), (84, 88, 28), (89, 93, 29), (94, 97, 30), (98, 100, 31),
 )
 DISPUTED = {19, 37, 38, 63, 65}
+OFFICIAL_MODEL_KEY_URL = "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf"
+OFFICIAL_MODEL_KEY_STATUS = "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL"
 
 
 def page_for(question_number: int) -> int:
@@ -50,17 +52,34 @@ def test_all_100_questions_are_unique_and_topic_mapped_in_hindi():
     assert payload["handling"]["live_database_write"] == "NO LIVE DATABASE WRITE"
 
 
-def test_answer_option_sequence_and_disputed_key_flags_are_explicit():
-    _, rows = load()
+def test_answer_option_sequence_matches_official_rpsc_model_key():
+    payload, rows = load()
     assert len(EXPECTED_OPTIONS) == 100
+    assert payload["key_evidence"]["primary_official_key_url"] == OFFICIAL_MODEL_KEY_URL
+    assert payload["key_evidence"]["official_key_comparison"] == {
+        "questions_compared": 100,
+        "matching_answer_options": 100,
+        "mismatches": 0,
+        "deleted_question_entries": 0,
+        "result": "ALL_100_OPTIONS_MATCH_CANDIDATE_LEDGER",
+    }
+    assert payload["key_evidence"]["resolved_reproduction_conflicts"] == sorted(DISPUTED)
+    assert payload["key_evidence"]["related_solution_disagreements"] == [2, 14, 83]
+    assert payload["key_evidence"]["status"] == (
+        "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED; FINAL_KEY_NOT_CONFIRMED_IN_THIS_REVIEW"
+    )
     for n, expected in enumerate(EXPECTED_OPTIONS, start=1):
         row = rows[n - 1]
         assert row["answer_option_number"] == expected, n
         assert row["answer_option_label"] == f"विकल्प {expected}", n
+        assert row["answer_key_source_url"] == OFFICIAL_MODEL_KEY_URL, n
+        assert row["answer_key_status"] == OFFICIAL_MODEL_KEY_STATUS, n
+        assert row["answer_key_verification_note"], n
+        assert row["candidate_status"] == "NEEDS_REVIEW", n
+        assert row["solution_status"] == "AI_SOLUTION_DRAFT_NEEDS_SUBJECT_REVIEW", n
         if n in DISPUTED:
-            assert row["answer_key_status"] == "CONFLICTING_REPRODUCTIONS_REVIEW_REQUIRED"
             assert row["alternative_answer_option_reported"] is not None
-            assert row["source_dispute_note"]
+            assert "Resolved at model-key level" in row["source_dispute_note"]
         else:
             assert row["alternative_answer_option_reported"] is None
 
@@ -70,5 +89,7 @@ def test_hindi_note_covers_all_questions_and_keeps_review_guardrails():
     assert note.count("### प्रश्न ") == 100
     assert "NEEDS_REVIEW" in note
     assert "सीधे verified/learner-facing Previous Exam" in note
+    assert "100/100" in note
+    assert "D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf" in note
     for n in range(1, 101):
         assert f"### प्रश्न {n} — PDF पृष्ठ " in note

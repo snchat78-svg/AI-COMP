@@ -1,14 +1,25 @@
+## 2026-12-20 — RPSC original Model Answer Key verification (Phase 6.56 remains IN_PROGRESS)
+
+- Located the [RPSC-hosted Model Answer Key PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D8FE7ACF-8861-4A28-996F-30792DAF420D.pdf) for Senior Teacher (Sec. Edu. Deptt.) Comp. Exam 2025, General Knowledge (Group-D); exam date 16 July 2026; model-key issue date 06 August 2026.
+- Compared every Q1–Q100 response against the candidate JSON: **100/100 match, zero mismatches, zero deleted entries**. Q19=1, Q37=1, Q38=3, Q63=2 and Q65=1 are confirmed by the official model key; secondary alternative values are retained for traceability.
+- Q2/Q14/Q83 explanatory disagreements remain separate subject-review items. All 100 Hindi solutions remain drafts and all records remain NEEDS_REVIEW.
+- Updated candidate ledger, Hindi topic-wise notes, ingestion audit, source manifest and regression test. The test now checks official-key provenance, complete 100/100 parity and candidate-only safeguards.
+- Exact main head before this increment: e002fc24b26666a90e3f0bdd481fa0a98adb187e; backend workflow [50499163403 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50499163403), Flutter workflow [50499163397 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50499163397). The new commit will trigger fresh exact-head workflows.
+- **No final-answer-key status is claimed; no live DB write, migration, VERIFIED promotion, quiz eligibility or Previous Exam import.** Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 and Phase 2.2 remain BLOCKED.
+- **NEXT ACTION:** independent subject/factual review of Hindi solutions and approved topic taxonomy; check the RPSC Final Answer Key when officially released; only then consider the gated Previous Exam import.
+
+---
 ## 2026-12-19 — RPSC Senior Teacher 2025 GK Group-D manual PYQ intake (Phase 6.56 remains IN_PROGRESS)
 
 - Source: user-uploaded `docs/sources/rpse gk .pdf`; RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I General Knowledge, Group-D; exam date 16 July 2026; Paper Code OD / Booklet SST-26; 32 PDF pages; 100 MCQs; 200 marks; duration 2 hours + 10 minutes extra. OMR choices 1–4 are answer choices and option 5 means 'Question not attempted'. SHA-256: `b4b120957e68d9b844fccc555e1859a6fc783598ba1bff9be21384ff5fe52a0f`.
 - Added page-wise extraction workflow `.github/workflows/extract-rpse-gk-manual-paper.yml`. Run [50497649317 SUCCESS](https://github.com/snchat78-svg/AI-COMP/actions/runs/50497649317): 32/32 page images rendered and Hindi+English OCR/text extraction completed. Artifact [17312979977](https://github.com/snchat78-svg/AI-COMP/actions/runs/50497649317/artifacts/17312979977) expires 26 Dec 2026.
 - Created 100 question records for Old Papers candidate lane, each with Hindi question summary, subject/topic/subtopic, answer option, Hindi answer and solution, original PDF page reference and key provenance. Files: `docs/study-notes/hindi/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_QA.md`, `docs/sources/manual-paper-intake/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_CANDIDATES.json`, and audit `docs/study-notes/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_INGESTION_AUDIT_2026-12-19.md`.
-- Matching answer-key evidence currently comes from third-party reproductions that identify themselves as reproducing RPSC's key; a direct RPSC-hosted model/final key PDF was not found in this pass. Do not treat these as final-key verified. Reproductions conflict on Q19, Q37, Q38, Q63 and Q65; solution explanations also diverge on Q2/Q14/Q83. Competing choices and notes are kept explicitly in the candidate ledger.
+- Initial 2026-12-19 intake finding (superseded by the 2026-12-20 verification above): only secondary reproductions had been identified; the primary RPSC Model Answer Key was located in the subsequent pass.
 - Topic/subtopic labels are assigned in Hindi, while canonical catalogue IDs are left unassigned until the multi-subject General Knowledge / Educational Psychology taxonomy is reviewed; the existing offline catalogue only defines the five Rajasthan subjects. No invented global topic IDs.
 - Regression: `tests/test_rpsc_senior_teacher_gk_group_d_candidates.py` validates 100 unique records, question/page mapping, Hindi answer/solution fields, answer-key sequence, discrepancy flags and candidate-only trust status.
 - **No live DB write, migration, VERIFIED promotion, quiz eligibility or learner-facing Previous Exam import.** All 100 stay `NEEDS_REVIEW`; One-Liner Q&A remains separate.
 - Existing status unchanged: **Phase 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 and Phase 2.2 BLOCKED**. This manual intake does not close unrelated Phase 6.56 review/device/release gates.
-- **NEXT ACTION:** exact-main-head backend CI; obtain the direct primary RPSC key and resolve the five conflicting answers; independent review of subject/topic mapping and Hindi solutions; then only consider the existing gated Old Papers/Previous Exam import.
+- Initial next action (completed): exact-main-head CI passed; primary RPSC Model Answer Key located; 100/100 answer options matched and all five reproduced-key conflicts resolved at model-key level. Remaining work is independent subject/taxonomy review and final-key tracking before gated Previous Exam import.
  
 ---
 
