@@ -26,6 +26,7 @@ flutter:
     - assets/question_bank/rajasthan_history_chapter_2_drafts.json
     - assets/question_bank/rajasthan_history_parallel_drafts.json
     - assets/question_bank/rajasthan_offline_catalogue.json
+    - assets/question_bank/rpsc_previous_year_question_candidates.json
     - assets/question_bank/rajasthan_parallel_subjects_drafts.json
     - assets/question_bank/rajasthan_adhyayan_class9_part1_drafts.json
     - assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json
