@@ -27,6 +27,7 @@ class LocalPreviousPaperCandidate {
   const LocalPreviousPaperCandidate({
     required this.candidateId,
     required this.conceptId,
+    this.relatedConceptIds = const [],
     required this.subject,
     required this.topic,
     required this.subtopic,
@@ -56,6 +57,7 @@ class LocalPreviousPaperCandidate {
 
   final String candidateId;
   final String conceptId;
+  final List<String> relatedConceptIds;
   final String subject;
   final String topic;
   final String subtopic;
@@ -115,6 +117,7 @@ class LocalPreviousPaperCandidate {
     return LocalPreviousPaperCandidate(
       candidateId: _readString(json['candidate_id']),
       conceptId: _readString(json['concept_id']),
+      relatedConceptIds: _readStringList(json['related_concept_ids']),
       subject: _readString(json['canonical_subject']),
       topic: _readString(json['canonical_topic']),
       subtopic: _readString(json['canonical_subtopic']),
@@ -171,7 +174,7 @@ class LocalPreviousPaperCandidates {
   ) async {
     final items = await loadAll();
     return items
-        .where((item) => item.conceptId == conceptId)
+        .where((item) => item.conceptId == conceptId || item.relatedConceptIds.contains(conceptId))
         .toList(growable: false);
   }
 
@@ -222,6 +225,10 @@ class LocalPreviousPaperCandidates {
 }
 
 String _readString(Object? value) => value is String ? value.trim() : '';
+
+List<String> _readStringList(Object? value) => value is List
+    ? value.whereType<String>().map((item) => item.trim()).where((item) => item.isNotEmpty).toList(growable: false)
+    : const <String>[];
 
 String? _optionalString(Object? value) {
   if (value is! String || value.trim().isEmpty) return null;
