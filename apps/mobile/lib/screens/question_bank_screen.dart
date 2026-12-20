@@ -523,6 +523,25 @@ class _TopicQuestionBankDetailScreenState
     });
   }
 
+  void _loadLocalPreviousCandidates() {
+    LocalPreviousPaperCandidates.loadForConcept(widget.topic.conceptId).then(
+      (items) {
+        if (!mounted) return;
+        setState(() {
+          _localPreviousCandidates = items;
+          _localPreviousLoaded = true;
+        });
+      },
+      onError: (Object _) {
+        if (!mounted) return;
+        setState(() {
+          _localPreviousCandidates = const [];
+          _localPreviousLoaded = true;
+        });
+      },
+    );
+  }
+
   Future<void> _loadPreviousQuestions({bool reset = false}) async {
     if (_previousLoading) return;
     final offset = reset ? 0 : _previousOffset;
@@ -539,30 +558,19 @@ class _TopicQuestionBankDetailScreenState
       }
     });
 
-    // Start both local candidate loading and the authenticated verified-history
-    // request immediately. The local asset must not delay the server request.
-    final localFuture = reset
-        ? LocalPreviousPaperCandidates.loadForConcept(widget.topic.conceptId)
-            .catchError((_) => const <LocalPreviousPaperCandidate>[])
-        : Future.value(const <LocalPreviousPaperCandidate>[]);
-    final pageFuture = widget.api.getPreviousYearQuestionPage(
-      widget.topic.conceptId,
-      subjectId: widget.topic.subject,
-      limit: _pageSize,
-      offset: offset,
-    );
-
-    final localCandidates = await localFuture;
-    if (!mounted) return;
     if (reset) {
-      setState(() {
-        _localPreviousCandidates = localCandidates;
-        _localPreviousLoaded = true;
-      });
+      // Keep local asset loading independent from the verified-history request.
+      // A large offline candidate bundle must not hold the tab in a spinner.
+      _loadLocalPreviousCandidates();
     }
 
     try {
-      final page = await pageFuture;
+      final page = await widget.api.getPreviousYearQuestionPage(
+        widget.topic.conceptId,
+        subjectId: widget.topic.subject,
+        limit: _pageSize,
+        offset: offset,
+      );
       if (!mounted) return;
       setState(() {
         _previousQuestions =
