@@ -40,6 +40,17 @@ def test_all_100_questions_are_unique_and_topic_mapped_in_hindi():
         assert r["topic"].strip()
         assert r["subtopic"].strip()
         assert r["question_summary_hi"].strip()
+        assert r["question_text_hi"].strip()
+        assert len(r["options_hi"]) == 4
+        assert [option["key"] for option in r["options_hi"]] == ["1", "2", "3", "4"]
+        assert all(option["text"].strip() for option in r["options_hi"])
+        assert r["source_reference"].startswith(
+            "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025"
+        )
+        assert f"प्रश्न {r['question_number']}" in r["source_reference"]
+        assert f"PDF पृष्ठ {r['paper_pdf_page']}" in r["source_reference"]
+        assert r["question_text_status"] == "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW"
+        assert r["options_text_status"] == "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW"
         assert r["answer_in_hindi"].strip()
         assert r["solution_hi"].strip()
         assert r["paper_pdf_page"] == page_for(r["question_number"])
@@ -50,6 +61,9 @@ def test_all_100_questions_are_unique_and_topic_mapped_in_hindi():
     assert payload["paper"]["question_count"] == 100
     assert payload["paper"]["pdf_page_count"] == 32
     assert payload["handling"]["live_database_write"] == "NO LIVE DATABASE WRITE"
+    q100 = next(row for row in rows if row["question_number"] == 100)
+    assert q100["answer_consistency_status"] == "NEEDS_REVIEW_MODEL_KEY_OPTION_TEXT_CONFLICT"
+    assert "ANSWER_TEXT_DOES_NOT_MATCH_KEYED_OPTION" in q100["content_review_flags"]
 
 
 def test_answer_option_sequence_matches_official_rpsc_model_key():
