@@ -12,7 +12,7 @@
 | RPSC Senior Teacher (Secondary Education Department) Competitive Exam 2025, Paper-I — General Knowledge, Group-D, Booklet SST-26 / Code OD | 100 | Hindi question summaries, answer option, Hindi answer/solution draft, PDF page, model-key provenance and topic/subtopic labels | Full original MCQ stems/options are in the page-wise OCR artifact, not yet fully segmented into per-question records. Canonical taxonomy IDs and independent subject review remain pending. Official model key matches 100/100 options, but it is not a final key. |
 | RPSC Junior Legal Officer (JDA Department) Competitive Exam 2025, Paper-IV — General Hindi and General English, Booklet LJJ-26 / Code 42 | 150 | Hindi question summaries, answer option, Hindi answer note, PDF page, model-key provenance and topic/subtopic mapping | Full original stems/options are in the page-wise OCR artifact, not yet fully segmented into per-question records. Four proposed taxonomy concepts need review/seed. Only the RPSC model key has been located; final-key verification and independent Hindi/English review remain pending. |
 
-The two paper ledgers currently contain **250 candidate records**, not 250 approved/verified PYQs. The current candidate text is a topic-wise summary, not a substitute for the full question and its printed options.
+The two paper ledgers currently contain **250 candidate records**, not 250 approved/verified PYQs. Senior Teacher Q1–Q100 now additionally include the full Hindi question text and all four options, while JLO Q1–Q150 still have summary/answer candidates pending full stem and option extraction.
 
 ## Extraction evidence already available
 
@@ -39,6 +39,15 @@ The two paper ledgers currently contain **250 candidate records**, not 250 appro
 - Replaced the old link-opening widget test with a text-only/no-PDF-links acceptance test in apps/mobile/test/question_bank_screen_test.dart.
 - This UI correction does not claim that any of the 250 candidate rows have been imported or verified.
 
+## Completed text extraction batch — Senior Teacher Q1–Q100 (2026-12-20)
+
+- Added `question_text_hi` and four complete `options_hi` entries for all 100 questions in `RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_CANDIDATES.json`.
+- Each row now carries exact exam/recruitment name, year, Paper-I, General Knowledge Group-D, printed question number and PDF page in `source_reference`.
+- Existing topic/subtopic labels, candidate model-key answer and Hindi answer/solution drafts are retained. The data is still a source-backed **candidate/review dataset**, not a verified learner-facing import.
+- All 100 question stems and all 100 four-option sets are marked `VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW`. The model-key status remains `OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL`, all candidate rows remain `NEEDS_REVIEW`, and all `canonical_concept_id` values remain null pending taxonomy approval.
+- Q53 option 2 was corrected after page-image recheck. Q100 has an explicit `NEEDS_REVIEW_MODEL_KEY_OPTION_TEXT_CONFLICT` warning because its answer note does not match the current keyed option text; the key option was not silently altered.
+- No live DB import, VERIFIED status, Previous Exam API admission or quiz eligibility has been granted.
+
 ## Exact next checkpoint
 
-Begin with the Senior Teacher paper pages and create full question+options text records for Q1–Q100, joined to the current 100 answer candidates. Page-level OCR is available, but every stem/option must be visually checked against the page render. Then continue with JLO Paper-IV Q1–Q150. Keep all rows in a review-only candidate lane until the key, taxonomy and independent-review gates pass.
+First independently proofread Senior Teacher Q1–Q100 against the rendered source pages, adjudicate the Q100 answer-text/key mismatch and confirm any disputed explanation. Then approve canonical taxonomy IDs; only after that, process JLO Paper-IV Q1–Q150 by extracting full stems and all choices, translating English items into Hindi without changing meaning, and matching answer candidates by exact question number. Keep all records in a review-only candidate lane until final-key, taxonomy and independent-review gates pass.
