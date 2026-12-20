@@ -991,7 +991,7 @@ void main() {
 
     await pumpUntilFound(
       tester,
-      find.text('${newTitle}'),
+      find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'),
     );
 
     expect(find.text(newTitle), findsOneWidget);
