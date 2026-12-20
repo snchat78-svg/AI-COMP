@@ -887,6 +887,7 @@ void main() {
 
     expect(find.text('Previous Exam — राजस्थान भूगोल'), findsOneWidget);
     expect(find.textContaining('समीक्षा बाकी'), findsNothing);
+    await pumpUntilFound(tester, find.text('लूणी नदी'));
     await tester.tap(find.text('लूणी नदी').last);
     await pumpUntilFound(
       tester,
@@ -952,7 +953,7 @@ void main() {
     expect(find.text('राजस्थान भूगोल'), findsOneWidget);
 
     await tester.tap(find.text('राजस्थान इतिहास'));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('प्राचीन इतिहास'));
 
     expect(find.text('Previous Exam — राजस्थान इतिहास'), findsOneWidget);
     expect(find.text('प्राचीन इतिहास'), findsOneWidget);
