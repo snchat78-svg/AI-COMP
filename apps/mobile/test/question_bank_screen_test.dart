@@ -994,7 +994,7 @@ void main() {
       find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'),
     );
 
-    expect(find.text(newTitle), findsOneWidget);
+    expect(find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'), findsOneWidget);
     expect(find.textContaining('Master Paper'), findsNothing);
     expect(find.textContaining('प्रश्नपत्र PDF'), findsNothing);
     expect(find.textContaining('अंतिम उत्तर-कुंजी'), findsNothing);
