@@ -999,7 +999,7 @@ void main() {
     expect(find.textContaining('प्रश्नपत्र PDF'), findsNothing);
     expect(find.textContaining('अंतिम उत्तर-कुंजी'), findsNothing);
     expect(
-      find.textContaining('ऐप में प्रश्नपत्र PDF के सीधे लिंक नहीं दिखाए जाते'),
+      find.textContaining('ऐप में पूरे पेपर के सीधे लिंक विकल्प के रूप में नहीं दिखाए जाते'),
       findsOneWidget,
     );
   });
