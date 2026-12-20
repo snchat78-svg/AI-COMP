@@ -282,49 +282,68 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                           itemBuilder: (context, index) {
                             final group = groups.entries.elementAt(index);
                             final childTopics = group.value;
-                            return Card(
-                              child: ExpansionTile(
-                                key: PageStorageKey<String>(
-                                  '${widget.previousPapersOnly ? 'previous-exam' : 'question-bank'}-main-topic-${group.key}',
+                            Widget buildTopicTile(QuestionBankTopic topic) {
+                              return ListTile(
+                                contentPadding: const EdgeInsets.only(
+                                  left: 24,
+                                  right: 16,
                                 ),
-                                initiallyExpanded: widget.previousPapersOnly ||
-                                    _searchQuery.isNotEmpty || groups.length == 1,
-                                leading: const CircleAvatar(
-                                  child: Icon(Icons.menu_book_outlined),
+                                leading: const Icon(Icons.account_tree_outlined),
+                                title: Text(questionBankHindiLabel(topic.subtopic ?? topic.label)),
+                                subtitle: Text(
+                                  widget.previousPapersOnly
+                                      ? 'पिछले परीक्षा प्रश्न और उत्तर देखें'
+                                      : 'उप-विषय खोलें',
                                 ),
-                                title: Text(questionBankHindiLabel(group.key)),
-                                subtitle: Text('${childTopics.length} उप-विषय'),
-                                children: [
-                                  for (final topic in childTopics)
-                                    ListTile(
-                                      contentPadding: const EdgeInsets.only(
-                                        left: 24,
-                                        right: 16,
+                                trailing: const Icon(Icons.chevron_right),
+                                onTap: () {
+                                  Navigator.of(context).push<void>(
+                                    MaterialPageRoute(
+                                      builder: (_) => TopicQuestionBankDetailScreen(
+                                        api: widget.api,
+                                        topic: topic,
+                                        enableContentSync: widget.enableContentSync,
+                                        contentCache: widget.contentCache,
+                                        initialTabIndex: widget.previousPapersOnly ? 1 : 0,
                                       ),
-                                      leading: const Icon(Icons.account_tree_outlined),
-                                      title: Text(questionBankHindiLabel(topic.subtopic ?? topic.label)),
-                                      subtitle: Text(
-                                        widget.previousPapersOnly
-                                            ? 'पिछले परीक्षा प्रश्न और उत्तर देखें'
-                                            : 'उप-विषय खोलें',
-                                      ),
-                                      trailing: const Icon(Icons.chevron_right),
-                                      onTap: () {
-                                        Navigator.of(context).push<void>(
-                                          MaterialPageRoute(
-                                            builder: (_) => TopicQuestionBankDetailScreen(
-                                              api: widget.api,
-                                              topic: topic,
-                                              enableContentSync: widget.enableContentSync,
-                                              contentCache: widget.contentCache,
-                                              initialTabIndex: widget.previousPapersOnly ? 1 : 0,
-                                            ),
-                                          ),
-                                        );
-                                      },
                                     ),
-                                ],
-                              ),
+                                  );
+                                },
+                              );
+                            }
+
+                            return Card(
+                              child: widget.previousPapersOnly
+                                  ? Column(
+                                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                                      children: [
+                                        ListTile(
+                                          leading: const CircleAvatar(
+                                            child: Icon(Icons.menu_book_outlined),
+                                          ),
+                                          title: Text(questionBankHindiLabel(group.key)),
+                                          subtitle: Text('${childTopics.length} उप-विषय'),
+                                        ),
+                                        for (final topic in childTopics)
+                                          buildTopicTile(topic),
+                                      ],
+                                    )
+                                  : ExpansionTile(
+                                      key: PageStorageKey<String>(
+                                        'question-bank-main-topic-${group.key}',
+                                      ),
+                                      initiallyExpanded:
+                                          _searchQuery.isNotEmpty || groups.length == 1,
+                                      leading: const CircleAvatar(
+                                        child: Icon(Icons.menu_book_outlined),
+                                      ),
+                                      title: Text(questionBankHindiLabel(group.key)),
+                                      subtitle: Text('${childTopics.length} उप-विषय'),
+                                      children: [
+                                        for (final topic in childTopics)
+                                          buildTopicTile(topic),
+                                      ],
+                                    ),
                             );
                           },
                         ),
