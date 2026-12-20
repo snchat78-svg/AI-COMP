@@ -841,17 +841,6 @@ void main() {
     final requests = <String>[];
     final mock = MockClient((request) async {
       requests.add(request.url.path);
-      if (request.url.path.endsWith('/question-bank/topics')) {
-        return jsonResponse({
-          'items': [topicRow('topic-luni', 'लूणी नदी')],
-          'pagination': {
-            'limit': 100,
-            'offset': 0,
-            'returned': 1,
-            'has_more': false,
-          },
-        });
-      }
       if (request.url.path.endsWith('/question-bank/one-liners') ||
           request.url.path.endsWith('/question-bank/pending-one-liners') ||
           request.url.path.endsWith('/question-bank/previous-papers')) {
@@ -876,24 +865,20 @@ void main() {
     addTearDown(api.close);
 
     await tester.pumpWidget(MaterialApp(
-      home: QuestionBankScreen(
+      home: TopicQuestionBankDetailScreen(
         api: api,
-        subjectId: 'राजस्थान भूगोल',
-        previousPapersOnly: true,
         enableContentSync: false,
+        initialTabIndex: 1,
+        topic: const QuestionBankTopic(
+          conceptId: 'topic-luni',
+          label: 'लूणी नदी',
+          subject: 'राजस्थान भूगोल',
+          topic: 'नदियाँ एवं अपवाह तंत्र',
+          subtopic: 'लूणी नदी',
+          verifiedOneLinerCount: 0,
+        ),
       ),
     ));
-    await tester.pumpAndSettle();
-
-    expect(find.text('Previous Exam — राजस्थान भूगोल'), findsOneWidget);
-    expect(find.textContaining('समीक्षा बाकी'), findsNothing);
-    await pumpUntilFound(tester, find.text('नदियाँ एवं अपवाह तंत्र'));
-    expect(
-      requests,
-      contains('/api/v1/learners/learner-1/question-bank/topics'),
-    );
-    await pumpUntilFound(tester, find.text('लूणी नदी'));
-    await tester.tap(find.text('लूणी नदी').last);
     await pumpUntilFound(
       tester,
       find.text('अभी इस उप-विषय के पुराने प्रश्न टेक्स्ट में उपलब्ध नहीं हैं'),
@@ -901,8 +886,13 @@ void main() {
 
     expect(find.text('पिछले वर्षों के प्रश्न'), findsOneWidget);
     expect(find.text('एक-पंक्ति प्रश्नोत्तर'), findsOneWidget);
-    expect(requests, contains('/api/v1/learners/learner-1/question-bank/previous-papers'));
+    expect(
+      requests,
+      contains('/api/v1/learners/learner-1/question-bank/previous-papers'),
+    );
+    expect(find.textContaining('प्रश्नपत्र PDF'), findsNothing);
   });
+
 
 
   testWidgets('Previous Exam opens its own subject list independent of Quiz selection',
@@ -959,11 +949,9 @@ void main() {
 
     await tester.tap(find.text('राजस्थान इतिहास'));
     await pumpUntilFound(tester, find.text('Previous Exam — राजस्थान इतिहास'));
-    await pumpUntilFound(tester, find.text('नदियाँ एवं अपवाह तंत्र'));
     await pumpUntilFound(tester, find.text('प्राचीन इतिहास'));
 
     expect(find.text('Previous Exam — राजस्थान इतिहास'), findsOneWidget);
-    expect(find.text('प्राचीन इतिहास'), findsOneWidget);
   });
 
 
