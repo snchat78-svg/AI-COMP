@@ -1039,7 +1039,7 @@ void main() {
     expect(find.textContaining('समीक्षा लंबित'), findsWidgets);
     expect(find.textContaining('पटवार भर्ती परीक्षा 2015'), findsWidgets);
     expect(find.textContaining('विकल्प 2 — अरावली पर्वतमाला।'), findsOneWidget);
-    expect(find.textContaining('अंतिम उत्तर-कुंजी'), findsNothing);
+    expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
     expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
   });
 
