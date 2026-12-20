@@ -9553,7 +9553,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "राजस्थान के प्रमुख व्यक्तित्व",
           "subtopic": "राजस्थान के प्रमुख व्यक्तित्व",
           "label": "राजस्थान के प्रमुख व्यक्तित्व"
@@ -9617,7 +9617,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "राजस्थान के प्रमुख व्यक्तित्व",
           "subtopic": "राजस्थान के प्रमुख व्यक्तित्व",
           "label": "राजस्थान के प्रमुख व्यक्तित्व"
@@ -10520,7 +10520,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
-          "subject": "राजस्थान अर्थव्यवस्था",
+          "subject": "Rajasthan Economy",
           "topic": "योजना एवं विकास",
           "subtopic": "खेल एवं युवा विकास",
           "label": "खेल एवं युवा विकास"
@@ -10583,7 +10583,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
-          "subject": "राजस्थान अर्थव्यवस्था",
+          "subject": "Rajasthan Economy",
           "topic": "योजना एवं विकास",
           "subtopic": "खेल एवं युवा विकास",
           "label": "खेल एवं युवा विकास"
@@ -10876,7 +10876,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
-          "subject": "राजस्थान अर्थव्यवस्था",
+          "subject": "Rajasthan Economy",
           "topic": "योजना एवं विकास",
           "subtopic": "खेल एवं युवा विकास",
           "label": "खेल एवं युवा विकास"
@@ -11904,14 +11904,14 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_princely_states_rajputana_overview",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "राजपूताना की प्रमुख रियासतें एवं ठिकाने",
           "subtopic": "राजपूताना का रियासती स्वरूप",
           "label": "राजपूताना का रियासती स्वरूप"
         },
         {
           "concept_id": "catalog.rajasthan_history_princely_states_ajmer_merwara",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "राजपूताना की प्रमुख रियासतें एवं ठिकाने",
           "subtopic": "अजमेर-मेरवाड़ा",
           "label": "अजमेर-मेरवाड़ा"
@@ -14109,7 +14109,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "मध्यकालीन राजस्थान",
           "subtopic": "प्रारंभिक मुस्लिम आक्रमण एवं प्रतिरोध",
           "label": "प्रारंभिक मुस्लिम आक्रमण एवं प्रतिरोध"
@@ -14278,7 +14278,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_princely_states_rajputana_overview",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "राजपूताना की प्रमुख रियासतें एवं ठिकाने",
           "subtopic": "राजपूताना का रियासती स्वरूप",
           "label": "राजपूताना का रियासती स्वरूप"
@@ -14394,7 +14394,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_other_states",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
           "subtopic": "अन्य रियासतों में विद्रोह एवं जनभागीदारी",
           "label": "अन्य रियासतों में विद्रोह एवं जनभागीदारी"
@@ -14457,7 +14457,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_social_reform_arya_samaj_and_reform",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "रियासतों में सामाजिक सुधार",
           "subtopic": "आर्य समाज एवं सुधार सभाएँ",
           "label": "आर्य समाज एवं सुधार सभाएँ"
@@ -14573,7 +14573,7 @@
     {
       "candidate_id": "RPSC-ST25-GD-Q095",
       "concept_id": "catalog.rajasthan_history_princely_states_and_constituent_assembly",
-      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_subject": "Rajasthan History",
       "canonical_topic": "राजपूताना की रियासतें",
       "canonical_subtopic": "रियासतें एवं संविधान सभा में प्रतिनिधित्व",
       "question_number": 95,
@@ -14626,7 +14626,7 @@
       "related_topics": [
         {
           "concept_id": "catalog.rajasthan_history_princely_states_rajputana_overview",
-          "subject": "राजस्थान इतिहास",
+          "subject": "Rajasthan History",
           "topic": "राजपूताना की प्रमुख रियासतें एवं ठिकाने",
           "subtopic": "राजपूताना का रियासती स्वरूप",
           "label": "राजपूताना का रियासती स्वरूप"
