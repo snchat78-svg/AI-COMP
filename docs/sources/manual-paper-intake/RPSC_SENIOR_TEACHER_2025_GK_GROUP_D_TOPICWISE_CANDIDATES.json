@@ -2829,7 +2829,7 @@
         },
         {
           "key": "2",
-          "text": "घरेलू मामलों में पारस्परिक हस्तक्षेप"
+          "text": "घरेलू मामलों में पारस्परिक सहयोग से हस्तक्षेप"
         },
         {
           "key": "3",
@@ -2843,7 +2843,8 @@
       "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 53, PDF पृष्ठ 17",
       "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
       "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
-      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK",
+      "transcription_review_note": "PDF page 17 image was rechecked; option 2 must retain the printed wording 'घरेलू मामलों में पारस्परिक सहयोग से हस्तक्षेप'."
     },
     {
       "record_id": "RPSC-ST25-GD-Q054",
@@ -5287,7 +5288,12 @@
       "source_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — Paper-I, General Knowledge (Group-D), प्रश्न 100, PDF पृष्ठ 31",
       "question_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
       "options_text_status": "VISUALLY_TRANSCRIBED_NEEDS_INDEPENDENT_REVIEW",
-      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK"
+      "extraction_method": "MANUAL_TRANSCRIPTION_FROM_RENDERED_PDF_PAGE_WITH_OCR_CROSS_CHECK",
+      "answer_consistency_status": "NEEDS_REVIEW_MODEL_KEY_OPTION_TEXT_CONFLICT",
+      "content_review_flags": [
+        "ANSWER_TEXT_DOES_NOT_MATCH_KEYED_OPTION"
+      ],
+      "review_note": "The RPSC model-key candidate records option 1, but answer_in_hindi currently describes a different pairing than the text of printed option 1. Do not publish the answer as resolved until the matching exercise is independently re-solved against the source page and key. The keyed option number has not been changed."
     }
   ],
   "transcription_batch": {
@@ -5297,6 +5303,11 @@
     "full_option_sets_count": 100,
     "source_page_range": "PDF pages 2-31",
     "transcription_quality_gate": "NEEDS_INDEPENDENT_REVIEW",
-    "note": "Four answer choices are preserved per question. The printed fifth OMR bubble is the common 'अनुत्तरित प्रश्न' choice, not a content option. The original paper page render is the source of truth. Existing model-key answer fields have not been changed."
+    "note": "Four answer choices are preserved per question. The printed fifth OMR bubble is the common 'अनुत्तरित प्रश्न' choice, not a content option. The original paper page render is the source of truth. Existing model-key answer fields have not been changed.",
+    "review_follow_up": {
+      "checked_on": "2026-12-20",
+      "question_53": "Option 2 corrected to the exact Hindi text visible on source PDF page 17.",
+      "question_100": "Potential answer-text / model-key-option mismatch flagged; answer remains unresolved for reviewer adjudication."
+    }
   }
 }
