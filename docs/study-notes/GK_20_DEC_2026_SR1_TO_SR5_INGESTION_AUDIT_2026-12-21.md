@@ -20,7 +20,7 @@
 6. Obtain SR-5 and repeat the pipeline; it remains missing.
 7. Build a separate review-only Flutter loader/lane for this series after schema validation; keep verified history and Quiz untouched until all trust gates pass.
 
-**Correction to earlier draft note:** only 80 explanation draft appearances are currently committed in the generated candidate file (SR-3/SR-4 GK Q1–40). SR-4 Q104 has a recovered question stem but no committed explanation yet.
+**Correction to earlier draft note:** only 80 explanation draft appearances are currently committed in the generated candidate file (SR-3/SR-4 GK Q1–40). SR-4 Q104 has a recovered question stem but no committed explanation yet. The builder metadata was corrected in commit `15478b940a1564907ea48e80a114c5fd88aa681e`; the candidate-publisher workflow will regenerate the JSON from this source.
 
 
 ## 2026-12-21 — Page extraction and 550-question candidate build
@@ -54,7 +54,7 @@ Added deterministic builder `scripts/build_gk20dec_sr_candidate_ledger.py` (comm
 
 The generated candidate structure is expected to contain 550 unique source-question appearance IDs with exact source page, question number, PDF SHA-256, answer-key status and review flags. SR-1/SR-2 are preserved as raw OCR question blocks; SR-3/SR-4 have bilingual embedded-text stems and four options. All 550 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`, and excluded from the learner verified Previous Exam/Quiz lane.
 
-Hindi explanatory drafts currently cover the shared GK Q1–40 in SR-3 and SR-4 (80 paper appearances) plus SR-4 Q104 (81 records). Remaining question explanations are explicitly pending; do not describe this batch as explanation-complete. All 550 topic assignments remain pending canonical topic review. SR-1/SR-2 OCR text and all embedded-text pages still require image-by-image proofreading before learner publication.
+Hindi explanatory drafts cover only the shared GK Q1–40 in SR-3 and SR-4 (80 paper appearances). SR-4 Q104 has a recovered question stem but no committed explanation. All other question explanations are pending; do not describe this batch as explanation-complete. All 550 topic assignments remain pending canonical topic review. SR-1/SR-2 OCR text and all embedded-text pages still require image-by-image proofreading before learner publication.
 
 ## Handoff — next exact steps
 
