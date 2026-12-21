@@ -1,4 +1,5 @@
 name: extract-gk-20-dec-sr-papers
+run-name: "Extract GK 20 Dec SR papers 1-4"
 
 on:
   push:
