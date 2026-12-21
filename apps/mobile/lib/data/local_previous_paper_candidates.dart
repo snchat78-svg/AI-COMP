@@ -186,6 +186,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/sr8_subject_q41_50_candidates.json';
   static const String _sr8SubjectNextAssetPath =
       'assets/question_bank/sr8_subject_q51_60_candidates.json';
+  static const String _sr8SubjectThirdAssetPath =
+      'assets/question_bank/sr8_subject_q61_70_candidates.json';
 
   static Future<List<LocalPreviousPaperCandidate>>? _cachedAll;
 
@@ -383,11 +385,56 @@ class LocalPreviousPaperCandidates {
       );
     }
 
+    final sr8SubjectThirdDecoded =
+        jsonDecode(await rootBundle.loadString(_sr8SubjectThirdAssetPath));
+    if (sr8SubjectThirdDecoded is! Map<String, dynamic> ||
+        sr8SubjectThirdDecoded['items'] is! List ||
+        sr8SubjectThirdDecoded['candidate_count'] != 10 ||
+        sr8SubjectThirdDecoded['review_status'] != 'NEEDS_REVIEW' ||
+        sr8SubjectThirdDecoded['live_database_write'] != false ||
+        sr8SubjectThirdDecoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('SR-8 subject Q61-Q70 asset review guard is invalid.');
+    }
+
+    final sr8SubjectThirdRows = (sr8SubjectThirdDecoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    if (sr8SubjectThirdRows.length != 10 ||
+        sr8SubjectThirdRows.map((item) => item.candidateId).toSet().length != 10 ||
+        sr8SubjectThirdRows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-8-Q') ||
+            item.questionNumber < 61 ||
+            item.questionNumber > 70 ||
+            item.subject != 'आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग' ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException(
+        'SR-8 Q61-Q70 must be complete Hindi, four-option, final-key sourced and review-only.',
+      );
+    }
+
     final allRows = <LocalPreviousPaperCandidate>[
       ...rows,
       ...sr8Rows,
       ...sr8SubjectRows,
       ...sr8SubjectNextRows,
+      ...sr8SubjectThirdRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
