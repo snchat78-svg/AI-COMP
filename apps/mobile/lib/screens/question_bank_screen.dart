@@ -975,8 +975,13 @@ class _TopicQuestionBankDetailScreenState
                 color: Theme.of(context).colorScheme.secondaryContainer,
                 borderRadius: BorderRadius.circular(12),
               ),
-              child: const Text(
-                'ये प्रश्न अपलोड किए गए मूल प्रश्नपत्रों से निकाले गए हैं और संबंधित विषय-उपविषय से जोड़े गए हैं। इनकी स्वतंत्र जाँच बाकी है। दिखाया गया उत्तर RPSC की मॉडल उत्तर-कुंजी पर आधारित अस्थायी उत्तर है, अंतिम उत्तर-कुंजी नहीं। इन्हें अभी VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।',
+              child: Text(
+                candidates.any((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28') &&
+                        candidates.any((item) => item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28')
+                    ? 'इन प्रश्नों में कुछ की आधिकारिक अंतिम उत्तर-कुंजी उपलब्ध है और कुछ की केवल मॉडल-कुंजी। सभी प्रश्नों की हिंदी transcription, विकल्प, व्याख्या और विषय-मैपिंग की स्वतंत्र जाँच बाकी है। इन्हें अभी VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।'
+                    : candidates.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28')
+                        ? 'इन प्रश्नों के उत्तर RPSC की आधिकारिक अंतिम उत्तर-कुंजी से लिए गए हैं। प्रश्न-पाठ, विकल्प, हिंदी व्याख्या और विषय-मैपिंग की स्वतंत्र जाँच अभी बाकी है; इन्हें VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।'
+                        : 'ये प्रश्न मूल प्रश्नपत्रों से निकाले गए हैं और संबंधित विषय-उपविषय से जोड़े गए हैं। फिलहाल उत्तर RPSC मॉडल-कुंजी पर आधारित हैं; अंतिम कुंजी और अन्य सामग्री की जाँच बाकी है। इन्हें VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।',
               ),
             ),
           ),
@@ -1096,8 +1101,10 @@ class _TopicQuestionBankDetailScreenState
     LocalPreviousPaperCandidate item,
   ) {
     final answerOption = item.modelKeyOptionText;
-    final answerMessage = item.answerReviewFlag.isNotEmpty
-        ? 'उत्तर की स्वतंत्र समीक्षा लंबित है। मॉडल-कुंजी में विकल्प ${item.modelKeyOptionNumber} दिया गया है।'
+    final hasOfficialFinalKey =
+        item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28';
+    final answerMessage = hasOfficialFinalKey
+        ? 'RPSC की आधिकारिक अंतिम उत्तर-कुंजी के अनुसार सही उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption'
         : 'RPSC मॉडल उत्तर-कुंजी के अनुसार अस्थायी उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption';
     return Card(
       key: ValueKey('pyq-candidate-${item.candidateId}'),
@@ -1180,7 +1187,9 @@ class _TopicQuestionBankDetailScreenState
             ],
             const SizedBox(height: 8),
             Text(
-              '${item.answerKeyLabel}. अंतिम उत्तर-कुंजी की पुष्टि बाकी।',
+              hasOfficialFinalKey
+                  ? '${item.answerKeyLabel}. प्रश्न, व्याख्या और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी।'
+                  : '${item.answerKeyLabel}. अंतिम उत्तर-कुंजी की पुष्टि बाकी।',
               style: Theme.of(context).textTheme.bodySmall,
             ),
             const SizedBox(height: 4),
