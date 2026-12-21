@@ -1,3 +1,12 @@
+## 2026-12-21 — GK 20 Dec SR 1–5 intake started
+
+- Four SR PDFs are present in `docs/sources/`; SR-5 is missing from the main-branch source tree. The per-paper source list, file sizes and missing-series warning are in [the SR-series manifest](../sources/GK_20_DEC_2026_SR_SERIES_MANIFEST.csv).
+- Added a page-wise Hindi/English extraction workflow and started runs [50773223320](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320) and [50773300667](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773300667). It is configured to save page text, OCR, page images and file SHA-256 evidence. At this checkpoint the job is still running; no page/question counts or answer keys are claimed yet.
+- Full audit and exact handoff: [GK 20 Dec SR1–SR5 ingestion audit](GK_20_DEC_2026_SR1_TO_SR5_INGESTION_AUDIT_2026-12-21.md).
+- Source filenames are not accepted as proof of RPSC or another official issuer. Cover identity and source provenance must be verified.
+- Do not publish drafts, infer missing answers or weaken the official paper + matched answer-key trust gate. All extracted rows must remain candidate-only until transcription, answer/explanation and topic review are complete.
+- Next: inspect all extraction pages and answer-key pages, create one structured Hindi candidate per question, deduplicate against the full existing question bank, locate the missing SR-5 PDF, then wire only review-pending records into Previous Exam.
+
 # Previous Year Questions — text-ingestion backlog
 
 **Updated:** 2026-12-20  
