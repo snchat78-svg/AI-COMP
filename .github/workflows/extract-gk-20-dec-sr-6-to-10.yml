@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: ai-comp-gk-20-dec-sr-6-to-10-extraction
@@ -157,6 +157,27 @@ jobs:
           path: paper-extraction/
           if-no-files-found: error
           retention-days: 7
+
+      - name: Persist extracted text and source inventory in Git
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR6_TO_SR10"
+          mkdir -p "$target"
+          cp paper-extraction/manifest.json "$target/manifest.json"
+          cp paper-extraction/page-index.csv "$target/page-index.csv"
+          for source in sr6 sr7 sr8 sr9 sr10; do
+            cp "paper-extraction/$source/all_pages.txt" "$target/$source-all-pages.txt"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          if git diff --cached --quiet; then
+            echo "No extraction text changes to persist."
+          else
+            git commit -m "Persist GK SR-6 to SR-10 page extraction text"
+            git push
+          fi
 
       - name: Publish summary
         if: always()
