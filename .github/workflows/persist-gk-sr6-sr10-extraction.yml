@@ -1,0 +1,54 @@
+name: persist-gk-sr6-sr10-extraction
+run-name: "Persist SR-6 to SR-10 extracted source text"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv"
+      - "docs/study-notes/GK_20_DEC_2026_SR6_TO_SR10_EXTRACTION_AUDIT_2026-12-21.md"
+      - ".github/workflows/persist-gk-sr6-sr10-extraction.yml"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  persist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download completed extraction artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN_ID: "50824026623"
+          ARTIFACT_NAME: "gk-20-dec-sr-6-to-10-page-extraction"
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/gk-sr-extraction"
+          mkdir -p "$output"
+          gh run download "$SOURCE_RUN_ID" --name "$ARTIFACT_NAME" --dir "$output"
+          test -s "$output/manifest.json"
+          test -s "$output/page-index.csv"
+          for source in sr-6 sr-7 sr-8 sr-9 sr-10; do
+            test -s "$output/$source/all_pages.txt"
+          done
+
+      - name: Commit source text and page inventory
+        run: |
+          set -euo pipefail
+          source="$RUNNER_TEMP/gk-sr-extraction"
+          target="docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR6_TO_SR10"
+          mkdir -p "$target"
+          cp "$source/manifest.json" "$target/manifest.json"
+          cp "$source/page-index.csv" "$target/page-index.csv"
+          for paper in 6 7 8 9 10; do
+            cp "$source/sr-$paper/all_pages.txt" "$target/sr$paper-all-pages.txt"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          git commit -m "Persist GK SR-6 to SR-10 extracted source text"
+          git push
