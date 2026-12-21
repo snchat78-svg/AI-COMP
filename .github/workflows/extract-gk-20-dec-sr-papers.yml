@@ -1,0 +1,206 @@
+name: extract-gk-20-dec-sr-papers
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-gk-20-dec-sr-papers.yml"
+      - "docs/sources/1. rpsc gk 20 Dec 2026.pdf"
+      - "docs/sources/2. gk  RPSC 20 Dec 2026.pdf"
+      - "docs/sources/3. gk 20 dec 26.pdf"
+      - "docs/sources/4.gk 20 Dec 26 .pdf"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-comp-gk-20-dec-sr-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout source papers
+        uses: actions/checkout@v4
+
+      - name: Install PDF renderer and Hindi-English OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned PDF parser
+        run: python -m pip install --disable-pip-version-check pypdf==5.1.0
+
+      - name: Extract all available SR papers page by page
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from __future__ import annotations
+
+          import csv
+          import hashlib
+          import json
+          import re
+          import subprocess
+          from pathlib import Path
+          from pypdf import PdfReader
+
+          sources = [
+              ("SR-1", Path("docs/sources/1. rpsc gk 20 Dec 2026.pdf")),
+              ("SR-2", Path("docs/sources/2. gk  RPSC 20 Dec 2026.pdf")),
+              ("SR-3", Path("docs/sources/3. gk 20 dec 26.pdf")),
+              ("SR-4", Path("docs/sources/4.gk 20 Dec 26 .pdf")),
+          ]
+          out = Path("paper-extraction")
+          out.mkdir(parents=True, exist_ok=True)
+          manifest = {
+              "series": "GK 20 Dec 2026 — SR 1–5",
+              "extraction_commit": "${{ github.sha }}",
+              "available_sources": [],
+              "missing_expected_series_items": [
+                  {
+                      "series_item": "SR-5",
+                      "status": "NOT_FOUND_IN_MAIN_DOCS_SOURCES_TREE",
+                      "note": "No fifth 20 Dec GK SR PDF was present in docs/sources at this run."
+                  }
+              ],
+              "quality_boundary": "OCR/text extraction is a transcription candidate only. Every question stem, option, answer and explanation requires page-image review before learner publication."
+          }
+          csv_rows = []
+
+          for source_id, source in sources:
+              if not source.is_file():
+                  manifest["available_sources"].append({
+                      "source_id": source_id,
+                      "path": source.as_posix(),
+                      "status": "MISSING"
+                  })
+                  continue
+
+              payload = source.read_bytes()
+              reader = PdfReader(str(source), strict=False)
+              if reader.is_encrypted:
+                  raise SystemExit(f"{source_id}: encrypted PDF; no password was supplied.")
+              if not reader.pages:
+                  raise SystemExit(f"{source_id}: PDF contains no pages.")
+
+              source_out = out / source_id.lower()
+              image_dir = source_out / "page-images"
+              image_dir.mkdir(parents=True, exist_ok=True)
+              prefix = image_dir / "page"
+              subprocess.run(
+                  ["pdftoppm", "-r", "150", "-jpeg", "-jpegopt", "quality=85",
+                   str(source), str(prefix)],
+                  check=True
+              )
+              rendered = sorted(image_dir.glob("page-*.jpg"))
+              if len(rendered) != len(reader.pages):
+                  raise SystemExit(
+                      f"{source_id}: rendered {len(rendered)} images for {len(reader.pages)} pages."
+                  )
+
+              page_records = []
+              text_chunks = []
+              for page_no, page in enumerate(reader.pages, start=1):
+                  text_layer = (page.extract_text() or "").strip()
+                  extracted = text_layer
+                  method = "embedded-text"
+                  image_path = rendered[page_no - 1]
+                  ocr_text = ""
+                  if len(text_layer) < 120:
+                      result = subprocess.run(
+                          ["tesseract", str(image_path), "stdout", "-l", "hin+eng", "--psm", "3"],
+                          check=True, capture_output=True, text=True
+                      )
+                      ocr_text = result.stdout.strip()
+                      if len(ocr_text) > len(extracted):
+                          extracted = ocr_text
+                          method = "tesseract-hin+eng"
+                  record = {
+                      "pdf_page": page_no,
+                      "method": method,
+                      "text_layer_characters": len(text_layer),
+                      "ocr_characters": len(ocr_text),
+                      "selected_characters": len(extracted),
+                      "rendered_image": image_path.relative_to(out).as_posix(),
+                      "needs_visual_review": True
+                  }
+                  page_records.append(record)
+                  text_chunks.append(
+                      f"\n\n===== {source_id} | PDF PAGE {page_no} | {method} | "
+                      f"{len(extracted)} chars =====\n{extracted}"
+                  )
+                  csv_rows.append({
+                      "source_id": source_id,
+                      "source_file": source.name,
+                      "pdf_page": page_no,
+                      "method": method,
+                      "text_layer_characters": len(text_layer),
+                      "ocr_characters": len(ocr_text),
+                      "selected_characters": len(extracted),
+                      "image": image_path.relative_to(out).as_posix()
+                  })
+
+              (source_out / "all_pages.txt").write_text("".join(text_chunks), encoding="utf-8")
+              manifest["available_sources"].append({
+                  "source_id": source_id,
+                  "path": source.as_posix(),
+                  "file_name": source.name,
+                  "status": "EXTRACTED",
+                  "size_bytes": len(payload),
+                  "sha256": hashlib.sha256(payload).hexdigest(),
+                  "pdf_pages": len(reader.pages),
+                  "rendered_images": len(rendered),
+                  "total_selected_text_characters": sum(x["selected_characters"] for x in page_records),
+                  "pages": page_records
+              })
+
+          if len(manifest["available_sources"]) != 4 or any(
+              item.get("status") != "EXTRACTED" for item in manifest["available_sources"]
+          ):
+              raise SystemExit("One or more SR-1 to SR-4 PDFs were missing; extraction is incomplete.")
+
+          (out / "manifest.json").write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
+          )
+          with (out / "page-index.csv").open("w", newline="", encoding="utf-8-sig") as handle:
+              writer = csv.DictWriter(handle, fieldnames=list(csv_rows[0].keys()))
+              writer.writeheader()
+              writer.writerows(csv_rows)
+
+          for item in manifest["available_sources"]:
+              print(
+                  f"{item['source_id']}: pages={item['pdf_pages']}, "
+                  f"sha256={item['sha256']}, chars={item['total_selected_text_characters']}"
+              )
+          print("SR-5: NOT FOUND in docs/sources at this commit.")
+          PY
+
+      - name: Upload source text, manifests and page images
+        uses: actions/upload-artifact@v4
+        with:
+          name: gk-20-dec-sr-1-to-4-page-extraction
+          path: paper-extraction/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Publish extraction summary
+        if: always()
+        run: |
+          {
+            echo "## GK 20 Dec SR paper extraction"
+            echo
+            echo "- SR-1 to SR-4: page-wise text extraction/OCR and rendered page images."
+            echo "- SR-5: missing from docs/sources at this run; no placeholder questions will be invented."
+            echo "- All extracted text remains a transcription candidate until checked against page images."
+            echo "- No verified Previous Exam, final answer or quiz status is created by this workflow."
+          } >> "$GITHUB_STEP_SUMMARY"
