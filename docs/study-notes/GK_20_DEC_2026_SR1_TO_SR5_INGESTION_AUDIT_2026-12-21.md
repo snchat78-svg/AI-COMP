@@ -1,3 +1,48 @@
+
+
+## 2026-12-21 — Page extraction and 550-question candidate build
+
+The first successful extraction artifact is GitHub Actions run [50773223320](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320), artifact `gk-20-dec-sr-1-to-4-page-extraction` (36,307,833 bytes; 7-day retention). It contains a page image for every PDF page, page-indexed OCR/embedded text, manifest and SHA-256 hashes.
+
+| Source | PDF pages | Questions/appearances | SHA-256 |
+|---|---:|---:|---|
+| SR-1 ASO | 24 | 100 | `3b28dd652a271355de9116f90fc5f53b3055d8cade00810ac05df10a275cc2a5` |
+| SR-2 Veterinary Officer | 24 | 150 | `66acc9400bc26d393f3424c335efc98747d8bc2f07d0ca119b41edd8b080d134` |
+| SR-3 Lecturer Shalakya Tantra | 53 | 150 | `d3ce0f762e916fe7b2d15119fcdb684e5454e0058cf5fe28622dfbc43f50a243` |
+| SR-4 Lecturer Swasthvritta | 55 | 150 | `21776d07e528ac05a94e338b00eb3dfb9a3e4faec5ba3f86424679f95791f27a` |
+| **Total** | **156** | **550 appearances** | — |
+
+The 550 figure counts paper appearances, not unique intellectual question texts. SR-3 and SR-4 each contain a 40-question GK section with common content; both paper appearances are retained rather than dropping one as a duplicate. A shared-content group links the common-GK numbers for future canonical deduplication.
+
+### Answer-key evidence and limitations
+
+- **SR-1 ASO:** RPSC model key for Assistant Statistical Officer (Economics and Statistics Department) Exam-2024, issued 03-12-2025, covers 100 questions. No final key has been confirmed. Store the 100 options as model-key-only, never final/verified. Official PDF: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C9A352D2-6195-422D-AAE1-E62B745A04D3.pdf`.
+- **SR-2 Veterinary Officer:** An RPSC final key was issued 05-10-2026 and Question 25 is deleted. The model-key answer sequence has not been reconciled with the final-key PDF; therefore model options stay provisional and Q25 has no answer. Official PDF: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6EF223E-4DF8-4CF0-A1B4-B577B62ABD51.pdf`.
+- **SR-3 Shalakya Tantra:** RPSC final key dated 28-10-2026 covers all 150 questions. Official PDF: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5FF292EC-4BEA-449A-BA38-F4574743D04D.pdf`.
+- **SR-4 Swasthvritta:** RPSC final key dated 28-10-2026 provides 149 answers; Q139 is deleted. Official PDF: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3A8E1556-1728-4305-85B3-51DF798F7861.pdf`.
+
+The answer-key dates/status and deleted-question facts were cross-checked against RPSC-linked notice indexes and the full subject-wise answer table. The official PDF bytes for SR-2 final key could not be retrieved in this environment, so its option sequence remains intentionally unreconciled. SR-1 final-key status is likewise not confirmed.
+
+### Candidate data builder
+
+Added deterministic builder `scripts/build_gk20dec_sr_candidate_ledger.py` (commit `0f0482013c581c704147c2ec5726ea163df13694`) and publisher workflow `.github/workflows/publish-gk20dec-sr-candidate-ledger.yml` (commit `1fe0de62dda17e891422a59705c88d9ab2c2599d`). Publisher run [50776044638](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776044638) downloads the page extraction, validates 100/150/150/150 numbering, requires exactly four parsed choices for each SR-3/SR-4 question (including recovered SR-4 Q104), and commits:
+- `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json`
+- `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv`
+
+The generated candidate structure is expected to contain 550 unique source-question appearance IDs with exact source page, question number, PDF SHA-256, answer-key status and review flags. SR-1/SR-2 are preserved as raw OCR question blocks; SR-3/SR-4 have bilingual embedded-text stems and four options. All 550 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`, and excluded from the learner verified Previous Exam/Quiz lane.
+
+Hindi explanatory drafts currently cover the shared GK Q1–40 in SR-3 and SR-4 (80 paper appearances) plus SR-4 Q104 (81 records). Remaining question explanations are explicitly pending; do not describe this batch as explanation-complete. All 550 topic assignments remain pending canonical topic review. SR-1/SR-2 OCR text and all embedded-text pages still require image-by-image proofreading before learner publication.
+
+## Handoff — next exact steps
+
+1. Confirm publisher run [50776044638](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776044638) succeeded and verify the 550-row JSON/index have been committed.
+2. Reconcile SR-2's 149 non-deleted final-key options and locate SR-1's final key if RPSC published one.
+3. Review each source page against each candidate stem/options; repair OCR, especially Hindi text in SR-1/SR-2 and the recovered SR-4 Q104.
+4. Write and fact-check Hindi answers plus explanations for the remaining questions; no auto-generated boilerplate should be passed off as an explanation.
+5. Assign all 550 candidate records to canonical subject/topic/subtopic IDs and create any missing taxonomy concepts.
+6. Extend the existing 250-record candidate asset loader and tests through a separate review-only asset/import path. Do not change old 250-row fixtures without updating their exact count assertions.
+7. Obtain SR-5 PDF, then run the same extraction, question-count, answer-key and duplicate checks before closing the series.
+8. Only after source identity, question transcription, final answer key, explanation, taxonomy and independent review pass may any record be considered for the verified Previous Exam path. Do not bypass the existing official-paper + matched-final-key eligibility gate.
 # GK 20 December 2026 — SR 1–5 source ingestion audit
 
 **Updated:** 2026-12-21  
