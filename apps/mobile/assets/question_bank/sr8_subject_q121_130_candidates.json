@@ -1,0 +1,582 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-21",
+  "description": "SR-8 Subject Knowledge Q121–Q130: Hindi questions, four Hindi options, RPSC final-key answers, Hindi explanations and PDF source provenance. Review-only; Q126 records an explicit conflict between the RPSC keyed dose and current drug monographs.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q121",
+      "concept_id": "candidate.gynecology.uchida_tubal_sterilization",
+      "canonical_subject": "स्त्री प्रजनन स्वास्थ्य एवं परिवार नियोजन",
+      "canonical_topic": "महिला नसबंदी की शल्य-पद्धतियाँ",
+      "canonical_subtopic": "महिला नसबंदी की शल्य-पद्धतियाँ",
+      "question_number": 121,
+      "question_text_hi": "ट्यूबल नसबंदी की उचिडा (Uchida) तकनीक में किस प्रक्रिया का उपयोग किया जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ट्यूब के इस्थमिक भाग का लिगेशन एवं रीसैक्शन"
+        },
+        {
+          "key": "2",
+          "text": "फिम्ब्रिया का आंशिक सैल्पिंगेक्टॉमी"
+        },
+        {
+          "key": "3",
+          "text": "ट्यूब के मध्य भाग में सबसीरोसल सलाइन-एपिनेफ्रिन घोल का इंजेक्शन"
+        },
+        {
+          "key": "4",
+          "text": "ट्यूब में इस्थमिक लूप बनाना"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ट्यूब के मध्य भाग में सबसीरोसल सलाइन-एपिनेफ्रिन घोल का इंजेक्शन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 42,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 121",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 121, PDF पृष्ठ 42",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=42",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "उचिडा तकनीक में फैलोपियन ट्यूब की सीरोसा के नीचे सलाइन-एपिनेफ्रिन घोल दिया जाता है। इससे सीरोसा फूलकर नीचे की मांसल ट्यूब से अलग होती है; फिर सीरोसा खोलकर ट्यूब का भाग निकाला और बांधा जाता है। इसलिए विकल्प 3 सही है। यह शल्य-तकनीक का शैक्षणिक विवरण है, स्वयं करने की प्रक्रिया नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.glowm.com/section-view/heading/Surgical%20Procedures%20for%20Tubal%20Sterilization/item/399",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7004248/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q122",
+      "concept_id": "candidate.obstetrics.mtp_act_2021_24_weeks",
+      "canonical_subject": "प्रसूति-विज्ञान एवं मातृ स्वास्थ्य कानून",
+      "canonical_topic": "गर्भसमापन का वैधानिक प्रावधान",
+      "canonical_subtopic": "गर्भसमापन का वैधानिक प्रावधान",
+      "question_number": 122,
+      "question_text_hi": "भारत के गर्भ का चिकित्सकीय समापन (संशोधन) अधिनियम, 2021 के अंतर्गत निर्दिष्ट श्रेणियों में गर्भसमापन की अधिकतम सामान्य गर्भ-अवधि कितनी है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "12 सप्ताह"
+        },
+        {
+          "key": "2",
+          "text": "20 सप्ताह"
+        },
+        {
+          "key": "3",
+          "text": "24 सप्ताह"
+        },
+        {
+          "key": "4",
+          "text": "28 सप्ताह"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 24 सप्ताह",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 43,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 122",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 122, PDF पृष्ठ 43",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=43",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "MTP संशोधन अधिनियम, 2021 के तहत निर्धारित श्रेणियों की गर्भवती महिलाओं के लिए 20 से 24 सप्ताह तक गर्भसमापन की अनुमति दो पंजीकृत चिकित्सा विशेषज्ञों की राय पर दी जा सकती है। इसलिए इस बहुविकल्पीय प्रश्न का उत्तर 24 सप्ताह (विकल्प 3) है। यह सभी परिस्थितियों में लागू एक सार्वभौमिक सीमा नहीं है—24 सप्ताह से आगे कुछ विशेष परिस्थितियों, जैसे गंभीर भ्रूण-असामान्यता या जीवन बचाने की आवश्यकता, के लिए अलग वैधानिक प्रावधान हैं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.indiacode.nic.in/handle/123456789/15256",
+        "https://www.mohfw.gov.in/?q=pressrelease-110"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q123",
+      "concept_id": "candidate.public_health.pmsma_ninth_day",
+      "canonical_subject": "मातृ एवं शिशु स्वास्थ्य कार्यक्रम",
+      "canonical_topic": "प्रधानमंत्री सुरक्षित मातृत्व अभियान",
+      "canonical_subtopic": "प्रधानमंत्री सुरक्षित मातृत्व अभियान",
+      "question_number": 123,
+      "question_text_hi": "प्रधानमंत्री सुरक्षित मातृत्व अभियान (PMSMA) के अंतर्गत गर्भवती महिलाओं की प्रसवपूर्व जाँच प्रत्येक माह किस दिन आयोजित की जाती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रत्येक 5वें दिन"
+        },
+        {
+          "key": "2",
+          "text": "प्रत्येक 15वें दिन"
+        },
+        {
+          "key": "3",
+          "text": "प्रत्येक 9वें दिन"
+        },
+        {
+          "key": "4",
+          "text": "प्रत्येक 20वें दिन"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — प्रत्येक 9वें दिन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 43,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 123",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 123, PDF पृष्ठ 43",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=43",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "PMSMA के अंतर्गत प्रत्येक माह की 9 तारीख को गर्भवती महिलाओं को निर्धारित स्वास्थ्य संस्थानों में गुणवत्तापूर्ण प्रसवपूर्व जाँच और परामर्श उपलब्ध कराया जाता है। इसलिए विकल्प 3 सही है। यह अभियान गर्भावस्था में उच्च-जोखिम स्थितियों की पहचान और समय पर देखभाल से जुड़ा है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://pmsma.mohfw.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q124",
+      "concept_id": "candidate.gynecology.fitz_hugh_curtis_chlamydia",
+      "canonical_subject": "स्त्रीरोग एवं संक्रमण",
+      "canonical_topic": "फिट्ज़-ह्यूग–कर्टिस सिंड्रोम",
+      "canonical_subtopic": "फिट्ज़-ह्यूग–कर्टिस सिंड्रोम",
+      "question_number": 124,
+      "question_text_hi": "फिट्ज़-ह्यूग–कर्टिस सिंड्रोम का संबंध सामान्यतः किस संक्रमण से होता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ट्रेपोनेमा पैलिडम"
+        },
+        {
+          "key": "2",
+          "text": "ह्यूमन पैपिलोमा वायरस"
+        },
+        {
+          "key": "3",
+          "text": "क्लैमाइडिया ट्रेकोमैटिस"
+        },
+        {
+          "key": "4",
+          "text": "ट्राइकोमोनास वैजिनेलिस"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — क्लैमाइडिया ट्रेकोमैटिस",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 43,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 124",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 124, PDF पृष्ठ 43",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=43",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "फिट्ज़-ह्यूग–कर्टिस सिंड्रोम श्रोणि सूजन रोग (PID) से जुड़ी यकृत-आवरण की सूजन (perihepatitis) है। इसका प्रमुख संबंध क्लैमाइडिया ट्रेकोमैटिस से है; गोनोरिया भी कारण हो सकता है। दिए गए विकल्पों में विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK499950/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK448091/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q125",
+      "concept_id": "candidate.ivf.gnrh_agonist_long_protocol",
+      "canonical_subject": "प्रजनन चिकित्सा एवं IVF",
+      "canonical_topic": "GnRH एगोनिस्ट लॉन्ग प्रोटोकॉल",
+      "canonical_subtopic": "GnRH एगोनिस्ट लॉन्ग प्रोटोकॉल",
+      "question_number": 125,
+      "question_text_hi": "IVF में GnRH एगोनिस्ट के लॉन्ग प्रोटोकॉल का प्रमुख लाभ निम्नलिखित में से कौन-सा माना गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गर्भधारण दर कम होना"
+        },
+        {
+          "key": "2",
+          "text": "ल्यूटियल सपोर्ट की आवश्यकता कम होना"
+        },
+        {
+          "key": "3",
+          "text": "कम चक्र-निगरानी के साथ अधिक गर्भधारण/जीवित-जन्म दर"
+        },
+        {
+          "key": "4",
+          "text": "समयपूर्व LH surge की संभावना बढ़ना"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कम चक्र-निगरानी के साथ अधिक गर्भधारण/जीवित-जन्म दर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 44,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 125",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 125, PDF पृष्ठ 44",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=44",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इस प्रश्न की RPSC अंतिम उत्तर-कुंजी विकल्प 3 बताती है। लॉन्ग GnRH-एगोनिस्ट प्रोटोकॉल में पिट्यूटरी दमन और फॉलिकल-विकास का अधिक नियंत्रित समन्वय किया जाता है; प्रश्नपत्र इसे कम चक्र-निगरानी तथा अधिक गर्भधारण/जीवित-जन्म दर से जोड़ता है। अलग-अलग IVF रोगी-समूहों और वर्तमान प्रोटोकॉलों में परिणाम समान नहीं होते, इसलिए इसे हर रोगी के लिए श्रेष्ठ या सार्वभौमिक लाभ न मानें।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006919.pub2/full",
+        "https://www.asrm.org/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q126",
+      "concept_id": "candidate.pharmacology.methyldopa_max_dose_discrepancy",
+      "canonical_subject": "औषध-विज्ञान एवं उच्च रक्तचाप",
+      "canonical_topic": "मेथाइलडोपा की अधिकतम दैनिक मात्रा",
+      "canonical_subtopic": "मेथाइलडोपा की अधिकतम दैनिक मात्रा",
+      "question_number": 126,
+      "question_text_hi": "इस प्रश्न की RPSC अंतिम उत्तर-कुंजी के अनुसार मेथाइलडोपा की अधिकतम मौखिक दैनिक मात्रा कितनी दी गई है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "250 mg दिन में चार बार"
+        },
+        {
+          "key": "2",
+          "text": "500 mg दिन में चार बार"
+        },
+        {
+          "key": "3",
+          "text": "750 mg दिन में चार बार"
+        },
+        {
+          "key": "4",
+          "text": "1000 mg दिन में चार बार"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1000 mg दिन में चार बार",
+      "answer_review_flag": "KEY/CLINICAL-REFERENCE DISCREPANCY: RPSC key = 1000 mg QID (4 g/day), while current SmPC/DailyMed list max recommended dose 3 g/day. Do not present as a clinical dosing recommendation.",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 44,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 126",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 126, PDF पृष्ठ 44",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=44",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC अंतिम उत्तर-कुंजी विकल्प 4 देती है: 1000 mg दिन में चार बार, अर्थात कुल 4000 mg (4 g) प्रतिदिन। **महत्वपूर्ण स्रोत-अंतर:** उपलब्ध वर्तमान औषध-निर्देशों में मेथाइलडोपा की अधिकतम अनुशंसित वयस्क दैनिक मात्रा सामान्यतः 3 g बताई गई है। अतः इस candidate में परीक्षा-कुंजी का उत्तर सुरक्षित रखा गया है, लेकिन इसे वास्तविक रोगी की खुराक या उपचार-निर्देश न मानें; 4 g/day का दावा स्वतंत्र रूप से जाँचना आवश्यक है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.medicines.org.uk/emc/product/100084/smpc",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1114a58-9ab5-486e-85ed-360365b06396"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q127",
+      "concept_id": "candidate.gynecology.colposcopy_green_filter_vascular_pattern",
+      "canonical_subject": "स्त्रीरोग एवं सर्वाइकल स्क्रीनिंग",
+      "canonical_topic": "कोल्पोस्कोपी में ग्रीन फिल्टर",
+      "canonical_subtopic": "कोल्पोस्कोपी में ग्रीन फिल्टर",
+      "question_number": 127,
+      "question_text_hi": "कोल्पोस्कोपी के दौरान ग्रीन फिल्टर का मुख्य उद्देश्य क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गर्भाशय-ग्रीवा की रक्त-वाहिका संरचना को अधिक स्पष्ट देखना"
+        },
+        {
+          "key": "2",
+          "text": "एसीटोव्हाइट क्षेत्र को अधिक चमकीला करना"
+        },
+        {
+          "key": "3",
+          "text": "गर्भाशय-ग्रीवा को संक्रमणमुक्त करना"
+        },
+        {
+          "key": "4",
+          "text": "नाभिकीय प्रोटीन का जमाव कराना"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — गर्भाशय-ग्रीवा की रक्त-वाहिका संरचना को अधिक स्पष्ट देखना",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 44,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 127",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 127, PDF पृष्ठ 44",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=44",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "ग्रीन/ब्लू-ग्रीन फिल्टर रक्त-वाहिकाओं को आसपास के गुलाबी ऊतक से अधिक स्पष्ट contrast में दिखाता है। इससे सर्वाइकल vascular pattern—जैसे असामान्य शाखाएँ या सूक्ष्म रक्त-वाहिकाएँ—का निरीक्षण आसान होता है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://iris.who.int/bitstream/10665/258743/1/9789290225560-eng.pdf#page=69",
+        "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/cervical-cancer/cervical-cancer-screening"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q128",
+      "concept_id": "candidate.gynecology.hsg_honeycomb_asherman",
+      "canonical_subject": "स्त्रीरोग एवं गर्भाशय की आसंजन-समस्या",
+      "canonical_topic": "एशरमैन सिंड्रोम",
+      "canonical_subtopic": "एशरमैन सिंड्रोम",
+      "question_number": 128,
+      "question_text_hi": "हिस्टेरोसैल्पिंगोग्राफी (HSG) में ‘हनी-कॉम्ब’ जैसा रूप किस स्थिति में देखा जा सकता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एशरमैन सिंड्रोम"
+        },
+        {
+          "key": "2",
+          "text": "एडेनोमायोसिस"
+        },
+        {
+          "key": "3",
+          "text": "गर्भाशय फाइब्रॉइड"
+        },
+        {
+          "key": "4",
+          "text": "पॉलीसिस्टिक ओवरी सिंड्रोम"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — एशरमैन सिंड्रोम",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 45,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 128",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 128, PDF पृष्ठ 45",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=45",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "एशरमैन सिंड्रोम में गर्भाशय-गुहा के भीतर आसंजन (intrauterine adhesions) बन जाते हैं। HSG में गुहा की सामान्य आकृति बिगड़ी हुई और अनियमित filling defects के साथ दिख सकती है; कुछ परीक्षा-स्रोत इसे honeycomb appearance कहते हैं। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://image.prepladder.com/content/FMGE-Dec-2020-Question-Paper.pdf#page=65",
+        "https://www.ncbi.nlm.nih.gov/books/NBK448088/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q129",
+      "concept_id": "candidate.embryology.peak_oogonia_fifth_month",
+      "canonical_subject": "प्रजनन शरीरक्रिया एवं भ्रूण-विज्ञान",
+      "canonical_topic": "अंडाशय में ऊगोनिया की संख्या",
+      "canonical_subtopic": "अंडाशय में ऊगोनिया की संख्या",
+      "question_number": 129,
+      "question_text_hi": "गर्भाशय के भीतर भ्रूणीय जीवन के किस महीने में ऊगोनिया की संख्या अधिकतम होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाँचवें महीने"
+        },
+        {
+          "key": "2",
+          "text": "सातवें महीने"
+        },
+        {
+          "key": "3",
+          "text": "आठवें महीने"
+        },
+        {
+          "key": "4",
+          "text": "जन्म के समय"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पाँचवें महीने",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 45,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 129",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 129, PDF पृष्ठ 45",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=45",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "भ्रूणीय अंडाशय में ऊगोनिया की संख्या गर्भावस्था के मध्य भाग में बढ़कर लगभग पाँचवें महीने (करीब 20 सप्ताह) में अधिकतम होती है। इसके बाद अनेक जनन कोशिकाएँ atresia से कम होती जाती हैं और जन्म के समय मुख्यतः प्राथमिक अंडाणु शेष रहते हैं। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://jaypeedigital-staging.mpstechnologies.com/eReader/chapter/9789366167497/ch1",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q130",
+      "concept_id": "candidate.obstetrics.placenta_functional_unit_placentome",
+      "canonical_subject": "प्रसूति-विज्ञान एवं अपरा-विज्ञान",
+      "canonical_topic": "अपरा की संरचनात्मक इकाई",
+      "canonical_subtopic": "अपरा की संरचनात्मक इकाई",
+      "question_number": 130,
+      "question_text_hi": "अपरा (Placenta) की कार्यात्मक इकाई किसे कहा जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लोब्यूल"
+        },
+        {
+          "key": "2",
+          "text": "प्लेसेंटोम"
+        },
+        {
+          "key": "3",
+          "text": "कॉटीलीडन"
+        },
+        {
+          "key": "4",
+          "text": "विलाई"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्लेसेंटोम",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 45,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — प्रश्न 130",
+      "source_reference": "RPSC प्रश्न-पत्र, प्रश्न 130, PDF पृष्ठ 45",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=45",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_MAPPED_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "प्लेसेंटोम को मातृ भाग के एक caruncle और उससे संबंधित भ्रूणीय cotyledon के संयुक्त रूप में वर्णित किया जाता है। कई प्रसूति-पाठ्य-संदर्भ इसे अपरा की कार्यात्मक इकाई बताते हैं; chorionic villi पदार्थों के आदान-प्रदान की सूक्ष्म इकाइयाँ होती हैं। इसलिए इस प्रश्न में विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK53245/",
+        "https://www.kenhub.com/en/library/anatomy/placenta"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    }
+  ]
+}
