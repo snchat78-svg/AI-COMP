@@ -1820,7 +1820,7 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
     assert len(rajasthan_rows) == 267
     assert sum(counts) == 1622
     assert sum(value > 0 for value in counts) == 147
-    assert sum(value == 0 for value in counts) == 119
+    assert sum(value == 0 for value in counts) == 120
 
     all_items = [
         *json.loads((ASSETS / "rajasthan_history_chapter_2_drafts.json").read_text(encoding="utf-8")),
