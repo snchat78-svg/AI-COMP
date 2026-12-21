@@ -55,6 +55,8 @@ jobs:
           git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json
           git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv
           git commit -m "Add 550 source-indexed GK 20 Dec SR question candidates"
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
 
       - name: Publish validation summary
