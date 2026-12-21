@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-21",
+  "description": "SR-8 Subject Knowledge Q111–Q120. Hindi questions, four Hindi options, official RPSC final-key answers, Hindi explanations and source pages. Includes modern gynecology/obstetrics questions. Review-only; Q111 has an answer-sequence discrepancy flagged for independent review.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q111",
+      "concept_id": "candidate.gynecology.puberty_sequence_female",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "किशोरावस्था एवं यौवनारंभ",
+      "canonical_subtopic": "बालिकाओं में यौवनारंभ की घटनाओं का क्रम",
+      "question_number": 111,
+      "question_text_hi": "बालिकाओं में यौवनारंभ की घटनाओं का सर्वाधिक सामान्य क्रम निम्नलिखित में से कौन-सा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वृद्धि-वेग → स्तन-कली का विकास (थेलार्चे) → जघन एवं बगल के बालों का विकास → अधिकतम लंबाई-वृद्धि → मासिक धर्म का आरम्भ"
+        },
+        {
+          "key": "2",
+          "text": "स्तन-कली का विकास → वृद्धि-वेग → अधिकतम लंबाई-वृद्धि → जघन एवं बगल के बालों का विकास → मासिक धर्म का आरम्भ"
+        },
+        {
+          "key": "3",
+          "text": "जघन एवं बगल के बालों का विकास → स्तन-कली का विकास → वृद्धि-वेग → मासिक धर्म का आरम्भ → अधिकतम लंबाई-वृद्धि"
+        },
+        {
+          "key": "4",
+          "text": "मासिक धर्म का आरम्भ → स्तन-कली का विकास → जघन एवं बगल के बाल → वृद्धि-वेग → अधिकतम लंबाई-वृद्धि"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — वृद्धि-वेग → स्तन-कली का विकास (थेलार्चे) → जघन एवं बगल के बालों का विकास → अधिकतम लंबाई-वृद्धि → मासिक धर्म का आरम्भ",
+      "answer_review_flag": "RPSC key option 1 may differ from common textbook description; confirm against source and official examination clarification.",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 39,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 111",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 111, PDF पृष्ठ 39",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=39",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी विकल्प 1 देती है। लेकिन आधुनिक बाल-चिकित्सा संदर्भों में सामान्यतः स्तन-कली (थेलार्चे) पहला दिखाई देने वाला संकेत है; इसके बाद वृद्धि-वेग और जघन-बगल के बाल आते हैं, जबकि मासिक धर्म बाद में शुरू होता है। इसलिए यह प्रश्न-कुंजी/पाठ्य-स्रोत के बीच संभावित क्रम-अंतर वाला है। ऐप में आधिकारिक कुंजी का उत्तर जस का तस रखा है, पर इसे विशेष रूप से स्वतंत्र समीक्षा के लिए चिह्नित किया गया है; बिना समीक्षा इसे verified प्रश्न न मानें।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.msdmanuals.com/professional/pediatrics/growth-and-development/physical-growth-and-sexual-maturation-of-adolescents",
+        "https://www.ncbi.nlm.nih.gov/books/NBK470280/",
+        "https://lhmc-hosp.gov.in/WriteReadData/l892s/PEMDEAShortTextbookofAdolescentHealth.pdf#page=29"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q112",
+      "concept_id": "candidate.gynecology.menopause_fsh_lh",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "रजोनिवृत्ति एवं हार्मोन",
+      "canonical_subtopic": "रजोनिवृत्ति में गोनाडोट्रॉपिन",
+      "question_number": 112,
+      "question_text_hi": "रजोनिवृत्ति के समय निम्नलिखित में से कौन-सा हार्मोनल परिवर्तन सामान्यतः देखा जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एफएसएच एवं एलएच में कमी"
+        },
+        {
+          "key": "2",
+          "text": "एफएसएच एवं एलएच में वृद्धि"
+        },
+        {
+          "key": "3",
+          "text": "एस्ट्रोजन एवं प्रोजेस्टेरोन में वृद्धि"
+        },
+        {
+          "key": "4",
+          "text": "प्रोजेस्टेरोन एवं एलएच में कमी"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — एफएसएच एवं एलएच में वृद्धि",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 39,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 112",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 112, PDF पृष्ठ 39",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=39",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "रजोनिवृत्ति में अंडाशय के सक्रिय फॉलिकल कम हो जाते हैं और एस्ट्राडियोल तथा इनहिबिन का स्तर घटता है। नकारात्मक प्रतिपुष्टि कम होने से पीयूष ग्रंथि से एफएसएच और एलएच का स्तर बढ़ता है; इनमें एफएसएच की वृद्धि अधिक स्पष्ट होती है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/menopause"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q113",
+      "concept_id": "candidate.gynecology.primary_amenorrhea_testosterone_200",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "अमेनोरिया एवं अंतःस्रावी विकार",
+      "canonical_subtopic": "प्राथमिक अमेनोरिया में एंड्रोजन-उत्पादक ट्यूमर",
+      "question_number": 113,
+      "question_text_hi": "प्राथमिक अमेनोरिया के मूल्यांकन में टेस्टोस्टेरोन का स्तर 200 ng/dL से अधिक होने पर किसकी आशंका की जाँच करनी चाहिए?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अंडाशय का एंड्रोजन-स्रावित ट्यूमर"
+        },
+        {
+          "key": "2",
+          "text": "थायरॉइड ग्रंथि का विकार"
+        },
+        {
+          "key": "3",
+          "text": "प्रोलैक्टिन की कमी"
+        },
+        {
+          "key": "4",
+          "text": "गर्भाशय की जन्मजात अनुपस्थिति"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अंडाशय का एंड्रोजन-स्रावित ट्यूमर",
+      "answer_review_flag": "Threshold is a clinical investigation trigger, not a diagnosis by itself; source-specific cutoff verification pending.",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 40,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 113",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 113, PDF पृष्ठ 40",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=40",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अत्यधिक बढ़ा हुआ टेस्टोस्टेरोन—विशेषकर लगभग 200 ng/dL से ऊपर—एंड्रोजन-स्रावित अंडाशयी या अधिवृक्क ट्यूमर जैसी स्थिति की जाँच की आवश्यकता दर्शा सकता है। यह एक संकेतक सीमा है, अकेले इसी से निदान नहीं किया जाता; आयु, लक्षण, अन्य हार्मोन और इमेजिंग रिपोर्ट के साथ विशेषज्ञ मूल्यांकन आवश्यक है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK279144/",
+        "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea-a-committee-opinion-2024/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q114",
+      "concept_id": "candidate.gynecology.kallmann_syndrome",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "अमेनोरिया एवं आनुवंशिक/हाइपोथैलेमिक विकार",
+      "canonical_subtopic": "कालमैन सिंड्रोम",
+      "question_number": 114,
+      "question_text_hi": "प्राथमिक अमेनोरिया के साथ घ्राणशक्ति (सूँघने की क्षमता) का अभाव और स्तन-विकास न होना किस सिंड्रोम में पाया जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टर्नर सिंड्रोम"
+        },
+        {
+          "key": "2",
+          "text": "स्वायर सिंड्रोम"
+        },
+        {
+          "key": "3",
+          "text": "एशरमैन सिंड्रोम"
+        },
+        {
+          "key": "4",
+          "text": "कालमैन सिंड्रोम"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कालमैन सिंड्रोम",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 40,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 114",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 114, PDF पृष्ठ 40",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=40",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "कालमैन सिंड्रोम जन्मजात हाइपोगोनैडोट्रॉपिक हाइपोगोनैडिज्म का एक रूप है। इसमें GnRH की कमी के कारण यौवनारंभ देर से होता है या नहीं होता और घ्राणशक्ति कम या समाप्त (हाइपोस्मिया/एनोस्मिया) हो सकती है। इसलिए प्राथमिक अमेनोरिया, स्तन-विकास का अभाव और सूँघने की क्षमता का न होना इस सिंड्रोम की ओर संकेत करते हैं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://medlineplus.gov/genetics/condition/kallmann-syndrome/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK538210/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q115",
+      "concept_id": "candidate.andrology.necrozoospermia",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "पुरुष प्रजनन स्वास्थ्य एवं वीर्य परीक्षण",
+      "canonical_subtopic": "नेक्रोज़ूस्पर्मिया",
+      "question_number": 115,
+      "question_text_hi": "वीर्य-परीक्षण में यदि शुक्राणु मृत पाए जाएँ, तो इस स्थिति को क्या कहा जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एजोस्पर्मिया"
+        },
+        {
+          "key": "2",
+          "text": "नेक्रोज़ूस्पर्मिया"
+        },
+        {
+          "key": "3",
+          "text": "ओलिगोज़ूस्पर्मिया"
+        },
+        {
+          "key": "4",
+          "text": "टेराटोज़ूस्पर्मिया"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — नेक्रोज़ूस्पर्मिया",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 40,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 115",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 115, PDF पृष्ठ 40",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=40",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "नेक्रोज़ूस्पर्मिया में वीर्य के नमूने में शुक्राणु उपस्थित तो हो सकते हैं, लेकिन वे मृत/अजीवित होते हैं। इसके विपरीत एजोस्पर्मिया में वीर्य में शुक्राणु अनुपस्थित होते हैं, ओलिगोज़ूस्पर्मिया में उनकी संख्या कम होती है और टेराटोज़ूस्पर्मिया में आकृति संबंधी असामान्यताएँ अधिक होती हैं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK562258/",
+        "https://www.who.int/publications/i/item/9789240030787"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q116",
+      "concept_id": "candidate.gynecology.cervical_mucus_composition",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "स्त्री प्रजनन शरीरक्रिया",
+      "canonical_subtopic": "गर्भाशय-ग्रीवा श्लेष्मा के घटक",
+      "question_number": 116,
+      "question_text_hi": "गर्भाशय-ग्रीवा के श्लेष्मा (सर्वाइकल म्यूकस) में निम्नलिखित में से कौन-सा घटक सामान्यतः प्रमुख घटक के रूप में उपस्थित नहीं होता?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फ्रक्टोज"
+        },
+        {
+          "key": "2",
+          "text": "ग्लाइकोजन"
+        },
+        {
+          "key": "3",
+          "text": "ग्लाइकोप्रोटीन"
+        },
+        {
+          "key": "4",
+          "text": "सोडियम क्लोराइड"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ग्लाइकोजन",
+      "answer_review_flag": "Textbook-composition MCQ; verify listed constituent against the exam's prescribed reference.",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 41,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 116",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 116, PDF पृष्ठ 41",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=41",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इस प्रश्न की RPSC अंतिम कुंजी में ग्लाइकोजन (विकल्प 2) सही उत्तर है। सर्वाइकल म्यूकस में पानी, म्यूसीन/ग्लाइकोप्रोटीन और इलेक्ट्रोलाइट (जैसे सोडियम क्लोराइड) प्रमुख घटक होते हैं। प्रश्न विशिष्ट पाठ्य-पुस्तक में सूचीबद्ध घटकों पर आधारित है; अलग प्रयोगशाला/ऊतक-संदर्भों में कार्बोहाइड्रेट की उपस्थिति के वर्णन अलग हो सकते हैं, इसलिए इस विशेष विकल्प को स्रोत-पुस्तक से मिलाना चाहिए।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK562209/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK470280/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q117",
+      "concept_id": "candidate.gynecology.mullerian_fusion_uterus_didelphys",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "जन्मजात गर्भाशय विकृतियाँ",
+      "canonical_subtopic": "म्यूलरियन नलिकाओं का संलयन-दोष",
+      "question_number": 117,
+      "question_text_hi": "एएफएस (2021) वर्गीकरण के अनुसार दोनों म्यूलरियन नलिकाओं के संलयन में विफलता से कौन-सी विकृति उत्पन्न होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यूटेरस डिडेल्फिस (द्विगर्भाशय)"
+        },
+        {
+          "key": "2",
+          "text": "सेप्टेट गर्भाशय"
+        },
+        {
+          "key": "3",
+          "text": "आर्कुएट गर्भाशय"
+        },
+        {
+          "key": "4",
+          "text": "यूनिकॉर्नुएट गर्भाशय"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — यूटेरस डिडेल्फिस (द्विगर्भाशय)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 41,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 117",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 117, PDF पृष्ठ 41",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=41",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "दोनों म्यूलरियन नलिकाओं के क्षैतिज संलयन में पूर्ण विफलता से यूटेरस डिडेल्फिस बनता है, जिसमें दो अलग गर्भाशय-गुहाएँ/दो गर्भाशयी शरीर हो सकते हैं। सेप्टेट गर्भाशय संलयन के बाद मध्य पट के अवशोषण में दोष से बनता है, जबकि यूनिकॉर्नुएट गर्भाशय एक नलिका के अपर्याप्त विकास से संबंधित है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.18054"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q118",
+      "concept_id": "candidate.gynecology.fibroid_red_degeneration_pregnancy",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भाशय फाइब्रॉइड एवं गर्भावस्था",
+      "canonical_subtopic": "गर्भावस्था में फाइब्रॉइड का लाल अधःपतन",
+      "question_number": 118,
+      "question_text_hi": "गर्भाशय फाइब्रॉइड (मायोमा) के साथ गर्भावस्था में सबसे सामान्य जटिलता कौन-सी है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फाइब्रॉइड का कैल्सीफिकेशन"
+        },
+        {
+          "key": "2",
+          "text": "लाल अधःपतन (रेड डिजेनेरेशन)"
+        },
+        {
+          "key": "3",
+          "text": "फाइब्रॉइड का घातक रूपांतरण"
+        },
+        {
+          "key": "4",
+          "text": "गर्भाशय का उलट जाना"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लाल अधःपतन (रेड डिजेनेरेशन)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 41,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 118",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 118, PDF पृष्ठ 41",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=41",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "गर्भावस्था में बढ़ते फाइब्रॉइड की रक्त-आपूर्ति अपर्याप्त पड़ने पर इस्कीमिया/अधःपतन हो सकता है, जिससे अचानक स्थानीय पेट-दर्द हो सकता है। इसे लाल अधःपतन कहते हैं और यह गर्भावस्था में मायोमा की सबसे सामान्य लक्षणात्मक जटिलता मानी जाती है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9177202/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12724024/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q119",
+      "concept_id": "candidate.urogynecology.latzko_vesicovaginal_fistula",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "मूत्र-जननांगी फिस्टुला एवं शल्य-चिकित्सा",
+      "canonical_subtopic": "लाट्ज़को तकनीक",
+      "question_number": 119,
+      "question_text_hi": "लाट्ज़को (Latzko) तकनीक का उपयोग किस स्थिति के शल्य-उपचार में किया जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रेक्टोवेजाइनल फिस्टुला"
+        },
+        {
+          "key": "2",
+          "text": "यूरेथ्रोवेजाइनल फिस्टुला"
+        },
+        {
+          "key": "3",
+          "text": "वेसिकोवेजाइनल फिस्टुला"
+        },
+        {
+          "key": "4",
+          "text": "एंटरोवेजाइनल फिस्टुला"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — वेसिकोवेजाइनल फिस्टुला",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 42,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 119",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 119, PDF पृष्ठ 42",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=42",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "लाट्ज़को तकनीक एक ट्रांसवेजाइनल शल्य-पद्धति है जिसका उपयोग वेसिकोवेजाइनल फिस्टुला (मूत्राशय और योनि के बीच असामान्य मार्ग) को बंद करने में किया जाता है। इसमें फिस्टुला के आसपास की योनि-उपकला हटाकर कई परतों में ऊतक की सिलाई से दोष बंद किया जाता है। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/31121139/",
+        "https://pubmed.ncbi.nlm.nih.gov/17068685/"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q120",
+      "concept_id": "candidate.gynecology.brca_risk_reducing_bilateral_salpingo_oophorectomy",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "वंशानुगत कैंसर जोखिम एवं स्त्री-रोग निवारण",
+      "canonical_subtopic": "BRCA वाहकों में जोखिम-घटाने वाली शल्यक्रिया",
+      "question_number": 120,
+      "question_text_hi": "BRCA जीन परिवर्तन वाली स्त्री में संतानोत्पत्ति पूरी हो जाने के बाद अंडाशय के कैंसर का जोखिम कम करने के लिए कौन-सी शल्यक्रिया की जाती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दोनों अंडाशय एवं फैलोपियन नलिकाएँ निकालना (बाइलेटरल रिस्क-रिड्यूसिंग सैल्पिंगो-ओओफोरेक्टॉमी)"
+        },
+        {
+          "key": "2",
+          "text": "केवल गर्भाशय निकालना"
+        },
+        {
+          "key": "3",
+          "text": "केवल फैलोपियन नलिकाएँ निकालना"
+        },
+        {
+          "key": "4",
+          "text": "एक अंडाशय निकालना"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — दोनों अंडाशय एवं फैलोपियन नलिकाएँ निकालना (बाइलेटरल रिस्क-रिड्यूसिंग सैल्पिंगो-ओओफोरेक्टॉमी)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 42,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 120",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 120, PDF पृष्ठ 42",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=42",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "TOPIC_HINT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "BRCA1/BRCA2 में रोगकारी परिवर्तन होने पर अंडाशय/फैलोपियन नलिका के कैंसर का जोखिम बढ़ सकता है। जोखिम-घटाने वाली द्विपक्षीय सैल्पिंगो-ओओफोरेक्टॉमी में दोनों अंडाशय और दोनों फैलोपियन नलिकाएँ निकाली जाती हैं; उच्च-जोखिम वाहकों में संतानोत्पत्ति पूरी होने के बाद उचित आयु/समय पर इस पर विचार किया जाता है। यह अपरिवर्तनीय शल्यक्रिया है और समय, लाभ तथा दुष्प्रभावों का निर्णय आनुवंशिक परामर्श एवं विशेषज्ञ टीम के साथ ही होता है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.cancer.gov/about-cancer/causes-prevention/genetics/brca-fact-sheet",
+        "https://www.annalsofoncology.org/article/S0923-7534%2822%2904193-X/fulltext"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    }
+  ]
+}
