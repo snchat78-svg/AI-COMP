@@ -180,6 +180,8 @@ class LocalPreviousPaperCandidates {
 
   static const String _assetPath =
       'assets/question_bank/rpsc_previous_year_question_candidates.json';
+  static const String _sr8AssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json';
 
   static Future<List<LocalPreviousPaperCandidate>>? _cachedAll;
 
@@ -248,7 +250,53 @@ class LocalPreviousPaperCandidates {
         'Previous-paper candidates must be unique, complete, four-option, source-located and review-only.',
       );
     }
-    return List.unmodifiable(rows);
+
+    final sr8Decoded = jsonDecode(await rootBundle.loadString(_sr8AssetPath));
+    if (sr8Decoded is! Map<String, dynamic> ||
+        sr8Decoded['items'] is! List ||
+        sr8Decoded['candidate_count'] != 40 ||
+        sr8Decoded['review_status'] != 'NEEDS_REVIEW' ||
+        sr8Decoded['live_database_write'] != false ||
+        sr8Decoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('SR-8 GK candidate asset review guard is invalid.');
+    }
+
+    final sr8Rows = (sr8Decoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    if (sr8Rows.length != 40 ||
+        sr8Rows.map((item) => item.candidateId).toSet().length != 40 ||
+        sr8Rows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-8-Q') ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException(
+        'SR-8 candidates must be complete Hindi, four-option, final-key sourced and review-only.',
+      );
+    }
+
+    final allRows = <LocalPreviousPaperCandidate>[...rows, ...sr8Rows];
+    final allIds = allRows.map((item) => item.candidateId).toSet();
+    if (allIds.length != allRows.length) {
+      throw const FormatException('Previous-paper candidate IDs must be unique across all assets.');
+    }
+    return List.unmodifiable(allRows);
   }
 }
 
