@@ -241,7 +241,7 @@ void main() {
         item.liveDatabaseWrite == false), isTrue);
     expect(
       sr8Subject.singleWhere((item) => item.questionNumber == 111).answerReviewFlag,
-      contains('sequence'),
+      contains('RPSC key option 1'),
     );
   });
 
