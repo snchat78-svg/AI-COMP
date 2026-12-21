@@ -55,15 +55,15 @@ def test_mixed_paper_section_splits_are_preserved():
     )
 
 
-def test_every_sr8_question_has_a_pdf_page_and_only_first_80_are_imported():
+def test_every_sr8_question_has_a_pdf_page_and_only_first_90_are_imported():
     sr8 = [row for row in _rows() if row["source_id"] == "SR-8"]
     assert len(sr8) == 150
     assert all(row["pdf_page"].isdigit() for row in sr8)
 
     imported = [row for row in sr8 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"]
-    assert len(imported) == 80
-    assert {int(row["question_number"]) for row in imported} == set(range(1, 81))
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr8 if int(row["question_number"]) >= 81)
+    assert len(imported) == 90
+    assert {int(row["question_number"]) for row in imported} == set(range(1, 91))
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr8 if int(row["question_number"]) >= 91)
 
     other_sources = [row for row in _rows() if row["source_id"] != "SR-8"]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in other_sources)
@@ -85,6 +85,7 @@ def test_sr8_all_150_answers_match_the_recorded_final_key():
         ROOT / "apps/mobile/assets/question_bank/sr8_subject_q51_60_candidates.json",
         ROOT / "apps/mobile/assets/question_bank/sr8_subject_q61_70_candidates.json",
         ROOT / "apps/mobile/assets/question_bank/sr8_subject_q71_80_candidates.json",
+        ROOT / "apps/mobile/assets/question_bank/sr8_subject_q81_90_candidates.json",
     ]
     app_items = [
         item
@@ -92,7 +93,7 @@ def test_sr8_all_150_answers_match_the_recorded_final_key():
         for item in json.loads(path.read_text(encoding="utf-8"))["items"]
     ]
     answers = {item["question_number"]: item["correct_option_number"] for item in records}
-    assert len(app_items) == 80
+    assert len(app_items) == 90
     for item in app_items:
         assert answers[item["question_number"]] == item["model_key_option_number"]
         assert item["answer_key_status"] == "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28"
