@@ -1,3 +1,17 @@
+## 2026-12-21 — GK 20 Dec SR1–SR4 extraction and candidate-ledger checkpoint
+
+- Four source PDFs successfully page-extracted (156 pages total): SR-1 ASO=100, SR-2 Veterinary Officer=150, SR-3 Lecturer Shalakya Tantra=150, SR-4 Lecturer Swasthvritta=150; **550 paper-question appearances**. SR-3/SR-4 each retain their shared GK Q1–40 appearance separately to preserve paper provenance.
+- Extraction artifact: run [50773223320](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320), artifact [17425906254](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320/artifacts/17425906254); page images, OCR/embedded text, page index and SHA-256 manifest included.
+- Candidate builder and publisher now committed. Successful run [50776209073](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776209073); generated-file commit [f82a337](https://github.com/snchat78-svg/AI-COMP/commit/f82a3377ac8fa9e3ad6739517c9c0b6e9ef52419).
+- New records: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json` and matching `GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv`. Builder assertions passed for 100/150/150/150 numbering, 550 unique candidate IDs and four parsed options for all SR-3/SR-4 questions.
+- Answer caveats: SR-1 only RPSC model key (final key unconfirmed); SR-2 final key Q25 deleted and 149 other options still need final-PDF reconciliation; SR-3 final answers 150/150; SR-4 final answers 149/150 with Q139 deleted. Keep provisional/deleted answers appropriately flagged.
+- **80 Hindi explanation drafts** are currently in the committed candidate ledger (common GK Q1–40 duplicated across SR-3 and SR-4). Remaining 470 appearance explanations are pending. SR-1/SR-2 are OCR raw blocks, not translated/segmented Hindi MCQs yet.
+- SR-5 is still missing from the repository source tree.
+- All 550 are `NEEDS_REVIEW`, candidate-only, `live_database_write=false`, not verified Previous Exam and not quiz-eligible. Existing app loader expects the old 250-row structured Hindi bundle; do not change its fixed count or add the new raw records to learner screens until translation, four-option segmentation, topics and review are complete.
+- Full details and resume sequence: [GK SR1–SR5 audit](study-notes/GK_20_DEC_2026_SR1_TO_SR5_INGESTION_AUDIT_2026-12-21.md); source record: [series manifest](sources/GK_20_DEC_2026_SR_SERIES_MANIFEST.csv).
+
+**NEXT:** SR-2 final-key reconciliation → SR-1 final-key check → page-image proofread and Hindi stem/options for SR-1/SR-2 → complete Hindi answers/explanations for all non-deleted questions → approved canonical topic map and duplicate audit → locate SR-5 → implement separate review-only Previous Exam candidate lane. Keep verified history and Quiz unchanged until trust gates pass.
+
 ## 2026-12-21 — GK 20 Dec SR 1–5 intake started
 
 - Main-branch source tree contains four matching PDFs: `docs/sources/1. rpsc gk 20 Dec 2026.pdf`, `2. gk  RPSC 20 Dec 2026.pdf`, `3. gk 20 dec 26.pdf`, and `4.gk 20 Dec 26 .pdf`. Sizes: 19,189,887; 11,839,856; 1,119,901; 1,173,547 bytes respectively.
