@@ -1606,7 +1606,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-8-Q029",
-      "concept_id": "candidate.rajasthan_geography.lakes.other_major_lakes",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_major_lakes",
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Lakes, Dams and Canals",
       "canonical_subtopic": "Other Major Lakes",
@@ -1648,7 +1648,7 @@
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
       "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
       "review_status": "NEEDS_REVIEW",
-      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "canonical_mapping_status": "CANONICAL_TOPIC_ADDED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "learner_display_status": "REVIEW_PENDING_OFFICIAL_FINAL_KEY",
