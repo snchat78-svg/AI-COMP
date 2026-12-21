@@ -1,3 +1,13 @@
+## 2026-12-21 — GK 20 Dec SR1–SR4 candidate staging completed
+
+- Added 550 source-question appearances across four supplied papers: ASO 100, Veterinary Officer 150, Lecturer Shalakya Tantra 150, Lecturer Swasthvritta 150. Each record has source ID, printed question number, PDF page, source PDF SHA-256, answer-key status and review-only guardrails.
+- Candidate JSON and index are committed in [f82a337](https://github.com/snchat78-svg/AI-COMP/commit/f82a3377ac8fa9e3ad6739517c9c0b6e9ef52419): `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json` and `GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv`.
+- Builder run [50776209073](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776209073) passed; extraction artifact [17425906254](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320/artifacts/17425906254).
+- Current explanation coverage is **80 appearance records** for shared GK Q1–40 in the two Lecturer papers. Other 470 explanations remain pending. SR-1/SR-2 remain raw OCR blocks pending visual correction, Hindi translation and four-option segmentation.
+- SR-1 model key only; SR-2 final key available but Q25 deleted and the other 149 options need reconciliation; SR-3 final key covers 150; SR-4 final key covers 149 with Q139 deleted. No guessed answer is assigned to deleted questions.
+- SR-5 source is still missing. Keep every new candidate review-only; no live database import, Previous Exam verified-history admission or Quiz admission.
+- **Next:** proofread page images, reconcile answer keys, translate/segment SR-1/SR-2, complete Hindi answers/explanations for all eligible questions, map all papers to approved canonical topics and deduplicate repeated questions while preserving exam appearances, then add a separate review-only candidate lane to Flutter. Full audit: [GK SR1–SR5 ingestion audit](GK_20_DEC_2026_SR1_TO_SR5_INGESTION_AUDIT_2026-12-21.md).
+
 ## 2026-12-21 — GK 20 Dec SR 1–5 intake started
 
 - Four SR PDFs are present in `docs/sources/`; SR-5 is missing from the main-branch source tree. The per-paper source list, file sizes and missing-series warning are in [the SR-series manifest](../sources/GK_20_DEC_2026_SR_SERIES_MANIFEST.csv).
