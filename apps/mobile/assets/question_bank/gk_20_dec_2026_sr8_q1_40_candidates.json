@@ -295,10 +295,10 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-8-Q006",
-      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_metallic_minerals",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_non_metallic_minerals",
       "canonical_subject": "Rajasthan Geography",
       "canonical_topic": "Agriculture and Resources",
-      "canonical_subtopic": "Metallic Minerals",
+      "canonical_subtopic": "Non-Metallic Minerals",
       "question_number": 6,
       "question_text_hi": "राजनगर-कांकरोली के पास स्थित रायलो पर्वत-श्रेणी में किस खनिज की प्रधानता है?",
       "options_hi": [
