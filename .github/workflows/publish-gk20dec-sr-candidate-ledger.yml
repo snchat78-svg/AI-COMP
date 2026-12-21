@@ -1,0 +1,72 @@
+name: publish-gk20dec-sr-candidate-ledger
+run-name: "Build and publish GK 20 Dec SR-1 to SR-4 review candidates"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish-gk20dec-sr-candidate-ledger.yml"
+      - "scripts/build_gk20dec_sr_candidate_ledger.py"
+  workflow_dispatch:
+    inputs:
+      extraction_run_id:
+        description: "Successful extraction workflow run ID"
+        required: true
+        default: "50773223320"
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: gk20dec-sr-candidate-ledger-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-review-ledger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Download page-wise extraction artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: gk-20-dec-sr-1-to-4-page-extraction
+          path: paper-extraction
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
+          run-id: ${{ github.event.inputs.extraction_run_id || '50773223320' }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build and validate all question appearances
+        run: python scripts/build_gk20dec_sr_candidate_ledger.py
+
+      - name: Commit source-indexed review-only candidates
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json
+          git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv
+          git commit -m "Add 550 source-indexed GK 20 Dec SR question candidates"
+          git push origin HEAD:main
+
+      - name: Publish validation summary
+        if: always()
+        run: |
+          {
+            echo "## GK 20 Dec SR candidate ledger"
+            echo
+            echo "- Expected question appearances: SR-1 100; SR-2 150; SR-3 150; SR-4 150."
+            echo "- All new records remain review-only and excluded from verified Previous Exam/Quiz."
+            echo "- SR-1 uses model key only; SR-2 model key options remain provisional pending final-key reconciliation."
+            echo "- SR-3/SR-4 final answer-key options are attached; SR-4 Q139 is deleted."
+            echo "- Hindi explanation drafts: shared GK Q1-40 in SR-3 and SR-4, plus SR-4 Q104; other explanations remain pending."
+            echo "- SR-5 source PDF was not present in the source tree."
+          } >> "$GITHUB_STEP_SUMMARY"
