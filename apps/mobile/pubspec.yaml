@@ -30,6 +30,7 @@ flutter:
     - assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json
     - assets/question_bank/sr8_subject_q41_50_candidates.json
     - assets/question_bank/sr8_subject_q51_60_candidates.json
+    - assets/question_bank/sr8_subject_q61_70_candidates.json
     - assets/question_bank/rajasthan_parallel_subjects_drafts.json
     - assets/question_bank/rajasthan_adhyayan_class9_part1_drafts.json
     - assets/question_bank/rajasthan_ko_jano_class9_part1_drafts.json
