@@ -3,12 +3,12 @@
 ## Final publication checkpoint — 2026-12-21
 
 - Successful candidate publisher run: [50776209073](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776209073), completed SUCCESS.
-- Candidate data commit: [f82a3377ac8fa9e3ad6739517c9c0b6e9ef52419](https://github.com/snchat78-svg/AI-COMP/commit/f82a3377ac8fa9e3ad6739517c9c0b6e9ef52419).
+- Candidate data commit (after explanation metadata correction and regeneration): [c4ea248ce8131542ca24255690ff90a63bbd30c8](https://github.com/snchat78-svg/AI-COMP/commit/c4ea248ce8131542ca24255690ff90a63bbd30c8). Initial generated version was [f82a337](https://github.com/snchat78-svg/AI-COMP/commit/f82a3377ac8fa9e3ad6739517c9c0b6e9ef52419).
 - Verified files on main: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json` (550 records; 1,144,951 characters) and `GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv` (550 indexed rows; 118,564 characters).
 - Deterministic builder validation completed: SR-1=100, SR-2=150, SR-3=150, SR-4=150. All source-question appearance IDs are unique. SR-3/SR-4 each have exactly four parsed options for each of their 150 questions. SR-4 Q104 was restored from PDF page 40. All 550 rows remain review-only and no live DB write was performed.
 - The committed builder currently includes **80 Hindi explanatory draft appearances**: the common GK Q1–Q40 in both SR-3 and SR-4. It does **not** yet include explanations for all 550 questions. The other 470 appearances have explanation pending. Question/answer Hindi readiness also differs by source: SR-3/SR-4 contain bilingual embedded text and answer-key option evidence; SR-1/SR-2 are raw OCR blocks and need Hindi translation, four-option segmentation and answer/explanation completion.
 - SR-1 has only a model-key answer status; SR-2 final key Q25 is deleted and the other 149 final-key options are not yet reconciled against the question booklet; SR-3 has a final key for 150; SR-4 has a final key for 149, with Q139 deleted. Do not infer a deleted-question answer.
-- The first publisher attempt [50776044638](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776044638) failed only at a non-fast-forward push because main changed concurrently. The publisher was updated to fetch/rebase; the retry run [50776209073](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776209073) then committed successfully.
+- The first publisher attempt [50776044638](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776044638) failed only at a non-fast-forward push because main changed concurrently. The publisher was updated to fetch/rebase; retry [50776209073](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776209073) succeeded. The explanation metadata was then corrected and regenerated successfully in [50776654616](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776654616), producing final candidate commit [c4ea248](https://github.com/snchat78-svg/AI-COMP/commit/c4ea248ce8131542ca24255690ff90a63bbd30c8).
 - **Not yet wired into learner Previous Exam:** the existing mobile loader currently requires exactly 250 fully Hindi/topic-mapped records with a different schema. The new 550-question source ledger is intentionally kept separate until SR-1/SR-2 translation and option segmentation, full Hindi explanation coverage, canonical topic mapping, duplicate review and independent approval are complete. Do not simply change the loader count from 250 or merge raw OCR into learner screens.
 
 ### Exact next work
@@ -48,7 +48,7 @@ The answer-key dates/status and deleted-question facts were cross-checked agains
 
 ### Candidate data builder
 
-Added deterministic builder `scripts/build_gk20dec_sr_candidate_ledger.py` (commit `0f0482013c581c704147c2ec5726ea163df13694`) and publisher workflow `.github/workflows/publish-gk20dec-sr-candidate-ledger.yml` (commit `1fe0de62dda17e891422a59705c88d9ab2c2599d`). Publisher run [50776044638](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776044638) downloads the page extraction, validates 100/150/150/150 numbering, requires exactly four parsed choices for each SR-3/SR-4 question (including recovered SR-4 Q104), and commits:
+Added deterministic builder `scripts/build_gk20dec_sr_candidate_ledger.py` (commit `0f0482013c581c704147c2ec5726ea163df13694`) and publisher workflow `.github/workflows/publish-gk20dec-sr-candidate-ledger.yml` (commit `1fe0de62dda17e891422a59705c88d9ab2c2599d`). The publisher workflow validates 100/150/150/150 numbering, requires exactly four parsed choices for each SR-3/SR-4 question (including recovered SR-4 Q104), and commits:
 - `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json`
 - `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv`
 
@@ -58,7 +58,7 @@ Hindi explanatory drafts cover only the shared GK Q1–40 in SR-3 and SR-4 (80 p
 
 ## Handoff — next exact steps
 
-1. Confirm publisher run [50776044638](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776044638) succeeded and verify the 550-row JSON/index have been committed.
+1. Confirm successful publisher runs [50776209073](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776209073) and [50776654616](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776654616); verify the 550-row JSON/index exist on main.
 2. Reconcile SR-2's 149 non-deleted final-key options and locate SR-1's final key if RPSC published one.
 3. Review each source page against each candidate stem/options; repair OCR, especially Hindi text in SR-1/SR-2 and the recovered SR-4 Q104.
 4. Write and fact-check Hindi answers plus explanations for the remaining questions; no auto-generated boilerplate should be passed off as an explanation.
