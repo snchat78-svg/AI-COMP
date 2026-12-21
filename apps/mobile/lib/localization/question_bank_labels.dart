@@ -397,6 +397,12 @@ const Map<String, String> _questionBankHindiLabels = <String, String>{
   'Database Basics': 'डेटाबेस की मूल बातें',
   'Algorithms and Flowcharts': 'एल्गोरिदम एवं प्रवाह-चित्र',
   'File Types and Extensions': 'फाइल प्रकार एवं एक्सटेंशन',
+  'Social Life': 'सामाजिक जीवन एवं परंपराएँ',
+  'Other Major Lakes': 'अन्य प्रमुख झीलें',
+  'Medicinal Plants': 'औषधीय पौधे',
+  'Princely States and Thikanas': 'रियासतें एवं ठिकाने',
+  'Folk Theatre': 'लोक नाट्य',
+  'Biology': 'जीव विज्ञान',
 };
 
 String questionBankHindiLabel(String value) {
