@@ -1,3 +1,13 @@
+## 2026-12-21 — GK 20 Dec SR 1–5 intake started
+
+- Main-branch source tree contains four matching PDFs: `docs/sources/1. rpsc gk 20 Dec 2026.pdf`, `2. gk  RPSC 20 Dec 2026.pdf`, `3. gk 20 dec 26.pdf`, and `4.gk 20 Dec 26 .pdf`. Sizes: 19,189,887; 11,839,856; 1,119,901; 1,173,547 bytes respectively.
+- No SR-5 PDF was found in `docs/sources/`. Do not fabricate SR-5 records; locate/attach the missing source.
+- Added page-wise Hindi+English extraction workflow `.github/workflows/extract-gk-20-dec-sr-papers.yml`; commits `f534b059aab49da9bff47f7a94bce2f328655987` and `5ea95ff99836386e0e2c218e26bfcd593470c4d6`. Runs: [50773223320](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320) and [50773300667](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773300667).
+- Added source inventory `docs/sources/GK_20_DEC_2026_SR_SERIES_MANIFEST.csv` and detailed audit `docs/study-notes/GK_20_DEC_2026_SR1_TO_SR5_INGESTION_AUDIT_2026-12-21.md`.
+- At this checkpoint the extraction workflow is running; page totals, SHA-256 values, actual cover identities and question counts are not yet established. No SR question candidate, answer, explanation or topic mapping has been written.
+- Keep the existing 250 prior RPSC candidates in review-only status. This new intake must also remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`, and excluded from Quiz/verified history until every paper, key, transcription and mapping passes review. Filename alone is not official-origin proof.
+- **Resume:** inspect the extraction artifacts for every page of SR-1 to SR-4; establish exam metadata and exact Q counts; transcribe all questions/options; cross-check embedded answer keys; produce Hindi answers/explanations; map into existing canonical topics and deduplicate; locate SR-5; only then wire the reviewed candidate assets into the current Previous Exam candidate lane.
+
 ## Latest completion status — 2026-12-20 (250 PYQ source records mapped and mobile offline lane wired)
 
 - The bundled mobile candidate asset has 250/250 questions with full Hindi learner-facing stems, all four answer choices, model-key answer option, exam/year/paper/question number/PDF page/source reference, a canonical primary topic concept, and the related topic links where supported.
