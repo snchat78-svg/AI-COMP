@@ -1,3 +1,15 @@
+## 2026-12-21 — GK 20 Dec SR series candidate intake
+
+- Four supplied source PDFs extracted as 156 pages and 550 question appearances: SR-1 ASO 100; SR-2 Veterinary Officer 150; SR-3 Lecturer Shalakya Tantra 150; SR-4 Lecturer Swasthvritta 150. SR-5 remains missing from `docs/sources/`.
+- Source hashes, exact inventory and answer-key limitations are in `docs/sources/GK_20_DEC_2026_SR_SERIES_MANIFEST.csv`.
+- Page extraction workflow `.github/workflows/extract-gk-20-dec-sr-papers.yml`; successful run [50773223320](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320), artifact [17425906254](https://github.com/snchat78-svg/AI-COMP/actions/runs/50773223320/artifacts/17425906254).
+- Candidate builder `scripts/build_gk20dec_sr_candidate_ledger.py` and publisher workflow `.github/workflows/publish-gk20dec-sr-candidate-ledger.yml`; successful publisher [50776209073](https://github.com/snchat78-svg/AI-COMP/actions/runs/50776209073), candidate commit [f82a337](https://github.com/snchat78-svg/AI-COMP/commit/f82a3377ac8fa9e3ad6739517c9c0b6e9ef52419).
+- Candidate files: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json` and `GK_20_DEC_2026_SR1_TO_SR4_QUESTION_INDEX.csv`. All 550 have stable source IDs and PDF page/question number/SHA-256 evidence. SR-3/SR-4 have four parsed options each; SR-1/SR-2 are OCR blocks awaiting Hindi correction and options segmentation.
+- Review-only boundaries remain strict. 80 Hindi explanatory draft appearances (shared GK Q1–40 in both Lecturer papers); other explanations are pending. SR-1 model key only; SR-2 final-key reconciliation pending with Q25 deleted; SR-3 final key covers 150; SR-4 final key covers 149 with Q139 deleted. None are live Previous Exam verified questions or Quiz eligible.
+- Full audit: `docs/study-notes/GK_20_DEC_2026_SR1_TO_SR5_INGESTION_AUDIT_2026-12-21.md`. Continuity and backlog updated. This work is source intake and review-candidate staging, not completion of independent question review or learner-facing import.
+
+**Next:** verify regenerated candidate JSON after explanation-count correction; reconcile answer keys; proofread OCR and translate/segment SR-1/SR-2; complete all Hindi explanations and topic mapping; locate SR-5; implement the separate review-only Previous Exam lane without loosening verified-history gates.
+
 ## Latest completion status — 2026-12-20 (250 PYQ source records mapped and mobile offline lane wired)
 
 - The bundled mobile candidate asset has 250/250 questions with full Hindi learner-facing stems, all four answer choices, model-key answer option, exam/year/paper/question number/PDF page/source reference, a canonical primary topic concept, and the related topic links where supported.
