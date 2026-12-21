@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-21",
+  "description": "SR-8 Subject Knowledge Q61–Q70 Hindi review-only candidates with four Hindi options, RPSC official final-key answers, Hindi explanation drafts and source PDF pages.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q061",
+      "concept_id": "candidate.ayurveda.stree_roga.anapatya_vandhya_sadhya",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "वंध्यत्व एवं प्रजनन स्वास्थ्य",
+      "canonical_subtopic": "अनपत्या वंध्या की साध्यता",
+      "question_number": 61,
+      "question_text_hi": "आचार्य हारीत के अनुसार अनपत्या वंध्या किस प्रकार की मानी गई है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साध्य"
+        },
+        {
+          "key": "2",
+          "text": "कष्टसाध्य"
+        },
+        {
+          "key": "3",
+          "text": "याप्य"
+        },
+        {
+          "key": "4",
+          "text": "असाध्य"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — साध्य",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 22,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 61",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 61, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "हारीत के वंध्यत्व-वर्गीकरण में अनपत्या को उपचार से साध्य माना गया है। अनपत्या का आशय ऐसी स्त्री से है जिसे अभी संतान नहीं हुई है। यह पारंपरिक ग्रंथों का रोग-पूर्वानुमान वर्गीकरण है; वास्तविक बांझपन/गर्भधारण संबंधी स्थिति का आधुनिक चिकित्सकीय मूल्यांकन अलग से आवश्यक होता है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.wiidrj.com/_files/ugd/622008_c3288c3142af4cf295bfbdeac07173b2.pdf#page=22",
+        "https://jssayurvedacollege.org/pdfs/17-Ayurvedic-Management-of-Unexplained-Fertility-Case-Study.pdf#page=3"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q062",
+      "concept_id": "candidate.ayurveda.stree_roga.sharangadhara_stridosha",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "स्त्रीरोगों के शास्त्रीय वर्गीकरण",
+      "canonical_subtopic": "शार्ङ्गधर द्वारा वर्णित स्त्रीदोष",
+      "question_number": 62,
+      "question_text_hi": "शार्ङ्गधर द्वारा वर्णित स्त्रीदोष-व्याधियों के तीन प्रकारों में निम्नलिखित में से किसका उल्लेख मिलता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अदक्षपुरुषोत्पन्न"
+        },
+        {
+          "key": "2",
+          "text": "भूताभिपन्न"
+        },
+        {
+          "key": "3",
+          "text": "स्कन्दग्रह"
+        },
+        {
+          "key": "4",
+          "text": "अजगल्ली"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अदक्षपुरुषोत्पन्न",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 23,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 62",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 62, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी में ‘अदक्षपुरुषोत्पन्न’ (विकल्प 1) सही दिया गया है। यह प्रश्न शार्ङ्गधर के स्त्रीदोष-वर्गीकरण से संबंधित पाठ-स्मरण प्रश्न है। इस विशिष्ट तीन-प्रकार वाली सूची का मूल ग्रंथ-पाठ स्वतंत्र रूप से पुनः मिलाना बाकी है; इसलिए रिकॉर्ड को समीक्षा-लंबित रखा गया है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q063",
+      "concept_id": "candidate.ayurveda.stree_roga.kaphaja_yonikanda",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "योनि व्याधियाँ (Yonivyapada)",
+      "canonical_subtopic": "कफज योनिकन्द",
+      "question_number": 63,
+      "question_text_hi": "‘नीलपुष्प-प्रतिकाशम्’ (नीले पुष्प के समान दिखाई देना) किस प्रकार के योनिकन्द में पाया जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पित्तज"
+        },
+        {
+          "key": "2",
+          "text": "वातज"
+        },
+        {
+          "key": "3",
+          "text": "कफज"
+        },
+        {
+          "key": "4",
+          "text": "वात-कफज"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कफज",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 23,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 63",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 63, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "‘नीलपुष्प-प्रतिकाशम्’ का अर्थ नीले फूल के समान रूप या रंग है। RPSC की अंतिम उत्तर-कुंजी में इस लक्षण को कफज योनिकन्द से जोड़ा गया है, इसलिए विकल्प 3 सही है। इस विशिष्ट लक्षण का मूल संहिता-संदर्भ और पाठांतर की स्वतंत्र जाँच अभी बाकी है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q064",
+      "concept_id": "candidate.ayurveda.stree_roga.yoni_arsha",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "योनि व्याधियाँ (Yonivyapada)",
+      "canonical_subtopic": "योन्यर्श",
+      "question_number": 64,
+      "question_text_hi": "‘ते तु योनिमुपघ्नन्त्यार्तवं च’ यह कथन किस रोग से संबंधित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "योन्यर्श"
+        },
+        {
+          "key": "2",
+          "text": "योनिकन्द"
+        },
+        {
+          "key": "3",
+          "text": "योनिव्यापद"
+        },
+        {
+          "key": "4",
+          "text": "अर्बुद"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — योन्यर्श",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 23,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 64",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 64, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी इस कथन का संबंध योन्यर्श से बताती है। श्लोकांश में योनि तथा आर्तव पर प्रतिकूल प्रभाव/उपद्रव का संकेत है। मूल श्लोक का पूरा प्रसंग और अध्याय-संदर्भ स्वतंत्र रूप से सत्यापित किया जाना शेष है, इसलिए व्याख्या को अभी प्रारूप माना गया है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q065",
+      "concept_id": "candidate.ayurveda.stree_roga.abhighataja_stana_vidradhi",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "स्तनरोग",
+      "canonical_subtopic": "अभिघातज स्तनविद्रधि",
+      "question_number": 65,
+      "question_text_hi": "अभिघातज प्रकार के स्तनविद्रधि में निम्नलिखित में से कौन-से विशेष लक्षण बताए गए हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तीव्र स्तनशूल एवं तोद"
+        },
+        {
+          "key": "2",
+          "text": "स्तनव्रण एवं स्राव"
+        },
+        {
+          "key": "3",
+          "text": "स्तनव्रण एवं वेदना"
+        },
+        {
+          "key": "4",
+          "text": "ज्वर, तृष्णा एवं दाह"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ज्वर, तृष्णा एवं दाह",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 24,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 65",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 65, PDF पृष्ठ 24",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=24",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अभिघातज स्तनविद्रधि आघात से संबंधित शास्त्रीय वर्णन है। RPSC की अंतिम कुंजी इसके विशेष लक्षण के रूप में ज्वर, तृष्णा और दाह (विकल्प 4) चुनती है। अन्य विकल्पों में स्थानीय दर्द या व्रण-स्राव के लक्षण हैं, पर इस प्रश्न में पूछे गए विशेष लक्षणों का सही समूह अंतिम कुंजी के अनुसार विकल्प 4 है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q066",
+      "concept_id": "candidate.ayurveda.stree_roga.pittaja_stana_vidradhi",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "स्तनरोग",
+      "canonical_subtopic": "पित्तज स्तनविद्रधि",
+      "question_number": 66,
+      "question_text_hi": "‘क्षिप्रोत्त्थानप्रपाकश्च’ यह लक्षण किस प्रकार के स्तनविद्रधि में पाया जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वातज"
+        },
+        {
+          "key": "2",
+          "text": "पित्तज"
+        },
+        {
+          "key": "3",
+          "text": "अभिघातज"
+        },
+        {
+          "key": "4",
+          "text": "रक्तज"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — पित्तज",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 24,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 66",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 66, PDF पृष्ठ 24",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=24",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "‘क्षिप्र’ का अर्थ शीघ्र और ‘प्रपाक’ का अर्थ शीघ्र पकना/पक्व होना है। उष्णता और पित्त-प्रधानता के कारण पित्तज प्रकार में शीघ्र पकने का लक्षण बताया जाता है। इसलिए विकल्प 2 (पित्तज) सही है; यह आयुर्वेदिक रोग-वर्गीकरण की शब्दावली है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q067",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.vagbhata_emergency_uttarabasti",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "प्रसूति तंत्र",
+      "canonical_subtopic": "ऋतुकाल के बाहर आपातकालीन उत्तरबस्ति",
+      "question_number": 67,
+      "question_text_hi": "आपातकालीन अवस्था में ऋतुकाल के अतिरिक्त भी उत्तरबस्ति दी जा सकती है—यह मत किस आचार्य ने बताया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आचार्य काश्यप"
+        },
+        {
+          "key": "2",
+          "text": "आचार्य वाग्भट"
+        },
+        {
+          "key": "3",
+          "text": "आचार्य सुश्रुत"
+        },
+        {
+          "key": "4",
+          "text": "आचार्य चरक"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — आचार्य वाग्भट",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 24,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 67",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 67, PDF पृष्ठ 24",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=24",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "आचार्य वाग्भट ने अत्यायिक (आपातकालीन) अवस्था में ऋतुकाल के अतिरिक्त भी उत्तरबस्ति देने का अपवाद बताया है। सामान्य काल-निर्धारण और आपातकालीन अपवाद को अलग-अलग याद रखना चाहिए। यह शास्त्रीय प्रक्रिया-विवरण है, आधुनिक उपचार-निर्देश नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://jaims.in/jaims/article/download/2422/3407/#page=4"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q068",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.uttarabasti_kwatha_dose_female",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "प्रसूति तंत्र",
+      "canonical_subtopic": "उत्तरबस्ति में क्वाथ की मात्रा",
+      "question_number": 68,
+      "question_text_hi": "आचार्य सुश्रुत के अनुसार स्त्रियों में गर्भाशय-शुद्धि के लिए उत्तरबस्ति में क्वाथ का प्रमाण कितना है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1 पल"
+        },
+        {
+          "key": "2",
+          "text": "1 प्रकुञ्च"
+        },
+        {
+          "key": "3",
+          "text": "1 प्रसृत"
+        },
+        {
+          "key": "4",
+          "text": "2 प्रसृत"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 2 प्रसृत",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 25,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 68",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 68, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=25",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सुश्रुत के उत्तरबस्ति-विधान में स्त्री के लिए क्वाथ की मात्रा सामान्यतः एक प्रसृत तथा गर्भाशय-शुद्धि के प्रयोजन से दोगुनी, अर्थात दो प्रसृत बताई गई है। इसलिए विकल्प 4 सही है। यह प्राचीन ग्रंथ में वर्णित मात्रा है; उत्तरबस्ति जैसी प्रक्रिया केवल प्रशिक्षित चिकित्सक द्वारा चिकित्सकीय निर्णय और उचित सुरक्षा व्यवस्था में ही की जा सकती है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/susruta/4/37?lang=en",
+        "https://jaims.in/jaims/article/download/2422/3407/#page=4"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q069",
+      "concept_id": "candidate.ayurveda.shalya.mandalagra_shastra_length",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "शल्य तंत्र एवं यंत्र-शस्त्र",
+      "canonical_subtopic": "मण्डलाग्र शस्त्र की लंबाई",
+      "question_number": 69,
+      "question_text_hi": "मण्डलाग्र शस्त्र की लंबाई कितनी होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "8 अंगुल"
+        },
+        {
+          "key": "2",
+          "text": "10 अंगुल"
+        },
+        {
+          "key": "3",
+          "text": "4 अंगुल"
+        },
+        {
+          "key": "4",
+          "text": "6 अंगुल"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 6 अंगुल",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 25,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 69",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 69, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=25",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी में मण्डलाग्र शस्त्र की लंबाई 6 अंगुल (विकल्प 4) दी गई है। शल्य-तंत्र में शस्त्रों की माप अंगुल-प्रमाण से बताई जाती है। इस विशिष्ट उपकरण-माप को मूल सुश्रुत-पाठ से स्वतंत्र रूप से मिलाना बाकी है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q070",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.yogaratnakara_contraception_reference",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "प्रसूति तंत्र एवं गर्भनिरोध",
+      "canonical_subtopic": "पारंपरिक गर्भनिरोधक उपायों का ग्रंथ-स्रोत",
+      "question_number": 70,
+      "question_text_hi": "‘तैलाविलं सैन्धवखण्डमादौ निधाय ____ योनिमध्ये’—यह पारंपरिक गर्भनिरोधक उपाय किस आचार्य/ग्रंथ में वर्णित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भावप्रकाश"
+        },
+        {
+          "key": "2",
+          "text": "काश्यप"
+        },
+        {
+          "key": "3",
+          "text": "योगरत्नाकर"
+        },
+        {
+          "key": "4",
+          "text": "सुश्रुत"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — योगरत्नाकर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 25,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 70",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 70, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=25",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी इस उद्धरण का स्रोत योगरत्नाकर (विकल्प 3) बताती है। प्रश्न में तेल और सैन्धव-खण्ड के उपयोग का ऐतिहासिक ग्रंथ-संदर्भ पूछा गया है। यह प्राचीन पाठ्य-विवरण है, प्रभावशीलता या सुरक्षा का आधुनिक प्रमाण नहीं; इसे गर्भनिरोध के व्यावहारिक तरीके के रूप में नहीं अपनाना चाहिए।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    }
+  ]
+}
