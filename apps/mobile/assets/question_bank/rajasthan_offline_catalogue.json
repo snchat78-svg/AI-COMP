@@ -561,6 +561,10 @@
             {
               "label": "भूजल संरक्षण एवं जल जीवन मिशन",
               "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan"
+            },
+            {
+              "label": "अन्य प्रमुख झीलें",
+              "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_major_lakes"
             }
           ]
         },
