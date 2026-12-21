@@ -59,3 +59,12 @@ Reference pages / key documents located during this checkpoint:
 8. Only after validation, wire the reviewed Hindi records into the distinct Previous Paper review-candidate lane; do not change verified-history or Quiz eligibility gates. Update mobile tests and this checkpoint after each completed batch.
 
 **No live database write or verified-question promotion occurred in this extraction phase.**
+
+
+## No-omission tracker added (2026-12-21)
+
+The 600-row checklist is maintained at `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv`. It contains a unique ID for every expected booklet question and verifies the SR-8 40/110 and SR-9 50/100 splits. Run `python scripts/validate_gk20dec_sr6_to_sr10_tracker.py` from the repository root to assert all 600 question numbers exist exactly once. The initial page map for SR-8 GK Q1–40 maps those questions to PDF pp.1–16. All rows remain `NOT_IMPORTED`; this checklist is not learner-facing question content.
+
+The extractor is now configured to preserve `all_pages.txt`, page-index CSV and manifest in Git after the Actions run. Persistence run [50824026623](https://github.com/snchat78-svg/AI-COMP/actions/runs/50824026623) was still in progress at the last checkpoint; verify that it succeeds and the raw-extraction folder appears before treating this persistence enhancement as complete.
+
+Quality review also caught and corrected a contradictory shared SR-3/SR-4 GK Q38 explanation, supported by Census 2011 district shares: Sri Ganganagar 36.6% and Dungarpur 3.8% (highest/lowest respectively). Source: https://openindiadata.org/rajasthan/sc-population-share. The draft remains review-pending.
