@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 250 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 290 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(250));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(250));
+    expect(items, hasLength(290));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(290));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -22,6 +22,24 @@ void main() {
     );
     expect(items.where((item) => item.examName.contains('Senior Teacher')), hasLength(100));
     expect(items.where((item) => item.examName.contains('Junior Legal Officer')), hasLength(150));
+  });
+
+  test('SR-8 Q1-Q40 are Hindi, four-option, final-key review-only candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr8 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-8-Q')).toList();
+
+    expect(sr8, hasLength(40));
+    expect(sr8.map((item) => item.questionNumber).toSet(), hasLength(40));
+    expect(sr8.every((item) => item.questionTextHindi.isNotEmpty), isTrue);
+    expect(sr8.every((item) => item.optionsHindi.length == 4), isTrue);
+    expect(sr8.every((item) => item.optionsHindi.every((option) => option.text.isNotEmpty)), isTrue);
+    expect(sr8.every((item) => item.answerInHindi.isNotEmpty), isTrue);
+    expect(sr8.every((item) => item.explanationHindi?.isNotEmpty == true), isTrue);
+    expect(sr8.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28'), isTrue);
+    expect(sr8.every((item) =>
+        item.reviewStatus == 'NEEDS_REVIEW' &&
+        item.previousYearPaperLane == 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+        item.liveDatabaseWrite == false), isTrue);
   });
 
   test('English-section candidates preserve original English questions and all options', () async {
