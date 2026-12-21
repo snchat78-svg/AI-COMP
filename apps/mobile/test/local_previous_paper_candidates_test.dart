@@ -34,6 +34,7 @@ void main() {
     expect(sr8.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(sr8.every((item) => item.optionsHindi.every((option) => option.text.isNotEmpty)), isTrue);
     expect(sr8.every((item) => item.answerInHindi.isNotEmpty), isTrue);
+    expect(sr8.every((item) => item.answerReviewFlag.isEmpty), isTrue);
     expect(sr8.every((item) => item.explanationHindi?.isNotEmpty == true), isTrue);
     expect(sr8.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28'), isTrue);
     expect(sr8.every((item) =>
