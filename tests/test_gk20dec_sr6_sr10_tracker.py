@@ -67,3 +67,21 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_40_are_imported():
 
     other_sources = [row for row in _rows() if row["source_id"] != "SR-8"]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in other_sources)
+
+
+def test_sr8_all_150_answers_match_the_recorded_final_key():
+    import json
+
+    key_path = ROOT / "docs/sources/manual-paper-intake/answer-keys/SR8_PRASOOTI_TANTRA_FINAL_KEY_2026-10-28.json"
+    key = json.loads(key_path.read_text(encoding="utf-8"))
+    records = key["records"]
+    assert key["total_questions"] == key["answered_questions"] == 150
+    assert key["deleted_questions"] == []
+    assert [item["question_number"] for item in records] == list(range(1, 151))
+
+    app_path = ROOT / "apps/mobile/assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json"
+    app = json.loads(app_path.read_text(encoding="utf-8"))
+    answers = {item["question_number"]: item["correct_option_number"] for item in records}
+    for item in app["items"]:
+        assert answers[item["question_number"]] == item["model_key_option_number"]
+        assert item["answer_key_status"] == "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28"
