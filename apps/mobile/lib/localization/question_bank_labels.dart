@@ -402,7 +402,6 @@ const Map<String, String> _questionBankHindiLabels = <String, String>{
   'Medicinal Plants': 'औषधीय पौधे',
   'Princely States and Thikanas': 'रियासतें एवं ठिकाने',
   'Folk Theatre': 'लोक नाट्य',
-  'Biology': 'जीव विज्ञान',
 };
 
 String questionBankHindiLabel(String value) {
