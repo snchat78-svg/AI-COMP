@@ -1791,3 +1791,12 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 - Backend run [49463908124](https://github.com/snchat78-svg/AI-COMP/actions/runs/49463908124) on commit `0b152ba6` reported 739 passed / 3 failed. All three failures were stale `181` concept/coverage-row assertions in `tests/test_rajasthan_offline_library_bundle.py`; no runtime/API/database behavior failed.
 - Updated assertions to 188 catalogue/CSV concept rows. Seven new supplementary concepts have `seed_candidates_in_git=0` because their Q&A drafts are held in the source-specific offline asset rather than core seed rows; the ledger therefore has 147 positive seed rows and 41 zero core-seed rows, with the existing core seed-reference sum unchanged at 1,622.
 - Latest offline asset and app code are unchanged in this corrective commit; Flutter analysis is checked separately on the preceding app-code SHA.
+
+
+## 2026-12-21 — GK 20 Dec SR-6–SR-10 extraction intake
+
+- Source extraction workflow [50815465448](https://github.com/snchat78-svg/AI-COMP/actions/runs/50815465448) succeeded; artifact [17444871082](https://github.com/snchat78-svg/AI-COMP/actions/runs/50815465448/artifacts/17444871082) verified.
+- 5 papers / 164 PDF pages / 600 expected paper-question appearances: SR-6 SI GK & GS 100; SR-7 Senior Teacher GK Group-A 100; SR-8 Ayurveda Lecturer 40 GK + 110 subject; SR-9 Junior Chemist 50 GK + 100 chemistry; SR-10 Lecturer & Coach GK Group-D 100.
+- Full source SHA-256, extraction quality, key provenance and resume sequence: [SR-6–SR-10 extraction audit](study-notes/GK_20_DEC_2026_SR6_TO_SR10_EXTRACTION_AUDIT_2026-12-21.md).
+- Extraction only; none of the 600 is yet an app-imported complete Hindi question. Existing 250 bundle remains unchanged. Do not import raw/noisy OCR or present model-key answers as final.
+- **Next:** question-by-question Hindi transcription + four options + answer-key reconciliation + Hindi explanations + canonical topic mapping + count/duplicate tests, followed by the separate Previous Paper review-candidate lane.
