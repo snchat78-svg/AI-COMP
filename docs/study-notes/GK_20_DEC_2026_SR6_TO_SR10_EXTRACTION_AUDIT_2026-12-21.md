@@ -73,3 +73,6 @@ Quality review also caught and corrected a contradictory shared SR-3/SR-4 GK Q38
 ## Artifact persistence recovery workflow
 
 The prior extractor's persistence copy step failed on a folder-name mismatch after the 164-page extraction and artifact upload had succeeded. Added `.github/workflows/persist-gk-sr6-sr10-extraction.yml` to download that already-successful artifact from run `50824026623` (artifact `17448146530`) and commit the five page-indexed text files, manifest and page-index CSV into `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR6_TO_SR10/`. This recovery reuses the completed artifact and does not rerun OCR. Workflow trigger is this audit update; verify run success and resulting commit before marking raw text persistence complete.
+
+
+Persistence retry note: previous recovery attempt successfully downloaded/extracted the artifact and staged all 7 source files, but its push was rejected because two workflow runs raced with concurrent main-branch commits. The recovery workflow now serializes runs and rebases onto latest main before committing. This audit change triggers a retry; verify the new run's result.
