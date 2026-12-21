@@ -13,6 +13,10 @@ permissions:
   contents: write
   actions: read
 
+concurrency:
+  group: gk-sr6-sr10-source-persistence
+  cancel-in-progress: false
+
 jobs:
   persist:
     runs-on: ubuntu-latest
@@ -49,6 +53,11 @@ jobs:
           done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
           git add "$target"
+          if git diff --cached --quiet; then
+            echo "Extracted source text is already current."
+            exit 0
+          fi
           git commit -m "Persist GK SR-6 to SR-10 extracted source text"
           git push
