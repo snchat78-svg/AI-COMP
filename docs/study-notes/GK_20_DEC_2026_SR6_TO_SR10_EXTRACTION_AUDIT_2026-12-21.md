@@ -68,3 +68,8 @@ The 600-row checklist is maintained at `docs/sources/manual-paper-intake/GK_20_D
 The extractor is now configured to preserve `all_pages.txt`, page-index CSV and manifest in Git after the Actions run. Persistence run [50824026623](https://github.com/snchat78-svg/AI-COMP/actions/runs/50824026623) was still in progress at the last checkpoint; verify that it succeeds and the raw-extraction folder appears before treating this persistence enhancement as complete.
 
 Quality review also caught and corrected a contradictory shared SR-3/SR-4 GK Q38 explanation, supported by Census 2011 district shares: Sri Ganganagar 36.6% and Dungarpur 3.8% (highest/lowest respectively). Source: https://openindiadata.org/rajasthan/sc-population-share. The draft remains review-pending.
+
+
+## Artifact persistence recovery workflow
+
+The prior extractor's persistence copy step failed on a folder-name mismatch after the 164-page extraction and artifact upload had succeeded. Added `.github/workflows/persist-gk-sr6-sr10-extraction.yml` to download that already-successful artifact from run `50824026623` (artifact `17448146530`) and commit the five page-indexed text files, manifest and page-index CSV into `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR6_TO_SR10/`. This recovery reuses the completed artifact and does not rerun OCR. Workflow trigger is this audit update; verify run success and resulting commit before marking raw text persistence complete.
