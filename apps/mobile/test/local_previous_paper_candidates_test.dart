@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 310 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 320 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(310));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(310));
+    expect(items, hasLength(320));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(320));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -76,6 +76,31 @@ void main() {
             item.candidateId.startsWith('GK20DEC26-SR-8-Q') &&
             item.questionNumber >= 51 &&
             item.questionNumber <= 60)
+        .toList();
+
+    expect(sr8Subject, hasLength(10));
+    expect(sr8Subject.map((item) => item.questionNumber).toSet(), hasLength(10));
+    expect(sr8Subject.every((item) => item.subject == 'आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग'), isTrue);
+    expect(sr8Subject.every((item) => item.questionTextHindi.isNotEmpty), isTrue);
+    expect(sr8Subject.every((item) => item.optionsHindi.length == 4), isTrue);
+    expect(sr8Subject.every((item) => item.optionsHindi.every((option) => option.text.isNotEmpty)), isTrue);
+    expect(sr8Subject.every((item) => item.answerInHindi.isNotEmpty), isTrue);
+    expect(sr8Subject.every((item) => item.explanationHindi?.isNotEmpty == true), isTrue);
+    expect(sr8Subject.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28'), isTrue);
+    expect(sr8Subject.every((item) =>
+        item.reviewStatus == 'NEEDS_REVIEW' &&
+        item.previousYearPaperLane == 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+        item.liveDatabaseWrite == false), isTrue);
+  });
+
+
+  test('SR-8 subject Q61-Q70 are Hindi four-option final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr8Subject = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-8-Q') &&
+            item.questionNumber >= 61 &&
+            item.questionNumber <= 70)
         .toList();
 
     expect(sr8Subject, hasLength(10));
