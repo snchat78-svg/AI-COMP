@@ -1,0 +1,1548 @@
+{
+  "series": "GK 20 Dec 2026 — SR 6–10",
+  "extraction_commit": "1f9b47f6388f79aca3ff89008c576937438db1d5",
+  "available_sources": [
+    {
+      "source_id": "SR-6",
+      "path": "6.gk gs rpse 20 Dec 26.pdf",
+      "file_name": "6.gk gs rpse 20 Dec 26.pdf",
+      "status": "EXTRACTED",
+      "size_bytes": 24766969,
+      "sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "pdf_pages": 32,
+      "rendered_images": 32,
+      "total_selected_text_characters": 62792,
+      "pages": [
+        {
+          "pdf_page": 1,
+          "method": "embedded-text",
+          "text_layer_characters": 2878,
+          "ocr_characters": 0,
+          "selected_characters": 2878,
+          "rendered_image": "sr-6/page-images/page-01.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 2,
+          "method": "embedded-text",
+          "text_layer_characters": 2004,
+          "ocr_characters": 0,
+          "selected_characters": 2004,
+          "rendered_image": "sr-6/page-images/page-02.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 3,
+          "method": "embedded-text",
+          "text_layer_characters": 1662,
+          "ocr_characters": 0,
+          "selected_characters": 1662,
+          "rendered_image": "sr-6/page-images/page-03.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 4,
+          "method": "embedded-text",
+          "text_layer_characters": 1847,
+          "ocr_characters": 0,
+          "selected_characters": 1847,
+          "rendered_image": "sr-6/page-images/page-04.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 5,
+          "method": "embedded-text",
+          "text_layer_characters": 2470,
+          "ocr_characters": 0,
+          "selected_characters": 2470,
+          "rendered_image": "sr-6/page-images/page-05.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 6,
+          "method": "embedded-text",
+          "text_layer_characters": 1820,
+          "ocr_characters": 0,
+          "selected_characters": 1820,
+          "rendered_image": "sr-6/page-images/page-06.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 7,
+          "method": "embedded-text",
+          "text_layer_characters": 2257,
+          "ocr_characters": 0,
+          "selected_characters": 2257,
+          "rendered_image": "sr-6/page-images/page-07.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 8,
+          "method": "embedded-text",
+          "text_layer_characters": 2433,
+          "ocr_characters": 0,
+          "selected_characters": 2433,
+          "rendered_image": "sr-6/page-images/page-08.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 9,
+          "method": "embedded-text",
+          "text_layer_characters": 2180,
+          "ocr_characters": 0,
+          "selected_characters": 2180,
+          "rendered_image": "sr-6/page-images/page-09.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 10,
+          "method": "embedded-text",
+          "text_layer_characters": 1901,
+          "ocr_characters": 0,
+          "selected_characters": 1901,
+          "rendered_image": "sr-6/page-images/page-10.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 11,
+          "method": "embedded-text",
+          "text_layer_characters": 1777,
+          "ocr_characters": 0,
+          "selected_characters": 1777,
+          "rendered_image": "sr-6/page-images/page-11.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 12,
+          "method": "embedded-text",
+          "text_layer_characters": 2102,
+          "ocr_characters": 0,
+          "selected_characters": 2102,
+          "rendered_image": "sr-6/page-images/page-12.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 13,
+          "method": "embedded-text",
+          "text_layer_characters": 1828,
+          "ocr_characters": 0,
+          "selected_characters": 1828,
+          "rendered_image": "sr-6/page-images/page-13.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 14,
+          "method": "embedded-text",
+          "text_layer_characters": 2007,
+          "ocr_characters": 0,
+          "selected_characters": 2007,
+          "rendered_image": "sr-6/page-images/page-14.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 15,
+          "method": "embedded-text",
+          "text_layer_characters": 1654,
+          "ocr_characters": 0,
+          "selected_characters": 1654,
+          "rendered_image": "sr-6/page-images/page-15.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 16,
+          "method": "embedded-text",
+          "text_layer_characters": 2064,
+          "ocr_characters": 0,
+          "selected_characters": 2064,
+          "rendered_image": "sr-6/page-images/page-16.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 17,
+          "method": "embedded-text",
+          "text_layer_characters": 1416,
+          "ocr_characters": 0,
+          "selected_characters": 1416,
+          "rendered_image": "sr-6/page-images/page-17.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 18,
+          "method": "embedded-text",
+          "text_layer_characters": 1935,
+          "ocr_characters": 0,
+          "selected_characters": 1935,
+          "rendered_image": "sr-6/page-images/page-18.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 19,
+          "method": "embedded-text",
+          "text_layer_characters": 2327,
+          "ocr_characters": 0,
+          "selected_characters": 2327,
+          "rendered_image": "sr-6/page-images/page-19.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 20,
+          "method": "embedded-text",
+          "text_layer_characters": 2013,
+          "ocr_characters": 0,
+          "selected_characters": 2013,
+          "rendered_image": "sr-6/page-images/page-20.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 21,
+          "method": "embedded-text",
+          "text_layer_characters": 1727,
+          "ocr_characters": 0,
+          "selected_characters": 1727,
+          "rendered_image": "sr-6/page-images/page-21.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 22,
+          "method": "embedded-text",
+          "text_layer_characters": 1977,
+          "ocr_characters": 0,
+          "selected_characters": 1977,
+          "rendered_image": "sr-6/page-images/page-22.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 23,
+          "method": "embedded-text",
+          "text_layer_characters": 1950,
+          "ocr_characters": 0,
+          "selected_characters": 1950,
+          "rendered_image": "sr-6/page-images/page-23.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 24,
+          "method": "embedded-text",
+          "text_layer_characters": 2063,
+          "ocr_characters": 0,
+          "selected_characters": 2063,
+          "rendered_image": "sr-6/page-images/page-24.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 25,
+          "method": "embedded-text",
+          "text_layer_characters": 2152,
+          "ocr_characters": 0,
+          "selected_characters": 2152,
+          "rendered_image": "sr-6/page-images/page-25.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 26,
+          "method": "embedded-text",
+          "text_layer_characters": 1999,
+          "ocr_characters": 0,
+          "selected_characters": 1999,
+          "rendered_image": "sr-6/page-images/page-26.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 27,
+          "method": "embedded-text",
+          "text_layer_characters": 2150,
+          "ocr_characters": 0,
+          "selected_characters": 2150,
+          "rendered_image": "sr-6/page-images/page-27.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 28,
+          "method": "embedded-text",
+          "text_layer_characters": 2463,
+          "ocr_characters": 0,
+          "selected_characters": 2463,
+          "rendered_image": "sr-6/page-images/page-28.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 29,
+          "method": "embedded-text",
+          "text_layer_characters": 1965,
+          "ocr_characters": 0,
+          "selected_characters": 1965,
+          "rendered_image": "sr-6/page-images/page-29.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 30,
+          "method": "embedded-text",
+          "text_layer_characters": 1973,
+          "ocr_characters": 0,
+          "selected_characters": 1973,
+          "rendered_image": "sr-6/page-images/page-30.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 31,
+          "method": "embedded-text",
+          "text_layer_characters": 1737,
+          "ocr_characters": 0,
+          "selected_characters": 1737,
+          "rendered_image": "sr-6/page-images/page-31.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 32,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 60,
+          "ocr_characters": 61,
+          "selected_characters": 61,
+          "rendered_image": "sr-6/page-images/page-32.jpg",
+          "needs_visual_review": true
+        }
+      ]
+    },
+    {
+      "source_id": "SR-7",
+      "path": "docs/sources/7. gk RPSC 20 dec 26.pdf",
+      "file_name": "7. gk RPSC 20 dec 26.pdf",
+      "status": "EXTRACTED",
+      "size_bytes": 14901427,
+      "sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "pdf_pages": 24,
+      "rendered_images": 24,
+      "total_selected_text_characters": 71484,
+      "pages": [
+        {
+          "pdf_page": 1,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 7023,
+          "selected_characters": 7023,
+          "rendered_image": "sr-7/page-images/page-01.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 2,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2866,
+          "selected_characters": 2866,
+          "rendered_image": "sr-7/page-images/page-02.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 3,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2601,
+          "selected_characters": 2601,
+          "rendered_image": "sr-7/page-images/page-03.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 4,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2950,
+          "selected_characters": 2950,
+          "rendered_image": "sr-7/page-images/page-04.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 5,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2500,
+          "selected_characters": 2500,
+          "rendered_image": "sr-7/page-images/page-05.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 6,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3469,
+          "selected_characters": 3469,
+          "rendered_image": "sr-7/page-images/page-06.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 7,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3330,
+          "selected_characters": 3330,
+          "rendered_image": "sr-7/page-images/page-07.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 8,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3000,
+          "selected_characters": 3000,
+          "rendered_image": "sr-7/page-images/page-08.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 9,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3313,
+          "selected_characters": 3313,
+          "rendered_image": "sr-7/page-images/page-09.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 10,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2425,
+          "selected_characters": 2425,
+          "rendered_image": "sr-7/page-images/page-10.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 11,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2964,
+          "selected_characters": 2964,
+          "rendered_image": "sr-7/page-images/page-11.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 12,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3006,
+          "selected_characters": 3006,
+          "rendered_image": "sr-7/page-images/page-12.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 13,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2578,
+          "selected_characters": 2578,
+          "rendered_image": "sr-7/page-images/page-13.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 14,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3273,
+          "selected_characters": 3273,
+          "rendered_image": "sr-7/page-images/page-14.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 15,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3073,
+          "selected_characters": 3073,
+          "rendered_image": "sr-7/page-images/page-15.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 16,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3035,
+          "selected_characters": 3035,
+          "rendered_image": "sr-7/page-images/page-16.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 17,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3291,
+          "selected_characters": 3291,
+          "rendered_image": "sr-7/page-images/page-17.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 18,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2343,
+          "selected_characters": 2343,
+          "rendered_image": "sr-7/page-images/page-18.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 19,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2570,
+          "selected_characters": 2570,
+          "rendered_image": "sr-7/page-images/page-19.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 20,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3090,
+          "selected_characters": 3090,
+          "rendered_image": "sr-7/page-images/page-20.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 21,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3325,
+          "selected_characters": 3325,
+          "rendered_image": "sr-7/page-images/page-21.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 22,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3043,
+          "selected_characters": 3043,
+          "rendered_image": "sr-7/page-images/page-22.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 23,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2352,
+          "selected_characters": 2352,
+          "rendered_image": "sr-7/page-images/page-23.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 24,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 64,
+          "selected_characters": 64,
+          "rendered_image": "sr-7/page-images/page-24.jpg",
+          "needs_visual_review": true
+        }
+      ]
+    },
+    {
+      "source_id": "SR-8",
+      "path": "docs/sources/8. gk RPSC 20 dec 26.pdf",
+      "file_name": "8. gk RPSC 20 dec 26.pdf",
+      "status": "EXTRACTED",
+      "size_bytes": 1082243,
+      "sha256": "8ba9bd6779712f127b647b076d363066c08c45e697962e3afb3eca24a2823000",
+      "pdf_pages": 52,
+      "rendered_images": 52,
+      "total_selected_text_characters": 57432,
+      "pages": [
+        {
+          "pdf_page": 1,
+          "method": "embedded-text",
+          "text_layer_characters": 1096,
+          "ocr_characters": 0,
+          "selected_characters": 1096,
+          "rendered_image": "sr-8/page-images/page-01.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 2,
+          "method": "embedded-text",
+          "text_layer_characters": 1359,
+          "ocr_characters": 0,
+          "selected_characters": 1359,
+          "rendered_image": "sr-8/page-images/page-02.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 3,
+          "method": "embedded-text",
+          "text_layer_characters": 903,
+          "ocr_characters": 0,
+          "selected_characters": 903,
+          "rendered_image": "sr-8/page-images/page-03.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 4,
+          "method": "embedded-text",
+          "text_layer_characters": 826,
+          "ocr_characters": 0,
+          "selected_characters": 826,
+          "rendered_image": "sr-8/page-images/page-04.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 5,
+          "method": "embedded-text",
+          "text_layer_characters": 906,
+          "ocr_characters": 0,
+          "selected_characters": 906,
+          "rendered_image": "sr-8/page-images/page-05.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 6,
+          "method": "embedded-text",
+          "text_layer_characters": 1149,
+          "ocr_characters": 0,
+          "selected_characters": 1149,
+          "rendered_image": "sr-8/page-images/page-06.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 7,
+          "method": "embedded-text",
+          "text_layer_characters": 1448,
+          "ocr_characters": 0,
+          "selected_characters": 1448,
+          "rendered_image": "sr-8/page-images/page-07.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 8,
+          "method": "embedded-text",
+          "text_layer_characters": 1209,
+          "ocr_characters": 0,
+          "selected_characters": 1209,
+          "rendered_image": "sr-8/page-images/page-08.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 9,
+          "method": "embedded-text",
+          "text_layer_characters": 1754,
+          "ocr_characters": 0,
+          "selected_characters": 1754,
+          "rendered_image": "sr-8/page-images/page-09.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 10,
+          "method": "embedded-text",
+          "text_layer_characters": 1606,
+          "ocr_characters": 0,
+          "selected_characters": 1606,
+          "rendered_image": "sr-8/page-images/page-10.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 11,
+          "method": "embedded-text",
+          "text_layer_characters": 1083,
+          "ocr_characters": 0,
+          "selected_characters": 1083,
+          "rendered_image": "sr-8/page-images/page-11.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 12,
+          "method": "embedded-text",
+          "text_layer_characters": 811,
+          "ocr_characters": 0,
+          "selected_characters": 811,
+          "rendered_image": "sr-8/page-images/page-12.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 13,
+          "method": "embedded-text",
+          "text_layer_characters": 878,
+          "ocr_characters": 0,
+          "selected_characters": 878,
+          "rendered_image": "sr-8/page-images/page-13.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 14,
+          "method": "embedded-text",
+          "text_layer_characters": 1126,
+          "ocr_characters": 0,
+          "selected_characters": 1126,
+          "rendered_image": "sr-8/page-images/page-14.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 15,
+          "method": "embedded-text",
+          "text_layer_characters": 1257,
+          "ocr_characters": 0,
+          "selected_characters": 1257,
+          "rendered_image": "sr-8/page-images/page-15.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 16,
+          "method": "embedded-text",
+          "text_layer_characters": 1123,
+          "ocr_characters": 0,
+          "selected_characters": 1123,
+          "rendered_image": "sr-8/page-images/page-16.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 17,
+          "method": "embedded-text",
+          "text_layer_characters": 938,
+          "ocr_characters": 0,
+          "selected_characters": 938,
+          "rendered_image": "sr-8/page-images/page-17.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 18,
+          "method": "embedded-text",
+          "text_layer_characters": 1030,
+          "ocr_characters": 0,
+          "selected_characters": 1030,
+          "rendered_image": "sr-8/page-images/page-18.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 19,
+          "method": "embedded-text",
+          "text_layer_characters": 1015,
+          "ocr_characters": 0,
+          "selected_characters": 1015,
+          "rendered_image": "sr-8/page-images/page-19.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 20,
+          "method": "embedded-text",
+          "text_layer_characters": 1134,
+          "ocr_characters": 0,
+          "selected_characters": 1134,
+          "rendered_image": "sr-8/page-images/page-20.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 21,
+          "method": "embedded-text",
+          "text_layer_characters": 1129,
+          "ocr_characters": 0,
+          "selected_characters": 1129,
+          "rendered_image": "sr-8/page-images/page-21.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 22,
+          "method": "embedded-text",
+          "text_layer_characters": 893,
+          "ocr_characters": 0,
+          "selected_characters": 893,
+          "rendered_image": "sr-8/page-images/page-22.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 23,
+          "method": "embedded-text",
+          "text_layer_characters": 921,
+          "ocr_characters": 0,
+          "selected_characters": 921,
+          "rendered_image": "sr-8/page-images/page-23.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 24,
+          "method": "embedded-text",
+          "text_layer_characters": 940,
+          "ocr_characters": 0,
+          "selected_characters": 940,
+          "rendered_image": "sr-8/page-images/page-24.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 25,
+          "method": "embedded-text",
+          "text_layer_characters": 927,
+          "ocr_characters": 0,
+          "selected_characters": 927,
+          "rendered_image": "sr-8/page-images/page-25.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 26,
+          "method": "embedded-text",
+          "text_layer_characters": 943,
+          "ocr_characters": 0,
+          "selected_characters": 943,
+          "rendered_image": "sr-8/page-images/page-26.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 27,
+          "method": "embedded-text",
+          "text_layer_characters": 1002,
+          "ocr_characters": 0,
+          "selected_characters": 1002,
+          "rendered_image": "sr-8/page-images/page-27.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 28,
+          "method": "embedded-text",
+          "text_layer_characters": 794,
+          "ocr_characters": 0,
+          "selected_characters": 794,
+          "rendered_image": "sr-8/page-images/page-28.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 29,
+          "method": "embedded-text",
+          "text_layer_characters": 882,
+          "ocr_characters": 0,
+          "selected_characters": 882,
+          "rendered_image": "sr-8/page-images/page-29.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 30,
+          "method": "embedded-text",
+          "text_layer_characters": 1009,
+          "ocr_characters": 0,
+          "selected_characters": 1009,
+          "rendered_image": "sr-8/page-images/page-30.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 31,
+          "method": "embedded-text",
+          "text_layer_characters": 1032,
+          "ocr_characters": 0,
+          "selected_characters": 1032,
+          "rendered_image": "sr-8/page-images/page-31.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 32,
+          "method": "embedded-text",
+          "text_layer_characters": 711,
+          "ocr_characters": 0,
+          "selected_characters": 711,
+          "rendered_image": "sr-8/page-images/page-32.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 33,
+          "method": "embedded-text",
+          "text_layer_characters": 803,
+          "ocr_characters": 0,
+          "selected_characters": 803,
+          "rendered_image": "sr-8/page-images/page-33.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 34,
+          "method": "embedded-text",
+          "text_layer_characters": 1223,
+          "ocr_characters": 0,
+          "selected_characters": 1223,
+          "rendered_image": "sr-8/page-images/page-34.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 35,
+          "method": "embedded-text",
+          "text_layer_characters": 1036,
+          "ocr_characters": 0,
+          "selected_characters": 1036,
+          "rendered_image": "sr-8/page-images/page-35.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 36,
+          "method": "embedded-text",
+          "text_layer_characters": 1062,
+          "ocr_characters": 0,
+          "selected_characters": 1062,
+          "rendered_image": "sr-8/page-images/page-36.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 37,
+          "method": "embedded-text",
+          "text_layer_characters": 847,
+          "ocr_characters": 0,
+          "selected_characters": 847,
+          "rendered_image": "sr-8/page-images/page-37.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 38,
+          "method": "embedded-text",
+          "text_layer_characters": 768,
+          "ocr_characters": 0,
+          "selected_characters": 768,
+          "rendered_image": "sr-8/page-images/page-38.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 39,
+          "method": "embedded-text",
+          "text_layer_characters": 1814,
+          "ocr_characters": 0,
+          "selected_characters": 1814,
+          "rendered_image": "sr-8/page-images/page-39.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 40,
+          "method": "embedded-text",
+          "text_layer_characters": 1521,
+          "ocr_characters": 0,
+          "selected_characters": 1521,
+          "rendered_image": "sr-8/page-images/page-40.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 41,
+          "method": "embedded-text",
+          "text_layer_characters": 1830,
+          "ocr_characters": 0,
+          "selected_characters": 1830,
+          "rendered_image": "sr-8/page-images/page-41.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 42,
+          "method": "embedded-text",
+          "text_layer_characters": 1438,
+          "ocr_characters": 0,
+          "selected_characters": 1438,
+          "rendered_image": "sr-8/page-images/page-42.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 43,
+          "method": "embedded-text",
+          "text_layer_characters": 1309,
+          "ocr_characters": 0,
+          "selected_characters": 1309,
+          "rendered_image": "sr-8/page-images/page-43.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 44,
+          "method": "embedded-text",
+          "text_layer_characters": 1643,
+          "ocr_characters": 0,
+          "selected_characters": 1643,
+          "rendered_image": "sr-8/page-images/page-44.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 45,
+          "method": "embedded-text",
+          "text_layer_characters": 983,
+          "ocr_characters": 0,
+          "selected_characters": 983,
+          "rendered_image": "sr-8/page-images/page-45.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 46,
+          "method": "embedded-text",
+          "text_layer_characters": 1527,
+          "ocr_characters": 0,
+          "selected_characters": 1527,
+          "rendered_image": "sr-8/page-images/page-46.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 47,
+          "method": "embedded-text",
+          "text_layer_characters": 1049,
+          "ocr_characters": 0,
+          "selected_characters": 1049,
+          "rendered_image": "sr-8/page-images/page-47.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 48,
+          "method": "embedded-text",
+          "text_layer_characters": 1024,
+          "ocr_characters": 0,
+          "selected_characters": 1024,
+          "rendered_image": "sr-8/page-images/page-48.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 49,
+          "method": "embedded-text",
+          "text_layer_characters": 970,
+          "ocr_characters": 0,
+          "selected_characters": 970,
+          "rendered_image": "sr-8/page-images/page-49.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 50,
+          "method": "embedded-text",
+          "text_layer_characters": 1241,
+          "ocr_characters": 0,
+          "selected_characters": 1241,
+          "rendered_image": "sr-8/page-images/page-50.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 51,
+          "method": "embedded-text",
+          "text_layer_characters": 1373,
+          "ocr_characters": 0,
+          "selected_characters": 1373,
+          "rendered_image": "sr-8/page-images/page-51.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 52,
+          "method": "embedded-text",
+          "text_layer_characters": 137,
+          "ocr_characters": 0,
+          "selected_characters": 137,
+          "rendered_image": "sr-8/page-images/page-52.jpg",
+          "needs_visual_review": true
+        }
+      ]
+    },
+    {
+      "source_id": "SR-9",
+      "path": "docs/sources/9. gk RPSC 20 Dec 26.pdf",
+      "file_name": "9. gk RPSC 20 Dec 26.pdf",
+      "status": "EXTRACTED",
+      "size_bytes": 26097156,
+      "sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "pdf_pages": 32,
+      "rendered_images": 32,
+      "total_selected_text_characters": 78955,
+      "pages": [
+        {
+          "pdf_page": 1,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 6973,
+          "selected_characters": 6973,
+          "rendered_image": "sr-9/page-images/page-01.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 2,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3093,
+          "selected_characters": 3093,
+          "rendered_image": "sr-9/page-images/page-02.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 3,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2700,
+          "selected_characters": 2700,
+          "rendered_image": "sr-9/page-images/page-03.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 4,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2638,
+          "selected_characters": 2638,
+          "rendered_image": "sr-9/page-images/page-04.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 5,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2786,
+          "selected_characters": 2786,
+          "rendered_image": "sr-9/page-images/page-05.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 6,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2861,
+          "selected_characters": 2861,
+          "rendered_image": "sr-9/page-images/page-06.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 7,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2111,
+          "selected_characters": 2111,
+          "rendered_image": "sr-9/page-images/page-07.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 8,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2352,
+          "selected_characters": 2352,
+          "rendered_image": "sr-9/page-images/page-08.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 9,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2810,
+          "selected_characters": 2810,
+          "rendered_image": "sr-9/page-images/page-09.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 10,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2938,
+          "selected_characters": 2938,
+          "rendered_image": "sr-9/page-images/page-10.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 11,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1527,
+          "selected_characters": 1527,
+          "rendered_image": "sr-9/page-images/page-11.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 12,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2313,
+          "selected_characters": 2313,
+          "rendered_image": "sr-9/page-images/page-12.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 13,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1750,
+          "selected_characters": 1750,
+          "rendered_image": "sr-9/page-images/page-13.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 14,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2268,
+          "selected_characters": 2268,
+          "rendered_image": "sr-9/page-images/page-14.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 15,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1899,
+          "selected_characters": 1899,
+          "rendered_image": "sr-9/page-images/page-15.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 16,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2592,
+          "selected_characters": 2592,
+          "rendered_image": "sr-9/page-images/page-16.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 17,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2201,
+          "selected_characters": 2201,
+          "rendered_image": "sr-9/page-images/page-17.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 18,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1623,
+          "selected_characters": 1623,
+          "rendered_image": "sr-9/page-images/page-18.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 19,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2768,
+          "selected_characters": 2768,
+          "rendered_image": "sr-9/page-images/page-19.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 20,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2382,
+          "selected_characters": 2382,
+          "rendered_image": "sr-9/page-images/page-20.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 21,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2353,
+          "selected_characters": 2353,
+          "rendered_image": "sr-9/page-images/page-21.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 22,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1738,
+          "selected_characters": 1738,
+          "rendered_image": "sr-9/page-images/page-22.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 23,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2182,
+          "selected_characters": 2182,
+          "rendered_image": "sr-9/page-images/page-23.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 24,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1753,
+          "selected_characters": 1753,
+          "rendered_image": "sr-9/page-images/page-24.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 25,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1788,
+          "selected_characters": 1788,
+          "rendered_image": "sr-9/page-images/page-25.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 26,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2554,
+          "selected_characters": 2554,
+          "rendered_image": "sr-9/page-images/page-26.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 27,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2840,
+          "selected_characters": 2840,
+          "rendered_image": "sr-9/page-images/page-27.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 28,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2444,
+          "selected_characters": 2444,
+          "rendered_image": "sr-9/page-images/page-28.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 29,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2743,
+          "selected_characters": 2743,
+          "rendered_image": "sr-9/page-images/page-29.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 30,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2553,
+          "selected_characters": 2553,
+          "rendered_image": "sr-9/page-images/page-30.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 31,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3345,
+          "selected_characters": 3345,
+          "rendered_image": "sr-9/page-images/page-31.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 32,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 77,
+          "selected_characters": 77,
+          "rendered_image": "sr-9/page-images/page-32.jpg",
+          "needs_visual_review": true
+        }
+      ]
+    },
+    {
+      "source_id": "SR-10",
+      "path": "docs/sources/10. gk RPSC 20 dec 26.pdf",
+      "file_name": "10. gk RPSC 20 dec 26.pdf",
+      "status": "EXTRACTED",
+      "size_bytes": 15517604,
+      "sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "pdf_pages": 24,
+      "rendered_images": 24,
+      "total_selected_text_characters": 62525,
+      "pages": [
+        {
+          "pdf_page": 1,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 7027,
+          "selected_characters": 7027,
+          "rendered_image": "sr-10/page-images/page-01.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 2,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1865,
+          "selected_characters": 1865,
+          "rendered_image": "sr-10/page-images/page-02.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 3,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2202,
+          "selected_characters": 2202,
+          "rendered_image": "sr-10/page-images/page-03.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 4,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 1922,
+          "selected_characters": 1922,
+          "rendered_image": "sr-10/page-images/page-04.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 5,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2311,
+          "selected_characters": 2311,
+          "rendered_image": "sr-10/page-images/page-05.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 6,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2632,
+          "selected_characters": 2632,
+          "rendered_image": "sr-10/page-images/page-06.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 7,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2353,
+          "selected_characters": 2353,
+          "rendered_image": "sr-10/page-images/page-07.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 8,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2694,
+          "selected_characters": 2694,
+          "rendered_image": "sr-10/page-images/page-08.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 9,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2235,
+          "selected_characters": 2235,
+          "rendered_image": "sr-10/page-images/page-09.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 10,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2778,
+          "selected_characters": 2778,
+          "rendered_image": "sr-10/page-images/page-10.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 11,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2597,
+          "selected_characters": 2597,
+          "rendered_image": "sr-10/page-images/page-11.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 12,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2377,
+          "selected_characters": 2377,
+          "rendered_image": "sr-10/page-images/page-12.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 13,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2712,
+          "selected_characters": 2712,
+          "rendered_image": "sr-10/page-images/page-13.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 14,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 3031,
+          "selected_characters": 3031,
+          "rendered_image": "sr-10/page-images/page-14.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 15,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2278,
+          "selected_characters": 2278,
+          "rendered_image": "sr-10/page-images/page-15.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 16,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2755,
+          "selected_characters": 2755,
+          "rendered_image": "sr-10/page-images/page-16.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 17,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2677,
+          "selected_characters": 2677,
+          "rendered_image": "sr-10/page-images/page-17.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 18,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2308,
+          "selected_characters": 2308,
+          "rendered_image": "sr-10/page-images/page-18.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 19,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2938,
+          "selected_characters": 2938,
+          "rendered_image": "sr-10/page-images/page-19.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 20,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2977,
+          "selected_characters": 2977,
+          "rendered_image": "sr-10/page-images/page-20.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 21,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2491,
+          "selected_characters": 2491,
+          "rendered_image": "sr-10/page-images/page-21.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 22,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2630,
+          "selected_characters": 2630,
+          "rendered_image": "sr-10/page-images/page-22.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 23,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 2673,
+          "selected_characters": 2673,
+          "rendered_image": "sr-10/page-images/page-23.jpg",
+          "needs_visual_review": true
+        },
+        {
+          "pdf_page": 24,
+          "method": "tesseract-hin+eng",
+          "text_layer_characters": 0,
+          "ocr_characters": 62,
+          "selected_characters": 62,
+          "rendered_image": "sr-10/page-images/page-24.jpg",
+          "needs_visual_review": true
+        }
+      ]
+    }
+  ],
+  "quality_boundary": "Extracted text/OCR is a transcription candidate only. Every question, choice, answer and explanation requires source-page review."
+}
