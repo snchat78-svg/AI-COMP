@@ -1,0 +1,573 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-21",
+  "description": "SR-8 Subject Knowledge Q81–Q90 Hindi review-only candidates, four Hindi options, official RPSC final-key answers and Hindi explanation drafts.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q081",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.garbhashaya_vyaktah_sutra",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भ-विकास एवं गर्भाशय",
+      "canonical_subtopic": "गर्भाशय-विकास सूत्र",
+      "question_number": 81,
+      "question_text_hi": "‘____ स्फुटो नापि सम्पूर्णा गर्भाशयस्य’—इस सूत्र में रिक्त स्थान की पूर्ति कीजिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "क्षाम"
+        },
+        {
+          "key": "2",
+          "text": "व्यक्तः"
+        },
+        {
+          "key": "3",
+          "text": "उत्तर"
+        },
+        {
+          "key": "4",
+          "text": "प्राक्"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — व्यक्तः",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 81",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 81, PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=29",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी में रिक्त स्थान के लिए ‘व्यक्तः’ (विकल्प 2) दिया गया है। यह उद्धरण गर्भाशय/गर्भ-विकास के वर्णन से संबंधित है। उपलब्ध OCR में श्लोक का आरम्भ और कुछ अक्षर अस्पष्ट हैं, इसलिए सूत्र का पूरा पाठ मूल ग्रंथ-संस्करण से मिलाना शेष है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q082",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.pumsavana_context",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "प्रसूति तंत्र",
+      "canonical_subtopic": "पुंसवन संस्कार",
+      "question_number": 82,
+      "question_text_hi": "‘तयोः कर्मणा वेदोक्तेन विवर्तनमुपदिश्यते प्राक् व्यक्तिभावात् प्रयुक्तेन सम्यक्…’ यह कथन किस संदर्भ में कहा गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पुत्रीय विधि"
+        },
+        {
+          "key": "2",
+          "text": "पुत्रेष्टि यज्ञ"
+        },
+        {
+          "key": "3",
+          "text": "पुंसवन"
+        },
+        {
+          "key": "4",
+          "text": "वरणबन्ध"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पुंसवन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 82",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 82, PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=29",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी के अनुसार यह कथन पुंसवन (विकल्प 3) के संदर्भ में है। पुंसवन आयुर्वेदिक गर्भ-संस्कार परंपरा में गर्भ के व्यक्त/स्पष्ट रूप से विकसित होने से पहले वर्णित संस्कार है। यहाँ उत्तर ग्रंथ-संदर्भ की पहचान है, आधुनिक चिकित्सा में लिंग-चयन या गर्भ के लिंग को प्रभावित करने का प्रमाण नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q083",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.kashypa_kshira_garbhadhanakara",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "प्रसूति तंत्र एवं गर्भाधान",
+      "canonical_subtopic": "क्षीर का गर्भधानकर गुण",
+      "question_number": 83,
+      "question_text_hi": "दूध को ‘गर्भधानकर’ किस आचार्य ने माना है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हारीत"
+        },
+        {
+          "key": "2",
+          "text": "काश्यप"
+        },
+        {
+          "key": "3",
+          "text": "योगरत्नाकर"
+        },
+        {
+          "key": "4",
+          "text": "भावप्रकाश"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — काश्यप",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 83",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 83, PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=29",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "काश्यप खिलस्थान 22 में स्पष्ट कहा गया है—‘क्षीरं ओजस्करं… गर्भधानकरं क्षीरं बन्ध्यानामपि योषिताम्’। अर्थात् क्षीर को ओज और पोषण देने वाला तथा गर्भधारण में सहायक गुण वाला बताया गया है। इसलिए विकल्प 2 (काश्यप) सही है। यह शास्त्रीय ग्रंथ का कथन है, किसी व्यक्ति के लिए दूध को बांझपन का उपचार मानने की सलाह नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/kashyapa/9/22"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q084",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.harita_dauhrida_kala",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भ-विकास एवं गर्भिणी परिचर्या",
+      "canonical_subtopic": "दौहृदकाल",
+      "question_number": 84,
+      "question_text_hi": "आचार्य हारीत के मतानुसार दौहृदकाल की अवधि कितनी होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "3 मास"
+        },
+        {
+          "key": "2",
+          "text": "4 मास"
+        },
+        {
+          "key": "3",
+          "text": "5 मास"
+        },
+        {
+          "key": "4",
+          "text": "3 पक्ष से 5 मास"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 3 मास",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 30,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 84",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 84, PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=30",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी के अनुसार हारीत ने दौहृदकाल की अवधि तीन मास बताई है। दौहृद का संबंध गर्भिणी की विशेष इच्छाओं/दो हृदयों की अवधारणा से है। अलग-अलग आयुर्वेदिक आचार्यों के मतों में अवधि संबंधी अंतर हो सकता है, इसलिए प्रश्न में दिए गए आचार्य (हारीत) को ध्यान रखें।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q085",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.vivritashayini_meaning",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भिणी परिचर्या",
+      "canonical_subtopic": "गर्भोपघातकर भाव—विवृताशयिनी",
+      "question_number": 85,
+      "question_text_hi": "आचार्य चरक द्वारा वर्णित गर्भोपघातकर भावों में ‘विवृताशयिनी’ किसे दर्शाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विकृत शयनी"
+        },
+        {
+          "key": "2",
+          "text": "उत्तानशयनी"
+        },
+        {
+          "key": "3",
+          "text": "विषम आसन पर शयन करने वाली"
+        },
+        {
+          "key": "4",
+          "text": "अनावृत स्थान में शयन करने वाली"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अनावृत स्थान में शयन करने वाली",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 30,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 85",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 85, PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=30",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "‘विवृत’ का अर्थ खुला/अनावृत और ‘शयिनी’ का अर्थ शयन करने वाली है। अतः ‘विवृताशयिनी’ का आशय अनावृत या खुले स्थान में सोने वाली से है। चरक के गर्भोपघातकर भावों में यह एक परिहार्य आचरण के रूप में वर्णित है; इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q086",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.prithakparnyadi_ghrita_seventh_month",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भिणी परिचर्या",
+      "canonical_subtopic": "पृथक्पर्ण्यादि गण सिद्ध घृत",
+      "question_number": 86,
+      "question_text_hi": "आचार्य सुश्रुत के अनुसार गर्भावस्था के किस महीने में गर्भिणी को पृथक्पर्ण्यादि गण सिद्ध घृत देना चाहिए?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चतुर्थ मास"
+        },
+        {
+          "key": "2",
+          "text": "पंचम मास"
+        },
+        {
+          "key": "3",
+          "text": "अष्टम मास"
+        },
+        {
+          "key": "4",
+          "text": "सप्तम मास"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — सप्तम मास",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 30,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 86",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 86, PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=30",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी में पृथक्पर्ण्यादि गण सिद्ध घृत के लिए सप्तम मास (विकल्प 4) दिया गया है। यह सुश्रुत के मासानुसार गर्भिणी परिचर्या-विधान का प्रश्न है। शास्त्रीय आहार/औषध-विधान को वर्तमान गर्भावस्था में स्वयं अपनाने के निर्देश के रूप में न लें।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q087",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.upavishtaka_ushna_teekshna",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भ-विकास एवं गर्भव्यापद",
+      "canonical_subtopic": "उपविष्टक गर्भ की सम्प्राप्ति",
+      "question_number": 87,
+      "question_text_hi": "आचार्य चरक के अनुसार गर्भिणी द्वारा किस प्रकार के द्रव्यों का अधिक सेवन उपविष्टक गर्भ की सम्प्राप्ति का कारण बनता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रूक्ष द्रव्य"
+        },
+        {
+          "key": "2",
+          "text": "उष्ण-तीक्ष्ण द्रव्य"
+        },
+        {
+          "key": "3",
+          "text": "वातप्रकोपक द्रव्य"
+        },
+        {
+          "key": "4",
+          "text": "पित्तप्रकोपक द्रव्य"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — उष्ण-तीक्ष्ण द्रव्य",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 87",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 87, PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=31",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी में उष्ण-तीक्ष्ण द्रव्य (विकल्प 2) को सही माना गया है। आयुर्वेदिक वर्णन में ऐसे द्रव्य पित्त को बढ़ाने वाले माने जाते हैं और प्रश्न उन्हें उपविष्टक गर्भ की सम्प्राप्ति से जोड़ता है। यह पारंपरिक सिद्धांत का अध्ययन-उत्तर है, गर्भावस्था में भोजन या औषधि बदलने की व्यक्तिगत सलाह नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q088",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.vatavipanna_mandaspandate",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भ-विकास एवं गर्भव्यापद",
+      "canonical_subtopic": "वातविपन्न गर्भ",
+      "question_number": 88,
+      "question_text_hi": "आचार्य सुश्रुत के अनुसार ‘मन्दं स्पन्दते च’ यह लक्षण किसमें देखा जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उपविष्टक"
+        },
+        {
+          "key": "2",
+          "text": "नागोदर"
+        },
+        {
+          "key": "3",
+          "text": "वातविपन्न"
+        },
+        {
+          "key": "4",
+          "text": "लीन गर्भ"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — वातविपन्न",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 88",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 88, PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=31",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "‘मन्दं स्पन्दते’ का अर्थ है भ्रूण की गति/स्पन्दन का मंद होना। RPSC की अंतिम कुंजी इसे वातविपन्न गर्भ से जोड़ती है (विकल्प 3)। यह प्राचीन गर्भव्यापद-वर्गीकरण का वर्णन है; गर्भ की हलचल कम महसूस होना आधुनिक प्रसूति में तत्काल चिकित्सकीय मूल्यांकन का विषय है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://aiia.gov.in/wp-content/uploads/2024/05/2024_Question-Paper.pdf#page=62",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q089",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.bhavamishra_jwara_garbapata",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भ-विकास एवं गर्भपात",
+      "canonical_subtopic": "ज्वर एवं गर्भपात",
+      "question_number": 89,
+      "question_text_hi": "किस आचार्य के अनुसार ज्वर गर्भपात का एक कारण है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सुश्रुत"
+        },
+        {
+          "key": "2",
+          "text": "माधवकर"
+        },
+        {
+          "key": "3",
+          "text": "भावमिश्र"
+        },
+        {
+          "key": "4",
+          "text": "भेल"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — भावमिश्र",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 89",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 89, PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=31",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी के अनुसार ज्वर को गर्भपात का कारण बताने वाला मत भावमिश्र (विकल्प 3) का है। प्रश्न आचार्य-विशिष्ट ग्रंथ-संदर्भ की पहचान पूछता है। तेज बुखार गर्भावस्था में चिकित्सकीय रूप से महत्वपूर्ण लक्षण हो सकता है; इस प्रश्न की शास्त्रीय व्याख्या आधुनिक चिकित्सा-सलाह का विकल्प नहीं है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q090",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.harita_garbopadrava_pravahika",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "गर्भिणी परिचर्या एवं गर्भोपद्रव",
+      "canonical_subtopic": "हारीत के गर्भोपद्रव",
+      "question_number": 90,
+      "question_text_hi": "आचार्य हारीत के अनुसार निम्नलिखित में से कौन-सा गर्भोपद्रव नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "छर्दि"
+        },
+        {
+          "key": "2",
+          "text": "अतिसार"
+        },
+        {
+          "key": "3",
+          "text": "प्रवाहिका"
+        },
+        {
+          "key": "4",
+          "text": "ज्वर"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — प्रवाहिका",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 32,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 90",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 90, PDF पृष्ठ 32",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=32",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "AYURVEDA_CONCEPT_MAPPING_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "हारीत के गर्भोपद्रवों की सूची में छर्दि, अतिसार और ज्वर जैसे लक्षण आते हैं, जबकि प्रवाहिका इस सूची में नहीं है। इसलिए विकल्प 3 सही है। उपलब्ध समीक्षा-साहित्य में हारीत के आठ गर्भोपद्रवों में छर्दि, अतिसार और ज्वर का उल्लेख है, लेकिन प्रवाहिका की सूची काश्यप के गर्भोपद्रवों में आती है।",
+      "explanation_status": "HINDI_DRAFT_WITH_REFERENCES_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.researchgate.net/publication/382048955_ANATOMY_AND_PHYSIOLOGY_OF_PREGNANCY_FROM_GARBHINI_SHOTHA"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    }
+  ]
+}
