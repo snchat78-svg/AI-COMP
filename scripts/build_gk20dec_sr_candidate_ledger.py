@@ -245,7 +245,7 @@ payload = {
     "SR-3":"RPSC final answer key used for Q1–150.",
     "SR-4":"RPSC final answer key used; Q139 deleted."
   },
-  "explanation_coverage":"Hindi draft explanations included for shared GK Q1–40 in SR-3/SR-4 and SR-4 Q104; all other items remain explicitly pending.",
+  "explanation_coverage":"Hindi draft explanations included only for shared GK Q1–40 in SR-3/SR-4 (80 paper appearances); all other items, including SR-4 Q104, remain pending.",
   "review_status":"NEEDS_REVIEW",
   "previous_year_paper_lane":"CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
   "live_database_write":False,
