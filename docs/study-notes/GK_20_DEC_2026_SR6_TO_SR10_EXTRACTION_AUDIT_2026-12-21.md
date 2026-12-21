@@ -76,3 +76,22 @@ The prior extractor's persistence copy step failed on a folder-name mismatch aft
 
 
 Persistence retry note: previous recovery attempt successfully downloaded/extracted the artifact and staged all 7 source files, but its push was rejected because two workflow runs raced with concurrent main-branch commits. The recovery workflow now serializes runs and rebases onto latest main before committing. This audit change triggers a retry; verify the new run's result.
+
+
+## 2026-12-21 — latest continuation checkpoint (supersedes earlier intake-only notes)
+
+**Source extraction and preservation are complete.** The five 20-Dec GK/RPSC source papers (SR-6 through SR-10) were extracted across 164 PDF pages. The extraction artifact's text is now permanently in Git at `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR6_TO_SR10/`: manifest, page-index CSV and all five page-wise text files. Recovery workflow [50827356277](https://github.com/snchat78-svg/AI-COMP/actions/runs/50827356277) succeeded (another successful recovery run is [50827238085](https://github.com/snchat78-svg/AI-COMP/actions/runs/50827238085)). Do not repeat OCR/extraction unless source PDFs change.
+
+**No-omission tracker:** `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv` has 600 unique sequential IDs: SR-6 100, SR-7 100, SR-8 150, SR-9 150, SR-10 100. SR-8 is split 40 GK + 110 subject; SR-9 is split 50 GK + 100 chemistry. Direct validation on 2026-12-21 confirmed 600 rows, 600 unique IDs and all five expected per-paper question ranges. Exactly 40 SR-8 Q1–Q40 rows are marked imported; 560 others remain NOT_IMPORTED.
+
+**App import completed for the first batch:** SR-8 GK Q1–Q40 are in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json`, each with Hindi stem, four Hindi options, RPSC official final-key answer, Hindi explanation draft, exam/page provenance, canonical concept mapping and `NEEDS_REVIEW`. `apps/mobile/lib/data/local_previous_paper_candidates.dart` now loads this alongside the untouched original 250-item asset, for 290 combined review-only records. `pubspec.yaml` includes the asset. The Previous Paper UI now distinguishes official-final-key items from model-key-only items and displays their Hindi answers/explanations. Topic labels and canonical ‘अन्य प्रमुख झीलें’ topic were added; coverage ledger and catalogue tests were updated. No new candidate is eligible for verified history or Quiz. No live DB write occurred.
+
+**Review boundary:** SR-8 Q1–Q40 Hindi drafts and topic maps still require page-image proofing and independent fact review (notably Q31 has a map on PDF p.12). Remaining SR-8 Q41–Q150 plus all SR-6/SR-7/SR-9/SR-10 items are not yet in the app. SR-6/7/9/10 answers are currently sourced from model keys, not final keys. Never claim all 600 app imports are done.
+
+**CI:** Python test run [50827558023](https://github.com/snchat78-svg/AI-COMP/actions/runs/50827558023) exposed one last snapshot assertion expecting 119 zero-count topics instead of 120. It was corrected in commit `ac8f998e3a1f69d5cc720c3bb6427f87e2dd649b`; new Python run [50827945857](https://github.com/snchat78-svg/AI-COMP/actions/runs/50827945857) was queued at checkpoint. Flutter analyze and mobile client tests passed on commit `bd9783c0f74d8ce306a61339e6528db2c9e3c9b2` run [50827356329](https://github.com/snchat78-svg/AI-COMP/actions/runs/50827356329); release APK build had not yet completed at the last check. Recheck current Actions status before claiming final green.
+
+**Resume next — continue from here, do not redo extraction:**
+1. Finish SR-8 Q1–Q40 page-image proofing and independent answer/explanation/topic audit. Correct any questionable OCR/translation before promoting.
+2. Build the next app-ready batch SR-8 Q41–Q150 (110 subject questions) with all four Hindi options, final-key answers and Hindi explanations; map to Ayurveda/Prasooti Tantra concepts. Import into separate review-only asset with count validation.
+3. Then process SR-9 Q1–Q50 GK / Q51–Q150 Chemistry, followed by SR-6, SR-7 and SR-10. Obtain final answer keys for SR-6/7/9/10 before final-answer promotion; label model keys provisional until then.
+4. Update tracker statuses only after a batch actually exists in the app asset and its loader/tests pass. Re-run no-gap tracker and duplicate/source-page checks. Maintain separate paper appearances even when common GK stems recur.
