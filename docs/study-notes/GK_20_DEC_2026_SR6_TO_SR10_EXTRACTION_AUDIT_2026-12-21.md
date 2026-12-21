@@ -1,0 +1,61 @@
+# GK 20 Dec 2026 — SR-6 to SR-10 extraction audit
+
+**Checkpoint date:** 2026-12-21  
+**Repository branch:** `main`  
+**Extraction workflow:** [run 50815465448](https://github.com/snchat78-svg/AI-COMP/actions/runs/50815465448) — completed successfully  
+**Workflow commit:** `c87e12c13ecef0626cc0af533ebb3a17eb1db817`  
+**Artifact:** `gk-20-dec-sr-6-to-10-page-extraction`, artifact ID `17444871082` (68,720,121 bytes; expires 2026-12-28)  
+**Artifact SHA-256:** `da42d811b2d6f490b6ff89235b78ed8c32e3d1a748e39ebc067f91e7a94c4739`
+
+## Source inventory
+
+All five configured PDFs exist and completed extraction. All PDF pages were rendered into page images and included in the artifact. The following counts come from the printed booklet cover or the embedded paper header; they are not yet a count of imported app records.
+
+| Source | Paper identity from cover | Exam date | Questions | PDF pages | Text extraction | PDF SHA-256 |
+|---|---|---:|---:|---:|---|---|
+| SR-6 | RPSC Sub Inspector / Platoon Commander Comb. Comp. Exam 2025, Paper-II, G.K. & G.S., Paper Code 05 | 06-04-2026 | 100 | 32 | 31 embedded-text pages; final rough-work page OCR | `c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323` |
+| SR-7 | RPSC Senior Teacher (Sec. Edu. Dept.) Comp. Exam 2025, Paper-I, General Knowledge, Group-A | 12-07-2026 | 100 | 24 | Hindi+English OCR on all pages | `ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26` |
+| SR-8 | RPSC Lecturer (Ayush Dept.) CBRT Exam 2025, Prasooti Tantra and Stree Roga | 12-01-2026 | 150 (40 GK + 110 subject) | 52 | Embedded bilingual text on all pages | `8ba9bd6779712f127b647b076d363066c08c45e697962e3afb3eca24a2823000` |
+| SR-9 | RPSC Junior Chemist (PHED) Exam 2025, G.K. & Concerned Subject | 01-02-2026 | 150 (50 GK + 100 chemistry) | 32 | Hindi+English OCR on all pages | `9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2` |
+| SR-10 | RPSC Lecturer & Coach (Sec. Edu. Deptt.) Comp. Exam 2025, Paper-I, G.K., Group-D | 11-06-2026 | 100 | 24 | Hindi+English OCR on all pages | `1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614` |
+
+**Inventory total:** 164 PDF pages, 164 rendered page images, 333,188 selected text/OCR characters and 600 booklet question appearances. SR-8 and SR-9 section splits are supported by their paper headers / extracted section labels; SR-9 chemistry starts after the 50-question GK block.
+
+## Answer-key provenance checked
+
+| Source | Key located | Status to use in candidate records |
+|---|---|---|
+| SR-6 | RPSC SI Paper-II GK & GS model key, issued 07-04-2026 | Model-key answer only until final-key check |
+| SR-7 | RPSC Senior Teacher GK Group-A model key, issued 28-07-2026 | Model-key answer only until final-key check |
+| SR-8 | RPSC final key for Lecturer (Ayurved) Prasooti Tantra and Stree Roga, dated 28-10-2026 | Final key; retain any deleted-question status from the full key |
+| SR-9 | RPSC Junior Chemist model key, issued 23-02-2026 | Model-key answer only; final-key check still required |
+| SR-10 | RPSC Lecturer & Coach GK Group-D model key, issued 10-07-2026 | Model-key answer only until final-key check |
+
+Reference pages / key documents located during this checkpoint:
+- SR-6 key: [QuestionPaper.in listing identifying the official RPSC archive entry](https://www.questionpaper.in/question-papers/view/rajasthan-si-year-2025-06-apr-2026-paper-ii-gk-and-gs-model-answer-key) and [answer-key document copy](https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf).
+- SR-7 key: [Group-A model key table](https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf).
+- SR-8 key: [RPSC official final answer-key PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf).
+- SR-9 key: [Junior Chemist model key document](https://cdn-images.prepp.in/public/image/Junior_Chemist_d29b50e1d9790b960df8828656646114.pdf).
+- SR-10 key: [Lecturer & Coach Group-D model key transcription / archive page](https://examsrepo.com/previous-year-papers/rpsc-school-lecturer-or-rajasthan-public-service-commission-school-lecturer/2026/g-k-group-d).
+
+## Current completion boundary
+
+- Extraction is complete; **question-by-question transcription, four-option segmentation, Hindi cleanup, Hindi explanation writing, answer-key reconciliation, topic mapping and learner-facing candidate import are not yet complete**.
+- Do not call the 600 expected booklet appearances 600 imported questions. The new artifact is source evidence only.
+- Do not add source-PDF hyperlinks as a substitute for question records in Previous Paper. The intended learner experience is question, four Hindi options, Hindi answer, Hindi explanation, exam/paper/question number and exact source page.
+- Do not alter the already-existing 250-question offline candidate bundle or its tests while building this new intake. Keep all new rows `NEEDS_REVIEW`, `live_database_write=false`, outside verified history and Quiz until the transcription, key and explanation checks pass.
+- OCR for SR-7, SR-9 and SR-10 is noisy and mixes two-column bilingual layout. Each question and its choices must be checked against the page image; OCR-only text is not publish-ready.
+- Preserve separate paper appearances when identical/common questions recur across sources. Deduplicate only as canonical content references, never by deleting exam provenance.
+
+## Resume sequence — do not restart extraction
+
+1. Read this audit and the project continuity checkpoint first.
+2. Build the SR-6–SR-10 candidate ledger against the exact 600-question paper inventory; preserve section groups (especially SR-8 40/110 and SR-9 50/100), question numbers, PDF page, source hash and four source options.
+3. Transcribe/correct every question and all four choices into Hindi; retain source English in provenance only where useful.
+4. Reconcile answer options with the identified keys. Model keys remain provisional; the SR-8 final key is authoritative, including any deleted items.
+5. Write a fact-based Hindi explanation for every non-deleted question and independently check it against reliable sources. No explanation may be fabricated from an uncertain OCR fragment.
+6. Map each question to the existing canonical subject/topic/subtopic/concept ID. Create a new topic group only where the existing taxonomy genuinely lacks a suitable concept, and update the coverage CSV.
+7. Run duplicate/coverage assertions: 100 SR-6 + 100 SR-7 + 150 SR-8 + 150 SR-9 + 100 SR-10, with no missing question numbers, four options per active item, answer/explanation coverage and page/source provenance.
+8. Only after validation, wire the reviewed Hindi records into the distinct Previous Paper review-candidate lane; do not change verified-history or Quiz eligibility gates. Update mobile tests and this checkpoint after each completed batch.
+
+**No live database write or verified-question promotion occurred in this extraction phase.**
