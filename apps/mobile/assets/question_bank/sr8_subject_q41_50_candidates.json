@@ -1,0 +1,573 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-21",
+  "description": "SR-8 Subject Knowledge Q41–Q50. Hindi MCQ candidates with four options, RPSC final-key answer, Hindi explanation draft, paper/page provenance and Ayurveda concept grouping. Review-only; not verified history or Quiz.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q041",
+      "concept_id": "candidate.ayurveda.rachana_sharir.katika_pala_joint",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "अस्थि एवं संधि",
+      "canonical_subtopic": "कटीकपाल संधियाँ",
+      "question_number": 41,
+      "question_text_hi": "सुश्रुत के संधि-वर्गीकरण के अनुसार कटीकपालों में किस प्रकार की संधियाँ पाई जाती हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तुन्नसेवनी संधियाँ"
+        },
+        {
+          "key": "2",
+          "text": "सामुद्ग संधियाँ"
+        },
+        {
+          "key": "3",
+          "text": "प्रतर संधियाँ"
+        },
+        {
+          "key": "4",
+          "text": "कोर संधियाँ"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — तुन्नसेवनी संधियाँ",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 41",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 41, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सुश्रुत शारीरस्थान के संधि-वर्णन में कटीकपाल और शिरःकपाल में पाई जाने वाली संधियों को ‘तुन्नसेवनी’ कहा गया है। यह नाम सीवन या जोड़ की आकृति से जुड़ा है। उसी वर्गीकरण में सामुद्ग, प्रतर और कोर अलग प्रकार की संधियाँ हैं; इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/susruta/3/5?lang=en"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q042",
+      "concept_id": "candidate.ayurveda.rachana_sharir.dasha_pranayatana",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "प्राणायतन",
+      "canonical_subtopic": "चरक के दश प्राणायतन",
+      "question_number": 42,
+      "question_text_hi": "आचार्य चरक द्वारा वर्णित दश प्राणायतनों में निम्नलिखित में से किसका समावेश नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शुक्र"
+        },
+        {
+          "key": "2",
+          "text": "शोणित (रक्त)"
+        },
+        {
+          "key": "3",
+          "text": "ओज"
+        },
+        {
+          "key": "4",
+          "text": "स्तन"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — स्तन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 42",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 42, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "चरक शारीरस्थान 7/9 में दश प्राणायतन के रूप में मूर्धा, कण्ठ, हृदय, नाभि, गुदा, बस्ति, ओज, शुक्र, शोणित और मांस का उल्लेख है। इस सूची में ‘स्तन’ शामिल नहीं है, इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://thevyasa.in/granth/charaka-samhita-volume-2/p-101-110/",
+        "https://www.uou.ac.in/sites/default/files/slm/CAFN-02.pdf#page=8"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q043",
+      "concept_id": "candidate.ayurveda.rachana_sharir.shroni_asthi_trika",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "अस्थि-विन्यास",
+      "canonical_subtopic": "श्रोणि की अस्थियाँ एवं त्रिक",
+      "question_number": 43,
+      "question_text_hi": "आचार्य सुश्रुत के अनुसार श्रोणि में पाँच अस्थियाँ मानी गई हैं। गुदा, भग और नितम्ब में चार अस्थियाँ स्थित होने पर पाँचवीं अस्थि किस प्रदेश में होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "त्रिक प्रदेश"
+        },
+        {
+          "key": "2",
+          "text": "ऊरु प्रदेश"
+        },
+        {
+          "key": "3",
+          "text": "वंक्षण प्रदेश"
+        },
+        {
+          "key": "4",
+          "text": "कटि प्रदेश"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — त्रिक प्रदेश",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 43",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 43, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सुश्रुत शारीरस्थान 5 में श्रोणि की पाँच अस्थियों का विवरण देते हैं। इनमें चार अस्थियाँ गुदा, भग और नितम्ब के आसपास तथा पाँचवीं त्रिक (sacrum) प्रदेश में स्थित बताई गई है। अतः विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/susruta/3/5?lang=en"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q044",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.artavavaha_srotas_roots",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "आर्तववह स्रोतस",
+      "canonical_subtopic": "आर्तववह स्रोतस के मूलस्थान",
+      "question_number": 44,
+      "question_text_hi": "आचार्य सुश्रुत के अनुसार आर्तववह स्रोतस दो हैं। इनके मूल गर्भाशय के साथ किसे बताया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्तन"
+        },
+        {
+          "key": "2",
+          "text": "वंक्षण"
+        },
+        {
+          "key": "3",
+          "text": "आर्तववह सिरा"
+        },
+        {
+          "key": "4",
+          "text": "आर्तववह धमनी"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — आर्तववह धमनी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 44",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 44, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सुश्रुत शारीरस्थान 9/12 के अनुसार आर्तववह स्रोतस की संख्या दो है और उनके मूल गर्भाशय तथा आर्तववाही धमनियाँ हैं। इसलिए गर्भाशय के साथ ‘आर्तववह धमनी’ सही उत्तर है।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/susruta/3/9?lang=hi",
+        "https://www.jetir.org/download1.php?file=JETIR2610395.pdf#page=3"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q045",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.rajaswala_yavaka_ksheera_karshana",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "रजस्वला परिचर्या",
+      "canonical_subtopic": "यवक-क्षीर आहार का प्रयोजन",
+      "question_number": 45,
+      "question_text_hi": "रजस्वला परिचर्या के अंतर्गत यवक और क्षीर का सेवन किस प्रयोजन से निर्दिष्ट किया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बृंहण"
+        },
+        {
+          "key": "2",
+          "text": "शोधन"
+        },
+        {
+          "key": "3",
+          "text": "स्नेहन"
+        },
+        {
+          "key": "4",
+          "text": "कर्शन"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कर्शन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 45",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 45, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अष्टांगसंग्रह में रजस्वला के आहार-विधान में यवक अन्न और पायस का उल्लेख मिलता है। दल्हण की व्याख्या में यवक को जौ तथा क्षीर के साथ बताया गया है; इस आहार का प्रयोजन कर्शन प्रभाव और कोष्ठशोधन से जोड़ा गया है। यह शास्त्रीय आहार-वर्णन है, आधुनिक उपचार-सलाह नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://jaims.in/jaims/article/download/2483/3352?inline=1",
+        "https://ayushdhara.in/index.php/ayushdhara/article/download/2428/2602/6066#page=9"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q046",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.putriya_vidhi_nindita_ratri",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "पुत्रीय विधि एवं गर्भाधान",
+      "canonical_subtopic": "निन्दित रात्रि",
+      "question_number": 46,
+      "question_text_hi": "सुश्रुत के अनुसार पुत्रीय विधि के संदर्भ में निम्नलिखित में से कौन-सी रात्रि निन्दित कही गई है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एकादशी"
+        },
+        {
+          "key": "2",
+          "text": "द्वादशी"
+        },
+        {
+          "key": "3",
+          "text": "त्रयोदशी"
+        },
+        {
+          "key": "4",
+          "text": "नवमी"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — त्रयोदशी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 18,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 46",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 46, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इस प्रश्न की RPSC अंतिम उत्तर-कुंजी में त्रयोदशी (विकल्प 3) दिया गया है। गर्भाधान-काल से संबंधित पारंपरिक ग्रंथ-परंपरा में एकादशी और त्रयोदशी जैसी तिथियों को निन्दित रात्रियों में गिना गया है। यह प्राचीन धार्मिक-शास्त्रीय मान्यता का वर्णन है, आधुनिक प्रजनन-चिकित्सा का निर्देश नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://dharmawiki.org/index.php/Garbhadhana_%28%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D%29"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q047",
+      "concept_id": "candidate.ayurveda.stree_roga.artava_monthly_flow_kashyapa",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "आर्तव एवं ऋतुचक्र",
+      "canonical_subtopic": "मासिक आर्तव प्रवृत्ति",
+      "question_number": 47,
+      "question_text_hi": "‘पुष्पभूतं हि तदेव मासि मासि प्रवर्तते’—यह कथन किस आचार्य ने वर्णित किया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आचार्य काश्यप"
+        },
+        {
+          "key": "2",
+          "text": "आचार्य चरक"
+        },
+        {
+          "key": "3",
+          "text": "आचार्य वाग्भट"
+        },
+        {
+          "key": "4",
+          "text": "आचार्य भावमिश्र"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — आचार्य काश्यप",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 18,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 47",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 47, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "यह कथन स्त्री में आर्तव के मासिक प्रवर्तन का संकेत देता है। RPSC की अंतिम कुंजी इस कथन का श्रेय आचार्य काश्यप को देती है। यह आचार्य-विशेष से संबंधित पाठ-स्मरण प्रश्न है; श्लोक का मूल अध्याय/पाठांतर स्वतंत्र रूप से जाँचना अभी बाकी है।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q048",
+      "concept_id": "candidate.ayurveda.prasuti_tantra.snana_anulepana_classical_effect",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "रजस्वला परिचर्या एवं गर्भाधान",
+      "canonical_subtopic": "स्नान-अनुलेपन संबंधी शास्त्रीय मान्यता",
+      "question_number": 48,
+      "question_text_hi": "आचार्य सुश्रुत के अनुसार ऋतुस्राव के समय स्नान-अनुलेपन के बाद गर्भाधान होने पर उत्पन्न शिशु में कौन-सा विकार बताया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विकृत दृष्टि"
+        },
+        {
+          "key": "2",
+          "text": "कुष्ठी"
+        },
+        {
+          "key": "3",
+          "text": "दुःखशील"
+        },
+        {
+          "key": "4",
+          "text": "खल्वाटित"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — दुःखशील",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 18,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 48",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 48, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सुश्रुत शारीरस्थान 2 में रजस्वला परिचर्या के अंतर्गत प्रथम दिनों में कुछ क्रियाओं से विरत रहने का शास्त्रीय निर्देश देते हैं। उसी वर्णन में स्नान-अनुलेपन के बाद गर्भाधान से ‘दुःखशील’ संतान होने की मान्यता लिखी है। इसे प्राचीन आयुर्वेदिक ग्रंथ का कथन समझें, आधुनिक विज्ञान से सिद्ध कारण-परिणाम या चिकित्सकीय सलाह नहीं।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/susruta/3/2?lang=hi"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q049",
+      "concept_id": "candidate.ayurveda.stree_roga.shuddha_artava_charaka",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "आर्तव परीक्षण",
+      "canonical_subtopic": "शुद्ध आर्तव के लक्षण",
+      "question_number": 49,
+      "question_text_hi": "‘नैवातिबहुनात्यल्पमार्तवं शुद्धमादिशेत्’ यह कथन किस संहिता के किस स्थान में वर्णित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सुश्रुत संहिता — शारीरस्थान"
+        },
+        {
+          "key": "2",
+          "text": "चरक संहिता — चिकित्सास्थान"
+        },
+        {
+          "key": "3",
+          "text": "चरक संहिता — शारीरस्थान"
+        },
+        {
+          "key": "4",
+          "text": "अष्टांगहृदय — शारीरस्थान"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — चरक संहिता — चिकित्सास्थान",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 19,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 49",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 49, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी इस उद्धरण का स्थान चरक संहिता के चिकित्सास्थान में बताती है। कथन का आशय है कि आर्तव न तो अत्यधिक होना चाहिए और न ही अत्यल्प; प्रश्न शुद्ध आर्तव के वर्णन के ग्रंथ-संदर्भ की पहचान कराता है।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/caraka/6/30?lang=hi"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-8-Q050",
+      "concept_id": "candidate.ayurveda.shukra.shuddha_shukra_sphatika",
+      "canonical_subject": "आयुर्वेद — प्रसूति तंत्र एवं स्त्री रोग",
+      "canonical_topic": "शुद्ध शुक्र",
+      "canonical_subtopic": "अदुष्ट शुक्र का वर्ण एवं गुण",
+      "question_number": 50,
+      "question_text_hi": "अदुष्ट (शुद्ध) शुक्र की आभा किसके समान बताई गई है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "घृत"
+        },
+        {
+          "key": "2",
+          "text": "क्षीर"
+        },
+        {
+          "key": "3",
+          "text": "मधु"
+        },
+        {
+          "key": "4",
+          "text": "स्फटिक"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — स्फटिक",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Prasooti Tantra and Stree Roga",
+      "exam_year": 2025,
+      "exam_date": "2026-01-12",
+      "paper_name": "Lecturer Prasooti Tantra and Stree Roga — Subject Knowledge",
+      "language": "Hindi",
+      "pdf_page": 19,
+      "source_label": "RPSC Lecturer (Ayush) Prasooti Tantra and Stree Roga — विषय ज्ञान प्रश्न 50",
+      "source_reference": "RPSC प्रश्न-पत्र, विषय ज्ञान प्रश्न 50, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/8.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "answer_key_label": "RPSC Official Final Answer Key dated 28-10-2026 — Prasooti Tantra and Stree Roga",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "NEW_AYURVEDA_CONCEPT_NEEDS_MASTER_TAXONOMY_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सुश्रुत शारीरस्थान 2/24 में शुद्ध शुक्र को स्फटिक के समान आभा वाला, द्रव, स्निग्ध, मधुर तथा मधु-गंधयुक्त बताया गया है। अतः इसकी आभा की तुलना स्फटिक से की गई है और विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_SOURCE_REFERENCES_NEEDS_INDEPENDENT_AYURVEDA_REVIEW",
+      "explanation_reference_urls": [
+        "https://www.vedicsamhita.in/ayurveda/susruta/3/2?lang=hi"
+      ],
+      "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_DRAFTED; PDF_IMAGE_PROOFREADING_PENDING",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; QUESTION_AND_EXPLANATION_REVIEW_PENDING"
+    }
+  ]
+}
