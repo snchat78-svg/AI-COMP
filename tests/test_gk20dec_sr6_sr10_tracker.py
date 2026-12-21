@@ -61,9 +61,9 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_40_are_imported():
     assert all(row["pdf_page"].isdigit() for row in sr8)
 
     imported = [row for row in sr8 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"]
-    assert len(imported) == 40
-    assert {int(row["question_number"]) for row in imported} == set(range(1, 41))
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr8 if int(row["question_number"]) >= 41)
+    assert len(imported) == 50
+    assert {int(row["question_number"]) for row in imported} == set(range(1, 51))
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr8 if int(row["question_number"]) >= 51)
 
     other_sources = [row for row in _rows() if row["source_id"] != "SR-8"]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in other_sources)
@@ -79,9 +79,17 @@ def test_sr8_all_150_answers_match_the_recorded_final_key():
     assert key["deleted_questions"] == []
     assert [item["question_number"] for item in records] == list(range(1, 151))
 
-    app_path = ROOT / "apps/mobile/assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json"
-    app = json.loads(app_path.read_text(encoding="utf-8"))
+    app_paths = [
+        ROOT / "apps/mobile/assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json",
+        ROOT / "apps/mobile/assets/question_bank/sr8_subject_q41_50_candidates.json",
+    ]
+    app_items = [
+        item
+        for path in app_paths
+        for item in json.loads(path.read_text(encoding="utf-8"))["items"]
+    ]
     answers = {item["question_number"]: item["correct_option_number"] for item in records}
-    for item in app["items"]:
+    assert len(app_items) == 50
+    for item in app_items:
         assert answers[item["question_number"]] == item["model_key_option_number"]
         assert item["answer_key_status"] == "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28"
