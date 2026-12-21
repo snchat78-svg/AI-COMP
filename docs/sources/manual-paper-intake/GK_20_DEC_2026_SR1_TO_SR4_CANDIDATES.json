@@ -1846,8 +1846,8 @@
       "answer_in_hindi": "विकल्प 4 — गंगानगर (अधकतम)  -  डूंगरपुर (न्यूनतम)",
       "answer_key_status": "RPSC_FINAL_ANSWER_KEY",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5FF292EC-4BEA-449A-BA38-F4574743D04D.pdf",
-      "explanation_hi": "RPSC अंतिम कुंजी के अनुसार अनुसूचित जाति जनसंख्या का अधिकतम प्रतिशत बीकानेर और न्यूनतम बांसवाड़ा के लिए है।",
-      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_hi": "जनगणना 2011 के जिला-वार आँकड़ों में अनुसूचित जातियों का जनसंख्या-अंश श्रीगंगानगर में सर्वाधिक (36.6%) और डूंगरपुर में न्यूनतम (3.8%) था। इसलिए विकल्प 4 सही है। यहाँ तुलना कुल जनसंख्या में अनुसूचित जाति के प्रतिशत की है, केवल संख्या की नहीं।",
+      "explanation_status": "HINDI_DRAFT_CORRECTED_WITH_CENSUS_2011_DATA_NEEDS_INDEPENDENT_REVIEW",
       "topic_mapping_status": "NEEDS_CANONICAL_TOPIC_REVIEW",
       "review_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
@@ -1855,7 +1855,7 @@
       "special_status": "ANSWER_KEY_OPTION_AVAILABLE",
       "transcription_status": "EMBEDDED_TEXT_CANDIDATE_NEEDS_PAGE_IMAGE_PROOFREAD",
       "shared_gk_content_group": "GK20DEC26-COMMON-GK-Q038",
-      "answer_explanation_review": "NEEDS_INDEPENDENT_FACT_CHECK"
+      "answer_explanation_review": "CENSUS_DATA_CROSSCHECKED; INDEPENDENT_REVIEW_PENDING"
     },
     {
       "candidate_id": "GK20DEC26-SR-3-Q039",
@@ -8826,8 +8826,8 @@
       "answer_in_hindi": "विकल्प 4 — गंगानगर (अधकतम)  -  डूंगरपुर (न्यूनतम)",
       "answer_key_status": "RPSC_FINAL_ANSWER_KEY_WITH_Q139_DELETED",
       "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3A8E1556-1728-4305-85B3-51DF798F7861.pdf",
-      "explanation_hi": "RPSC अंतिम कुंजी के अनुसार अनुसूचित जाति जनसंख्या का अधिकतम प्रतिशत बीकानेर और न्यूनतम बांसवाड़ा के लिए है।",
-      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_hi": "जनगणना 2011 के जिला-वार आँकड़ों में अनुसूचित जातियों का जनसंख्या-अंश श्रीगंगानगर में सर्वाधिक (36.6%) और डूंगरपुर में न्यूनतम (3.8%) था। इसलिए विकल्प 4 सही है। यहाँ तुलना कुल जनसंख्या में अनुसूचित जाति के प्रतिशत की है, केवल संख्या की नहीं।",
+      "explanation_status": "HINDI_DRAFT_CORRECTED_WITH_CENSUS_2011_DATA_NEEDS_INDEPENDENT_REVIEW",
       "topic_mapping_status": "NEEDS_CANONICAL_TOPIC_REVIEW",
       "review_status": "NEEDS_REVIEW",
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
@@ -8835,7 +8835,7 @@
       "special_status": "ANSWER_KEY_OPTION_AVAILABLE",
       "transcription_status": "EMBEDDED_TEXT_CANDIDATE_NEEDS_PAGE_IMAGE_PROOFREAD",
       "shared_gk_content_group": "GK20DEC26-COMMON-GK-Q038",
-      "answer_explanation_review": "NEEDS_INDEPENDENT_FACT_CHECK"
+      "answer_explanation_review": "CENSUS_DATA_CROSSCHECKED; INDEPENDENT_REVIEW_PENDING"
     },
     {
       "candidate_id": "GK20DEC26-SR-4-Q039",
