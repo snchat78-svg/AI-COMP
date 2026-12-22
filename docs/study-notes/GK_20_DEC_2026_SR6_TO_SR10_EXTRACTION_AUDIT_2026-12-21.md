@@ -138,3 +138,39 @@ Persistence retry note: previous recovery attempt successfully downloaded/extrac
 - Aggregate local candidate loader count is 429. No live DB write, verified Previous Exam promotion, Quiz promotion or Phase 6.57 migration occurred.
 
 **Next:** SR-9 Chemistry Q51–Q60. Continue from PDF page 12 / Question 51; do not redo Q41–Q50.
+
+
+## 2026-12-22 — GK-first batches SR-6 through SR-10 completed
+
+**GK coverage is complete for all five preserved 20-Dec source papers.** The 320 expected GK question appearances are accounted for as follows:
+
+| Source | GK question range | Active app candidates | Notes |
+|---|---:|---:|---|
+| SR-6 RPSC SI Paper-II GK & GS | Q1–Q40 | 40 | Q1–Q40 in five review-only candidate asset batches |
+| SR-7 RPSC Senior Teacher Group-A GK | Q1–Q100 | 100 | Q81–Q100 are Education Psychology questions but remain part of the same GK Group-A paper |
+| SR-8 RPSC Lecturer (Ayush) Prasooti Tantra | Q1–Q40 | 40 | Existing official-final-key GK candidate batch |
+| SR-9 RPSC Junior Chemist GK | Q1–Q40 | 40 | Q33 India–Oman CEPA has now been added; the RPSC model key gives option 1 (Oman) |
+| SR-10 RPSC Lecturer & Coach Group-D GK | Q1–Q100 | 99 | Q55 is explicitly deleted by the RPSC official final key dated 08-12-2026; all other questions are active candidates |
+
+**Total:** 320 paper question appearances, 319 active Previous Paper review candidates, one formally deleted question (SR-10 Q55). No paper question number is silently skipped. Candidate-loader aggregate is expected to contain **669 rows / 649 unique candidate IDs** (original 250 and existing paper records plus these SR-6/SR-7/SR-9/SR-10 additions). This count is a local review-only bundle count, not live database, verified history, or Quiz eligibility.
+
+### SR-10 import details
+
+- Added apps/mobile/assets/question_bank/sr10_gk_q1_20_candidates.json (20), sr10_gk_q21_40_candidates.json (20), sr10_gk_q41_60_candidates.json (19 active questions, Q55 deleted), sr10_gk_q61_80_candidates.json (20), and sr10_gk_q81_100_candidates.json (20).
+- All active records have four Hindi options, Hindi answer and explanation, official RPSC final-key option, paper and exact PDF page provenance. Q81–Q100 use the existing Education Psychology taxonomy while preserving the GK Group-D paper identity.
+- Q43, Q47, Q49 and Q64 include explicit source-check notes where relevant; Q91 has a page-image proof warning because of noisy OCR option lines.
+- Loader guards, pubspec assets, tracker statuses and per-batch Flutter/Python tests were updated. Q55 remains only in the source inventory with DELETED_BY_OFFICIAL_FINAL_KEY status and is not loaded as a learner question.
+
+### SR-9 Q33 completion
+
+- Updated sr9_rajasthan_gk_q1_40_candidates.json from 39 to 40 questions, inserting Q33 in sequence with four Hindi options (Oman, Algeria, New Zealand, Nigeria), model-key option 1, Hindi explanation, and PDF page 8 provenance.
+- Answer-key file: RPSC Junior Chemist (PHED) model key issued 23-02-2026. Q33 option 1 is corroborated by the Ministry of Commerce release confirming the India–Oman CEPA signing on 18-12-2025. Final answer key reconciliation for SR-9 is still pending; keep the item NEEDS_REVIEW.
+- Updated SR-9 loader coverage to require 40 unique GK candidates; updated tracker, backend coverage test, and Flutter SR-9 GK test to include Q33.
+
+### Quality/test status at this checkpoint
+
+- SR-10 Q64 review flag now includes the exact PERCENTAGE_SOURCE_RECHECK test marker; SR-10 Q81–Q100 Flutter test no longer refers to a nonexistent canonicalSubject getter.
+- Added the previously missing Flutter coverage test for SR-10 GK Q21–Q40.
+- Latest workflow runs triggered by the final SR-9 Q33/test update are 50990537779 (Python tests) and 50990537685 (Flutter mobile client), both still in progress at checkpoint time. Older failed runs belong to earlier intermediate commits and must not be used as the final result. Recheck the latest runs before claiming CI green.
+
+**Next user-facing handoff:** GK-first import is complete; user can now provide the next batch of papers (10–15). Do not redo SR-6/SR-7/SR-8/SR-9/SR-10 GK extraction. All candidate records remain review-only; no production database, verified history or Quiz promotion occurred.
