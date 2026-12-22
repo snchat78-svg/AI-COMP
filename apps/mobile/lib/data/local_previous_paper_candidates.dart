@@ -204,6 +204,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/sr7_gk_q21_30_candidates.json';
   static const String _sr7GkFourthAssetPath =
       'assets/question_bank/sr7_gk_q31_40_candidates.json';
+  static const String _sr7GkFifthAssetPath =
+      'assets/question_bank/sr7_gk_q41_50_candidates.json';
   static const String _sr8SubjectAssetPath =
       'assets/question_bank/sr8_subject_q41_50_candidates.json';
   static const String _sr8SubjectNextAssetPath =
@@ -1259,6 +1261,56 @@ class LocalPreviousPaperCandidates {
       throw const FormatException('SR-7 GK Q31-Q40 must be unique Hindi four-option, page-located and review-only candidates.');
     }
 
+    final sr7GkFifthDecoded =
+        jsonDecode(await rootBundle.loadString(_sr7GkFifthAssetPath));
+    if (sr7GkFifthDecoded is! Map<String, dynamic> ||
+        sr7GkFifthDecoded['items'] is! List ||
+        sr7GkFifthDecoded['candidate_count'] != 10 ||
+        sr7GkFifthDecoded['review_status'] != 'NEEDS_REVIEW' ||
+        sr7GkFifthDecoded['live_database_write'] != false ||
+        sr7GkFifthDecoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('SR-7 GK Q41-Q50 candidate asset review guard is invalid.');
+    }
+    final sr7GkFifthRows = (sr7GkFifthDecoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    const expectedSr7FifthQuestions = <int>{
+      41, 42, 43, 44, 45, 46, 47, 48, 49, 50,
+    };
+    final sr7FifthQuestionNumbers =
+        sr7GkFifthRows.map((item) => item.questionNumber).toSet();
+    if (sr7GkFifthRows.length != 10 ||
+        sr7GkFifthRows.map((item) => item.candidateId).toSet().length != 10 ||
+        sr7FifthQuestionNumbers.difference(expectedSr7FifthQuestions).isNotEmpty ||
+        expectedSr7FifthQuestions.difference(sr7FifthQuestionNumbers).isNotEmpty ||
+        sr7GkFifthRows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-7-Q') ||
+            item.examName != 'RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A' ||
+            item.pdfPage < 9 ||
+            item.pdfPage > 12 ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.') ||
+            item.answerKeyStatus != 'OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException('SR-7 GK Q41-Q50 must be unique Hindi four-option, page-located and review-only candidates.');
+    }
+
     final allRows = <LocalPreviousPaperCandidate>[
       ...rows,
       ...sr9Rows,
@@ -1272,6 +1324,7 @@ class LocalPreviousPaperCandidates {
       ...sr7GkNextRows,
       ...sr7GkThirdRows,
       ...sr7GkFourthRows,
+      ...sr7GkFifthRows,
       ...sr8Rows,
       ...sr8SubjectRows,
       ...sr8SubjectNextRows,
