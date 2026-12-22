@@ -72,8 +72,8 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
     assert {int(row["question_number"]) for row in sr7 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 101))
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr7 if int(row["question_number"]) >= 101)
     sr10 = [row for row in _rows() if row["source_id"] == "SR-10"]
-    assert {int(row["question_number"]) for row in sr10 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 21))
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10 if int(row["question_number"]) >= 21)
+    assert {int(row["question_number"]) for row in sr10 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 41))
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10 if int(row["question_number"]) >= 41)
 
 
 def test_sr9_section_split_and_topicwise_candidate_batch():
@@ -470,6 +470,33 @@ def test_sr10_gk_q1_q20_are_complete_hindi_final_key_review_candidates():
         6: 4, 7: 1, 8: 1, 9: 3, 10: 3,
         11: 1, 12: 3, 13: 3, 14: 3, 15: 3,
         16: 1, 17: 4, 18: 2, 19: 3, 20: 4,
+    }
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_FINAL_KEY_2026-12-08" for item in items)
+    assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
+
+
+def test_sr10_gk_q21_q40_are_complete_hindi_final_key_review_candidates():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr10_gk_q21_40_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    assert asset["candidate_count"] == 20
+    assert {item["question_number"] for item in items} == set(range(21, 41))
+    assert len({item["candidate_id"] for item in items}) == 20
+    assert all(item["canonical_subject"] and item["concept_id"] for item in items)
+    assert all(item["question_text_hi"] and item["answer_in_hindi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 and item["explanation_hi"] for item in items)
+    assert {item["question_number"]: item["pdf_page"] for item in items} == {
+        21: 5, 22: 5, 23: 6, 24: 6, 25: 6, 26: 6,
+        27: 7, 28: 7, 29: 7, 30: 7, 31: 7, 32: 7,
+        33: 8, 34: 8, 35: 8, 36: 8, 37: 9, 38: 9, 39: 9, 40: 9,
+    }
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {
+        21: 3, 22: 4, 23: 3, 24: 4, 25: 2,
+        26: 1, 27: 4, 28: 4, 29: 3, 30: 1,
+        31: 4, 32: 3, 33: 4, 34: 4, 35: 3,
+        36: 1, 37: 4, 38: 3, 39: 1, 40: 1,
     }
     assert all(item["answer_key_status"] == "OFFICIAL_RPSC_FINAL_KEY_2026-12-08" for item in items)
     assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
