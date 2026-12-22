@@ -1257,3 +1257,21 @@ The Quiz card now appears above the API connection card. Updated the existing di
 - Durable OCR/source preservation recovery [50830427770](https://github.com/snchat78-svg/AI-COMP/actions/runs/50830427770) completed successfully; no need to rerun extraction.
 
 **Next resume point:** continue SR-8 subject Q71–Q80 from the archived `sr8-all-pages.txt` (page 26 onwards), use the official final-key ledger for options, transcribe Hindi options/stem, author cited Hindi explanations, add a 10-question review-only asset and loader/test/tracker updates. Then continue sequentially through Q150, followed by SR-9, SR-6, SR-7 and SR-10. Keep source-page and question-number coverage intact; never skip a batch.
+
+
+## 2026-12-22 — SR-6/SR-7 GK candidate import continuation (Hindi MCQ batches)
+
+- SR-6 GK Q1–Q40 are now represented in five app assets under `apps/mobile/assets/question_bank/sr6_gk_*`; all 40 are loaded by `LocalPreviousPaperCandidates`. Every item has a Hindi stem, four Hindi options, model-key option, Hindi answer/explanation, exam and PDF-page provenance. SR-6 key remains model-only; final-key reconciliation and independent subject review are pending.
+- SR-7 GK Group-A Q1–Q100 are now represented in eight app assets under `apps/mobile/assets/question_bank/sr7_gk_*`; all 100 are loaded by `LocalPreviousPaperCandidates`. Q81–Q100 are tagged to the existing Education Psychology concepts while retaining their SR-7 Paper-I GK exam identity. All 100 include four Hindi options, model-key answer, Hindi explanation and PDF-page references.
+- SR-7 answer-key/source discrepancies are explicitly retained as review flags, including Q24, Q34, Q39, Q43, Q44, Q46, Q48, Q50, Q81 and Q83. SR-7 Q31 option ordering was corrected so the RPSC model-key option 4 now maps to “only statements I and II”; its earlier incorrect conflict flag was removed from the tracker/test expectation.
+- The aggregate local Previous Paper Candidate Loader now has 569 rows (549 distinct candidate IDs; 20 pre-existing duplicate-ID appearances are in legacy assets and were not introduced by this SR-6/SR-7 increment). This total includes the original 250 candidates, existing SR-8/SR-9 assets, SR-6 GK Q1–Q40 and SR-7 GK Q1–Q100. It is a local review-candidate count, not a live database or verified-history count.
+- Tracker `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv` now marks SR-6 Q1–Q40 and SR-7 Q1–Q100 as `IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET`. SR-7 Q83 retains model-key option 1 vs a secondary-source option 2 discrepancy; SR-7 Q81 terminology needs independent review.
+- App asset wiring, pubspec, loader guards, Flutter tests and Python tracker tests were updated. The newest test workflows after the final SR-7 Q81–Q100 loader/test update must be checked before claiming CI green.
+
+**Next work — GK-first order, do not repeat extraction:**
+1. Finish SR-10 GK Q1–Q100 using the preserved SR-10 source text and its RPSC model key; add Hindi options, answers, explanations and page provenance in batches, then wire to app and tracker.
+2. Re-open SR-9 GK Q33 (previously excluded as India–Oman CEPA) and include it if confirmed as part of the paper's GK scope; preserve its paper appearance.
+3. Audit tracker/source-page coverage and duplicate IDs across all GK candidate assets; resolve any source/key conflicts as review flags, not silent answer overrides.
+4. Only after SR-6–SR-10 GK coverage is complete, proceed to the next user-provided paper batch 10–15. Keep all records NEEDS_REVIEW and out of verified history/Quiz until independent review and final-key checks are complete.
+
+No production database write, verified Previous Exam promotion, or Quiz promotion occurred in this increment.
