@@ -46,6 +46,7 @@ flutter:
     - assets/question_bank/sr10_gk_q1_20_candidates.json
     - assets/question_bank/sr10_gk_q21_40_candidates.json
     - assets/question_bank/sr10_gk_q41_60_candidates.json
+    - assets/question_bank/sr10_gk_q61_80_candidates.json
     - assets/question_bank/sr8_subject_q41_50_candidates.json
     - assets/question_bank/sr8_subject_q51_60_candidates.json
     - assets/question_bank/sr8_subject_q61_70_candidates.json
