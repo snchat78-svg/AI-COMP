@@ -184,6 +184,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json';
   static const String _sr9RajasthanGkAssetPath =
       'assets/question_bank/sr9_rajasthan_gk_q1_40_candidates.json';
+  static const String _sr9ChemistryAssetPath =
+      'assets/question_bank/sr9_chemistry_q41_50_candidates.json';
   static const String _sr8SubjectAssetPath =
       'assets/question_bank/sr8_subject_q41_50_candidates.json';
   static const String _sr8SubjectNextAssetPath =
@@ -753,9 +755,61 @@ class LocalPreviousPaperCandidates {
       throw const FormatException('SR-9 must be unique Hindi four-option, page-located and review-only.');
     }
 
+    final sr9ChemistryDecoded =
+        jsonDecode(await rootBundle.loadString(_sr9ChemistryAssetPath));
+    if (sr9ChemistryDecoded is! Map<String, dynamic> ||
+        sr9ChemistryDecoded['items'] is! List ||
+        sr9ChemistryDecoded['candidate_count'] != 10 ||
+        sr9ChemistryDecoded['review_status'] != 'NEEDS_REVIEW' ||
+        sr9ChemistryDecoded['live_database_write'] != false ||
+        sr9ChemistryDecoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('SR-9 Chemistry Q41-Q50 candidate asset review guard is invalid.');
+    }
+    final sr9ChemistryRows = (sr9ChemistryDecoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    const expectedSr9ChemistryQuestions = <int>{
+      41, 42, 43, 44, 45, 46, 47, 48, 49, 50,
+    };
+    final sr9ChemistryQuestionNumbers =
+        sr9ChemistryRows.map((item) => item.questionNumber).toSet();
+    if (sr9ChemistryRows.length != 10 ||
+        sr9ChemistryRows.map((item) => item.candidateId).toSet().length != 10 ||
+        sr9ChemistryQuestionNumbers.difference(expectedSr9ChemistryQuestions).isNotEmpty ||
+        expectedSr9ChemistryQuestions.difference(sr9ChemistryQuestionNumbers).isNotEmpty ||
+        sr9ChemistryRows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-9-Q') ||
+            item.subject != 'General Science' ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.examName != 'RPSC Junior Chemist (PHED) Examination 2025' ||
+            item.pdfPage < 10 ||
+            item.pdfPage > 12 ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.') ||
+            item.answerKeyStatus != 'OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException('SR-9 Chemistry Q41-Q50 must be unique Hindi four-option, page-located review-only candidates.');
+    }
+
     final allRows = <LocalPreviousPaperCandidate>[
       ...rows,
       ...sr9Rows,
+      ...sr9ChemistryRows,
       ...sr8Rows,
       ...sr8SubjectRows,
       ...sr8SubjectNextRows,

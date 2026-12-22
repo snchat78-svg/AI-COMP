@@ -1,0 +1,790 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR9-CHEMISTRY-Q41-50",
+  "description": "Ten review-only Hindi four-option MCQ candidates from SR-9 RPSC Junior Chemist (PHED) 2025, Chemistry Q41-Q50. Visually transcribed from rendered original booklet pages 10-12. Answer choices match the RPSC model key issued 23-02-2026; final key and independent subject review remain pending. Existing General Science concept IDs are used with explicit Chemistry subtopic labels.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "source_id": "SR-9",
+    "paper_question_total": 150,
+    "gk_question_range": "1-40",
+    "chemistry_question_range": "41-150",
+    "current_batch_question_numbers": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "source_pdf_pages": "10-12",
+    "source_pdf_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026",
+    "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+    "note": "Model/provisional key matched; final key not located."
+  },
+  "omissions_policy": "The fifth OMR circle 'Question not attempted' is not a content option. Exactly four question options are stored per item.",
+  "topic_mapping_note": "Existing General Science concept IDs are used so the questions can be retrieved in the existing topic lanes. Precise specialist subtopic labels are recorded in each candidate; no Phase 6.57 DB taxonomy migration was applied.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q041",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Chemical Kinetics — प्रथम कोटि की अभिक्रियाएँ एवं अर्धायु",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "question_number": 41,
+      "question_text_hi": "प्रथम कोटि की एक अभिक्रिया 75% पूर्ण होने में 32 मिनट लेती है। इस अभिक्रिया की अर्धायु कितनी होगी?",
+      "original_question_text_en": "75% of a reaction of the first order is completed in 32 minutes, then its half-life is -",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "8 मिनट"
+        },
+        {
+          "key": "2",
+          "text": "4 मिनट"
+        },
+        {
+          "key": "3",
+          "text": "16 मिनट"
+        },
+        {
+          "key": "4",
+          "text": "2 मिनट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "8 minutes"
+        },
+        {
+          "key": "2",
+          "text": "4 minutes"
+        },
+        {
+          "key": "3",
+          "text": "16 minutes"
+        },
+        {
+          "key": "4",
+          "text": "2 minutes"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 16 मिनट",
+      "explanation_hi": "75% अभिक्रिया पूर्ण होने का अर्थ है कि अभिकारक का 25% भाग शेष है। प्रथम कोटि की अभिक्रिया में आधी मात्रा शेष रहने में एक अर्धायु लगता है; 25% = (1/2)² होने से 32 मिनट में दो अर्धायु बीतती हैं। अतः t½ = 32/2 = 16 मिनट।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 41, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 41",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 41, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q042",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "समस्थानिक प्रचुरता एवं द्रव्यमान स्पेक्ट्रम",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "question_number": 42,
+      "question_text_hi": "यौगिक ‘P’ में एक क्लोरीन परमाणु तथा यौगिक ‘Q’ में एक ब्रोमीन परमाणु उपस्थित है। इनके द्रव्यमान स्पेक्ट्रम में M तथा M+2 शिखरों का अनुपात क्रमशः क्या होगा?",
+      "original_question_text_en": "Compound 'P' contains a chlorine atom and compound 'Q' contains a bromine atom. The ratio of M and M+2 peaks in the mass spectra of P and Q are respectively -",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1 : 3 तथा 1 : 1"
+        },
+        {
+          "key": "2",
+          "text": "1 : 1 तथा 3 : 1"
+        },
+        {
+          "key": "3",
+          "text": "3 : 1 तथा 1 : 1"
+        },
+        {
+          "key": "4",
+          "text": "1 : 3 तथा 1 : 3"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1:3 and 1:1"
+        },
+        {
+          "key": "2",
+          "text": "1:1 and 3:1"
+        },
+        {
+          "key": "3",
+          "text": "3:1 and 1:1"
+        },
+        {
+          "key": "4",
+          "text": "1:3 and 1:3"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 3 : 1 तथा 1 : 1",
+      "explanation_hi": "प्राकृतिक क्लोरीन में ³⁵Cl की मात्रा लगभग 75% और ³⁷Cl की लगभग 25% होती है; इसलिए एक क्लोरीन परमाणु वाले यौगिक में M : M+2 शिखर लगभग 3 : 1 होते हैं। ब्रोमीन के ⁷⁹Br और ⁸¹Br समस्थानिक लगभग समान मात्रा में मिलते हैं, इसलिए उसका अनुपात लगभग 1 : 1 होता है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 42, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 42",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 42, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q043",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Atomic Structure — उपकोशों का ऊर्जा-क्रम",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "question_number": 43,
+      "question_text_hi": "दिए गए उपकोशों में इलेक्ट्रॉन भरने का सही बढ़ता हुआ ऊर्जा-क्रम कौन-सा है? (a) n = 4, l = 1; (b) n = 4, l = 0; (c) n = 3, l = 2; (d) n = 3, l = 1।",
+      "original_question_text_en": "The correct increasing order of filling of electrons in the given sub-shells is - (a) n = 4, l = 1; (b) n = 4, l = 0; (c) n = 3, l = 2; (d) n = 3, l = 1.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(b) < (d) < (a) < (c)"
+        },
+        {
+          "key": "2",
+          "text": "(d) < (c) < (b) < (a)"
+        },
+        {
+          "key": "3",
+          "text": "(d) < (b) < (c) < (a)"
+        },
+        {
+          "key": "4",
+          "text": "(a) < (c) < (b) < (d)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(b) < (d) < (a) < (c)"
+        },
+        {
+          "key": "2",
+          "text": "(d) < (c) < (b) < (a)"
+        },
+        {
+          "key": "3",
+          "text": "(d) < (b) < (c) < (a)"
+        },
+        {
+          "key": "4",
+          "text": "(a) < (c) < (b) < (d)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (d) < (b) < (c) < (a)",
+      "explanation_hi": "क्वांटम संख्याओं से (a)=4p, (b)=4s, (c)=3d और (d)=3p प्राप्त होते हैं। Aufbau के (n+l) नियम के अनुसार कम (n+l) वाला उपकोश पहले भरता है; बराबरी होने पर कम n वाला पहले आता है। इसलिए क्रम 3p < 4s < 3d < 4p अर्थात (d) < (b) < (c) < (a) है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 43, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 43",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 43, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q044",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Atomic Structure — संक्रमण तत्वों का इलेक्ट्रॉनिक विन्यास",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "question_number": 44,
+      "question_text_hi": "संक्रमण तत्व ‘A’ की +2 ऑक्सीकरण अवस्था में इलेक्ट्रॉनिक संरचना [Ar] 3d⁵ है। तत्व ‘A’ का परमाणु क्रमांक क्या है?",
+      "original_question_text_en": "The electronic configuration of transition element 'A' in +2 oxidation state is [Ar]3d5. Its atomic number is -",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "25"
+        },
+        {
+          "key": "2",
+          "text": "27"
+        },
+        {
+          "key": "3",
+          "text": "28"
+        },
+        {
+          "key": "4",
+          "text": "26"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "25"
+        },
+        {
+          "key": "2",
+          "text": "27"
+        },
+        {
+          "key": "3",
+          "text": "28"
+        },
+        {
+          "key": "4",
+          "text": "26"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 25",
+      "explanation_hi": "मैंगनीज (Mn) का परमाणु क्रमांक 25 और आधार अवस्था में विन्यास [Ar] 3d⁵ 4s² है। +2 आयन बनाते समय पहले 4s के दो इलेक्ट्रॉन निकलते हैं, जिससे Mn²⁺ का विन्यास [Ar] 3d⁵ रह जाता है। अतः परमाणु क्रमांक 25 है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 44, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 44",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 44, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q045",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Carbon Allotropes and Nanomaterials — ग्रेफीन एवं कार्बन नैनोट्यूब",
+      "concept_id": "catalog.general_science_chemistry_carbon_compounds",
+      "question_number": 45,
+      "question_text_hi": "कार्बन नैनोट्यूब (CNTs) को निम्नलिखित में से किस पदार्थ की शीट को बेलनाकार रूप में लपेटकर बनी संरचना माना जा सकता है?",
+      "original_question_text_en": "Carbon Nanotubes (CNTs) can be thought of as cylindrically wrapped sheets of which of the following?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लॉन्सडेलाइट"
+        },
+        {
+          "key": "2",
+          "text": "कार्बन क्वांटम डॉट्स"
+        },
+        {
+          "key": "3",
+          "text": "फुलरीन"
+        },
+        {
+          "key": "4",
+          "text": "ग्रेफीन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lonsdaleite"
+        },
+        {
+          "key": "2",
+          "text": "Carbon quantum dots"
+        },
+        {
+          "key": "3",
+          "text": "Fullerene"
+        },
+        {
+          "key": "4",
+          "text": "Graphene"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ग्रेफीन",
+      "explanation_hi": "ग्रेफीन कार्बन परमाणुओं की एक-परमाणु-मोटी, षट्कोणीय जाल वाली परत है। ऐसी परत को बेलनाकार रूप में लपेटने पर कार्बन नैनोट्यूब बनती है। इसलिए सही विकल्प ग्रेफीन है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 45, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 45",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 45, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q046",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Photochemistry — एसिटाइल साइक्लोप्रोपेन का प्रकाश-अपघटन",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "question_number": 46,
+      "question_text_hi": "एसिटाइल साइक्लोप्रोपेन के प्रकाश-अपघटन (photolysis) के दौरान बनने वाला मुख्य उत्पाद कौन-सा है?",
+      "original_question_text_en": "The major product formed during the photolysis of acetyl cyclopropane is -",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "CH₃–CH=CH–C(=O)–CH₃ (पेन्ट-3-ईन-2-ओन)"
+        },
+        {
+          "key": "2",
+          "text": "2,3-डाइमेथिलसाइक्लोप्रोपेन-1-ओन"
+        },
+        {
+          "key": "3",
+          "text": "एसीटाइल समूह (–C(=O)CH₃) से जुड़ा साइक्लोप्रोपीन, जिसमें रिंग की एक भुजा पर द्विबंध है"
+        },
+        {
+          "key": "4",
+          "text": "ब्यूटेन-2,3-डाइओन (डाइएसीटाइल)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "CH₃–CH=CH–C(=O)–CH₃ (pent-3-en-2-one)"
+        },
+        {
+          "key": "2",
+          "text": "2,3-dimethylcyclopropan-1-one"
+        },
+        {
+          "key": "3",
+          "text": "Acetyl-substituted cyclopropene (ring double bond on one side)"
+        },
+        {
+          "key": "4",
+          "text": "Butane-2,3-dione (diacetyl)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — CH₃–CH=CH–C(=O)–CH₃ (पेन्ट-3-ईन-2-ओन)",
+      "explanation_hi": "प्रकाश से उत्तेजित साइक्लोप्रोपाइल कीटोन में रिंग का C–C बंध β-cleavage द्वारा टूटकर 1,3-बाइरेडिकल मध्यवर्ती बनाता है। इसके बाद 1,2-हाइड्रोजन स्थानांतरण से मुख्य उत्पाद CH₃–CH=CH–C(=O)–CH₃ बनता है; अतः विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 46, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 46",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 46, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q047",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Organic Reaction Mechanisms — कार्बधनायन पुनर्विन्यास",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "question_number": 47,
+      "question_text_hi": "3,3-डाइमेथाइल-2-ब्यूटाइल कार्बधनायन का 2,3-डाइमेथाइल-2-ब्यूटाइल कार्बधनायन में पुनर्विन्यास किस प्रक्रिया से होता है?",
+      "original_question_text_en": "The rearrangement of 3,3-dimethyl-2-butyl carbocation into 2,3-dimethyl-2-butyl carbocation involves -",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1,2-H⁻ स्थानांतरण"
+        },
+        {
+          "key": "2",
+          "text": "1,2-H⁺ स्थानांतरण"
+        },
+        {
+          "key": "3",
+          "text": "1,2-CH₃⁻ स्थानांतरण"
+        },
+        {
+          "key": "4",
+          "text": "1,2-CH₃⁺ स्थानांतरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1,2-H⁻ shift"
+        },
+        {
+          "key": "2",
+          "text": "1,2-H⁺ shift"
+        },
+        {
+          "key": "3",
+          "text": "1,2-CH₃⁻ shift"
+        },
+        {
+          "key": "4",
+          "text": "1,2-CH₃⁺ shift"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 1,2-CH₃⁻ स्थानांतरण",
+      "explanation_hi": "प्रारम्भिक कार्बधनायन के पास वाले कार्बन से मिथाइल समूह बंध के इलेक्ट्रॉन-युग्म के साथ स्थानांतरित होता है। इस 1,2-मिथाइल स्थानांतरण के बाद धनावेश अधिक स्थिर तृतीयक कार्बधनायन वाले कार्बन पर पहुँचता है। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 47, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 47",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 47, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q048",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Photochemistry — बेंजोफिनोन-संवेदीकृत 1,3-ब्यूटाडाइईन द्विअणुकरण",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "question_number": 48,
+      "question_text_hi": "बेंजोफिनोन की उपस्थिति में 1,3-ब्यूटाडाइईन का विकिरण करने पर निम्नलिखित में से कौन-से उत्पाद बनते हैं?",
+      "original_question_text_en": "The irradiation of 1,3-butadiene in the presence of benzophenone gives -",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साइक्लोऑक्टाटेट्राईन"
+        },
+        {
+          "key": "2",
+          "text": "साइक्लोब्यूटीन तथा ब्यूट-2-ईन"
+        },
+        {
+          "key": "3",
+          "text": "बाइसाइक्लो[1.1.0]ब्यूटेन तथा साइक्लोब्यूटीन"
+        },
+        {
+          "key": "4",
+          "text": "विनाइल-साइक्लोहेक्सीन तथा 1,2-डाइ-विनाइलसाइक्लोब्यूटेन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cyclooctatetraene"
+        },
+        {
+          "key": "2",
+          "text": "Cyclobutene and but-2-ene"
+        },
+        {
+          "key": "3",
+          "text": "Bicyclo[1.1.0]butane and cyclobutene"
+        },
+        {
+          "key": "4",
+          "text": "Vinylcyclohexene and 1,2-divinylcyclobutane"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — विनाइल-साइक्लोहेक्सीन तथा 1,2-डाइ-विनाइलसाइक्लोब्यूटेन",
+      "explanation_hi": "बेंजोफिनोन प्रकाश-संवेदीकारक (photosensitizer) के रूप में उत्तेजित ब्यूटाडाइईन के द्विअणुकरण को बढ़ावा देता है। प्रश्न-पत्र में दर्शाए गए मुख्य उत्पाद विनाइल-साइक्लोहेक्सीन और 1,2-डाइ-विनाइलसाइक्लोब्यूटेन हैं; चित्रों की जोड़ी विकल्प 4 है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 48, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 48",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 48, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q049",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Environment and Space",
+      "canonical_subtopic": "Green Chemistry — E-कारक एवं अपशिष्ट न्यूनन",
+      "concept_id": "catalog.general_science_environment_and_space_pollution",
+      "question_number": 49,
+      "question_text_hi": "हरित-रसायन में ‘E-कारक’ (E-factor) की अवधारणा प्रत्यक्ष रूप से किससे संबंधित है?",
+      "original_question_text_en": "The concept of 'E-factor' in Green-Chemistry is directly related to -",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रासायनिक संश्लेषण की परमाणु-अर्थव्यवस्था"
+        },
+        {
+          "key": "2",
+          "text": "रासायनिक संश्लेषण में सुरक्षित विलायकों का उपयोग"
+        },
+        {
+          "key": "3",
+          "text": "रासायनिक संश्लेषण में ऊर्जा की खपत"
+        },
+        {
+          "key": "4",
+          "text": "अभिक्रिया में उत्पन्न अपशिष्ट की मात्रा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Atom economy of the chemical synthesis"
+        },
+        {
+          "key": "2",
+          "text": "Use of safer solvents in chemical synthesis"
+        },
+        {
+          "key": "3",
+          "text": "Energy consumption in chemical synthesis"
+        },
+        {
+          "key": "4",
+          "text": "Amount of waste generated in a reaction"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अभिक्रिया में उत्पन्न अपशिष्ट की मात्रा",
+      "explanation_hi": "E-factor का मान सामान्यतः कुल अपशिष्ट के द्रव्यमान को वांछित उत्पाद के द्रव्यमान से भाग देकर निकाला जाता है। इसलिए यह अभिक्रिया/उत्पादन प्रक्रिया में उत्पन्न अपशिष्ट की मात्रा और पर्यावरणीय प्रभाव से सीधे जुड़ा है; सही विकल्प 4 है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 49, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 49",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 49, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q050",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Applied Chemistry — जल-उपचार में स्कंदन",
+      "concept_id": "catalog.general_science_chemistry_acids_bases_and_salts",
+      "question_number": 50,
+      "question_text_hi": "नगरपालिका के जल-उपचार संयंत्र में कोलॉइडी कणों को नीचे बैठाने (अवसादन) के लिए सामान्यतः कौन-सा स्कंदक मिलाया जाता है?",
+      "original_question_text_en": "In municipal water treatment plant, which coagulant is generally added to settle down the colloidal particles?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पोटेशियम सल्फेट"
+        },
+        {
+          "key": "2",
+          "text": "सोडियम सल्फेट"
+        },
+        {
+          "key": "3",
+          "text": "सोडियम क्लोराइड"
+        },
+        {
+          "key": "4",
+          "text": "एल्युमिनियम सल्फेट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Potassium sulfate"
+        },
+        {
+          "key": "2",
+          "text": "Sodium sulfate"
+        },
+        {
+          "key": "3",
+          "text": "Sodium chloride"
+        },
+        {
+          "key": "4",
+          "text": "Aluminium sulfate"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — एल्युमिनियम सल्फेट",
+      "explanation_hi": "एल्युमिनियम सल्फेट (फिटकरी/ऐलम) जल-उपचार में सामान्यतः प्रयुक्त स्कंदक है। यह सूक्ष्म कोलॉइडी कणों को अस्थिर करके उन्हें बड़े फ्लॉक्स में एकत्र होने में मदद करता है, जो बाद में अवसादन और निस्यंदन से हटाए जा सकते हैं। अतः विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_SOURCE_CHECKED_NEEDS_INDEPENDENT_SUBJECT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 50, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — Chemistry प्रश्न 50",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 50, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_BROAD_MATCH; SPECIALIZED_SUBTOPIC_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_SOURCE_PAGES; SOURCE_ENGLISH_RETAINED_FOR_PROOFING"
+    }
+  ]
+}
