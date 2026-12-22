@@ -825,7 +825,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Legislative Assembly",
       "canonical_subtopic": "Standing Committees",
-      "concept_id": "catalog.rajasthan_polity_and_administration_legislature",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
       "question_number": 31,
       "question_text_hi": "निम्नलिखित में से कौन-सी समिति राजस्थान विधानसभा की स्थायी समितियों में शामिल नहीं है?",
       "options_hi": [
@@ -977,7 +977,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "State Government",
       "canonical_subtopic": "Chief Secretaries of Rajasthan",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_secretariat",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
       "question_number": 33,
       "question_text_hi": "निम्नलिखित में से किन व्यक्तियों ने राजस्थान के मुख्य सचिव के पद पर कार्य किया है? (I) राजीव स्वरूप (II) उषा शर्मा (III) अशोक जैन (IV) राजीव महर्षि। सही विकल्प चुनिए।",
       "options_hi": [
@@ -1053,7 +1053,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Legislative Assembly",
       "canonical_subtopic": "Rajasthan Assembly Election 2023",
-      "concept_id": "catalog.rajasthan_polity_and_administration_legislature",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
       "question_number": 34,
       "question_text_hi": "राजस्थान विधानसभा चुनाव 2023 में प्राप्त सीटों की संख्या के आधार पर निम्न दलों/समूहों का सही आरोही क्रम कौन-सा है?",
       "options_hi": [
@@ -1281,7 +1281,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Local Self-Government",
       "canonical_subtopic": "Seventh State Finance Commission",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_institutions_state_finance_commission",
+      "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_finance_commission",
       "question_number": 37,
       "question_text_hi": "वर्तमान राजस्थान राज्य वित्त आयोग के गठन की अधिसूचना के अनुसार विभिन्न विषयों पर सिफारिशें करते समय वह किस जनगणना के जनसंख्या आँकड़ों को अपनाएगा?",
       "options_hi": [
@@ -1357,7 +1357,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Rural Development and Panchayati Raj",
       "canonical_subtopic": "Gram Sabha Meetings and Quorum",
-      "concept_id": "catalog.rajasthan_polity_and_administration_panchayati_raj",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
       "question_number": 38,
       "question_text_hi": "राजस्थान पंचायती राज अधिनियम, 1994 के अंतर्गत ग्राम सभा की बैठक के संबंध में कथनों पर विचार कीजिए। (I) ग्राम सभा की बैठक का कोरम कुल सदस्यों का पाँचवाँ भाग होगा। (II) सरपंच की अनुपस्थिति में ग्राम सभा की बैठक नहीं बुलाई जा सकती। सही विकल्प चुनिए।",
       "options_hi": [
