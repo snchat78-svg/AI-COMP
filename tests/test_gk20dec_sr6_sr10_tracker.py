@@ -72,8 +72,9 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
     assert {int(row["question_number"]) for row in sr7 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 101))
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr7 if int(row["question_number"]) >= 101)
     sr10 = [row for row in _rows() if row["source_id"] == "SR-10"]
-    assert {int(row["question_number"]) for row in sr10 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 41))
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10 if int(row["question_number"]) >= 41)
+    assert {int(row["question_number"]) for row in sr10 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == (set(range(1, 55)) | set(range(56, 61)))
+    assert next(row for row in sr10 if int(row["question_number"]) == 55)["previous_paper_app_status"] == "DELETED_BY_OFFICIAL_FINAL_KEY"
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10 if int(row["question_number"]) >= 61)
 
 
 def test_sr9_section_split_and_topicwise_candidate_batch():
@@ -500,4 +501,30 @@ def test_sr10_gk_q21_q40_are_complete_hindi_final_key_review_candidates():
     }
     assert all(item["answer_key_status"] == "OFFICIAL_RPSC_FINAL_KEY_2026-12-08" for item in items)
     assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
+
+
+def test_sr10_gk_q41_q60_active_candidates_and_deleted_q55():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr10_gk_q41_60_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    expected = set(range(41, 55)) | set(range(56, 61))
+    assert asset["candidate_count"] == 19
+    assert {item["question_number"] for item in items} == expected
+    assert len({item["candidate_id"] for item in items}) == 19
+    assert all(item["canonical_subject"] and item["concept_id"] for item in items)
+    assert all(item["question_text_hi"] and item["answer_in_hindi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 and item["explanation_hi"] for item in items)
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {
+        41: 3, 42: 1, 43: 3, 44: 3, 45: 2, 46: 4, 47: 2, 48: 2, 49: 4, 50: 4,
+        51: 4, 52: 1, 53: 2, 54: 3, 56: 1, 57: 2, 58: 4, 59: 4, 60: 1,
+    }
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_FINAL_KEY_2026-12-08" for item in items)
+    assert asset["paper_inventory"]["deleted_question_numbers"] == [55]
+    assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
+    rows = [row for row in _rows() if row["source_id"] == "SR-10"]
+    deleted = next(row for row in rows if int(row["question_number"]) == 55)
+    assert deleted["previous_paper_app_status"] == "DELETED_BY_OFFICIAL_FINAL_KEY"
+    assert deleted["answer_key_status"] == "DELETED_BY_RPSC_OFFICIAL_FINAL_KEY_2026-12-08"
 
