@@ -1,0 +1,796 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR6-GK-Q1-10",
+  "description": "10 Hindi four-option review-only candidates from SR-6 GK & GS Q1-Q10. Each item has a provisional RPSC model-key option, Hindi answer/explanation draft, page locator and paper provenance. Continue sequentially from Q11.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "source_pdf_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+    "url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+    "note": "RPSC model answer key issued 07-04-2026; final key and independent answer verification remain pending."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option and is not included among the four Hindi answer choices.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q001",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Economic and Human Geography",
+      "canonical_subtopic": "Industrial Regions",
+      "concept_id": "catalog.indian_geography_economic_and_human_geography_industrial_regions",
+      "question_number": 1,
+      "question_text_hi": "कौन-सा सुमेलित नहीं है? कागज उद्योग केंद्र — राज्य",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सलेम — तमिलनाडु"
+        },
+        {
+          "key": "2",
+          "text": "नागपुर — महाराष्ट्र"
+        },
+        {
+          "key": "3",
+          "text": "डालमियानगर — बिहार"
+        },
+        {
+          "key": "4",
+          "text": "सांगली — मध्यप्रदेश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Salem — Tamil Nadu"
+        },
+        {
+          "key": "2",
+          "text": "Nagpur — Maharashtra"
+        },
+        {
+          "key": "3",
+          "text": "Dalmianagar — Bihar"
+        },
+        {
+          "key": "4",
+          "text": "Sangli — Madhya Pradesh"
+        }
+      ],
+      "original_question_text_en": "Which is not a correct match? Paper industry centre — State",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — सांगली — मध्यप्रदेश",
+      "explanation_hi": "सांगली महाराष्ट्र में स्थित है, मध्यप्रदेश में नहीं। इसलिए विकल्प 4 का युग्म गलत है। मध्यप्रदेश के प्रमुख कागज केंद्रों में नेपानगर और होशंगाबाद शामिल हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 1, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 1",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 2, प्रश्न 1",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q002",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Soils",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "question_number": 2,
+      "question_text_hi": "भारत की लाल मृदा के संबंध में निम्न कथनों पर विचार कीजिए और सही कूट चुनिए। (A) यह क्षारीय है तथा इसमें ह्यूमस की कमी होती है। (B) इसमें चूना, फॉस्फेट और मैंगनीज की कमी होती है। (C) यह दलहन, तम्बाकू और तिलहनों के लिए उपयुक्त है। (D) यह मुख्यतः पश्चिमी तमिलनाडु, कर्नाटक के कुछ भागों और दक्षिणी महाराष्ट्र में पाई जाती है।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) और (B) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(B), (C) और (D) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "(A), (C) और (D) सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (C) और (D) सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A) and (B) are correct."
+        },
+        {
+          "key": "2",
+          "text": "(B), (C) and (D) are correct."
+        },
+        {
+          "key": "3",
+          "text": "(A), (C) and (D) are correct."
+        },
+        {
+          "key": "4",
+          "text": "Only (C) and (D) are correct."
+        }
+      ],
+      "original_question_text_en": "Consider statements about Red Soil of India: (A) It is alkaline and low in humus. (B) It is deficient in lime, phosphate and manganese. (C) It is suitable for pulses, tobacco and oilseeds. (D) It is mainly found in western Tamil Nadu, parts of Karnataka and southern Maharashtra.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (B), (C) और (D) सही हैं।",
+      "explanation_hi": "लाल मृदा सामान्यतः अम्लीय होती है, इसलिए कथन (A) गलत है। इसमें चूना, फॉस्फेट और कुछ अन्य पोषक तत्त्वों की कमी हो सकती है। उपयुक्त जल-प्रबंधन और उर्वरक के साथ दलहन, तम्बाकू तथा तिलहन उगाए जाते हैं; इसका विस्तार दक्षिण भारत के कई भागों में है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 2, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 2",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 2, प्रश्न 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q003",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Location and Physical Features",
+      "canonical_subtopic": "Aravalli Range",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "question_number": 3,
+      "question_text_hi": "अरावली के निम्नलिखित शिखरों को उनकी अवस्थिति के अनुसार उत्तर से दक्षिण के सही क्रम में व्यवस्थित कीजिए: A. अचलगढ़, B. भैराच, C. टॉडगढ़, D. खो।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B, C, D"
+        },
+        {
+          "key": "2",
+          "text": "A, C, D, B"
+        },
+        {
+          "key": "3",
+          "text": "B, D, C, A"
+        },
+        {
+          "key": "4",
+          "text": "C, A, D, B"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A, B, C, D"
+        },
+        {
+          "key": "2",
+          "text": "A, C, D, B"
+        },
+        {
+          "key": "3",
+          "text": "B, D, C, A"
+        },
+        {
+          "key": "4",
+          "text": "C, A, D, B"
+        }
+      ],
+      "original_question_text_en": "Arrange the following Aravalli peaks in correct north-to-south order: A. Achalgarh, B. Bhairach, C. Todgarh, D. Kho.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — B, D, C, A",
+      "explanation_hi": "उत्तर से दक्षिण क्रम भैराच (अलवर), खो (जयपुर), टॉडगढ़ (ब्यावर क्षेत्र) और अचलगढ़ (सिरोही) है। अतः सही क्रम B–D–C–A है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 3, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 3",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 2, प्रश्न 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q004",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Resources and Minerals",
+      "canonical_subtopic": "Manganese Deposits",
+      "concept_id": "catalog.indian_geography_economic_and_human_geography_industrial_regions",
+      "question_number": 4,
+      "question_text_hi": "कालाहांडी और कोरापुट मैंगनीज भंडार क्षेत्र किस राज्य में स्थित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मध्यप्रदेश"
+        },
+        {
+          "key": "2",
+          "text": "कर्नाटक"
+        },
+        {
+          "key": "3",
+          "text": "आंध्रप्रदेश"
+        },
+        {
+          "key": "4",
+          "text": "ओडिशा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Madhya Pradesh"
+        },
+        {
+          "key": "2",
+          "text": "Karnataka"
+        },
+        {
+          "key": "3",
+          "text": "Andhra Pradesh"
+        },
+        {
+          "key": "4",
+          "text": "Odisha"
+        }
+      ],
+      "original_question_text_en": "Kalahandi and Koraput manganese deposit areas are located in which State?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ओडिशा",
+      "explanation_hi": "कालाहांडी और कोरापुट ओडिशा के प्रमुख मैंगनीज-समृद्ध क्षेत्रों में शामिल हैं। ओडिशा में सुंदरगढ़ और क्योंझर भी मैंगनीज संसाधनों के लिए जाने जाते हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 4, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 4",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 2, प्रश्न 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q005",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Agriculture and Resources",
+      "canonical_subtopic": "Minerals and Mining Areas",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_metallic_minerals",
+      "question_number": 5,
+      "question_text_hi": "सूची-I के खनिजों का सूची-II में दिए गए राजस्थान के खनन क्षेत्रों से मिलान कीजिए। सूची-I: (A) पन्ना, (B) फ्लुओराइट, (C) तामड़ा/गार्नेट, (D) कैल्साइट। सूची-II: (i) राजमहल, (ii) बेलका पहाड़, (iii) कालागुमान, (iv) माण्डो-की-पाल।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A–ii, B–iii, C–iv, D–i"
+        },
+        {
+          "key": "2",
+          "text": "A–iv, B–ii, C–iii, D–i"
+        },
+        {
+          "key": "3",
+          "text": "A–iii, B–iv, C–i, D–ii"
+        },
+        {
+          "key": "4",
+          "text": "A–iii, B–i, C–ii, D–iv"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A–ii, B–iii, C–iv, D–i"
+        },
+        {
+          "key": "2",
+          "text": "A–iv, B–ii, C–iii, D–i"
+        },
+        {
+          "key": "3",
+          "text": "A–iii, B–iv, C–i, D–ii"
+        },
+        {
+          "key": "4",
+          "text": "A–iii, B–i, C–ii, D–iv"
+        }
+      ],
+      "original_question_text_en": "Match the minerals with mining areas in Rajasthan: (A) Emerald, (B) Fluorite, (C) Garnet, (D) Calcite; (i) Rajmahal, (ii) Belka Pahar, (iii) Kalaguman, (iv) Mando-ki-Pal.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — A–iii, B–iv, C–i, D–ii",
+      "explanation_hi": "सही मिलान है: पन्ना—कालागुमान (राजसमंद), फ्लुओराइट—माण्डो-की-पाल (डूंगरपुर), गार्नेट—राजमहल (टोंक) और कैल्साइट—बेलका पहाड़ (सीकर)। यह क्रम विकल्प 3 में है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 5, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 5",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 3, प्रश्न 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q006",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Soils",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "question_number": 6,
+      "question_text_hi": "राजस्थान में मिश्रित लाल एवं काली मृदा मुख्यतः किन क्षेत्रों में पाई जाती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भीलवाड़ा और चित्तौड़गढ़"
+        },
+        {
+          "key": "2",
+          "text": "बाड़मेर और बालोतरा"
+        },
+        {
+          "key": "3",
+          "text": "अजमेर और टोंक"
+        },
+        {
+          "key": "4",
+          "text": "नागौर और झुंझुनू"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhilwara and Chittorgarh"
+        },
+        {
+          "key": "2",
+          "text": "Barmer and Balotra"
+        },
+        {
+          "key": "3",
+          "text": "Ajmer and Tonk"
+        },
+        {
+          "key": "4",
+          "text": "Nagaur and Jhunjhunu"
+        }
+      ],
+      "original_question_text_en": "Mixed red and black soil is found mainly in which areas of Rajasthan?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भीलवाड़ा और चित्तौड़गढ़",
+      "explanation_hi": "राजस्थान में मिश्रित लाल-काली मृदा मुख्यतः दक्षिण-पूर्वी/दक्षिणी पट्टी के भागों में मिलती है। दिए गए युग्मों में भीलवाड़ा और चित्तौड़गढ़ सही हैं; उदयपुर, डूंगरपुर और बाँसवाड़ा के कुछ भाग भी इस मृदा क्षेत्र में आते हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 6, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 6",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 3, प्रश्न 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q007",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Minerals and Industry",
+      "canonical_subtopic": "Industrial Areas",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "question_number": 7,
+      "question_text_hi": "निम्नलिखित उद्योग-अवस्थिति युग्मों में कौन-से सही हैं? (A) राजस्थान स्टेट सॉल्ट वर्क्स — पचपदरा, (B) सेंट-गोबेन ग्लास फैक्टरी — भिवाड़ी, (C) राजस्थान एक्सप्लोसिव्स एण्ड केमिकल्स लिमिटेड — कपासन, (D) चम्बल फर्टिलाइजर्स एण्ड केमिकल्स लिमिटेड — गडेपान।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A), (B), (C) तथा (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) तथा (D)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B) तथा (C)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (D)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A), (B), (C) and (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (B) and (C)"
+        },
+        {
+          "key": "4",
+          "text": "Only (D)"
+        }
+      ],
+      "original_question_text_en": "Which industry-location pairs are correctly matched? (A) Rajasthan State Salt Works—Pachpadra; (B) Saint-Gobain Glass Factory—Bhiwadi; (C) Rajasthan Explosives and Chemicals Ltd.—Kapasan; (D) Chambal Fertilisers and Chemicals Ltd.—Gadepan.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A), (B) तथा (D)",
+      "explanation_hi": "(A) पचपदरा, (B) भिवाड़ी और (D) गडेपान सही स्थान हैं। राजस्थान एक्सप्लोसिव्स का स्थान धौलपुर है, कपासन नहीं; इसलिए केवल A, B और D सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 7, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 7",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 3, प्रश्न 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q008",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Population and Human Geography",
+      "canonical_subtopic": "Census 2011 Basics",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "question_number": 8,
+      "question_text_hi": "किस जनगणना वर्ष में राजस्थान की नगरीय जनसंख्या का प्रतिशत सबसे कम था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1981"
+        },
+        {
+          "key": "2",
+          "text": "1951"
+        },
+        {
+          "key": "3",
+          "text": "1961"
+        },
+        {
+          "key": "4",
+          "text": "1971"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1981"
+        },
+        {
+          "key": "2",
+          "text": "1951"
+        },
+        {
+          "key": "3",
+          "text": "1961"
+        },
+        {
+          "key": "4",
+          "text": "1971"
+        }
+      ],
+      "original_question_text_en": "In which census year was the percentage of urban population in Rajasthan the lowest?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 1961",
+      "explanation_hi": "दिए गए प्रश्न की आधिकारिक मॉडल-कुंजी में उत्तर 1961 है। यहाँ तुलना नगरीय जनसंख्या के प्रतिशत के आधार पर है; निरपेक्ष शहरी जनसंख्या संख्या के आधार पर 1951 कम हो सकती है। इसलिए प्रश्न के आशय और कुंजी के प्रतिशत-आधार को ध्यान में रखें।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 8, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 8",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 4, प्रश्न 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q009",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Protected Areas and Conservation",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries",
+      "question_number": 9,
+      "question_text_hi": "निम्नलिखित में से कौन-सा संरक्षित क्षेत्र–जिला युग्म सही सुमेलित नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हमीरगढ़ — भीलवाड़ा"
+        },
+        {
+          "key": "2",
+          "text": "वाड़ाखेड़ा — अजमेर"
+        },
+        {
+          "key": "3",
+          "text": "बीड़ मुहाना — जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "महसीर — उदयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hamirgarh — Bhilwara"
+        },
+        {
+          "key": "2",
+          "text": "Wadakheda — Ajmer"
+        },
+        {
+          "key": "3",
+          "text": "Beed Muhana — Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Mahseer — Udaipur"
+        }
+      ],
+      "original_question_text_en": "Which one of the following Protected Area–District pairs is not correctly matched?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — वाड़ाखेड़ा — अजमेर",
+      "explanation_hi": "वाड़ाखेड़ा संरक्षण रिजर्व सिरोही जिले में है, अजमेर में नहीं। अन्य दिए गए युग्म—हमीरगढ़-भीलवाड़ा, बीड़ मुहाना-जयपुर और महसीर-उदयपुर—कुंजी के अनुसार सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 9, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 9",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 4, प्रश्न 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q010",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitutional Development",
+      "canonical_subtopic": "Government of India Act, 1935",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 10,
+      "question_text_hi": "भारत शासन अधिनियम, 1935 के प्रावधानों के संबंध में त्रुटिपूर्ण कथन पहचानिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "महामहिम संघीय विधायिका के एक घटक थे, जिनका प्रतिनिधित्व गवर्नर जनरल द्वारा किया गया।"
+        },
+        {
+          "key": "2",
+          "text": "संघीय विधायिका के उच्च सदन का नाम काउंसिल ऑफ स्टेट था।"
+        },
+        {
+          "key": "3",
+          "text": "प्रांत के गवर्नर की नियुक्ति गवर्नर जनरल द्वारा की जानी थी।"
+        },
+        {
+          "key": "4",
+          "text": "गवर्नर जनरल को संघीय मंत्रिपरिषद् की बैठकों की अध्यक्षता करने का विवेकाधिकार था।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "His Majesty, represented by the Governor-General, was a component of the Federal Legislature."
+        },
+        {
+          "key": "2",
+          "text": "The Upper House of the Federal Legislature was named the Council of State."
+        },
+        {
+          "key": "3",
+          "text": "The Governor of a Province was to be appointed by the Governor-General."
+        },
+        {
+          "key": "4",
+          "text": "It was within the Governor-General's discretion to preside over meetings of the Federal Council of Ministers."
+        }
+      ],
+      "original_question_text_en": "Identify the incorrect statement regarding the provisions of the Government of India Act, 1935.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — प्रांत के गवर्नर की नियुक्ति गवर्नर जनरल द्वारा की जानी थी।",
+      "explanation_hi": "प्रांतों के गवर्नरों की नियुक्ति ब्रिटिश क्राउन द्वारा की जाती थी, गवर्नर जनरल द्वारा नहीं। इसलिए तीसरा कथन त्रुटिपूर्ण है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 10, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 10",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 4, प्रश्न 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW"
+    }
+  ]
+}
