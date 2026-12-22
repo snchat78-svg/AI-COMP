@@ -1,0 +1,1566 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR10-GK-Q21-40",
+  "description": "SR-10 Lecturer & Coach 2025 GK Group-D Q21-Q40; 20 Hindi four-option candidates with official RPSC final-key answers, Hindi explanations and exact PDF page provenance.",
+  "candidate_count": 20,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_pdf_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614"
+  },
+  "answer_key": {
+    "label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+    "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+    "status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+    "note": "Official RPSC final answer key published 08-12-2026. Candidate items remain review-only pending independent page-image and subject review."
+  },
+  "omissions_policy": "The fifth OMR option 'Question not attempted' is not a content choice and is excluded. Each item retains exactly four substantive options.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q021",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Architecture and Heritage",
+      "canonical_subtopic": "Ancient Sun Temples",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_temples",
+      "question_number": 21,
+      "question_text_hi": "राजस्थान में वर्तमान में विद्यमान सबसे प्राचीन सूर्य मंदिर कहाँ स्थित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वर्मन"
+        },
+        {
+          "key": "2",
+          "text": "मूंगथला"
+        },
+        {
+          "key": "3",
+          "text": "चित्तौड़"
+        },
+        {
+          "key": "4",
+          "text": "किराडू"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Varman"
+        },
+        {
+          "key": "2",
+          "text": "Moongthala"
+        },
+        {
+          "key": "3",
+          "text": "Chittor"
+        },
+        {
+          "key": "4",
+          "text": "Kiradu"
+        }
+      ],
+      "original_question_text_en": "Where is the oldest existing Sun temple located in Rajasthan?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — चित्तौड़",
+      "explanation_hi": "RPSC की अंतिम कुंजी के अनुसार विकल्प 3—चित्तौड़—सही है। चित्तौड़गढ़ का कालिका माता मंदिर मूल रूप से सूर्य मंदिर के रूप में निर्मित प्राचीन मंदिरों में गिना जाता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 21, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 21",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 5, प्रश्न 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q022",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Folk Dance and Music",
+      "canonical_subtopic": "Gindad Folk Dance",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_other_folk_dances",
+      "question_number": 22,
+      "question_text_hi": "होली के अवसर पर किया जाने वाला गींदड़ नृत्य राजस्थान के किस क्षेत्र से संबंधित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेवाड़"
+        },
+        {
+          "key": "2",
+          "text": "मालाणी"
+        },
+        {
+          "key": "3",
+          "text": "मेवात"
+        },
+        {
+          "key": "4",
+          "text": "शेखावाटी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mewar"
+        },
+        {
+          "key": "2",
+          "text": "Malani"
+        },
+        {
+          "key": "3",
+          "text": "Mewat"
+        },
+        {
+          "key": "4",
+          "text": "Shekhawati"
+        }
+      ],
+      "original_question_text_en": "The Gindad dance performed during Holi belongs to which region?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — शेखावाटी",
+      "explanation_hi": "गींदड़ नृत्य शेखावाटी क्षेत्र का प्रसिद्ध सामूहिक लोकनृत्य है, जिसे विशेष रूप से होली के अवसर पर किया जाता है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 22, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 22",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 5, प्रश्न 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q023",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Historical Sources",
+      "canonical_subtopic": "Nagari and Shivi Janapada",
+      "concept_id": "catalog.rajasthan_history_historical_sources_archaeological_excavations",
+      "question_number": 23,
+      "question_text_hi": "निम्नलिखित कथनों में से कौन-सा/से असत्य है/हैं? (A) नगरी की स्थापना लगभग चौथी शताब्दी ईसा पूर्व में हुई थी। (B) नगरी शिबि जनपद की राजधानी थी। (C) राजा नहपान ने यहाँ अश्वमेध यज्ञ किया था। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(B) और (C)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(B) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "Only (B)"
+        },
+        {
+          "key": "3",
+          "text": "Only (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (B)"
+        }
+      ],
+      "original_question_text_en": "Which of the following statements are false? (A) Nagari was founded around the 4th century BC. (B) Nagari was the capital of Shibi Janapada. (C) King Nahapana performed the Ashvamedha Yajna here.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केवल (C)",
+      "explanation_hi": "प्रश्न की अंतिम कुंजी के अनुसार केवल कथन (C) असत्य है। नगरी प्राचीन शिबि जनपद की राजधानी थी और इसका प्राचीन इतिहास चौथी शताब्दी ईसा पूर्व तक जाता है। नहपान द्वारा यहाँ अश्वमेध यज्ञ किए जाने का कथन सही नहीं है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 23, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 23",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 6, प्रश्न 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q024",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Ancient Civilizations",
+      "canonical_subtopic": "Ahar Civilization",
+      "concept_id": "catalog.rajasthan_history_historical_sources_archaeological_excavations",
+      "question_number": 24,
+      "question_text_hi": "आहड़ सभ्यता के संदर्भ में निम्न कथनों पर विचार कीजिए। (A) यहाँ से काले एवं लाल रंग के मृद्भांड प्राप्त हुए हैं। (B) आहड़ सभ्यता की खोज अमलानंद घोष ने की थी। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन (B) सही है"
+        },
+        {
+          "key": "2",
+          "text": "कथन (A) और (B) दोनों सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "कथन (A) और (B) दोनों गलत हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल कथन (A) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement (B) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Both (A) and (B) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B) are incorrect"
+        },
+        {
+          "key": "4",
+          "text": "Only statement (A) is correct"
+        }
+      ],
+      "original_question_text_en": "Consider the following statements about the Ahar civilization: (A) Black-and-Red Ware has been found here. (B) The Ahar civilization was discovered by Amalananda Ghosh.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल कथन (A) सही है",
+      "explanation_hi": "आहड़ से काले-लाल मृद्भांड सहित विशिष्ट ताम्र-पाषाणकालीन पुरावशेष मिले हैं। आहड़ सभ्यता की खोज अमलानंद घोष ने नहीं की थी; इसलिए केवल कथन (A) सही है—विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 24, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 24",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 6, प्रश्न 24",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q025",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Freedom Movement and Integration",
+      "canonical_subtopic": "Integration of Rajasthan",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
+      "question_number": 25,
+      "question_text_hi": "‘राजस्थान आंदोलन समिति’ राजस्थान के एकीकरण के लिए किसके नेतृत्व में सक्रिय थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वी.पी. मेनन"
+        },
+        {
+          "key": "2",
+          "text": "राम मनोहर लोहिया"
+        },
+        {
+          "key": "3",
+          "text": "सरदार वल्लभभाई पटेल"
+        },
+        {
+          "key": "4",
+          "text": "एन.वी. गाडगिल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "V.P. Menon"
+        },
+        {
+          "key": "2",
+          "text": "Ram Manohar Lohia"
+        },
+        {
+          "key": "3",
+          "text": "Sardar Vallabhbhai Patel"
+        },
+        {
+          "key": "4",
+          "text": "N.V. Gadgil"
+        }
+      ],
+      "original_question_text_en": "Under whose leadership was the Rajasthan Andolan Samiti active for the integration of Rajasthan?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राम मनोहर लोहिया",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 2—राम मनोहर लोहिया—सही है। प्रश्न राजस्थान के एकीकरण के दौर में सक्रिय राजस्थान आंदोलन समिति के नेतृत्व से संबंधित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 25, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 25",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 6, प्रश्न 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q026",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Fairs and Festivals",
+      "canonical_subtopic": "Major Fairs and Venues",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs",
+      "question_number": 26,
+      "question_text_hi": "सूची-I के मेलों का सूची-II में दिए गए आयोजन स्थलों से मिलान कीजिए। (A) मावजी मेला (B) जाम मेला (C) वीरपुरी मेला (D) शीतला माता मेला। सूची-II: (I) भीमाणा (II) मंडोर (III) शील की डूंगरी (IV) बेणेश्वर धाम। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A-IV, B-I, C-II, D-III"
+        },
+        {
+          "key": "2",
+          "text": "A-II, B-III, C-IV, D-I"
+        },
+        {
+          "key": "3",
+          "text": "A-III, B-IV, C-I, D-II"
+        },
+        {
+          "key": "4",
+          "text": "A-I, B-II, C-III, D-IV"
+        }
+      ],
+      "original_question_text_en": "Match fairs with venues: (A) Mavji Fair (B) Jam Fair (C) Veerpuri Fair (D) Sheetala Mata Fair; venues (I) Bhimana (II) Mandore (III) Sheel ki Dungari (IV) Baneshwar Dham.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+      "explanation_hi": "सही मिलान है: मावजी मेला—बेणेश्वर धाम, जाम मेला—भीमाणा, वीरपुरी मेला—मंडोर और शीतला माता मेला—शील की डूंगरी। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 26, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 26",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 6, प्रश्न 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q027",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Education and Literature",
+      "canonical_subtopic": "Rajasthani Literary Works",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_personalities_and_literary_contributions",
+      "question_number": 27,
+      "question_text_hi": "‘कृष्ण-रुक्मणी री वेलि’ की रचना किस कवि ने की थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ईसरदास बारहठ"
+        },
+        {
+          "key": "2",
+          "text": "दुरसा आढ़ा"
+        },
+        {
+          "key": "3",
+          "text": "सूर्यमल्ल मिश्रण"
+        },
+        {
+          "key": "4",
+          "text": "पृथ्वीराज राठौड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Isardas Barhath"
+        },
+        {
+          "key": "2",
+          "text": "Dursa Adha"
+        },
+        {
+          "key": "3",
+          "text": "Suryamal Misran"
+        },
+        {
+          "key": "4",
+          "text": "Prithviraj Rathore"
+        }
+      ],
+      "original_question_text_en": "Which poet wrote 'Krishan-Rukmani-Ri Veli'?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — पृथ्वीराज राठौड़",
+      "explanation_hi": "‘कृष्ण-रुक्मणी री वेलि’ के रचयिता पृथ्वीराज राठौड़ माने जाते हैं। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 27, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 27",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 7, प्रश्न 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q028",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Medieval Rajasthan",
+      "canonical_subtopic": "Chauhan Dynasty and Pushkar",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
+      "question_number": 28,
+      "question_text_hi": "पुष्कर में वराह मंदिर का निर्माण किस चौहान शासक ने करवाया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विग्रहराज चतुर्थ"
+        },
+        {
+          "key": "2",
+          "text": "अजयराज"
+        },
+        {
+          "key": "3",
+          "text": "पृथ्वीराज प्रथम"
+        },
+        {
+          "key": "4",
+          "text": "अर्णोराज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Vigraharaja IV"
+        },
+        {
+          "key": "2",
+          "text": "Ajayraja"
+        },
+        {
+          "key": "3",
+          "text": "Prithviraja I"
+        },
+        {
+          "key": "4",
+          "text": "Arnoraja"
+        }
+      ],
+      "original_question_text_en": "Which Chauhan ruler built the Varaha temple in Pushkar?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अर्णोराज",
+      "explanation_hi": "पुष्कर के वराह मंदिर का निर्माण चौहान शासक अर्णोराज से संबंधित माना जाता है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 28, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 28",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 7, प्रश्न 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q029",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Medieval Rajasthan",
+      "canonical_subtopic": "Marwar and Durgadas Rathore",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_marwar",
+      "question_number": 29,
+      "question_text_hi": "मारवाड़ का कौन-सा परगना औरंगजेब द्वारा दुर्गादास को प्रदान नहीं किया गया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेड़ता"
+        },
+        {
+          "key": "2",
+          "text": "सिवाना"
+        },
+        {
+          "key": "3",
+          "text": "सादड़ी"
+        },
+        {
+          "key": "4",
+          "text": "जैतारण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Merta"
+        },
+        {
+          "key": "2",
+          "text": "Siwana"
+        },
+        {
+          "key": "3",
+          "text": "Sadri"
+        },
+        {
+          "key": "4",
+          "text": "Jaitaran"
+        }
+      ],
+      "original_question_text_en": "Which Pargana of Marwar was not awarded to Durgadas by Aurangzeb?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सादड़ी",
+      "explanation_hi": "अंतिम उत्तर-कुंजी के अनुसार विकल्प 3—सादड़ी—सही है। प्रश्न औरंगजेब तथा दुर्गादास राठौड़ के समय मारवाड़ के परगनों से संबंधित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 29, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 29",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 7, प्रश्न 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q030",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Freedom Movement and Integration",
+      "canonical_subtopic": "Revolt of 1857 in Rajasthan",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_revolt_of_1857_in_rajasthan",
+      "question_number": 30,
+      "question_text_hi": "राजस्थान में 1857 की क्रांति की शुरुआत कहाँ से हुई थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नसीराबाद"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "कोटा"
+        },
+        {
+          "key": "4",
+          "text": "मेवाड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nasirabad"
+        },
+        {
+          "key": "2",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "Kota"
+        },
+        {
+          "key": "4",
+          "text": "Mewar"
+        }
+      ],
+      "original_question_text_en": "From where did the Revolt of 1857 start in Rajasthan?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नसीराबाद",
+      "explanation_hi": "राजस्थान में 1857 की क्रांति का प्रारंभ 28 मई 1857 को नसीराबाद छावनी से हुआ था। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 30, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 30",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 7, प्रश्न 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q031",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Legislative Assembly",
+      "canonical_subtopic": "Standing Committees",
+      "concept_id": "catalog.rajasthan_polity_and_administration_legislature",
+      "question_number": 31,
+      "question_text_hi": "निम्नलिखित में से कौन-सी समिति राजस्थान विधानसभा की स्थायी समितियों में शामिल नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पर्यावरण समिति"
+        },
+        {
+          "key": "2",
+          "text": "विशेषाधिकार समिति"
+        },
+        {
+          "key": "3",
+          "text": "कार्य सलाहकार समिति"
+        },
+        {
+          "key": "4",
+          "text": "लोक कल्याण समिति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Committee on Environment"
+        },
+        {
+          "key": "2",
+          "text": "Committee on Privileges"
+        },
+        {
+          "key": "3",
+          "text": "Business Advisory Committee"
+        },
+        {
+          "key": "4",
+          "text": "Committee on Public Welfare"
+        }
+      ],
+      "original_question_text_en": "Which of the following Committees is not included among the Standing Committees of the Rajasthan Legislative Assembly?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लोक कल्याण समिति",
+      "explanation_hi": "अंतिम उत्तर-कुंजी के अनुसार विकल्प 4—लोक कल्याण समिति—राजस्थान विधानसभा की स्थायी समितियों में शामिल नहीं है। विशेषाधिकार और कार्य सलाहकार समितियाँ सदन की मान्य समितियाँ हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 31, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 31",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 7, प्रश्न 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q032",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Justice and Legal Services",
+      "canonical_subtopic": "Rajasthan State Legal Services Authority",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission",
+      "question_number": 32,
+      "question_text_hi": "राजस्थान राज्य विधिक सेवा प्राधिकरण का गठन 07-04-1998 को किस माध्यम से किया गया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजस्थान उच्च न्यायालय द्वारा दिए गए न्यायिक आदेश से"
+        },
+        {
+          "key": "2",
+          "text": "राज्य विधानमंडल द्वारा पारित अधिनियम से"
+        },
+        {
+          "key": "3",
+          "text": "राज्य सरकार द्वारा जारी अधिसूचना से"
+        },
+        {
+          "key": "4",
+          "text": "राज्यपाल द्वारा जारी अध्यादेश से"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A judicial order of the Rajasthan High Court"
+        },
+        {
+          "key": "2",
+          "text": "An Act enacted by the State Legislature"
+        },
+        {
+          "key": "3",
+          "text": "A notification issued by the State Government"
+        },
+        {
+          "key": "4",
+          "text": "An ordinance promulgated by the Governor"
+        }
+      ],
+      "original_question_text_en": "Through which mechanism was the Rajasthan State Legal Services Authority constituted on 07-04-1998?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राज्य सरकार द्वारा जारी अधिसूचना से",
+      "explanation_hi": "RPSC की अंतिम कुंजी में विकल्प 3—राज्य सरकार द्वारा जारी अधिसूचना—सही है। प्रश्न गठन की विधिक प्रक्रिया पूछता है, न कि संस्था के कार्यों या संवैधानिक आधार को।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 32, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 32",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 7, प्रश्न 32",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q033",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "State Government",
+      "canonical_subtopic": "Chief Secretaries of Rajasthan",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_secretariat",
+      "question_number": 33,
+      "question_text_hi": "निम्नलिखित में से किन व्यक्तियों ने राजस्थान के मुख्य सचिव के पद पर कार्य किया है? (I) राजीव स्वरूप (II) उषा शर्मा (III) अशोक जैन (IV) राजीव महर्षि। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (III) और (IV)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (I) और (II)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (I), (II) और (III)"
+        },
+        {
+          "key": "4",
+          "text": "(I), (II), (III) और (IV) सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (III) and (IV)"
+        },
+        {
+          "key": "2",
+          "text": "Only (I) and (II)"
+        },
+        {
+          "key": "3",
+          "text": "Only (I), (II) and (III)"
+        },
+        {
+          "key": "4",
+          "text": "All (I), (II), (III) and (IV)"
+        }
+      ],
+      "original_question_text_en": "Which of the following persons have served as Chief Secretary of Rajasthan? (I) Rajeev Swarup (II) Usha Sharma (III) Ashok Jain (IV) Rajiv Mehrishi.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (I), (II), (III) और (IV) सभी",
+      "explanation_hi": "चारों व्यक्तियों ने अलग-अलग समय पर राजस्थान के मुख्य सचिव के रूप में कार्य किया है। इसलिए चारों कथन सही हैं और विकल्प 4 सही उत्तर है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 33, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 33",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 8, प्रश्न 33",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q034",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Legislative Assembly",
+      "canonical_subtopic": "Rajasthan Assembly Election 2023",
+      "concept_id": "catalog.rajasthan_polity_and_administration_legislature",
+      "question_number": 34,
+      "question_text_hi": "राजस्थान विधानसभा चुनाव 2023 में प्राप्त सीटों की संख्या के आधार पर निम्न दलों/समूहों का सही आरोही क्रम कौन-सा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "निर्दलीय → बहुजन समाज पार्टी → भारत आदिवासी पार्टी → भारतीय राष्ट्रीय कांग्रेस"
+        },
+        {
+          "key": "2",
+          "text": "भारत आदिवासी पार्टी → निर्दलीय → बहुजन समाज पार्टी → भारतीय जनता पार्टी"
+        },
+        {
+          "key": "3",
+          "text": "राष्ट्रीय लोक दल → भारत आदिवासी पार्टी → बहुजन समाज पार्टी → भारतीय राष्ट्रीय कांग्रेस"
+        },
+        {
+          "key": "4",
+          "text": "बहुजन समाज पार्टी → भारत आदिवासी पार्टी → निर्दलीय → भारतीय राष्ट्रीय कांग्रेस"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Independent → BSP → BAP → INC"
+        },
+        {
+          "key": "2",
+          "text": "BAP → Independent → BSP → BJP"
+        },
+        {
+          "key": "3",
+          "text": "RLD → BAP → BSP → INC"
+        },
+        {
+          "key": "4",
+          "text": "BSP → BAP → Independent → INC"
+        }
+      ],
+      "original_question_text_en": "Identify the correct ascending order of parties/groups according to seats secured in the Rajasthan Legislative Assembly election 2023.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बहुजन समाज पार्टी → भारत आदिवासी पार्टी → निर्दलीय → भारतीय राष्ट्रीय कांग्रेस",
+      "explanation_hi": "2023 के राजस्थान विधानसभा चुनाव में बहुजन समाज पार्टी को 2, भारत आदिवासी पार्टी को 3, निर्दलीय उम्मीदवारों को 8 और कांग्रेस को 70 सीटें मिलीं। इसलिए आरोही क्रम BSP → BAP → निर्दलीय → INC, अर्थात विकल्प 4 है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 34, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 34",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 8, प्रश्न 34",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q035",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Justice and Legal Services",
+      "canonical_subtopic": "Formation of Rajasthan High Court",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court",
+      "question_number": 35,
+      "question_text_hi": "30 मार्च 1949 को राजस्थान राज्य के गठन के समय राजस्थान उच्च न्यायालय अध्यादेश, 1949 द्वारा पाँच उच्च न्यायालय समाप्त किए गए थे। निम्नलिखित में से कौन-सा उनमें शामिल नहीं था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "2",
+          "text": "जयपुर"
+        },
+        {
+          "key": "3",
+          "text": "अजमेर"
+        },
+        {
+          "key": "4",
+          "text": "उदयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bikaner"
+        },
+        {
+          "key": "2",
+          "text": "Jaipur"
+        },
+        {
+          "key": "3",
+          "text": "Ajmer"
+        },
+        {
+          "key": "4",
+          "text": "Udaipur"
+        }
+      ],
+      "original_question_text_en": "At the formation of Rajasthan on 30 March 1949, five High Courts were abolished by the Rajasthan High Court Ordinance, 1949. Which of the following was not included?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अजमेर",
+      "explanation_hi": "अंतिम उत्तर-कुंजी के अनुसार अजमेर विकल्प 3 सही है। बीकानेर, जयपुर और उदयपुर सहित तत्कालीन रियासतों के अपने न्यायालयों का एकीकरण हुआ था; अजमेर उन पाँच रियासती उच्च न्यायालयों में शामिल नहीं था।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 35, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 35",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 8, प्रश्न 35",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q036",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Local Self-Government",
+      "canonical_subtopic": "Rajasthan Municipalities Act, 2009",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
+      "question_number": 36,
+      "question_text_hi": "राजस्थान नगरपालिका अधिनियम, 2009 के अंतर्गत भ्रष्ट आचरण के लिए दोषी ठहराए गए व्यक्ति को नगरपालिका सदस्यता से कितने समय के लिए अयोग्य ठहराया जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "छह वर्ष"
+        },
+        {
+          "key": "2",
+          "text": "तीन वर्ष"
+        },
+        {
+          "key": "3",
+          "text": "पाँच वर्ष"
+        },
+        {
+          "key": "4",
+          "text": "दो वर्ष"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Six years"
+        },
+        {
+          "key": "2",
+          "text": "Three years"
+        },
+        {
+          "key": "3",
+          "text": "Five years"
+        },
+        {
+          "key": "4",
+          "text": "Two years"
+        }
+      ],
+      "original_question_text_en": "Under the Rajasthan Municipalities Act, 2009, what is the prescribed disqualification period for a member convicted of corrupt practice?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — छह वर्ष",
+      "explanation_hi": "राजस्थान नगरपालिका अधिनियम, 2009 की धारा 35 के अनुसार भ्रष्ट आचरण के लिए दोषी पाए जाने पर सदस्य को छह वर्ष के लिए अयोग्य ठहराया जाता है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 36, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 36",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 8, प्रश्न 36",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q037",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Local Self-Government",
+      "canonical_subtopic": "Seventh State Finance Commission",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_institutions_state_finance_commission",
+      "question_number": 37,
+      "question_text_hi": "वर्तमान राजस्थान राज्य वित्त आयोग के गठन की अधिसूचना के अनुसार विभिन्न विषयों पर सिफारिशें करते समय वह किस जनगणना के जनसंख्या आँकड़ों को अपनाएगा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2027"
+        },
+        {
+          "key": "2",
+          "text": "1971"
+        },
+        {
+          "key": "3",
+          "text": "2001"
+        },
+        {
+          "key": "4",
+          "text": "2011"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2027"
+        },
+        {
+          "key": "2",
+          "text": "1971"
+        },
+        {
+          "key": "3",
+          "text": "2001"
+        },
+        {
+          "key": "4",
+          "text": "2011"
+        }
+      ],
+      "original_question_text_en": "According to the notification for the current Rajasthan State Finance Commission, which Census population figures will it adopt for making recommendations?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 2011",
+      "explanation_hi": "सातवें राजस्थान राज्य वित्त आयोग की अधिसूचना के अनुसार आयोग जनसंख्या संबंधी सिफारिशों के लिए 2011 की जनगणना के आँकड़े अपनाएगा। 2021 की जनगणना उपलब्ध नहीं होने के कारण 2011 नवीनतम प्रकाशित जनगणना आँकड़े हैं। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 37, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 37",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 9, प्रश्न 37",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q038",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Rural Development and Panchayati Raj",
+      "canonical_subtopic": "Gram Sabha Meetings and Quorum",
+      "concept_id": "catalog.rajasthan_polity_and_administration_panchayati_raj",
+      "question_number": 38,
+      "question_text_hi": "राजस्थान पंचायती राज अधिनियम, 1994 के अंतर्गत ग्राम सभा की बैठक के संबंध में कथनों पर विचार कीजिए। (I) ग्राम सभा की बैठक का कोरम कुल सदस्यों का पाँचवाँ भाग होगा। (II) सरपंच की अनुपस्थिति में ग्राम सभा की बैठक नहीं बुलाई जा सकती। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (I) सही है"
+        },
+        {
+          "key": "2",
+          "text": "(I) और (II) दोनों सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "न तो (I) और न ही (II) सही है"
+        },
+        {
+          "key": "4",
+          "text": "केवल (II) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (I) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Both (I) and (II) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Neither (I) nor (II) is correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (II) is correct"
+        }
+      ],
+      "original_question_text_en": "Consider statements regarding Gram Sabha meetings under the Rajasthan Panchayati Raj Act, 1994: (I) quorum is one-fifth of total members; (II) a meeting cannot be convened in the absence of the Sarpanch.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — न तो (I) और न ही (II) सही है",
+      "explanation_hi": "दोनों कथन गलत हैं। अधिनियम की धारा 8B के अनुसार ग्राम सभा की बैठक का कोरम कुल सदस्यों का एक-दशमांश है, पाँचवाँ भाग नहीं। धारा 8C के अनुसार सरपंच की अनुपस्थिति में उपसरपंच बैठक बुला और संचालित कर सकता है; दोनों अनुपस्थित हों तो उपस्थित सदस्य अध्यक्ष चुन सकते हैं। इसलिए विकल्प 3।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 38, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 38",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 9, प्रश्न 38",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q039",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitutional Provisions",
+      "canonical_subtopic": "Tenure of Governor — Article 156",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 39,
+      "question_text_hi": "भारतीय संविधान के किस अनुच्छेद में उल्लेख है कि राज्यपाल अपने पदग्रहण की तारीख से पाँच वर्ष की अवधि तक पद धारण करेगा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 156"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 153"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 159"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 157"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 156"
+        },
+        {
+          "key": "2",
+          "text": "Article 153"
+        },
+        {
+          "key": "3",
+          "text": "Article 159"
+        },
+        {
+          "key": "4",
+          "text": "Article 157"
+        }
+      ],
+      "original_question_text_en": "Which Article of the Constitution of India states that a Governor holds office for a term of five years from the date of entering office?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अनुच्छेद 156",
+      "explanation_hi": "संविधान का अनुच्छेद 156 राज्यपाल के कार्यकाल से संबंधित है। इसके अनुसार राज्यपाल सामान्यतः पदग्रहण की तारीख से पाँच वर्ष तक पद धारण करता है, लेकिन वह राष्ट्रपति के प्रसादपर्यंत पद पर रहता है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 39, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 39",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 9, प्रश्न 39",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q040",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "State Government",
+      "canonical_subtopic": "Chief Minister Bhajanlal Sharma",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
+      "question_number": 40,
+      "question_text_hi": "राजस्थान के मुख्यमंत्री भजनलाल शर्मा निम्नलिखित में से किस ग्राम पंचायत के सरपंच रह चुके हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अटारी"
+        },
+        {
+          "key": "2",
+          "text": "नदबई"
+        },
+        {
+          "key": "3",
+          "text": "डीग"
+        },
+        {
+          "key": "4",
+          "text": "कुम्हेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Atari"
+        },
+        {
+          "key": "2",
+          "text": "Nadbai"
+        },
+        {
+          "key": "3",
+          "text": "Deeg"
+        },
+        {
+          "key": "4",
+          "text": "Kumher"
+        }
+      ],
+      "original_question_text_en": "Rajasthan Chief Minister Bhajanlal Sharma has served as Sarpanch of which Gram Panchayat?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अटारी",
+      "explanation_hi": "भजनलाल शर्मा पूर्व में अटारी ग्राम पंचायत के सरपंच रह चुके हैं। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 40, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 40",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 9, प्रश्न 40",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
