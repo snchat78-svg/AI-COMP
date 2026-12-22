@@ -1716,7 +1716,7 @@ class LocalPreviousPaperCandidates {
             item.examName != 'RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D' ||
             item.pdfPage < 19 ||
             item.pdfPage > 23 ||
-            item.canonicalSubject != 'Education Psychology' ||
+            item.subject != 'Education Psychology' ||
             item.conceptId.isEmpty ||
             item.questionTextHindi.isEmpty ||
             item.optionsHindi.length != 4 ||
