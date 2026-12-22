@@ -851,7 +851,7 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 | SR-9 RPSC Junior Chemist GK | Q1–Q40 | 40 | Q33 India–Oman CEPA has now been added; the RPSC model key gives option 1 (Oman) |
 | SR-10 RPSC Lecturer & Coach Group-D GK | Q1–Q100 | 99 | Q55 is explicitly deleted by the RPSC official final key dated 08-12-2026; all other questions are active candidates |
 
-**Total:** 320 paper question appearances, 319 active Previous Paper review candidates, one formally deleted question (SR-10 Q55). No paper question number is silently skipped. Candidate-loader aggregate is expected to contain **669 rows / 649 unique candidate IDs** (original 250 and existing paper records plus these SR-6/SR-7/SR-9/SR-10 additions). This count is a local review-only bundle count, not live database, verified history, or Quiz eligibility.
+**Total:** 320 paper question appearances, 319 active Previous Paper review candidates, one formally deleted question (SR-10 Q55). No paper question number is silently skipped. Candidate-loader aggregate is expected to contain **669 rows / 669 unique candidate IDs** (original 250 and existing paper records plus these SR-6/SR-7/SR-9/SR-10 additions). This count is a local review-only bundle count, not live database, verified history, or Quiz eligibility.
 
 ### SR-10 import details
 
