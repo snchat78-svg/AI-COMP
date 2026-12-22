@@ -34,6 +34,7 @@ flutter:
     - assets/question_bank/sr6_gk_q11_24_candidates.json
     - assets/question_bank/sr6_gk_q25_37_candidates.json
     - assets/question_bank/sr6_gk_q38_40_candidates.json
+    - assets/question_bank/sr6_gk_q20_33_candidates.json
     - assets/question_bank/sr8_subject_q41_50_candidates.json
     - assets/question_bank/sr8_subject_q51_60_candidates.json
     - assets/question_bank/sr8_subject_q61_70_candidates.json
