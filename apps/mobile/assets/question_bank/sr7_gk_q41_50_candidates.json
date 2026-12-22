@@ -53,9 +53,9 @@
       "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
       "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
       "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Important Personalities",
-      "canonical_subtopic": "Historical Leaders and Memorials",
-      "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+      "canonical_topic": "Historical Sources and Memorials",
+      "canonical_subtopic": "Memorials and Historical Personalities",
+      "concept_id": "catalog.rajasthan_history_historical_sources_forts_and_historical_monuments",
       "question_number": 41,
       "question_text_hi": "14 मई 2026 को केंद्रीय रक्षा मंत्री द्वारा श्री राव दूदाजी की प्रतिमा का अनावरण किस स्थान पर किया गया?",
       "options_hi": [
@@ -293,7 +293,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "State Government",
       "canonical_subtopic": "Universities and Vice-Chancellor Appointments",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
       "question_number": 44,
       "question_text_hi": "13 मई 2026 को राज्यपाल एवं कुलाधिपति श्री हरिभाऊ बागड़े ने मोहनलाल सुखाड़िया विश्वविद्यालय, उदयपुर के कुलपति पद पर किसे नियुक्त किया?",
       "options_hi": [
