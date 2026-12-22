@@ -65,7 +65,10 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
     assert {int(row["question_number"]) for row in imported} == set(range(1, 131))
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr8 if int(row["question_number"]) >= 131)
 
-    other_sources = [row for row in _rows() if row["source_id"] not in {"SR-8", "SR-9"}]
+    sr6 = [row for row in _rows() if row["source_id"] == "SR-6"]
+    assert {int(row["question_number"]) for row in sr6 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 11))
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr6 if int(row["question_number"]) >= 11)
+    other_sources = [row for row in _rows() if row["source_id"] in {"SR-7", "SR-10"}]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in other_sources)
 
 
@@ -140,3 +143,28 @@ def test_sr8_all_150_answers_match_the_recorded_final_key():
     for item in app_items:
         assert answers[item["question_number"]] == item["model_key_option_number"]
         assert item["answer_key_status"] == "RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28"
+
+def test_sr6_gk_q1_q10_are_complete_hindi_review_candidates():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr6_gk_q1_10_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    assert asset["candidate_count"] == 10
+    assert asset["review_status"] == "NEEDS_REVIEW"
+    assert asset["live_database_write"] is False
+    assert {item["question_number"] for item in items} == set(range(1, 11))
+    assert len({item["candidate_id"] for item in items}) == 10
+    assert all(item["candidate_id"].startswith("GK20DEC26-SR-6-Q") for item in items)
+    assert all(item["canonical_subject"] for item in items)
+    assert all(item["concept_id"] for item in items)
+    assert all(item["question_text_hi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 for item in items)
+    assert all(item["answer_in_hindi"] and item["explanation_hi"] for item in items)
+    assert all(item["pdf_page"] in {2, 3, 4} for item in items)
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL" for item in items)
+    assert all(item["review_status"] == "NEEDS_REVIEW" and item["live_database_write"] is False for item in items)
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {
+        1: 4, 2: 2, 3: 3, 4: 4, 5: 3, 6: 1, 7: 2, 8: 3, 9: 2, 10: 3
+    }
+
