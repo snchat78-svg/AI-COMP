@@ -1,3 +1,10 @@
+## 2026-12-22 — SR-9 Chemistry Q41–Q50
+
+- [10 topic-wise Hindi MCQ candidates](RPSC_JUNIOR_CHEMIST_2025_CHEMISTRY_Q41_50_TOPICWISE_CANDIDATES.md), four Hindi options, provisional model-key answers, Hindi explanations, exam references and PDF page locators.
+- Implementation: [68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b](https://github.com/snchat78-svg/AI-COMP/commit/68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b). Model key issued 23-02-2026; final key and independent subject review pending. All 10 remain NEEDS_REVIEW and candidate-only.
+
+---
+
 ## 2026-12-22 — SR-9 RPSC Junior Chemist 2025 Rajasthan GK
 
 - [39 topic-wise Hindi MCQ candidates (Q1–Q32, Q34–Q40)](RPSC_JUNIOR_CHEMIST_2025_GK_Q1_40_TOPICWISE_CANDIDATES.md), with four Hindi options, model-key answer, explanation drafts, exam/page references and canonical topic/subtopic IDs.

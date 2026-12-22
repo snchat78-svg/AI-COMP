@@ -128,3 +128,13 @@ Persistence retry note: previous recovery attempt successfully downloaded/extrac
 - The 1,091-row Rajasthan offline one-liner content coverage ledger is separate and is not increased by Previous Paper appearances.
 
 **Next:** extract SR-9 Chemistry Q41–Q50 using exact PDF pages, four Hindi options and model-key-only status.
+
+
+## 2026-12-22 — SR-9 Chemistry Q41–Q50 candidate batch
+
+- Added 10 Hindi four-option review-only candidates for Chemistry Q41–Q50 from the original SR-9 booklet PDF pp.10–12. Candidate asset: `apps/mobile/assets/question_bank/sr9_chemistry_q41_50_candidates.json`.
+- Implementation commit: [68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b](https://github.com/snchat78-svg/AI-COMP/commit/68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b). Model-key options matched for Q41–Q50 are 3, 3, 3, 1, 4, 1, 3, 4, 4, 4. The RPSC key issued 23-02-2026 is provisional/model; final key and independent review remain pending.
+- Updated the 600-row tracker with exact pages, Hindi transcription/four-option status, model-key-only status, topic/subtopic mapping status and candidate-only import status. SR-9 now has 49 records in the local candidate assets (39 GK + 10 Chemistry); Q33 remains excluded from the current scope and Q51–Q150 remain pending.
+- Aggregate local candidate loader count is 429. No live DB write, verified Previous Exam promotion, Quiz promotion or Phase 6.57 migration occurred.
+
+**Next:** SR-9 Chemistry Q51–Q60. Continue from PDF page 12 / Question 51; do not redo Q41–Q50.

@@ -1,3 +1,17 @@
+## 2026-12-22 — SR-9 Chemistry Q41–Q50 candidate batch (Phase 6.56)
+
+- Main implementation commit: [68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b](https://github.com/snchat78-svg/AI-COMP/commit/68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b).
+- Added 10 SR-9 Chemistry questions Q41–Q50 as topic-mapped, review-only General Science candidates. Every item has a Hindi question, four Hindi options, answer, Hindi explanation, source English provenance, Paper Code 01 / Booklet CJP-26 exam reference, exact PDF page (10–12), source SHA-256 and RPSC model-key URL.
+- Model-key answers checked for Q41–Q50: **3, 3, 3, 1, 4, 1, 3, 4, 4, 4**. RPSC key is model/provisional; final key and independent subject review remain pending. No verified-history, Quiz or DB promotion.
+- Existing General Science concept IDs are used for topic retrieval; specialist subtopic labels are preserved. No Phase 6.57 taxonomy migration was run.
+- SR-9 Previous Paper candidates now total **49**: GK Q1–32 and Q34–40 (39) plus Chemistry Q41–50 (10). Q33 remains excluded from current scope; Q51–Q150 remain unprocessed.
+- Aggregate local Previous Paper candidate loader: **429**. This is not a verified-history/live-DB count.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** process SR-9 Chemistry Q51–Q60, continuing from the existing page-indexed source extraction; do not restart Q1–Q50.
+
+---
+
 ## 2026-12-22 CI evidence after SR-9 candidate batch
 
 - Live main before this evidence entry: `d01206bc2f691b76ecfcf6cf2aa8a13bc8efe87a`.
