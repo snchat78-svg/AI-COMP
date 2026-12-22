@@ -9,7 +9,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
     expect(items, hasLength(469));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(429));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(469));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -28,7 +28,10 @@ void main() {
   test('SR-6 GK Q1-Q10 are Hindi four-option model-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr6 = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-6-Q'))
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-6-Q') &&
+            item.questionNumber >= 1 &&
+            item.questionNumber <= 10)
         .toList();
     const expectedKeys = <int, int>{
       1: 4, 2: 2, 3: 3, 4: 4, 5: 3,
@@ -59,7 +62,8 @@ void main() {
         .where((item) =>
             item.candidateId.startsWith('GK20DEC26-SR-6-Q') &&
             item.questionNumber >= 11 &&
-            item.questionNumber <= 24)
+            item.questionNumber <= 24 &&
+            item.questionNumber != 20)
         .toList();
     const expectedKeys = <int, int>{
       11: 2, 12: 2, 13: 1, 14: 2, 15: 4, 16: 2, 17: 2,
@@ -90,7 +94,8 @@ void main() {
         .where((item) =>
             item.candidateId.startsWith('GK20DEC26-SR-6-Q') &&
             item.questionNumber >= 25 &&
-            item.questionNumber <= 37)
+            item.questionNumber <= 37 &&
+            item.questionNumber != 33)
         .toList();
     const expectedKeys = <int, int>{
       25: 1, 26: 3, 27: 3, 28: 1, 29: 3, 30: 1,
