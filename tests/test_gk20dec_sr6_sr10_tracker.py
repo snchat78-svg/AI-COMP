@@ -194,3 +194,28 @@ def test_sr6_gk_q11_q19_and_q21_q24_are_complete_hindi_review_candidates():
         18: 4, 19: 1, 21: 3, 22: 3, 23: 1, 24: 2,
     }
 
+
+def test_sr6_gk_q25_q32_and_q34_q37_are_complete_hindi_review_candidates():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr6_gk_q25_37_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    expected = set(range(25, 33)) | {34, 35, 36, 37}
+    assert asset["candidate_count"] == 12
+    assert asset["review_status"] == "NEEDS_REVIEW"
+    assert asset["live_database_write"] is False
+    assert {item["question_number"] for item in items} == expected
+    assert len({item["candidate_id"] for item in items}) == 12
+    assert all(item["candidate_id"].startswith("GK20DEC26-SR-6-Q") for item in items)
+    assert all(item["concept_id"] and item["canonical_subject"] for item in items)
+    assert all(item["question_text_hi"] and item["answer_in_hindi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 and item["explanation_hi"] for item in items)
+    assert all(item["pdf_page"] in {9, 10, 11, 12, 13} for item in items)
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL" for item in items)
+    assert all(item["review_status"] == "NEEDS_REVIEW" and item["live_database_write"] is False for item in items)
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {
+        25: 1, 26: 3, 27: 3, 28: 1, 29: 3, 30: 1,
+        31: 2, 32: 3, 34: 3, 35: 1, 36: 4, 37: 2,
+    }
+
