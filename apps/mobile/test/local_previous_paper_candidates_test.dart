@@ -20,7 +20,7 @@ void main() {
           item.liveDatabaseWrite == false),
       isTrue,
     );
-    expect(items.where((item) => item.examName.contains('Senior Teacher')), hasLength(100));
+    expect(items.where((item) => item.examName.contains('Senior Teacher')), hasLength(200));
     expect(items.where((item) => item.examName.contains('Junior Legal Officer')), hasLength(150));
   });
 
