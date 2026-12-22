@@ -217,7 +217,7 @@
       "canonical_subject": "Rajasthan Economy",
       "canonical_topic": "Agriculture and Livestock",
       "canonical_subtopic": "Crop Varieties",
-      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
       "question_number": 3,
       "question_text_hi": "‘माही सुगंधा’ किस्म का संबंध किस फसल से है?",
       "options_hi": [
@@ -825,7 +825,7 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Freedom Movement and Integration",
       "canonical_subtopic": "Vanvasi Seva Sangh",
-      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_peasant_and_tribal_movements",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_tribal_resistance",
       "question_number": 11,
       "question_text_hi": "निम्नलिखित में से कौन ‘वनवासी सेवा संघ’ की स्थापना से संबंधित नहीं था?",
       "options_hi": [
@@ -1205,7 +1205,7 @@
       "canonical_subject": "Rajasthan Art and Culture",
       "canonical_topic": "Religion and Philosophy",
       "canonical_subtopic": "Folk Deities and Temples",
-      "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_folk_deities",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
       "question_number": 16,
       "question_text_hi": "‘कोलू’ ग्राम में किस लोकदेवता का प्रसिद्ध मंदिर स्थित है?",
       "options_hi": [
@@ -1357,7 +1357,7 @@
       "canonical_subject": "Rajasthan History",
       "canonical_topic": "Peasant and Tribal Movements",
       "canonical_subtopic": "Kangad Incident",
-      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_peasant_movements",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bikaner_peasant_movement",
       "question_number": 18,
       "question_text_hi": "‘कांगड़ घटना’ किस रियासत के किसान आंदोलन से संबंधित थी?",
       "options_hi": [
