@@ -65,7 +65,7 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
     assert {int(row["question_number"]) for row in imported} == set(range(1, 131))
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr8 if int(row["question_number"]) >= 131)
 
-    other_sources = [row for row in _rows() if row["source_id"] != "SR-8"]
+    other_sources = [row for row in _rows() if row["source_id"] not in {"SR-8", "SR-9"}]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in other_sources)
 
 
