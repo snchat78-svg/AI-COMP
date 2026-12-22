@@ -16,10 +16,10 @@ All five configured PDFs exist and completed extraction. All PDF pages were rend
 | SR-6 | RPSC Sub Inspector / Platoon Commander Comb. Comp. Exam 2025, Paper-II, G.K. & G.S., Paper Code 05 | 06-04-2026 | 100 | 32 | 31 embedded-text pages; final rough-work page OCR | `c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323` |
 | SR-7 | RPSC Senior Teacher (Sec. Edu. Dept.) Comp. Exam 2025, Paper-I, General Knowledge, Group-A | 12-07-2026 | 100 | 24 | Hindi+English OCR on all pages | `ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26` |
 | SR-8 | RPSC Lecturer (Ayush Dept.) CBRT Exam 2025, Prasooti Tantra and Stree Roga | 12-01-2026 | 150 (40 GK + 110 subject) | 52 | Embedded bilingual text on all pages | `8ba9bd6779712f127b647b076d363066c08c45e697962e3afb3eca24a2823000` |
-| SR-9 | RPSC Junior Chemist (PHED) Exam 2025, G.K. & Concerned Subject | 01-02-2026 | 150 (50 GK + 100 chemistry) | 32 | Hindi+English OCR on all pages | `9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2` |
+| SR-9 | RPSC Junior Chemist (PHED) Exam 2025, G.K. & Concerned Subject | 01-02-2026 | 150 (40 Rajasthan GK + 110 Chemistry) | 32 | Hindi+English OCR on all pages | `9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2` |
 | SR-10 | RPSC Lecturer & Coach (Sec. Edu. Deptt.) Comp. Exam 2025, Paper-I, G.K., Group-D | 11-06-2026 | 100 | 24 | Hindi+English OCR on all pages | `1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614` |
 
-**Inventory total:** 164 PDF pages, 164 rendered page images, 333,188 selected text/OCR characters and 600 booklet question appearances. SR-8 and SR-9 section splits are supported by their paper headers / extracted section labels; SR-9 chemistry starts after the 50-question GK block.
+**Inventory total:** 164 PDF pages, 164 rendered page images, 333,188 selected text/OCR characters and 600 booklet question appearances. SR-8 and SR-9 section splits are supported by original paper pages and the RPSC syllabus. SR-9 has 40 Rajasthan GK questions (Q1–Q40); Chemistry begins at Q41 and runs through Q150.
 
 ## Answer-key provenance checked
 
@@ -50,7 +50,7 @@ Reference pages / key documents located during this checkpoint:
 ## Resume sequence — do not restart extraction
 
 1. Read this audit and the project continuity checkpoint first.
-2. Build the SR-6–SR-10 candidate ledger against the exact 600-question paper inventory; preserve section groups (especially SR-8 40/110 and SR-9 50/100), question numbers, PDF page, source hash and four source options.
+2. Build the SR-6–SR-10 candidate ledger against the exact 600-question paper inventory; preserve section groups (especially SR-8 40/110 and SR-9 40/110), question numbers, PDF page, source hash and four source options.
 3. Transcribe/correct every question and all four choices into Hindi; retain source English in provenance only where useful.
 4. Reconcile answer options with the identified keys. Model keys remain provisional; the SR-8 final key is authoritative, including any deleted items.
 5. Write a fact-based Hindi explanation for every non-deleted question and independently check it against reliable sources. No explanation may be fabricated from an uncertain OCR fragment.
@@ -117,3 +117,14 @@ Persistence retry note: previous recovery attempt successfully downloaded/extrac
 - Durable OCR/source preservation recovery [50830427770](https://github.com/snchat78-svg/AI-COMP/actions/runs/50830427770) completed successfully; no need to rerun extraction.
 
 **Next resume point:** continue SR-8 subject Q71–Q80 from the archived `sr8-all-pages.txt` (page 26 onwards), use the official final-key ledger for options, transcribe Hindi options/stem, author cited Hindi explanations, add a 10-question review-only asset and loader/test/tracker updates. Then continue sequentially through Q150, followed by SR-9, SR-6, SR-7 and SR-10. Keep source-page and question-number coverage intact; never skip a batch.
+
+
+## 2026-12-22 — SR-9 Rajasthan GK batch and section correction
+
+- Original paper pages and the RPSC syllabus confirm **40 Rajasthan GK questions (Q1–Q40)** and **110 Chemistry questions (Q41–Q150)**. The prior 50/100 split in the earlier manifest/tracker was incorrect and is corrected.
+- Added 39 Hindi four-option candidates for Q1–Q32 and Q34–Q40. Q33 concerns India–Oman CEPA and is excluded from the current Rajasthan GK / General Science scope without renumbering later questions.
+- Implementation commit: [8f1a54934e681beba056c016b1bbacb6732d6d05](https://github.com/snchat78-svg/AI-COMP/commit/8f1a54934e681beba056c016b1bbacb6732d6d05). Candidate asset, mobile loader, Flutter tests, backend tracker test, series manifest and 600-row tracker now use the corrected section boundary.
+- Model key issued 23-02-2026 is provisional; final key not located. All 39 rows remain NEEDS_REVIEW and candidate-only. No production DB writes, migration, verified-history/Quiz promotion or independent reviewer approval.
+- The 1,091-row Rajasthan offline one-liner content coverage ledger is separate and is not increased by Previous Paper appearances.
+
+**Next:** extract SR-9 Chemistry Q41–Q50 using exact PDF pages, four Hindi options and model-key-only status.

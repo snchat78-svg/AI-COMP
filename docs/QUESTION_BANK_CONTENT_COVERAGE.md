@@ -1,3 +1,5 @@
+> **Scope note (2026-12-22):** This markdown and companion CSV track the separate Rajasthan offline one-liner/study-note candidate library. SR-6–SR-10 Previous Paper appearances are recorded separately in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv` and paper-specific candidate assets; do not add those records to one-liner totals or treat either count as live DB/verified content.
+
 ## 2026-12-17 — RBSE कक्षा 10 राजस्थान को जानो भाग 2, अध्याय 10 coverage handoff
 
 - Chapter 10 **प्रगतिशील राजस्थान** से 146 हिन्दी offline Q&A drafts `RKJ10P2-878–1023` जोड़े गए; printed pp.103–112 / PDF pp.109–118. 22 concepts mapped; 16 new subtopics existing topic groups के भीतर. सभी `NEEDS_REVIEW`.

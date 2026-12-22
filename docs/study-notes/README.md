@@ -1,3 +1,11 @@
+## 2026-12-22 — SR-9 RPSC Junior Chemist 2025 Rajasthan GK
+
+- [39 topic-wise Hindi MCQ candidates (Q1–Q32, Q34–Q40)](RPSC_JUNIOR_CHEMIST_2025_GK_Q1_40_TOPICWISE_CANDIDATES.md), with four Hindi options, model-key answer, explanation drafts, exam/page references and canonical topic/subtopic IDs.
+- Implementation: [8f1a54934e681beba056c016b1bbacb6732d6d05](https://github.com/snchat78-svg/AI-COMP/commit/8f1a54934e681beba056c016b1bbacb6732d6d05). Source SHA-256 `9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2`; RPSC model key issued 23-02-2026; final key and independent review remain pending.
+- Correct section split: 40 Rajasthan GK + 110 Chemistry (Q41–Q150). All 39 entries remain NEEDS_REVIEW and candidate-only.
+
+---
+
 ## 2026-12-20 — RPSC Senior Teacher 2025 GK Group-D key verification
 
 - [Hindi topic-wise questions and solutions](hindi/RPSC_SENIOR_TEACHER_2025_GK_GROUP_D_TOPICWISE_QA.md): 100 questions; all option numbers checked against the official RPSC Model Answer Key (100/100 match).
