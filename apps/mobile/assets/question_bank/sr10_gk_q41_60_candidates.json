@@ -1,0 +1,1518 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR10-GK-Q41-60",
+  "description": "SR-10 Lecturer & Coach 2025 GK Group-D Q41-Q54 and Q56-Q60. Q55 is deliberately omitted because the official RPSC final answer key dated 08-12-2026 marks it deleted. Nineteen Hindi four-option candidates include the official final-key answers, explanations and page locators.",
+  "candidate_count": 19,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "deleted_question_numbers": [
+      55
+    ],
+    "source_pdf_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614"
+  },
+  "answer_key": {
+    "label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+    "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+    "status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+    "note": "Official RPSC final key dated 08-12-2026. Q55 is deleted and is not imported as a learner question."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option and is excluded. Q55 is formally deleted in the official final key and is therefore deliberately omitted from the candidate asset.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q041",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Forest Conservation and International Forest Day",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "question_number": 41,
+      "question_text_hi": "अंतर्राष्ट्रीय वन दिवस के अवसर पर जयपुर में आयोजित राज्य स्तरीय कार्यक्रम के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है? (1) शाहपुरा तहसील में विकसित ‘अटल वन’ का उद्घाटन किया गया। (2) CRESEP के अंतर्गत राजीविका के साथ समझौता ज्ञापन पर हस्ताक्षर किए गए। (3) कार्यक्रम की थीम ‘वन एवं जीवन’ थी। (4) आठ संरक्षित क्षेत्रों में 20 प्रे-बेस संवर्द्धन केंद्रों का उद्घाटन किया गया।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शाहपुरा तहसील के ‘अटल वन’ का उद्घाटन हुआ।"
+        },
+        {
+          "key": "2",
+          "text": "CRESEP के अंतर्गत राजीविका के साथ MoU हुआ।"
+        },
+        {
+          "key": "3",
+          "text": "कार्यक्रम की थीम ‘वन एवं जीवन’ थी।"
+        },
+        {
+          "key": "4",
+          "text": "आठ संरक्षित क्षेत्रों में 20 प्रे-बेस संवर्द्धन केंद्रों का उद्घाटन हुआ।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Atal Van in Shahpura was inaugurated."
+        },
+        {
+          "key": "2",
+          "text": "An MoU with Rajeevika was signed under CRESEP."
+        },
+        {
+          "key": "3",
+          "text": "The theme was 'Forest and Life'."
+        },
+        {
+          "key": "4",
+          "text": "20 prey-base augmentation centres were inaugurated in eight protected areas."
+        }
+      ],
+      "original_question_text_en": "Which statement is incorrect about the state-level International Forest Day event in Jaipur: inauguration of Atal Van; CRESEP MoU with Rajeevika; theme 'Forest and Life'; inauguration of 20 prey-base augmentation centres in eight protected areas.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कार्यक्रम की थीम ‘वन एवं जीवन’ थी।",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 3 सही है। वन दिवस कार्यक्रम से जुड़े उद्घाटन और CRESEP सहयोग के विवरण को अलग-अलग आधिकारिक सूचनाओं से जाँचना चाहिए; प्रश्न में दिए गए ‘वन एवं जीवन’ थीम-वाक्य को ही गलत कथन माना गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 41, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 41",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 10, प्रश्न 41",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q042",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Awards and Honours",
+      "canonical_subtopic": "Food and Nutrition Security Dashboard",
+      "concept_id": "catalog.rajasthan_current_affairs_awards_and_honours",
+      "question_number": 42,
+      "question_text_hi": "राजस्थान के फूड एंड न्यूट्रिशन सिक्योरिटी एनालिसिस डैशबोर्ड को मार्च 2026 में SKOCH Gold Award 2025 से सम्मानित किया गया। इस डैशबोर्ड का विकास किस विभाग ने किया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आर्थिक एवं सांख्यिकी निदेशालय"
+        },
+        {
+          "key": "2",
+          "text": "सूचना प्रौद्योगिकी निदेशालय"
+        },
+        {
+          "key": "3",
+          "text": "चिकित्सा एवं स्वास्थ्य निदेशालय"
+        },
+        {
+          "key": "4",
+          "text": "विज्ञान एवं प्रौद्योगिकी निदेशालय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Directorate of Economics and Statistics"
+        },
+        {
+          "key": "2",
+          "text": "Directorate of Information Technology"
+        },
+        {
+          "key": "3",
+          "text": "Directorate of Medical and Health"
+        },
+        {
+          "key": "4",
+          "text": "Directorate of Science and Technology"
+        }
+      ],
+      "original_question_text_en": "Which department developed Rajasthan's Food and Nutrition Security Analysis Dashboard, honoured with the SKOCH Gold Award 2025 in March 2026?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — आर्थिक एवं सांख्यिकी निदेशालय",
+      "explanation_hi": "SKOCH की परियोजना प्रविष्टि में इस डैशबोर्ड का संगठन/विकासकर्ता राजस्थान सरकार का आर्थिक एवं सांख्यिकी निदेशालय बताया गया है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 42, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 42",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 10, प्रश्न 42",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://ratings.skoch.in/2026/03/28/directorate-of-economics-and-statistics-government-of-rajasthan/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q043",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Historical Sources",
+      "canonical_subtopic": "Rajasthan State Archives Exhibitions",
+      "concept_id": "catalog.rajasthan_history_historical_sources_forts_and_historical_monuments",
+      "question_number": 43,
+      "question_text_hi": "मार्च 2026 में राजस्थान राज्य अभिलेखागार, बीकानेर ने ‘राजपूताना की रियासतों के ऐतिहासिक एवं प्रशासनिक महत्त्व के बहुमूल्य अभिलेख’ विषय पर विशेष प्रदर्शनी कहाँ आयोजित की?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भरतपुर"
+        },
+        {
+          "key": "2",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "3",
+          "text": "जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "अलवर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bharatpur"
+        },
+        {
+          "key": "2",
+          "text": "Bikaner"
+        },
+        {
+          "key": "3",
+          "text": "Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Alwar"
+        }
+      ],
+      "original_question_text_en": "Where did Rajasthan State Archives, Bikaner, organise a special exhibition on valuable historical and administrative records of the Princely States of Rajputana in March 2026?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जयपुर",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी के अनुसार प्रदर्शनी जयपुर में आयोजित की गई थी। यह प्रश्न राजस्थान राज्य अभिलेखागार की मार्च 2026 की विशेष प्रदर्शनी से संबंधित है; समान अवधि में अन्य शहरों में हुई अलग अभिलेखीय प्रदर्शनियों से इसे न मिलाएँ।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 43, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 43",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 10, प्रश्न 43",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q044",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Administration and Law",
+      "canonical_subtopic": "Rajasthan Foundation",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_district_administration",
+      "question_number": 44,
+      "question_text_hi": "मार्च 2026 में आयोजित राजस्थान फाउंडेशन कार्यकारिणी समिति की 37वीं बैठक की अध्यक्षता किसने की थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मुख्यमंत्री"
+        },
+        {
+          "key": "2",
+          "text": "पर्यटन मंत्री"
+        },
+        {
+          "key": "3",
+          "text": "मुख्य सचिव"
+        },
+        {
+          "key": "4",
+          "text": "प्रमुख सचिव, उद्योग एवं वाणिज्य विभाग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chief Minister"
+        },
+        {
+          "key": "2",
+          "text": "Tourism Minister"
+        },
+        {
+          "key": "3",
+          "text": "Chief Secretary"
+        },
+        {
+          "key": "4",
+          "text": "Principal Secretary, Industries and Commerce Department"
+        }
+      ],
+      "original_question_text_en": "Who chaired the 37th meeting of the Rajasthan Foundation Executive Committee held in March 2026?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — मुख्य सचिव",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 3—मुख्य सचिव—सही है। राजस्थान फाउंडेशन की कार्यकारिणी समिति में वरिष्ठ प्रशासनिक पदाधिकारी शामिल होते हैं; इस बैठक की अध्यक्षता मुख्य सचिव ने की थी।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 44, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 44",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 11, प्रश्न 44",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q045",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Administration and Economy",
+      "canonical_subtopic": "Mandatory Gold Hallmarking",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "question_number": 45,
+      "question_text_hi": "सोने के आभूषणों और सोने की कलाकृतियों की अनिवार्य हॉलमार्किंग के छठे चरण में 2 मार्च 2026 से राजस्थान का कौन-सा जिला शामिल हुआ?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फलोदी"
+        },
+        {
+          "key": "2",
+          "text": "ब्यावर"
+        },
+        {
+          "key": "3",
+          "text": "डीडवाना-कुचामन"
+        },
+        {
+          "key": "4",
+          "text": "कोटपूतली-बहरोड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Phalodi"
+        },
+        {
+          "key": "2",
+          "text": "Beawar"
+        },
+        {
+          "key": "3",
+          "text": "Didwana-Kuchaman"
+        },
+        {
+          "key": "4",
+          "text": "Kotputli-Behror"
+        }
+      ],
+      "original_question_text_en": "Which Rajasthan district was added in the sixth phase of mandatory hallmarking effective 2 March 2026?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ब्यावर",
+      "explanation_hi": "BIS की चरणवार सूची और भारत सरकार की सूचना के अनुसार छठे चरण में राजस्थान का ब्यावर जिला जोड़ा गया था। कोटपूतली-बहरोड़ सातवें चरण में जोड़ा गया, इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 45, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 45",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 11, प्रश्न 45",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.bis.gov.in/wp-content/uploads/2026/11/Phase-Wise-Coverage-of-Districts.pdf",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239540&lang=2&reg=3"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q046",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "State Institutions",
+      "canonical_subtopic": "Rajasthan Housing Board",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing",
+      "question_number": 46,
+      "question_text_hi": "मार्च 2026 में राजस्थान आवासन मंडल के अध्यक्ष का पदभार किसने ग्रहण किया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजिताभ शर्मा"
+        },
+        {
+          "key": "2",
+          "text": "राजेश यादव"
+        },
+        {
+          "key": "3",
+          "text": "अखिल अरोड़ा"
+        },
+        {
+          "key": "4",
+          "text": "आलोक गुप्ता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ajitabh Sharma"
+        },
+        {
+          "key": "2",
+          "text": "Rajesh Yadav"
+        },
+        {
+          "key": "3",
+          "text": "Akhil Arora"
+        },
+        {
+          "key": "4",
+          "text": "Alok Gupta"
+        }
+      ],
+      "original_question_text_en": "Who assumed charge as Chairman of the Rajasthan Housing Board in March 2026?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — आलोक गुप्ता",
+      "explanation_hi": "राजस्थान आवासन मंडल की आधिकारिक वेबसाइट पर अध्यक्ष के रूप में आलोक गुप्ता का नाम दिया गया है। RPSC की अंतिम कुंजी के अनुसार विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 46, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 46",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 11, प्रश्न 46",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://rhb.rajasthan.gov.in/content/raj/rhb/en/contact-us.html"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q047",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Sports and Youth",
+      "canonical_subtopic": "Indo-Thailand Ball Badminton",
+      "concept_id": "catalog.rajasthan_current_affairs_sports_and_athletics",
+      "question_number": 47,
+      "question_text_hi": "1 से 5 मार्च 2026 तक पटाया में आयोजित इंडो-थाईलैंड अंतर्राष्ट्रीय बॉल बैडमिंटन टेस्ट सीरीज़ में भारत की विजेता महिला टीम में राजस्थान की कौन-सी खिलाड़ी शामिल थीं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तनुश्री शर्मा"
+        },
+        {
+          "key": "2",
+          "text": "हर्षिता स्वामी"
+        },
+        {
+          "key": "3",
+          "text": "लक्ष्मी देवी"
+        },
+        {
+          "key": "4",
+          "text": "निकिता शेखावत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tanushree Sharma"
+        },
+        {
+          "key": "2",
+          "text": "Harshita Swami"
+        },
+        {
+          "key": "3",
+          "text": "Lakshmi Devi"
+        },
+        {
+          "key": "4",
+          "text": "Nikita Shekhawat"
+        }
+      ],
+      "original_question_text_en": "Which Rajasthan player was part of India's winning women's team at the Indo-Thailand International Ball Badminton Test Series held in Pattaya from 1 to 5 March 2026?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — हर्षिता स्वामी",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में हर्षिता स्वामी सही उत्तर है। वह पटाया में आयोजित इंडो-थाईलैंड अंतर्राष्ट्रीय बॉल बैडमिंटन टेस्ट सीरीज़ की स्वर्ण पदक विजेता भारतीय महिला टीम की सदस्य थीं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 47, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 47",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 11, प्रश्न 47",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q048",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "Defence and International Relations",
+      "canonical_subtopic": "Exercise Vayu Shakti 2026",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 48,
+      "question_text_hi": "फरवरी 2026 में आयोजित ‘वायु शक्ति 2026’ किस जिले में हुआ था, जिसमें भारत की राष्ट्रपति द्रौपदी मुर्मू ने भाग लिया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "2",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "3",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "4",
+          "text": "बाड़मेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bikaner"
+        },
+        {
+          "key": "2",
+          "text": "Jaisalmer"
+        },
+        {
+          "key": "3",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "4",
+          "text": "Barmer"
+        }
+      ],
+      "original_question_text_en": "In which district was Vayu Shakti 2026 held in February 2026, attended by President Droupadi Murmu?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जैसलमेर",
+      "explanation_hi": "‘वायु शक्ति’ वायुसेना का प्रमुख अभ्यास है, जिसका आयोजन पोखरण फील्ड फायरिंग रेंज, जैसलमेर में किया गया। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 48, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 48",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 11, प्रश्न 48",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q049",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Rural Development and Livelihood",
+      "canonical_subtopic": "Rajeevika and PRADAN Initiatives",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes",
+      "question_number": 49,
+      "question_text_hi": "राजस्थान ग्रामीण आजीविका विकास परिषद (राजीविका) के संबंध में कथनों पर विचार कीजिए। (I) ग्रामीण महिलाओं की आय और कृषि-आधारित आजीविका बढ़ाने के लिए राजीविका और PRADAN की संयुक्त पहल प्रारंभिक चरण में पाँच जिलों के चयनित ब्लॉकों में लागू होगी। (II) राजीविका ने ग्रामीण विकास मंत्रालय के सहयोग से बीकानेर में 5 से 25 मार्च 2026 तक ‘बीकाणा 2026’ राज सखी राज्य स्तरीय सरस मेले का आयोजन किया। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दोनों कथन सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (I) सही है"
+        },
+        {
+          "key": "3",
+          "text": "केवल कथन (II) सही है"
+        },
+        {
+          "key": "4",
+          "text": "दोनों कथन गलत हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both statements are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only statement (I) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Only statement (II) is correct"
+        },
+        {
+          "key": "4",
+          "text": "Both statements are incorrect"
+        }
+      ],
+      "original_question_text_en": "Consider statements about Rajeevika: (I) joint Rajeevika-PRADAN initiative in selected blocks of five districts; (II) Raj Sakhi State-level Saras Fair Bikana 2026 was held in Bikaner from 5 to 25 March 2026 with Ministry support.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — दोनों कथन गलत हैं",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4—दोनों कथन गलत—बताती है। प्रश्न में प्रारंभिक परियोजना के जिलों की संख्या और सरस मेले की तिथियाँ/आयोजन विवरण, दोनों को आधिकारिक राजीविका कार्यक्रम सूचना से मिलाना चाहिए; इसलिए यह प्रश्न स्वतंत्र तथ्य-जाँच लंबित रखते हुए Review-only है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 49, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 49",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 12, प्रश्न 49",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; TWO_STATEMENT_CONTENT_NEEDS_PRIMARY_SOURCE_RECHECK",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q050",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Awards and Honours",
+      "canonical_subtopic": "Sahitya Akademi Award 2025",
+      "concept_id": "catalog.rajasthan_current_affairs_awards_and_honours",
+      "question_number": 50,
+      "question_text_hi": "सिंधी लेखक भगवान अटलानी को साहित्य अकादमी पुरस्कार 2025 किस पुस्तक के लिए मिला?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सिंध नमो"
+        },
+        {
+          "key": "2",
+          "text": "काको कालूमल"
+        },
+        {
+          "key": "3",
+          "text": "लबाना"
+        },
+        {
+          "key": "4",
+          "text": "वाघू"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sindh Namo"
+        },
+        {
+          "key": "2",
+          "text": "Kako Kalumal"
+        },
+        {
+          "key": "3",
+          "text": "Labana"
+        },
+        {
+          "key": "4",
+          "text": "Waghoo"
+        }
+      ],
+      "original_question_text_en": "For which book did Sindhi writer Bhagwan Atlani win the Sahitya Akademi Award 2025?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वाघू",
+      "explanation_hi": "अंतिम उत्तर-कुंजी के अनुसार भगवान अटलानी की पुरस्कार-विजेता सिंधी पुस्तक ‘वाघू’ है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 50, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 50",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 12, प्रश्न 50",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q051",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Climate and Drainage",
+      "canonical_subtopic": "Local Winds",
+      "concept_id": "catalog.indian_geography_climate_and_drainage_local_storms_and_winds",
+      "question_number": 51,
+      "question_text_hi": "निम्नलिखित स्थानीय पवनों में से कौन-सी ठंडी प्रकृति की नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बुरान"
+        },
+        {
+          "key": "2",
+          "text": "बोरा"
+        },
+        {
+          "key": "3",
+          "text": "मिस्ट्रल"
+        },
+        {
+          "key": "4",
+          "text": "चिनूक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Buran"
+        },
+        {
+          "key": "2",
+          "text": "Bora"
+        },
+        {
+          "key": "3",
+          "text": "Mistral"
+        },
+        {
+          "key": "4",
+          "text": "Chinook"
+        }
+      ],
+      "original_question_text_en": "Which of the following local winds is not cold in nature?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — चिनूक",
+      "explanation_hi": "चिनूक उत्तरी अमेरिका के रॉकी पर्वतों के पूर्वी ढाल पर उतरने वाली गर्म और शुष्क पवन है। बुरान, बोरा और मिस्ट्रल ठंडी पवनों के उदाहरण हैं। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 51, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 51",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 12, प्रश्न 51",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q052",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Economic and Human Geography",
+      "canonical_subtopic": "Human Occupations and Economic Activities",
+      "concept_id": "catalog.indian_geography_economic_and_human_geography_industrial_regions",
+      "question_number": 52,
+      "question_text_hi": "निम्नलिखित में से कौन-सा तृतीयक मानव व्यवसाय नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुसंधान"
+        },
+        {
+          "key": "2",
+          "text": "दूरसंचार"
+        },
+        {
+          "key": "3",
+          "text": "बीमा"
+        },
+        {
+          "key": "4",
+          "text": "थोक व्यापार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Research"
+        },
+        {
+          "key": "2",
+          "text": "Telecommunications"
+        },
+        {
+          "key": "3",
+          "text": "Insurance"
+        },
+        {
+          "key": "4",
+          "text": "Wholesale trade"
+        }
+      ],
+      "original_question_text_en": "Which of the following is not a tertiary human occupation?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अनुसंधान",
+      "explanation_hi": "दूरसंचार, बीमा और थोक व्यापार तृतीयक सेवाओं के उदाहरण हैं। अनुसंधान को सामान्यतः चतुर्थक (ज्ञान-आधारित) गतिविधि में रखा जाता है, इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 52, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 52",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 12, प्रश्न 52",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q053",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Tropical Deciduous Forests",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "question_number": 53,
+      "question_text_hi": "भारत में पाए जाने वाले उष्णकटिबंधीय पतझड़ वनों के संबंध में कथनों पर विचार कीजिए। (a) ये भारत में सबसे अधिक विस्तृत वन हैं। (b) ये 70–200 सेमी वार्षिक वर्षा वाले क्षेत्रों में पाए जाते हैं। (c) आर्द्र पतझड़ वन पश्चिमी घाट में और शुष्क पतझड़ वन उत्तर प्रदेश तथा बिहार के मैदानी भागों में मिलते हैं। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (c)"
+        },
+        {
+          "key": "2",
+          "text": "(a), (b) और (c) सभी"
+        },
+        {
+          "key": "3",
+          "text": "केवल (a)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (b)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (c)"
+        },
+        {
+          "key": "2",
+          "text": "All (a), (b) and (c)"
+        },
+        {
+          "key": "3",
+          "text": "Only (a)"
+        },
+        {
+          "key": "4",
+          "text": "Only (b)"
+        }
+      ],
+      "original_question_text_en": "Which statements are true about tropical deciduous forests in India: most widespread; found where annual rainfall is 70–200 cm; moist deciduous forests in Western Ghats and dry deciduous in UP/Bihar plains.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (a), (b) और (c) सभी",
+      "explanation_hi": "तीनों कथन सही हैं। उष्णकटिबंधीय पतझड़ वन भारत के सबसे विस्तृत वन हैं; ये सामान्यतः 70–200 सेमी वर्षा वाले क्षेत्रों में मिलते हैं। अधिक वर्षा वाले पश्चिमी घाट में आर्द्र पतझड़ और अपेक्षाकृत कम वर्षा वाले उत्तर प्रदेश-बिहार के मैदानी भागों में शुष्क पतझड़ वन पाए जाते हैं। विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 53, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 53",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 13, प्रश्न 53",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q054",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Resources and Agriculture",
+      "canonical_subtopic": "Renewable Energy Capacity",
+      "concept_id": "catalog.indian_geography_resources_and_agriculture_energy_resources",
+      "question_number": 54,
+      "question_text_hi": "जुलाई 2024 में स्थापित नवीकरणीय ऊर्जा क्षमता के संदर्भ में भारत की विश्व रैंकिंग कौन-सी थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाँचवीं"
+        },
+        {
+          "key": "2",
+          "text": "दूसरी"
+        },
+        {
+          "key": "3",
+          "text": "चौथी"
+        },
+        {
+          "key": "4",
+          "text": "तीसरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fifth"
+        },
+        {
+          "key": "2",
+          "text": "Second"
+        },
+        {
+          "key": "3",
+          "text": "Fourth"
+        },
+        {
+          "key": "4",
+          "text": "Third"
+        }
+      ],
+      "original_question_text_en": "What was India's world ranking in renewable energy installed capacity in July 2024?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — चौथी",
+      "explanation_hi": "प्रश्न में दी गई जुलाई 2024 की समय-सीमा के अनुसार भारत स्थापित नवीकरणीय ऊर्जा क्षमता में विश्व में चौथे स्थान पर था। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 54, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 54",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 13, प्रश्न 54",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q056",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Australian Alps and Highest Peaks",
+      "concept_id": "catalog.indian_geography_physical_geography_indian_himalayan_region",
+      "question_number": 56,
+      "question_text_hi": "कोसियुज़्को पर्वत चोटी किस देश में स्थित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ऑस्ट्रेलिया"
+        },
+        {
+          "key": "2",
+          "text": "संयुक्त राज्य अमेरिका"
+        },
+        {
+          "key": "3",
+          "text": "चीन"
+        },
+        {
+          "key": "4",
+          "text": "रूस"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Australia"
+        },
+        {
+          "key": "2",
+          "text": "United States of America"
+        },
+        {
+          "key": "3",
+          "text": "China"
+        },
+        {
+          "key": "4",
+          "text": "Russia"
+        }
+      ],
+      "original_question_text_en": "In which country is Mount Kosciuszko located?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ऑस्ट्रेलिया",
+      "explanation_hi": "माउंट कोसियुज़्को ऑस्ट्रेलियाई आल्प्स में स्थित है और मुख्य भूमि ऑस्ट्रेलिया की सबसे ऊँची चोटी है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 56, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 56",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 13, प्रश्न 56",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q057",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Indian Ocean Islands",
+      "concept_id": "catalog.indian_geography_physical_geography_oceanic_trenches",
+      "question_number": 57,
+      "question_text_hi": "कोकोस (कीलिंग) द्वीपसमूह किस महासागर में स्थित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रशांत महासागर"
+        },
+        {
+          "key": "2",
+          "text": "हिंद महासागर"
+        },
+        {
+          "key": "3",
+          "text": "आर्कटिक महासागर"
+        },
+        {
+          "key": "4",
+          "text": "अटलांटिक महासागर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pacific Ocean"
+        },
+        {
+          "key": "2",
+          "text": "Indian Ocean"
+        },
+        {
+          "key": "3",
+          "text": "Arctic Ocean"
+        },
+        {
+          "key": "4",
+          "text": "Atlantic Ocean"
+        }
+      ],
+      "original_question_text_en": "In which ocean are the Cocos (Keeling) Islands located?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — हिंद महासागर",
+      "explanation_hi": "कोकोस (कीलिंग) द्वीपसमूह पूर्वी हिंद महासागर में, ऑस्ट्रेलिया के उत्तर-पश्चिम में स्थित है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 57, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 57",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 13, प्रश्न 57",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q058",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Climate and Drainage",
+      "canonical_subtopic": "Indian Coasts and Monsoon Rainfall",
+      "concept_id": "catalog.indian_geography_climate_and_drainage_local_storms_and_winds",
+      "question_number": 58,
+      "question_text_hi": "निम्नलिखित तटों में से कौन-सा दक्षिण-पश्चिम मानसून से सबसे कम वर्षा प्राप्त करता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोंकण तट"
+        },
+        {
+          "key": "2",
+          "text": "उत्कल तट"
+        },
+        {
+          "key": "3",
+          "text": "उत्तरी सरकार तट"
+        },
+        {
+          "key": "4",
+          "text": "कोरोमंडल तट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Konkan Coast"
+        },
+        {
+          "key": "2",
+          "text": "Utkal Coast"
+        },
+        {
+          "key": "3",
+          "text": "Northern Circars Coast"
+        },
+        {
+          "key": "4",
+          "text": "Coromandel Coast"
+        }
+      ],
+      "original_question_text_en": "Which of the following coasts receives the least rainfall from the South-West Monsoon?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कोरोमंडल तट",
+      "explanation_hi": "कोरोमंडल तट दक्षिण-पश्चिम मानसून के समय अपेक्षाकृत कम वर्षा प्राप्त करता है, क्योंकि यह पश्चिमी घाट और प्रायद्वीपीय भू-आकृति के कारण वर्षाछाया प्रभाव में रहता है। इस तट पर प्रमुख वर्षा उत्तर-पूर्व मानसून के दौरान होती है। विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 58, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 58",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 13, प्रश्न 58",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q059",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Climate and Drainage",
+      "canonical_subtopic": "Brahmaputra River System",
+      "concept_id": "catalog.indian_geography_climate_and_drainage_major_river_systems",
+      "question_number": 59,
+      "question_text_hi": "धनसिरी और सुबनसिरी किस नदी की सहायक नदियाँ हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "महानदी"
+        },
+        {
+          "key": "2",
+          "text": "दामोदर"
+        },
+        {
+          "key": "3",
+          "text": "कृष्णा"
+        },
+        {
+          "key": "4",
+          "text": "ब्रह्मपुत्र"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mahanadi"
+        },
+        {
+          "key": "2",
+          "text": "Damodar"
+        },
+        {
+          "key": "3",
+          "text": "Krishna"
+        },
+        {
+          "key": "4",
+          "text": "Brahmaputra"
+        }
+      ],
+      "original_question_text_en": "Dhansiri and Subansiri are tributaries of which river?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ब्रह्मपुत्र",
+      "explanation_hi": "धनसिरी और सुबनसिरी दोनों पूर्वोत्तर भारत की प्रमुख नदियाँ हैं और ब्रह्मपुत्र नदी तंत्र में मिलती हैं। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 59, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 59",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 14, प्रश्न 59",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q060",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Eastern Himalaya and Namcha Barwa",
+      "concept_id": "catalog.indian_geography_physical_geography_indian_himalayan_region",
+      "question_number": 60,
+      "question_text_hi": "नामचा बरवा पर्वत चोटी निम्नलिखित में से किस राज्य में स्थित मानी गई है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अरुणाचल प्रदेश"
+        },
+        {
+          "key": "2",
+          "text": "मेघालय"
+        },
+        {
+          "key": "3",
+          "text": "उत्तराखंड"
+        },
+        {
+          "key": "4",
+          "text": "हिमाचल प्रदेश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Arunachal Pradesh"
+        },
+        {
+          "key": "2",
+          "text": "Meghalaya"
+        },
+        {
+          "key": "3",
+          "text": "Uttarakhand"
+        },
+        {
+          "key": "4",
+          "text": "Himachal Pradesh"
+        }
+      ],
+      "original_question_text_en": "Namcha Barwa mountain peak is located in which of the following States?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अरुणाचल प्रदेश",
+      "explanation_hi": "RPSC की अंतिम कुंजी के अनुसार दिए गए विकल्पों में अरुणाचल प्रदेश सही है। नामचा बरवा पूर्वी हिमालय में तिब्बत के निकट स्थित है, ब्रह्मपुत्र के महान मोड़ के पास; प्रश्न में दिए गए राज्यों के विकल्पों में अरुणाचल प्रदेश चुना गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 60, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 60",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 14, प्रश्न 60",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
