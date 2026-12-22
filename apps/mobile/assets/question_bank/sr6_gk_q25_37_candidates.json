@@ -670,7 +670,7 @@
       "canonical_subtopic": "Merchandise Exports and Imports",
       "concept_id": "catalog.indian_economy_global_trade_and_merchandise_exports",
       "question_number": 34,
-      "question_text_hi": "वर्ष 2024 में भारत के विदेशी व्यापार के संबंध में निम्न कथनों पर विचार कीजिए। (A) वैश्विक वस्तु निर्यात और आयात में भारत की हिस्सेदारी क्रमशः 1.8% और 2.9% थी। (B) वर्ष 2024 में निर्यात के मामले में भारत 18वें तथा आयात के मामले में 9वें स्थान पर था। सही विकल्प चुनिए।",
+      "question_text_hi": "कैलेंडर वर्ष 2024 में भारत के विदेशी व्यापार के संबंध में निम्न कथनों पर विचार कीजिए। (A) विश्व के वस्तु निर्यात और आयात में भारत की हिस्सेदारी क्रमशः 1.8% और 2.8% थी। (B) वर्ष 2024 में निर्यात के मामले में भारत 18वें तथा आयात के मामले में 9वें स्थान पर था। सही विकल्प चुनिए।",
       "options_hi": [
         {
           "key": "1",
@@ -707,10 +707,10 @@
           "text": "Neither (A) nor (B) is true."
         }
       ],
-      "original_question_text_en": "Which statements about India's foreign trade in calendar year 2024 are true? (A) India's share in global merchandise exports and imports was 1.8% and 2.9%. (B) India ranked 18th in exports and 9th in imports.",
+      "original_question_text_en": "Consider the following statements about India's foreign trade in calendar year 2024: (A) India's share in global merchandise exports and imports was 1.8% and 2.8%, respectively. (B) India ranked 18th in exports and 9th in imports.",
       "model_key_option_number": 3,
       "answer_in_hindi": "विकल्प 3 — (A) और (B) दोनों सत्य हैं।",
-      "explanation_hi": "प्रश्न के दिए गए आधिकारिक मॉडल-कुंजी संदर्भ के अनुसार 2024 में वैश्विक वस्तु निर्यात में भारत की हिस्सेदारी लगभग 1.8% और आयात में 2.9% थी। निर्यात रैंक 18वीं तथा आयात रैंक 9वीं बताई गई है; दोनों कथन सही माने गए हैं।",
+      "explanation_hi": "आर्थिक समीक्षा में वर्ष 2024 के लिए वैश्विक वस्तु निर्यात में भारत की हिस्सेदारी 1.8% और आयात में 2.8% दी गई है। निर्यात रैंक 18वीं तथा आयात रैंक 9वीं थी; इसलिए दोनों कथन सही हैं।",
       "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
       "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 34, परीक्षा तिथि 06-04-2026",
       "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 34",
