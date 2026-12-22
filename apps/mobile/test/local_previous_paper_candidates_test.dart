@@ -5,10 +5,10 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 469 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 479 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(469));
+    expect(items, hasLength(479));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(469));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -167,6 +167,34 @@ void main() {
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
       expect(item.answerKeyStatus, 'OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
+
+  test('SR-7 GK Q1-Q10 are Hindi four-option RPSC model-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr7 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-7-Q'))
+        .toList();
+    const expectedKeys = <int, int>{
+      1: 3, 2: 3, 3: 3, 4: 1, 5: 1,
+      6: 1, 7: 1, 8: 2, 9: 2, 10: 1,
+    };
+
+    expect(sr7, hasLength(10));
+    expect(sr7.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr7) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, inInclusiveRange(2, 3));
+      expect(item.answerKeyStatus, 'OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING');
       expect(item.reviewStatus, 'NEEDS_REVIEW');
       expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
       expect(item.liveDatabaseWrite, isFalse);
@@ -482,7 +510,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(125));
+    expect(english, hasLength(135));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
