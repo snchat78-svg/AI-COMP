@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 519 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 529 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(519));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(519));
+    expect(items, hasLength(529));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(529));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -341,6 +341,41 @@ void main() {
     );
   });
 
+
+  test('SR-7 GK Q51-Q60 are Hindi four-option RPSC model-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr7 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-7-Q') &&
+            item.questionNumber >= 51 &&
+            item.questionNumber <= 60)
+        .toList();
+    const expectedKeys = <int, int>{
+      51: 3, 52: 1, 53: 2, 54: 4, 55: 4,
+      56: 1, 57: 2, 58: 2, 59: 4, 60: 2,
+    };
+
+    expect(sr7, hasLength(10));
+    expect(sr7.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr7) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, inInclusiveRange(13, 14));
+      expect(item.answerKeyStatus, 'OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(
+      sr7.singleWhere((item) => item.questionNumber == 55).answerReviewFlag,
+      contains('UNESCO_AND_PIB'),
+    );
+  });
+
   test('SR-9 Rajasthan GK Q1-Q40 excluding Q33 are Hindi four-option model-key candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr9 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-9-Q') && item.questionNumber <= 40).toList();
@@ -650,7 +685,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(175));
+    expect(english, hasLength(185));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
