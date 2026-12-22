@@ -89,10 +89,10 @@ def test_sr9_section_split_and_topicwise_candidate_batch():
     assert all(row["subject_hint"] == "रसायन विज्ञान" for row in rows if int(row["question_number"]) >= 41)
     asset = json.loads((ROOT / "apps/mobile/assets/question_bank/sr9_rajasthan_gk_q1_40_candidates.json").read_text(encoding="utf-8"))
     items = asset["items"]
-    expected_gk = set(range(1, 33)) | set(range(34, 41))
-    assert asset["candidate_count"] == 39
+    expected_gk = set(range(1, 41))
+    assert asset["candidate_count"] == 40
     assert {item["question_number"] for item in items} == expected_gk
-    assert len({item["candidate_id"] for item in items}) == 39
+    assert len({item["candidate_id"] for item in items}) == 40
     assert all(len(item["options_hi"]) == 4 for item in items)
     assert all(item["answer_key_status"] == "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL" for item in items)
     assert all(item["review_status"] == "NEEDS_REVIEW" and item["live_database_write"] is False for item in items)
@@ -111,9 +111,9 @@ def test_sr9_section_split_and_topicwise_candidate_batch():
         41: 3, 42: 3, 43: 3, 44: 1, 45: 4, 46: 1, 47: 3, 48: 4, 49: 4, 50: 4
     }
     assert imported == expected_gk | expected_chemistry
-    excluded = next(row for row in rows if int(row["question_number"]) == 33)
-    assert excluded["previous_paper_app_status"] == "NOT_IMPORTED"
-    assert "outside" in excluded["notes"].lower() or "scope" in excluded["notes"].lower()
+    sr9_q33 = next(row for row in rows if int(row["question_number"]) == 33)
+    assert sr9_q33["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"
+    assert sr9_q33["answer_key_status"] == "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING"
 
 
 def test_sr8_all_150_answers_match_the_recorded_final_key():
