@@ -69,8 +69,8 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
     assert {int(row["question_number"]) for row in sr6 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 41))
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr6 if int(row["question_number"]) >= 41)
     sr7 = [row for row in _rows() if row["source_id"] == "SR-7"]
-    assert {int(row["question_number"]) for row in sr7 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 81))
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr7 if int(row["question_number"]) >= 81)
+    assert {int(row["question_number"]) for row in sr7 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 101))
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr7 if int(row["question_number"]) >= 101)
     sr10 = [row for row in _rows() if row["source_id"] == "SR-10"]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10)
 
@@ -413,5 +413,35 @@ def test_sr7_gk_q61_q80_are_complete_hindi_review_candidates():
         71: 4, 72: 2, 73: 1, 74: 1, 75: 2,
         76: 1, 77: 4, 78: 4, 79: 3, 80: 2,
     }
+    assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
+
+
+def test_sr7_gk_q81_q100_are_complete_hindi_review_candidates():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr7_gk_q81_100_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    assert asset["candidate_count"] == 20
+    assert {item["question_number"] for item in items} == set(range(81, 101))
+    assert len({item["candidate_id"] for item in items}) == 20
+    assert all(item["canonical_subject"] == "Education Psychology" for item in items)
+    assert all(item["concept_id"] and item["question_text_hi"] and item["answer_in_hindi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 and item["explanation_hi"] for item in items)
+    assert {item["question_number"]: item["pdf_page"] for item in items} == {
+        **{q: 19 for q in range(81, 85)},
+        **{q: 20 for q in range(85, 90)},
+        **{q: 21 for q in range(90, 94)},
+        **{q: 22 for q in range(94, 98)},
+        **{q: 23 for q in range(98, 101)},
+    }
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {
+        81: 2, 82: 3, 83: 1, 84: 2, 85: 4,
+        86: 3, 87: 2, 88: 3, 89: 3, 90: 2,
+        91: 1, 92: 1, 93: 2, 94: 2, 95: 3,
+        96: 3, 97: 4, 98: 3, 99: 4, 100: 1,
+    }
+    q83 = next(item for item in items if item["question_number"] == 83)
+    assert "TESTLINE_SECONDARY_PAGE_OPTION_2" in q83["answer_review_flag"]
     assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
 
