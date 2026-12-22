@@ -1,0 +1,1566 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR10-GK-Q81-100",
+  "description": "SR-10 Lecturer & Coach 2025 GK Group-D Q81-Q100. These are Educational Psychology questions from the same GK Group-D paper. All have four Hindi options, final-key mapping, Hindi explanations and page provenance; Q91 options are marked for page-image proof due OCR reconstruction.",
+  "candidate_count": 20,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "source_pdf_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614"
+  },
+  "answer_key": {
+    "label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+    "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+    "status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+    "note": "Official RPSC final key published 08-12-2026; candidates remain review-only pending page-image proof and independent subject review."
+  },
+  "omissions_policy": "Only four substantive options are stored; the fifth OMR bubble 'Question not attempted' is excluded.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q081",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "समायोजन",
+      "canonical_subtopic": "समायोजन प्रक्रिया",
+      "concept_id": "catalog.education_psychology_personality_and_assessment",
+      "question_number": 81,
+      "question_text_hi": "समायोजन की प्रक्रिया में जब आंतरिक आवश्यकताओं और बाह्य माँगों के बीच संघर्ष उत्पन्न हो, तो निम्नलिखित में से कौन-सा तरीका इस स्थिति से निपटने का उचित तरीका नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पर्यावरण में परिवर्तन करके माँग की पूर्ति करना"
+        },
+        {
+          "key": "2",
+          "text": "संघर्षपूर्ण स्थिति से बचने के लिए किसी मानसिक युक्ति का प्रयोग करना"
+        },
+        {
+          "key": "3",
+          "text": "आंतरिक आवश्यकता या माँग को दबाना अथवा उसमें संशोधन करना"
+        },
+        {
+          "key": "4",
+          "text": "केवल संघर्षपूर्ण स्थिति के बारे में ही सोचते रहना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Alter the environment and satisfy the demand"
+        },
+        {
+          "key": "2",
+          "text": "Use a mental mechanism to escape the conflicting situation"
+        },
+        {
+          "key": "3",
+          "text": "Inhibit or modify the internal need or demand"
+        },
+        {
+          "key": "4",
+          "text": "Think only about the conflicting situation"
+        }
+      ],
+      "original_question_text_en": "When conflict occurs between internal needs and external demands, which is NOT an appropriate way of dealing with the situation?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल संघर्षपूर्ण स्थिति के बारे में ही सोचते रहना",
+      "explanation_hi": "समायोजन में व्यक्ति परिस्थिति बदल सकता है, उपयुक्त मानसिक युक्ति अपना सकता है या अपनी आवश्यकता में यथार्थवादी संशोधन कर सकता है। केवल समस्या के बारे में लगातार सोचते रहना कोई समाधानकारी समायोजन विधि नहीं है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 81, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 81",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 19, प्रश्न 81",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q082",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "सृजनात्मकता",
+      "canonical_subtopic": "सृजनात्मक बालक की विशेषताएँ",
+      "concept_id": "catalog.education_psychology_intelligence_and_individual_differences",
+      "question_number": 82,
+      "question_text_hi": "निम्नलिखित में से कौन-सी विशेषता रचनात्मक बालक की विशेषता नहीं मानी जा सकती?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "समस्या के बारे में स्वतंत्र रूप से सोचना"
+        },
+        {
+          "key": "2",
+          "text": "समस्या के पारंपरिक समाधान को आसानी से स्वीकार कर लेना"
+        },
+        {
+          "key": "3",
+          "text": "जोखिम उठाने के लिए तैयार रहना"
+        },
+        {
+          "key": "4",
+          "text": "अधिक जानने की जिज्ञासा रखना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Independent thinking about a problem"
+        },
+        {
+          "key": "2",
+          "text": "Easily accepting the routine solution of a problem"
+        },
+        {
+          "key": "3",
+          "text": "Willingness to take risks"
+        },
+        {
+          "key": "4",
+          "text": "Curiosity to know more"
+        }
+      ],
+      "original_question_text_en": "Which of the following cannot be considered a characteristic of a creative child?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — समस्या के पारंपरिक समाधान को आसानी से स्वीकार कर लेना",
+      "explanation_hi": "रचनात्मक बालक मौलिक विचार करता है, प्रश्न पूछता है, नए उपाय खोजता है और आवश्यकतानुसार जोखिम भी लेता है। समस्या के पारंपरिक समाधान को बिना सोचे स्वीकार करना सृजनात्मकता का लक्षण नहीं है। विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 82, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 82",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 19, प्रश्न 82",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q083",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "स्वरूप एवं आधार",
+      "canonical_subtopic": "शिक्षा मनोविज्ञान का शिक्षण में योगदान",
+      "concept_id": "catalog.education_psychology_nature_and_scope",
+      "question_number": 83,
+      "question_text_hi": "शिक्षण में शैक्षिक मनोविज्ञान के योगदान के संदर्भ में निम्नलिखित में से कौन-सा कथन उपयुक्त नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह शिक्षण में विभिन्न प्रकार की वैयक्तिक भिन्नताओं के समायोजन में सहायता करता है।"
+        },
+        {
+          "key": "2",
+          "text": "यह शिक्षण की नई रणनीतियाँ विकसित करने में सहायक होता है।"
+        },
+        {
+          "key": "3",
+          "text": "यह उपयुक्त शिक्षण विधियों का ज्ञान देता है।"
+        },
+        {
+          "key": "4",
+          "text": "कक्षा शिक्षण किसी एक ही सिद्धांत पर निर्भर होता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It helps adjust individual differences in teaching"
+        },
+        {
+          "key": "2",
+          "text": "It helps develop new teaching strategies"
+        },
+        {
+          "key": "3",
+          "text": "It gives knowledge of appropriate teaching methods"
+        },
+        {
+          "key": "4",
+          "text": "Classroom teaching depends on only one theory"
+        }
+      ],
+      "original_question_text_en": "Which statement is not appropriate regarding the contribution of educational psychology to teaching?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कक्षा शिक्षण किसी एक ही सिद्धांत पर निर्भर होता है।",
+      "explanation_hi": "शैक्षिक मनोविज्ञान वैयक्तिक भिन्नताओं को समझने, उपयुक्त शिक्षण-विधि चुनने और नई शिक्षण रणनीतियाँ विकसित करने में सहायता करता है। प्रभावी कक्षा-शिक्षण किसी एक सिद्धांत पर निर्भर नहीं होता; शिक्षक परिस्थिति के अनुसार कई सिद्धांतों का उपयोग करता है। विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 83, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 83",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 19, प्रश्न 83",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q084",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "विकास के सिद्धांत",
+      "concept_id": "catalog.education_psychology_developmental_psychology",
+      "question_number": 84,
+      "question_text_hi": "निम्नलिखित में से कौन-सा अभिवृद्धि एवं विकास का सही सिद्धांत नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विकास एक सतत प्रक्रिया है।"
+        },
+        {
+          "key": "2",
+          "text": "अभिवृद्धि एवं विकास विशिष्ट से सामान्य की ओर होता है।"
+        },
+        {
+          "key": "3",
+          "text": "विकास सहसंबंधात्मक होता है।"
+        },
+        {
+          "key": "4",
+          "text": "अभिवृद्धि एवं विकास वंशानुक्रम तथा वातावरण का प्रतिफल हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Development is a continuous process"
+        },
+        {
+          "key": "2",
+          "text": "Growth and development proceed from specific to general"
+        },
+        {
+          "key": "3",
+          "text": "Development is correlated"
+        },
+        {
+          "key": "4",
+          "text": "Growth and development result from heredity and environment"
+        }
+      ],
+      "original_question_text_en": "Which of the following is not a correct principle of growth and development?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अभिवृद्धि एवं विकास विशिष्ट से सामान्य की ओर होता है।",
+      "explanation_hi": "विकास सामान्यतः सामान्य प्रतिक्रियाओं से विशिष्ट प्रतिक्रियाओं की ओर बढ़ता है, न कि विशिष्ट से सामान्य की ओर। विकास सतत और सहसंबंधात्मक है तथा वंशानुक्रम और वातावरण दोनों से प्रभावित होता है। इसलिए विकल्प 2 गलत सिद्धांत है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 84, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 84",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 19, प्रश्न 84",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q085",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "कोहलर का अंतर्दृष्टि अधिगम",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 85,
+      "question_text_hi": "कोहलर के अनुसार अधिगम किस प्रकार की प्रक्रिया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रयास एवं त्रुटि प्रक्रिया"
+        },
+        {
+          "key": "2",
+          "text": "व्यवहार परिवर्तन प्रक्रिया"
+        },
+        {
+          "key": "3",
+          "text": "प्रत्यक्षज्ञानात्मक रूप से संगठित प्रक्रिया"
+        },
+        {
+          "key": "4",
+          "text": "अनुबंधन प्रक्रिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Trial-and-error process"
+        },
+        {
+          "key": "2",
+          "text": "Behavioural change process"
+        },
+        {
+          "key": "3",
+          "text": "Perceptually organised process"
+        },
+        {
+          "key": "4",
+          "text": "Conditioning process"
+        }
+      ],
+      "original_question_text_en": "According to Köhler, learning is a —",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — प्रत्यक्षज्ञानात्मक रूप से संगठित प्रक्रिया",
+      "explanation_hi": "कोहलर ने गेस्टाल्ट दृष्टिकोण के अंतर्गत अंतर्दृष्टि अधिगम का वर्णन किया। इसमें व्यक्ति समस्या की स्थिति को समग्र रूप से समझकर संबंधों का पुनर्गठन करता है; यह प्रत्यक्षज्ञानात्मक रूप से संगठित प्रक्रिया है। विकल्प 3।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 85, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 85",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 20, प्रश्न 85",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q086",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "अभिप्रेरणा के गुण एवं अवस्थाएँ",
+      "concept_id": "catalog.education_psychology_motivation",
+      "question_number": 86,
+      "question_text_hi": "एक विद्यार्थी सीखने को महत्त्व देता है, इसलिए वह साहित्य पढ़ता है; साथ ही कल परीक्षा होने के कारण कड़ी मेहनत करने के लिए प्रेरित है। इस स्थिति में अभिप्रेरणा को किस प्रकार समझाया जा सकता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दोनों गुण हैं"
+        },
+        {
+          "key": "2",
+          "text": "दोनों अवस्थाएँ हैं"
+        },
+        {
+          "key": "3",
+          "text": "सीखने को महत्त्व देना गुण है और परीक्षा निकट होना अवस्था है"
+        },
+        {
+          "key": "4",
+          "text": "सीखने को महत्त्व देना अवस्था है और परीक्षा निकट होना गुण है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both are traits"
+        },
+        {
+          "key": "2",
+          "text": "Both are states"
+        },
+        {
+          "key": "3",
+          "text": "Valuing learning is a trait and the upcoming test is a state"
+        },
+        {
+          "key": "4",
+          "text": "Valuing learning is a state and the upcoming test is a trait"
+        }
+      ],
+      "original_question_text_en": "A student values learning and reads literature, and is also motivated to work hard because a test is tomorrow. How can the motivation be explained?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सीखने को महत्त्व देना गुण है और परीक्षा निकट होना अवस्था है",
+      "explanation_hi": "किसी विषय या सीखने को स्थायी रूप से महत्त्व देना अपेक्षाकृत स्थायी प्रवृत्ति (गुण/trait) है। कल होने वाली परीक्षा जैसी तत्काल परिस्थिति से उत्पन्न प्रेरणा अस्थायी अवस्था (state) है। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 86, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 86",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 20, प्रश्न 86",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q087",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "जीवन एवं करियर कौशल",
+      "canonical_subtopic": "21वीं सदी के कौशल",
+      "concept_id": "catalog.education_psychology_21st_century_skills",
+      "question_number": 87,
+      "question_text_hi": "21वीं सदी के कौशलों के ऐतिहासिक विकास के आधार पर, निम्नलिखित में से कौन-सा तीन मुख्य कौशल समूहों में शामिल नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अधिगम कौशल"
+        },
+        {
+          "key": "2",
+          "text": "सुनने के कौशल"
+        },
+        {
+          "key": "3",
+          "text": "जीवन कौशल"
+        },
+        {
+          "key": "4",
+          "text": "साक्षरता कौशल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Learning skills"
+        },
+        {
+          "key": "2",
+          "text": "Listening skills"
+        },
+        {
+          "key": "3",
+          "text": "Life skills"
+        },
+        {
+          "key": "4",
+          "text": "Literacy skills"
+        }
+      ],
+      "original_question_text_en": "Based on the historical development of 21st-century skills, which is not included in the three main skill sets?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सुनने के कौशल",
+      "explanation_hi": "21वीं सदी के कौशलों के प्रमुख तीन समूह हैं—अधिगम एवं नवाचार कौशल, सूचना/मीडिया/प्रौद्योगिकी साक्षरता कौशल और जीवन एवं करियर कौशल। ‘सुनने के कौशल’ इन तीन व्यापक समूहों में अलग श्रेणी नहीं है। विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 87, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 87",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 20, प्रश्न 87",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q088",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "सृजनात्मकता",
+      "canonical_subtopic": "बाकर मेहदी का अशाब्दिक सृजनात्मकता परीक्षण",
+      "concept_id": "catalog.education_psychology_intelligence_and_individual_differences",
+      "question_number": 88,
+      "question_text_hi": "बाकर मेहदी द्वारा निर्मित सृजनात्मकता के अशाब्दिक परीक्षण से सृजनात्मकता के किन तत्वों का मापन किया जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लचीलापन एवं प्रवाहशीलता"
+        },
+        {
+          "key": "2",
+          "text": "केवल प्रवाहशीलता"
+        },
+        {
+          "key": "3",
+          "text": "केवल लचीलापन"
+        },
+        {
+          "key": "4",
+          "text": "मौलिकता एवं विस्तारण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Flexibility and fluency"
+        },
+        {
+          "key": "2",
+          "text": "Only fluency"
+        },
+        {
+          "key": "3",
+          "text": "Only flexibility"
+        },
+        {
+          "key": "4",
+          "text": "Originality and elaboration"
+        }
+      ],
+      "original_question_text_en": "Which elements of creativity are measured by the non-verbal creativity test devised by Bager Mehdi?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मौलिकता एवं विस्तारण",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी के अनुसार बाकर मेहदी के अशाब्दिक सृजनात्मकता परीक्षण के इस प्रश्न का उत्तर मौलिकता एवं विस्तारण है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 88, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 88",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 20, प्रश्न 88",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q089",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "समावेशी शिक्षा",
+      "canonical_subtopic": "समावेशी शिक्षा के उद्देश्य",
+      "concept_id": "catalog.education_psychology_inclusive_education",
+      "question_number": 89,
+      "question_text_hi": "निम्नलिखित में से कौन-सा समावेशी शिक्षा का उद्देश्य नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दिव्यांग बच्चों को बिना भेदभाव सामान्य बच्चों की तरह शैक्षणिक गतिविधियों में भाग लेने का अधिकार देना"
+        },
+        {
+          "key": "2",
+          "text": "दिव्यांग बच्चों को सामान्य बच्चों से अलग करने में मदद करना"
+        },
+        {
+          "key": "3",
+          "text": "शैक्षणिक संस्थानों में लोकतांत्रिक मूल्यों को स्थापित करना"
+        },
+        {
+          "key": "4",
+          "text": "प्रत्येक श्रेणी के बच्चों को शिक्षा के समान अवसर देना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Provide children with disabilities the right to participate without discrimination"
+        },
+        {
+          "key": "2",
+          "text": "Help separate children with disabilities from other children"
+        },
+        {
+          "key": "3",
+          "text": "Establish democratic values in educational institutions"
+        },
+        {
+          "key": "4",
+          "text": "Provide equal educational opportunities to every category of children"
+        }
+      ],
+      "original_question_text_en": "Which of the following is not an objective of inclusive education?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — दिव्यांग बच्चों को सामान्य बच्चों से अलग करने में मदद करना",
+      "explanation_hi": "समावेशी शिक्षा का लक्ष्य सभी बच्चों को एक साथ, बिना भेदभाव, समान अवसरों के साथ शिक्षित करना है। दिव्यांग बच्चों को अलग करना समावेशन के विपरीत है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 89, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 89",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 20, प्रश्न 89",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q090",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "समायोजन तंत्र — विस्थापन",
+      "concept_id": "catalog.education_psychology_personality_and_assessment",
+      "question_number": 90,
+      "question_text_hi": "माता-पिता से डाँट खाने के बाद एक बालक बगीचे से फूल तोड़कर अपना गुस्सा जाहिर करता है। यहाँ उसने कौन-सी समायोजन युक्ति अपनाई?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रतिगमन"
+        },
+        {
+          "key": "2",
+          "text": "युक्तिकरण"
+        },
+        {
+          "key": "3",
+          "text": "प्रतिक्रिया निर्माण"
+        },
+        {
+          "key": "4",
+          "text": "विस्थापन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Regression"
+        },
+        {
+          "key": "2",
+          "text": "Rationalisation"
+        },
+        {
+          "key": "3",
+          "text": "Reaction formation"
+        },
+        {
+          "key": "4",
+          "text": "Displacement"
+        }
+      ],
+      "original_question_text_en": "A child scolded by his parents expresses his anger by plucking flowers from the garden. Which adjustment mechanism has he adopted?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — विस्थापन",
+      "explanation_hi": "विस्थापन (Displacement) में व्यक्ति अपनी भावना या आक्रोश का वास्तविक स्रोत पर सीधे प्रदर्शन न कर किसी कम जोखिम वाले अन्य लक्ष्य पर अभिव्यक्त करता है। बच्चा माता-पिता पर गुस्सा दिखाने के बजाय फूल तोड़ता है; इसलिए विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 90, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 90",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 21, प्रश्न 90",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q091",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "बुद्धि के निष्पादन परीक्षण",
+      "concept_id": "catalog.education_psychology_intelligence_and_individual_differences",
+      "question_number": 91,
+      "question_text_hi": "निम्नलिखित में से कौन-से बुद्धि के निष्पादन (Performance) परीक्षण हैं? (A) सेगुइन फॉर्म बोर्ड टेस्ट (SFBT) (B) भाटिया बैटरी परीक्षण (C) स्टैनफोर्ड-बिने बुद्धि स्केल (D) मिनेसोटा पूर्व-विद्यालय स्केल।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (D)"
+        },
+        {
+          "key": "2",
+          "text": "(B) और (D)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (D)"
+        },
+        {
+          "key": "2",
+          "text": "(B) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (B)"
+        }
+      ],
+      "original_question_text_en": "Which of the following are performance tests of intelligence: (A) Seguin Form Board Test (SFBT) (B) Bhatia Battery Test (C) Stanford-Binet Intelligence Scale (D) Minnesota Preschool Scale?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A) और (B)",
+      "explanation_hi": "सेगुइन फॉर्म बोर्ड परीक्षण और भाटिया बैटरी में निष्पादन-आधारित कार्य शामिल हैं। स्टैनफोर्ड-बिने और मिनेसोटा पूर्व-विद्यालय स्केल में अन्य प्रकार के मौखिक/समग्र घटक भी होते हैं। इसलिए (A) और (B), विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 91, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 91",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 21, प्रश्न 91",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_FINAL_KEY_OPTION_4; OPTION_TEXT_RECONSTRUCTED_FROM_BILINGUAL_OCR; PAGE_IMAGE_PROOF_REQUIRED",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q092",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "समावेशी शिक्षा",
+      "canonical_subtopic": "समावेशन का अर्थ",
+      "concept_id": "catalog.education_psychology_inclusive_education",
+      "question_number": 92,
+      "question_text_hi": "समावेशन (Inclusion) का अर्थ विशेष शैक्षिक आवश्यकता वाले बच्चे को किस प्रकार शिक्षा देना है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नियमित कक्षा में पूर्णकालिक रूप से"
+        },
+        {
+          "key": "2",
+          "text": "नियमित कक्षा में आंशिक रूप से"
+        },
+        {
+          "key": "3",
+          "text": "नियमित कक्षा से दूर"
+        },
+        {
+          "key": "4",
+          "text": "अत्यधिक प्रतिबंधित वातावरण में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Full-time in a regular classroom"
+        },
+        {
+          "key": "2",
+          "text": "Partially in a regular classroom"
+        },
+        {
+          "key": "3",
+          "text": "Away from the regular classroom"
+        },
+        {
+          "key": "4",
+          "text": "In a restrictive environment"
+        }
+      ],
+      "original_question_text_en": "Inclusion means educating a child with special educational needs —",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नियमित कक्षा में पूर्णकालिक रूप से",
+      "explanation_hi": "समावेशी शिक्षा में विशेष शैक्षिक आवश्यकता वाले बच्चे को अपने आयु-समूह के अन्य बच्चों के साथ नियमित कक्षा में पूर्णकालिक रूप से शिक्षा दी जाती है, आवश्यक सहयोग और अनुकूलन के साथ। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 92, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 92",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 21, प्रश्न 92",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q093",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "जीवन एवं करियर कौशल",
+      "canonical_subtopic": "रचनात्मकता एवं नवाचार कौशल",
+      "concept_id": "catalog.education_psychology_21st_century_skills",
+      "question_number": 93,
+      "question_text_hi": "एक विद्यार्थी विचार सृजन की विभिन्न तकनीकों का उपयोग करता है, नए और विविध दृष्टिकोणों के प्रति खुला रहता है तथा नए विचारों को विकसित, लागू और प्रभावी ढंग से संप्रेषित करता है। 21वीं सदी के कौशलों के अनुसार ये किस श्रेणी में आते हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आलोचनात्मक चिंतन एवं समस्या समाधान कौशल"
+        },
+        {
+          "key": "2",
+          "text": "सृजनात्मकता एवं नवाचार कौशल"
+        },
+        {
+          "key": "3",
+          "text": "सूचना एवं साक्षरता कौशल"
+        },
+        {
+          "key": "4",
+          "text": "मीडिया साक्षरता कौशल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Critical thinking and problem-solving skills"
+        },
+        {
+          "key": "2",
+          "text": "Creativity and innovation skills"
+        },
+        {
+          "key": "3",
+          "text": "Information and literacy skills"
+        },
+        {
+          "key": "4",
+          "text": "Media literacy skills"
+        }
+      ],
+      "original_question_text_en": "A student uses varied idea-generation techniques, remains open and responsive to new perspectives, and develops, implements and communicates new ideas. Which 21st-century skill category is this?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सृजनात्मकता एवं नवाचार कौशल",
+      "explanation_hi": "विचार उत्पन्न करना, नए दृष्टिकोण अपनाना, नए विचारों को विकसित करना और लागू करना ‘सृजनात्मकता एवं नवाचार’ कौशलों के मुख्य व्यवहार हैं। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 93, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 93",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 21, प्रश्न 93",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q094",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "किशोरावस्था का अहंकेन्द्रवाद",
+      "concept_id": "catalog.education_psychology_developmental_psychology",
+      "question_number": 94,
+      "question_text_hi": "अभिकथन (A): किशोरावस्था के अहंकेन्द्रित व्यवहार की पहचान काल्पनिक दर्शक और बढ़ी हुई आत्म-चेतना से होती है। कारण (R): किशोर स्वयं को विशेष और अनोखा समझते हैं तथा चाहते हैं कि विशेषकर उनके साथी उनकी गतिविधियों को देखें और उन पर टिप्पणी करें। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) गलत है, लेकिन (R) सही है"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+        },
+        {
+          "key": "4",
+          "text": "(A) सही है, लेकिन (R) गलत है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A is false, but R is true"
+        },
+        {
+          "key": "2",
+          "text": "Both A and R are true, but R does not explain A"
+        },
+        {
+          "key": "3",
+          "text": "Both A and R are true and R correctly explains A"
+        },
+        {
+          "key": "4",
+          "text": "A is true, but R is false"
+        }
+      ],
+      "original_question_text_en": "Assertion: Adolescent egocentrism is characterised by an imaginary audience and increased self-consciousness. Reason: Adolescents consider themselves special and unique and want peers to observe and comment on their activities.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है",
+      "explanation_hi": "किशोरावस्था के अहंकेन्द्रवाद में ‘काल्पनिक दर्शक’ की भावना होती है—किशोर मानता है कि दूसरे लोग उसे लगातार देख और परख रहे हैं। स्वयं को विशेष मानना और साथियों की प्रतिक्रिया चाहना इस भावना की व्याख्या करता है। दोनों कथन सही हैं और कारण अभिकथन की व्याख्या है—विकल्प 3।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 94, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 94",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 22, प्रश्न 94",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "pdf_page": 22,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q095",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "क्रिया-प्रसूत अनुबंधन एवं अनुप्रयुक्त व्यवहार विश्लेषण",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 95,
+      "question_text_hi": "क्रिया-प्रसूत अनुबंधन के सिद्धांत से व्यवहार में परिवर्तन करने के लिए शिक्षक किसी कौशल को सरल चरणों में बाँटता है तथा आवश्यकतानुसार संकेत देते हुए पुनर्बलन की प्रणाली से सिखाता है। इस संदर्भ में शिक्षक किस विधि का प्रयोग कर रहा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुप्रयुक्त व्यवहार विश्लेषण"
+        },
+        {
+          "key": "2",
+          "text": "जैव-प्रतिपुष्टि"
+        },
+        {
+          "key": "3",
+          "text": "मूल प्रवृत्ति प्रवाह"
+        },
+        {
+          "key": "4",
+          "text": "तंत्रिका-प्रतिपुष्टि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Applied behaviour analysis"
+        },
+        {
+          "key": "2",
+          "text": "Biofeedback"
+        },
+        {
+          "key": "3",
+          "text": "Instinct drift"
+        },
+        {
+          "key": "4",
+          "text": "Neurofeedback"
+        }
+      ],
+      "original_question_text_en": "A teacher breaks a skill into simple steps and teaches through reinforcement with prompts as needed. Which method is being used to modify behaviour through operant conditioning?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अनुप्रयुक्त व्यवहार विश्लेषण",
+      "explanation_hi": "अनुप्रयुक्त व्यवहार विश्लेषण (ABA) में व्यवहार को छोटे-छोटे चरणों में बाँटा जाता है और संकेत (prompts) तथा पुनर्बलन के माध्यम से वांछित व्यवहार सिखाया जाता है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 95, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 95",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 22, प्रश्न 95",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "pdf_page": 22,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q096",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "संज्ञानात्मक विकास एवं भाषा",
+      "concept_id": "catalog.education_psychology_developmental_psychology",
+      "question_number": 96,
+      "question_text_hi": "किसने यह सिद्धांत दिया कि संप्रत्ययों का विकास भाषा से पहले होता है और भाषा के विकास में सहायक होता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सैपिर एवं चॉम्स्की"
+        },
+        {
+          "key": "2",
+          "text": "व्हॉर्फ एवं चॉम्स्की"
+        },
+        {
+          "key": "3",
+          "text": "पियाजे"
+        },
+        {
+          "key": "4",
+          "text": "वायगोत्स्की"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sapir and Chomsky"
+        },
+        {
+          "key": "2",
+          "text": "Whorf and Chomsky"
+        },
+        {
+          "key": "3",
+          "text": "Piaget"
+        },
+        {
+          "key": "4",
+          "text": "Vygotsky"
+        }
+      ],
+      "original_question_text_en": "Who theorised that concepts preceded and aided the development of language?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पियाजे",
+      "explanation_hi": "पियाजे के अनुसार संज्ञानात्मक विकास और संप्रत्यय निर्माण भाषा से पहले विकसित होते हैं; भाषा का विकास इन संज्ञानात्मक संरचनाओं पर आधारित होता है। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 96, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 96",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 22, प्रश्न 96",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "pdf_page": 22,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q097",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "थॉर्नडाइक के अधिगम के नियम",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 97,
+      "question_text_hi": "जब विद्यार्थी उद्दीपकों के प्रति विभिन्न अनुक्रियाओं में समानता-असमानता की तुलना करके एक परिस्थिति में सीखे गए संप्रत्यय को दूसरी समान परिस्थिति में लागू करता है, तो थॉर्नडाइक के अधिगम के नियमों के संदर्भ में इसे क्या कहते हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बहुरूपी अनुक्रिया का नियम"
+        },
+        {
+          "key": "2",
+          "text": "सादृश्यता का नियम"
+        },
+        {
+          "key": "3",
+          "text": "अभिवृत्ति का नियम"
+        },
+        {
+          "key": "4",
+          "text": "अभ्यास का नियम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Law of Multiple Response"
+        },
+        {
+          "key": "2",
+          "text": "Law of Analogy"
+        },
+        {
+          "key": "3",
+          "text": "Law of Attitude"
+        },
+        {
+          "key": "4",
+          "text": "Law of Exercise"
+        }
+      ],
+      "original_question_text_en": "Applying a concept learned in one situation to similar situations by comparing responses to stimuli is called which of Thorndike's laws of learning?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सादृश्यता का नियम",
+      "explanation_hi": "सादृश्यता का नियम (Law of Analogy) के अनुसार व्यक्ति पहले सीखी गई समान परिस्थिति के अनुभव के आधार पर नई परिस्थिति में प्रतिक्रिया करता है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 97, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 97",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 23, प्रश्न 97",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "pdf_page": 23,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q098",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "अधिगम प्रक्रिया के क्षेत्र",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 98,
+      "question_text_hi": "स्मृति एवं विस्मृति, प्रत्यक्षीकरण, संप्रत्यय निर्माण, चिंतन और समस्या समाधान जैसे विषय शिक्षा मनोविज्ञान के किस कार्यक्षेत्र से संबंधित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सीखने संबंधी अनुभव"
+        },
+        {
+          "key": "2",
+          "text": "सीखने की प्रक्रिया"
+        },
+        {
+          "key": "3",
+          "text": "सीखने की परिस्थिति"
+        },
+        {
+          "key": "4",
+          "text": "शिक्षार्थी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Learning experience"
+        },
+        {
+          "key": "2",
+          "text": "The learning process"
+        },
+        {
+          "key": "3",
+          "text": "Learning situation"
+        },
+        {
+          "key": "4",
+          "text": "The learner"
+        }
+      ],
+      "original_question_text_en": "Memory and forgetting, perception, concept formation, thinking and problem solving are related to which area of educational psychology?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सीखने की प्रक्रिया",
+      "explanation_hi": "स्मृति, विस्मृति, प्रत्यक्षीकरण, संप्रत्यय निर्माण, चिंतन और समस्या-समाधान वे मानसिक प्रक्रियाएँ हैं जिनके माध्यम से अधिगम होता है। इसलिए ये शिक्षा मनोविज्ञान के ‘सीखने की प्रक्रिया’ क्षेत्र से संबंधित हैं—विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 98, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 98",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 23, प्रश्न 98",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "pdf_page": 23,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q099",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "अभिप्रेरणा के सामाजिक-सांस्कृतिक दृष्टिकोण",
+      "concept_id": "catalog.education_psychology_motivation",
+      "question_number": 99,
+      "question_text_hi": "अभिप्रेरणा के वे दृष्टिकोण, जो अभ्यास समुदायों के भीतर सहभागिता, पहचान और पारस्परिक संबंधों पर जोर देते हैं, क्या कहलाते हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अभिप्रेरणा के सामाजिक-सांस्कृतिक दृष्टिकोण"
+        },
+        {
+          "key": "2",
+          "text": "सामाजिक संज्ञानात्मक सिद्धांत"
+        },
+        {
+          "key": "3",
+          "text": "अभिप्रेरणा का संज्ञानात्मक उपागम"
+        },
+        {
+          "key": "4",
+          "text": "अभिप्रेरणा का व्यवहारवादी उपागम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Socio-cultural views of motivation"
+        },
+        {
+          "key": "2",
+          "text": "Social Cognitive Theory"
+        },
+        {
+          "key": "3",
+          "text": "Cognitive approach to motivation"
+        },
+        {
+          "key": "4",
+          "text": "Behavioural approach to motivation"
+        }
+      ],
+      "original_question_text_en": "Motivation perspectives that emphasise participation, identities and interpersonal relationships within communities of practice are called —",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अभिप्रेरणा के सामाजिक-सांस्कृतिक दृष्टिकोण",
+      "explanation_hi": "सामाजिक-सांस्कृतिक दृष्टिकोण अभिप्रेरणा को सामाजिक संदर्भ, समुदाय में भागीदारी, पहचान और पारस्परिक संबंधों से जोड़ता है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 99, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 99",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 23, प्रश्न 99",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "pdf_page": 23,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q100",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "ऑलपोर्ट का शीलगुण सिद्धांत",
+      "concept_id": "catalog.education_psychology_personality_and_assessment",
+      "question_number": 100,
+      "question_text_hi": "ऑलपोर्ट के अनुसार, व्यवहार पर अपेक्षाकृत विशिष्ट और कमजोर प्रभाव डालने वाले शीलगुण क्या कहलाते हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गौण अथवा द्वितीयक शीलगुण"
+        },
+        {
+          "key": "2",
+          "text": "मुख्य शीलगुण"
+        },
+        {
+          "key": "3",
+          "text": "केंद्रीय शीलगुण"
+        },
+        {
+          "key": "4",
+          "text": "मूल शीलगुण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Secondary traits"
+        },
+        {
+          "key": "2",
+          "text": "Cardinal traits"
+        },
+        {
+          "key": "3",
+          "text": "Central traits"
+        },
+        {
+          "key": "4",
+          "text": "Source traits"
+        }
+      ],
+      "original_question_text_en": "According to Allport, traits that exert relatively specific and weak effects on behaviour are called —",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — गौण अथवा द्वितीयक शीलगुण",
+      "explanation_hi": "ऑलपोर्ट ने शीलगुणों को cardinal, central और secondary श्रेणियों में बाँटा। द्वितीयक शीलगुण अपेक्षाकृत कम प्रभावशाली, विशिष्ट परिस्थितियों में प्रकट होने वाले और व्यवहार पर कमजोर प्रभाव डालने वाले होते हैं। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 100, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 100",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 23, प्रश्न 100",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "pdf_page": 23,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
