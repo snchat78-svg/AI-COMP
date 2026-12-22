@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR6-GK-Q38-40",
+  "description": "Three Hindi four-option review-only SR-6 GK candidates Q38-Q40. All source page and answer-key mapping remain provisional pending independent review.",
+  "candidate_count": 3,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      38,
+      39,
+      40
+    ],
+    "source_pdf_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+    "url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+    "note": "RPSC model answer key issued 07-04-2026; final key and independent answer verification remain pending."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q038",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Planning and Development",
+      "canonical_subtopic": "Rajasthan AVML Policy 2026",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_state_planning",
+      "question_number": 38,
+      "question_text_hi": "राजस्थान AVML नीति 2026 निम्नलिखित में से किस प्रकार की कृत्रिम बुद्धिमत्ता (AI) व्यवस्था पर बल देती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पूर्णतः स्वचालित और मानव-रहित निर्णय प्रणाली"
+        },
+        {
+          "key": "2",
+          "text": "अनियंत्रित तथा बिना नियमन वाला ओपन-सोर्स AI परिनियोजन"
+        },
+        {
+          "key": "3",
+          "text": "AI-केंद्रित औद्योगिक विनिर्माण"
+        },
+        {
+          "key": "4",
+          "text": "नैतिक, पारदर्शी और सुरक्षित AI प्रणालियाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fully automated, humanless decision making"
+        },
+        {
+          "key": "2",
+          "text": "Unregulated and open-source AI deployment"
+        },
+        {
+          "key": "3",
+          "text": "AI-focused industrial manufacturing"
+        },
+        {
+          "key": "4",
+          "text": "Ethical, transparent and secure AI systems"
+        }
+      ],
+      "original_question_text_en": "Which of the following AI approaches is emphasised by the Rajasthan AVML Policy 2026?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नैतिक, पारदर्शी और सुरक्षित AI प्रणालियाँ",
+      "explanation_hi": "मॉडल कुंजी के अनुसार नीति नैतिकता, पारदर्शिता और सुरक्षा पर आधारित AI प्रणालियों को प्राथमिकता देती है। अनियंत्रित या मानव निगरानी से रहित AI नीति का उद्देश्य नहीं है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 38, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 38",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 14, प्रश्न 38",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q039",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Planning and Development",
+      "canonical_subtopic": "District Per Capita Income",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_state_planning",
+      "question_number": 39,
+      "question_text_hi": "वर्ष 2023–24 में वर्तमान कीमतों पर राजस्थान के निम्न जिलों को प्रति व्यक्ति आय के अवरोही क्रम में व्यवस्थित कीजिए: (i) जयपुर, (ii) अजमेर, (iii) अलवर, (iv) भीलवाड़ा, (v) जैसलमेर।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i), (ii), (iii), (iv), (v)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii), (iv), (ii), (v)"
+        },
+        {
+          "key": "3",
+          "text": "(iii), (i), (iv), (ii), (v)"
+        },
+        {
+          "key": "4",
+          "text": "(iii), (iv), (i), (ii), (v)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i), (ii), (iii), (iv), (v)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii), (iv), (ii), (v)"
+        },
+        {
+          "key": "3",
+          "text": "(iii), (i), (iv), (ii), (v)"
+        },
+        {
+          "key": "4",
+          "text": "(iii), (iv), (i), (ii), (v)"
+        }
+      ],
+      "original_question_text_en": "Rank the following Rajasthan districts in descending order of per capita income at current prices for 2023–24: Jaipur, Ajmer, Alwar, Bhilwara and Jaisalmer.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (iii), (iv), (i), (ii), (v)",
+      "explanation_hi": "मॉडल कुंजी में अवरोही क्रम अलवर, भीलवाड़ा, जयपुर, अजमेर और जैसलमेर दिया गया है। अतः (iii)–(iv)–(i)–(ii)–(v) सही क्रम है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 39, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 39",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 14, प्रश्न 39",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q040",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Rajasthan State Institutions",
+      "canonical_subtopic": "State Finance Commission",
+      "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_finance_commission",
+      "question_number": 40,
+      "question_text_hi": "सूची-I के राजस्थान राज्य वित्त आयोगों का सूची-II में दिए गए अध्यक्षों से मिलान कीजिए। सूची-I: (a) प्रथम, (b) द्वितीय, (c) तृतीय, (d) चतुर्थ राज्य वित्त आयोग। सूची-II: (i) श्री हीरालाल देवपुरा, (ii) श्री माणिक चंद सुराणा, (iii) डॉ. बी.डी. कल्ला, (iv) श्री के.के. गोयल।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        }
+      ],
+      "original_question_text_en": "Match the First, Second, Third and Fourth State Finance Commissions of Rajasthan with their respective chairpersons: Hiralal Devpura, Manik Chand Surana, Dr. B.D. Kalla and K.K. Goel.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "explanation_hi": "सही मिलान है: प्रथम आयोग—के.के. गोयल, द्वितीय—हीरालाल देवपुरा, तृतीय—माणिक चंद सुराणा और चतुर्थ—डॉ. बी.डी. कल्ला। यह क्रम विकल्प 3 में है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 40, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 40",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 14, प्रश्न 40",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
