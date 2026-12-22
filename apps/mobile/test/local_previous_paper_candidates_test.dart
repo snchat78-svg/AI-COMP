@@ -9,7 +9,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
     expect(items, hasLength(669));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(649));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(669));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -944,7 +944,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(305));
+    expect(english, hasLength(325));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
