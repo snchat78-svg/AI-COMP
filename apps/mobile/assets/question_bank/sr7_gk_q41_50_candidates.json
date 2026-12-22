@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR7-GK-Q41-50",
+  "description": "SR-7 Senior Teacher Group-A GK Q41-Q50; ten Hindi four-option candidates with RPSC model-key answers, Hindi explanations, PDF page references and fact-check notes for conflicting secondary answers.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-50",
+    "current_batch_question_numbers": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "source_pdf_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+    "url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+    "note": "RPSC-issued model key dated 28-07-2026. A number of secondary solutions disagree with this key; candidate explanations preserve the conflicts rather than promoting the model key to verified truth."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option; only four content options are retained.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q041",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Important Personalities",
+      "canonical_subtopic": "Historical Leaders and Memorials",
+      "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+      "question_number": 41,
+      "question_text_hi": "14 मई 2026 को केंद्रीय रक्षा मंत्री द्वारा श्री राव दूदाजी की प्रतिमा का अनावरण किस स्थान पर किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेड़ता"
+        },
+        {
+          "key": "2",
+          "text": "परबतसर"
+        },
+        {
+          "key": "3",
+          "text": "डेगाना"
+        },
+        {
+          "key": "4",
+          "text": "खींवसर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Merta"
+        },
+        {
+          "key": "2",
+          "text": "Parbatsar"
+        },
+        {
+          "key": "3",
+          "text": "Degana"
+        },
+        {
+          "key": "4",
+          "text": "Khinvsar"
+        }
+      ],
+      "original_question_text_en": "Where was the statue of Shri Rao Dudaji unveiled by the Union Defence Minister on 14 May 2026?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मेड़ता",
+      "explanation_hi": "श्री राव दूदाजी मेरतिया की प्रतिमा का अनावरण 14 मई 2026 को मेड़ता में किया गया। राजस्थान सूचना एवं जनसम्पर्क विभाग के कार्यक्रम विवरण में भी मेड़ता में प्रतिमा अनावरण की पुष्टि है।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 41, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 41",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 9, प्रश्न 41",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; VERIFIED_FACT_SOURCE_REVIEWED; FINAL_KEY_RECONCILIATION_PENDING",
+      "explanation_source_urls": [
+        "https://www.youtube.com/watch?v=FoBdcuzs3CE"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q042",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "Science and Technology",
+      "canonical_subtopic": "Theranostics and Nanomedicine",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 42,
+      "question_text_hi": "आईआईटी जोधपुर द्वारा विकसित थेरानोस्टिक्स प्लेटफॉर्म के संदर्भ में निम्न कथनों पर विचार कीजिए। (A) थेरानोस्टिक्स में निदान और उपचार को एक ही प्लेटफॉर्म पर एकीकृत किया जाता है। (B) इस शोध का नेतृत्व डॉ. रविराज वंकायला कर रहे हैं। (C) फोटोथेरानोस्टिक्स में प्रकाश और नैनोप्रौद्योगिकी की परस्पर क्रिया से रोगों का निदान, उपचार और निगरानी की जाती है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तीनों कथन (A), (B) और (C) सत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (A) और (B) सत्य हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल कथन (A) सत्य है"
+        },
+        {
+          "key": "4",
+          "text": "केवल कथन (B) और (C) सत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "All three statements are true"
+        },
+        {
+          "key": "2",
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) is true"
+        },
+        {
+          "key": "4",
+          "text": "Only (B) and (C) are true"
+        }
+      ],
+      "original_question_text_en": "Consider statements about IIT Jodhpur's theranostics platform: (A) It integrates diagnosis and therapy on one platform. (B) The research is led by Dr Raviraj Vankayala. (C) Phototheranostics uses interaction of light and nanotechnology to diagnose, treat and monitor diseases.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — तीनों कथन (A), (B) और (C) सत्य हैं",
+      "explanation_hi": "पीआईबी की 23 अप्रैल 2026 की विज्ञप्ति के अनुसार थेरानोस्टिक्स निदान और उपचार को जोड़ता है; शोध का नेतृत्व आईआईटी जोधपुर के डॉ. रविराज वंकायला कर रहे हैं; तथा फोटोथेरानोस्टिक्स में प्रकाश और नैनो-सामग्रियों से रोगों का निदान, उपचार और निगरानी की जाती है। तीनों कथन सही हैं।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 42, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 42",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 9, प्रश्न 42",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; VERIFIED_FACT_SOURCE_REVIEWED; FINAL_KEY_RECONCILIATION_PENDING",
+      "explanation_source_urls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254836&lang=2&reg=48"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q043",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Agriculture and Livestock",
+      "canonical_subtopic": "Dairy Cooperatives and Saras",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry",
+      "question_number": 43,
+      "question_text_hi": "राजस्थान में डेयरी विकास और आधारभूत संरचना के संबंध में निम्न कथनों पर विचार कीजिए। (अप्रैल 2026 में दी गई आधिकारिक सूचना के संदर्भ में) (I) राज्य में दुग्ध प्रसंस्करण क्षमता अगले दो वर्षों में बढ़ाकर 94 लाख लीटर प्रतिदिन करने का लक्ष्य रखा गया है। (II) सरस स्वरोजगार योजना के तहत 3,000 नए बूथ स्थापित किए गए हैं और ब्रांड का विस्तार दिल्ली-एनसीआर, हिमाचल प्रदेश तथा हरियाणा तक किया जा रहा है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन (I) सही है"
+        },
+        {
+          "key": "2",
+          "text": "कथन (I) तथा (II) दोनों सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल कथन (II) सही है"
+        },
+        {
+          "key": "4",
+          "text": "कथन (I) तथा (II) दोनों गलत हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement (I) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Both statements are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only statement (II) is correct"
+        },
+        {
+          "key": "4",
+          "text": "Both statements are incorrect"
+        }
+      ],
+      "original_question_text_en": "Analyse statements about dairy development in Rajasthan: (I) Milk processing capacity is targeted to reach 94 lakh litres per day in two years. (II) 3,000 new Saras Self-Employment Scheme booths have been established and the brand is expanding to Delhi-NCR, Himachal Pradesh and Haryana.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कथन (I) तथा (II) दोनों गलत हैं",
+      "explanation_hi": "RPSC मॉडल-कुंजी तथा RISE की प्रश्न-व्याख्या के अनुसार दोनों कथन गलत हैं। 94 लाख लीटर प्रतिदिन का लक्ष्य और 3,000 बूथ/दिए गए विस्तार-क्षेत्र अप्रैल 2026 की आधिकारिक सूचना से मेल नहीं खाते। एक अन्य तैयारी-स्रोत ने विकल्प 2 बताया है, इसलिए इस प्रश्न को अंतिम आधिकारिक सूचना से पुनः मिलान होने तक समीक्षा-चिह्न के साथ रखा गया है।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 43, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 43",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 10, प्रश्न 43",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "answer_review_flag": "MODEL_KEY_AND_RISE_SAY_OPTION_4; TESTLINE_SECONDARY_SOURCE_SAYS_OPTION_2",
+      "explanation_source_urls": [
+        "https://risecivils.com/q/analyse-the-following-statements-regarding-dairy-development-and-basic-infrastructure-d4766c/en/",
+        "https://testline.in/pyq/rpsc-senior-teacher/2025-paper-1-gk-set-a/page-3/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q044",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "State Government",
+      "canonical_subtopic": "Universities and Vice-Chancellor Appointments",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "question_number": 44,
+      "question_text_hi": "13 मई 2026 को राज्यपाल एवं कुलाधिपति श्री हरिभाऊ बागड़े ने मोहनलाल सुखाड़िया विश्वविद्यालय, उदयपुर के कुलपति पद पर किसे नियुक्त किया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रो. सुरेश कुमार अग्रवाल"
+        },
+        {
+          "key": "2",
+          "text": "प्रो. कैलाश डागा"
+        },
+        {
+          "key": "3",
+          "text": "प्रो. मदन सिंह राठौड़"
+        },
+        {
+          "key": "4",
+          "text": "प्रो. रमण कुमार दवे"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Prof. Suresh Kumar Agarwal"
+        },
+        {
+          "key": "2",
+          "text": "Prof. Kailash Daga"
+        },
+        {
+          "key": "3",
+          "text": "Prof. Madan Singh Rathore"
+        },
+        {
+          "key": "4",
+          "text": "Prof. Raman Kumar Dave"
+        }
+      ],
+      "original_question_text_en": "Who was appointed Vice-Chancellor of Mohanlal Sukhadia University, Udaipur by Governor and Chancellor Haribhau Bagade on 13 May 2026?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रो. कैलाश डागा",
+      "explanation_hi": "RPSC मॉडल-कुंजी का उत्तर प्रो. कैलाश डागा है। राजस्थान राजभवन की आधिकारिक विश्वविद्यालय सूची में भी मोहनलाल सुखाड़िया विश्वविद्यालय के कुलपति के रूप में प्रो. कैलाश डागा का नाम मिलता है। कुछ द्वितीयक परीक्षा-स्रोतों में अलग नाम दिया गया है; इसलिए आधिकारिक राजभवन रिकॉर्ड को प्राथमिकता देते हुए प्रश्न को समीक्षा-स्थिति में रखा गया है।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 44, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 44",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 10, प्रश्न 44",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "answer_review_flag": "MODEL_KEY_AND_RAJ_BHAVAN_RECORD_SUPPORT_OPTION_2; TESTLINE_SECONDARY_SOURCE_SAYS_OPTION_4",
+      "explanation_source_urls": [
+        "https://rajbhawan.rajasthan.gov.in/content/rajbhawan/en/vice-chancellors-of-universities.html",
+        "https://testline.in/pyq/rpsc-senior-teacher/2025-paper-1-gk-set-a/page-3/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q045",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Minerals and Industry",
+      "canonical_subtopic": "Industrial Areas and Skill Development",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "question_number": 45,
+      "question_text_hi": "राजस्थान बजट 2026–27 के अनुसार, रिफाइनरी तथा उसकी सहायक इकाइयों में कार्य करने के लिए स्थानीय युवाओं के कौशल विकास हेतु किस जिले में ‘कौशल विकास हब’ विकसित किया जाएगा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "2",
+          "text": "बालोतरा"
+        },
+        {
+          "key": "3",
+          "text": "बाड़मेर"
+        },
+        {
+          "key": "4",
+          "text": "जोधपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaisalmer"
+        },
+        {
+          "key": "2",
+          "text": "Balotra"
+        },
+        {
+          "key": "3",
+          "text": "Barmer"
+        },
+        {
+          "key": "4",
+          "text": "Jodhpur"
+        }
+      ],
+      "original_question_text_en": "According to Rajasthan Budget 2026–27, in which district will a Skill Development Hub be developed for local youth to work in the refinery and its ancillary units?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बालोतरा",
+      "explanation_hi": "सही उत्तर बालोतरा है। पचपदरा स्थित HPCL राजस्थान रिफाइनरी अब बालोतरा जिले में आती है; रिफाइनरी और उससे जुड़ी सहायक इकाइयों में स्थानीय युवाओं को रोजगार योग्य कौशल देने के लिए हब इसी जिले में प्रस्तावित है।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 45, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 45",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 10, प्रश्न 45",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; VERIFIED_FACT_SOURCE_REVIEWED; FINAL_KEY_RECONCILIATION_PENDING",
+      "explanation_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/Budgetataglance.pdf",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250035&lang=2&reg=48"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q046",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Education and Literature",
+      "canonical_subtopic": "Rajasthan Sahitya Akademi Assistance Schemes",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_personalities_and_literary_contributions",
+      "question_number": 46,
+      "question_text_hi": "राजस्थान साहित्य अकादमी की वित्तीय वर्ष 2025–26 की सहायता योजनाओं के संबंध में निम्न कथनों पर विचार कीजिए। (A) पांडुलिपि प्रकाशन सहायता योजना के अंतर्गत 112 पांडुलिपियाँ स्वीकृत की गईं। (B) वर्ष 2025–26 में 8 साहित्यकारों को आर्थिक सहायता दी गई तथा साहित्यिक पत्र-पत्रिका सहयोग योजना में 21 पत्रिकाओं को सहायता राशि स्वीकृत की गई। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) तथा (B) दोनों कथन सत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "कथन (A) सत्य तथा कथन (B) असत्य है"
+        },
+        {
+          "key": "3",
+          "text": "(A) तथा (B) दोनों कथन असत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "कथन (A) असत्य तथा कथन (B) सत्य है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (A) and (B) are true"
+        },
+        {
+          "key": "2",
+          "text": "(A) is true and (B) is false"
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B) are false"
+        },
+        {
+          "key": "4",
+          "text": "(A) is false and (B) is true"
+        }
+      ],
+      "original_question_text_en": "Consider statements about Rajasthan Sahitya Akademi assistance schemes for FY 2025–26: (A) 112 manuscripts were approved under the manuscript publication assistance scheme. (B) Eight litterateurs received financial aid and 21 journals were funded under the literary journal scheme.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कथन (A) सत्य तथा कथन (B) असत्य है",
+      "explanation_hi": "RPSC मॉडल-कुंजी का उत्तर विकल्प 2 है: कथन (A) सत्य और कथन (B) असत्य। 112 पांडुलिपियाँ स्वीकृत हुईं; कथन (B) में साहित्यकारों तथा पत्रिकाओं की सहायता-संख्या का संयोजन आधिकारिक आँकड़ों से मेल नहीं खाता। अलग तैयारी-स्रोतों में इस पर उत्तर-विसंगति है, इसलिए रिकॉर्ड समीक्षा-स्थिति में रहेगा।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 46, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 46",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 11, प्रश्न 46",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "MODEL_KEY_SAYS_OPTION_2; SECONDARY_TESTLINE_PAGE_SHOWS_OPTION_1",
+      "explanation_source_urls": [
+        "https://risecivils.com/q/consider-the-following-statements-regarding-the-rajasthan-sahitya-academy-support-a3b33a/en/",
+        "https://testline.in/pyq/rpsc-senior-teacher/2025-paper-1-gk-set-a/page-3/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q047",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Sports and Youth",
+      "canonical_subtopic": "Asian Beach Kabaddi Games",
+      "concept_id": "catalog.rajasthan_current_affairs_sports_and_athletics",
+      "question_number": 47,
+      "question_text_hi": "अप्रैल 2026 में चीन में आयोजित एशियन बीच गेम्स के लिए भारतीय महिला कबड्डी टीम में चयनित निम्नलिखित खिलाड़ियों में से कौन राजस्थान से संबंधित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "निकिता"
+        },
+        {
+          "key": "2",
+          "text": "मनीषा कुमारी"
+        },
+        {
+          "key": "3",
+          "text": "सिमरन कम्बोज"
+        },
+        {
+          "key": "4",
+          "text": "मनप्रीत कौर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nikita"
+        },
+        {
+          "key": "2",
+          "text": "Manisha Kumari"
+        },
+        {
+          "key": "3",
+          "text": "Simran Kamboj"
+        },
+        {
+          "key": "4",
+          "text": "Manpreet Kaur"
+        }
+      ],
+      "original_question_text_en": "Which of the following players selected in the Indian Women's Kabaddi Team for the Asian Beach Games in China in April 2026 belongs to Rajasthan?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मनप्रीत कौर",
+      "explanation_hi": "भारतीय एमेच्योर कबड्डी महासंघ की 2026 संभावित खिलाड़ी सूची में मनप्रीत कौर को ऑलराउंडर और राजस्थान से संबंधित खिलाड़ी बताया गया है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 47, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 47",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 11, प्रश्न 47",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; VERIFIED_FACT_SOURCE_REVIEWED; FINAL_KEY_RECONCILIATION_PENDING",
+      "explanation_source_urls": [
+        "https://www.indiankabaddi.org/documents_2026/Probable_Players_List_for_the_6th_Asian_Beach_Games_2026.pdf"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q048",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Sports and Youth",
+      "canonical_subtopic": "Roll Ball Championship Results",
+      "concept_id": "catalog.rajasthan_current_affairs_sports_and_athletics",
+      "question_number": 48,
+      "question_text_hi": "मई 2026 में उदयपुर में आयोजित पाँचवीं जूनियर एवं सीनियर वेस्ट जोन रोल बॉल चैंपियनशिप में राजस्थान ने कितने पदक जीते?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दो स्वर्ण, एक रजत और एक कांस्य"
+        },
+        {
+          "key": "2",
+          "text": "एक स्वर्ण, एक रजत और दो कांस्य"
+        },
+        {
+          "key": "3",
+          "text": "एक स्वर्ण, दो रजत और एक कांस्य"
+        },
+        {
+          "key": "4",
+          "text": "दो स्वर्ण, दो रजत और एक कांस्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Two gold, one silver and one bronze"
+        },
+        {
+          "key": "2",
+          "text": "One gold, one silver and two bronze"
+        },
+        {
+          "key": "3",
+          "text": "One gold, two silver and one bronze"
+        },
+        {
+          "key": "4",
+          "text": "Two gold, two silver and one bronze"
+        }
+      ],
+      "original_question_text_en": "How many medals did Rajasthan win at the 5th Junior and Senior West Zone Roll Ball Championship held in Udaipur in May 2026?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — एक स्वर्ण, दो रजत और एक कांस्य",
+      "explanation_hi": "टीम-श्रेणी के परिणामों का जोड़ करने पर राजस्थान ने जूनियर बॉयज़ में एक स्वर्ण, जूनियर गर्ल्स और सीनियर मेन्स में एक-एक रजत तथा सीनियर विमेन्स में एक कांस्य पदक जीता। कुल एक स्वर्ण, दो रजत और एक कांस्य—विकल्प 3। एक द्वितीयक समाधान-पृष्ठ में विकल्प 1 दिया है, पर श्रेणीवार परिणाम उससे मेल नहीं खाते।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 48, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 48",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 11, प्रश्न 48",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "MODEL_KEY_AND_CATEGORY_RESULT_SUM_SUPPORT_OPTION_3; TESTBOOK_SECONDARY_SOURCE_SAYS_OPTION_1",
+      "explanation_source_urls": [
+        "https://udaipurwale.com/rajasthan-to-host-junior-and-senior-west-zone-roll-ball-championship/",
+        "https://www.scribd.com/document/1099692718/may-2026-english-pdf",
+        "https://testline.in/pyq/rpsc-senior-teacher/2025-paper-1-gk-set-a/page-3/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q049",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Local Self-Government",
+      "canonical_subtopic": "Rajasthan Municipalities Amendment Act 2026",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
+      "question_number": 49,
+      "question_text_hi": "राजस्थान नगरपालिका (संशोधन) विधेयक, 2026 द्वारा ‘खतरनाक रोग’ की परिभाषा में से किस रोग को हटाया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्लेग"
+        },
+        {
+          "key": "2",
+          "text": "उपदंश"
+        },
+        {
+          "key": "3",
+          "text": "कुष्ठ"
+        },
+        {
+          "key": "4",
+          "text": "चेचक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Plague"
+        },
+        {
+          "key": "2",
+          "text": "Syphilis"
+        },
+        {
+          "key": "3",
+          "text": "Leprosy"
+        },
+        {
+          "key": "4",
+          "text": "Smallpox"
+        }
+      ],
+      "original_question_text_en": "Which disease was removed from the definition of 'dangerous disease' by the Rajasthan Municipalities (Amendment) Bill, 2026?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कुष्ठ",
+      "explanation_hi": "राजस्थान नगरपालिका (संशोधन) विधेयक, 2026 की धारा 2 में राजस्थान नगरपालिका अधिनियम, 2009 की खतरनाक रोगों की परिभाषा से ‘leprosy’ शब्द हटाया गया। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 49, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 49",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 11, प्रश्न 49",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
+      "pdf_page": 11,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; VERIFIED_FACT_SOURCE_REVIEWED; FINAL_KEY_RECONCILIATION_PENDING",
+      "explanation_source_urls": [
+        "https://prsindia.org/files/bills_acts/bills_states/rajasthan/2026/Bill8of2026RJ.pdf"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q050",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Sports and Youth",
+      "canonical_subtopic": "Asian Para Throwball Championship",
+      "concept_id": "catalog.rajasthan_current_affairs_sports_and_athletics",
+      "question_number": 50,
+      "question_text_hi": "एशियन पैरा थ्रोबॉल चैंपियनशिप के संबंध में निम्न कथनों पर विचार कीजिए। (A) इस वर्ष कुआलालंपुर में आयोजित दूसरी एशियन पैरा थ्रोबॉल चैंपियनशिप में राजस्थान के चार खिलाड़ियों ने भाग लिया। (B) तीसरी एशियन पैरा थ्रोबॉल चैंपियनशिप 5 से 8 मार्च 2027 को राजस्थान विश्वविद्यालय परिसर में आयोजित होगी। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) तथा (B) दोनों कथन सत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "कथन (A) सत्य तथा कथन (B) असत्य है"
+        },
+        {
+          "key": "3",
+          "text": "(A) तथा (B) दोनों कथन असत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "कथन (A) असत्य तथा कथन (B) सत्य है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (A) and (B) are true"
+        },
+        {
+          "key": "2",
+          "text": "(A) true and (B) false"
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B) are false"
+        },
+        {
+          "key": "4",
+          "text": "(A) false and (B) true"
+        }
+      ],
+      "original_question_text_en": "Consider statements about Asian Para Throwball Championship: (A) Four players from Rajasthan participated in the second championship in Kuala Lumpur. (B) The third championship will be held at Rajasthan University campus from 5–8 March 2027.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) तथा (B) दोनों कथन असत्य हैं",
+      "explanation_hi": "RPSC मॉडल-कुंजी और RISE की व्याख्या के अनुसार दोनों कथन असत्य हैं। दूसरी प्रतियोगिता में राजस्थान के चार खिलाड़ियों की भागीदारी की पुष्टि नहीं मिलती। तीसरी प्रतियोगिता के बाद के आयोजक-संबंधी समाचार में आयोजन राजस्थान विश्वविद्यालय परिसर के बजाय सिंघानिया विश्वविद्यालय, पचेरी (झुंझुनूं) में मार्च 2027 के लिए बताया गया है; इसलिए कथन (B) भी गलत है।",
+      "explanation_status": "HINDI_DRAFT_WITH_FACT_CHECK_NOTES_NEEDS_INDEPENDENT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 50, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 50",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 12, प्रश्न 50",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "answer_review_flag": "MODEL_KEY_AND_RISE_SUPPORT_OPTION_3; ORGANISER_UPDATE_MOVED_VENUE_AND_DATES",
+      "explanation_source_urls": [
+        "https://risecivils.com/q/consider-the-following-statements-regarding-the-asian-para-throwball-championship-92b998/en/",
+        "https://timesofindia.indiatimes.com/city/jaipur/third-asian-para-throwball-championship-trophy-unveiled-tournament-from-march-17-19-at-singhania-university-campus-in-pacheri-jhunjhunu/amp/articleshow/134655439.cms"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
