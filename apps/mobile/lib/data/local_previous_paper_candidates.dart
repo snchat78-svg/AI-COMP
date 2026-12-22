@@ -220,6 +220,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/sr10_gk_q41_60_candidates.json';
   static const String _sr10GkFourthAssetPath =
       'assets/question_bank/sr10_gk_q61_80_candidates.json';
+  static const String _sr10GkFifthAssetPath =
+      'assets/question_bank/sr10_gk_q81_100_candidates.json';
   static const String _sr8SubjectAssetPath =
       'assets/question_bank/sr8_subject_q41_50_candidates.json';
   static const String _sr8SubjectNextAssetPath =
@@ -1682,6 +1684,58 @@ class LocalPreviousPaperCandidates {
       throw const FormatException('SR-10 GK Q61-Q80 must be unique Hindi four-option, page-located and review-only candidates.');
     }
 
+    final sr10GkFifthDecoded =
+        jsonDecode(await rootBundle.loadString(_sr10GkFifthAssetPath));
+    if (sr10GkFifthDecoded is! Map<String, dynamic> ||
+        sr10GkFifthDecoded['items'] is! List ||
+        sr10GkFifthDecoded['candidate_count'] != 20 ||
+        sr10GkFifthDecoded['review_status'] != 'NEEDS_REVIEW' ||
+        sr10GkFifthDecoded['live_database_write'] != false ||
+        sr10GkFifthDecoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('SR-10 GK Q81-Q100 candidate asset review guard is invalid.');
+    }
+    final sr10GkFifthRows = (sr10GkFifthDecoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    const expectedSr10FifthQuestions = <int>{
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90,
+      91, 92, 93, 94, 95, 96, 97, 98, 99, 100,
+    };
+    final sr10FifthQuestionNumbers =
+        sr10GkFifthRows.map((item) => item.questionNumber).toSet();
+    if (sr10GkFifthRows.length != 20 ||
+        sr10GkFifthRows.map((item) => item.candidateId).toSet().length != 20 ||
+        sr10FifthQuestionNumbers.difference(expectedSr10FifthQuestions).isNotEmpty ||
+        expectedSr10FifthQuestions.difference(sr10FifthQuestionNumbers).isNotEmpty ||
+        sr10GkFifthRows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-10-Q') ||
+            item.examName != 'RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D' ||
+            item.pdfPage < 19 ||
+            item.pdfPage > 23 ||
+            item.canonicalSubject != 'Education Psychology' ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.') ||
+            item.answerKeyStatus != 'OFFICIAL_RPSC_FINAL_KEY_2026-12-08' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException('SR-10 GK Q81-Q100 must be Education Psychology, unique Hindi four-option and review-only candidates.');
+    }
+
     final allRows = <LocalPreviousPaperCandidate>[
       ...rows,
       ...sr9Rows,
@@ -1703,6 +1757,7 @@ class LocalPreviousPaperCandidates {
       ...sr10GkNextRows,
       ...sr10GkThirdRows,
       ...sr10GkFourthRows,
+      ...sr10GkFifthRows,
       ...sr8Rows,
       ...sr8SubjectRows,
       ...sr8SubjectNextRows,
