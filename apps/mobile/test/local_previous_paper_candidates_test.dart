@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 380 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 419 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(380));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(380));
+    expect(items, hasLength(419));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(419));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -22,6 +22,28 @@ void main() {
     );
     expect(items.where((item) => item.examName.contains('Senior Teacher')), hasLength(100));
     expect(items.where((item) => item.examName.contains('Junior Legal Officer')), hasLength(150));
+  });
+
+  test('SR-9 Rajasthan GK Q1-Q40 excluding Q33 are Hindi four-option model-key candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr9 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-9-Q')).toList();
+    const expected = <int>{
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+      21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40,
+    };
+    expect(sr9, hasLength(39));
+    expect(sr9.map((item) => item.questionNumber).toSet(), expected);
+    expect(sr9.every((item) => item.questionTextHindi.isNotEmpty), isTrue);
+    expect(sr9.every((item) => item.optionsHindi.length == 4), isTrue);
+    expect(sr9.every((item) => item.optionsHindi.every((option) => option.text.isNotEmpty)), isTrue);
+    expect(sr9.every((item) => item.answerInHindi.isNotEmpty), isTrue);
+    expect(sr9.every((item) => item.explanationHindi?.isNotEmpty == true), isTrue);
+    expect(sr9.every((item) => item.examName == 'RPSC Junior Chemist (PHED) Examination 2025'), isTrue);
+    expect(sr9.every((item) => item.pdfPage >= 2 && item.pdfPage <= 10), isTrue);
+    expect(sr9.every((item) => item.answerKeyStatus == 'OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL'), isTrue);
+    expect(sr9.every((item) => item.reviewStatus == 'NEEDS_REVIEW' &&
+        item.previousYearPaperLane == 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+        item.liveDatabaseWrite == false), isTrue);
   });
 
   test('SR-8 Q1-Q40 are Hindi, four-option, final-key review-only candidates', () async {

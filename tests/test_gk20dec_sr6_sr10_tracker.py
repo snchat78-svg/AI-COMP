@@ -50,7 +50,7 @@ def test_mixed_paper_section_splits_are_preserved():
         for row in by_source["SR-8"]
     )
     assert all(
-        row["question_group"] == ("सामान्य ज्ञान" if int(row["question_number"]) <= 50 else "विषय ज्ञान")
+        row["question_group"] == ("सामान्य ज्ञान" if int(row["question_number"]) <= 40 else "विषय ज्ञान")
         for row in by_source["SR-9"]
     )
 
@@ -67,6 +67,32 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
 
     other_sources = [row for row in _rows() if row["source_id"] != "SR-8"]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in other_sources)
+
+
+def test_sr9_section_split_and_topicwise_candidate_batch():
+    import json
+
+    rows = [row for row in _rows() if row["source_id"] == "SR-9"]
+    assert len(rows) == 150
+    assert all(
+        row["question_group"] == ("सामान्य ज्ञान" if int(row["question_number"]) <= 40 else "विषय ज्ञान")
+        for row in rows
+    )
+    assert all(row["subject_hint"] == "रसायन विज्ञान" for row in rows if int(row["question_number"]) >= 41)
+    asset = json.loads((ROOT / "apps/mobile/assets/question_bank/sr9_rajasthan_gk_q1_40_candidates.json").read_text(encoding="utf-8"))
+    items = asset["items"]
+    expected = set(range(1, 33)) | set(range(34, 41))
+    assert asset["candidate_count"] == 39
+    assert {item["question_number"] for item in items} == expected
+    assert len({item["candidate_id"] for item in items}) == 39
+    assert all(len(item["options_hi"]) == 4 for item in items)
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL" for item in items)
+    assert all(item["review_status"] == "NEEDS_REVIEW" and item["live_database_write"] is False for item in items)
+    imported = {int(row["question_number"]) for row in rows if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"}
+    assert imported == expected
+    excluded = next(row for row in rows if int(row["question_number"]) == 33)
+    assert excluded["previous_paper_app_status"] == "NOT_IMPORTED"
+    assert "outside" in excluded["notes"].lower() or "scope" in excluded["notes"].lower()
 
 
 def test_sr8_all_150_answers_match_the_recorded_final_key():

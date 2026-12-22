@@ -182,6 +182,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/rpsc_previous_year_question_candidates.json';
   static const String _sr8AssetPath =
       'assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json';
+  static const String _sr9RajasthanGkAssetPath =
+      'assets/question_bank/sr9_rajasthan_gk_q1_40_candidates.json';
   static const String _sr8SubjectAssetPath =
       'assets/question_bank/sr8_subject_q41_50_candidates.json';
   static const String _sr8SubjectNextAssetPath =
@@ -702,8 +704,58 @@ class LocalPreviousPaperCandidates {
       );
     }
 
+    final sr9Decoded = jsonDecode(await rootBundle.loadString(_sr9RajasthanGkAssetPath));
+    if (sr9Decoded is! Map<String, dynamic> ||
+        sr9Decoded['items'] is! List ||
+        sr9Decoded['candidate_count'] != 39 ||
+        sr9Decoded['review_status'] != 'NEEDS_REVIEW' ||
+        sr9Decoded['live_database_write'] != false ||
+        sr9Decoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('SR-9 Rajasthan GK candidate asset review guard is invalid.');
+    }
+    final sr9Rows = (sr9Decoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    const expectedSr9Questions = <int>{
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+      21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40,
+    };
+    final sr9QuestionNumbers = sr9Rows.map((item) => item.questionNumber).toSet();
+    if (sr9Rows.length != 39 ||
+        sr9Rows.map((item) => item.candidateId).toSet().length != 39 ||
+        sr9QuestionNumbers.difference(expectedSr9Questions).isNotEmpty ||
+        expectedSr9Questions.difference(sr9QuestionNumbers).isNotEmpty ||
+        sr9Rows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-9-Q') ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.examName != 'RPSC Junior Chemist (PHED) Examination 2025' ||
+            item.pdfPage < 2 ||
+            item.pdfPage > 10 ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.') ||
+            item.answerKeyStatus != 'OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException('SR-9 must be unique Hindi four-option, page-located and review-only.');
+    }
+
     final allRows = <LocalPreviousPaperCandidate>[
       ...rows,
+      ...sr9Rows,
       ...sr8Rows,
       ...sr8SubjectRows,
       ...sr8SubjectNextRows,

@@ -1,0 +1,2253 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR9-RAJASTHAN-GK-Q1-40",
+  "description": "39 Hindi four-option candidates from SR-9 Rajasthan GK Q1-32 and Q34-40. Q33 (India-Oman CEPA) excluded from current scope. All records carry paper/question/page/source provenance and the RPSC model key reference. The model key is provisional, not final.",
+  "candidate_count": 39,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 150,
+    "gk_question_range": "1-40",
+    "chemistry_question_range": "41-150",
+    "current_batch_question_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "excluded_question_numbers": [
+      33
+    ],
+    "source_pdf_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Junior Chemist (PHED), issued 23-02-2026",
+    "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+    "note": "Final answer key not located; all keyed choices remain provisional."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option. Q33 asks about India-Oman CEPA and is outside the current Rajasthan GK / General Science scope.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q001",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Freedom Movement and Integration",
+      "canonical_subtopic": "Formation of Greater Rajasthan",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
+      "question_number": 1,
+      "question_text_hi": "राजस्थान के एकीकरण के समय महाराजा तेजसिंह निम्नलिखित में से किस राज्य के शासक थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रतापगढ़"
+        },
+        {
+          "key": "2",
+          "text": "कोटा"
+        },
+        {
+          "key": "3",
+          "text": "बूंदी"
+        },
+        {
+          "key": "4",
+          "text": "अलवर"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अलवर",
+      "explanation_hi": "महाराजा तेजसिंह अलवर रियासत के शासक थे। यह प्रश्न राजस्थान के एकीकरण के समय रियासतों के शासकों की पहचान से संबंधित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 1, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 1",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 1, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q002",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Peasant and Tribal Movements",
+      "canonical_subtopic": "Meena and Mer Resistance",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_meena_mer_resistance",
+      "question_number": 2,
+      "question_text_hi": "1944 के नीम का थाना मीणा सम्मेलन के संबंध में कथनों को पढ़कर सही विकल्प चुनिए— (A) सम्मेलन की अध्यक्षता जैन मुनि जिनविजय जी ने की थी। (B) ‘जयपुर राज्य मीणा सुधार समिति’ का अध्यक्ष श्री बंशीधर शर्मा को बनाया गया था।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B) सही है।"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (B) दोनों गलत हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B) दोनों सही हैं।"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल (B) सही है।",
+      "explanation_hi": "मॉडल कुंजी के अनुसार केवल कथन (B) सही है। सम्मेलन और मीणा सुधार समिति राजस्थान में मीणा समाज के सामाजिक सुधार इतिहास से जुड़े हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 2, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 2",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 2, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q003",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Language, Tribes and Traditions",
+      "canonical_subtopic": "Saints and Sects",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects",
+      "question_number": 3,
+      "question_text_hi": "सीकर के निकट रेवासा में अग्रदास जी ने निम्नलिखित में से किस सम्प्रदाय की गद्दी स्थापित की थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रामानंदी सम्प्रदाय"
+        },
+        {
+          "key": "2",
+          "text": "निरंजनी सम्प्रदाय"
+        },
+        {
+          "key": "3",
+          "text": "निम्बार्क सम्प्रदाय"
+        },
+        {
+          "key": "4",
+          "text": "वल्लभ सम्प्रदाय"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — रामानंदी सम्प्रदाय",
+      "explanation_hi": "अग्रदास जी द्वारा रेवासा में स्थापित गद्दी रामानंदी सम्प्रदाय से संबंधित मानी गई है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 3, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 3",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 3, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q004",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Painting and Handicrafts",
+      "canonical_subtopic": "Other Rajasthani Painting Styles",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_other_painting_styles",
+      "question_number": 4,
+      "question_text_hi": "निम्नलिखित कथनों को पढ़िए और सही विकल्प चुनिए— (A) ईश्वर सिंह का चित्र साहिबराम द्वारा बनाया गया था। (B) जयपुर के लाल चित्रकार ने पशु-पक्षियों की लड़ाइयों के अनेक चित्र बनाए थे।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B) सही है।"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (B) दोनों सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B) दोनों गलत हैं।"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A) और (B) दोनों सही हैं।",
+      "explanation_hi": "मॉडल कुंजी में दोनों कथन सही माने गए हैं। पहला कथन साहिबराम और दूसरा लाल चित्रकार की पशु-पक्षी विषयक चित्रकारी से संबंधित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 4, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 4",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 4, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q005",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Medieval Rajasthan",
+      "canonical_subtopic": "Amber-Jaipur",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_amber_jaipur",
+      "question_number": 5,
+      "question_text_hi": "मिर्जा राजा जयसिंह के संबंध में कथनों पर विचार कीजिए— (A) उन्होंने अकबर, जहाँगीर और शाहजहाँ के समय मुगलों की सेवा की। (B) शाहजहाँ ने उन्हें ‘मिर्जा राजा’ की उपाधि दी। (C) उन्होंने शिवाजी से पुरंदर की संधि करवाई।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(B) और (C) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (C) सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) और (C) सभी सही हैं।"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (B) और (C) सही हैं।",
+      "explanation_hi": "कुंजी के अनुसार कथन (B) और (C) सही हैं। मिर्जा राजा जयसिंह आमेर के कछवाहा शासक थे और पुरंदर की संधि से जुड़े हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 5, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 5",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 5, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q006",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Folk Dance and Music",
+      "canonical_subtopic": "Folk Instruments",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_instruments",
+      "question_number": 6,
+      "question_text_hi": "मादल किस प्रकार का लोक वाद्ययंत्र है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "घन वाद्य"
+        },
+        {
+          "key": "2",
+          "text": "सुषिर वाद्य"
+        },
+        {
+          "key": "3",
+          "text": "अवनद्ध वाद्य"
+        },
+        {
+          "key": "4",
+          "text": "तत् वाद्य"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अवनद्ध वाद्य",
+      "explanation_hi": "मादल पर आघात करके ध्वनि उत्पन्न की जाती है, इसलिए इसे अवनद्ध अथवा ताल-वाद्य वर्ग में रखा जाता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 6, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 6",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 6, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q007",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Important Personalities",
+      "canonical_subtopic": "Rajasthan Important Personalities",
+      "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+      "question_number": 7,
+      "question_text_hi": "स्वामी गोपालदास ने ‘सर्वहितकारिणी सभा’ की स्थापना कहाँ की थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शाहपुरा"
+        },
+        {
+          "key": "2",
+          "text": "सागवाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "पोखरण"
+        },
+        {
+          "key": "4",
+          "text": "चूरू"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — चूरू",
+      "explanation_hi": "मॉडल कुंजी में सही स्थान चूरू दिया गया है। स्वामी गोपालदास राजस्थान में सामाजिक जागृति और सुधार गतिविधियों से जुड़े थे।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 7, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 7",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 7, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "PHASE_6_57_TAXONOMY_SEED_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q008",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Folk Dance and Music",
+      "canonical_subtopic": "Folk Theatre",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_theatre",
+      "question_number": 8,
+      "question_text_hi": "भानु भारती का नाट्य ‘पशु गायत्री’ निम्नलिखित में से किस लोकनाट्य से संबंधित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रम्मत"
+        },
+        {
+          "key": "2",
+          "text": "तुर्रा-कलंगी"
+        },
+        {
+          "key": "3",
+          "text": "ख्याल"
+        },
+        {
+          "key": "4",
+          "text": "गवरी"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गवरी",
+      "explanation_hi": "‘पशु गायत्री’ का संबंध गवरी लोकनाट्य से बताया गया है। गवरी मेवाड़ अंचल की भील समुदाय से जुड़ी प्रमुख नाट्य-नृत्य परंपरा है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 8, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 8",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 8, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q009",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Ancient History",
+      "canonical_subtopic": "Ahar-Banas Culture",
+      "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
+      "question_number": 9,
+      "question_text_hi": "आहड़ संस्कृति के संबंध में निम्नलिखित में से कौन-से कथन सत्य हैं? (A) आहड़ संस्कृति का उत्खनन एच. डी. सांकलिया के निर्देशन में किया गया। (B) आहड़ संस्कृति से ताँबे के उपकरण प्राप्त हुए हैं।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) एवं (B) दोनों सत्य हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(A) एवं (B) दोनों असत्य हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) सत्य है।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (B) सत्य है।"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A) एवं (B) दोनों सत्य हैं।",
+      "explanation_hi": "दोनों कथन सही हैं। आहड़-बनास संस्कृति के उत्खनन और ताँबे के उपकरण पुरातात्त्विक अध्ययन के प्रमुख साक्ष्य हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 9, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 9",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 9, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q010",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Language, Tribes and Traditions",
+      "canonical_subtopic": "Folk Deities",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "question_number": 10,
+      "question_text_hi": "लोकदेवता पाबूजी के संबंध में कथनों पर विचार कर सही विकल्प चुनिए— (A) पाबूजी का मुख्य मंदिर कोलू गाँव में स्थित है। (B) मेहा चारण के ‘पाबूजी के छंद’ में उनकी शौर्य-गाथाएँ मिलती हैं। (C) पाबूजी को लक्ष्मण का अवतार माना जाता है।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (C) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A) सही है।"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) और (C) सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "(B) और (C) सही हैं।"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A), (B) और (C) सही हैं।",
+      "explanation_hi": "कुंजी के अनुसार तीनों कथन सही हैं। पाबूजी का कोलू स्थित मंदिर, पाबूजी के छंद और लक्ष्मण के अवतार के रूप में उनकी लोकमान्यता राजस्थान की लोकदेवता परंपरा का भाग हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 10, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 10",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 10, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q011",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Education and Literature",
+      "canonical_subtopic": "Historians and Historical Texts",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "question_number": 11,
+      "question_text_hi": "‘संगीत मीमांसा’ और ‘रसिकप्रिया’ ग्रंथों की रचना किस शासक के काल में हुई?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मिर्जा राजा जयसिंह"
+        },
+        {
+          "key": "2",
+          "text": "कुंभा"
+        },
+        {
+          "key": "3",
+          "text": "मालदेव"
+        },
+        {
+          "key": "4",
+          "text": "हम्मीर"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कुंभा",
+      "explanation_hi": "इन ग्रंथों का संबंध मेवाड़ के महाराणा कुंभा के साहित्य-संगीत संरक्षण काल से है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 11, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 11",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 11, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q012",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Peasant and Tribal Movements",
+      "canonical_subtopic": "Bijolia Movement",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement",
+      "question_number": 12,
+      "question_text_hi": "1929 के पश्चात् बिजौलिया किसान पंचायत ने आंदोलन का नेतृत्व किसे सौंप दिया था? (A) विजय सिंह पथिक (B) जमनालाल बजाज (C) हरिभाऊ उपाध्याय",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (C)"
+        },
+        {
+          "key": "4",
+          "text": "(B) और (C)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (B) और (C)",
+      "explanation_hi": "मॉडल कुंजी के अनुसार नेतृत्व जमनालाल बजाज और हरिभाऊ उपाध्याय को सौंपा गया था।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 12, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 12",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 12, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q013",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Education and Literature",
+      "canonical_subtopic": "Historians and Historical Texts",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "question_number": 13,
+      "question_text_hi": "‘वीरमायण’ ग्रंथ के संबंध में कथनों पर विचार कीजिए— (A) ‘वीरमायण’ ग्रंथ बादर ढाढ़ी ने लिखा था। (B) इसमें जालौर के कान्हड़देव के पुत्र वीरमदेव के शौर्य का वर्णन है।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B) दोनों सही नहीं हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (B) दोनों सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A) सही है।"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल (A) सही है।",
+      "explanation_hi": "कुंजी में केवल कथन (A) सही है। ‘वीरमायण’ के लेखक के रूप में बादर ढाढ़ी का उल्लेख स्वीकार किया गया है; कथन (B) सही नहीं माना गया।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 13, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 13",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 13, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q014",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Peasant and Tribal Movements",
+      "canonical_subtopic": "Praja Mandal Movements",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements",
+      "question_number": 14,
+      "question_text_hi": "1946 में मेवाड़ महाराणा की कार्यकारिणी परिषद् में प्रजामंडल की ओर से किन दो सदस्यों को नियुक्त किया गया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मोहनलाल सुखाड़िया – हीरालाल कोठारी"
+        },
+        {
+          "key": "2",
+          "text": "भवानीशंकर वैद्य – भूरलाल बाया"
+        },
+        {
+          "key": "3",
+          "text": "माणिक्यलाल वर्मा – शोभालाल गुप्ता"
+        },
+        {
+          "key": "4",
+          "text": "डॉ. मोहन सिंह मेहता – जनार्दन राय मेहता"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मोहनलाल सुखाड़िया – हीरालाल कोठारी",
+      "explanation_hi": "कुंजी के अनुसार मोहनलाल सुखाड़िया और हीरालाल कोठारी नियुक्त किए गए थे।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 14, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 14",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 14, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q015",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Architecture and Heritage",
+      "canonical_subtopic": "Hill Forts",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_hill_forts",
+      "question_number": 15,
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए— (A) रणथम्भौर दुर्ग में सुपारी महल, बादल महल और 32 खंभों की छतरी स्थित हैं। (B) गागरोन दुर्ग का प्रवेश द्वार औरंगजेब ने बनवाया था। (C) नाहरगढ़ की प्राचीर पर फूटी, पीपली, इमली और खिरकी बुर्ज स्थित हैं।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(B) और (C)"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (B)"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A) और (B)",
+      "explanation_hi": "मॉडल कुंजी में कथन (A) और (B) सही माने गए हैं। यह प्रश्न राजस्थान के दुर्गों के स्थापत्य और निर्माण-साक्ष्यों पर आधारित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 15, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 15",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 15, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q016",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Population and Human Geography",
+      "canonical_subtopic": "Census 2011 Basics",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "question_number": 16,
+      "question_text_hi": "निम्नलिखित युग्मों पर विचार कीजिए— (A) जयपुर—595 (B) बाँसवाड़ा—389 (C) दौसा—476 (D) भरतपुर—503। इनमें से कितने युग्म सही सुमेलित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल एक"
+        },
+        {
+          "key": "2",
+          "text": "सभी चार"
+        },
+        {
+          "key": "3",
+          "text": "केवल दो"
+        },
+        {
+          "key": "4",
+          "text": "केवल तीन"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल तीन",
+      "explanation_hi": "दिए गए चार जिला-घनत्व युग्मों में तीन सही हैं। यह प्रश्न जनगणना 2011 के जिला-स्तरीय जनसंख्या घनत्व पर आधारित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 16, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 16",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 16, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q017",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Planning and Development",
+      "canonical_subtopic": "Employment and Skill Development",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_employment_and_skill_development",
+      "question_number": 17,
+      "question_text_hi": "मुख्यमंत्री युवा संबल योजना के संबंध में निम्नलिखित में से कौन-सा कथन असंगत है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "किसी सरकारी विभाग में कम-से-कम छह माह का कौशल प्रशिक्षण प्राप्त करना।"
+        },
+        {
+          "key": "2",
+          "text": "पुरुषों को ₹4,000 मासिक बेरोजगारी भत्ता।"
+        },
+        {
+          "key": "3",
+          "text": "दिव्यांग एवं ट्रांसजेंडर को ₹4,500 मासिक बेरोजगारी भत्ता।"
+        },
+        {
+          "key": "4",
+          "text": "यह भत्ता दो वर्ष तक या रोजगार मिलने तक दिया जाता है।"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — किसी सरकारी विभाग में कम-से-कम छह माह का कौशल प्रशिक्षण प्राप्त करना।",
+      "explanation_hi": "मॉडल कुंजी के अनुसार विकल्प 1 असंगत कथन है। योजना की पात्रता, प्रशिक्षण और भत्ता-राशि समय के साथ बदल सकती है; इसे परीक्षा-तिथि के संदर्भ में पढ़ें।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 17, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 17",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 17, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q018",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Energy and Infrastructure",
+      "canonical_subtopic": "Solar Energy",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_solar_energy",
+      "question_number": 18,
+      "question_text_hi": "हाल ही में प्रारम्भ हुई गोरबिया सौर परियोजना को विकसित करने वाली कंपनी कौन-सी है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ल्यूमिनस एनर्जी"
+        },
+        {
+          "key": "2",
+          "text": "अडानी ग्रीन एनर्जी"
+        },
+        {
+          "key": "3",
+          "text": "सुजलॉन एनर्जी"
+        },
+        {
+          "key": "4",
+          "text": "जेल़ेस्ट्रा इंडिया"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जेल़ेस्ट्रा इंडिया",
+      "explanation_hi": "मॉडल कुंजी के अनुसार गोरबिया सौर परियोजना का विकासकर्ता जेल़ेस्ट्रा इंडिया है। परियोजना और कंपनी-संबंध की स्वतंत्र पुष्टि शेष है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 18, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 18",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 18, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q019",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Minerals and Industry",
+      "canonical_subtopic": "Agro-based Industries",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_agro_based_industries",
+      "question_number": 19,
+      "question_text_hi": "निम्नलिखित में से कौन-से RIICO द्वारा स्थापित एग्रो फूड पार्क हैं? सही उत्तर चुनिए— (A) कोटा (B) जोधपुर (C) श्रीगंगानगर (D) अजमेर।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सभी चार"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A), (B), (C)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) तथा (C)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (D)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (A), (B), (C)",
+      "explanation_hi": "कुंजी के अनुसार कोटा, जोधपुर और श्रीगंगानगर के स्थान सही हैं; अजमेर वाला युग्म सही नहीं है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 19, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 19",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 19, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q020",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Climate Regions",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_climate_regions",
+      "question_number": 20,
+      "question_text_hi": "निम्नलिखित में से किस जिले में जुलाई का औसत अधिकतम तापमान सबसे कम अंकित किया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयपुर"
+        },
+        {
+          "key": "2",
+          "text": "सीकर"
+        },
+        {
+          "key": "3",
+          "text": "चित्तौड़गढ़"
+        },
+        {
+          "key": "4",
+          "text": "अजमेर"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — चित्तौड़गढ़",
+      "explanation_hi": "मॉडल कुंजी के अनुसार दिए गए चार स्थानों में जुलाई का औसत अधिकतम तापमान चित्तौड़गढ़ में सबसे कम है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 20, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 20",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 20, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q021",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Agriculture and Resources",
+      "canonical_subtopic": "Major Crops",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
+      "question_number": 21,
+      "question_text_hi": "निम्नलिखित में से किस कृषि-जलवायु प्रदेश की मुख्य खरीफ फसल बाजरा नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "III-B"
+        },
+        {
+          "key": "2",
+          "text": "I-C"
+        },
+        {
+          "key": "3",
+          "text": "I-B"
+        },
+        {
+          "key": "4",
+          "text": "I-A"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — I-B",
+      "explanation_hi": "कुंजी के अनुसार सही क्षेत्र I-B है। प्रश्न राजस्थान के कृषि-जलवायु क्षेत्रों में खरीफ फसलों के वितरण पर आधारित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 21, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 21",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 21, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q022",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Location and Physical Features",
+      "canonical_subtopic": "Eastern Plains",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_eastern_plains",
+      "question_number": 22,
+      "question_text_hi": "राजस्थान में ‘उत्खात स्थलाकृति’ (Badland Topography) मुख्यतः कहाँ मिलती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अरावली पर्वतीय प्रदेश"
+        },
+        {
+          "key": "2",
+          "text": "पश्चिमी मरुस्थलीय प्रदेश"
+        },
+        {
+          "key": "3",
+          "text": "पूर्वी मैदानी प्रदेश"
+        },
+        {
+          "key": "4",
+          "text": "दक्षिणी-पूर्वी पठार प्रदेश"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पूर्वी मैदानी प्रदेश",
+      "explanation_hi": "बैडलैण्ड स्थलाकृति का प्रमुख विकास पूर्वी मैदानी प्रदेश के अपरदित भागों में होता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 22, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 22",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 22, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q023",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Natural Vegetation",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "question_number": 23,
+      "question_text_hi": "भारत की वन स्थिति रिपोर्ट 2023 के अनुसार सीकर, उदयपुर, अलवर और बारां जिलों में 2021 से 2023 के बीच कितने जिलों के वनावरण प्रतिशत में ऋणात्मक परिवर्तन हुआ?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल एक"
+        },
+        {
+          "key": "2",
+          "text": "केवल तीन"
+        },
+        {
+          "key": "3",
+          "text": "केवल दो"
+        },
+        {
+          "key": "4",
+          "text": "सभी चार"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल एक",
+      "explanation_hi": "मॉडल कुंजी के अनुसार सूची के चार जिलों में से केवल एक जिले में वनावरण घटा। जिला-वार परिवर्तन को ISFR 2023 की मूल तालिका से स्वतंत्र रूप से सत्यापित करना शेष है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 23, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 23",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 23, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q024",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Minerals and Industry",
+      "canonical_subtopic": "Industrial Areas",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "question_number": 24,
+      "question_text_hi": "निम्नलिखित युग्मों पर विचार कीजिए— (A) मेवाड़ शुगर मिल्स—भूपालसागर (B) राजस्थान टेक्सटाइल्स—गुलाबपुरा (C) स्टेट वूल मिल्स—अलवर (D) श्री गोपाल इंडस्ट्रीज—कोटा। उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल एक"
+        },
+        {
+          "key": "2",
+          "text": "केवल दो"
+        },
+        {
+          "key": "3",
+          "text": "सभी चार"
+        },
+        {
+          "key": "4",
+          "text": "केवल तीन"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल दो",
+      "explanation_hi": "कुंजी के अनुसार चार उद्योग-स्थान युग्मों में दो सही हैं। प्रत्येक औद्योगिक इकाई के स्थान की स्वतंत्र जाँच आवश्यक है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 24, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 24",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 24, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q025",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Agriculture and Resources",
+      "canonical_subtopic": "Non-Metallic Minerals",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_non_metallic_minerals",
+      "question_number": 25,
+      "question_text_hi": "सूची-I के खनिजों को सूची-II के खनन क्षेत्रों से सुमेलित कीजिए— (A) ऐसबेस्टस (B) अभ्रक (C) जिप्सम (D) रॉक फॉस्फेट; (i) जमसर (ii) काचरवाड़ा (iii) खेरवाड़ा (iv) सलोपाट।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)",
+      "explanation_hi": "मॉडल कुंजी में विकल्प 4 सही माना गया है। यह राजस्थान के खनिजों और उनके प्राप्ति-स्थानों का मिलान है; स्वतंत्र तथ्य-जाँच लंबित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 25, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 25",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 25, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q026",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Population and Human Geography",
+      "canonical_subtopic": "Census 2011 Basics",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "question_number": 26,
+      "question_text_hi": "2011 की जनगणना में निम्नलिखित में से किस जिले की कुल जनसंख्या में ग्रामीण जनसंख्या का प्रतिशत सबसे अधिक था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "डूंगरपुर"
+        },
+        {
+          "key": "2",
+          "text": "बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "प्रतापगढ़"
+        },
+        {
+          "key": "4",
+          "text": "बाँसवाड़ा"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — डूंगरपुर",
+      "explanation_hi": "जनगणना 2011 के संदर्भ में दिए गए विकल्पों में डूंगरपुर का ग्रामीण जनसंख्या अनुपात सबसे अधिक माना गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 26, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 26",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 26, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=6",
+      "pdf_page": 6,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q027",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Lakes, Dams and Canals",
+      "canonical_subtopic": "Other Saline Lakes",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_saline_lakes",
+      "question_number": 27,
+      "question_text_hi": "राजस्थान की खारे पानी की झीलों का पश्चिम से पूर्व की ओर सही क्रम कौन-सा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कावोद – डीडवाना – रेवासा"
+        },
+        {
+          "key": "2",
+          "text": "रेवासा – कावोद – डीडवाना"
+        },
+        {
+          "key": "3",
+          "text": "डीडवाना – कावोद – रेवासा"
+        },
+        {
+          "key": "4",
+          "text": "डीडवाना – रेवासा – कावोद"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कावोद – डीडवाना – रेवासा",
+      "explanation_hi": "पश्चिम से पूर्व का सही क्रम कावोद, डीडवाना और रेवासा है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 27, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 27",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 27, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q028",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Natural Vegetation",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "question_number": 28,
+      "question_text_hi": "राजस्थान वन विभाग की प्रशासनिक रिपोर्ट 2024–25 के अनुसार वर्ष 2023 में राजस्थान के कुल वन क्षेत्र में अवर्गीकृत वनों का प्रतिशत कितना था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "5.40%"
+        },
+        {
+          "key": "2",
+          "text": "7.36%"
+        },
+        {
+          "key": "3",
+          "text": "6.40%"
+        },
+        {
+          "key": "4",
+          "text": "16.40%"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 6.40%",
+      "explanation_hi": "कुंजी के अनुसार अवर्गीकृत वन क्षेत्र का अनुपात 6.40% था। यह वर्ष 2023 का आँकड़ा है, इसे स्थायी वर्तमान प्रतिशत न समझें।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 28, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 28",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 28, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q029",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Rivers and Drainage",
+      "canonical_subtopic": "River Basin Classification",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "question_number": 29,
+      "question_text_hi": "निम्नलिखित नदियों—ऊजड़ (A), सागी (B), मोरेन (C) और सेई (D)—में से कौन-सी अरब सागर अपवाह तंत्र से संबंधित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B) और (C)"
+        },
+        {
+          "key": "4",
+          "text": "(B), (C) एवं (D)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (B), (C) एवं (D)",
+      "explanation_hi": "मॉडल कुंजी के अनुसार सागी, मोरेन और सेई नदियाँ अरब सागर अपवाह से संबंधित हैं। नदी-बेसिन मानचित्र से स्वतंत्र पुष्टि शेष है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 29, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 29",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 29, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q030",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "National Parks and Sanctuaries",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries",
+      "question_number": 30,
+      "question_text_hi": "मानसा माता संरक्षण रिजर्व राजस्थान के किस जिले में स्थित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चूरू"
+        },
+        {
+          "key": "2",
+          "text": "सीकर"
+        },
+        {
+          "key": "3",
+          "text": "अलवर"
+        },
+        {
+          "key": "4",
+          "text": "झुंझुनूं"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — झुंझुनूं",
+      "explanation_hi": "मानसा माता संरक्षण रिजर्व झुंझुनूं जिले में स्थित है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 30, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 30",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 30, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q031",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Public Institutions and Service Facilities",
+      "canonical_subtopic": "Postal and Institutional Initiatives",
+      "concept_id": "catalog.rajasthan_current_affairs_public_institutions_and_service_facilities",
+      "question_number": 31,
+      "question_text_hi": "हाल ही में राजस्थान के पहले Gen-Z थीम पर पुनर्विकसित डाकघर का उद्घाटन किस संस्थान में किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एम्स, जोधपुर"
+        },
+        {
+          "key": "2",
+          "text": "आईआईएम, उदयपुर"
+        },
+        {
+          "key": "3",
+          "text": "एमएनआईटी, जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "आईआईटी, जोधपुर"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — आईआईटी, जोधपुर",
+      "explanation_hi": "मॉडल कुंजी के अनुसार यह पहल आईआईटी जोधपुर में हुई थी। यह दिसंबर 2025 की संस्थागत पहल है; concept Phase 6.57 taxonomy seed की प्रतीक्षा में है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 31, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 31",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 31, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "PHASE_6_57_TAXONOMY_SEED_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q032",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Science and Technology",
+      "canonical_subtopic": "Scientific Awards and Research Fields",
+      "concept_id": "catalog.general_science_scientific_awards_and_research_fields",
+      "question_number": 32,
+      "question_text_hi": "दिसंबर 2025 में ‘राष्ट्रीय विज्ञान पुरस्कार 2025’ प्रदान किए गए। विज्ञान युवा-शांति स्वरूप भटनागर पुरस्कार प्राप्त वैज्ञानिकों (कॉलम-I) एवं उनके शोध क्षेत्रों (कॉलम-II) को सुमेलित कर सही विकल्प चुनिए— (A) अमित कुमार अग्रवाल (B) अंकुर गर्ग (C) श्वेता प्रेम अग्रवाल; (i) गणित एवं कंप्यूटर विज्ञान (ii) अंतरिक्ष विज्ञान एवं प्रौद्योगिकी (iii) भौतिकी।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(ii), (B)-(iii), (C)-(i)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(ii), (C)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(i), (B)-(ii), (C)-(iii)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A)-(iii), (B)-(ii), (C)-(i)",
+      "explanation_hi": "मॉडल कुंजी के अनुसार अमित कुमार अग्रवाल—भौतिकी, अंकुर गर्ग—अंतरिक्ष विज्ञान एवं प्रौद्योगिकी तथा श्वेता प्रेम अग्रवाल—गणित एवं कंप्यूटर विज्ञान से संबंधित हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 32, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 32",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 32, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "PHASE_6_57_TAXONOMY_SEED_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q034",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Planning and Development",
+      "canonical_subtopic": "Health Services and Arogya Scheme",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_health_services_and_arogya",
+      "question_number": 34,
+      "question_text_hi": "राजस्थान में राष्ट्रीय स्वास्थ्य मिशन के तहत निःशुल्क जाँचों के लिए हब-एवं-स्पोक मॉडल लागू किया जा रहा है। कथनों पर विचार कीजिए— (A) राज्य में 52 मदर लैब, 127 हब लैब एवं 1,633 स्पोक चिन्हित किए गए हैं। (B) 18 दिसंबर 2025 को राज्य में 10 मदर लैब एवं 257 स्पोक का शुभारंभ किया गया।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन (A) सत्य है।"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (B) सत्य है।"
+        },
+        {
+          "key": "3",
+          "text": "कथन (A) और (B) दोनों सत्य हैं।"
+        },
+        {
+          "key": "4",
+          "text": "कथन (A) और (B) दोनों असत्य हैं।"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कथन (A) और (B) दोनों असत्य हैं।",
+      "explanation_hi": "मॉडल कुंजी में दोनों कथन असत्य माने गए हैं। यह NHM की प्रयोगशाला-संरचना से संबंधित समय-विशिष्ट कार्यक्रम है; मूल विभागीय आदेश से आँकड़ों की जाँच बाकी है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 34, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 34",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 34, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q035",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Tourism and Services",
+      "canonical_subtopic": "Tourism Economy",
+      "concept_id": "catalog.rajasthan_economy_tourism_and_services_tourism_economy",
+      "question_number": 35,
+      "question_text_hi": "राजस्थान फिल्म पर्यटन प्रोत्साहन नीति–2025 के अनुसार, यदि किसी वृत्तचित्र का न्यूनतम 50% स्क्रीन समय राजस्थान की आउटडोर लोकेशन को दिया जाता है, तो सब्सिडी की राशि क्या होगी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजस्थान में हुए कॉस्ट ऑफ प्रोडक्शन (COP) का 10% या ₹0.5 करोड़, जो भी कम हो।"
+        },
+        {
+          "key": "2",
+          "text": "राजस्थान में हुए कॉस्ट ऑफ प्रोडक्शन (COP) का 50% या ₹2.5 करोड़, जो भी कम हो।"
+        },
+        {
+          "key": "3",
+          "text": "राजस्थान में हुए कॉस्ट ऑफ प्रोडक्शन (COP) का 20% या ₹1.0 करोड़, जो भी कम हो।"
+        },
+        {
+          "key": "4",
+          "text": "राजस्थान में हुए कॉस्ट ऑफ प्रोडक्शन (COP) का 30% या ₹1.5 करोड़, जो भी कम हो।"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राजस्थान में हुए कॉस्ट ऑफ प्रोडक्शन (COP) का 30% या ₹1.5 करोड़, जो भी कम हो।",
+      "explanation_hi": "मॉडल कुंजी विकल्प 4 बताती है—राजस्थान में हुए उत्पादन-खर्च का 30% या ₹1.5 करोड़, जो कम हो। नीति की शर्तें मूल नीति-पाठ से स्वतंत्र रूप से सत्यापित की जानी हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 35, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 35",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 35, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q036",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Fairs and Festivals",
+      "canonical_subtopic": "Other Major Fairs",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs",
+      "question_number": 36,
+      "question_text_hi": "दिसंबर 2025 में मारवाड़ महोत्सव का आयोजन निम्नलिखित में से किस स्थान पर किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "काकीनाडा, आंध्र प्रदेश"
+        },
+        {
+          "key": "2",
+          "text": "सलेम, तमिलनाडु"
+        },
+        {
+          "key": "3",
+          "text": "संबलपुर, ओडिशा"
+        },
+        {
+          "key": "4",
+          "text": "बेंगलुरु, कर्नाटक"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — संबलपुर, ओडिशा",
+      "explanation_hi": "कुंजी के अनुसार आयोजन संबलपुर, ओडिशा में हुआ था। इसका concept Phase 6.57 की प्रस्तावित taxonomy में है और अभी seed नहीं है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 36, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 36",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 36, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "PHASE_6_57_TAXONOMY_SEED_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q037",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Planning and Development",
+      "canonical_subtopic": "State Planning",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_state_planning",
+      "question_number": 37,
+      "question_text_hi": "दिसंबर 2025 में राजस्थान सरकार के दो वर्ष पूर्ण होने पर जयपुर में आयोजित राज्य स्तरीय प्रदर्शनी की थीम क्या थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नव पहल, सर्वांगीण विकास – सशक्त राजस्थान, प्यारा राजस्थान"
+        },
+        {
+          "key": "2",
+          "text": "नव उत्थान, नवाचार – बढ़ता राजस्थान, सशक्त राजस्थान"
+        },
+        {
+          "key": "3",
+          "text": "नव अनुसंधान, नई पहचान – हमारा राजस्थान, सर्वश्रेष्ठ राजस्थान"
+        },
+        {
+          "key": "4",
+          "text": "नव उत्थान, नई पहचान – एक विकसित राजस्थान, हमारा राजस्थान"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नव उत्थान, नई पहचान – एक विकसित राजस्थान, हमारा राजस्थान",
+      "explanation_hi": "मॉडल कुंजी के अनुसार प्रदर्शनी की थीम ‘नव उत्थान, नई पहचान – एक विकसित राजस्थान, हमारा राजस्थान’ थी।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 37, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 37",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 37, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q038",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Rajasthan Current Affairs",
+      "canonical_topic": "Industry and Advisory Appointments",
+      "canonical_subtopic": "Industrial Leaders and Advisory Bodies",
+      "concept_id": "catalog.rajasthan_current_affairs_industry_and_advisory_appointments",
+      "question_number": 38,
+      "question_text_hi": "हाल ही में राजस्थान के किस उद्योगपति को क्षेत्रीय प्रत्यक्ष कर सलाहकार समिति का सदस्य नियुक्त किया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "के.एल. जैन"
+        },
+        {
+          "key": "2",
+          "text": "अजय डाटा"
+        },
+        {
+          "key": "3",
+          "text": "अशोक पाटनी"
+        },
+        {
+          "key": "4",
+          "text": "अजय चौधरी"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — के.एल. जैन",
+      "explanation_hi": "मॉडल कुंजी में के.एल. जैन सही उत्तर हैं। नियुक्ति की आधिकारिक अधिसूचना और taxonomy seed की जाँच शेष है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 38, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 38",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 38, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "PHASE_6_57_TAXONOMY_SEED_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q039",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Environment and Space",
+      "canonical_subtopic": "Space Missions Basics",
+      "concept_id": "catalog.general_science_environment_and_space_space_missions_basics",
+      "question_number": 39,
+      "question_text_hi": "दिसंबर 2025 में इसरो के एलवीएम3-एम6 यान द्वारा ब्लूबर्ड ब्लॉक-2 उपग्रह को प्रक्षेपित किया गया। यह उपग्रह किस देश का है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नाइजीरिया"
+        },
+        {
+          "key": "2",
+          "text": "कनाडा"
+        },
+        {
+          "key": "3",
+          "text": "अमेरिका"
+        },
+        {
+          "key": "4",
+          "text": "फ्रांस"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अमेरिका",
+      "explanation_hi": "ब्लूबर्ड ब्लॉक-2 अमेरिकी कंपनी AST SpaceMobile का उपग्रह है, इसलिए संयुक्त राज्य अमेरिका सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 39, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 39",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 39, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q040",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Science and Technology",
+      "canonical_subtopic": "Science Museums and Public Engagement",
+      "concept_id": "catalog.general_science_science_museums_and_public_engagement",
+      "question_number": 40,
+      "question_text_hi": "दिसंबर 2025 में राष्ट्रीय विज्ञान संग्रहालय परिषद् को दो प्रतिष्ठित PRSI राष्ट्रीय पुरस्कार 2025 प्रदान किए गए। विचार कीजिए— (A) एक पुरस्कार ‘हर घर संग्रहालय’ पहल के लिए कॉर्पोरेट अभियान श्रेणी में सोशल मीडिया के सर्वोत्तम उपयोग हेतु दिया गया। (B) दूसरा पुरस्कार विशेष/प्रतिष्ठित प्रकाशन श्रेणी के अंतर्गत ‘अपशिष्ट से कला’ प्रकाशन के लिए दिया गया।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कथन (A) और (B) दोनों असत्य हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (B) सत्य है।"
+        },
+        {
+          "key": "3",
+          "text": "कथन (A) और (B) दोनों सत्य हैं।"
+        },
+        {
+          "key": "4",
+          "text": "केवल कथन (A) सत्य है।"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कथन (A) और (B) दोनों सत्य हैं।",
+      "explanation_hi": "मॉडल कुंजी के अनुसार दोनों कथन सत्य हैं। ‘हर घर संग्रहालय’ पहल और ‘अपशिष्ट से कला’ प्रकाशन के लिए मिले पुरस्कारों के सटीक वर्गों की स्वतंत्र पुष्टि बाकी है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, प्रश्न 40, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 40",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 40, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=10",
+      "pdf_page": 10,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "PHASE_6_57_TAXONOMY_SEED_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
