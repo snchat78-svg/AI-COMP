@@ -1,3 +1,17 @@
+## 2026-12-22 — SR-6 to SR-10 source-intake audit (Phase 6.56)
+
+- Reconciled live `main` HEAD `0c24851435dde5a19b5195c8d993aaaf450573dc`. Open PRs #129, #145 and #146 were inspected for awareness only; no branch or PR lane was used.
+- The committed tracker `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv` contains exactly **600 numbered appearances**: SR-6 100, SR-7 100, SR-8 150, SR-9 150, SR-10 100. IDs are unique and each paper's numbering is contiguous. The 600 rows are an intake tracker, not 600 transcribed Hindi questions.
+- Tracker audit: all 600 rows remain `NEEDS_REVIEW`; all have blank `pdf_page`; all stem transcriptions, four Hindi options, Hindi explanations and canonical topic mappings are pending; answer status is model-key-only/final-key check pending. No row is eligible for verified Previous Exam.
+- Exception: SR-8 has a separately staged 130-row local review-only candidate set (Q1–Q130) and an official final-key record; Q131–Q150 are not imported. The existing test `tests/test_gk20dec_sr6_sr10_tracker.py` asserts 600 tracker rows, contiguous numbering, SR-8 Q1–Q130 candidate import and final-key consistency. These are candidate records, not independently reviewed verified PYQs.
+- Source-text persistence workflow [#50834137586](https://github.com/snchat78-svg/AI-COMP/actions/runs/50834137586) succeeded; its artifact was consumed by the persistence job and no run artifact remains listed. Exact-HEAD test workflow [#50834137729](https://github.com/snchat78-svg/AI-COMP/actions/runs/50834137729) succeeded (pytest and API container image build). The job summary does not expose a reliable test count. No exact-HEAD Flutter workflow or APK was verified for this tracker-only commit.
+- The latest tracker commit is [0c248514](https://github.com/snchat78-svg/AI-COMP/commit/0c24851435dde5a19b5195c8d993aaaf450573dc). No learner app, verified-history API, production DB, migration, key status, or review state was changed in this audit.
+- Phase states remain **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED**. The SR-6–SR-10 tracker must not be described as question extraction completion or app-visible PYQs.
+
+**NEXT ACTION:** use the persisted SR-6–SR-10 source-text/page-image material to transcribe and visually verify SR-6 Q1–Q100 first, recording exact PDF page locators, all four Hindi options, final-key evidence, explanations and canonical topic mapping before moving to SR-7. Keep every AI-created row `NEEDS_REVIEW` and outside verified history/Quiz.
+
+---
+
 ## 2026-12-21 — GK 20 Dec SR series candidate intake
 
 - Four supplied source PDFs extracted as 156 pages and 550 question appearances: SR-1 ASO 100; SR-2 Veterinary Officer 150; SR-3 Lecturer Shalakya Tantra 150; SR-4 Lecturer Swasthvritta 150. SR-5 remains missing from `docs/sources/`.
