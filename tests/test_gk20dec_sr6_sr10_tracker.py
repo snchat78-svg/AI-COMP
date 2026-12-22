@@ -219,3 +219,21 @@ def test_sr6_gk_q25_q32_and_q34_q37_are_complete_hindi_review_candidates():
         31: 2, 32: 3, 34: 3, 35: 1, 36: 4, 37: 2,
     }
 
+
+def test_sr6_gk_q38_q40_are_complete_hindi_review_candidates():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr6_gk_q38_40_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    assert asset["candidate_count"] == 3
+    assert {item["question_number"] for item in items} == {38, 39, 40}
+    assert len({item["candidate_id"] for item in items}) == 3
+    assert all(item["concept_id"] and item["canonical_subject"] for item in items)
+    assert all(item["question_text_hi"] and item["answer_in_hindi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 and item["explanation_hi"] for item in items)
+    assert all(item["pdf_page"] == 14 for item in items)
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {38: 4, 39: 4, 40: 3}
+    assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL" for item in items)
+
