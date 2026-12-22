@@ -1,3 +1,15 @@
+## 2026-12-22 — Phase 6.56 SR-9 GK candidate batch
+
+- Implementation commit: [8f1a54934e681beba056c016b1bbacb6732d6d05](https://github.com/snchat78-svg/AI-COMP/commit/8f1a54934e681beba056c016b1bbacb6732d6d05). Added 39 SR-9 Rajasthan GK review-only MCQs (Q1–Q32, Q34–Q40), with four Hindi options, model-key answer, Hindi explanation drafts, exam references, PDF page locators, source SHA and topic/subtopic mappings.
+- Corrected SR-9 section split to 40 Rajasthan GK + 110 Chemistry (Q41–Q150). Updated the 600-row tracker and source manifest.
+- Flutter loader/pubspec/tests and backend tracker regression updated; local review-candidate loader total is now 419. All new rows remain NEEDS_REVIEW; no final-key verification, independent review, DB writes, migrations, verified-PYQ or Quiz promotion.
+- Exact-head CI is pending; record tests and APK only after their exact commit SHA is verified.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** process SR-9 Chemistry Q41–Q50 as the next 10-question Science batch.
+
+---
+
 ## 2026-12-22 — SR-6 to SR-10 source-intake audit (Phase 6.56)
 
 - Reconciled live `main` HEAD `0c24851435dde5a19b5195c8d993aaaf450573dc`. Open PRs #129, #145 and #146 were inspected for awareness only; no branch or PR lane was used.

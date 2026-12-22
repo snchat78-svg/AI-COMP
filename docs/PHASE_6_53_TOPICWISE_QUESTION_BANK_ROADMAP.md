@@ -1,3 +1,16 @@
+## 2026-12-22 — SR-9 Rajasthan GK Q1–Q40 candidate batch (Phase 6.56)
+
+- Main-only implementation: [8f1a54934e681beba056c016b1bbacb6732d6d05](https://github.com/snchat78-svg/AI-COMP/commit/8f1a54934e681beba056c016b1bbacb6732d6d05).
+- Added 39 topic-mapped, review-only candidate questions for SR-9 Q1–Q32 and Q34–Q40, each with four Hindi options, model-key answer, Hindi explanation draft, exam and page references, source SHA-256, and canonical topic/subtopic IDs. Q33 (India–Oman CEPA) remains in the inventory but is not in the current requested scope.
+- Corrected the SR-9 section boundary from the erroneous 50/100 to **40 Rajasthan GK + 110 Chemistry** (Q41–Q150). Manifest and tracker were updated in the implementation commit.
+- Candidate loader aggregate is 419; mobile and Python regression tests cover the new batch and split. All 39 records remain NEEDS_REVIEW, candidate-only, no live database, verified-history or Quiz promotion. Final key and independent review remain outstanding.
+- Phase state: 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED at official-source operational reachability.
+- Full batch audit: [RPSC Junior Chemist SR-9 GK Q1–Q40](RPSC_JUNIOR_CHEMIST_2025_GK_Q1_40_TOPICWISE_CANDIDATES.md).
+
+**NEXT ACTION:** extract SR-9 Chemistry Q41–Q50 as the next 10-question Science batch using page-image evidence and model-key-only status.
+
+---
+
 ## 2026-12-22 — SR-6 to SR-10 source-intake audit (Phase 6.56)
 
 - Reconciled live `main` HEAD `0c24851435dde5a19b5195c8d993aaaf450573dc`. Open PRs #129, #145 and #146 were inspected for awareness only; no branch or PR lane was used.
