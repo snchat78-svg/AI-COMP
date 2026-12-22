@@ -67,7 +67,7 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
 
     sr6 = [row for row in _rows() if row["source_id"] == "SR-6"]
     assert {int(row["question_number"]) for row in sr6 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 41))
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr6 if int(row["question_number"]) >= 11)
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr6 if int(row["question_number"]) >= 41)
     other_sources = [row for row in _rows() if row["source_id"] in {"SR-7", "SR-10"}]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in other_sources)
 
