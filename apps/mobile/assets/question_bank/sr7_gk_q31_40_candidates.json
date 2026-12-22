@@ -1,0 +1,796 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR7-GK-Q31-40",
+  "description": "SR-7 Senior Teacher Group-A GK Q31-Q40; ten Hindi four-option review-only candidates with source pages, model-key answers and explanations. Q31 and Q39 retain explicit answer-key/source discrepancy notes.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_pdf_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+    "url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+    "note": "RPSC-issued model key dated 28-07-2026; final-key reconciliation and independent review remain pending. Q31 and Q39 flagged for fact/key reconciliation."
+  },
+  "omissions_policy": "Fifth OMR bubble 'Question not attempted' is not a content option.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q031",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "State Government",
+      "canonical_subtopic": "Governor and Rajpramukh",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "question_number": 31,
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए। (I) राजस्थान के राज्यपाल का पूर्ववर्ती पद राजप्रमुख था। (II) राजस्थान में राज्यपाल का पद 7वें संविधान संशोधन द्वारा सृजित किया गया था। (III) हुकुम सिंह राष्ट्रपति द्वारा राजस्थान के राज्यपाल नियुक्त किए जाने वाले प्रथम व्यक्ति थे। सही कथन चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (I) और (II) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "(I), (II) और (III) सभी सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (II) और (III) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (I) और (III) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (I) and (II)"
+        },
+        {
+          "key": "2",
+          "text": "All (I), (II) and (III)"
+        },
+        {
+          "key": "3",
+          "text": "Only (II) and (III)"
+        },
+        {
+          "key": "4",
+          "text": "Only (I) and (III)"
+        }
+      ],
+      "original_question_text_en": "Consider statements: (I) The predecessor post of Governor of Rajasthan was Rajpramukh. (II) The post of Governor of Rajasthan was created through the 7th Constitutional Amendment. (III) Hukum Singh was the first person appointed Governor of Rajasthan by the President.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल (I) और (III) सही हैं",
+      "explanation_hi": "**तथ्य-जाँच चेतावनी:** RPSC मॉडल-कुंजी विकल्प 4 बताती है, लेकिन राजस्थान राजभवन के आधिकारिक इतिहास के अनुसार राजस्थान के प्रथम राज्यपाल गुरुमुख निहाल सिंह थे, हुकुम सिंह नहीं। उसी आधिकारिक इतिहास में राजप्रमुख संस्था के 7वें संशोधन से समाप्त होने की पुष्टि है। इसलिए कथन (III) मॉडल-कुंजी से टकराता है; अंतिम उत्तर की स्वतंत्र पुष्टि लंबित रखें।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 31, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 31",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 7, प्रश्न 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
+      "pdf_page": 7,
+      "answer_review_flag": "MODEL_KEY_CONFLICT_WITH_RAJASTHAN_LOKBHAVAN_OFFICIAL_HISTORY",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q032",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Local Self-Government",
+      "canonical_subtopic": "Municipalities and Article 243T",
+      "concept_id": "catalog.indian_polity_local_self_government_panchayati_raj",
+      "question_number": 32,
+      "question_text_hi": "भारतीय संविधान का अनुच्छेद 243T किससे संबंधित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राज्य निर्वाचन आयोग की शक्तियाँ"
+        },
+        {
+          "key": "2",
+          "text": "नगरपालिकाओं की वित्तीय व्यवस्था"
+        },
+        {
+          "key": "3",
+          "text": "नगरपालिकाओं की अवधि"
+        },
+        {
+          "key": "4",
+          "text": "नगरपालिकाओं में सीटों का आरक्षण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Powers of State Election Commission"
+        },
+        {
+          "key": "2",
+          "text": "Municipal financial system"
+        },
+        {
+          "key": "3",
+          "text": "Duration of municipalities"
+        },
+        {
+          "key": "4",
+          "text": "Reservation of seats in municipalities"
+        }
+      ],
+      "original_question_text_en": "Article 243T of the Constitution of India deals with —",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नगरपालिकाओं में सीटों का आरक्षण",
+      "explanation_hi": "अनुच्छेद 243T नगरपालिकाओं में अनुसूचित जातियों, अनुसूचित जनजातियों और महिलाओं के लिए सीटों के आरक्षण से संबंधित है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 32, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 32",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 8, प्रश्न 32",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q033",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Constitutional and Statutory Bodies",
+      "canonical_subtopic": "Rajasthan Lokayukta",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_lokayukta",
+      "question_number": 33,
+      "question_text_hi": "राजस्थान लोकायुक्त तथा उप-लोकायुक्त अधिनियम, 1973 कब से प्रभावी हुआ?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "3 फरवरी 1973"
+        },
+        {
+          "key": "2",
+          "text": "26 मार्च 1973"
+        },
+        {
+          "key": "3",
+          "text": "6 जनवरी 1973"
+        },
+        {
+          "key": "4",
+          "text": "1 जनवरी 1973"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "03 February 1973"
+        },
+        {
+          "key": "2",
+          "text": "26 March 1973"
+        },
+        {
+          "key": "3",
+          "text": "06 January 1973"
+        },
+        {
+          "key": "4",
+          "text": "01 January 1973"
+        }
+      ],
+      "original_question_text_en": "When did the Rajasthan Lokayukta and Up-Lokayuktas Act come into force?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 3 फरवरी 1973",
+      "explanation_hi": "अधिनियम की धारा 1(3) में स्पष्ट है कि इसे 3 फरवरी 1973 से प्रभावी माना जाएगा। 26 मार्च 1973 अधिनियम की स्वीकृति/प्रकाशन से संबंधित तिथि है, प्रभावी होने की तिथि नहीं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 33, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 33",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 8, प्रश्न 33",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q034",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Constitutional and Statutory Bodies",
+      "canonical_subtopic": "Rajasthan State Commission for Women",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission",
+      "question_number": 34,
+      "question_text_hi": "राजस्थान राज्य महिला आयोग के संदर्भ में निम्न कथनों पर विचार कीजिए। (i) अधिनियम की धारा 3(2) के अनुसार आयोग में अध्यक्ष और सदस्य सचिव सहित चार अन्य सदस्य होंगे। (ii) सदस्यों में एक-एक महिला अनुसूचित जाति, अनुसूचित जनजाति, अन्य पिछड़ा वर्ग और सामान्य वर्ग से होगी। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "न तो (i) और न ही (ii) सही है"
+        },
+        {
+          "key": "2",
+          "text": "(i) और (ii) दोनों सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) सही है"
+        },
+        {
+          "key": "4",
+          "text": "केवल (ii) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Neither (i) nor (ii)"
+        },
+        {
+          "key": "2",
+          "text": "Both (i) and (ii)"
+        },
+        {
+          "key": "3",
+          "text": "Only (i)"
+        },
+        {
+          "key": "4",
+          "text": "Only (ii)"
+        }
+      ],
+      "original_question_text_en": "Consider statements about Rajasthan State Commission for Women: (i) Section 3(2) says the Commission has a Chairperson and four other members apart from the Member Secretary. (ii) Its members include one woman each from SC, ST, OBC and General categories.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — न तो (i) और न ही (ii) सही है",
+      "explanation_hi": "राजस्थान राज्य महिला आयोग अधिनियम, 1999 की धारा 3(2) के अनुसार अध्यक्ष के अलावा अधिकतम चार सदस्य होते हैं, जिनमें सदस्य सचिव भी शामिल है—चार अतिरिक्त सदस्य नहीं। साथ ही आरक्षण प्रावधान में एक सदस्य महिला अनुसूचित जाति **या** अनुसूचित जनजाति से तथा एक अन्य पिछड़ा वर्ग से होना चाहिए; SC, ST और सामान्य वर्ग से एक-एक सदस्य अनिवार्य नहीं है। इसलिए दोनों कथन गलत हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 34, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 34",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 8, प्रश्न 34",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q035",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Constitutional and Statutory Bodies",
+      "canonical_subtopic": "Seventh State Finance Commission",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_finance_commission",
+      "question_number": 35,
+      "question_text_hi": "30 अप्रैल 2026 तक राजस्थान के सातवें राज्य वित्त आयोग में सदस्य सचिव सहित कितने सदस्य थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "4"
+        },
+        {
+          "key": "2",
+          "text": "3"
+        },
+        {
+          "key": "3",
+          "text": "2"
+        },
+        {
+          "key": "4",
+          "text": "1"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "4"
+        },
+        {
+          "key": "2",
+          "text": "3"
+        },
+        {
+          "key": "3",
+          "text": "2"
+        },
+        {
+          "key": "4",
+          "text": "1"
+        }
+      ],
+      "original_question_text_en": "As of 30 April 2026, how many members were there in the Seventh State Finance Commission of Rajasthan, including the Member Secretary?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1",
+      "explanation_hi": "सातवें राज्य वित्त आयोग के गठन संबंधी अधिसूचना में अध्यक्ष अरुण चतुर्वेदी और सदस्य सचिव नरेश कुमार थाक्रल का उल्लेख है; सदस्य सचिव को मिलाकर आयोग में एक सदस्य पद पर व्यक्ति था। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 35, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 35",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 8, प्रश्न 35",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q036",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "State Government",
+      "canonical_subtopic": "State Secretariat",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_secretariat",
+      "question_number": 36,
+      "question_text_hi": "राजस्थान राज्य सचिवालय की स्थापना कब हुई?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1956"
+        },
+        {
+          "key": "2",
+          "text": "1952"
+        },
+        {
+          "key": "3",
+          "text": "1950"
+        },
+        {
+          "key": "4",
+          "text": "1949"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1956"
+        },
+        {
+          "key": "2",
+          "text": "1952"
+        },
+        {
+          "key": "3",
+          "text": "1950"
+        },
+        {
+          "key": "4",
+          "text": "1949"
+        }
+      ],
+      "original_question_text_en": "When was the State Secretariat of Rajasthan established?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1949",
+      "explanation_hi": "राजस्थान राज्य सचिवालय की स्थापना 1949 में राज्य के एकीकरण के प्रारंभिक प्रशासनिक ढाँचे के साथ हुई मानी जाती है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 36, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 36",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 8, प्रश्न 36",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q037",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Important Personalities",
+      "canonical_subtopic": "Former Chief Ministers and Memoirs",
+      "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+      "question_number": 37,
+      "question_text_hi": "‘From Margin to Mainstream: Memoirs’ पुस्तक राजस्थान के किस पूर्व मुख्यमंत्री से संबंधित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अशोक गहलोत"
+        },
+        {
+          "key": "2",
+          "text": "जगन्नाथ पहाड़िया"
+        },
+        {
+          "key": "3",
+          "text": "शिवचरण माथुर"
+        },
+        {
+          "key": "4",
+          "text": "हरिदेव जोशी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ashok Gehlot"
+        },
+        {
+          "key": "2",
+          "text": "Jagannath Pahadia"
+        },
+        {
+          "key": "3",
+          "text": "Shiv Charan Mathur"
+        },
+        {
+          "key": "4",
+          "text": "Haridev Joshi"
+        }
+      ],
+      "original_question_text_en": "The book 'From Margin to Mainstream: Memoirs' is associated with which former Chief Minister of Rajasthan?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जगन्नाथ पहाड़िया",
+      "explanation_hi": "प्रश्न की RPSC मॉडल-कुंजी के अनुसार ‘From Margin to Mainstream: Memoirs’ राजस्थान के पूर्व मुख्यमंत्री जगन्नाथ पहाड़िया से संबंधित है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 37, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 37",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 8, प्रश्न 37",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q038",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Legislative Assembly",
+      "canonical_subtopic": "Standing Committees",
+      "concept_id": "catalog.rajasthan_polity_and_administration_legislature",
+      "question_number": 38,
+      "question_text_hi": "राजस्थान विधानसभा की निम्नलिखित स्थायी समितियों में से कौन-सी वित्तीय समिति नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्राक्कलन समिति"
+        },
+        {
+          "key": "2",
+          "text": "लोक उपक्रम समिति"
+        },
+        {
+          "key": "3",
+          "text": "लोक लेखा समिति"
+        },
+        {
+          "key": "4",
+          "text": "सरकारी आश्वासनों पर समिति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Committee on Estimates"
+        },
+        {
+          "key": "2",
+          "text": "Public Undertakings Committee"
+        },
+        {
+          "key": "3",
+          "text": "Public Accounts Committee"
+        },
+        {
+          "key": "4",
+          "text": "Committee on Government Assurances"
+        }
+      ],
+      "original_question_text_en": "Which of the following Standing Committees of the Rajasthan Legislative Assembly is NOT a Financial Committee?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — सरकारी आश्वासनों पर समिति",
+      "explanation_hi": "प्राक्कलन समिति, लोक उपक्रम समिति और लोक लेखा समिति वित्तीय समितियाँ हैं। सरकारी आश्वासनों पर समिति का काम सरकार द्वारा सदन में दिए गए आश्वासनों की प्रगति देखना है, इसलिए यह वित्तीय समिति नहीं है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 38, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 38",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 9, प्रश्न 38",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q039",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Child Rights and Justice",
+      "canonical_subtopic": "Child Secretariat",
+      "concept_id": "catalog.rajasthan_polity_and_administration_child_rights_and_justice",
+      "question_number": 39,
+      "question_text_hi": "राजस्थान उच्च न्यायालय की किशोर न्याय समिति द्वारा वर्ष 2017 में निम्नलिखित में से किन स्थानों पर ‘बाल सचिवालय’ स्थापित किए गए? (i) जोधपुर (ii) जयपुर (iii) अजमेर। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (ii) और (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (ii) और (iii) सभी"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (i) और (ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (ii) and (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (ii) and (iii)"
+        },
+        {
+          "key": "3",
+          "text": "Only (i)"
+        },
+        {
+          "key": "4",
+          "text": "Only (i) and (ii)"
+        }
+      ],
+      "original_question_text_en": "In which of the following places was the Child Secretariat established by the Juvenile Justice Committee of Rajasthan High Court in 2017? (i) Jodhpur (ii) Jaipur (iii) Ajmer.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल (i) और (ii)",
+      "explanation_hi": "RPSC मॉडल-कुंजी विकल्प 4—जोधपुर और जयपुर—बताती है। एक द्वितीयक तैयारी-स्रोत में विकल्प 1 (जयपुर और अजमेर) दिया गया है, इसलिए इस तथ्य को अंतिम कुंजी/आधिकारिक स्रोत से पुनः मिलाना आवश्यक है। इसे review-only रखें।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 39, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 39",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 9, प्रश्न 39",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "MODEL_KEY_CONFLICT_WITH_SECONDARY_SOURCE_REQUIRES_FINAL_CHECK",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q040",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "Rural Development and Panchayati Raj",
+      "canonical_subtopic": "Panchayat Training Centres",
+      "concept_id": "catalog.rajasthan_polity_and_administration_panchayati_raj_training_centres",
+      "question_number": 40,
+      "question_text_hi": "राजस्थान के निम्नलिखित में से किस जिले में पंचायत प्रशिक्षण केंद्र स्थापित नहीं किया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाली"
+        },
+        {
+          "key": "2",
+          "text": "कोटा"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "डूंगरपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pali"
+        },
+        {
+          "key": "2",
+          "text": "Kota"
+        },
+        {
+          "key": "3",
+          "text": "Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Dungarpur"
+        }
+      ],
+      "original_question_text_en": "In which of the following districts of Rajasthan has a Panchayat Training Centre not been established?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पाली",
+      "explanation_hi": "प्रश्न की RPSC मॉडल-कुंजी के अनुसार दिए गए जिलों में पाली में पंचायत प्रशिक्षण केंद्र स्थापित नहीं किया गया था। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 40, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 40",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 9, प्रश्न 40",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=9",
+      "pdf_page": 9,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
