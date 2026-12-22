@@ -745,7 +745,7 @@ class LocalPreviousPaperCandidates {
     final sr9Decoded = jsonDecode(await rootBundle.loadString(_sr9RajasthanGkAssetPath));
     if (sr9Decoded is! Map<String, dynamic> ||
         sr9Decoded['items'] is! List ||
-        sr9Decoded['candidate_count'] != 39 ||
+        sr9Decoded['candidate_count'] != 40 ||
         sr9Decoded['review_status'] != 'NEEDS_REVIEW' ||
         sr9Decoded['live_database_write'] != false ||
         sr9Decoded['previous_year_paper_lane'] !=
@@ -760,11 +760,11 @@ class LocalPreviousPaperCandidates {
         .toList(growable: false);
     const expectedSr9Questions = <int>{
       1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
-      21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40,
+      21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
     };
     final sr9QuestionNumbers = sr9Rows.map((item) => item.questionNumber).toSet();
-    if (sr9Rows.length != 39 ||
-        sr9Rows.map((item) => item.candidateId).toSet().length != 39 ||
+    if (sr9Rows.length != 40 ||
+        sr9Rows.map((item) => item.candidateId).toSet().length != 40 ||
         sr9QuestionNumbers.difference(expectedSr9Questions).isNotEmpty ||
         expectedSr9Questions.difference(sr9QuestionNumbers).isNotEmpty ||
         sr9Rows.any((item) =>
