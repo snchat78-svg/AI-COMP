@@ -69,8 +69,8 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
     assert {int(row["question_number"]) for row in sr6 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 41))
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr6 if int(row["question_number"]) >= 41)
     sr7 = [row for row in _rows() if row["source_id"] == "SR-7"]
-    assert {int(row["question_number"]) for row in sr7 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 21))
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr7 if int(row["question_number"]) >= 21)
+    assert {int(row["question_number"]) for row in sr7 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 31))
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr7 if int(row["question_number"]) >= 31)
     sr10 = [row for row in _rows() if row["source_id"] == "SR-10"]
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10)
 
@@ -297,5 +297,27 @@ def test_sr7_gk_q11_q20_are_complete_hindi_review_candidates():
         11: 2, 12: 3, 13: 4, 14: 1, 15: 1,
         16: 3, 17: 2, 18: 2, 19: 1, 20: 2,
     }
+    assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
+
+
+def test_sr7_gk_q21_q30_are_complete_hindi_review_candidates():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr7_gk_q21_30_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    assert asset["candidate_count"] == 10
+    assert {item["question_number"] for item in items} == set(range(21, 31))
+    assert len({item["candidate_id"] for item in items}) == 10
+    assert all(item["canonical_subject"] and item["concept_id"] for item in items)
+    assert all(item["question_text_hi"] and item["answer_in_hindi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 and item["explanation_hi"] for item in items)
+    assert all(item["pdf_page"] in {6, 7} for item in items)
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {
+        21: 3, 22: 4, 23: 4, 24: 3, 25: 4,
+        26: 3, 27: 1, 28: 1, 29: 2, 30: 2,
+    }
+    q24 = next(item for item in items if item["question_number"] == 24)
+    assert "MODEL_KEY_CONFLICT_WITH_RBSE_REFERENCE" in q24["answer_review_flag"]
     assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
 
