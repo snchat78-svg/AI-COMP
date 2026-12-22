@@ -177,7 +177,10 @@ void main() {
   test('SR-7 GK Q1-Q10 are Hindi four-option RPSC model-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr7 = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-7-Q'))
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-7-Q') &&
+            item.questionNumber >= 1 &&
+            item.questionNumber <= 10)
         .toList();
     const expectedKeys = <int, int>{
       1: 3, 2: 3, 3: 3, 4: 1, 5: 1,
