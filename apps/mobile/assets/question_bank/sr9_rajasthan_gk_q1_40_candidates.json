@@ -2,8 +2,8 @@
   "schema_version": 1,
   "generated_on": "2026-12-22",
   "dataset_id": "GK20DEC26-SR9-RAJASTHAN-GK-Q1-40",
-  "description": "39 Hindi four-option candidates from SR-9 Rajasthan GK Q1-32 and Q34-40. Q33 (India-Oman CEPA) excluded from current scope. All records carry paper/question/page/source provenance and the RPSC model key reference. The model key is provisional, not final.",
-  "candidate_count": 39,
+  "description": "40 Hindi four-option candidates from SR-9 Rajasthan GK Q1-Q40, including Q33 India-Oman CEPA. All records retain paper/question/page/source provenance and the RPSC model-key reference. The model key is provisional, not final.",
+  "candidate_count": 40,
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
   "live_database_write": false,
@@ -44,6 +44,7 @@
       30,
       31,
       32,
+      33,
       34,
       35,
       36,
@@ -52,18 +53,16 @@
       39,
       40
     ],
-    "excluded_question_numbers": [
-      33
-    ],
+    "excluded_question_numbers": [],
     "source_pdf_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2"
   },
   "answer_key": {
     "label": "RPSC Official Model Answer Key — Junior Chemist (PHED), issued 23-02-2026",
     "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
     "status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
-    "note": "Final answer key not located; all keyed choices remain provisional."
+    "note": "RPSC model key issued 23-02-2026; Q33 model-key option 1 matches the Ministry of Commerce release confirming the India-Oman CEPA signing on 18-12-2025. Final-key status remains pending."
   },
-  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option. Q33 asks about India-Oman CEPA and is outside the current Rajasthan GK / General Science scope.",
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option. All 40 substantive Rajasthan GK questions Q1-Q40 are retained.",
   "items": [
     {
       "candidate_id": "GK20DEC26-SR-9-Q001",
@@ -1856,6 +1855,85 @@
       "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
       "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
       "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q033",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "International Relations",
+      "canonical_subtopic": "India-Oman Comprehensive Economic Partnership Agreement",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 33,
+      "question_text_hi": "दिसंबर 2025 में भारत ने व्यापक आर्थिक साझेदारी समझौते (Comprehensive Economic Partnership Agreement—CEPA) पर किस देश के साथ हस्ताक्षर किए?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ओमान के साथ"
+        },
+        {
+          "key": "2",
+          "text": "अल्जीरिया के साथ"
+        },
+        {
+          "key": "3",
+          "text": "न्यूज़ीलैंड के साथ"
+        },
+        {
+          "key": "4",
+          "text": "नाइजीरिया के साथ"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ओमान के साथ",
+      "explanation_hi": "भारत और ओमान ने 18 दिसंबर 2025 को मस्कट में व्यापक आर्थिक साझेदारी समझौते (CEPA) पर हस्ताक्षर किए। इस समझौते का उद्देश्य दोनों देशों के बीच व्यापार, निवेश और सेवाओं के आदान-प्रदान को बढ़ाना है। इसलिए विकल्प 1—ओमान—सही उत्तर है।",
+      "explanation_status": "HINDI_DRAFT_FACT_CHECKED_OFFICIAL_COMMERCE_RELEASE; FINAL_KEY_RECONCILIATION_PENDING",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 33, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) Examination 2025 — सामान्य ज्ञान प्रश्न 33",
+      "source_reference": "RPSC प्रश्न-पत्र, Junior Chemist (PHED) 2025, Paper Code 01, Booklet CJP-26, सामान्य ज्ञान प्रश्न 33, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20Dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, issued 23-02-2026; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_INDIAN_CURRENT_AFFAIRS_CONCEPT_MAPPED",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_PAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_1; MINISTRY_OF_COMMERCE_RELEASE_CONFIRMS_18_DEC_2025_SIGNING",
+      "explanation_source_urls": [
+        "https://www.commerce.gov.in/files/2026-02/India%20and%20Oman%20sign%20Comprehensive%20Economic%20dated%2018.12.2025.pdf"
+      ],
+      "original_question_text_en": "In December 2025, India signed a Comprehensive Economic Partnership Agreement with which country?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Oman"
+        },
+        {
+          "key": "2",
+          "text": "Algeria"
+        },
+        {
+          "key": "3",
+          "text": "New Zealand"
+        },
+        {
+          "key": "4",
+          "text": "Nigeria"
+        }
+      ]
     },
     {
       "candidate_id": "GK20DEC26-SR-9-Q034",
