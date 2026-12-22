@@ -341,7 +341,7 @@ def test_sr7_gk_q31_q40_are_complete_hindi_review_candidates():
     }
     q31 = next(item for item in items if item["question_number"] == 31)
     q39 = next(item for item in items if item["question_number"] == 39)
-    assert "MODEL_KEY_CONFLICT" in q31["answer_review_flag"]
+    assert "MODEL_KEY_OPTION_4_ALIGNS" in q31["answer_review_flag"]
     assert "MODEL_KEY_CONFLICT" in q39["answer_review_flag"]
     assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
 
