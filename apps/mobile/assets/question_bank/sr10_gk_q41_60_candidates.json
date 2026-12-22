@@ -265,7 +265,7 @@
       "original_question_text_en": "Where did Rajasthan State Archives, Bikaner, organise a special exhibition on valuable historical and administrative records of the Princely States of Rajputana in March 2026?",
       "model_key_option_number": 3,
       "answer_in_hindi": "विकल्प 3 — जयपुर",
-      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी के अनुसार प्रदर्शनी जयपुर में आयोजित की गई थी। यह प्रश्न राजस्थान राज्य अभिलेखागार की मार्च 2026 की विशेष प्रदर्शनी से संबंधित है; समान अवधि में अन्य शहरों में हुई अलग अभिलेखीय प्रदर्शनियों से इसे न मिलाएँ।",
+      "explanation_hi": "राजस्थान राज्य अभिलेखागार, बीकानेर की ‘राजपूताना की रियासतों के ऐतिहासिक एवं प्रशासनिक महत्त्व के बहुमूल्य अभिलेख’ प्रदर्शनी जयपुर के जवाहर कला केंद्र (JKK) में आयोजित हुई थी। 17–18 मार्च 2026 की समकालीन रिपोर्टों में उपमुख्यमंत्री दिया कुमारी द्वारा JKK में उद्घाटन का उल्लेख है। इसलिए विकल्प 3—जयपुर—सही है।",
       "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
       "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 43, परीक्षा तिथि 11-06-2026",
       "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 43",
@@ -273,7 +273,10 @@
       "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=10",
       "pdf_page": 10,
       "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
-      "explanation_source_urls": [],
+      "explanation_source_urls": [
+        "https://www.pratahkal.com/jaipur/diya-kumari-inaugurates-rajasthan-state-archives-exhibition-jaipur-jkk-1573260",
+        "https://www.khaskhabar.com/local/rajasthan/jaipur-news/news-deputy-chief-minister-diya-kumari-inaugurates-three-day-exhibition-organized-by-rajasthan-state-archives-bikaner-at-jkk-news-hindi-1-799081-KKN.html"
+      ],
       "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
       "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
     },
@@ -585,8 +588,11 @@
       "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 11, प्रश्न 47",
       "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=11",
       "pdf_page": 11,
-      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
-      "explanation_source_urls": [],
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_2_HARSHITA_SWAMI; TOI_REPORT_CONFIRMS_HARSHITA; TESTBOOK_SECONDARY_PAGE_CONFLICTS",
+      "explanation_source_urls": [
+        "https://timesofindia.indiatimes.com/city/jaipur/rajasthans-harshita-swami-shines-as-india-beat-thailand-in-international-ball-badminton-series-to-win-gold-medals-in-both-mens-and-womens-categories/articleshow/129662763.cms",
+        "https://www.ballbadmintonindia.com/international.php"
+      ],
       "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
       "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
     },
@@ -732,15 +738,18 @@
       "original_question_text_en": "Consider statements about Rajeevika: (I) joint Rajeevika-PRADAN initiative in selected blocks of five districts; (II) Raj Sakhi State-level Saras Fair Bikana 2026 was held in Bikaner from 5 to 25 March 2026 with Ministry support.",
       "model_key_option_number": 4,
       "answer_in_hindi": "विकल्प 4 — दोनों कथन गलत हैं",
-      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4—दोनों कथन गलत—बताती है। प्रश्न में प्रारंभिक परियोजना के जिलों की संख्या और सरस मेले की तिथियाँ/आयोजन विवरण, दोनों को आधिकारिक राजीविका कार्यक्रम सूचना से मिलाना चाहिए; इसलिए यह प्रश्न स्वतंत्र तथ्य-जाँच लंबित रखते हुए Review-only है।",
+      "explanation_hi": "दोनों कथन गलत हैं। राजस्थान सरकार के 12 मार्च 2026 के आधिकारिक प्रेस नोट के अनुसार राजीविका–PRADAN पहल प्रारंभिक चरण में पाँच नहीं, आठ जिलों के चयनित ब्लॉकों में लागू होनी थी। राजीविका की अपनी घोषणा के अनुसार ‘राजसखी बीकाणा मेला 2026’ बीकानेर में 5–11 फरवरी 2026 को था, न कि 5–25 मार्च को। इसलिए विकल्प 4 सही है।",
       "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
       "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 49, परीक्षा तिथि 11-06-2026",
       "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 49",
       "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 12, प्रश्न 49",
       "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
       "pdf_page": 12,
-      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; TWO_STATEMENT_CONTENT_NEEDS_PRIMARY_SOURCE_RECHECK",
-      "explanation_source_urls": [],
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; RAJEEVIKA_OFFICIAL_RELEASE_CONFIRMS_8_DISTRICTS_AND_05_11_FEB_FAIR",
+      "explanation_source_urls": [
+        "https://dipr.rajasthan.gov.in/press-release-detail/236383/85",
+        "https://www.linkedin.com/posts/rgavp_rajeevika-bikaner-rurallivelihoods-activity-7419680838394540032-2j0g"
+      ],
       "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
       "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
     },
