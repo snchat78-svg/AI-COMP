@@ -1,0 +1,796 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR7-GK-Q11-20",
+  "description": "SR-7 Senior Teacher Group-A GK Q11-Q20; ten Hindi four-option review-only candidates with model-key answers, Hindi explanations and source page references.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "source_pdf_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+    "url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+    "note": "RPSC-issued model key dated 28-07-2026; final-key reconciliation and independent review remain pending."
+  },
+  "omissions_policy": "Fifth OMR bubble 'Question not attempted' is not a content option.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q011",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Painting and Handicrafts",
+      "canonical_subtopic": "Bundi Painting School",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_other_painting_styles",
+      "question_number": 11,
+      "question_text_hi": "बूंदी चित्रशैली के कलात्मक विकास पर बाहरी प्रभावों के संबंध में निम्न कथनों पर विचार कीजिए। (A) राव सुरजन हाड़ा द्वारा 1569 ई. में अकबर की अधीनता स्वीकार करने के बाद बूंदी शैली में मुगल तत्व आए। (B) राव रतन सिंह के समय की चित्रकला में जहाँगीरकालीन मुगल चित्रों का प्रभाव दिखाई देता है। (C) बूंदी की सामरिक भौगोलिक स्थिति ने विभिन्न क्षेत्रों के प्रतिभाशाली चित्रकारों को आकर्षित किया। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B) और (C) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) और (C) सभी सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) और (B) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A) और (C) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (B) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "All (A), (B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "Only (A) and (C)"
+        }
+      ],
+      "original_question_text_en": "Consider statements on external influences on the artistic development of the Bundi School: (A) After Rao Surjan Hada accepted Akbar's suzerainty in 1569, Mughal elements entered the Bundi style. (B) Jahangir-era Mughal painting influenced art during Rao Ratan Singh's time. (C) Bundi's strategic location attracted talented painters from different regions.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A), (B) और (C) सभी सही हैं",
+      "explanation_hi": "राव सुरजन हाड़ा ने 1569 ई. में अकबर की अधीनता स्वीकार की, जिसके बाद बूंदी चित्रशैली में मुगल प्रभाव आए। राव रतन सिंह के समय जहाँगीरकालीन चित्रकला का प्रभाव दिखाई देता है और बूंदी की भौगोलिक स्थिति ने कलाकारों के आवागमन को बढ़ावा दिया। इसलिए तीनों कथन सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 11, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 11",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 4, प्रश्न 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q012",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Medieval Rajasthan",
+      "canonical_subtopic": "Early Muslim Invasions and Resistance",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
+      "question_number": 12,
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए और सही विकल्प चुनिए। (A) रणथम्भौर के शासक वाग्भट्ट ने तुर्कों के आक्रमणों का सफलतापूर्वक सामना किया। (B) बलबन ने बूंदी और चित्तौड़ के विरुद्ध सैन्य अभियान चलाए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B) सही है"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (B) दोनों सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "न तो (A) और न ही (B) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A)"
+        },
+        {
+          "key": "2",
+          "text": "Only (B)"
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "Neither (A) nor (B)"
+        }
+      ],
+      "original_question_text_en": "Consider statements: (A) Vagbhatta, ruler of Ranthambore, successfully withstood Turkish invasions. (B) Balban conducted military campaigns against Bundi and Chittor.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) और (B) दोनों सही हैं",
+      "explanation_hi": "रणथम्भौर के चौहान शासक वाग्भट्ट ने तुर्क आक्रमणों का प्रतिरोध किया। दिल्ली सल्तनत के सुल्तान बलबन ने भी राजस्थान के दुर्गीय क्षेत्रों पर सैन्य अभियान चलाए। इसलिए प्रश्न की मॉडल-कुंजी के अनुसार दोनों कथन सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 12, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 12",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 4, प्रश्न 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q013",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Freedom Movement and Integration",
+      "canonical_subtopic": "Freedom Fighters",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_freedom_fighters",
+      "question_number": 13,
+      "question_text_hi": "निम्नलिखित में से किस नेता को मद्रास प्रेसीडेंसी की वेल्लोर जेल में बंदी रखा गया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गोपाल सिंह खरवा"
+        },
+        {
+          "key": "2",
+          "text": "प्रताप सिंह बारहठ"
+        },
+        {
+          "key": "3",
+          "text": "विजय सिंह पथिक"
+        },
+        {
+          "key": "4",
+          "text": "अर्जुनलाल सेठी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gopal Singh Kharwa"
+        },
+        {
+          "key": "2",
+          "text": "Pratap Singh Barhath"
+        },
+        {
+          "key": "3",
+          "text": "Vijay Singh Pathik"
+        },
+        {
+          "key": "4",
+          "text": "Arjun Lal Sethi"
+        }
+      ],
+      "original_question_text_en": "Which leader among the following was imprisoned in the Vellore Jail of Madras Presidency?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अर्जुनलाल सेठी",
+      "explanation_hi": "अर्जुनलाल सेठी राजस्थान के प्रमुख क्रांतिकारी और स्वतंत्रता सेनानी थे। ब्रिटिश शासन ने उन्हें गिरफ्तार कर मद्रास प्रेसीडेंसी की वेल्लोर जेल में रखा था। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 13, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 13",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 4, प्रश्न 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q014",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Freedom Movement and Integration",
+      "canonical_subtopic": "Formation of Greater Rajasthan",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
+      "question_number": 14,
+      "question_text_hi": "निम्नलिखित में से कौन संयुक्त राजस्थान और वृहत्तर राजस्थान—दोनों के मंत्रिमंडलों के सदस्य रहे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भूरेलाल बाया"
+        },
+        {
+          "key": "2",
+          "text": "रघुवीर दयाल"
+        },
+        {
+          "key": "3",
+          "text": "वेदपाल त्यागी"
+        },
+        {
+          "key": "4",
+          "text": "नरसिंह कच्छवाहा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhurelal Baya"
+        },
+        {
+          "key": "2",
+          "text": "Raghuveer Dayal"
+        },
+        {
+          "key": "3",
+          "text": "Vedpal Tyagi"
+        },
+        {
+          "key": "4",
+          "text": "Narsingh Kachhwaha"
+        }
+      ],
+      "original_question_text_en": "Who among the following was a member of the Councils of Ministers of both the United State of Rajasthan and Greater Rajasthan?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भूरेलाल बाया",
+      "explanation_hi": "भूरेलाल बाया संयुक्त राजस्थान और बाद में वृहत्तर राजस्थान—दोनों की मंत्रिपरिषद में रहे। इसलिए सही उत्तर भूरेलाल बाया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 14, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 14",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 4, प्रश्न 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q015",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Important Personalities",
+      "canonical_subtopic": "Folk Deities and Lineages",
+      "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+      "question_number": 15,
+      "question_text_hi": "लोकदेवता हड़बूजी किस वंश से संबंधित थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सांखला"
+        },
+        {
+          "key": "2",
+          "text": "पँवार"
+        },
+        {
+          "key": "3",
+          "text": "चौहान"
+        },
+        {
+          "key": "4",
+          "text": "राठौड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sankhla"
+        },
+        {
+          "key": "2",
+          "text": "Panwar"
+        },
+        {
+          "key": "3",
+          "text": "Chauhan"
+        },
+        {
+          "key": "4",
+          "text": "Rathore"
+        }
+      ],
+      "original_question_text_en": "Lok Devta Hadbu Ji belonged to which dynasty?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सांखला",
+      "explanation_hi": "लोकदेवता हड़बूजी सांखला राजपूत वंश से संबंधित माने जाते हैं। वे राजस्थान के लोकदेवताओं में प्रतिष्ठित हैं और उनके प्रमुख स्थल बेंगटी से जुड़े हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 15, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 15",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 4, प्रश्न 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=4",
+      "pdf_page": 4,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q016",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Freedom Movement and Integration",
+      "canonical_subtopic": "Marwar Lok Parishad",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_marwar_peasant_movement",
+      "question_number": 16,
+      "question_text_hi": "भारतीय राष्ट्रीय कांग्रेस के निम्नलिखित अधिवेशनों में से किस अधिवेशन में मारवाड़ लोक परिषद की स्थापना का प्रस्ताव स्वीकृत हुआ?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लखनऊ अधिवेशन"
+        },
+        {
+          "key": "2",
+          "text": "फैजपुर अधिवेशन"
+        },
+        {
+          "key": "3",
+          "text": "हरिपुरा अधिवेशन"
+        },
+        {
+          "key": "4",
+          "text": "त्रिपुरी अधिवेशन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lucknow Session"
+        },
+        {
+          "key": "2",
+          "text": "Faizpur Session"
+        },
+        {
+          "key": "3",
+          "text": "Haripura Session"
+        },
+        {
+          "key": "4",
+          "text": "Tripuri Session"
+        }
+      ],
+      "original_question_text_en": "Which Indian National Congress session approved the proposal for the establishment of Marwar Lok Parishad?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — हरिपुरा अधिवेशन",
+      "explanation_hi": "मारवाड़ लोक परिषद की स्थापना का प्रस्ताव भारतीय राष्ट्रीय कांग्रेस के 1938 के हरिपुरा अधिवेशन में स्वीकृत हुआ था। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 16, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 16",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 5, प्रश्न 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q017",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Medieval Rajasthan",
+      "canonical_subtopic": "Battle of Haldighati",
+      "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_haldighati",
+      "question_number": 17,
+      "question_text_hi": "अब्दुल कादिर बदायूनी के अनुसार, निम्नलिखित में से किसने महाराणा प्रताप के विरुद्ध मुगल सेना के प्रधान सेनापति के रूप में मान सिंह की नियुक्ति का विरोध किया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शाहबाज खान"
+        },
+        {
+          "key": "2",
+          "text": "नकीब खान"
+        },
+        {
+          "key": "3",
+          "text": "कुतुबुद्दीन खान"
+        },
+        {
+          "key": "4",
+          "text": "सुल्तान खान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shahbaz Khan"
+        },
+        {
+          "key": "2",
+          "text": "Nagib Khan"
+        },
+        {
+          "key": "3",
+          "text": "Kutubuddin Khan"
+        },
+        {
+          "key": "4",
+          "text": "Sultan Khan"
+        }
+      ],
+      "original_question_text_en": "According to Abdul Qadir Badauni, who opposed the appointment of Man Singh as commander-in-chief of the Mughal army against Maharana Pratap?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — नकीब खान",
+      "explanation_hi": "प्रश्न में उद्धृत इतिहासकार अब्दुल कादिर बदायूनी के विवरण के अनुसार मान सिंह की नियुक्ति का विरोध नकीब खान ने किया था। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 17, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 17",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 5, प्रश्न 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q018",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Social Life",
+      "canonical_subtopic": "Traditional Clothing",
+      "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_clothing",
+      "question_number": 18,
+      "question_text_hi": "निम्नलिखित में से कौन-सा वस्त्र शेष तीनों से भिन्न है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लहरिया"
+        },
+        {
+          "key": "2",
+          "text": "मिरजाई"
+        },
+        {
+          "key": "3",
+          "text": "चुनरी"
+        },
+        {
+          "key": "4",
+          "text": "पोमचा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Leheriya"
+        },
+        {
+          "key": "2",
+          "text": "Mirjai"
+        },
+        {
+          "key": "3",
+          "text": "Chunari"
+        },
+        {
+          "key": "4",
+          "text": "Pomcha"
+        }
+      ],
+      "original_question_text_en": "Which one of the following garments is different from the other three?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मिरजाई",
+      "explanation_hi": "मिरजाई सिला हुआ ऊपरी पहनावा/जैकेट है। लहरिया और चुनरी वस्त्रों की रंगाई/छपाई की शैलियाँ हैं तथा पोमचा ओढ़ने का पारंपरिक वस्त्र है। इसलिए मिरजाई बाकी तीनों से अलग है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 18, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 18",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 5, प्रश्न 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q019",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Fairs and Festivals",
+      "canonical_subtopic": "Major Fairs and Festival Dates",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs",
+      "question_number": 19,
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए और सही विकल्प चुनिए। (A) कैलादेवी का मेला प्रत्येक वर्ष चैत्र मास की शुक्ल अष्टमी को लगता है। (B) शीतला माता का पूजन चैत्र शुक्ल सप्तमी को किया जाता है। (C) रणथम्भौर में भाद्रपद शुक्ल चतुर्थी को गणेश मेला लगता है।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (C) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A) सही है"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B) सही है"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) और (C) सभी सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "Only (A)"
+        },
+        {
+          "key": "3",
+          "text": "Only (B)"
+        },
+        {
+          "key": "4",
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "original_question_text_en": "Consider statements: (A) Kaila Devi fair is held on Chaitra Shukla Ashtami. (B) Sheetla Mata is worshipped on Chaitra Shukla Saptami. (C) Ranthambore Ganesh fair is held on Bhadrapada Shukla Chaturthi.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A) और (C) सही हैं",
+      "explanation_hi": "कैलादेवी का मेला चैत्र शुक्ल अष्टमी के अवसर पर लगता है और रणथम्भौर का गणेश मेला भाद्रपद शुक्ल चतुर्थी से संबंधित है। शीतला माता का प्रमुख पूजन चैत्र कृष्ण पक्ष की शीतला अष्टमी के संदर्भ में होता है, इसलिए कथन (B) में दिया गया चैत्र शुक्ल सप्तमी वाला समय सही नहीं है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 19, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 19",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 5, प्रश्न 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q020",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "Medieval Rajasthan",
+      "canonical_subtopic": "Marwar and Ajmer Political History",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_marwar",
+      "question_number": 20,
+      "question_text_hi": "जोधपुर के पॉलिटिकल एजेंट मैक मेसन के आदेश पर जोधपुर के महाराजा ने अजमेर की रक्षा के लिए किस सेनानायक के नेतृत्व में घुड़सवार सेना भेजी थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मोहम्मद अली"
+        },
+        {
+          "key": "2",
+          "text": "कुशलराज सिंघवी"
+        },
+        {
+          "key": "3",
+          "text": "अर्जुन सिंह"
+        },
+        {
+          "key": "4",
+          "text": "फिरोज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mohammad Ali"
+        },
+        {
+          "key": "2",
+          "text": "Kushalraj Singhvi"
+        },
+        {
+          "key": "3",
+          "text": "Arjun Singh"
+        },
+        {
+          "key": "4",
+          "text": "Feroz"
+        }
+      ],
+      "original_question_text_en": "In accordance with the orders of Jodhpur's Political Agent McMason, under whose command did the Jodhpur ruler dispatch a cavalry force to defend Ajmer?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कुशलराज सिंघवी",
+      "explanation_hi": "प्रश्न के ऐतिहासिक संदर्भ में जोधपुर के राजनीतिक एजेंट मैक मेसन के आदेश पर अजमेर की रक्षा के लिए भेजी गई घुड़सवार टुकड़ी का नेतृत्व कुशलराज सिंघवी ने किया था। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 20, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 20",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 5, प्रश्न 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=5",
+      "pdf_page": 5,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
