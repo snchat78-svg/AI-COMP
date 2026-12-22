@@ -1,0 +1,796 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR7-GK-Q1-10",
+  "description": "SR-7 Senior Teacher Group-A GK Q1-Q10; 10 Hindi four-option candidates with RPSC model-key answers, explanations, paper references and source PDF page locators. All are review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "source_pdf_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+    "url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+    "note": "The RPSC-issued model key is dated 28-07-2026; final-key status/reconciliation and independent review remain pending."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option and is excluded from the four Hindi answer choices.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q001",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Agro-Climatic Regions",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_climate_regions",
+      "question_number": 1,
+      "question_text_hi": "राजस्थान के आर्द्र दक्षिण-पूर्वी मैदानी कृषि-जलवायु क्षेत्र में निम्नलिखित में से कौन-से जिले सम्मिलित हैं? (A) कोटा (B) झालावाड़ (C) बाँसवाड़ा (D) डूंगरपुर। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (C) और (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C) और (D) सभी"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) और (B)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A), (B) और (C)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (C) and (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "Only (A), (B) and (C)"
+        }
+      ],
+      "original_question_text_en": "Which districts are included in the Humid South-Eastern Plain Agro-Climatic Zone of Rajasthan? (A) Kota (B) Jhalawar (C) Banswara (D) Dungarpur.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केवल (A) और (B)",
+      "explanation_hi": "आर्द्र दक्षिण-पूर्वी मैदानी क्षेत्र (कृषि-जलवायु क्षेत्र V) मुख्यतः हाड़ौती क्षेत्र है, जिसमें कोटा, बूंदी, बारां और झालावाड़ आते हैं। बाँसवाड़ा और डूंगरपुर आर्द्र दक्षिणी मैदानी क्षेत्र में आते हैं। इसलिए केवल कोटा और झालावाड़ सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 1, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 1",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 2, प्रश्न 1",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q002",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Population and Human Geography",
+      "canonical_subtopic": "Tribes and Distribution",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_tribes_and_distribution",
+      "question_number": 2,
+      "question_text_hi": "सहरिया जनजाति की पेड़ पर बनी मचाननुमा झोपड़ी को क्या कहा जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टापरी"
+        },
+        {
+          "key": "2",
+          "text": "लुर"
+        },
+        {
+          "key": "3",
+          "text": "टोपा/कोरुआ"
+        },
+        {
+          "key": "4",
+          "text": "ढूँढे"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tapri"
+        },
+        {
+          "key": "2",
+          "text": "Lur"
+        },
+        {
+          "key": "3",
+          "text": "Topa/Korua"
+        },
+        {
+          "key": "4",
+          "text": "Dhundhe"
+        }
+      ],
+      "original_question_text_en": "Saharia tribe's scaffolding hut on a tree is known as —",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — टोपा/कोरुआ",
+      "explanation_hi": "सहरिया जनजाति के लोग फसलों की रखवाली और जंगली जानवरों से बचाव के लिए पेड़ों पर ऊँचा मचाननुमा आवास बनाते हैं। इसे टोपा या कोरुआ कहा जाता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 2, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 2",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 2, प्रश्न 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q003",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Rainfall and Isohyets",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rainfall",
+      "question_number": 3,
+      "question_text_hi": "राजस्थान में समवर्षा रेखाओं (Isohyets) की सामान्य प्रवृत्ति किस दिशा में होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पश्चिम से पूर्व"
+        },
+        {
+          "key": "2",
+          "text": "उत्तर-पश्चिम से उत्तर-पूर्व"
+        },
+        {
+          "key": "3",
+          "text": "उत्तर-पूर्व से दक्षिण-पश्चिम"
+        },
+        {
+          "key": "4",
+          "text": "उत्तर-पश्चिम से दक्षिण-पूर्व"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "West to East"
+        },
+        {
+          "key": "2",
+          "text": "North-West to North-East"
+        },
+        {
+          "key": "3",
+          "text": "North-East to South-West"
+        },
+        {
+          "key": "4",
+          "text": "North-West to South-East"
+        }
+      ],
+      "original_question_text_en": "The general trend of Isohyets in Rajasthan is from —",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — उत्तर-पूर्व से दक्षिण-पश्चिम",
+      "explanation_hi": "राजस्थान में वर्षा सामान्यतः उत्तर-पश्चिम से दक्षिण-पूर्व की ओर बढ़ती है। समवर्षा रेखाएँ समान वर्षा वाले स्थानों को जोड़ती हैं और इस वर्षा-ढाल को काटते हुए लगभग उत्तर-पूर्व से दक्षिण-पश्चिम दिशा में चलती हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 3, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 3",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 2, प्रश्न 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q004",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Population and Human Geography",
+      "canonical_subtopic": "Census 2011 Basics",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "question_number": 4,
+      "question_text_hi": "वर्ष 2011 में राजस्थान के शहरी क्षेत्रों में 0–6 वर्ष आयु-वर्ग की जनसंख्या का अनुपात सर्वाधिक और न्यूनतम किन जिलों में था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धौलपुर — उदयपुर"
+        },
+        {
+          "key": "2",
+          "text": "जैसलमेर — डूंगरपुर"
+        },
+        {
+          "key": "3",
+          "text": "उदयपुर — डूंगरपुर"
+        },
+        {
+          "key": "4",
+          "text": "करौली — श्रीगंगानगर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dholpur — Udaipur"
+        },
+        {
+          "key": "2",
+          "text": "Jaisalmer — Dungarpur"
+        },
+        {
+          "key": "3",
+          "text": "Udaipur — Dungarpur"
+        },
+        {
+          "key": "4",
+          "text": "Karauli — Ganganagar"
+        }
+      ],
+      "original_question_text_en": "In 2011, which districts had the highest and lowest proportions of child population (0–6 years) in urban areas of Rajasthan?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — धौलपुर — उदयपुर",
+      "explanation_hi": "जनगणना 2011 के शहरी आँकड़ों के अनुसार 0–6 वर्ष आयु-वर्ग का अनुपात धौलपुर में सर्वाधिक और उदयपुर में न्यूनतम था। प्रश्न विशेष रूप से शहरी जनसंख्या के अनुपात पर है, कुल ग्रामीण-शहरी जनसंख्या पर नहीं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 4, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 4",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 2, प्रश्न 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q005",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Location and Physical Features",
+      "canonical_subtopic": "Aravalli Range",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "question_number": 5,
+      "question_text_hi": "निम्नलिखित में से किस स्थान की समुद्र तल से ऊँचाई सर्वाधिक है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अचलगढ़"
+        },
+        {
+          "key": "2",
+          "text": "ऋषिकेश"
+        },
+        {
+          "key": "3",
+          "text": "जेलिया डूंगर"
+        },
+        {
+          "key": "4",
+          "text": "कमलनाथ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Achalgarh"
+        },
+        {
+          "key": "2",
+          "text": "Rishikesh"
+        },
+        {
+          "key": "3",
+          "text": "Jeliya Dungar"
+        },
+        {
+          "key": "4",
+          "text": "Kamalnath"
+        }
+      ],
+      "original_question_text_en": "Which among the following has the maximum height above sea level?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अचलगढ़",
+      "explanation_hi": "अचलगढ़ माउंट आबू क्षेत्र की अरावली पहाड़ियों में स्थित है और इसकी ऊँचाई दिए गए अन्य विकल्पों से अधिक है। इसलिए अचलगढ़ सही उत्तर है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 5, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 5",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 2, प्रश्न 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q006",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Agriculture and Livestock",
+      "canonical_subtopic": "Dairy Cooperatives",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_dairy_cooperatives",
+      "question_number": 6,
+      "question_text_hi": "राजस्थान सहकारी डेयरी फेडरेशन (RCDF) के संबंध में निम्न कथनों पर विचार कीजिए। (A) इसकी स्थापना 1977 में राजस्थान में डेयरी विकास कार्यक्रमों के लिए की गई थी। (B) यह राजस्थान सहकारी समिति अधिनियम के अंतर्गत पंजीकृत है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B) दोनों सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A) सही है"
+        },
+        {
+          "key": "3",
+          "text": "न तो (A) और न ही (B) सही है"
+        },
+        {
+          "key": "4",
+          "text": "केवल (B) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (A) and (B)"
+        },
+        {
+          "key": "2",
+          "text": "Only (A)"
+        },
+        {
+          "key": "3",
+          "text": "Neither (A) nor (B)"
+        },
+        {
+          "key": "4",
+          "text": "Only (B)"
+        }
+      ],
+      "original_question_text_en": "Consider statements about Rajasthan Cooperative Dairy Federation: (A) It was set up in 1977 for dairy development programmes in Rajasthan. (B) It is registered under the Rajasthan Cooperative Societies Act.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A) और (B) दोनों सही हैं",
+      "explanation_hi": "राजस्थान सहकारी डेयरी फेडरेशन की स्थापना 1977 में डेयरी विकास कार्यक्रमों को आगे बढ़ाने के लिए हुई थी। यह सहकारी संस्था राजस्थान सहकारी समिति अधिनियम के अंतर्गत पंजीकृत है। अतः दोनों कथन सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 6, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 6",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 2, प्रश्न 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=2",
+      "pdf_page": 2,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q007",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Rivers and Drainage",
+      "canonical_subtopic": "River Basin Classification",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "question_number": 7,
+      "question_text_hi": "राजस्थान की निम्नलिखित नदियों पर विचार कीजिए—(A) माजम (B) बेड़च (C) रूपारेल (D) काली सिंध। इनमें से कितनी नदियाँ चम्बल नदी तंत्र का भाग हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल दो"
+        },
+        {
+          "key": "2",
+          "text": "केवल तीन"
+        },
+        {
+          "key": "3",
+          "text": "केवल एक"
+        },
+        {
+          "key": "4",
+          "text": "सभी चार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only two"
+        },
+        {
+          "key": "2",
+          "text": "Only three"
+        },
+        {
+          "key": "3",
+          "text": "Only one"
+        },
+        {
+          "key": "4",
+          "text": "All four"
+        }
+      ],
+      "original_question_text_en": "Consider the rivers of Rajasthan: (A) Mazam (B) Berach (C) Ruparel (D) Kali Sindh. How many are part of the Chambal river system?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल दो",
+      "explanation_hi": "बेड़च नदी बनास तंत्र के माध्यम से तथा काली सिंध सीधे चम्बल में मिलती है, इसलिए दोनों चम्बल नदी तंत्र में आती हैं। माजम साबरमती तंत्र की ओर बहती है और रूपारेल आंतरिक अपवाह वाली नदी है। अतः कुल दो नदियाँ सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 7, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 7",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 3, प्रश्न 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q008",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Economy",
+      "canonical_topic": "Minerals and Industry",
+      "canonical_subtopic": "Cement Industry",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_cement_industry",
+      "question_number": 8,
+      "question_text_hi": "निम्नलिखित सीमेंट उद्योग–स्थान युग्मों पर विचार कीजिए। (A) जे.के. सीमेंट — मांगरोल (B) ए.सी.सी. — लाखेरी (C) मंगलम सीमेंट — राबरियावास (D) अल्ट्राटेक सीमेंट — चित्तौड़गढ़। इनमें से कितने युग्म सही सुमेलित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल दो"
+        },
+        {
+          "key": "2",
+          "text": "केवल तीन"
+        },
+        {
+          "key": "3",
+          "text": "सभी चार"
+        },
+        {
+          "key": "4",
+          "text": "केवल एक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only two"
+        },
+        {
+          "key": "2",
+          "text": "Only three"
+        },
+        {
+          "key": "3",
+          "text": "All four"
+        },
+        {
+          "key": "4",
+          "text": "Only one"
+        }
+      ],
+      "original_question_text_en": "Consider these cement-industry/location pairs: (A) J.K. Cement–Mangrol (B) A.C.C.–Lakheri (C) Mangalam Cement–Rabriyawas (D) UltraTech Cement–Chittorgarh. How many are correctly matched?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल तीन",
+      "explanation_hi": "जे.के. सीमेंट का मांगरोल, ए.सी.सी. का लाखेरी और अल्ट्राटेक का चित्तौड़गढ़ क्षेत्र वाला युग्म सही है। मंगलम सीमेंट का प्रमुख संयंत्र मोरक (कोटा) में है, राबरियावास में नहीं। इसलिए तीन युग्म सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 8, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 8",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 3, प्रश्न 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q009",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Geography",
+      "canonical_topic": "Climate and Environment",
+      "canonical_subtopic": "Natural Vegetation and Forests",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "question_number": 9,
+      "question_text_hi": "India State of Forest Report–2023 के अनुसार राजस्थान के वनों की वैधानिक स्थिति और प्रतिशत के संबंध में निम्न कथनों पर विचार कीजिए। (A) आरक्षित वन — 36.05% (B) संरक्षित वन — 57.55% (C) अवर्गीकृत वन — 6.40%। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (C)"
+        },
+        {
+          "key": "3",
+          "text": "(B) और (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A)"
+        },
+        {
+          "key": "2",
+          "text": "Only (C)"
+        },
+        {
+          "key": "3",
+          "text": "(B) and (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (B)"
+        }
+      ],
+      "original_question_text_en": "According to India State of Forest Report 2023, which statements about the legal status and percentage of forests in Rajasthan are correct? (A) Reserved forest 36.05% (B) Protected forest 57.55% (C) Unclassified forest 6.40%.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (C)",
+      "explanation_hi": "प्रश्न में दी गई प्रतिशत-सारणी में केवल अवर्गीकृत वन का 6.40% वाला आँकड़ा रिपोर्ट से मेल खाता है। आरक्षित और संरक्षित वनों के लिए दिए गए प्रतिशत सही नहीं हैं। इसलिए केवल कथन (C) सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 9, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 9",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 3, प्रश्न 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q010",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "Tourism and Important Places",
+      "canonical_subtopic": "District-wise Tourist Places",
+      "concept_id": "catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places",
+      "question_number": 10,
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट से सही उत्तर चुनिए। सूची-I (पर्यटन स्थल): (A) बाला किला (B) गागरोन किला (C) नाकोड़ा (D) करणी माता मंदिर। सूची-II (जिला): (i) बालोतरा (ii) अलवर (iii) बीकानेर (iv) झालावाड़।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iv), (B)-(ii), (C)-(iii), (D)-(i)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iv), (B)-(ii), (C)-(iii), (D)-(i)"
+        }
+      ],
+      "original_question_text_en": "Match the tourist centres with their locations: Bala Fort, Gagron Fort, Nakoda and Karni Mata Temple; locations: Balotra, Alwar, Bikaner and Jhalawar.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)",
+      "explanation_hi": "बाला किला अलवर में, गागरोन किला झालावाड़ में, नाकोड़ा जैन तीर्थ बालोतरा जिले में और करणी माता मंदिर देशनोक (बीकानेर) में स्थित है। अतः सही मिलान (A)-(ii), (B)-(iv), (C)-(i), (D)-(iii) है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 10, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 10",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 3, प्रश्न 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=3",
+      "pdf_page": 3,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
