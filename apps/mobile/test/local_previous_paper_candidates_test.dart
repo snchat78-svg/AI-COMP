@@ -580,7 +580,7 @@ void main() {
     expect(sr10, hasLength(20));
     expect(sr10.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in sr10) {
-      expect(item.canonicalSubject, 'Education Psychology');
+      expect(item.subject, 'Education Psychology');
       expect(item.conceptId, isNotEmpty);
       expect(item.questionTextHindi, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
