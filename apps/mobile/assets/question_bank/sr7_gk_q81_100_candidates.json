@@ -1,0 +1,1566 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR7-GK-Q81-100",
+  "description": "SR-7 Senior Teacher Group-A GK Q81-Q100; 20 Hindi four-option candidate questions with model-key answers, Hindi explanations, exact paper page references and existing Education Psychology topic mapping. Q81 and Q83 retain terminology/key discrepancy flags.",
+  "candidate_count": 20,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "source_pdf_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+    "url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+    "note": "RPSC-issued model key dated 28-07-2026; final-key reconciliation and independent review remain pending. Q83 has a conflicting secondary explanation; Q81 terminology needs review."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option; only the four substantive options are stored.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q081",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "संवेग एवं भावनाएँ",
+      "canonical_subtopic": "संवेगात्मक बुद्धिमत्ता",
+      "concept_id": "catalog.education_psychology_emotional_intelligence",
+      "question_number": 81,
+      "question_text_hi": "मेयर, कारुसो तथा सालोवे द्वारा प्रतिपादित सांवेगिक बुद्धिमत्ता के घटकों में निम्नलिखित में से कौन-सा शामिल नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संवेगात्मक एकीकरण"
+        },
+        {
+          "key": "2",
+          "text": "संवेगात्मक परिपक्वता"
+        },
+        {
+          "key": "3",
+          "text": "संवेगात्मक समझ"
+        },
+        {
+          "key": "4",
+          "text": "संवेगात्मक प्रत्यक्षीकरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Emotional Integration"
+        },
+        {
+          "key": "2",
+          "text": "Emotional Maturity"
+        },
+        {
+          "key": "3",
+          "text": "Emotional Understanding"
+        },
+        {
+          "key": "4",
+          "text": "Emotional Perception"
+        }
+      ],
+      "original_question_text_en": "Which of the following is NOT a component of Emotional Intelligence as given by Mayer, Caruso and Salovey?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — संवेगात्मक परिपक्वता",
+      "explanation_hi": "मेयर–सालोवे–कारुसो के क्षमता-आधारित सांवेगिक बुद्धिमत्ता मॉडल में भावनाओं का प्रत्यक्षीकरण, भावनाओं का उपयोग, भावनाओं की समझ तथा भावनाओं का प्रबंधन शामिल हैं। मॉडल-कुंजी के अनुसार ‘संवेगात्मक परिपक्वता’ इन विशिष्ट घटकों में शामिल नहीं है। विकल्पों की शब्दावली में स्वतंत्र समीक्षा आवश्यक है; प्रश्न को NEEDS_REVIEW रखा गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 81, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 81",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 19, प्रश्न 81",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "MODEL_KEY_OPTION_2; TERMINOLOGY_REVIEW_REQUIRED_FOR_OPTION_1_VS_OPTION_2",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q082",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "अधिगम के सिद्धांत एवं समालोचनात्मक चिंतन",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 82,
+      "question_text_hi": "समालोचनात्मक चिंतन कौशलों का उनके अर्थ से मिलान कीजिए। (a) अवबोध (b) विश्लेषण (c) संश्लेषण (d) मूल्यांकन। (i) अभिमत या निर्णय विकसित करना (ii) विचारों को व्यवस्थित और समझना (iii) संपूर्ण को घटक भागों में विभाजित करना (iv) विचारों को मिलाकर नया संपूर्ण रूप देना। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        }
+      ],
+      "original_question_text_en": "Match critical thinking skills with their meanings: comprehension, analysis, synthesis and evaluation; meanings include organising and understanding ideas, separating a whole into parts, combining ideas into a new whole, and developing judgments.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "explanation_hi": "अवबोध का अर्थ विचारों को व्यवस्थित रूप से समझना; विश्लेषण का अर्थ पूरे विषय को भागों में बाँटना; संश्लेषण का अर्थ विचारों को जोड़कर नया संपूर्ण बनाना; और मूल्यांकन का अर्थ निर्णय या अभिमत विकसित करना है। इसलिए सही क्रम (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i), अर्थात विकल्प 3 है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 82, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 82",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 19, प्रश्न 82",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q083",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "स्वरूप एवं आधार",
+      "canonical_subtopic": "शिक्षा मनोविज्ञान की प्रकृति एवं विशेषताएँ",
+      "concept_id": "catalog.education_psychology_nature_and_scope",
+      "question_number": 83,
+      "question_text_hi": "शिक्षा के क्षेत्र में मनोवैज्ञानिक सिद्धांतों के अनुप्रयोग के संबंध में दो कथन दिए गए हैं। अभिकथन (A): प्रभावी विद्यालय प्रशासन और संगठन के लिए मनोविज्ञान का ज्ञान आवश्यक है। कारण (R): मनोविज्ञान विद्यालय में अनुशासन संबंधी समस्याओं से निपटने में सहायता करता है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (R) दोनों व्यक्तिगत रूप से सत्य हैं तथा (R), (A) की सही व्याख्या है"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (R) दोनों व्यक्तिगत रूप से सत्य हैं, लेकिन (R), (A) की सही व्याख्या नहीं है"
+        },
+        {
+          "key": "3",
+          "text": "(A) सत्य है, लेकिन (R) असत्य है"
+        },
+        {
+          "key": "4",
+          "text": "(A) असत्य है, लेकिन (R) सत्य है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both A and R are true and R correctly explains A"
+        },
+        {
+          "key": "2",
+          "text": "Both A and R are true, but R does not correctly explain A"
+        },
+        {
+          "key": "3",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "4",
+          "text": "A is false but R is true"
+        }
+      ],
+      "original_question_text_en": "Assertion: Effective school administration and organisation requires knowledge of psychology. Reason: Psychology helps in dealing with discipline problems in school.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A) और (R) दोनों व्यक्तिगत रूप से सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "explanation_hi": "विद्यालय प्रशासन में मनोविज्ञान का ज्ञान उपयोगी है और अनुशासन संबंधी समस्याओं को समझने में भी मदद करता है। RPSC मॉडल-कुंजी विकल्प 1 बताती है। एक द्वितीयक हल-स्रोत विकल्प 2 बताता है; कारण की व्याख्यात्मक भूमिका पर अंतर होने से इसे विवादित समीक्षा-स्थिति में रखा गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 83, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 83",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 19, प्रश्न 83",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_1_CONFLICTS_WITH_TESTLINE_SECONDARY_PAGE_OPTION_2",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q084",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "अधिगम के सिद्धांत",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 84,
+      "question_text_hi": "क्रिया-प्रसूत अनुबंधन सिद्धांत के संबंध में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पुनर्बलन जीव की अनुक्रिया के बाद प्रदान किया जाता है।"
+        },
+        {
+          "key": "2",
+          "text": "उद्दीपक और अनुक्रिया के बीच साहचर्य निकटता के नियम पर आधारित होता है।"
+        },
+        {
+          "key": "3",
+          "text": "अधिगम का सार अनुक्रिया में परिवर्तन है।"
+        },
+        {
+          "key": "4",
+          "text": "अनुबंधन अनुक्रिया-उन्मुख होता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Reinforcement is provided after the organism's response."
+        },
+        {
+          "key": "2",
+          "text": "The stimulus-response association is based on the Law of Contiguity."
+        },
+        {
+          "key": "3",
+          "text": "The essence of learning is modification of response."
+        },
+        {
+          "key": "4",
+          "text": "Conditioning is response-oriented."
+        }
+      ],
+      "original_question_text_en": "Which of the following statements is NOT true about the theory of operant conditioning?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — उद्दीपक और अनुक्रिया के बीच साहचर्य निकटता के नियम पर आधारित होता है।",
+      "explanation_hi": "क्रिया-प्रसूत अनुबंधन में व्यवहार के बाद मिलने वाले परिणाम/पुनर्बलन के आधार पर अनुक्रिया की संभावना बदलती है। उद्दीपक और अनुक्रिया के बीच केवल निकटता के नियम को इसका आधार बताना सही नहीं है; निकटता का नियम शास्त्रीय अनुबंधन से अधिक संबंधित है। इसलिए विकल्प 2 सही उत्तर है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 84, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 84",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 19, प्रश्न 84",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=19",
+      "pdf_page": 19,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q085",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "अभिप्रेरणा के सिद्धांत",
+      "concept_id": "catalog.education_psychology_motivation",
+      "question_number": 85,
+      "question_text_hi": "मैक्लीलैंड का अभिप्रेरणा सिद्धांत अभिप्रेरणा को समझाने के लिए कुछ मनोवैज्ञानिक आवश्यकताओं पर बल देता है। निम्नलिखित में से कौन-सी आवश्यकता इनसे संबंधित नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शक्ति की आवश्यकता"
+        },
+        {
+          "key": "2",
+          "text": "उपलब्धि की आवश्यकता"
+        },
+        {
+          "key": "3",
+          "text": "संबद्धता की आवश्यकता"
+        },
+        {
+          "key": "4",
+          "text": "समस्थिति की आवश्यकता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Need for power"
+        },
+        {
+          "key": "2",
+          "text": "Need for achievement"
+        },
+        {
+          "key": "3",
+          "text": "Need for affiliation"
+        },
+        {
+          "key": "4",
+          "text": "Need for homeostasis"
+        }
+      ],
+      "original_question_text_en": "Which of the following is NOT one of the psychological needs highlighted by McClelland's Theory of Motivation?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — समस्थिति की आवश्यकता",
+      "explanation_hi": "मैक्लीलैंड के सिद्धांत में तीन प्रमुख मनोवैज्ञानिक आवश्यकताएँ हैं—उपलब्धि, शक्ति और संबद्धता। समस्थिति (Homeostasis) इस सिद्धांत की तीन आवश्यकताओं में शामिल नहीं है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 85, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 85",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 20, प्रश्न 85",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q086",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "संबद्धता की आवश्यकता",
+      "concept_id": "catalog.education_psychology_motivation",
+      "question_number": 86,
+      "question_text_hi": "अभिकथन (A): संबद्धता की आवश्यकता तब जागृत होती है जब लोग स्वयं को खतरे में, असहाय या प्रसन्न महसूस करते हैं। कारण (R): लोगों को मित्रों की आवश्यकता होती है और वे दूसरों के साथ किसी न किसी प्रकार का संबंध बनाए रखना चाहते हैं। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) सत्य है, लेकिन (R) असत्य है"
+        },
+        {
+          "key": "2",
+          "text": "(A) असत्य है, लेकिन (R) सत्य है"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (R) दोनों सत्य हैं, लेकिन (R), (A) की सही व्याख्या नहीं है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "2",
+          "text": "A is false but R is true"
+        },
+        {
+          "key": "3",
+          "text": "Both A and R are true and R correctly explains A"
+        },
+        {
+          "key": "4",
+          "text": "Both A and R are true but R does not correctly explain A"
+        }
+      ],
+      "original_question_text_en": "Assertion: The need for affiliation is aroused when people feel threatened, helpless or happy. Reason: People need friends or want to maintain relationships with others.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "explanation_hi": "संबद्धता की आवश्यकता व्यक्ति को मित्रता, अपनापन और सामाजिक संबंध बनाए रखने के लिए प्रेरित करती है। तनाव, असहायता या प्रसन्नता जैसी स्थितियों में भी व्यक्ति दूसरों का साथ चाहता है। दोनों कथन सत्य हैं और कारण अभिकथन की व्याख्या करता है। विकल्प 3।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 86, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 86",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 20, प्रश्न 86",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q087",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "जीवन एवं करियर कौशल",
+      "canonical_subtopic": "21वीं सदी के कौशल",
+      "concept_id": "catalog.education_psychology_21st_century_skills",
+      "question_number": 87,
+      "question_text_hi": "परिवर्तन के अनुकूल होने के लिए 21वीं सदी का कौन-सा कौशल महत्वपूर्ण है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उत्पादकता"
+        },
+        {
+          "key": "2",
+          "text": "लचीलापन"
+        },
+        {
+          "key": "3",
+          "text": "कंठस्थ करना"
+        },
+        {
+          "key": "4",
+          "text": "दोहराव"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Productivity"
+        },
+        {
+          "key": "2",
+          "text": "Flexibility"
+        },
+        {
+          "key": "3",
+          "text": "Memorization"
+        },
+        {
+          "key": "4",
+          "text": "Repetition"
+        }
+      ],
+      "original_question_text_en": "Which 21st-century skill is important for adapting to change?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लचीलापन",
+      "explanation_hi": "लचीलापन व्यक्ति को नई परिस्थितियों, बदलती आवश्यकताओं और अनपेक्षित चुनौतियों के अनुसार अपने व्यवहार और रणनीति में बदलाव करने में सक्षम बनाता है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 87, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 87",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 20, प्रश्न 87",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q088",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "बुद्धि परीक्षण एवं मापन",
+      "concept_id": "catalog.education_psychology_intelligence_and_individual_differences",
+      "question_number": 88,
+      "question_text_hi": "सूची-I के बुद्धि परीक्षणों का सूची-II में दी गई मुख्य विशेषताओं से मिलान कीजिए। (a) स्टैनफोर्ड-बिने स्केल (b) वेक्सलर वयस्क बुद्धि परीक्षण (c) रेवन प्रोग्रेसिव मैट्रिसेस (d) बिने-साइमन स्केल। (i) मानसिक आयु एवं बुद्धि लब्धि की अवधारणा पर आधारित (ii) शाब्दिक और अशाब्दिक उप-परीक्षणों का समावेश (iii) अशाब्दिक उद्दीपनों से आगमनात्मक तर्क का आकलन (iv) बुद्धि मापन का पहला व्यवस्थित प्रयास।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"
+        }
+      ],
+      "original_question_text_en": "Match intelligence tests with defining features: Stanford-Binet, Wechsler Adult Intelligence Scale, Raven's Progressive Matrices and Binet-Simon Scale.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "explanation_hi": "स्टैनफोर्ड-बिने को मानसिक आयु/IQ की अवधारणा से, वेक्सलर को शाब्दिक और अशाब्दिक उप-परीक्षणों से, रेवन मैट्रिसेस को अशाब्दिक आगमनात्मक तर्क से तथा बिने-साइमन को बुद्धि मापन के शुरुआती व्यवस्थित प्रयास से जोड़ा जाता है। विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 88, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 88",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 20, प्रश्न 88",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q089",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "विकासात्मक मनोविज्ञान एवं नैतिक विकास",
+      "concept_id": "catalog.education_psychology_developmental_psychology",
+      "question_number": 89,
+      "question_text_hi": "निम्नलिखित में से कौन-सा तत्व नैतिक परिपक्वता के अंतर्गत नहीं माना जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जिम्मेदारी"
+        },
+        {
+          "key": "2",
+          "text": "तार्किकता"
+        },
+        {
+          "key": "3",
+          "text": "नैतिक निर्भरता"
+        },
+        {
+          "key": "4",
+          "text": "परोपकारिता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Responsibility"
+        },
+        {
+          "key": "2",
+          "text": "Rationality"
+        },
+        {
+          "key": "3",
+          "text": "Moral dependence"
+        },
+        {
+          "key": "4",
+          "text": "Altruism"
+        }
+      ],
+      "original_question_text_en": "Which of the following is NOT considered an element of moral maturity?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — नैतिक निर्भरता",
+      "explanation_hi": "नैतिक परिपक्वता में जिम्मेदारी, तार्किक नैतिक निर्णय और परोपकारिता जैसे गुण शामिल होते हैं। नैतिक निर्भरता स्वतंत्र नैतिक निर्णय के विपरीत है; इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 89, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 89",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 20, प्रश्न 89",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=20",
+      "pdf_page": 20,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q090",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "प्रेक्षणात्मक अधिगम एवं प्रोत्साहन",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 90,
+      "question_text_hi": "प्रेक्षणात्मक अधिगम में विद्यार्थियों द्वारा वांछित व्यवहार को दोहराने के लिए विभिन्न प्रकार के प्रोत्साहन उपयोग किए जा सकते हैं। निम्नलिखित में से कौन-सा प्रोत्साहन सहायक नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विद्यार्थी को पुरस्कृत करना"
+        },
+        {
+          "key": "2",
+          "text": "विद्यार्थियों को दूसरों की प्रशंसा करने का निर्देश देना"
+        },
+        {
+          "key": "3",
+          "text": "यह दिखाना कि व्यवहार सकारात्मक परिणामों की ओर कैसे ले जाता है"
+        },
+        {
+          "key": "4",
+          "text": "प्रतिमान/मॉडल को पुरस्कृत करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Reward the student"
+        },
+        {
+          "key": "2",
+          "text": "Instruct students to praise others"
+        },
+        {
+          "key": "3",
+          "text": "Show how the behaviour leads to positive outcomes"
+        },
+        {
+          "key": "4",
+          "text": "Reward the model"
+        }
+      ],
+      "original_question_text_en": "In observational learning, which reinforcement is NOT helpful in reproducing desired student behaviour?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — विद्यार्थियों को दूसरों की प्रशंसा करने का निर्देश देना",
+      "explanation_hi": "प्रेक्षणात्मक अधिगम में विद्यार्थी मॉडल का व्यवहार देखकर और उसके परिणामों को समझकर सीखते हैं। विद्यार्थी को पुरस्कृत करना, सकारात्मक परिणाम दिखाना और मॉडल को पुरस्कृत करना प्रोत्साहन के उपयोगी रूप हैं। दूसरों की प्रशंसा करने का निर्देश देना सीधे वांछित मॉडलिंग-प्रोत्साहन के रूप में उपयुक्त नहीं है; विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 90, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 90",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 21, प्रश्न 90",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q091",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "व्यक्तिगत भिन्नताएँ एवं स्थितिवाद",
+      "concept_id": "catalog.education_psychology_intelligence_and_individual_differences",
+      "question_number": 91,
+      "question_text_hi": "वैयक्तिक भिन्नताओं में व्यक्तियों के गुणों और व्यवहार में विविधता शामिल होती है। यह दृष्टिकोण कि लोगों का व्यवहार उन परिस्थितियों से अधिक प्रभावित होता है जिनमें वे रखे जाते हैं, क्या कहलाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्थितिवाद"
+        },
+        {
+          "key": "2",
+          "text": "संबंधवाद"
+        },
+        {
+          "key": "3",
+          "text": "यथार्थवाद"
+        },
+        {
+          "key": "4",
+          "text": "प्रकृतिवाद"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Situationism"
+        },
+        {
+          "key": "2",
+          "text": "Connectionism"
+        },
+        {
+          "key": "3",
+          "text": "Realism"
+        },
+        {
+          "key": "4",
+          "text": "Naturalism"
+        }
+      ],
+      "original_question_text_en": "The view that people's behaviour is influenced more by the circumstances in which they are placed is known as —",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — स्थितिवाद",
+      "explanation_hi": "स्थितिवाद (Situationism) के अनुसार किसी व्यक्ति का व्यवहार केवल स्थायी व्यक्तित्व-गुणों से नहीं, बल्कि उस समय की परिस्थिति और सामाजिक संदर्भ से भी गहराई से प्रभावित होता है। विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 91, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 91",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 21, प्रश्न 91",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q092",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "समायोजन तंत्र",
+      "concept_id": "catalog.education_psychology_personality_and_assessment",
+      "question_number": 92,
+      "question_text_hi": "जब कोई व्यक्ति अपनी वास्तविक भावनाओं के विपरीत व्यवहार अपनाकर दुश्चिंता से बचाव करता है, तो इस समायोजन तंत्र को क्या कहते हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रतिक्रिया निर्माण"
+        },
+        {
+          "key": "2",
+          "text": "प्रक्षेपण"
+        },
+        {
+          "key": "3",
+          "text": "युक्तिकरण"
+        },
+        {
+          "key": "4",
+          "text": "अस्वीकरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Reaction formation"
+        },
+        {
+          "key": "2",
+          "text": "Projection"
+        },
+        {
+          "key": "3",
+          "text": "Rationalisation"
+        },
+        {
+          "key": "4",
+          "text": "Denial"
+        }
+      ],
+      "original_question_text_en": "When a person defends against anxiety by adopting behaviour opposite to their true feelings, the adjustment mechanism is called —",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — प्रतिक्रिया निर्माण",
+      "explanation_hi": "प्रतिक्रिया निर्माण (Reaction Formation) में व्यक्ति अपनी वास्तविक इच्छा या भावना के विपरीत व्यवहार प्रदर्शित करता है, ताकि अस्वीकार्य भावना से उत्पन्न चिंता का बचाव कर सके। उदाहरणतः भीतर शत्रुता होने पर अत्यधिक मित्रवत व्यवहार करना। विकल्प 1।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 92, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 92",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 21, प्रश्न 92",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q093",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "आइजेंक का व्यक्तित्व सिद्धांत",
+      "concept_id": "catalog.education_psychology_personality_and_assessment",
+      "question_number": 93,
+      "question_text_hi": "आइजेंक के व्यक्तित्व सिद्धांत/शीलगुण पदानुक्रम के संबंध में दो कथन दिए गए हैं। S1: नियमित प्रतिक्रियाएँ शीलगुणों से, संबंधित शीलगुण आदतों से और अनेक आदतों के समूह से व्यक्तित्व का प्रकार बनता है। S2: व्यक्तित्व व्यक्ति के चरित्र, स्वभाव, बुद्धि और शारीरिक बनावट का अपेक्षाकृत स्थिर एवं स्थायी संगठन है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "S1 सही है और S2 गलत है"
+        },
+        {
+          "key": "2",
+          "text": "S1 गलत है और S2 सही है"
+        },
+        {
+          "key": "3",
+          "text": "S1 और S2 दोनों गलत हैं"
+        },
+        {
+          "key": "4",
+          "text": "S1 और S2 दोनों सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "S1 is correct and S2 is incorrect"
+        },
+        {
+          "key": "2",
+          "text": "S1 is incorrect and S2 is correct"
+        },
+        {
+          "key": "3",
+          "text": "Both S1 and S2 are incorrect"
+        },
+        {
+          "key": "4",
+          "text": "Both S1 and S2 are correct"
+        }
+      ],
+      "original_question_text_en": "Consider two statements about Eysenck's theory and trait hierarchy: S1 describes the hierarchy from responses to traits, habits and types; S2 defines personality as a relatively stable organisation of character, temperament, intellect and physique.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — S1 गलत है और S2 सही है",
+      "explanation_hi": "S2 व्यक्तित्व की अपेक्षाकृत स्थिर संरचना का मान्य वर्णन है। S1 में पदानुक्रम का क्रम गलत रखा गया है: आदतें विशिष्ट प्रतिक्रियाओं से, शीलगुण संबंधित आदतों से और प्रकार संबंधित शीलगुणों से बनते हैं। इसलिए S1 गलत और S2 सही—विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 93, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 93",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 21, प्रश्न 93",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=21",
+      "pdf_page": 21,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q094",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "समावेशी शिक्षा",
+      "canonical_subtopic": "समावेशन के लिए विद्यालय की तैयारी",
+      "concept_id": "catalog.education_psychology_inclusive_education",
+      "question_number": 94,
+      "question_text_hi": "समावेशन के लिए विद्यालयों को तैयार करने के प्रमुख कारकों पर विचार कीजिए: (a) कठोर परीक्षा प्रणाली (b) अनुकूली पाठ्यचर्या (c) पारंपरिक शिक्षण विधि (d) सुगम एवं बाधा-रहित वातावरण। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (a) और (c)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (b) और (d)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (a) और (b)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (a), (c) और (d)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (a) and (c)"
+        },
+        {
+          "key": "2",
+          "text": "Only (b) and (d)"
+        },
+        {
+          "key": "3",
+          "text": "Only (a) and (b)"
+        },
+        {
+          "key": "4",
+          "text": "Only (a), (c) and (d)"
+        }
+      ],
+      "original_question_text_en": "Which are key factors in preparing schools for inclusion: rigid examination, adaptive curriculum, traditional teaching, accessible environment?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (b) और (d)",
+      "explanation_hi": "समावेशी विद्यालय में पाठ्यचर्या विद्यार्थियों की विविध आवश्यकताओं के अनुकूल होनी चाहिए और भवन, कक्षाएँ तथा शिक्षण-सामग्री सुगम/बाधा-रहित होनी चाहिए। कठोर परीक्षा प्रणाली और एकरूप पारंपरिक शिक्षण समावेशन को बाधित कर सकते हैं। इसलिए (b) और (d), विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 94, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 94",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 22, प्रश्न 94",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "pdf_page": 22,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q095",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "स्टर्नबर्ग का त्रितंत्रीय बुद्धि सिद्धांत",
+      "concept_id": "catalog.education_psychology_intelligence_and_individual_differences",
+      "question_number": 95,
+      "question_text_hi": "स्टर्नबर्ग के त्रितंत्रीय बुद्धि सिद्धांत के अनुसार निम्नलिखित में से कौन-सा बुद्धि का प्रकार नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संदर्भात्मक अथवा व्यावहारिक"
+        },
+        {
+          "key": "2",
+          "text": "घटकीय अथवा विश्लेषणात्मक"
+        },
+        {
+          "key": "3",
+          "text": "संक्रियात्मक अथवा प्रकार्यात्मक"
+        },
+        {
+          "key": "4",
+          "text": "अनुभवात्मक अथवा सृजनात्मक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Contextual or Practical"
+        },
+        {
+          "key": "2",
+          "text": "Componential or Analytical"
+        },
+        {
+          "key": "3",
+          "text": "Operational or Functional"
+        },
+        {
+          "key": "4",
+          "text": "Experiential or Creative"
+        }
+      ],
+      "original_question_text_en": "Which of the following is NOT a type of intelligence according to Sternberg's Triarchic Theory?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — संक्रियात्मक अथवा प्रकार्यात्मक",
+      "explanation_hi": "स्टर्नबर्ग के त्रितंत्रीय सिद्धांत में घटकीय/विश्लेषणात्मक, अनुभवात्मक/सृजनात्मक और संदर्भात्मक/व्यावहारिक बुद्धि शामिल हैं। ‘संक्रियात्मक अथवा प्रकार्यात्मक’ इस सिद्धांत की स्वतंत्र श्रेणी नहीं है। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 95, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 95",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 22, प्रश्न 95",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "pdf_page": 22,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q096",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "पियाजे का संज्ञानात्मक विकास सिद्धांत",
+      "concept_id": "catalog.education_psychology_developmental_psychology",
+      "question_number": 96,
+      "question_text_hi": "पियाजे के संज्ञानात्मक विकास संबंधी दृष्टिकोण पर दो कथन दिए गए हैं। S1: बच्चे अपने परिवेश का अन्वेषण और उसमें क्रिया करके सक्रिय रूप से ज्ञान का निर्माण करते हैं। S2: बच्चों का सीखना वयस्कों द्वारा दिए जाने वाले पुरस्कारों जैसे पुनर्बलकों पर निर्भर करता है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "S1 और S2 दोनों सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "S1 और S2 दोनों गलत हैं"
+        },
+        {
+          "key": "3",
+          "text": "S1 सही है और S2 गलत है"
+        },
+        {
+          "key": "4",
+          "text": "S1 गलत है और S2 सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both S1 and S2 are correct"
+        },
+        {
+          "key": "2",
+          "text": "Both S1 and S2 are incorrect"
+        },
+        {
+          "key": "3",
+          "text": "S1 is correct and S2 is incorrect"
+        },
+        {
+          "key": "4",
+          "text": "S1 is incorrect and S2 is correct"
+        }
+      ],
+      "original_question_text_en": "Consider statements on Piaget: S1 children actively construct knowledge by exploring and manipulating their environment. S2 children's learning depends on adult-provided reinforcers such as rewards.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — S1 सही है और S2 गलत है",
+      "explanation_hi": "पियाजे के अनुसार बच्चे सक्रिय रूप से परिवेश से अंतःक्रिया करके ज्ञान का निर्माण करते हैं; इसलिए S1 सही है। पुरस्कार-आधारित पुनर्बलन पर निर्भरता पियाजे के संज्ञानात्मक विकास सिद्धांत का मूल सिद्धांत नहीं है; S2 गलत है। विकल्प 3।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 96, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 96",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 22, प्रश्न 96",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "pdf_page": 22,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q097",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "स्वरूप एवं आधार",
+      "canonical_subtopic": "शिक्षा मनोविज्ञान की प्रकृति एवं पूर्वानुमान",
+      "concept_id": "catalog.education_psychology_nature_and_scope",
+      "question_number": 97,
+      "question_text_hi": "अभिकथन (A): शिक्षा मनोविज्ञान पूर्वानुमानात्मक है। कारण (R): यह व्यवहार का पूर्ण निश्चितता के साथ पूर्वानुमान कर सकता है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) असत्य है, (R) सत्य है"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (R) दोनों असत्य हैं"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (R) दोनों सत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "(A) सत्य है, (R) असत्य है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A is false, R is true"
+        },
+        {
+          "key": "2",
+          "text": "Both A and R are false"
+        },
+        {
+          "key": "3",
+          "text": "Both A and R are true"
+        },
+        {
+          "key": "4",
+          "text": "A is true, R is false"
+        }
+      ],
+      "original_question_text_en": "Assertion: Educational psychology is predictive. Reason: It can forecast behaviour with absolute certainty.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A) सत्य है, (R) असत्य है",
+      "explanation_hi": "शिक्षा मनोविज्ञान व्यवहार की संभावित दिशा का अनुमान लगाने में सहायता करता है, लेकिन मानव व्यवहार का पूर्ण निश्चितता से पूर्वानुमान नहीं कर सकता। इसलिए अभिकथन सत्य और कारण असत्य है—विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 97, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 97",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 22, प्रश्न 97",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=22",
+      "pdf_page": 22,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q098",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "कैटेल का शीलगुण सिद्धांत",
+      "concept_id": "catalog.education_psychology_personality_and_assessment",
+      "question_number": 98,
+      "question_text_hi": "कैटेल के शीलगुण सिद्धांत के संबंध में कौन-सा कथन गलत है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सतही शीलगुण दिखाई देने वाले होते हैं।"
+        },
+        {
+          "key": "2",
+          "text": "कारक विश्लेषण द्वारा शीलगुणों की पहचान की जाती है।"
+        },
+        {
+          "key": "3",
+          "text": "स्रोत शीलगुण सीधे अवलोकनीय होते हैं।"
+        },
+        {
+          "key": "4",
+          "text": "स्रोत शीलगुण आधारभूत होते हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Surface traits are visible."
+        },
+        {
+          "key": "2",
+          "text": "Factor analysis identifies traits."
+        },
+        {
+          "key": "3",
+          "text": "Source traits are directly observable."
+        },
+        {
+          "key": "4",
+          "text": "Source traits are basic."
+        }
+      ],
+      "original_question_text_en": "Which statement about Cattell's Trait Theory is incorrect?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — स्रोत शीलगुण सीधे अवलोकनीय होते हैं।",
+      "explanation_hi": "कैटेल ने सतही शीलगुणों को दिखाई देने वाले व्यवहार पैटर्न और स्रोत शीलगुणों को उनके पीछे के आधारभूत आयाम माना। स्रोत शीलगुण सीधे दिखाई नहीं देते; उन्हें कारक विश्लेषण से पहचाना जाता है। इसलिए विकल्प 3 गलत कथन है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 98, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 98",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 23, प्रश्न 98",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "pdf_page": 23,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q099",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "एरिक्सन का मनोसामाजिक विकास सिद्धांत",
+      "concept_id": "catalog.education_psychology_developmental_psychology",
+      "question_number": 99,
+      "question_text_hi": "अभिकथन (A): किशोरों को स्वयं के लिए भूमिका निर्धारित करने में मिली सफलता से उनमें पहचान की भावना का विकास होता है। कारण (R): जब बच्चे नए कौशल विकसित करने में असफल होते हैं, तो उनमें हीन भावना उत्पन्न हो सकती है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है"
+        },
+        {
+          "key": "2",
+          "text": "(A) सत्य है, लेकिन (R) असत्य है"
+        },
+        {
+          "key": "3",
+          "text": "(A) असत्य है, लेकिन (R) सत्य है"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (R) दोनों सत्य हैं, लेकिन (R), (A) की सही व्याख्या नहीं है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both A and R are true and R correctly explains A"
+        },
+        {
+          "key": "2",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "3",
+          "text": "A is false but R is true"
+        },
+        {
+          "key": "4",
+          "text": "Both A and R are true but R does not explain A"
+        }
+      ],
+      "original_question_text_en": "Assertion: Adolescents' success in defining a role for themselves leads to a sense of identity. Reason: When children fail to develop new skills, they may feel inferior.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A) और (R) दोनों सत्य हैं, लेकिन (R), (A) की सही व्याख्या नहीं है",
+      "explanation_hi": "अभिकथन एरिक्सन के किशोरावस्था के ‘पहचान बनाम भूमिका भ्रम’ चरण से संबंधित है और कारण ‘उद्योग बनाम हीनता’ चरण का वर्णन करता है। दोनों कथन अलग-अलग विकास चरणों के संदर्भ में सत्य हैं, लेकिन कारण अभिकथन की व्याख्या नहीं करता। विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 99, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 99",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 23, प्रश्न 99",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "pdf_page": 23,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q100",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "गैने का अधिगम पदानुक्रम",
+      "concept_id": "catalog.education_psychology_learning_theories",
+      "question_number": 100,
+      "question_text_hi": "गैने के अधिगम पदानुक्रम में संप्रत्यय अधिगम (Concept Learning) से पहले और बाद में क्रमशः कौन-से अधिगम प्रकार आते हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बहु-विभेदन अधिगम → सिद्धांतों का अधिगम"
+        },
+        {
+          "key": "2",
+          "text": "शाब्दिक साहचर्य अधिगम → बहु-विभेदन अधिगम"
+        },
+        {
+          "key": "3",
+          "text": "बहु-विभेदन अधिगम → समस्या समाधान अधिगम"
+        },
+        {
+          "key": "4",
+          "text": "सिद्धांतों का अधिगम → समस्या समाधान अधिगम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Multiple discrimination learning → Learning of principles"
+        },
+        {
+          "key": "2",
+          "text": "Verbal association learning → Multiple discrimination learning"
+        },
+        {
+          "key": "3",
+          "text": "Multiple discrimination learning → Problem-solving learning"
+        },
+        {
+          "key": "4",
+          "text": "Learning of principles → Problem-solving learning"
+        }
+      ],
+      "original_question_text_en": "In Gagné's Hierarchy of Learning, which types of learning precede and succeed concept learning respectively?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — बहु-विभेदन अधिगम → सिद्धांतों का अधिगम",
+      "explanation_hi": "गैने के पदानुक्रम में संप्रत्यय अधिगम से पहले बहु-विभेदन अधिगम आता है और उसके बाद सिद्धांतों का अधिगम आता है। इसलिए सही क्रम विकल्प 1 है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 100, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 100",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 23, प्रश्न 100",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=23",
+      "pdf_page": 23,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
