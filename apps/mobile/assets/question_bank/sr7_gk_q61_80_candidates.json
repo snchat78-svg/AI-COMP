@@ -1,0 +1,1605 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR7-GK-Q61-80",
+  "description": "SR-7 Senior Teacher Group-A GK Q61-Q80; 20 Hindi four-option candidate questions with RPSC model-key answers, Hindi explanations, exact paper page references and source provenance. All remain review-only.",
+  "candidate_count": 20,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "source_pdf_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+    "url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+    "note": "RPSC-issued model key dated 28-07-2026; final-key reconciliation and independent review remain pending."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a substantive answer choice; only the four content options are stored.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q061",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Manufacturing and Employment",
+      "canonical_subtopic": "State-wise Manufacturing Employment",
+      "concept_id": "catalog.indian_economy_service_sector",
+      "question_number": 61,
+      "question_text_hi": "भारत के आर्थिक सर्वेक्षण 2025–26 के अनुसार, भौगोलिक वितरण के मामले में भारत के विनिर्माण क्षेत्र के कुल रोजगार में किस राज्य का योगदान सर्वाधिक था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गुजरात"
+        },
+        {
+          "key": "2",
+          "text": "महाराष्ट्र"
+        },
+        {
+          "key": "3",
+          "text": "उत्तर प्रदेश"
+        },
+        {
+          "key": "4",
+          "text": "तमिलनाडु"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gujarat"
+        },
+        {
+          "key": "2",
+          "text": "Maharashtra"
+        },
+        {
+          "key": "3",
+          "text": "Uttar Pradesh"
+        },
+        {
+          "key": "4",
+          "text": "Tamil Nadu"
+        }
+      ],
+      "original_question_text_en": "According to India's Economic Survey 2025–26, which State contributed the most to total employment in the manufacturing sector?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — तमिलनाडु",
+      "explanation_hi": "आर्थिक सर्वेक्षण 2025–26 के अनुसार विनिर्माण क्षेत्र में कुल रोजगार का सबसे बड़ा हिस्सा तमिलनाडु का था। उसके बाद गुजरात और महाराष्ट्र आते हैं। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 61, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 61",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 15, प्रश्न 61",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.newindianexpress.com/states/tamil-nadu/2026/Jan/30/tn-tops-once-again-as-largestmanufacturing-sector-employer"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q062",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Foreign Trade",
+      "canonical_subtopic": "Composition of Imports",
+      "concept_id": "catalog.indian_economy_global_trade_and_merchandise_exports",
+      "question_number": 62,
+      "question_text_hi": "वर्ष 2024 के लिए भारत के कुल आयात में निम्न वस्तु-समूहों के अंश को क्रमशः a, b, c और d माना गया है—(a) खनिज ईंधन, तेल तथा आसवन उत्पाद; (b) विद्युत एवं इलेक्ट्रॉनिक उपकरण; (c) मोती, बहुमूल्य पत्थर, धातु तथा सिक्के; (d) परमाणु रिएक्टर, बॉयलर और मशीनरी। सही अवरोही क्रम चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "a > b > c > d"
+        },
+        {
+          "key": "2",
+          "text": "a > c > b > d"
+        },
+        {
+          "key": "3",
+          "text": "a > c > d > b"
+        },
+        {
+          "key": "4",
+          "text": "a > d > c > b"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a > b > c > d"
+        },
+        {
+          "key": "2",
+          "text": "a > c > b > d"
+        },
+        {
+          "key": "3",
+          "text": "a > c > d > b"
+        },
+        {
+          "key": "4",
+          "text": "a > d > c > b"
+        }
+      ],
+      "original_question_text_en": "For 2024, let a, b, c and d represent the shares of mineral fuels/oils, electrical and electronic equipment, pearls/precious stones/metals/coins, and nuclear reactors/boilers/machinery in India's total imports. Choose the correct descending order.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — a > c > b > d",
+      "explanation_hi": "आधिकारिक मॉडल-कुंजी के अनुसार 2024 में आयात में खनिज ईंधन/तेल का हिस्सा सबसे अधिक, उसके बाद मोती एवं बहुमूल्य पत्थर/धातु, फिर विद्युत-इलेक्ट्रॉनिक उपकरण और अंत में मशीनरी समूह का हिस्सा था। अतः a > c > b > d, विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 62, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 62",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 15, प्रश्न 62",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.rbi.org.in/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q063",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Service Sector",
+      "canonical_subtopic": "Annual Survey of Incorporated Service Sector Enterprises",
+      "concept_id": "catalog.indian_economy_service_sector",
+      "question_number": 63,
+      "question_text_hi": "भारत के सेवा क्षेत्र के संबंध में निम्न कथनों पर विचार कीजिए। (i) राष्ट्रीय सांख्यिकी कार्यालय ने निगमित सेवा क्षेत्र उद्यमों का पहला वार्षिक सर्वेक्षण शुरू किया है। (ii) इस सर्वेक्षण की संदर्भ अवधि वित्तीय वर्ष 2025–26 है। (iii) सर्वेक्षण का उद्देश्य देश के निगमित सेवा क्षेत्र का व्यापक डेटाबेस विकसित करना है। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (ii) और (iii) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (i) और (iii) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii) और (iii) सभी सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (i) और (ii) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (ii) and (iii)"
+        },
+        {
+          "key": "2",
+          "text": "Only (i) and (iii)"
+        },
+        {
+          "key": "3",
+          "text": "All (i), (ii) and (iii)"
+        },
+        {
+          "key": "4",
+          "text": "Only (i) and (ii)"
+        }
+      ],
+      "original_question_text_en": "Consider statements about India's service sector: (i) NSO has launched the first annual survey of incorporated service-sector enterprises. (ii) Its reference period is FY 2025–26. (iii) It aims to develop a comprehensive database of the country's incorporated services sector.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (i) और (iii) सही हैं",
+      "explanation_hi": "मॉडल-कुंजी के अनुसार कथन (i) और (iii) सही हैं। NSO ने पहला Annual Survey of Incorporated Service Sector Enterprises शुरू किया, जिसका उद्देश्य निगमित सेवाओं का व्यापक डेटाबेस तैयार करना है। कथन (ii) में दी गई FY 2025–26 संदर्भ अवधि सही नहीं मानी गई; इसलिए विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 63, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 63",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 15, प्रश्न 63",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://mospi.gov.in/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q064",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Financial Inclusion and Entrepreneurship",
+      "canonical_subtopic": "Pradhan Mantri MUDRA Yojana",
+      "concept_id": "catalog.indian_economy_service_sector",
+      "question_number": 64,
+      "question_text_hi": "प्रधानमंत्री मुद्रा योजना के संबंध में निम्न कथनों पर विचार कीजिए। (i) इस योजना में लघु व्यवसायों को ₹50 लाख तक के बिना गारंटी ऋण दिए जाते हैं। (ii) योजना के अंतर्गत 80 प्रतिशत से अधिक ऋण महिला उद्यमियों को स्वीकृत हुए हैं। (iii) लगभग एक-पाँचवाँ ऋण पहली बार उद्यम शुरू करने वालों को दिया गया है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (iii) सही है"
+        },
+        {
+          "key": "2",
+          "text": "(i), (ii) और (iii) सभी सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) और (ii) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (i) और (iii) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (iii)"
+        },
+        {
+          "key": "2",
+          "text": "All (i), (ii) and (iii)"
+        },
+        {
+          "key": "3",
+          "text": "Only (i) and (ii)"
+        },
+        {
+          "key": "4",
+          "text": "Only (i) and (iii)"
+        }
+      ],
+      "original_question_text_en": "Consider statements about PM MUDRA Yojana: (i) collateral-free loans up to ₹50 lakh are available; (ii) more than 80% of loans have been sanctioned to women; (iii) around one-fifth of loans went to first-time entrepreneurs.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल (iii) सही है",
+      "explanation_hi": "मॉडल-कुंजी केवल कथन (iii) को सही मानती है। PMMY की अधिकतम सीमा ₹50 लाख नहीं है; 2024 में Tarun Plus श्रेणी के बाद भी सीमा ₹20 लाख तक है। महिलाओं को 80% से अधिक ऋण दिए जाने वाला कथन भी सही आधिकारिक आँकड़े से मेल नहीं खाता। इसलिए विकल्प 1।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 64, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 64",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 15, प्रश्न 64",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.mudra.org.in/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q065",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Agriculture and Food Security",
+      "canonical_subtopic": "National Food Security and Nutrition Mission",
+      "concept_id": "catalog.indian_geography_resources_and_agriculture_major_crops",
+      "question_number": 65,
+      "question_text_hi": "भारत सरकार वर्ष 2007 से विभिन्न फसलों के उत्पादन एवं उत्पादकता को बढ़ाने के लिए राष्ट्रीय खाद्य सुरक्षा मिशन चला रही है। वित्तीय वर्ष 2025 में इस योजना का नाम बदलकर क्या किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रीय फसल उत्पादन वृद्धि मिशन"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रीय खाद्य सुरक्षा एवं पोषण मिशन"
+        },
+        {
+          "key": "3",
+          "text": "राष्ट्रीय खाद्य सुरक्षा और उत्पादकता वृद्धि मिशन"
+        },
+        {
+          "key": "4",
+          "text": "राष्ट्रीय कृषि उत्पादकता वृद्धि मिशन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "National Crop Production Enhancement Mission"
+        },
+        {
+          "key": "2",
+          "text": "National Food Security and Nutrition Mission"
+        },
+        {
+          "key": "3",
+          "text": "National Food Security and Productivity Enhancement Mission"
+        },
+        {
+          "key": "4",
+          "text": "National Agricultural Productivity Enhancement Mission"
+        }
+      ],
+      "original_question_text_en": "In FY 2025, the National Food Security Mission, implemented since 2007 to raise crop production and productivity, was renamed as —",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राष्ट्रीय खाद्य सुरक्षा एवं पोषण मिशन",
+      "explanation_hi": "वित्तीय वर्ष 2025 में National Food Security Mission का नाम बदलकर National Food Security and Nutrition Mission किया गया। इसका दायरा खाद्य सुरक्षा के साथ पोषण सुरक्षा पर भी बल देता है। विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 65, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 65",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 15, प्रश्न 65",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://agriwelfare.gov.in/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q066",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitution of India",
+      "canonical_subtopic": "Election of the Vice-President",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 66,
+      "question_text_hi": "भारत के उपराष्ट्रपति के निर्वाचन के संबंध में निम्न कथनों पर विचार कीजिए। (i) उपराष्ट्रपति का निर्वाचन संसद के दोनों सदनों के केवल निर्वाचित सदस्य करते हैं। (ii) उपराष्ट्रपति पद का उम्मीदवार तभी पात्र होता है जब वह 30 वर्ष की आयु पूरी कर चुका हो। सही उत्तर चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i) तथा (ii) दोनों सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (ii) सही है"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) सही है"
+        },
+        {
+          "key": "4",
+          "text": "न तो (i) और न ही (ii) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (i) and (ii)"
+        },
+        {
+          "key": "2",
+          "text": "Only (ii)"
+        },
+        {
+          "key": "3",
+          "text": "Only (i)"
+        },
+        {
+          "key": "4",
+          "text": "Neither (i) nor (ii)"
+        }
+      ],
+      "original_question_text_en": "Consider statements about election of India's Vice-President: (i) only elected members of both Houses of Parliament elect the Vice-President; (ii) a candidate must have completed 30 years of age.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — न तो (i) और न ही (ii) सही है",
+      "explanation_hi": "दोनों कथन गलत हैं। उपराष्ट्रपति का चुनाव संसद के दोनों सदनों के सभी सदस्य—निर्वाचित और नामित—करते हैं। संविधान के अनुच्छेद 66 के अनुसार उम्मीदवार की न्यूनतम आयु 35 वर्ष है, 30 वर्ष नहीं। अतः विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 66, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 66",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 16, प्रश्न 66",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.indiacode.nic.in/handle/123456789/1528"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q067",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitutional Philosophy",
+      "canonical_subtopic": "Nature of Indian Federalism",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 67,
+      "question_text_hi": "किसने कहा था कि भारतीय संविधान ने संघवाद के कठोर ढाँचे से परहेज किया है और समय तथा परिस्थितियों के अनुसार यह एकात्मक और संघात्मक—दोनों रूपों में कार्य कर सकता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "डॉ. बी.आर. अंबेडकर"
+        },
+        {
+          "key": "2",
+          "text": "ए.के. अय्यर"
+        },
+        {
+          "key": "3",
+          "text": "एम.वी. पायली"
+        },
+        {
+          "key": "4",
+          "text": "के.सी. व्हीयर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dr B.R. Ambedkar"
+        },
+        {
+          "key": "2",
+          "text": "A.K. Ayyar"
+        },
+        {
+          "key": "3",
+          "text": "M.V. Pylee"
+        },
+        {
+          "key": "4",
+          "text": "K.C. Wheare"
+        }
+      ],
+      "original_question_text_en": "Who said that the Indian Constitution avoided a rigid mould of federalism and can be both unitary and federal according to the needs of time and circumstances?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — डॉ. बी.आर. अंबेडकर",
+      "explanation_hi": "यह कथन डॉ. भीमराव अंबेडकर से संबंधित है। भारतीय संघीय व्यवस्था में सामान्य परिस्थितियों में संघीय तथा आपातकालीन/विशेष परिस्थितियों में अधिक एकात्मक स्वरूप की क्षमता पर उन्होंने संविधान सभा में चर्चा की थी। विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 67, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 67",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 16, प्रश्न 67",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q068",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Directive Principles of State Policy",
+      "canonical_subtopic": "Article 39",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 68,
+      "question_text_hi": "भारतीय संविधान के अनुच्छेद 39 में उल्लिखित राज्य के नीति-निदेशक तत्वों के संबंध में कथनों पर विचार कीजिए। (i) पुरुषों और महिलाओं दोनों को समान कार्य के लिए समान वेतन मिले। (ii) पुरुष और महिला सभी नागरिकों को समान रूप से जीविका के पर्याप्त साधन प्राप्त करने का अधिकार हो। सही उत्तर चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (i) सही है"
+        },
+        {
+          "key": "2",
+          "text": "(i) तथा (ii) दोनों सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "न तो (i) और न ही (ii) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (ii) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (i)"
+        },
+        {
+          "key": "2",
+          "text": "Both (i) and (ii)"
+        },
+        {
+          "key": "3",
+          "text": "Neither (i) nor (ii)"
+        },
+        {
+          "key": "4",
+          "text": "Only (ii)"
+        }
+      ],
+      "original_question_text_en": "Consider statements about Directive Principles in Article 39: (i) equal pay for equal work for men and women; (ii) all citizens, men and women equally, have the right to adequate means of livelihood.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (i) तथा (ii) दोनों सही हैं",
+      "explanation_hi": "अनुच्छेद 39(a) सभी नागरिकों—पुरुषों और महिलाओं—को आजीविका के पर्याप्त साधन उपलब्ध कराने तथा अनुच्छेद 39(d) समान कार्य के लिए समान वेतन सुनिश्चित करने का निर्देश देता है। दोनों कथन सही हैं; विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 68, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 68",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 16, प्रश्न 68",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q069",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "Defence and International Relations",
+      "canonical_subtopic": "India-Russia Naval Exercise INDRA",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 69,
+      "question_text_hi": "मार्च–अप्रैल 2025 में भारत और रूस के बीच कौन-सा द्विपक्षीय नौसैनिक अभ्यास आयोजित हुआ था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोंकण"
+        },
+        {
+          "key": "2",
+          "text": "मिलन"
+        },
+        {
+          "key": "3",
+          "text": "वरुण"
+        },
+        {
+          "key": "4",
+          "text": "इन्द्र"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Konkan"
+        },
+        {
+          "key": "2",
+          "text": "Milan"
+        },
+        {
+          "key": "3",
+          "text": "Varuna"
+        },
+        {
+          "key": "4",
+          "text": "INDRA"
+        }
+      ],
+      "original_question_text_en": "Which bilateral naval exercise was held between India and Russia in March–April 2025?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — इन्द्र",
+      "explanation_hi": "भारत और रूस के बीच आयोजित द्विपक्षीय सैन्य/नौसैनिक अभ्यास का नाम INDRA (इन्द्र) है। कोंकण भारत–ब्रिटेन, वरुण भारत–फ्रांस और मिलन बहुराष्ट्रीय नौसैनिक अभ्यास है। इसलिए विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 69, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 69",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 16, प्रश्न 69",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.pib.gov.in/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q070",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitutional Development",
+      "canonical_subtopic": "Government of India Act, 1935",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 70,
+      "question_text_hi": "भारत शासन अधिनियम, 1935 की किस धारा के अंतर्गत गवर्नर-जनरल के कार्यों का उल्लेख किया गया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धारा 6"
+        },
+        {
+          "key": "2",
+          "text": "धारा 4"
+        },
+        {
+          "key": "3",
+          "text": "धारा 7"
+        },
+        {
+          "key": "4",
+          "text": "धारा 5"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Section 6"
+        },
+        {
+          "key": "2",
+          "text": "Section 4"
+        },
+        {
+          "key": "3",
+          "text": "Section 7"
+        },
+        {
+          "key": "4",
+          "text": "Section 5"
+        }
+      ],
+      "original_question_text_en": "Under which Section of the Government of India Act, 1935 were the functions of the Governor-General specified?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — धारा 7",
+      "explanation_hi": "भारत शासन अधिनियम, 1935 की धारा 7 में गवर्नर-जनरल के कार्यों/शक्तियों का उल्लेख था। इसलिए सही उत्तर विकल्प 3 है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 70, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 70",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 16, प्रश्न 70",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q071",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constituent Assembly",
+      "canonical_subtopic": "Rules of Procedure Committee",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 71,
+      "question_text_hi": "वर्ष 1946 में संविधान सभा की प्रक्रिया नियम समिति की बैठक की अध्यक्षता किसने की थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "के.एम. मुंशी"
+        },
+        {
+          "key": "2",
+          "text": "डॉ. बी.आर. अंबेडकर"
+        },
+        {
+          "key": "3",
+          "text": "बेनेगल नरसिंह राव"
+        },
+        {
+          "key": "4",
+          "text": "डॉ. राजेंद्र प्रसाद"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "K.M. Munshi"
+        },
+        {
+          "key": "2",
+          "text": "Dr B.R. Ambedkar"
+        },
+        {
+          "key": "3",
+          "text": "B.N. Rau"
+        },
+        {
+          "key": "4",
+          "text": "Dr Rajendra Prasad"
+        }
+      ],
+      "original_question_text_en": "Who chaired the meeting of the Rules of Procedure Committee in the Constituent Assembly in 1946?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — डॉ. राजेंद्र प्रसाद",
+      "explanation_hi": "संविधान सभा की प्रक्रिया नियम समिति का नेतृत्व/अध्यक्षता डॉ. राजेंद्र प्रसाद ने की थी। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 71, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 71",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 16, प्रश्न 71",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q072",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Fundamental Rights",
+      "canonical_subtopic": "Article 15(1)",
+      "concept_id": "catalog.indian_polity_rights_and_duties_fundamental_rights",
+      "question_number": 72,
+      "question_text_hi": "भारतीय संविधान के अनुच्छेद 15(1) के अंतर्गत निम्नलिखित में से किस आधार/शब्द का उल्लेख नहीं किया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लिंग"
+        },
+        {
+          "key": "2",
+          "text": "क्षेत्र"
+        },
+        {
+          "key": "3",
+          "text": "धर्म"
+        },
+        {
+          "key": "4",
+          "text": "मूलवंश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sex"
+        },
+        {
+          "key": "2",
+          "text": "Region"
+        },
+        {
+          "key": "3",
+          "text": "Religion"
+        },
+        {
+          "key": "4",
+          "text": "Race"
+        }
+      ],
+      "original_question_text_en": "Which of the following grounds/words is NOT mentioned in Article 15(1) of the Constitution of India?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — क्षेत्र",
+      "explanation_hi": "अनुच्छेद 15(1) धर्म, मूलवंश, जाति, लिंग और जन्मस्थान के आधार पर भेदभाव को निषिद्ध करता है। ‘क्षेत्र’ शब्द इसमें अलग आधार के रूप में नहीं दिया गया है। इसलिए विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 72, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 72",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 16, प्रश्न 72",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q073",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Election Commission and Electoral Rolls",
+      "canonical_subtopic": "Forms for Electoral Roll Revision",
+      "concept_id": "catalog.indian_polity_democracy_and_institutions_election_commission",
+      "question_number": 73,
+      "question_text_hi": "मौजूदा निर्वाचक नामावली (मतदाता सूची) से अपना नाम हटवाने के लिए कौन-सा फॉर्म भरा जाता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फॉर्म 7"
+        },
+        {
+          "key": "2",
+          "text": "फॉर्म 8"
+        },
+        {
+          "key": "3",
+          "text": "फॉर्म 6A"
+        },
+        {
+          "key": "4",
+          "text": "फॉर्म 6"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Form 7"
+        },
+        {
+          "key": "2",
+          "text": "Form 8"
+        },
+        {
+          "key": "3",
+          "text": "Form 6A"
+        },
+        {
+          "key": "4",
+          "text": "Form 6"
+        }
+      ],
+      "original_question_text_en": "Which form is used to get one's name deleted from the existing electoral roll?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — फॉर्म 7",
+      "explanation_hi": "निर्वाचक नामावली में नाम शामिल करने पर आपत्ति या पहले से दर्ज नाम हटाने के लिए Form 7 का उपयोग किया जाता है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 73, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 73",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 17, प्रश्न 73",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://voters.eci.gov.in/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q074",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Citizenship",
+      "canonical_subtopic": "Acquisition of Foreign Citizenship and Article 9",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 74,
+      "question_text_hi": "अभिकथन (A): जो व्यक्ति स्वेच्छा से किसी विदेशी राज्य की नागरिकता प्राप्त करता है, वह भारत का नागरिक नहीं रहता। कारण (R): भारतीय संविधान का अनुच्छेद 9 संसद को ऐसे व्यक्तियों को नागरिकता प्रदान करने के लिए कोई कानून बनाने से प्रतिबंधित करता है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) सही है, लेकिन (R) गलत है"
+        },
+        {
+          "key": "2",
+          "text": "(A) गलत है, लेकिन (R) सही है"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A is correct but R is incorrect"
+        },
+        {
+          "key": "2",
+          "text": "A is incorrect but R is correct"
+        },
+        {
+          "key": "3",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "key": "4",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        }
+      ],
+      "original_question_text_en": "Assertion: A person who voluntarily acquires citizenship of a foreign State ceases to be an Indian citizen. Reason: Article 9 of the Constitution prohibits Parliament from making any law granting citizenship to such persons.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A) सही है, लेकिन (R) गलत है",
+      "explanation_hi": "अभिकथन सही है: नागरिकता अधिनियम, 1955 की धारा 9 के अनुसार स्वेच्छा से विदेशी नागरिकता प्राप्त करने पर भारतीय नागरिकता समाप्त हो जाती है। कारण गलत है क्योंकि अनुच्छेद 9 संसद को नागरिकता संबंधी कानून बनाने से नहीं रोकता; संसद को नागरिकता पर कानून बनाने की शक्ति है। अतः विकल्प 1।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 74, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 74",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 17, प्रश्न 74",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q075",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "International Relations and Appointments",
+      "canonical_subtopic": "India's High Commissioner to Bangladesh",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 75,
+      "question_text_hi": "अप्रैल 2026 में बांग्लादेश में भारत के अगले उच्चायुक्त के रूप में किस पूर्व केंद्रीय मंत्री को नियुक्त किया गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दिलीप रे"
+        },
+        {
+          "key": "2",
+          "text": "दिनेश त्रिवेदी"
+        },
+        {
+          "key": "3",
+          "text": "सोमपाल शास्त्री"
+        },
+        {
+          "key": "4",
+          "text": "अरविंद सावंत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dilip Ray"
+        },
+        {
+          "key": "2",
+          "text": "Dinesh Trivedi"
+        },
+        {
+          "key": "3",
+          "text": "Sompal Shastri"
+        },
+        {
+          "key": "4",
+          "text": "Arvind Sawant"
+        }
+      ],
+      "original_question_text_en": "Which former Union Minister was appointed as India's next High Commissioner to Bangladesh in April 2026?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — दिनेश त्रिवेदी",
+      "explanation_hi": "भारत के विदेश मंत्रालय ने 27 अप्रैल 2026 को पूर्व रेल मंत्री दिनेश त्रिवेदी को बांग्लादेश में भारत का अगला उच्चायुक्त नियुक्त करने की घोषणा की। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 75, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 75",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 17, प्रश्न 75",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://indianexpress.com/article/india/centre-picks-former-union-minister-dinesh-trivedi-as-indian-envoy-to-dhaka-10659162/",
+        "https://ddindia.co.in/2026/06/dinesh-trivedi-arrives-in-bangladesh-to-take-charge-as-indias-high-commissioner/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q076",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Union Executive",
+      "canonical_subtopic": "Council of Ministers and Article 75(2)",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 76,
+      "question_text_hi": "भारतीय संविधान के किस अनुच्छेद में कहा गया है कि मंत्री राष्ट्रपति के प्रसादपर्यंत अपने पद धारण करेंगे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 75"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 77"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 76"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 74"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 75"
+        },
+        {
+          "key": "2",
+          "text": "Article 77"
+        },
+        {
+          "key": "3",
+          "text": "Article 76"
+        },
+        {
+          "key": "4",
+          "text": "Article 74"
+        }
+      ],
+      "original_question_text_en": "Which Article of the Constitution of India states that Ministers hold office during the pleasure of the President?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अनुच्छेद 75",
+      "explanation_hi": "अनुच्छेद 75(2) के अनुसार मंत्री राष्ट्रपति के प्रसादपर्यंत पद धारण करते हैं। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 76, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 76",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 17, प्रश्न 76",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q077",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Directive Principles of State Policy",
+      "canonical_subtopic": "International Peace and Security — Article 51",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 77,
+      "question_text_hi": "अंतरराष्ट्रीय शांति और सुरक्षा को प्रोत्साहित करने का निर्देश भारतीय संविधान के किस अनुच्छेद में दिया गया है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 48"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 52"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 53"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 51"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 48"
+        },
+        {
+          "key": "2",
+          "text": "Article 52"
+        },
+        {
+          "key": "3",
+          "text": "Article 53"
+        },
+        {
+          "key": "4",
+          "text": "Article 51"
+        }
+      ],
+      "original_question_text_en": "Which Article of the Constitution of India promotes international peace and security?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अनुच्छेद 51",
+      "explanation_hi": "अनुच्छेद 51 राज्य को अंतरराष्ट्रीय शांति और सुरक्षा को प्रोत्साहित करने, राष्ट्रों के बीच न्यायपूर्ण और सम्मानजनक संबंध बनाए रखने तथा अंतरराष्ट्रीय कानून के प्रति सम्मान बढ़ाने का निर्देश देता है। इसलिए विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 77, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 77",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 17, प्रश्न 77",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q078",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Parliament",
+      "canonical_subtopic": "Duration of the Council of States — Article 83",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 78,
+      "question_text_hi": "भारतीय संविधान के किस अनुच्छेद में कहा गया है कि राज्यसभा (राज्यों की परिषद) विघटन के अधीन नहीं होगी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 87"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 88"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 84"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 83"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 87"
+        },
+        {
+          "key": "2",
+          "text": "Article 88"
+        },
+        {
+          "key": "3",
+          "text": "Article 84"
+        },
+        {
+          "key": "4",
+          "text": "Article 83"
+        }
+      ],
+      "original_question_text_en": "Which Article of the Constitution of India states that the Council of States shall not be subject to dissolution?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अनुच्छेद 83",
+      "explanation_hi": "अनुच्छेद 83(1) के अनुसार राज्यसभा विघटन के अधीन नहीं है; उसके लगभग एक-तिहाई सदस्य प्रत्येक दूसरे वर्ष सेवानिवृत्त होते हैं। इसलिए विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 78, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 78",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 17, प्रश्न 78",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q079",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "President of India",
+      "canonical_subtopic": "Re-election of the President",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 79,
+      "question_text_hi": "भारतीय संविधान के अनुसार, जो व्यक्ति राष्ट्रपति का पद धारण करता है या कर चुका है, वह उस पद के लिए कितनी बार पुनर्निर्वाचन का पात्र है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दो बार"
+        },
+        {
+          "key": "2",
+          "text": "एक बार"
+        },
+        {
+          "key": "3",
+          "text": "कोई सीमा निर्धारित नहीं है"
+        },
+        {
+          "key": "4",
+          "text": "तीन बार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Twice"
+        },
+        {
+          "key": "2",
+          "text": "Once"
+        },
+        {
+          "key": "3",
+          "text": "No limit is prescribed"
+        },
+        {
+          "key": "4",
+          "text": "Thrice"
+        }
+      ],
+      "original_question_text_en": "Under the Constitution of India, how many times is a person who holds or has held the office of President eligible for re-election?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कोई सीमा निर्धारित नहीं है",
+      "explanation_hi": "संविधान का अनुच्छेद 57 राष्ट्रपति के पुनर्निर्वाचन की पात्रता देता है, लेकिन कार्यकालों की संख्या पर कोई अधिकतम सीमा निर्धारित नहीं करता। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 79, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 79",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 18, प्रश्न 79",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "pdf_page": 18,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q080",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge and Educational Psychology (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Supreme Court",
+      "canonical_subtopic": "Qualifications of Supreme Court Judges",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 80,
+      "question_text_hi": "भारत के सर्वोच्च न्यायालय के न्यायाधीश के रूप में नियुक्त होने के लिए न्यूनतम आयु कितनी निर्धारित है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "45 वर्ष"
+        },
+        {
+          "key": "2",
+          "text": "न्यूनतम आयु सीमा निर्धारित नहीं है"
+        },
+        {
+          "key": "3",
+          "text": "35 वर्ष"
+        },
+        {
+          "key": "4",
+          "text": "30 वर्ष"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "45 years"
+        },
+        {
+          "key": "2",
+          "text": "No minimum age limit is prescribed"
+        },
+        {
+          "key": "3",
+          "text": "35 years"
+        },
+        {
+          "key": "4",
+          "text": "30 years"
+        }
+      ],
+      "original_question_text_en": "What is the minimum age prescribed for appointment as a Judge of the Supreme Court of India?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — न्यूनतम आयु सीमा निर्धारित नहीं है",
+      "explanation_hi": "संविधान के अनुच्छेद 124 में सर्वोच्च न्यायालय के न्यायाधीश के लिए न्यूनतम आयु निर्धारित नहीं की गई है। पात्रता के लिए भारतीय नागरिकता तथा उच्च न्यायालय के न्यायाधीश/अधिवक्ता के रूप में निर्धारित अनुभव अथवा विशिष्ट विधिवेत्ता होने की शर्त है। इसलिए विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 80, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 80",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 18, प्रश्न 80",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "pdf_page": 18,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
