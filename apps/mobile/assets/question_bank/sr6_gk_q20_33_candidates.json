@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR6-GK-Q20-Q33",
+  "description": "Two previously held SR-6 GK candidates Q20 and Q33 now transcribed with page references, four Hindi options, model-key answers and explanations. Still review-only.",
+  "candidate_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      20,
+      33
+    ],
+    "source_pdf_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+    "url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+    "note": "RPSC model answer key issued 07-04-2026; final key and independent answer verification remain pending."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q020",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Rajasthan Polity and Administration",
+      "canonical_topic": "State Government",
+      "canonical_subtopic": "Governor and President's Rule",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "question_number": 20,
+      "question_text_hi": "राजस्थान के उस एकमात्र राज्यपाल की पहचान कीजिए, जिनके कार्यकाल के दौरान अनुच्छेद 356 के अंतर्गत राष्ट्रपति शासन लागू भी हुआ और वापस भी लिया गया।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संपूर्णानंद"
+        },
+        {
+          "key": "2",
+          "text": "वेदपाल त्यागी"
+        },
+        {
+          "key": "3",
+          "text": "रघुकुल तिलक"
+        },
+        {
+          "key": "4",
+          "text": "एम. चेन्ना रेड्डी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sampurnanand"
+        },
+        {
+          "key": "2",
+          "text": "Vedpal Tyagi"
+        },
+        {
+          "key": "3",
+          "text": "Raghukul Tilak"
+        },
+        {
+          "key": "4",
+          "text": "M. Channa Reddy"
+        }
+      ],
+      "original_question_text_en": "Identify the only Governor of Rajasthan during whose tenure President's Rule under Article 356 was both proclaimed and withdrawn.",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — रघुकुल तिलक",
+      "explanation_hi": "रघुकुल तिलक 1977–1981 के दौरान राजस्थान के राज्यपाल थे। उनके कार्यकाल में 17 फरवरी 1980 को अनुच्छेद 356 के तहत राष्ट्रपति शासन लगाया गया और 6 जून 1980 को वापस लिया गया।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 20, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 20",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 8, प्रश्न 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=8",
+      "pdf_page": 8,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-6-Q033",
+      "source_id": "SR-6",
+      "exam_name": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-04-06",
+      "paper_name": "Paper-II — General Knowledge and General Science",
+      "paper_code": "05",
+      "booklet_code": "IHS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Paper-II GK & GS, issued 07-04-2026 (re-hosted copy; final key not located)",
+      "answer_key_url": "https://cdn-images.prepp.in/public/image/rajasthan-police-si-2025-paper-2-gk-and-general-science-answer-key-pdf-apr-06-2026-1776411040.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_CONFIRMED_MODEL_KEY_NOT_FINAL",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "c6aafa2715d5df77018cdb71718f5f4beb102521407324558233dafd6dcce323",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Rural Development and Welfare Schemes",
+      "canonical_subtopic": "Pradhan Mantri Awas Yojana–Gramin",
+      "concept_id": "catalog.indian_economy_service_sector",
+      "question_number": 33,
+      "question_text_hi": "आर्थिक समीक्षा 2024–25 के अनुसार प्रधानमंत्री आवास योजना–ग्रामीण के संबंध में कथनों पर विचार कीजिए। (A) प्रत्येक लाभार्थी को स्वच्छ भारत मिशन के अंतर्गत शौचालय निर्माण के लिए ₹15,000 की अतिरिक्त राशि दी जाती है। (B) लाभार्थियों को मनरेगा के माध्यम से 90 दिनों तक की दैनिक मजदूरी भी दी जाती है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) सही है।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B) सही है।"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (B) दोनों सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B) दोनों गलत हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A) is correct."
+        },
+        {
+          "key": "2",
+          "text": "Only (B) is correct."
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B) are correct."
+        },
+        {
+          "key": "4",
+          "text": "Both (A) and (B) are incorrect."
+        }
+      ],
+      "original_question_text_en": "According to the Economic Survey 2024–25, consider statements about PMAY-Gramin: (A) Each beneficiary receives an additional ₹15,000 for toilet construction under Swachh Bharat Mission. (B) Beneficiaries also receive up to 90 days of daily wages through MGNREGS.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (B) सही है।",
+      "explanation_hi": "PMAY-G लाभार्थियों को शौचालय निर्माण के लिए स्वच्छ भारत मिशन–ग्रामीण से ₹12,000 की सहायता मिलती है, ₹15,000 नहीं; इसलिए (A) गलत है। मनरेगा के माध्यम से 90 दिनों तक की मजदूरी का प्रावधान है, इसलिए (B) सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Sub Inspector / Platoon Commander Combined Competitive Examination 2025, Paper-II GK & GS, Paper Code 05, Booklet IHS-26, प्रश्न 33, परीक्षा तिथि 06-04-2026",
+      "source_label": "RPSC SI / Platoon Commander 2025 Paper-II — प्रश्न 33",
+      "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 05, Booklet IHS-26, PDF पृष्ठ 12, प्रश्न 33",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/6.gk%20gs%20rpse%2020%20Dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "answer_review_flag": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_DRAFT_FROM_SOURCE_PAPER; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
