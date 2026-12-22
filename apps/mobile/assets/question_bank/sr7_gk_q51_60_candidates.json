@@ -1,0 +1,830 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR7-GK-Q51-60",
+  "description": "SR-7 Senior Teacher Group-A GK Q51-Q60; ten Hindi four-option review-only candidates with RPSC model-key answers, Hindi explanations, PDF page references and source-backed explanations. Q55's four correct WNBR entries are confirmed against UNESCO/PIB; some secondary answer sites are outdated.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "source_pdf_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+    "url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+    "status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+    "note": "RPSC-issued model key dated 28-07-2026; these records remain review-only until final-key reconciliation and independent subject review."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a content option; only the four substantive Hindi options are retained.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q051",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Straits and Oceanic Passages",
+      "concept_id": "catalog.indian_geography_physical_geography_oceanic_trenches",
+      "question_number": 51,
+      "question_text_hi": "डेविस जलडमरूमध्य निम्नलिखित में से किन दो भूभागों को अलग करता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "क्यूबा और जमैका"
+        },
+        {
+          "key": "2",
+          "text": "ग्रीनलैंड और आइसलैंड"
+        },
+        {
+          "key": "3",
+          "text": "ग्रीनलैंड और बैफिन द्वीप"
+        },
+        {
+          "key": "4",
+          "text": "बैफिन द्वीप और विक्टोरिया द्वीप"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cuba and Jamaica"
+        },
+        {
+          "key": "2",
+          "text": "Greenland and Iceland"
+        },
+        {
+          "key": "3",
+          "text": "Greenland and Baffin Island"
+        },
+        {
+          "key": "4",
+          "text": "Baffin Island and Victoria Island"
+        }
+      ],
+      "original_question_text_en": "Which two landmasses are separated by the Davis Strait?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ग्रीनलैंड और बैफिन द्वीप",
+      "explanation_hi": "डेविस जलडमरूमध्य कनाडा के बैफिन द्वीप और ग्रीनलैंड के बीच स्थित है। यह बाफिन खाड़ी को लैब्राडोर सागर से जोड़ता है; इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 51, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 51",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 51",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.britannica.com/place/Davis-Strait"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q052",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Resources and Minerals",
+      "canonical_subtopic": "Coalfields of India",
+      "concept_id": "catalog.indian_geography_resources_and_agriculture_energy_resources",
+      "question_number": 52,
+      "question_text_hi": "करनपुरा तथा चन्द्रपुरा कोयला क्षेत्र किस राज्य में स्थित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "झारखंड"
+        },
+        {
+          "key": "2",
+          "text": "छत्तीसगढ़"
+        },
+        {
+          "key": "3",
+          "text": "ओडिशा"
+        },
+        {
+          "key": "4",
+          "text": "बिहार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jharkhand"
+        },
+        {
+          "key": "2",
+          "text": "Chhattisgarh"
+        },
+        {
+          "key": "3",
+          "text": "Odisha"
+        },
+        {
+          "key": "4",
+          "text": "Bihar"
+        }
+      ],
+      "original_question_text_en": "In which State are the Karanpura and Chandrapura coalfields located?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — झारखंड",
+      "explanation_hi": "करनपुरा और चन्द्रपुरा दोनों कोयला क्षेत्र झारखंड के दामोदर घाटी क्षेत्र में स्थित हैं। झारखंड भारत के प्रमुख कोयला-समृद्ध राज्यों में से एक है; इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 52, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 52",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 52",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://coal.gov.in/"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q053",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Peninsular Hill Ranges",
+      "concept_id": "catalog.indian_geography_physical_geography_indian_himalayan_region",
+      "question_number": 53,
+      "question_text_hi": "निम्नलिखित में से कौन-सी पहाड़ी श्रृंखला पूर्वी घाट का हिस्सा नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पालकोंडा श्रृंखला"
+        },
+        {
+          "key": "2",
+          "text": "बालाघाट श्रृंखला"
+        },
+        {
+          "key": "3",
+          "text": "जावड़ी पहाड़ियाँ"
+        },
+        {
+          "key": "4",
+          "text": "शेवरॉय पहाड़ियाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Palkonda Range"
+        },
+        {
+          "key": "2",
+          "text": "Balaghat Range"
+        },
+        {
+          "key": "3",
+          "text": "Javadi Hills"
+        },
+        {
+          "key": "4",
+          "text": "Shevaroy Hills"
+        }
+      ],
+      "original_question_text_en": "Which of the following hill ranges is NOT a part of the Eastern Ghats?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बालाघाट श्रृंखला",
+      "explanation_hi": "पालकोंडा, जावड़ी और शेवरॉय पहाड़ियाँ पूर्वी घाट की श्रेणियों में शामिल हैं। बालाघाट श्रृंखला दक्कन के पठारी क्षेत्र की अलग पर्वतीय/उच्चभूमि संरचना है, पूर्वी घाट का भाग नहीं; इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 53, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 53",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 53",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.britannica.com/place/Eastern-Ghats"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q054",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Economic and Human Geography",
+      "canonical_subtopic": "Commercial Grain Farming Regions",
+      "concept_id": "catalog.indian_geography_resources_and_agriculture_major_crops",
+      "question_number": 54,
+      "question_text_hi": "निम्नलिखित में से किन क्षेत्रों में विस्तृत व्यापारिक अन्नोत्पादक कृषि की जाती है? (A) अर्जेंटीना के पम्पास (B) न्यूजीलैंड के कैन्टरबरी मैदान (C) अमेजन बेसिन (D) दक्षिण अफ्रीका के वेल्ड्स। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(B), (C) और (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C) और (D)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) और (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) और (D)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(B), (C) and (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) and (D)"
+        }
+      ],
+      "original_question_text_en": "In which of the following regions is extensive commercial grain cultivation practised? (A) Pampas of Argentina (B) Canterbury Plains of New Zealand (C) Amazon Basin (D) Velds of South Africa.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A), (B) और (D)",
+      "explanation_hi": "अर्जेंटीना के पम्पास, न्यूजीलैंड के कैन्टरबरी मैदान और दक्षिण अफ्रीका के वेल्ड्स में बड़े पैमाने पर व्यापारिक अनाज उत्पादन होता है। अमेजन बेसिन का घना विषुवतीय वन इस प्रकार की विस्तृत यंत्रीकृत अन्न-कृषि के लिए उपयुक्त नहीं है। अतः A, B और D—विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 54, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 54",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 54",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.britannica.com/place/Pampas",
+        "https://www.britannica.com/place/Canterbury-region-New-Zealand",
+        "https://www.britannica.com/place/Veld"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q055",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Environment and Ecology",
+      "canonical_subtopic": "UNESCO World Network of Biosphere Reserves",
+      "concept_id": "catalog.general_science_environment_and_space_biodiversity",
+      "question_number": 55,
+      "question_text_hi": "भारत के निम्नलिखित जैवमंडल आरक्षित क्षेत्रों में से कौन-से यूनेस्को के विश्व जैवमंडल आरक्षित क्षेत्र नेटवर्क (WNBR) में सम्मिलित हैं? (A) नंदा देवी (B) सिमलीपाल (C) नोकरेक (D) कोल्ड डेजर्ट। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A), (C) और (D)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A), (B) और (D)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B) और (D)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B), (C) और (D) सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A), (C) and (D)"
+        },
+        {
+          "key": "2",
+          "text": "Only (A), (B) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (B) and (D)"
+        },
+        {
+          "key": "4",
+          "text": "All (A), (B), (C) and (D)"
+        }
+      ],
+      "original_question_text_en": "Which of the following Biosphere Reserves of India are included in UNESCO's World Network of Biosphere Reserves (WNBR)? (A) Nanda Devi (B) Similipal (C) Nokrek (D) Cold Desert.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A), (B), (C) और (D) सभी",
+      "explanation_hi": "चारों जैवमंडल आरक्षित क्षेत्र UNESCO के WNBR में शामिल हैं। नंदा देवी 2004 में, सिमलीपाल और नोकरेक 2009 में तथा कोल्ड डेजर्ट 27 सितम्बर 2025 में नेटवर्क में शामिल हुआ। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 55, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 55",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 55",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_4_CONFIRMED_BY_UNESCO_AND_PIB; SOME_SECONDARY_ANSWER_KEYS_ARE_OUTDATED",
+      "explanation_source_urls": [
+        "https://www.unesco.org/en/articles/5th-wcbr-designates-cold-desert-indias-13th-unesco-biosphere-reserve",
+        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160683&id=160683&lang=1&reg=3"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q056",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Climate and Drainage",
+      "canonical_subtopic": "West-flowing and East-flowing Rivers",
+      "concept_id": "catalog.indian_geography_climate_and_drainage_major_river_systems",
+      "question_number": 56,
+      "question_text_hi": "निम्नलिखित में से कौन-सी नदी पश्चिम की ओर प्रवाहित नहीं होती है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सुवर्णरेखा"
+        },
+        {
+          "key": "2",
+          "text": "भरतपुझा"
+        },
+        {
+          "key": "3",
+          "text": "शरावती"
+        },
+        {
+          "key": "4",
+          "text": "पेरियार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Subarnarekha"
+        },
+        {
+          "key": "2",
+          "text": "Bharathapuzha"
+        },
+        {
+          "key": "3",
+          "text": "Sharavati"
+        },
+        {
+          "key": "4",
+          "text": "Periyar"
+        }
+      ],
+      "original_question_text_en": "Which of the following is NOT a west-flowing river?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सुवर्णरेखा",
+      "explanation_hi": "सुवर्णरेखा नदी झारखंड से निकलकर पूर्व की ओर बहती हुई बंगाल की खाड़ी में गिरती है। भरतपुझा, शरावती और पेरियार पश्चिम की ओर बहकर अरब सागर में गिरने वाली नदियाँ हैं। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 56, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 56",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 56",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.britannica.com/place/Subarnarekha-River"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q057",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Climate and Drainage",
+      "canonical_subtopic": "South-West Monsoon Onset Dates",
+      "concept_id": "catalog.indian_geography_climate_and_drainage_local_storms_and_winds",
+      "question_number": 57,
+      "question_text_hi": "जयपुर, लखनऊ और चंडीगढ़ में दक्षिण-पश्चिम मानसून के पहुँचने की सामान्य तिथियाँ क्या हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10 जुलाई से 25 जुलाई"
+        },
+        {
+          "key": "2",
+          "text": "15 जून से 1 जुलाई"
+        },
+        {
+          "key": "3",
+          "text": "1 जुलाई से 15 जुलाई"
+        },
+        {
+          "key": "4",
+          "text": "10 जून से 15 जून"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10 July to 25 July"
+        },
+        {
+          "key": "2",
+          "text": "15 June to 1 July"
+        },
+        {
+          "key": "3",
+          "text": "1 July to 15 July"
+        },
+        {
+          "key": "4",
+          "text": "10 June to 15 June"
+        }
+      ],
+      "original_question_text_en": "The normal dates of arrival of the South-West Monsoon at Jaipur, Lucknow and Chandigarh are —",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 15 जून से 1 जुलाई",
+      "explanation_hi": "इन शहरों तक मानसून की सामान्य प्रगति मध्य जून से जुलाई के आरम्भ तक मानी जाती है। दिए गए विकल्पों में 15 जून से 1 जुलाई का समय सही है। ध्यान दें कि किसी एक वर्ष में वास्तविक आगमन की तारीख सामान्य तिथि से आगे-पीछे हो सकती है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 57, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 57",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 57",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://mausam.imd.gov.in/jaipur/docs/climate.pdf"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q058",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Planetary Winds and Trade Winds",
+      "concept_id": "catalog.indian_geography_physical_geography_atmospheric_pressure_belts",
+      "question_number": 58,
+      "question_text_hi": "उत्तर-पूर्वी व्यापारिक पवनें किस दिशा में प्रवाहित होती हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दक्षिणी गोलार्द्ध में उपोष्ण कटिबंध से उप-ध्रुवीय कटिबंध की ओर"
+        },
+        {
+          "key": "2",
+          "text": "उत्तरी गोलार्द्ध में उपोष्ण कटिबंध से भूमध्यरेखा की ओर"
+        },
+        {
+          "key": "3",
+          "text": "दक्षिणी गोलार्द्ध में उपोष्ण कटिबंध से भूमध्यरेखा की ओर"
+        },
+        {
+          "key": "4",
+          "text": "उत्तरी गोलार्द्ध में उपोष्ण कटिबंध से उप-ध्रुवीय कटिबंध की ओर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Subtropics to sub-polar zone in Southern Hemisphere"
+        },
+        {
+          "key": "2",
+          "text": "Subtropics to Equator in Northern Hemisphere"
+        },
+        {
+          "key": "3",
+          "text": "Subtropics to Equator in Southern Hemisphere"
+        },
+        {
+          "key": "4",
+          "text": "Subtropics to sub-polar zone in Northern Hemisphere"
+        }
+      ],
+      "original_question_text_en": "North-East trade winds blow from —",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — उत्तरी गोलार्द्ध में उपोष्ण कटिबंध से भूमध्यरेखा की ओर",
+      "explanation_hi": "उत्तरी गोलार्द्ध में उत्तर-पूर्वी व्यापारिक पवनें उपोष्ण उच्च-दाब पट्टी से भूमध्यरेखीय निम्न-दाब क्षेत्र की ओर चलती हैं। पृथ्वी के घूर्णन के कारण इनकी दिशा उत्तर-पूर्व से दक्षिण-पश्चिम हो जाती है; इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 58, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 58",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 58",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.noaa.gov/education/resource-collections/weather-atmosphere/winds"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q059",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Physical Geography",
+      "canonical_subtopic": "Atlantic Ocean Features",
+      "concept_id": "catalog.indian_geography_physical_geography_oceanic_trenches",
+      "question_number": 59,
+      "question_text_hi": "निम्नलिखित भौगोलिक विशेषताओं पर विचार कीजिए: (A) वाल्विस कटक (B) सुंडा गर्त (C) सारगैसो सागर (D) मेरियाना गर्त। इनमें से कितनी अटलांटिक महासागर से संबंधित हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल एक"
+        },
+        {
+          "key": "2",
+          "text": "सभी चार"
+        },
+        {
+          "key": "3",
+          "text": "केवल तीन"
+        },
+        {
+          "key": "4",
+          "text": "केवल दो"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only one"
+        },
+        {
+          "key": "2",
+          "text": "All four"
+        },
+        {
+          "key": "3",
+          "text": "Only three"
+        },
+        {
+          "key": "4",
+          "text": "Only two"
+        }
+      ],
+      "original_question_text_en": "Consider the following: (A) Walvis Ridge (B) Sunda Trench (C) Sargasso Sea (D) Mariana Trench. How many of the above are associated with the Atlantic Ocean?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल दो",
+      "explanation_hi": "वाल्विस कटक दक्षिणी अटलांटिक में स्थित है और सारगैसो सागर उत्तरी अटलांटिक का भाग है। सुंडा गर्त हिंद महासागर क्षेत्र में तथा मेरियाना गर्त प्रशांत महासागर में है। इसलिए अटलांटिक से संबंधित दो विशेषताएँ हैं—विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 59, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 59",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 13, प्रश्न 59",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.britannica.com/place/Sargasso-Sea",
+        "https://www.britannica.com/place/Mariana-Trench"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-7-Q060",
+      "source_id": "SR-7",
+      "exam_name": "RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — Group A",
+      "exam_year": 2025,
+      "exam_date": "2026-07-12",
+      "paper_name": "Paper-I — General Knowledge (Group A)",
+      "paper_code": "0A",
+      "booklet_code": "SST-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Model Answer Key — Senior Teacher GK Group A, issued 28-07-2026",
+      "answer_key_url": "https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING",
+      "answer_review_status": "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "source_sha256": "ec24a93200c1d68687e7211220c65aea15096c5906142d2ac5529174a33a6d26",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Environment and Ecology",
+      "canonical_subtopic": "Methane Emission Sources",
+      "concept_id": "catalog.general_science_environment_and_space_ecosystem",
+      "question_number": 60,
+      "question_text_hi": "मीथेन (CH₄) उत्सर्जन के संदर्भ में निम्नलिखित स्रोतों पर विचार कीजिए: (A) धान की खेती (B) मवेशियों और अन्य पशुधन का अपशिष्ट (C) दीमक (D) अपशिष्ट भराव क्षेत्र। उपर्युक्त में से कौन-कौन मीथेन उत्सर्जन के स्रोत हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B), (C) और (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C) और (D) सभी"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) और (B)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A), (B) और (D)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (B), (C) and (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "Only (A), (B) and (D)"
+        }
+      ],
+      "original_question_text_en": "With reference to methane (CH4) emissions, consider these sources: (A) Paddy cultivation (B) Excreta of cattle and other livestock (C) Termites (D) Waste landfills. Which are sources of methane emissions?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A), (B), (C) और (D) सभी",
+      "explanation_hi": "चारों मीथेन उत्सर्जन के ज्ञात स्रोत हैं। धान के खेतों में जलभराव से अवायवीय अपघटन द्वारा, पशुधन के पाचन/गोबर से, दीमकों की आंतों में सूक्ष्मजीवी क्रिया से और लैंडफिल में जैविक कचरे के अपघटन से मीथेन निकलती है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 60, परीक्षा तिथि 12-07-2026",
+      "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 60",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 14, प्रश्न 60",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "RPSC_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_AND_INDEPENDENT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.epa.gov/ghgemissions/overview-greenhouse-gases#methane"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
