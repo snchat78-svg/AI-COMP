@@ -1,3 +1,11 @@
+## 2026-12-22 CI evidence after SR-9 candidate batch
+
+- Live main before this evidence entry: `d01206bc2f691b76ecfcf6cf2aa8a13bc8efe87a`.
+- Backend test run [#50973044257](https://github.com/snchat78-svg/AI-COMP/actions/runs/50973044257) ran on exact test-fix HEAD `d01206bc2f691b76ecfcf6cf2aa8a13bc8efe87a`: **771 passed, 14 warnings**; API container image build also succeeded. The prior 1-failure run was a stale assertion assuming SR-8 was the only paper with imported review candidates; corrected in [d01206b](https://github.com/snchat78-svg/AI-COMP/commit/d01206bc2f691b76ecfcf6cf2aa8a13bc8efe87a).
+- Flutter run [#50972844352](https://github.com/snchat78-svg/AI-COMP/actions/runs/50972844352) on app/data commit `e5cb43ad355432114fb38d63c6e8bb755be4b012`: Dart analysis PASS; Flutter tests PASS; release-mode APK build PASS; APK verification PASS; upload PASS. The subsequent `d01206b` commit only changes a Python test assertion and does not change Flutter code/assets.
+- CI APK artifact **17512290811**, `ai-comp-mobile-android-apk`, 26,051,369 bytes (artifact). Downloaded APK: `app-release.apk`, 55,389,506 bytes, SHA-256 `bab3d0c56a1126d3bd485c85741a3c7a15e7607605634e1c90f7472ad9111c02`. Artifact ZIP SHA-256 `103f858be34f1313e0c82ab6aaf474449db0c1983814ddd7788aa0b594424aa9`. APK is a **CI test build only**; Firebase-configured distributable gate was skipped, so it is not claimed as a Firebase-configured signed production APK.
+- Exact-head CI results above refer to the code/test commits specified; this log-only follow-up may trigger new docs-head Actions.
+
 ## 2026-12-22 — SR-9 Rajasthan GK Q1–Q40 candidate batch (Phase 6.56)
 
 - Main-only implementation: [8f1a54934e681beba056c016b1bbacb6732d6d05](https://github.com/snchat78-svg/AI-COMP/commit/8f1a54934e681beba056c016b1bbacb6732d6d05).
