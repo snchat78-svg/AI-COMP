@@ -72,9 +72,9 @@ def test_every_sr8_question_has_a_pdf_page_and_only_first_130_are_imported():
     assert {int(row["question_number"]) for row in sr7 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == set(range(1, 101))
     assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr7 if int(row["question_number"]) >= 101)
     sr10 = [row for row in _rows() if row["source_id"] == "SR-10"]
-    assert {int(row["question_number"]) for row in sr10 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == (set(range(1, 55)) | set(range(56, 81)))
+    assert {int(row["question_number"]) for row in sr10 if row["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"} == (set(range(1, 55)) | set(range(56, 101)))
     assert next(row for row in sr10 if int(row["question_number"]) == 55)["previous_paper_app_status"] == "DELETED_BY_OFFICIAL_FINAL_KEY"
-    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10 if int(row["question_number"]) >= 81)
+    assert all(row["previous_paper_app_status"] == "NOT_IMPORTED" for row in sr10 if int(row["question_number"]) > 100)
 
 
 def test_sr9_section_split_and_topicwise_candidate_batch():
@@ -557,5 +557,35 @@ def test_sr10_gk_q61_q80_are_complete_hindi_final_key_review_candidates():
     assert all(item["answer_key_status"] == "OFFICIAL_RPSC_FINAL_KEY_2026-12-08" for item in items)
     q64 = next(item for item in items if item["question_number"] == 64)
     assert "PERCENTAGE_SOURCE_RECHECK" in q64["answer_review_flag"]
+    assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
+
+
+def test_sr10_gk_q81_q100_are_complete_hindi_final_key_review_candidates():
+    import json
+
+    path = ROOT / "apps/mobile/assets/question_bank/sr10_gk_q81_100_candidates.json"
+    asset = json.loads(path.read_text(encoding="utf-8"))
+    items = asset["items"]
+    assert asset["candidate_count"] == 20
+    assert {item["question_number"] for item in items} == set(range(81, 101))
+    assert len({item["candidate_id"] for item in items}) == 20
+    assert all(item["canonical_subject"] == "Education Psychology" for item in items)
+    assert all(item["concept_id"] and item["question_text_hi"] and item["answer_in_hindi"] for item in items)
+    assert all(len(item["options_hi"]) == 4 and item["explanation_hi"] for item in items)
+    assert {item["question_number"]: item["pdf_page"] for item in items} == {
+        **{q: 19 for q in range(81, 85)},
+        **{q: 20 for q in range(85, 90)},
+        **{q: 21 for q in range(90, 94)},
+        **{q: 22 for q in range(94, 97)},
+        **{q: 23 for q in range(97, 101)},
+    }
+    assert {item["question_number"]: item["model_key_option_number"] for item in items} == {
+        81: 4, 82: 2, 83: 4, 84: 2, 85: 3,
+        86: 3, 87: 2, 88: 4, 89: 2, 90: 4,
+        91: 4, 92: 1, 93: 2, 94: 3, 95: 1,
+        96: 3, 97: 2, 98: 2, 99: 1, 100: 1,
+    }
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_FINAL_KEY_2026-12-08" for item in items)
+    assert "PAGE_IMAGE_PROOF_REQUIRED" in next(item for item in items if item["question_number"] == 91)["answer_review_flag"]
     assert asset["review_status"] == "NEEDS_REVIEW" and asset["live_database_write"] is False
 
