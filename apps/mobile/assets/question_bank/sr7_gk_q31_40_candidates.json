@@ -61,7 +61,7 @@
       "options_hi": [
         {
           "key": "1",
-          "text": "केवल (I) और (II) सही हैं"
+          "text": "केवल (I) और (III) सही हैं"
         },
         {
           "key": "2",
@@ -73,13 +73,13 @@
         },
         {
           "key": "4",
-          "text": "केवल (I) और (III) सही हैं"
+          "text": "केवल (I) और (II) सही हैं"
         }
       ],
       "options_en": [
         {
           "key": "1",
-          "text": "Only (I) and (II)"
+          "text": "Only (I) and (III)"
         },
         {
           "key": "2",
@@ -91,20 +91,20 @@
         },
         {
           "key": "4",
-          "text": "Only (I) and (III)"
+          "text": "Only (I) and (II)"
         }
       ],
       "original_question_text_en": "Consider statements: (I) The predecessor post of Governor of Rajasthan was Rajpramukh. (II) The post of Governor of Rajasthan was created through the 7th Constitutional Amendment. (III) Hukum Singh was the first person appointed Governor of Rajasthan by the President.",
       "model_key_option_number": 4,
-      "answer_in_hindi": "विकल्प 4 — केवल (I) और (III) सही हैं",
-      "explanation_hi": "**तथ्य-जाँच चेतावनी:** RPSC मॉडल-कुंजी विकल्प 4 बताती है, लेकिन राजस्थान राजभवन के आधिकारिक इतिहास के अनुसार राजस्थान के प्रथम राज्यपाल गुरुमुख निहाल सिंह थे, हुकुम सिंह नहीं। उसी आधिकारिक इतिहास में राजप्रमुख संस्था के 7वें संशोधन से समाप्त होने की पुष्टि है। इसलिए कथन (III) मॉडल-कुंजी से टकराता है; अंतिम उत्तर की स्वतंत्र पुष्टि लंबित रखें।",
+      "answer_in_hindi": "विकल्प 4 — केवल (I) और (II) सही हैं",
+      "explanation_hi": "कथन (I) सही है: राजस्थान में राज्यपाल का पद बनने से पहले राजप्रमुख का पद था। कथन (II) भी सही है: 7वें संविधान संशोधन के बाद राजप्रमुख की व्यवस्था समाप्त हुई और राज्यपाल का पद लागू हुआ। कथन (III) गलत है, क्योंकि राजस्थान के प्रथम राज्यपाल गुरुमुख निहाल सिंह थे, हुकुम सिंह नहीं। इसलिए केवल (I) और (II) सही हैं—विकल्प 4।",
       "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
       "exam_reference": "RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025, Paper-I GK Group-A, Paper Code 0A, Booklet SST-26, प्रश्न 31, परीक्षा तिथि 12-07-2026",
       "source_label": "RPSC Senior Teacher 2025 Paper-I GK Group-A — प्रश्न 31",
       "source_reference": "उपयोगकर्ता द्वारा दिए गए मूल प्रश्न-पत्र, Paper Code 0A, Booklet SST-26, PDF पृष्ठ 7, प्रश्न 31",
       "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/7.%20gk%20RPSC%2020%20dec%2026.pdf#page=7",
       "pdf_page": 7,
-      "answer_review_flag": "MODEL_KEY_CONFLICT_WITH_RAJASTHAN_LOKBHAVAN_OFFICIAL_HISTORY",
+      "answer_review_flag": "MODEL_KEY_OPTION_4_ALIGNS_WITH_RAJASTHAN_LOKBHAVAN_OFFICIAL_HISTORY_AFTER_OPTION_ORDER_CORRECTION",
       "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_NEEDS_INDEPENDENT_REVIEW",
       "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
     },
