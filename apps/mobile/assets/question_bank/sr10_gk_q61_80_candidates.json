@@ -1,0 +1,1594 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-22",
+  "dataset_id": "GK20DEC26-SR10-GK-Q61-80",
+  "description": "SR-10 Lecturer & Coach 2025 GK Group-D Q61-Q80; 20 Hindi four-option candidates using the RPSC official final key dated 08-12-2026, with paper-page locators and Hindi explanations.",
+  "candidate_count": 20,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "paper_question_total": 100,
+    "gk_question_range": "1-100",
+    "current_batch_question_numbers": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "source_pdf_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614"
+  },
+  "answer_key": {
+    "label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+    "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+    "status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+    "note": "Official RPSC final key published 08-12-2026; item content remains review-only pending independent page-image and subject review."
+  },
+  "omissions_policy": "The fifth OMR bubble 'Question not attempted' is not a substantive answer choice and is excluded. All questions retain exactly four meaningful options.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q061",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Manufacturing and Textiles",
+      "canonical_subtopic": "Textile Industry",
+      "concept_id": "catalog.indian_economy_service_sector",
+      "question_number": 61,
+      "question_text_hi": "आर्थिक सर्वेक्षण 2024–25 के अनुसार, भारत के वस्त्र उद्योग के संबंध में कथनों पर विचार कीजिए। (a) भारत वस्त्र एवं परिधान क्षेत्र में विश्व का छठा सबसे बड़ा निर्यातक है और वैश्विक व्यापार में इसकी हिस्सेदारी लगभग 4% है। (b) यह उद्योग बड़ा रोजगारदाता है और भारत के विनिर्माण सकल मूल्य वर्धन (GVA) में लगभग 11% योगदान देता है। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a) और (b) दोनों सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (b) सही है"
+        },
+        {
+          "key": "3",
+          "text": "न तो (a) और न ही (b) सही है"
+        },
+        {
+          "key": "4",
+          "text": "केवल (a) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (a) and (b) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (b) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Neither (a) nor (b) is correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (a) is correct"
+        }
+      ],
+      "original_question_text_en": "According to Economic Survey 2024–25, consider statements on India's textile industry: (a) India is the sixth-largest textile and apparel exporter with about 4% share of global trade; (b) the industry is a major employer and accounts for about 11% of India's manufacturing GVA.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (a) और (b) दोनों सही हैं",
+      "explanation_hi": "आर्थिक सर्वेक्षण 2024–25 के अनुसार भारत वस्त्र एवं परिधान का छठा सबसे बड़ा निर्यातक है और वैश्विक व्यापार में लगभग 4% हिस्सेदारी रखता है। वस्त्र उद्योग विनिर्माण GVA में लगभग 11% योगदान देता है और बड़ा रोजगारदाता है। इसलिए दोनों कथन सही—विकल्प 1।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 61, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 61",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 14, प्रश्न 61",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.indiabudget.gov.in/budget2025-26/economicsurvey/doc/eschapter/echap07.pdf"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q062",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Foreign Trade",
+      "canonical_subtopic": "Trade Openness",
+      "concept_id": "catalog.indian_economy_global_trade_and_merchandise_exports",
+      "question_number": 62,
+      "question_text_hi": "व्यापार खुलेपन (Trade Openness) को किसी देश के कुल व्यापार (आयात + निर्यात) और सकल घरेलू उत्पाद (GDP) के अनुपात से मापा जाता है। वित्त वर्ष 2024–25 में भारत का व्यापार खुलापन कितना था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "44.59"
+        },
+        {
+          "key": "2",
+          "text": "50 से ऊपर"
+        },
+        {
+          "key": "3",
+          "text": "40 से कम"
+        },
+        {
+          "key": "4",
+          "text": "48.5"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "44.59"
+        },
+        {
+          "key": "2",
+          "text": "Above 50"
+        },
+        {
+          "key": "3",
+          "text": "Below 40"
+        },
+        {
+          "key": "4",
+          "text": "48.5"
+        }
+      ],
+      "original_question_text_en": "Trade openness is measured as the ratio of a country's total trade (imports plus exports) to GDP. What was India's trade openness in FY 2024–25?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 44.59",
+      "explanation_hi": "DGCI&S के ‘A Quick View of India's Trade Scenario’ के अनुसार FY 2024–25 में भारत का व्यापार खुलापन 44.59 था। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 62, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 62",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 14, प्रश्न 62",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://www.dgciskol.gov.in/writereaddata/Downloads/20250819155439A%20Quick%20View%20of%20Indias%20Trade%20Scenario.pdf"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q063",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Agriculture and Food Processing",
+      "canonical_subtopic": "Pradhan Mantri Kisan Sampada Yojana",
+      "concept_id": "catalog.indian_geography_resources_and_agriculture_major_crops",
+      "question_number": 63,
+      "question_text_hi": "भारत में प्रधानमंत्री किसान संपदा योजना का निम्नलिखित में से कौन-सा उद्देश्य नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "7% की रियायती ब्याज दर पर कृषि ऋण उपलब्ध कराना"
+        },
+        {
+          "key": "2",
+          "text": "फसल कटाई के बाद होने वाली हानियों को न्यूनतम करना"
+        },
+        {
+          "key": "3",
+          "text": "खाद्य उद्योग की प्रसंस्करण क्षमता बढ़ाना"
+        },
+        {
+          "key": "4",
+          "text": "खेत से खुदरा दुकानों तक आधुनिक आधारभूत संरचना और कुशल आपूर्ति शृंखला विकसित करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Provide agricultural loans at a concessional interest rate of 7%"
+        },
+        {
+          "key": "2",
+          "text": "Minimise post-harvest losses"
+        },
+        {
+          "key": "3",
+          "text": "Increase food-processing capacity"
+        },
+        {
+          "key": "4",
+          "text": "Develop modern infrastructure and efficient supply chains from farm to retail"
+        }
+      ],
+      "original_question_text_en": "Which of the following is NOT an objective of Pradhan Mantri Kisan Sampada Yojana?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 7% की रियायती ब्याज दर पर कृषि ऋण उपलब्ध कराना",
+      "explanation_hi": "प्रधानमंत्री किसान संपदा योजना का उद्देश्य खाद्य प्रसंस्करण क्षमता बढ़ाना, फसल कटाई के बाद की हानि घटाना और खेत से बाजार तक आधुनिक आपूर्ति शृंखला बनाना है। 7% ब्याज पर कृषि ऋण देना इस योजना का उद्देश्य नहीं है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 63, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 63",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 14, प्रश्न 63",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q064",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Economy",
+      "canonical_topic": "Service Sector",
+      "canonical_subtopic": "Services Exports",
+      "concept_id": "catalog.indian_economy_service_sector",
+      "question_number": 64,
+      "question_text_hi": "आर्थिक सर्वेक्षण 2024–25 के अनुसार भारत के सेवा निर्यात के संबंध में निम्न कथनों पर विचार कीजिए। (a) 2023 में वैश्विक सेवा निर्यात में भारत की हिस्सेदारी 8.3% थी। (b) भारत दूरसंचार, कंप्यूटर और सूचना सेवाओं का विश्व में दूसरा सबसे बड़ा निर्यातक है। (c) भारत अन्य व्यावसायिक सेवाओं का विश्व में चौथा सबसे बड़ा निर्यातक है। (d) यात्रा और परिवहन सेवाओं के निर्यात में भारत की वैश्विक हिस्सेदारी क्रमशः 2.1% और 2.2% है। सही कूट चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (b) और (c) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (a), (b) और (c) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (a) सही है"
+        },
+        {
+          "key": "4",
+          "text": "(a), (b), (c) और (d) सभी गलत हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (a), (b) and (c) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (a) is correct"
+        },
+        {
+          "key": "4",
+          "text": "All (a), (b), (c) and (d) are incorrect"
+        }
+      ],
+      "original_question_text_en": "Which statements are correct about India's services exports according to Economic Survey 2024–25: global services export share 8.3% in 2023; second-largest exporter of telecom/computer/information services; fourth-largest exporter of other business services; travel and transport service shares 2.1% and 2.2%.",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल (b) और (c) सही हैं",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी के अनुसार केवल (b) और (c) सही हैं। वैश्विक सेवा निर्यात में 8.3% हिस्सेदारी वाला कथन और यात्रा/परिवहन सेवाओं के दिए गए प्रतिशत इस प्रश्न में सही नहीं माने गए हैं। इसलिए विकल्प 1।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 64, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 64",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 15, प्रश्न 64",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "OFFICIAL_FINAL_KEY_OPTION_1; SERVICE_EXPORT_SHARES_REQUIRE_ECONOMIC_SURVEY_TABLE_RECHECK",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q065",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Geography",
+      "canonical_topic": "Economic and Human Geography",
+      "canonical_subtopic": "Global Manufacturing",
+      "concept_id": "catalog.indian_geography_economic_and_human_geography_industrial_regions",
+      "question_number": 65,
+      "question_text_hi": "आर्थिक सर्वेक्षण 2024–25 के अनुसार वैश्विक विनिर्माण में भारत की हिस्सेदारी कितनी थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2.8%"
+        },
+        {
+          "key": "2",
+          "text": "5.1%"
+        },
+        {
+          "key": "3",
+          "text": "8.5%"
+        },
+        {
+          "key": "4",
+          "text": "7.2%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2.8%"
+        },
+        {
+          "key": "2",
+          "text": "5.1%"
+        },
+        {
+          "key": "3",
+          "text": "8.5%"
+        },
+        {
+          "key": "4",
+          "text": "7.2%"
+        }
+      ],
+      "original_question_text_en": "According to Economic Survey 2024–25, what was India's share in global manufacturing?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 2.8%",
+      "explanation_hi": "प्रश्न की अंतिम RPSC उत्तर-कुंजी के अनुसार वैश्विक विनिर्माण में भारत की हिस्सेदारी 2.8% थी। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 65, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 65",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 15, प्रश्न 65",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q066",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitutional Development",
+      "canonical_subtopic": "Constituent Assembly Committees",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 66,
+      "question_text_hi": "भारत की संविधान सभा की ‘कार्य संचालन क्रम समिति’ (Order of Business Committee) के अध्यक्ष कौन थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एच.सी. मुखर्जी"
+        },
+        {
+          "key": "2",
+          "text": "ए.वी. ठक्कर"
+        },
+        {
+          "key": "3",
+          "text": "गोपी नाथ बोरदोलोई"
+        },
+        {
+          "key": "4",
+          "text": "के.एम. मुंशी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "H.C. Mookerjee"
+        },
+        {
+          "key": "2",
+          "text": "A.V. Thakkar"
+        },
+        {
+          "key": "3",
+          "text": "Gopinath Bordoloi"
+        },
+        {
+          "key": "4",
+          "text": "K.M. Munshi"
+        }
+      ],
+      "original_question_text_en": "Who was the Chairman of the Order of Business Committee of the Constituent Assembly of India?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — के.एम. मुंशी",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में के.एम. मुंशी को सही उत्तर माना गया है। वे संविधान सभा की विभिन्न समितियों और संवैधानिक कार्यों में सक्रिय सदस्य थे। विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 66, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 66",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 15, प्रश्न 66",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=15",
+      "pdf_page": 15,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q067",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Union Government",
+      "canonical_subtopic": "Vice-President of India",
+      "concept_id": "catalog.indian_polity_union_government_president_and_vice_president",
+      "question_number": 67,
+      "question_text_hi": "भारत के उपराष्ट्रपति के पद से संबंधित निम्नलिखित कथनों पर विचार कीजिए। (I) पदावधि समाप्त होने पर भी उपराष्ट्रपति तब तक पद पर बना रहता है, जब तक उसका उत्तराधिकारी पद ग्रहण नहीं कर लेता। (II) पदावधि समाप्त होने से उत्पन्न रिक्ति को भरने के लिए चुनाव पदावधि समाप्त होने से पहले पूरा किया जाएगा। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (II) सही है"
+        },
+        {
+          "key": "2",
+          "text": "(I) और (II) दोनों सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (I) सही है"
+        },
+        {
+          "key": "4",
+          "text": "न तो (I) और न ही (II) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (II) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Both (I) and (II) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (I) is correct"
+        },
+        {
+          "key": "4",
+          "text": "Neither (I) nor (II) is correct"
+        }
+      ],
+      "original_question_text_en": "Consider statements about the office of Vice-President of India: (I) the Vice-President continues until the successor assumes office even after expiry of term; (II) an election to fill a vacancy caused by expiry of term must be completed before that term expires.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (I) और (II) दोनों सही हैं",
+      "explanation_hi": "संविधान के अनुच्छेद 67 के अनुसार उपराष्ट्रपति उत्तराधिकारी के पद ग्रहण करने तक पद पर बना रहता है। अनुच्छेद 68 के अनुसार पदावधि समाप्त होने से होने वाली रिक्ति के लिए चुनाव पहले ही पूरा किया जाना चाहिए। दोनों कथन सही हैं—विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 67, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 67",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 16, प्रश्न 67",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q068",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Directive Principles of State Policy",
+      "canonical_subtopic": "Article 39A and Legal Aid",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 68,
+      "question_text_hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 भारत के संविधान के किस अनुच्छेद को प्रभावी बनाने के लिए संसद द्वारा पारित किया गया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 42"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 39क"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 38"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 43ख"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 42"
+        },
+        {
+          "key": "2",
+          "text": "Article 39A"
+        },
+        {
+          "key": "3",
+          "text": "Article 38"
+        },
+        {
+          "key": "4",
+          "text": "Article 43B"
+        }
+      ],
+      "original_question_text_en": "The Legal Services Authorities Act, 1987 was passed by Parliament to give effect to which Article of the Constitution of India?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अनुच्छेद 39क",
+      "explanation_hi": "अनुच्छेद 39A समान न्याय और निःशुल्क विधिक सहायता उपलब्ध कराने का निर्देश देता है। विधिक सेवा प्राधिकरण अधिनियम, 1987 इसी संवैधानिक उद्देश्य को लागू करने के लिए बनाया गया। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 68, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 68",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 16, प्रश्न 68",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q069",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "International Relations",
+      "canonical_subtopic": "President of Seychelles",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 69,
+      "question_text_hi": "फरवरी 2026 में भारत की आधिकारिक यात्रा पर आए डॉ. पैट्रिक हरमिनी किस देश के राष्ट्रपति हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मोज़ाम्बिक"
+        },
+        {
+          "key": "2",
+          "text": "सेशेल्स गणराज्य"
+        },
+        {
+          "key": "3",
+          "text": "तंजानिया"
+        },
+        {
+          "key": "4",
+          "text": "मेडागास्कर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mozambique"
+        },
+        {
+          "key": "2",
+          "text": "Republic of Seychelles"
+        },
+        {
+          "key": "3",
+          "text": "Tanzania"
+        },
+        {
+          "key": "4",
+          "text": "Madagascar"
+        }
+      ],
+      "original_question_text_en": "Dr Patrick Herminie, who undertook an official visit to India in February 2026, is the President of which country?",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सेशेल्स गणराज्य",
+      "explanation_hi": "सेशेल्स के राष्ट्रपति कार्यालय की 5 फरवरी 2026 की सूचना में डॉ. पैट्रिक हरमिनी को सेशेल्स गणराज्य का राष्ट्रपति बताया गया है। इसलिए विकल्प 2 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 69, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 69",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 16, प्रश्न 69",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://statehouse.gov.sc/news/6756/president-herminie-begins-official-state-visit-to-the-republic-of-india"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q070",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitutional Amendments",
+      "canonical_subtopic": "97th Constitutional Amendment",
+      "concept_id": "catalog.indian_polity_constitution_basics_schedules_and_amendments",
+      "question_number": 70,
+      "question_text_hi": "किस संविधान संशोधन अधिनियम द्वारा अनुच्छेद 19(1)(c) में ‘सहकारी सोसायटी’ शब्द जोड़ा गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "99वाँ संशोधन"
+        },
+        {
+          "key": "2",
+          "text": "96वाँ संशोधन"
+        },
+        {
+          "key": "3",
+          "text": "95वाँ संशोधन"
+        },
+        {
+          "key": "4",
+          "text": "97वाँ संशोधन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "99th Amendment"
+        },
+        {
+          "key": "2",
+          "text": "96th Amendment"
+        },
+        {
+          "key": "3",
+          "text": "95th Amendment"
+        },
+        {
+          "key": "4",
+          "text": "97th Amendment"
+        }
+      ],
+      "original_question_text_en": "Which Constitutional Amendment Act added the term 'co-operative societies' to Article 19(1)(c)?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 97वाँ संशोधन",
+      "explanation_hi": "97वें संविधान संशोधन अधिनियम, 2011 ने सहकारी समितियाँ बनाने के अधिकार को अनुच्छेद 19(1)(c) में जोड़ा और नीति-निदेशक तत्वों में अनुच्छेद 43B भी जोड़ा। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 70, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 70",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 16, प्रश्न 70",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q071",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Democracy and Institutions",
+      "canonical_subtopic": "Election Commission — Article 324",
+      "concept_id": "catalog.indian_polity_democracy_and_institutions_election_commission",
+      "question_number": 71,
+      "question_text_hi": "भारत के संविधान के अनुच्छेद 324 में निम्नलिखित में से कौन-सा शब्द प्रयुक्त नहीं हुआ है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नियंत्रण"
+        },
+        {
+          "key": "2",
+          "text": "निदेशन"
+        },
+        {
+          "key": "3",
+          "text": "अधीक्षण"
+        },
+        {
+          "key": "4",
+          "text": "मार्गदर्शन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Control"
+        },
+        {
+          "key": "2",
+          "text": "Direction"
+        },
+        {
+          "key": "3",
+          "text": "Superintendence"
+        },
+        {
+          "key": "4",
+          "text": "Guidance"
+        }
+      ],
+      "original_question_text_en": "Which of the following terms is not used in Article 324 of the Constitution of India?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मार्गदर्शन",
+      "explanation_hi": "अनुच्छेद 324 में निर्वाचन आयोग की शक्तियों के लिए ‘अधीक्षण, निदेशन और नियंत्रण’ शब्द हैं। ‘मार्गदर्शन’ शब्द इस अनुच्छेद में प्रयुक्त नहीं हुआ है। इसलिए विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 71, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 71",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 16, प्रश्न 71",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=16",
+      "pdf_page": 16,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q072",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "International Relations",
+      "canonical_subtopic": "India-Israel Diplomatic Relations",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 72,
+      "question_text_hi": "इज़राइल ने नई दिल्ली में अपना नियमित दूतावास किस वर्ष खोला था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1991"
+        },
+        {
+          "key": "2",
+          "text": "1993"
+        },
+        {
+          "key": "3",
+          "text": "1994"
+        },
+        {
+          "key": "4",
+          "text": "1992"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1991"
+        },
+        {
+          "key": "2",
+          "text": "1993"
+        },
+        {
+          "key": "3",
+          "text": "1994"
+        },
+        {
+          "key": "4",
+          "text": "1992"
+        }
+      ],
+      "original_question_text_en": "In which year did Israel open its regular embassy in New Delhi?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1992",
+      "explanation_hi": "भारत और इज़राइल ने 1992 में पूर्ण राजनयिक संबंध स्थापित किए और नई दिल्ली में नियमित दूतावास प्रारम्भ हुआ। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 72, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 72",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 17, प्रश्न 72",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q073",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Union Government",
+      "canonical_subtopic": "Supreme Court of India",
+      "concept_id": "catalog.indian_polity_union_government_supreme_court",
+      "question_number": 73,
+      "question_text_hi": "भारत के उच्चतम न्यायालय के संबंध में कथनों पर विचार कीजिए। (I) उच्चतम न्यायालय केवल दिल्ली में ही बैठेगा। (II) गणपूर्ति पूरी न होने पर राष्ट्रपति तदर्थ न्यायाधीशों की नियुक्ति कर सकता है ताकि न्यायालय का सत्र जारी रह सके। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दोनों कथन सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (I) सही है"
+        },
+        {
+          "key": "3",
+          "text": "केवल (II) सही है"
+        },
+        {
+          "key": "4",
+          "text": "दोनों कथन गलत हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (I) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (II) is correct"
+        },
+        {
+          "key": "4",
+          "text": "Both are incorrect"
+        }
+      ],
+      "original_question_text_en": "Consider statements on the Supreme Court of India: (I) it shall sit only in Delhi; (II) the President may appoint ad hoc judges if quorum is not met.",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — दोनों कथन गलत हैं",
+      "explanation_hi": "दोनों कथन गलत हैं। अनुच्छेद 130 के अनुसार उच्चतम न्यायालय दिल्ली के अतिरिक्त अन्य स्थान पर भी बैठ सकता है, यदि मुख्य न्यायाधीश राष्ट्रपति की स्वीकृति से ऐसा तय करें। अनुच्छेद 127 के तहत तदर्थ न्यायाधीशों की व्यवस्था मुख्य न्यायाधीश द्वारा की जाती है; राष्ट्रपति सीधे नियुक्ति नहीं करता। विकल्प 4।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 73, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 73",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 17, प्रश्न 73",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q074",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "International Relations",
+      "canonical_subtopic": "India-United States Strategic Partnership",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 74,
+      "question_text_hi": "भारत और संयुक्त राज्य अमेरिका के बीच ‘नेक्स्ट स्टेप्स इन स्ट्रेटेजिक पार्टनरशिप’ (NSSP) पहल किस वर्ष घोषित की गई थी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2006"
+        },
+        {
+          "key": "2",
+          "text": "2005"
+        },
+        {
+          "key": "3",
+          "text": "2004"
+        },
+        {
+          "key": "4",
+          "text": "2003"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2006"
+        },
+        {
+          "key": "2",
+          "text": "2005"
+        },
+        {
+          "key": "3",
+          "text": "2004"
+        },
+        {
+          "key": "4",
+          "text": "2003"
+        }
+      ],
+      "original_question_text_en": "In which year was the Next Steps in Strategic Partnership (NSSP) initiative between India and the United States announced?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 2004",
+      "explanation_hi": "भारत-अमेरिका Next Steps in Strategic Partnership (NSSP) पहल 2004 में घोषित हुई थी। इसका उद्देश्य नागरिक परमाणु गतिविधियों, अंतरिक्ष, उच्च प्रौद्योगिकी व्यापार और मिसाइल रक्षा संबंधी सहयोग को आगे बढ़ाना था। विकल्प 3।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 74, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 74",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 17, प्रश्न 74",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q075",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Union Government",
+      "canonical_subtopic": "Parliamentary Privileges — Article 105",
+      "concept_id": "catalog.indian_polity_union_government_parliament",
+      "question_number": 75,
+      "question_text_hi": "संविधान के किस अनुच्छेद में प्रावधान है कि संसद या उसकी किसी समिति में कही गई बात अथवा दिए गए मत के संबंध में किसी सांसद के विरुद्ध न्यायालय में कार्यवाही नहीं की जाएगी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 103"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 102"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 104"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 105"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 103"
+        },
+        {
+          "key": "2",
+          "text": "Article 102"
+        },
+        {
+          "key": "3",
+          "text": "Article 104"
+        },
+        {
+          "key": "4",
+          "text": "Article 105"
+        }
+      ],
+      "original_question_text_en": "Which Article provides that no Member of Parliament shall be liable to court proceedings for anything said or any vote given in Parliament or its committees?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अनुच्छेद 105",
+      "explanation_hi": "अनुच्छेद 105(2) संसद और उसकी समितियों में कही गई बात तथा दिए गए मत के संबंध में सांसदों को न्यायालयी कार्यवाही से संरक्षण देता है। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 75, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 75",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 17, प्रश्न 75",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q076",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Current Affairs",
+      "canonical_topic": "Environment and International Affairs",
+      "canonical_subtopic": "UNFCCC COP30",
+      "concept_id": "catalog.indian_current_affairs_defence_research_and_institutional_collaboration",
+      "question_number": 76,
+      "question_text_hi": "नवंबर 2025 में आयोजित UNFCCC के पक्षकारों का 30वाँ सम्मेलन (COP30) किस देश में हुआ था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ब्राज़ील"
+        },
+        {
+          "key": "2",
+          "text": "संयुक्त अरब अमीरात"
+        },
+        {
+          "key": "3",
+          "text": "मिस्र"
+        },
+        {
+          "key": "4",
+          "text": "अज़रबैजान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Brazil"
+        },
+        {
+          "key": "2",
+          "text": "United Arab Emirates"
+        },
+        {
+          "key": "3",
+          "text": "Egypt"
+        },
+        {
+          "key": "4",
+          "text": "Azerbaijan"
+        }
+      ],
+      "original_question_text_en": "In which country was the 30th Conference of the Parties to the UNFCCC (COP30) held in November 2025?",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ब्राज़ील",
+      "explanation_hi": "COP30 का आयोजन 10–21 नवंबर 2025 को बेलेम, ब्राज़ील में हुआ था। UNFCCC की आधिकारिक वेबसाइट इसे ब्राज़ील में आयोजित सम्मेलन बताती है। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 76, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 76",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 17, प्रश्न 76",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=17",
+      "pdf_page": 17,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [
+        "https://unfccc.int/cop30/about-cop30"
+      ],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q077",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Constitutional Development",
+      "canonical_subtopic": "Indian Councils Act 1861",
+      "concept_id": "catalog.indian_polity_constitution_basics_making_of_the_constitution",
+      "question_number": 77,
+      "question_text_hi": "निम्नलिखित में से किस अधिनियम ने पहली बार गवर्नर-जनरल को अध्यादेश जारी करने की असाधारण शक्ति प्रदान की?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारत शासन अधिनियम, 1858"
+        },
+        {
+          "key": "2",
+          "text": "भारतीय परिषद अधिनियम, 1892"
+        },
+        {
+          "key": "3",
+          "text": "भारतीय परिषद अधिनियम, 1909"
+        },
+        {
+          "key": "4",
+          "text": "भारतीय परिषद अधिनियम, 1861"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Government of India Act, 1858"
+        },
+        {
+          "key": "2",
+          "text": "Indian Councils Act, 1892"
+        },
+        {
+          "key": "3",
+          "text": "Indian Councils Act, 1909"
+        },
+        {
+          "key": "4",
+          "text": "Indian Councils Act, 1861"
+        }
+      ],
+      "original_question_text_en": "Which Act first granted the Governor-General the extraordinary power to issue ordinances?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — भारतीय परिषद अधिनियम, 1861",
+      "explanation_hi": "भारतीय परिषद अधिनियम, 1861 ने गवर्नर-जनरल को आपात परिस्थितियों में अध्यादेश जारी करने की शक्ति दी थी। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 77, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 77",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 18, प्रश्न 77",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "pdf_page": 18,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q078",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Union Government",
+      "canonical_subtopic": "President's Address and Messages",
+      "concept_id": "catalog.indian_polity_union_government_president_and_vice_president",
+      "question_number": 78,
+      "question_text_hi": "संसद के दोनों सदनों में अभिभाषण और संदेश भेजने के राष्ट्रपति के अधिकार के संबंध में कथनों पर विचार कीजिए। (I) राष्ट्रपति किसी एक सदन या दोनों सदनों की संयुक्त बैठक को संबोधित कर सकता है। (II) यदि कोई विधेयक लोकसभा में लंबित हो, तो राष्ट्रपति लोकसभा को संदेश नहीं भेज सकता। सही विकल्प चुनिए।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (II) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (I) सही है"
+        },
+        {
+          "key": "3",
+          "text": "दोनों कथन सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "दोनों कथन गलत हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (II) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (I) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Both are correct"
+        },
+        {
+          "key": "4",
+          "text": "Both are incorrect"
+        }
+      ],
+      "original_question_text_en": "Consider statements about the President's right to address and send messages to Parliament: (I) the President may address either House or both Houses assembled together; (II) the President cannot send a message to Lok Sabha when a Bill is pending there.",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (I) सही है",
+      "explanation_hi": "अनुच्छेद 86 के अनुसार राष्ट्रपति किसी भी सदन या दोनों सदनों की संयुक्त बैठक को संबोधित कर सकता है और संदेश भेज सकता है। इसलिए कथन (I) सही है। विधेयक लंबित होने पर संदेश भेजने पर ऐसा निषेध नहीं है; कथन (II) गलत है। विकल्प 2।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 78, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 78",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 18, प्रश्न 78",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "pdf_page": 18,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q079",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Rights and Duties",
+      "canonical_subtopic": "Fundamental Duties — Article 51A(a)",
+      "concept_id": "catalog.indian_polity_rights_and_duties_fundamental_duties",
+      "question_number": 79,
+      "question_text_hi": "भारतीय संविधान के अनुच्छेद 51A(a) में निम्नलिखित में से किसका उल्लेख नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संविधान"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रगान"
+        },
+        {
+          "key": "3",
+          "text": "राष्ट्रगीत"
+        },
+        {
+          "key": "4",
+          "text": "राष्ट्रध्वज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The Constitution"
+        },
+        {
+          "key": "2",
+          "text": "The National Anthem"
+        },
+        {
+          "key": "3",
+          "text": "The National Song"
+        },
+        {
+          "key": "4",
+          "text": "The National Flag"
+        }
+      ],
+      "original_question_text_en": "Which of the following is not mentioned in Article 51A(a) of the Constitution of India?",
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राष्ट्रगीत",
+      "explanation_hi": "अनुच्छेद 51A(a) संविधान, उसके आदर्शों एवं संस्थाओं, राष्ट्रीय ध्वज और राष्ट्रगान का सम्मान करने का कर्तव्य बताता है। ‘राष्ट्रगीत’ शब्द इस उपखंड में नहीं है। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 79, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 79",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 18, प्रश्न 79",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "pdf_page": 18,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-10-Q080",
+      "source_id": "SR-10",
+      "exam_name": "RPSC Lecturer & Coach (Sec. Edu. Deptt.) Competitive Examination 2025 — G.K. Group-D",
+      "exam_year": 2025,
+      "exam_date": "2026-06-11",
+      "paper_name": "Paper-I — General Knowledge (Group-D)",
+      "paper_code": "0D",
+      "booklet_code": "LCS-26",
+      "language": "Hindi",
+      "answer_key_label": "RPSC Official Final Answer Key — Lecturer & Coach 2025, G.K. Group-D, published 08-12-2026",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8DD2EDCD-5AB5-4BFE-BF16-AC901CB66786.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_FINAL_KEY_2026-12-08",
+      "answer_review_status": "FINAL_KEY_OPTION_MATCHED; SUBJECT_FACT_REVIEW_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; FINAL_KEY_MATCHED; NOT_VERIFIED_PREVIOUS_EXAM",
+      "source_provenance": "USER_PROVIDED_REPOSITORY_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "source_sha256": "1b468c225521e06765fd0a6b4b6d34851e59baa8c74abf6e81720b121d7bf614",
+      "canonical_subject": "Indian Polity",
+      "canonical_topic": "Citizenship",
+      "canonical_subtopic": "Citizenship (Amendment) Rules, 2024",
+      "concept_id": "catalog.indian_polity_constitution_basics_citizenship",
+      "question_number": 80,
+      "question_text_hi": "नागरिकता (संशोधन) नियम, 2024 किस तारीख से लागू हुए?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "31 दिसंबर 2023"
+        },
+        {
+          "key": "2",
+          "text": "1 अप्रैल 2024"
+        },
+        {
+          "key": "3",
+          "text": "26 जनवरी 2024"
+        },
+        {
+          "key": "4",
+          "text": "11 मार्च 2024"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "31 December 2023"
+        },
+        {
+          "key": "2",
+          "text": "1 April 2024"
+        },
+        {
+          "key": "3",
+          "text": "26 January 2024"
+        },
+        {
+          "key": "4",
+          "text": "11 March 2024"
+        }
+      ],
+      "original_question_text_en": "From which date did the Citizenship (Amendment) Rules, 2024 come into force?",
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 11 मार्च 2024",
+      "explanation_hi": "केंद्र सरकार ने नागरिकता (संशोधन) नियम, 2024 को 11 मार्च 2024 को अधिसूचित किया; वे उसी तारीख से लागू हुए। इसलिए विकल्प 4 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Lecturer & Coach (Secondary Education Department) Competitive Examination 2025, Paper-I G.K. Group-D, Paper Code 0D, Booklet LCS-26, प्रश्न 80, परीक्षा तिथि 11-06-2026",
+      "source_label": "RPSC Lecturer & Coach 2025 Paper-I G.K. Group-D — प्रश्न 80",
+      "source_reference": "मूल प्रश्न-पत्र, Paper Code 0D, Booklet LCS-26, PDF पृष्ठ 18, प्रश्न 80",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/10.%20gk%20RPSC%2020%20dec%2026.pdf#page=18",
+      "pdf_page": 18,
+      "answer_review_flag": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED_2026-12-08; INDEPENDENT_SUBJECT_REVIEW_PENDING",
+      "explanation_source_urls": [],
+      "canonical_mapping_status": "EXISTING_CANONICAL_CONCEPT_MAPPED_NEEDS_INDEPENDENT_REVIEW",
+      "source_transcription_status": "HINDI_TRANSCRIBED_DRAFT_FROM_SOURCE; PAGE_IMAGE_AND_INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}
