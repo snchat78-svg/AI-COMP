@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 549 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 569 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(549));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(529));
+    expect(items, hasLength(569));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(549));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -294,7 +294,7 @@ void main() {
     }
     expect(
       sr7.firstWhere((item) => item.questionNumber == 31).answerReviewFlag,
-      contains('MODEL_KEY_CONFLICT'),
+      contains('MODEL_KEY_OPTION_4_ALIGNS'),
     );
     expect(
       sr7.firstWhere((item) => item.questionNumber == 39).answerReviewFlag,
@@ -407,6 +407,45 @@ void main() {
       expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
       expect(item.liveDatabaseWrite, isFalse);
     }
+  });
+
+
+  test('SR-7 GK Q81-Q100 are Hindi four-option Education Psychology review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr7 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-7-Q') &&
+            item.questionNumber >= 81 &&
+            item.questionNumber <= 100)
+        .toList();
+    const expectedKeys = <int, int>{
+      81: 2, 82: 3, 83: 1, 84: 2, 85: 4,
+      86: 3, 87: 2, 88: 3, 89: 3, 90: 2,
+      91: 1, 92: 1, 93: 2, 94: 2, 95: 3,
+      96: 3, 97: 4, 98: 3, 99: 4, 100: 1,
+    };
+
+    expect(sr7, hasLength(20));
+    expect(sr7.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr7) {
+      expect(item.canonicalSubject, 'Education Psychology');
+      expect(item.conceptId, isNotEmpty);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, inInclusiveRange(19, 23));
+      expect(item.answerKeyStatus, 'OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(
+      sr7.singleWhere((item) => item.questionNumber == 83).answerReviewFlag,
+      contains('TESTLINE_SECONDARY_PAGE_OPTION_2'),
+    );
   });
 
   test('SR-9 Rajasthan GK Q1-Q40 excluding Q33 are Hindi four-option model-key candidates', () async {
@@ -718,7 +757,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(205));
+    expect(english, hasLength(225));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
