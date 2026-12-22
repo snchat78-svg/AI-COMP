@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 509 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 519 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(509));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(509));
+    expect(items, hasLength(519));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(519));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -299,6 +299,45 @@ void main() {
     expect(
       sr7.firstWhere((item) => item.questionNumber == 39).answerReviewFlag,
       contains('MODEL_KEY_CONFLICT'),
+    );
+  });
+
+
+  test('SR-7 GK Q41-Q50 are Hindi four-option RPSC model-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr7 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-7-Q') &&
+            item.questionNumber >= 41 &&
+            item.questionNumber <= 50)
+        .toList();
+    const expectedKeys = <int, int>{
+      41: 1, 42: 1, 43: 4, 44: 2, 45: 2,
+      46: 2, 47: 4, 48: 3, 49: 3, 50: 3,
+    };
+
+    expect(sr7, hasLength(10));
+    expect(sr7.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr7) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, inInclusiveRange(9, 12));
+      expect(item.answerKeyStatus, 'OFFICIAL_RPSC_MODEL_KEY; FINAL_KEY_RECONCILIATION_PENDING');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(
+      sr7.firstWhere((item) => item.questionNumber == 43).answerReviewFlag,
+      contains('TESTLINE_SECONDARY_SOURCE'),
+    );
+    expect(
+      sr7.firstWhere((item) => item.questionNumber == 44).answerReviewFlag,
+      contains('TESTLINE_SECONDARY_SOURCE'),
     );
   });
 
@@ -611,7 +650,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(165));
+    expect(english, hasLength(175));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
