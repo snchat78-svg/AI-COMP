@@ -131,7 +131,7 @@
       "canonical_subject": "Indian Polity",
       "canonical_topic": "Local Self-Government",
       "canonical_subtopic": "Municipalities and Article 243T",
-      "concept_id": "catalog.indian_polity_local_self_government_panchayati_raj",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council",
       "question_number": 32,
       "question_text_hi": "भारतीय संविधान का अनुच्छेद 243T किससे संबंधित है?",
       "options_hi": [
@@ -283,7 +283,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Constitutional and Statutory Bodies",
       "canonical_subtopic": "Rajasthan State Commission for Women",
-      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission",
+      "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_commissions_for_women_and_children",
       "question_number": 34,
       "question_text_hi": "राजस्थान राज्य महिला आयोग के संदर्भ में निम्न कथनों पर विचार कीजिए। (i) अधिनियम की धारा 3(2) के अनुसार आयोग में अध्यक्ष और सदस्य सचिव सहित चार अन्य सदस्य होंगे। (ii) सदस्यों में एक-एक महिला अनुसूचित जाति, अनुसूचित जनजाति, अन्य पिछड़ा वर्ग और सामान्य वर्ग से होगी। सही विकल्प चुनिए।",
       "options_hi": [
@@ -359,7 +359,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Constitutional and Statutory Bodies",
       "canonical_subtopic": "Seventh State Finance Commission",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_finance_commission",
+      "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_finance_commission",
       "question_number": 35,
       "question_text_hi": "30 अप्रैल 2026 तक राजस्थान के सातवें राज्य वित्त आयोग में सदस्य सचिव सहित कितने सदस्य थे?",
       "options_hi": [
@@ -435,7 +435,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "State Government",
       "canonical_subtopic": "State Secretariat",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_secretariat",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_district_administration",
       "question_number": 36,
       "question_text_hi": "राजस्थान राज्य सचिवालय की स्थापना कब हुई?",
       "options_hi": [
@@ -587,7 +587,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Legislative Assembly",
       "canonical_subtopic": "Standing Committees",
-      "concept_id": "catalog.rajasthan_polity_and_administration_legislature",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
       "question_number": 38,
       "question_text_hi": "राजस्थान विधानसभा की निम्नलिखित स्थायी समितियों में से कौन-सी वित्तीय समिति नहीं है?",
       "options_hi": [
@@ -663,7 +663,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Child Rights and Justice",
       "canonical_subtopic": "Child Secretariat",
-      "concept_id": "catalog.rajasthan_polity_and_administration_child_rights_and_justice",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court",
       "question_number": 39,
       "question_text_hi": "राजस्थान उच्च न्यायालय की किशोर न्याय समिति द्वारा वर्ष 2017 में निम्नलिखित में से किन स्थानों पर ‘बाल सचिवालय’ स्थापित किए गए? (i) जोधपुर (ii) जयपुर (iii) अजमेर। सही कूट चुनिए।",
       "options_hi": [
@@ -739,7 +739,7 @@
       "canonical_subject": "Rajasthan Polity and Administration",
       "canonical_topic": "Rural Development and Panchayati Raj",
       "canonical_subtopic": "Panchayat Training Centres",
-      "concept_id": "catalog.rajasthan_polity_and_administration_panchayati_raj_training_centres",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
       "question_number": 40,
       "question_text_hi": "राजस्थान के निम्नलिखित में से किस जिले में पंचायत प्रशिक्षण केंद्र स्थापित नहीं किया गया है?",
       "options_hi": [
