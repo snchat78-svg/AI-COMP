@@ -1085,3 +1085,16 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - All candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. This is source transcription and official answer-key matching, not expert approval of all topic mappings or Quiz publication.
 
 **Exact resume point:** begin **SR-14 GK Q1–Q10** from its own source PDF page renders. Verify the SR-14 official final key independently; do not reuse SR-13 key or infer from shared papers. Update its tracker rows/tests/QA log for confirmed mismatches only. SR-13's 98 active candidates are complete; do not redo them.
+
+
+### 2026-12-23 — SR-14 GK Q1–Q10 visual QA and official model-key source correction
+
+- Visually checked SR-14 source PDF pp.2–5: Q1–2 p.2, Q3–5 p.3, Q6–9 p.4, Q10 p.5. All ten Hindi stems, four substantive options and page locators match the source renders; no transcription correction was required. Fifth `अनुत्तरित प्रश्न` is an unattempted marker, not a fifth substantive answer choice.
+- Replaced the mirror URL in the SR-14 candidate file's top-level and all 100 per-question `answer_key_url` values with the direct RPSC-hosted PDF: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6EB3123-6EC7-4532-9C35-1DF7E17D73F7.pdf`. PDF header shows exam date 14-07-2026 and **Model Answer Key Issue Date 30-07-2026**. This is explicitly a MODEL key, not a final key.
+- SR-14 model-key sequence Q1–Q10 **2, 3, 4, 2, 1, 1, 3, 2, 1, 2** matches the RPSC model PDF. All 100 SR-14 `answer_review_status` fields were clarified to `RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING`. Per-item `answer_key_status` remains `RPSC_MODEL_ANSWER_KEY_2026-07-30`; nothing was promoted to final verified.
+- Strengthened Q1–Q5, Q7–Q10 explanations with relevant act/rule/official-source URLs. Q5 explanation records the limited delegation to collectors and carefully labels the 13-10-2026 Gazette as a later clarification referencing earlier appointment orders. Q7 cites CAZRI's official order confirming Dr. H.S. Jat assumed charge on 08-05-2026. Q10 cites the verified DIPR bulletin dated 28-04-2026.
+- Q6 answer `सीकर` is retained from RPSC model key, but independent primary confirmation of Shankar Lal Kumawat's native district was not found during this review. The explanation now explicitly says independent confirmation is pending; this fact must not be called independently verified.
+- Added Flutter regression coverage for Q1–Q10 key sequence, exact model-key status, final-key reconciliation pending, candidate-only/no-live-write guard and Q5/Q6/Q7/Q10 explanation safeguards. No tracker answer/option change was needed; tracker already identifies the RPSC model key.
+- Candidate inventory remains 100 SR-14 questions; every record remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No learner Previous Exam/Quiz promotion or production database write.
+
+**Exact resume point:** continue **SR-14 GK Q11–Q20**. Inspect original PDF page renders, all Hindi stems/four substantive options/page locators, compare answers with the RPSC-hosted 30-07-2026 MODEL key (not final), and independently review factual explanations. Q6 hometown-source gap remains open; final RPSC key not located/verified in this session. Do not repeat SR-14 Q1–Q10 or completed SR-13 98/98.
