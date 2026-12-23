@@ -997,3 +997,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Visual QA evidence and exact page/answer-key caveats are recorded in docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md.
 
 **Exact resume point:** begin the next eligible batch with **SR-13 GK Q1–Q10** using its source PDF/page renders and official final key. Continue SR-13 in consecutive ten-question blocks, excluding Q31 and Q88 (deleted by its official final key), then do SR-14 blocks. Keep all Ayush specialist Q41–Q150 outside this GK-only scope. Do not repeat SR-11/12/15 GK Q1–Q40 or re-extract their text.
+
+
+### 2026-12-23 — SR-13 GK Q1–Q10 source-page proofread
+
+- Visually checked SR-13 PDF pages 2–4 against the ten candidate questions and four substantive Hindi answer options. Q1–Q10 page locators are correct. The source paper also lists “अनुत्तरित प्रश्न” as a fifth response choice; this is a no-response marker rather than a content answer choice and is not added to the four-option MCQ data model.
+- Corrected Q10 option B in the stem and explanation from `कालीतीर` to source-printed `कालितीर`, and synchronized the SR-13 row in the question tracker.
+- Checked the candidate model-key option sequence against RPSC's official final key (Assistant Engineer DOP A-4/2 Pre. Exam 2024, GK & GS; exam 28-09-2025; final key published 03-12-2025): **1, 3, 1, 2, 3, 2, 1, 3, 3, 4**. It matches all ten candidate key options. New Flutter regression test locks this sequence and Q10 spelling.
+- Confirmed all 98 SR-13 candidate rows carry the official RPSC final-key PDF URL and `RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03`. No answer key status or candidate review status was promoted; every row remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+- Source and official-key evidence are recorded in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`.
+
+**Exact resume point:** continue **SR-13 GK Q11–Q20** from original page renders, verify four source options and page locators, compare to the same official final key, correct only proven discrepancies, sync tracker and tests. Then continue ten-question blocks. Do not repeat SR-13 Q1–Q10 or completed SR-11/12/15 Q1–Q40. Exclude deleted SR-13 Q31 and Q88; keep SR-11/12/15 Ayush specialist questions Q41–Q150 outside the GK scope.
