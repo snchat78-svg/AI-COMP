@@ -13,6 +13,8 @@ jobs:
   fetch-reference:
     runs-on: ubuntu-latest
     steps:
+      - name: Install page parser
+        run: python -m pip install --disable-pip-version-check beautifulsoup4 requests
       - name: Fetch public question and answer reference
         shell: bash
         run: |
@@ -20,22 +22,28 @@ jobs:
           import requests
           from bs4 import BeautifulSoup
           from pathlib import Path
-          url = "https://risecivils.com/pyq/2nd-grade/2025/groupc-gk/en/"
-          response = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0 AI-COMP research cross-check"})
-          response.raise_for_status()
-          html = response.text
-          soup = BeautifulSoup(html, "html.parser")
-          title = soup.title.get_text(" ", strip=True) if soup.title else ""
-          text = soup.get_text("\\n", strip=True)
-          Path("sr14-reference.html").write_text(html, encoding="utf-8")
-          Path("sr14-reference.txt").write_text(title + "\\n\\n" + text, encoding="utf-8")
-          print(f"Fetched {len(html)} HTML bytes; {len(text)} visible text characters; title={title!r}")
+          urls = {
+            "sr13": "https://pyqsaarthi.com/paper/rpsc-assistant-engineer-aen-gk-and-gs-pre-2024/",
+            "sr14": "https://pyqsaarthi.com/paper/rpsc-senior-teacher-2nd-grade-gk-2025-20260714/",
+          }
+          for name, url in urls.items():
+            response = requests.get(url, timeout=45, headers={"User-Agent": "Mozilla/5.0 AI-COMP research cross-check"})
+            response.raise_for_status()
+            html = response.text
+            soup = BeautifulSoup(html, "html.parser")
+            title = soup.title.get_text(" ", strip=True) if soup.title else ""
+            text = soup.get_text("\\n", strip=True)
+            Path(f"{name}-reference.html").write_text(html, encoding="utf-8")
+            Path(f"{name}-reference.txt").write_text(title + "\\n\\n" + text, encoding="utf-8")
+            print(f"Fetched {name}: {len(html)} HTML bytes; {len(text)} visible text characters; title={title!r}")
           PY
       - name: Upload cross-check snapshot
         uses: actions/upload-artifact@v4
         with:
           name: sr14-public-reference-inspection
           path: |
+            sr13-reference.html
+            sr13-reference.txt
             sr14-reference.html
             sr14-reference.txt
           retention-days: 7
