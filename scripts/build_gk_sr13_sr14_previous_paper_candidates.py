@@ -486,14 +486,14 @@ def integrate_loader_and_tests():
     method_start=s.index("  static Future<List<LocalPreviousPaperCandidate>> _readSeriesGkAsset(")
     method_end=s.index("\n  }\n",method_start)+5
     method=s[method_start:method_end]
-    method=method.replace("required String sourcePathPrefix,\n  }) async {","required String sourcePathPrefix,\n    int expectedCount = 40,\n    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',\n    Set<int> excludedQuestionNumbers = const <int>{},\n  }) async {")
+    method=method.replace("required String sourcePathPrefix,\n  }) async {","required String sourcePathPrefix,\n    int expectedCount = 40,\n    int expectedMaxQuestionNumber = 40,\n    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',\n    Set<int> excludedQuestionNumbers = const <int>{},\n  }) async {")
     method=method.replace("decoded['candidate_count'] != 40","decoded['candidate_count'] != expectedCount")
     method=method.replace("rows.length != 40","rows.length != expectedCount")
     method=method.replace("rows.map((item) => item.candidateId).toSet().length != 40","rows.map((item) => item.candidateId).toSet().length != expectedCount")
     method=method.replace("numbers.length != 40","numbers.length != expectedCount")
-    method=method.replace("item.questionNumber > 40","item.questionNumber > 100")
+    method=method.replace("item.questionNumber > 40","item.questionNumber > expectedMaxQuestionNumber")
     method=method.replace("item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28'","item.answerKeyStatus != answerKeyStatus")
-    method=method.replace("if (rows.length != expectedCount ||","final expectedNumbers = Set<int>.from(List<int>.generate(100, (index) => index + 1))..removeAll(excludedQuestionNumbers);\n    if (rows.length != expectedCount ||")
+    method=method.replace("if (rows.length != expectedCount ||","final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\n    if (rows.length != expectedCount ||")
     method=method.replace("numbers.length != expectedCount ||","numbers.length != expectedCount ||\n        numbers.difference(expectedNumbers).isNotEmpty ||\n        expectedNumbers.difference(numbers).isNotEmpty ||")
     s=s[:method_start]+method+s[method_end:]
     LOADER.write_text(s,encoding="utf-8")
