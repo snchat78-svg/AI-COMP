@@ -1,3 +1,18 @@
+## 2026-12-23 — SR-9 Chemistry Q51–Q60 incremental candidate intake (Phase 6.56)
+
+- Implementation commit: [9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0](https://github.com/snchat78-svg/AI-COMP/commit/9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0).
+- Added **8 Hindi four-option Previous Paper review candidates**: SR-9 Chemistry Q51, Q52, Q54, Q55, Q56, Q58, Q59 and Q60. Each has a Hindi explanation draft, an independently derived answer, one of the existing General Science/Chemistry concept IDs, exact paper question number, original-PDF page locator, exam reference, and source SHA-256. The local Previous Paper candidate loader and pubspec now include the new asset.
+- Original repository source: `docs/sources/9. gk RPSC 20 Dec 26.pdf`, SHA-256 `9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2`; rendered source pages 12–14 were inspected. PDF p.12 covers Q51–Q53, p.13 Q54–Q58, p.14 Q59–Q60.
+- **Official answer-key boundary:** RPSC's official archive lists the Junior Chemist (PHED) 2025 model key on 23-02-2026 ([RPSC archive](https://rpsc.rajasthan.gov.in/viewcommon?Slice=AK); [listed official PDF URL](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf)). The direct PDF could not be retrieved through the supported route in this run. Therefore the eight answer choices are explicitly **independent drafts, not model-key matched or final-key verified**; their status remains NEEDS_REVIEW.
+- Q53 (digital storage / GB) is recorded in the tracker but **not imported**, because no appropriate existing canonical concept is available in the current Phase 6.56 catalogue and Phase 6.57 remains gated. Q57 is also recorded but **not imported**, because its A/B/C carbonyl-structure diagram is essential and the current candidate screen cannot render that diagram; a text-only question would be incomplete. Neither paper number is omitted from the tracker.
+- Tracker after this batch: **427 / 600** appearances are in the local review-only app asset lane, **172** remain not imported, and **1** is explicitly deleted by an official final key. The aggregate local Previous Paper loader is **677 unique candidates**. These are not live database records, verified-history counts, or Quiz-eligible questions.
+- All 8 additions are `NEEDS_REVIEW`; no independent reviewer approval, production DB write, migration, answer-key promotion, verified-history import or Quiz promotion occurred. The Rajasthan one-liner coverage MD/CSV were left unchanged because these are separate paper appearances, not Rajasthan coverage-library additions.
+- Focused Python/Flutter validation and exact-HEAD Actions are to be checked after this documentation commit. Phase states remain **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED**.
+
+**NEXT ACTION:** continue sequentially with SR-9 Chemistry Q61–Q70 using the preserved original-PDF page renders; keep all imported answers as NEEDS_REVIEW until the official RPSC model/final key and independent subject review are reconciled. Keep Q53 concept-gated and Q57 diagram-gated; do not create a new concept or skip either paper number.
+
+---
+
 ## 2026-12-22 — SR-9 Chemistry Q41–Q50 candidate batch (Phase 6.56)
 
 - Main implementation commit: [68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b](https://github.com/snchat78-svg/AI-COMP/commit/68ce4daa4dd87eba5aef8f64134aa939a2c5fa9b).

@@ -1,3 +1,11 @@
+## 2026-12-23 — SR-9 Chemistry Q51–Q60 incremental candidates
+
+- [Eight Hindi topic-wise candidates](RPSC_JUNIOR_CHEMIST_2025_CHEMISTRY_Q51_60_TOPICWISE_CANDIDATES.md) for Q51, Q52, Q54–Q56 and Q58–Q60. Q53 is held because no current canonical topic exists; Q57 is held because its question depends on an A/B/C source diagram not rendered by the current app.
+- Implementation: [9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0](https://github.com/snchat78-svg/AI-COMP/commit/9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0). All eight are NEEDS_REVIEW, answer drafts not reconciled to the RPSC official model/final key, and candidate-only—not verified Previous Exam or Quiz records.
+- Source PDF SHA-256 `9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2`; source pages 12–14 were checked via rendered page images.
+
+---
+
 ## 2026-12-22 — SR-9 Chemistry Q41–Q50
 
 - [10 topic-wise Hindi MCQ candidates](RPSC_JUNIOR_CHEMIST_2025_CHEMISTRY_Q41_50_TOPICWISE_CANDIDATES.md), four Hindi options, provisional model-key answers, Hindi explanations, exam references and PDF page locators.
