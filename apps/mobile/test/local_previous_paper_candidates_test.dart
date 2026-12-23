@@ -1402,4 +1402,38 @@ void main() {
     }
   });
 
+  test('SR-13 GK Q11-Q20 negative values and RPSC final-key mapping match', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-13-Q') &&
+            item.questionNumber >= 11 &&
+            item.questionNumber <= 20)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[2, 1, 4, 1, 4, 1, 4, 2, 4, 3];
+
+    expect(sr13, hasLength(10));
+    expect(
+      sr13.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    final q12 = sr13.singleWhere((item) => item.questionNumber == 12);
+    expect(
+      q12.optionsHindi.map((option) => option.text).toList(),
+      <String>['-1.66', '2.91', '-2.09', '1.93'],
+    );
+    expect(q12.answerInHindi, 'विकल्प 1 — -1.66');
+    expect(q12.explanationHindi, contains('-1.66'));
+    for (final item in sr13) {
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
