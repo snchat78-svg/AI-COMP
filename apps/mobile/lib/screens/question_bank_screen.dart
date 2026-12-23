@@ -976,10 +976,10 @@ class _TopicQuestionBankDetailScreenState
                 borderRadius: BorderRadius.circular(12),
               ),
               child: Text(
-                candidates.any((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28') &&
-                        candidates.any((item) => item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28')
+                candidates.any((item) => item.answerKeyStatus.contains('OFFICIAL_FINAL_ANSWER_KEY')) &&
+                        candidates.any((item) => !item.answerKeyStatus.contains('OFFICIAL_FINAL_ANSWER_KEY'))
                     ? 'इन प्रश्नों में कुछ की आधिकारिक अंतिम उत्तर-कुंजी उपलब्ध है और कुछ की केवल मॉडल-कुंजी। सभी प्रश्नों की हिंदी transcription, विकल्प, व्याख्या और विषय-मैपिंग की स्वतंत्र जाँच बाकी है। इन्हें अभी VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।'
-                    : candidates.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28')
+                    : candidates.every((item) => item.answerKeyStatus.contains('OFFICIAL_FINAL_ANSWER_KEY'))
                         ? 'इन प्रश्नों के उत्तर RPSC की आधिकारिक अंतिम उत्तर-कुंजी से लिए गए हैं। प्रश्न-पाठ, विकल्प, हिंदी व्याख्या और विषय-मैपिंग की स्वतंत्र जाँच अभी बाकी है; इन्हें VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।'
                         : 'ये प्रश्न मूल प्रश्नपत्रों से निकाले गए हैं और संबंधित विषय-उपविषय से जोड़े गए हैं। फिलहाल उत्तर RPSC मॉडल-कुंजी पर आधारित हैं; अंतिम कुंजी और अन्य सामग्री की जाँच बाकी है। इन्हें VERIFIED या टेस्ट/क्विज़ के लिए पात्र न मानें।',
               ),
@@ -1102,7 +1102,7 @@ class _TopicQuestionBankDetailScreenState
   ) {
     final answerOption = item.modelKeyOptionText;
     final hasOfficialFinalKey =
-        item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28';
+        item.answerKeyStatus.contains('OFFICIAL_FINAL_ANSWER_KEY');
     final answerMessage = hasOfficialFinalKey
         ? 'RPSC की आधिकारिक अंतिम उत्तर-कुंजी के अनुसार सही उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption'
         : 'RPSC मॉडल उत्तर-कुंजी के अनुसार अस्थायी उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption';
