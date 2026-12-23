@@ -1134,6 +1134,23 @@ class _TopicQuestionBankDetailScreenState
               item.questionTextHindi,
               style: Theme.of(context).textTheme.titleMedium,
             ),
+            if (item.questionImageAsset != null &&
+                item.questionImageAsset!.isNotEmpty) ...[
+              const SizedBox(height: 10),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(8),
+                child: Image.asset(
+                  item.questionImageAsset!,
+                  width: double.infinity,
+                  fit: BoxFit.contain,
+                  filterQuality: FilterQuality.medium,
+                  errorBuilder: (context, error, stackTrace) => Text(
+                    'प्रश्न का मानचित्र उपलब्ध नहीं हो पाया।',
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
+                ),
+              ),
+            ],
             if (item.originalQuestionTextEnglish != null) ...[
               const SizedBox(height: 8),
               Text(
