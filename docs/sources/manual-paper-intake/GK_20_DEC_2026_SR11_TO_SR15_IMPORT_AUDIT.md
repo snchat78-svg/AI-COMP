@@ -69,7 +69,19 @@ Quality checks on the final five candidate assets:
 
 SR-11, SR-12 and SR-15 each continue with 110 specialist Ayurveda subject questions after the 40-question GK section. Those 330 subject-specific questions are **not part of this GK import** and have not been entered in this GK batch. Import them only as separate subject-wise Previous Paper candidates if that wider scope is requested and the relevant Ayurveda topic catalogue is prepared.
 
-Next for this GK batch: independently reconcile each answer-key PDF, visually proofread the page images, resolve the three flagged explanations, complete reviewer approval, and only then consider promotion to the verified Previous Exam/learner bank. No production database write, schema migration or reviewer approval was performed in this batch.
+Next for this GK batch: visually proofread every page/question and complete independent answer/topic review. The earlier SR-13 Q19/Q41 and SR-14 Q90 explanation conflicts were reconciled against Rajasthan Government Economic Review and Rajasthan Tourism sources on 23-12-2026, but reviewer approval is still pending. Only after all trust gates pass may candidates be considered for verified Previous Exam/learner bank. No production database write, schema migration or reviewer approval was performed in this batch.
+
+## 2026-12-23 — canonical topic/subtopic alignment audit
+
+All 318 active candidate appearances were checked against the 311-concept offline catalogue and the per-question tracker. The first pass found semantic miscategorizations and stale display labels; the app JSON and tracker were corrected using existing concepts only. No taxonomy or database migration was created.
+
+- Corrected 26 appearances to a more appropriate existing concept/subject/topic/subtopic and normalized 3 further subtopic labels to the exact catalogue spelling.
+- Main corrections include SR-13 Q14 (cement industry), Q16 (Constitution), Q36/Q44/Q62/Q65 (industrial policy), Q42/Q49 (export commodities), Q46 (pH/physical-chemical science), Q57 (Parkinson's/biology and health), Q66 (GSDP/public finance), Q70 (State Finance Commission), Q78 (land classification/revenue), Q82 (historians and historical texts).
+- SR-14 corrections include Q4 (Women & Child Commission), Q9 (High Court), Q10 (citizen services), Q11 (manuscript/history institutions), Q14 (urban development/housing), Q15 (Chief Minister's awards), Q68/Q74 (animal husbandry), Q76 (natural vegetation), Q78 (early Muslim invasions/resistance), and Q80 (Marwar succession).
+- SR-14 Q80 has Marwar as its primary concept and a Mewar related-concept reference. The same paper appearance remains one candidate ID; concept-based Previous Exam lookup can retrieve it from both related topics.
+- Final structural comparison: **318 unique IDs; 0 missing catalogue concepts; 0 candidate subject/topic/subtopic mismatches against the offline catalogue; 0 tracker mapping mismatches; 104 canonical concepts represented across 7 subject labels.**
+
+This audit confirms taxonomy consistency only. It is not an independent content fact-check or reviewer approval. All records stay `NEEDS_REVIEW`, candidate-only, and `live_database_write=false`.
 
 ## Detailed tracker
 
