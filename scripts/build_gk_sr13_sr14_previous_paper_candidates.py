@@ -313,7 +313,7 @@ def map_question(sid, qn, stem):
       ("sr13",30): ("राजस्थान राजव्यवस्था एवं प्रशासन","स्थानीय स्वशासन","नगर निगम एवं नगर परिषद",C("rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council")),
       ("sr13",32): ("राजस्थान राजव्यवस्था एवं प्रशासन","संवैधानिक एवं वैधानिक निकाय","लोकायुक्त",C("rajasthan_polity_and_administration_constitutional_and_statutory_bodies_lokayukta")),
       ("sr13",39): ("राजस्थान कला एवं संस्कृति","लोक नृत्य एवं संगीत","राजस्थान के लोकगीत",C("rajasthan_art_and_culture_folk_dance_and_music_folk_songs")),
-      ("sr13",41): ("राजस्थान भूगोल","झीलें, बाँध एवं नहरें","भूजल संरक्षण एवं जल जीवन मिशन",C("rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jivan")),
+      ("sr13",41): ("राजस्थान भूगोल","झीलें, बाँध एवं नहरें","भूजल संरक्षण एवं जल जीवन मिशन",C("rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan")),
       ("sr13",43): ("राजस्थान कला एवं संस्कृति","महत्वपूर्ण पर्यटन स्थल","जिलावार पर्यटन स्थल",C("rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places")),
       ("sr13",63): ("राजस्थान अर्थव्यवस्था","कृषि एवं पशुपालन","कृषि एवं पशुपालक कल्याण योजनाएँ",C("rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes")),
       ("sr13",64): ("राजस्थान अर्थव्यवस्था","योजना एवं विकास","पंच गौरव कार्यक्रम एवं जिला नियोजन",C("rajasthan_economy_planning_and_development_panch_gaurav_program")),
@@ -326,7 +326,7 @@ def map_question(sid, qn, stem):
       ("sr14",6): ("भारत सामान्य अध्ययन","समसामयिक घटनाएँ एवं विविध","सामान्य अध्ययन — अन्य",C("indian_general_studies_misc")),
       ("sr14",7): ("राजस्थान अर्थव्यवस्था","कृषि एवं पशुपालन","पशुपालन",C("rajasthan_economy_agriculture_and_livestock_animal_husbandry")),
       ("sr14",8): ("राजस्थान अर्थव्यवस्था","ऊर्जा एवं आधारभूत संरचना","सौर ऊर्जा",C("rajasthan_economy_energy_and_infrastructure_solar_energy")),
-      ("sr14",14): ("राजस्थान भूगोल","झीलें, बाँध एवं नहरें","भूजल संरक्षण एवं जल जीवन मिशन",C("rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jivan")),
+      ("sr14",14): ("राजस्थान भूगोल","झीलें, बाँध एवं नहरें","भूजल संरक्षण एवं जल जीवन मिशन",C("rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan")),
       ("sr14",17): ("भारत सामान्य अध्ययन","भारत की राजव्यवस्था एवं संविधान","न्यायपालिका एवं न्यायिक प्रक्रिया",C("indian_polity_judiciary")),
       ("sr14",19): ("भारत सामान्य अध्ययन","भारतीय अर्थव्यवस्था एवं कृषि","राष्ट्रीय अर्थव्यवस्था, बजट एवं वित्त",C("indian_economy_budget")),
       ("sr14",21): ("भारत सामान्य अध्ययन","पर्यावरण एवं जैव-विविधता","पर्यावरण कानून, जलवायु एवं प्रदूषण",C("indian_environment_laws_climate")),
@@ -477,11 +477,11 @@ def make_asset(sid, parsed, pages):
         option=row["options"][key-1]["text"]
         exp=row["explanation"]
         flag=""
-        if sid=="sr13" and qn==19:
+        if sid=="sr13" and qn in (19,41):
             flag="OFFICIAL_FINAL_KEY_MATCHED; PUBLIC_REFERENCE_EXPLANATION_CONFLICTS_WITH_KEY; MANUAL_REVIEW_REQUIRED"
-            exp=("आधिकारिक RPSC अंतिम उत्तर-कुंजी के अनुसार सही उत्तर विकल्प 4 है: "
-                 f"{option}। संदर्भ व्याख्या में इस प्रश्न के उत्तर से विरोधाभास मिला है; "
-                 "इसलिए अंतिम learner display से पहले तथ्यात्मक व्याख्या की स्वतंत्र पुष्टि आवश्यक है।")
+            exp=("आधिकारिक RPSC अंतिम उत्तर-कुंजी के अनुसार सही उत्तर "
+                 f"विकल्प {key} है: {option}। उपलब्ध हिन्दी संदर्भ-व्याख्या में उत्तर/तथ्य को लेकर विरोधाभास मिला है; "
+                 "इसलिए अंतिम learner display से पहले प्रश्न, अंतिम कुंजी और संबंधित सरकारी स्रोत का स्वतंत्र मिलान आवश्यक है।")
         items.append({
           "candidate_id":f"GK20DEC26-{source_id}-Q{qn:03d}",
           "concept_id":concept,
