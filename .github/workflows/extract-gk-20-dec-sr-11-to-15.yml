@@ -193,7 +193,7 @@ jobs:
           mkdir -p "$target"
           cp paper-extraction/manifest.json "$target/manifest.json"
           cp paper-extraction/page-index.csv "$target/page-index.csv"
-          for source in sr11 sr12 sr13 sr14 sr15; do
+          for source in sr-11 sr-12 sr-13 sr-14 sr-15; do
             cp "paper-extraction/$source/all_pages.txt" "$target/$source-all-pages.txt"
           done
           git config user.name "github-actions[bot]"
