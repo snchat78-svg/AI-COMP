@@ -985,3 +985,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Shared-set visual review is now through Q1–Q30 (90 exam appearances / 30 stems). Full five-paper GK inventory remains 318 review-only appearances / 238 normalized unique stems. All remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
 
 **Exact resume point:** continue with SR-11/SR-12/SR-15 common GK Q31–Q40 using original page renders. After that, move sequentially to SR-13 and SR-14 visual review. Do not redo Q1–Q30 or re-extract text.
+
+
+### 2026-12-23 — SR-11/12/15 common GK Q31–Q40 visual QA and offline map support
+
+- Visually compared Q31–Q40 across the SR-11/12/15 source PDFs, covering pages 12–16; the separate Q39/Q40 page-16 sections were checked paper by paper. The common Q1–Q40 batch is now source-page proofread across all three papers: **120 paper appearances / 40 shared Hindi stems**.
+- Corrected source-faithful question/options in all three candidate assets and synchronized the tracker: Q31 stem/choices aligned to printed wording; Q32 options restored; Q33 stem and options restored; Q34 stem and option suffixes restored; Q35/Q36 stems aligned; Q38 option 4 changed from श्रीगंगानगर to the printed गंगानगर.
+- Q31 is map-dependent. Added cropped source map asset apps/mobile/assets/question_bank/illustrations/sr11_q31_rajasthan_climate_zone.webp; the common Q31 rows in SR-11/12/15 point to it. Added optional question_image_asset parsing to the local candidate model, Image.asset display on the review-pending previous-paper card, and registered the asset in pubspec.yaml. This keeps the diagram available offline; no remote image/API is used.
+- SR-11 Q31–Q40 options match RPSC final key sequence **1, 4, 3, 1, 1, 2, 2, 4, 3, 4**. SR-11 Q1–Q40 is now directly checked against its official final key. SR-12 and SR-15 per-paper answer-key reconciliation remains pending and their status was not promoted.
+- Added tests for Q31 map/wording/options, Q38 print spelling and SR-11 Q31–Q40 official-key sequence. All candidate rows remain NEEDS_REVIEW, candidate-only, live_database_write=false; no verified Previous Exam/Quiz promotion and no production DB write.
+- Visual QA evidence and exact page/answer-key caveats are recorded in docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md.
+
+**Exact resume point:** begin the next eligible batch with **SR-13 GK Q1–Q10** using its source PDF/page renders and official final key. Continue SR-13 in consecutive ten-question blocks, excluding Q31 and Q88 (deleted by its official final key), then do SR-14 blocks. Keep all Ayush specialist Q41–Q150 outside this GK-only scope. Do not repeat SR-11/12/15 GK Q1–Q40 or re-extract their text.
