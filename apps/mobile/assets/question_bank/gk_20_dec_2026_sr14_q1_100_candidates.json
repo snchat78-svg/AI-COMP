@@ -5239,7 +5239,7 @@
       "learner_display_status": "REVIEW_PENDING_OFFICIAL_KEY",
       "answer_review_flag": "",
       "explanation_hi": "राजस्थान पर्यटन विभाग के आधिकारिक विवरण के अनुसार बेणेश्वर मेला माघ पूर्णिमा (माघ शुक्ल पूर्णिमा) को आयोजित होता है, माघ अमावस्या को नहीं। इसलिए सही उत्तर विकल्प 3 — बेणेश्वर मेला–माघ अमावस्या है, क्योंकि यह जोड़ा गलत सुमेलित है।",
-      "answer_review_status": "RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "answer_review_status": "RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING; GOVT_TOURISM_REFERENCE_MATCHED; INDEPENDENT_TRANSCRIPTION_AND_TOPIC_REVIEW_PENDING",
       "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_TRANSCRIBED; PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING",
       "source_provenance": "USER_REPOSITORY_PDF; OCR_PAGE_LOCATOR; HINDI_REFERENCE; RPSC_ANSWER_KEY; OFFICIAL_GOVERNMENT_REFERENCE_CROSS_CHECKED"
     },
