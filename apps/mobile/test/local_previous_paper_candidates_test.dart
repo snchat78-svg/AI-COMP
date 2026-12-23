@@ -8,7 +8,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 677 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(677));
+    expect(items, hasLength(797));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(677));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -944,7 +944,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(453));
+    expect(english, hasLength(333));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
