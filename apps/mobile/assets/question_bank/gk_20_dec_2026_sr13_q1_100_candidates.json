@@ -1113,7 +1113,7 @@
       "live_database_write": false,
       "learner_display_status": "REVIEW_PENDING_OFFICIAL_KEY",
       "answer_review_flag": "OFFICIAL_FINAL_KEY_MATCHED; PUBLIC_REFERENCE_EXPLANATION_CONFLICTS_WITH_KEY; MANUAL_REVIEW_REQUIRED",
-      "explanation_hi": "आधिकारिक RPSC अंतिम उत्तर-कुंजी के अनुसार सही उत्तर विकल्प 4 है: सीकर। संदर्भ व्याख्या में इस प्रश्न के उत्तर से विरोधाभास मिला है; इसलिए अंतिम learner display से पहले तथ्यात्मक व्याख्या की स्वतंत्र पुष्टि आवश्यक है।",
+      "explanation_hi": "आधिकारिक RPSC अंतिम उत्तर-कुंजी के अनुसार सही उत्तर विकल्प 4 है: सीकर। उपलब्ध हिन्दी संदर्भ-व्याख्या में उत्तर/तथ्य को लेकर विरोधाभास मिला है; इसलिए अंतिम learner display से पहले प्रश्न, अंतिम कुंजी और संबंधित सरकारी स्रोत का स्वतंत्र मिलान आवश्यक है।",
       "answer_review_status": "OFFICIAL_KEY_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_TRANSCRIBED; PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING",
       "source_provenance": "USER_REPOSITORY_PDF; OCR_PAGE_LOCATOR; HINDI_REFERENCE; RPSC_ANSWER_KEY"
@@ -2280,7 +2280,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-13-Q041",
-      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jivan",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान भूगोल",
@@ -2330,8 +2330,8 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "learner_display_status": "REVIEW_PENDING_OFFICIAL_KEY",
-      "answer_review_flag": "",
-      "explanation_hi": "💡 व्याख्या 👉 सही उत्तर (D) जापान अन्तर्राष्ट्रीय सहयोग एजेंसी — official key के अनुसार • official key — विश्व बैंक ⚠️ सरकारी दस्तावेज़ों में यह परियोजना (RWSLIP) JICA से वित्त-पोषित बताई गई है — final key से मिलान करें",
+      "answer_review_flag": "OFFICIAL_FINAL_KEY_MATCHED; PUBLIC_REFERENCE_EXPLANATION_CONFLICTS_WITH_KEY; MANUAL_REVIEW_REQUIRED",
+      "explanation_hi": "आधिकारिक RPSC अंतिम उत्तर-कुंजी के अनुसार सही उत्तर विकल्प 4 है: जापान अन्तर्राष्ट्रीय सहयोग एजेंसी। उपलब्ध हिन्दी संदर्भ-व्याख्या में उत्तर/तथ्य को लेकर विरोधाभास मिला है; इसलिए अंतिम learner display से पहले प्रश्न, अंतिम कुंजी और संबंधित सरकारी स्रोत का स्वतंत्र मिलान आवश्यक है।",
       "answer_review_status": "OFFICIAL_KEY_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_TRANSCRIBED; PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING",
       "source_provenance": "USER_REPOSITORY_PDF; OCR_PAGE_LOCATOR; HINDI_REFERENCE; RPSC_ANSWER_KEY"
