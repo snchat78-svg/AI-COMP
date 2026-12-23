@@ -1550,3 +1550,16 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - SR-13 remains completed with 98/98 active GK candidates page/key reviewed (Q31/Q88 deleted); SR11/12/15 shared GK Q1–Q40 visually reviewed, SR12/SR15 independent final key matching pending.
 
 **NEXT ACTION — exact:** continue **SR-14 GK Q31–Q40**. Check original page images, all Hindi stems/four substantive choices/page locators, compare key numbers to direct RPSC 30-07-2026 model PDF, improve explanations only where evidence is reliable, add tests and update audit/WORK_LOG/checkpoint. Do not repeat SR-14 Q1–Q30 or SR-13 98/98. Final answer-key reconciliation remains a separate pending phase.
+
+
+## 2026-12-23 — latest continuation: SR-14 GK Q1–Q40 complete (RPSC MODEL key only)
+
+- SR-14 Q31–Q40 page-image review completed on original PDF pages 12–15. All ten Hindi stems, four substantive options and page locators match; no text corrections were required.
+- RPSC official model-key sequence Q31–Q40 `2,3,4,1,2,3,2,1,2,1` matches candidate values. Direct RPSC PDF is the 30-07-2026 Model Answer Key for exam 14-07-2026; **not a final answer key**.
+- Corrected/expanded Q33 explanation using Government of India Ministry of Agriculture & Farmers Welfare, Agricultural Statistics at a Glance 2024–25 Table 2.14(b): nine oilseeds production in 2024–25 was Rajasthan 9.20 million tonnes, Madhya Pradesh 8.25 million tonnes, Maharashtra 7.79 million tonnes. Source PDF p.89 link is in candidate JSON and visual QA log.
+- Added regression test for Q31–Q40 answer sequence, official oilseed data, sourced explanations and model-key-only/review-only/no-live-write rules. Fixed the malformed source URL in visual QA log; candidate JSON link is the official page URL.
+- All SR-14 candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; `answer_key_status=RPSC_MODEL_ANSWER_KEY_2026-07-30`. `answer_review_status` remains model-key matched, final-key reconciliation pending, independent review pending. Q90 retains its earlier `GOVT_TOURISM_REFERENCE_MATCHED` evidence tag in addition to pending tags; do not remove it.
+- CI: backend run `51331098434` on SHA `882792cae40ea229e4cbec0458f5d27fffd304e0` succeeded after restoring Q90's existing tourism evidence flag. Newer Flutter run `51331535891` and backend run `51331595703` were pending at log time; check exact current HEAD runs before claiming success.
+- Previous work remains complete: SR-13 98/98 active GK candidates source-page/key reviewed (Q31/Q88 deleted); SR11/12/15 common GK Q1–Q40 visual review done (SR12/SR15 per-paper key matching still pending). Do not repeat those.
+
+**NEXT ACTION — exact:** continue **SR-14 GK Q41–Q50**. Inspect source page images and four substantive Hindi choices, compare candidate answer numbers with RPSC 30-07-2026 MODEL key, verify explanation facts against primary/official sources, correct only source-backed issues, add tests and update visual QA log/WORK_LOG/checkpoint. Final key reconciliation and independent review stay open; do not redo Q1–Q40.
