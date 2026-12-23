@@ -162,9 +162,40 @@
 - No question-stem/option transcription change was required in Q71–Q80. RPSC official final-key sequence **3, 3, 2, 1, 4, 1, 2, 2, 4, 3** matches candidate model-key values. Added regression test for the sequence, Q73 rationale and review-only guard.
 - All ten remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no verified-bank or Quiz promotion/live write.
 
+
+
+## Completed batch: SR-13 GK Q51–Q60
+
+- Scope: SR-13 Q51–Q60; visually inspected original source PDF pages 17–19 (Q51–Q53 p.17, Q54–Q57 p.18, Q58–Q60 p.19). All ten stems and four substantive options were compared with source-page images; fifth “अनुत्तरित प्रश्न” response marker is not treated as an answer choice.
+- **Source correction Q54:** stem wording is `में दीर्घकालिक शोथ` (candidate previously had `दीर्घकाली शोथ`); option 1 is printed `वुचेरेरिया बैंक्रॉफ्टाई` (candidate had `वूचेरेरिया बैंक्रोफ्टाई`). Corrected question, option, answer display and explanation in SR-13 JSON; synchronized Q54 tracker row.
+- Other Q51–Q53 and Q55–Q60 Hindi question stems/options and page references matched source images; no further text corrections were needed.
+- RPSC official final key Q51–Q60 sequence **1, 4, 3, 1, 2, 3, 1, 1, 4, 2** matches all candidate model keys. Added Flutter regression assertion for the sequence and Q54 source spelling; all rows remain review-only.
+
+
+## Completed batch: SR-13 GK Q61–Q70
+
+- Scope: SR-13 Q61–Q70; visually inspected source PDF pages 19–22 (Q61 p.19, Q62–Q63 p.20, Q64–Q67 p.21, Q68–Q70 p.22). All ten Hindi stems, four substantive answer choices and page locators matched original source scans; no new stem/option transcription fixes were needed.
+- Corrected two contradictory explanations: Q66 answer is **12.02%**, not 10.02%; linked Rajasthan Government Economic Review 2024–25. Q69 answer is **रेनू यादव** for U-23; the previous final clause had wrongly named Deepali Sharma (U-15 coach). Corrected and linked the 01-Aug-2025 staff report.
+- RPSC official final-key Q61–Q70 sequence **3, 1, 3, 4, 1, 2, 1, 1, 4, 1** matches all candidate model keys. Added tests for key sequence and corrected explanation facts.
+
+
+## Completed batch: SR-13 GK Q71–Q80
+
+- Scope: SR-13 Q71–Q80; visually checked source PDF pages 23–26 (Q71–Q73 p.23; Q74–Q76 p.24; Q77–Q79 p.25; Q80 p.26). All ten Hindi stems, four substantive choices and page locators match the original scans. Fifth `अनुत्तरित प्रश्न` is not a substantive answer choice.
+- Corrected Q73 explanation contradiction: correct organizer is **आई क्रिएटिव माइंड्स**, not `माय क्रिएटिव वर्ल्ड`; First India News (30-07-2025) confirms I Creative Minds hosted the event. Updated Hindi explanation and source link.
+- No stem/option transcription fixes in Q71–Q80. RPSC official key sequence **3, 3, 2, 1, 4, 1, 2, 2, 4, 3** matches all candidate keys; added regression test.
+
+
+## Completed batch: SR-13 GK Q81–Q87 and Q89–Q90 (Q88 deleted)
+
+- Scope: visually inspected original source PDF pages 26–28. Q81–Q83 p.26, Q84–Q86 p.27, and Q87/Q89/Q90 p.28. Q88 remains excluded because the RPSC final key marks it deleted (`*`).
+- Hindi stems and four substantive options for the nine included questions match the source scans; no proven transcription correction was needed. The fifth `अनुत्तरित प्रश्न` response remains excluded from substantive choices.
+- Official final-key sequence for Q81–Q87 and Q89–Q90 is **4, 1, 2, 3, 3, 1, 1, 1, 3** and matches candidates. Added test asserting nine rows, exact sequence, explicit absence of Q88 and review-only/no-live-write guards.
+- All nine remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no production write or learner Previous Exam/Quiz promotion.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q81–Q87 and Q89–Q90**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q91–Q100**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
