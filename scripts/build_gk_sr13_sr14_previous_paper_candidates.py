@@ -638,22 +638,22 @@ def integrate_loader_and_tests():
     if "...sr13GkRows" not in aggregate:
         aggregate = aggregate.replace(
             "      ...sr15GkRows,",
-            "      ...sr15GkRows,\\n      ...sr13GkRows,\\n      ...sr14GkRows,",
+            "      ...sr15GkRows,\n      ...sr13GkRows,\n      ...sr14GkRows,",
         )
         s = s[:all_start] + aggregate + s[all_end:]
 
     # Generalize the GK asset validator once. Subsequent importer runs must be
     # idempotent: don't add repeated declarations/comparisons to the Dart helper.
     method_start = s.index("  static Future<List<LocalPreviousPaperCandidate>> _readSeriesGkAsset(")
-    method_end = s.index("\\n  }\\n", method_start) + 5
+    method_end = s.index("\n  }\n", method_start) + 5
     method = s[method_start:method_end]
     if "int expectedMaxQuestionNumber = 40" not in method:
         method = method.replace(
-            "required String sourcePathPrefix,\\n  }) async {",
-            "required String sourcePathPrefix,\\n    int expectedCount = 40,\\n"
-            "    int expectedMaxQuestionNumber = 40,\\n"
-            "    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',\\n"
-            "    Set<int> excludedQuestionNumbers = const <int>{},\\n  }) async {",
+            "required String sourcePathPrefix,\n  }) async {",
+            "required String sourcePathPrefix,\n    int expectedCount = 40,\n"
+            "    int expectedMaxQuestionNumber = 40,\n"
+            "    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',\n"
+            "    Set<int> excludedQuestionNumbers = const <int>{},\n  }) async {",
         )
         method = method.replace("decoded['candidate_count'] != 40", "decoded['candidate_count'] != expectedCount")
         method = method.replace("rows.length != 40", "rows.length != expectedCount")
@@ -666,16 +666,16 @@ def integrate_loader_and_tests():
         )
         method = method.replace(
             "if (rows.length != expectedCount ||",
-            "final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\\n    if (rows.length != expectedCount ||",
+            "final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\n    if (rows.length != expectedCount ||",
         )
         method = method.replace(
             "numbers.length != expectedCount ||",
-            "numbers.length != expectedCount ||\\n        numbers.difference(expectedNumbers).isNotEmpty ||\\n        expectedNumbers.difference(numbers).isNotEmpty ||",
+            "numbers.length != expectedCount ||\n        numbers.difference(expectedNumbers).isNotEmpty ||\n        expectedNumbers.difference(numbers).isNotEmpty ||",
         )
-    expected_decl = "    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\\n"
+    expected_decl = "    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\n"
     while expected_decl + expected_decl in method:
         method = method.replace(expected_decl + expected_decl, expected_decl)
-    expected_pair = "        numbers.difference(expectedNumbers).isNotEmpty ||\\n        expectedNumbers.difference(numbers).isNotEmpty ||\\n"
+    expected_pair = "        numbers.difference(expectedNumbers).isNotEmpty ||\n        expectedNumbers.difference(numbers).isNotEmpty ||\n"
     while expected_pair + expected_pair in method:
         method = method.replace(expected_pair + expected_pair, expected_pair)
     s = s[:method_start] + method + s[method_end:]
