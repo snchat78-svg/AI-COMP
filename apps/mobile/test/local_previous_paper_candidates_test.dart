@@ -1346,4 +1346,30 @@ void main() {
     }
   });
 
+  test('SR-11 GK Q31-Q40 option numbers match the official final answer key', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr11 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-11-Q') &&
+            item.questionNumber >= 31 &&
+            item.questionNumber <= 40)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[1, 4, 3, 1, 1, 2, 2, 4, 3, 4];
+
+    expect(sr11, hasLength(10));
+    expect(
+      sr11.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    expect(sr11.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(
+      sr11.every((item) =>
+          item.previousYearPaperLane ==
+              'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+          item.liveDatabaseWrite == false),
+      isTrue,
+    );
+  });
+
 }
