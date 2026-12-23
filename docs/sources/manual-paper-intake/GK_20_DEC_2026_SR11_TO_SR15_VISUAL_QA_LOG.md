@@ -75,9 +75,19 @@
 - Confirmed all 98 SR-13 candidates already identify the same official RPSC final-key PDF URL and `RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03`; no answer status was promoted.
 - Review remains separate from verification: all ten rows stay `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. The official option letter/number match is not expert approval of explanations or canonical topic placement.
 
+
+
+## Completed batch: SR-13 GK Q11–Q20
+
+- Scope: SR-13 GK Q11–Q20; visually inspected original source pages 4–7 (Q11–Q12 p.4, Q13–Q15 p.5, Q16–Q19 p.6, Q20 p.7). All ten Hindi stems and four substantive answer choices were checked against the page images; the fifth “अनुत्तरित प्रश्न” marker remains correctly excluded from the answer-option list.
+- **Correction:** Q12's printed numeric options are **-1.66, 2.91, -2.09, 1.93**. The prior candidate asset omitted the minus signs on options 1 and 3. Restored both negative signs and corrected the answer display to `विकल्प 1 — -1.66`; the existing explanation already stated the negative decrease. Updated the tracker row as well.
+- Checked against RPSC official final key (same official PDF used for SR-13 Q1–Q10, final key published 03-12-2025). Q11–Q20 answer-option sequence **2, 1, 4, 1, 4, 1, 4, 2, 4, 3** matches the candidate key numbers. Added a Flutter regression test for this sequence, both negative values, answer text and candidate-only guard.
+- Q11, Q13–Q20 stems/options matched the visible Hindi source print in this pass; no other proven correction was made. Answers and explanations remain review pending despite official key option matching.
+- All SR-13 rows remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no verified Previous Exam/Quiz promotion or production write occurred.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q11–Q20**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q21–Q30**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
