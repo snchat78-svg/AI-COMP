@@ -1868,4 +1868,66 @@ void main() {
     expect(q30.explanationHindi, contains('6.1%'));
   });
 
+  test('SR-14 GK Q31-Q40 matches RPSC model key and official oilseed data', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr14 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-14-Q') &&
+            item.questionNumber >= 31 &&
+            item.questionNumber <= 40)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const modelKey = <int>[2, 3, 4, 1, 2, 3, 2, 1, 2, 1];
+
+    expect(sr14, hasLength(10));
+    expect(
+      sr14.map((item) => item.modelKeyOptionNumber).toList(),
+      modelKey,
+    );
+    for (final item in sr14) {
+      expect(item.answerKeyStatus, 'RPSC_MODEL_ANSWER_KEY_2026-07-30');
+      expect(
+        item.answerReviewStatus,
+        'RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING',
+      );
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+
+    final q33 = sr14.singleWhere((item) => item.questionNumber == 33);
+    expect(q33.answerInHindi, 'विकल्प 4 — राजस्थान, मध्य प्रदेश और महाराष्ट्र');
+    expect(q33.explanationHindi, contains('राजस्थान 9.20 मिलियन टन'));
+    expect(q33.explanationHindi, contains('मध्य प्रदेश 8.25 मिलियन टन'));
+    expect(q33.explanationHindi, contains('महाराष्ट्र 7.79 मिलियन टन'));
+    expect(q33.explanationHindi, contains('desagri.gov.in'));
+
+    final q34 = sr14.singleWhere((item) => item.questionNumber == 34);
+    expect(q34.explanationHindi, contains('अनु. 15'));
+    expect(q34.explanationHindi, contains('अनु. 29-30'));
+    expect(q34.explanationHindi, contains('अनु. 14'));
+
+    final q35 = sr14.singleWhere((item) => item.questionNumber == 35);
+    expect(q35.explanationHindi, contains('4 नवम्बर 1948'));
+    expect(q35.explanationHindi, contains('मद्रास से नहीं'));
+
+    final q36 = sr14.singleWhere((item) => item.questionNumber == 36);
+    expect(q36.explanationHindi, contains('31 दिसम्बर 2014'));
+    expect(q36.explanationHindi, contains('पाकिस्तान, अफ़गानिस्तान, बांग्लादेश'));
+
+    final q38 = sr14.singleWhere((item) => item.questionNumber == 38);
+    expect(q38.explanationHindi, contains('किसी भी न्यायालय द्वारा प्रवर्तनीय नहीं'));
+
+    final q39 = sr14.singleWhere((item) => item.questionNumber == 39);
+    expect(q39.explanationHindi, contains('अनुच्छेद 352(3)'));
+    expect(q39.explanationHindi, contains('लिखित विनिश्चय'));
+
+    final q40 = sr14.singleWhere((item) => item.questionNumber == 40);
+    expect(q40.explanationHindi, contains('दसवीं अनुसूची'));
+    expect(q40.explanationHindi, contains('सभापति'));
+  });
+
 }
