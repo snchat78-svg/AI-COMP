@@ -1490,4 +1490,35 @@ void main() {
     }
   });
 
+  test('SR-13 GK Q41-Q50 matches RPSC final key and Q43 UNESCO explanation', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-13-Q') &&
+            item.questionNumber >= 41 &&
+            item.questionNumber <= 50)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[4, 3, 3, 4, 1, 1, 2, 2, 4, 2];
+
+    expect(sr13, hasLength(10));
+    expect(
+      sr13.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    final q43 = sr13.singleWhere((item) => item.questionNumber == 43);
+    expect(q43.answerInHindi, 'विकल्प 3 — केवल (A), (C) और (D) सही हैं।');
+    expect(q43.explanationHindi, contains('कुम्भलगढ़ और जैसलमेर'));
+    expect(q43.explanationHindi, contains('जंतर-मंतर'));
+    expect(
+      q43.explanationHindi,
+      isNot(contains('official key ने केवल (A) और (C) माना है')),
+    );
+    for (final item in sr13) {
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
