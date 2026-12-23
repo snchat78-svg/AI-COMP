@@ -547,7 +547,7 @@
       "canonical_topic": "कृषि एवं संसाधन",
       "canonical_subtopic": "सिंचाई",
       "question_number": 10,
-      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और सही उत्तर का चयन नीचे दिए गए कूट से कीजिए : सूची-I (सिंचाई परियोजना) — सूची-II (जिला) A. परवन — i. झालावाड़ B. कालीतीर — ii. धौलपुर C. लहासी — iii. बारां D. तकली — iv. कोटा",
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और सही उत्तर का चयन नीचे दिए गए कूट से कीजिए : सूची-I (सिंचाई परियोजना) — सूची-II (जिला) A. परवन — i. झालावाड़ B. कालितीर — ii. धौलपुर C. लहासी — iii. बारां D. तकली — iv. कोटा",
       "options_hi": [
         {
           "key": "1",
@@ -591,7 +591,7 @@
       "live_database_write": false,
       "learner_display_status": "REVIEW_PENDING_OFFICIAL_KEY",
       "answer_review_flag": "",
-      "explanation_hi": "💡 व्याख्या 👉 सही उत्तर (D) A-i, B-ii, C-iii, D-iv • परवन — झालावाड़ , कालीतीर — धौलपुर , लहासी — बारां , तकली — कोटा",
+      "explanation_hi": "💡 व्याख्या 👉 सही उत्तर (D) A-i, B-ii, C-iii, D-iv • परवन — झालावाड़ , कालितीर — धौलपुर , लहासी — बारां , तकली — कोटा",
       "answer_review_status": "OFFICIAL_KEY_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_TRANSCRIBED; PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING",
       "source_provenance": "USER_REPOSITORY_PDF; OCR_PAGE_LOCATOR; HINDI_REFERENCE; RPSC_ANSWER_KEY"
