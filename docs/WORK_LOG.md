@@ -926,3 +926,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Scope note: the next 110 questions in each SR-11/SR-12/SR-15 paper are specialist Ayurveda subject questions, not part of this GK batch.
 
 **Resume:** answer-key reconciliation + page image proofread + manual resolution of Q19/Q41/Q90 + reviewer gate. Do not re-extract source PDFs. If scope expands, start SR-11/12/15 specialist Ayurveda Q41–Q150 as a separate subject-wise intake.
+
+
+### 2026-12-23 — SR-11 to SR-15 GK candidate correction and answer review
+- Re-counted the five app JSON assets directly: SR-11 40, SR-12 40, SR-13 98 (Q31/Q88 deleted by final key), SR-14 100, SR-15 40; **318 exam appearances / 238 unique normalized Hindi stems**. Every record has a Hindi stem, four Hindi options, answer, Hindi explanation, source page and concept mapping. These are Previous Exam review-lane candidates, not verified/learner-approved records; all stay `NEEDS_REVIEW`, candidate-only, `live_database_write=false`.
+- Confirmed the Flutter Previous Exam UI reads and displays the local topic-mapped candidates; no production database write was made.
+- Fixed loader/test mismatch for SR-11/12/15 final-key status: the per-paper final-key PDFs are available, but option reconciliation status remains `RPSC_FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING_2026-10-28` until proved. Earlier implementation incorrectly required `RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28` and caused 38 cascading tests to fail.
+- Added `answerReviewStatus` to the candidate Dart model and JSON parser after Flutter analyze identified the missing getter in test assertions.
+- Cross-checked SR-13 Q19 and Q41 against the Rajasthan Government Economic Review 2024-25 (Sikar leads domestic tourist visits; RWSLIP receives JICA support) and SR-14 Q90 against Rajasthan Tourism (Beneshwar fair is on Magh Purnima). Updated their Hindi explanations and official-government reference links; cleared only the contradiction flags. Overall `review_status=NEEDS_REVIEW` remains unchanged.
+- Last confirmed backend CI before these changes: **789 passed** (commit `43b1c863`). Latest backend and Flutter CI for the current corrections were still running when this log was updated; do not claim the Flutter suite or APK passed until the latest run is green.
+- Current GK batch remains 318 candidate appearances. The 330 specialist Ayurveda questions in SR-11/12/15 Q41–Q150 remain outside the requested GK/Hindi/English/Science subject scope; do not mix them into GK.
+
+**Resume next:** verify current-main CI runs; correct any remaining Flutter issue. Then continue page-level Hindi transcription and topic mapping review in the existing 318 candidates, and only promote candidates after reviewer approval. No PDF re-extraction.
