@@ -1735,4 +1735,67 @@ void main() {
     expect(q10.explanationHindi, isNot(contains('11 मई 2026 को लॉन्च')));
   });
 
+  test('SR-14 GK Q11-Q20 matches RPSC MODEL key and evidence caveats', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr14 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-14-Q') &&
+            item.questionNumber >= 11 &&
+            item.questionNumber <= 20)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const modelKey = <int>[1, 4, 3, 2, 3, 1, 4, 2, 1, 3];
+
+    expect(sr14, hasLength(10));
+    expect(
+      sr14.map((item) => item.modelKeyOptionNumber).toList(),
+      modelKey,
+    );
+    for (final item in sr14) {
+      expect(item.answerKeyStatus, 'RPSC_MODEL_ANSWER_KEY_2026-07-30');
+      expect(
+        item.answerReviewStatus,
+        'RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING',
+      );
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+
+    final q11 = sr14.singleWhere((item) => item.questionNumber == 11);
+    expect(q11.explanationHindi, contains('स्वतंत्र प्राथमिक पुष्टि लंबित'));
+
+    final q12 = sr14.singleWhere((item) => item.questionNumber == 12);
+    expect(q12.answerInHindi, contains('पुरुषों की खो-खो टीम'));
+    expect(q12.explanationHindi, contains('दोनों खो-खो टीमों ने रनर-अप ट्रॉफी'));
+    expect(q12.explanationHindi, contains('2415672174RDjalore-11may2026.pdf'));
+
+    final q13 = sr14.singleWhere((item) => item.questionNumber == 13);
+    expect(q13.explanationHindi, contains('21–19, 21–16'));
+    expect(q13.explanationHindi, contains('130809666.cms'));
+
+    final q14 = sr14.singleWhere((item) => item.questionNumber == 14);
+    expect(q14.explanationHindi, contains('स्वतंत्र रूप से प्राप्त/मिलान नहीं'));
+    expect(q14.explanationHindi, contains('StateBudgetAll.aspx'));
+
+    final q15 = sr14.singleWhere((item) => item.questionNumber == 15);
+    expect(q15.explanationHindi, contains('स्वतंत्र प्राथमिक पुष्टि लंबित'));
+
+    final q17 = sr14.singleWhere((item) => item.questionNumber == 17);
+    expect(q17.explanationHindi, contains('11 indicators'));
+    expect(q17.explanationHindi, contains('तीसरे स्थान'));
+    expect(q17.explanationHindi, contains('21 indicators नहीं'));
+
+    final q18 = sr14.singleWhere((item) => item.questionNumber == 18);
+    expect(q18.explanationHindi, contains('एड्रियाटिक सागर'));
+    expect(q18.explanationHindi, contains('rmets.org'));
+
+    final q20 = sr14.singleWhere((item) => item.questionNumber == 20);
+    expect(q20.explanationHindi, contains('84,696 हजार'));
+    expect(q20.explanationHindi, contains('un.org'));
+  });
+
 }
