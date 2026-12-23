@@ -631,27 +631,54 @@ def integrate_loader_and_tests():
 
 """
         s=s.replace(load_anchor,new_load+load_anchor)
-    all_anchor="""      ...sr15GkRows,
-      ...sr8SubjectRows,"""
-    if all_anchor not in s:
-        # insert after existing sr12/sr15 candidate aggregation by locating sr8SubjectRows aggregate.
-        needle="      ...sr8SubjectRows,"
-        if needle not in s: raise RuntimeError("aggregation anchor not found")
-        s=s.replace(needle,"      ...sr13GkRows,\n      ...sr14GkRows,\n"+needle,1)
-    # Generalize helper defaults to preserve existing SR-11/12/15 and allow SR13/14.
-    method_start=s.index("  static Future<List<LocalPreviousPaperCandidate>> _readSeriesGkAsset(")
-    method_end=s.index("\n  }\n",method_start)+5
-    method=s[method_start:method_end]
-    method=method.replace("required String sourcePathPrefix,\n  }) async {","required String sourcePathPrefix,\n    int expectedCount = 40,\n    int expectedMaxQuestionNumber = 40,\n    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',\n    Set<int> excludedQuestionNumbers = const <int>{},\n  }) async {")
-    method=method.replace("decoded['candidate_count'] != 40","decoded['candidate_count'] != expectedCount")
-    method=method.replace("rows.length != 40","rows.length != expectedCount")
-    method=method.replace("rows.map((item) => item.candidateId).toSet().length != 40","rows.map((item) => item.candidateId).toSet().length != expectedCount")
-    method=method.replace("numbers.length != 40","numbers.length != expectedCount")
-    method=method.replace("item.questionNumber > 40","item.questionNumber > expectedMaxQuestionNumber")
-    method=method.replace("item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28'","item.answerKeyStatus != answerKeyStatus")
-    method=method.replace("if (rows.length != expectedCount ||","final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\n    if (rows.length != expectedCount ||")
-    method=method.replace("numbers.length != expectedCount ||","numbers.length != expectedCount ||\n        numbers.difference(expectedNumbers).isNotEmpty ||\n        expectedNumbers.difference(numbers).isNotEmpty ||")
-    s=s[:method_start]+method+s[method_end:]
+    # Ensure the SR13/SR14 candidates occur exactly once in the aggregate list.
+    all_start = s.index("    final allRows = <LocalPreviousPaperCandidate>[")
+    all_end = s.index("    ];", all_start)
+    aggregate = s[all_start:all_end]
+    if "...sr13GkRows" not in aggregate:
+        aggregate = aggregate.replace(
+            "      ...sr15GkRows,",
+            "      ...sr15GkRows,\\n      ...sr13GkRows,\\n      ...sr14GkRows,",
+        )
+        s = s[:all_start] + aggregate + s[all_end:]
+
+    # Generalize the GK asset validator once. Subsequent importer runs must be
+    # idempotent: don't add repeated declarations/comparisons to the Dart helper.
+    method_start = s.index("  static Future<List<LocalPreviousPaperCandidate>> _readSeriesGkAsset(")
+    method_end = s.index("\\n  }\\n", method_start) + 5
+    method = s[method_start:method_end]
+    if "int expectedMaxQuestionNumber = 40" not in method:
+        method = method.replace(
+            "required String sourcePathPrefix,\\n  }) async {",
+            "required String sourcePathPrefix,\\n    int expectedCount = 40,\\n"
+            "    int expectedMaxQuestionNumber = 40,\\n"
+            "    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',\\n"
+            "    Set<int> excludedQuestionNumbers = const <int>{},\\n  }) async {",
+        )
+        method = method.replace("decoded['candidate_count'] != 40", "decoded['candidate_count'] != expectedCount")
+        method = method.replace("rows.length != 40", "rows.length != expectedCount")
+        method = method.replace("rows.map((item) => item.candidateId).toSet().length != 40", "rows.map((item) => item.candidateId).toSet().length != expectedCount")
+        method = method.replace("numbers.length != 40", "numbers.length != expectedCount")
+        method = method.replace("item.questionNumber > 40", "item.questionNumber > expectedMaxQuestionNumber")
+        method = method.replace(
+            "item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28'",
+            "item.answerKeyStatus != answerKeyStatus",
+        )
+        method = method.replace(
+            "if (rows.length != expectedCount ||",
+            "final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\\n    if (rows.length != expectedCount ||",
+        )
+        method = method.replace(
+            "numbers.length != expectedCount ||",
+            "numbers.length != expectedCount ||\\n        numbers.difference(expectedNumbers).isNotEmpty ||\\n        expectedNumbers.difference(numbers).isNotEmpty ||",
+        )
+    expected_decl = "    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);\\n"
+    while expected_decl + expected_decl in method:
+        method = method.replace(expected_decl + expected_decl, expected_decl)
+    expected_pair = "        numbers.difference(expectedNumbers).isNotEmpty ||\\n        expectedNumbers.difference(numbers).isNotEmpty ||\\n"
+    while expected_pair + expected_pair in method:
+        method = method.replace(expected_pair + expected_pair, expected_pair)
+    s = s[:method_start] + method + s[method_end:]
     LOADER.write_text(s,encoding="utf-8")
 
     p=PUBSPEC.read_text(encoding="utf-8")
