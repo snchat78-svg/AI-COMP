@@ -1150,4 +1150,21 @@ void main() {
     expect(chemistry.any((item) => item.questionNumber == 57), isFalse);
   });
 
+  test('SR-11, SR-12 and SR-15 GK Q9 option 3 matches the original page transcription', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    for (final source in const <String>['SR-11', 'SR-12', 'SR-15']) {
+      final item = items.singleWhere(
+        (candidate) => candidate.candidateId == 'GK20DEC26-$source-Q009',
+      );
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi[2].text, 'जूतियां');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
