@@ -135,6 +135,7 @@ NEW_TAXONOMY = {
  "भारत सामान्य अध्ययन": {
   "भारत की राजव्यवस्था एवं संविधान": [
    ("संविधान एवं संवैधानिक प्रावधान","indian_polity_constitution"),
+   ("आपदा प्रबंधन एवं आपदा प्राधिकरण","indian_governance_disaster_management"),
    ("संवैधानिक संस्थाएँ एवं निर्वाचन","indian_polity_constitutional_bodies"),
    ("न्यायपालिका एवं न्यायिक प्रक्रिया","indian_polity_judiciary"),
   ],
@@ -216,10 +217,14 @@ def C(suffix): return "catalog."+suffix
 
 def map_question(sid, qn, stem):
     t=norm(stem)
+    # SR-14 Q49 is India current-affairs, not education psychology.
+    if sid=="sr14" and qn==49:
+        return "भारत सामान्य अध्ययन","समसामयिक घटनाएँ एवं विविध","सामान्य अध्ययन — अन्य",C("indian_general_studies_misc")
     # Educational Psychology: SR-14's dedicated education-psychology section.
     if sid=="sr14" and 46<=qn<=66:
-        if re.search(r"कोहलबर्ग|नैतिक|मनो-सामाजिक|नैतिक आचरण",t): return "शैक्षिक मनोविज्ञान","प्रेरणा, संवेग एवं नैतिक विकास","नैतिक एवं सामाजिक विकास",C("educational_psychology_moral_social_development")
         if re.search(r"फ्रायड|व्यक्तित्व|शीलगुण",t): return "शैक्षिक मनोविज्ञान","बुद्धि, सृजनात्मकता एवं व्यक्तित्व","व्यक्तित्व एवं व्यक्तित्व सिद्धांत",C("educational_psychology_personality")
+        if re.search(r"मनो-सामाजिक प्रेरक|उपलब्धि की आवश्यकता|संबद्धता की आवश्यकता|प्रेरणा",t): return "शैक्षिक मनोविज्ञान","प्रेरणा, संवेग एवं नैतिक विकास","प्रेरणा एवं अभिप्रेरक",C("educational_psychology_motivation")
+        if re.search(r"कोहलबर्ग|नैतिक विकास|नैतिक आचरण|नैतिक निर्णय",t): return "शैक्षिक मनोविज्ञान","प्रेरणा, संवेग एवं नैतिक विकास","नैतिक एवं सामाजिक विकास",C("educational_psychology_moral_social_development")
         if re.search(r"संवेग|भावना|भावनाओं",t): return "शैक्षिक मनोविज्ञान","प्रेरणा, संवेग एवं नैतिक विकास","संवेग एवं संवेगात्मक बुद्धिमत्ता",C("educational_psychology_emotions")
         if re.search(r"प्रेरणा|प्रेरक|उपलब्धि",t): return "शैक्षिक मनोविज्ञान","प्रेरणा, संवेग एवं नैतिक विकास","प्रेरणा एवं अभिप्रेरक",C("educational_psychology_motivation")
         if re.search(r"गार्डनर|बुद्धिमत्ता|बुद्धि",t): return "शैक्षिक मनोविज्ञान","बुद्धि, सृजनात्मकता एवं व्यक्तित्व","बुद्धि एवं बहुबुद्धि सिद्धांत",C("educational_psychology_intelligence")
@@ -302,11 +307,11 @@ def map_question(sid, qn, stem):
       ("sr13",22): ("भारत सामान्य अध्ययन","भारत की राजव्यवस्था एवं संविधान","न्यायपालिका एवं न्यायिक प्रक्रिया",C("indian_polity_judiciary")),
       ("sr13",23): ("भारत सामान्य अध्ययन","भारत की राजव्यवस्था एवं संविधान","संविधान एवं संवैधानिक प्रावधान",C("indian_polity_constitution")),
       ("sr13",25): ("राजस्थान राजव्यवस्था एवं प्रशासन","राज्य सरकार","राज्य विधानमंडल",C("rajasthan_polity_and_administration_state_government_state_legislature")),
-      ("sr13",27): ("भारत सामान्य अध्ययन","भारत की राजव्यवस्था एवं संविधान","संविधान एवं संवैधानिक प्रावधान",C("indian_polity_constitution")),
+      ("sr13",27): ("भारत सामान्य अध्ययन","भारत की राजव्यवस्था एवं संविधान","आपदा प्रबंधन एवं आपदा प्राधिकरण",C("indian_governance_disaster_management")),
       ("sr13",28): ("राजस्थान राजव्यवस्था एवं प्रशासन","राज्य सरकार","मुख्यमंत्री एवं मंत्रिपरिषद",C("rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers")),
       ("sr13",30): ("राजस्थान राजव्यवस्था एवं प्रशासन","स्थानीय स्वशासन","नगर निगम एवं नगर परिषद",C("rajasthan_polity_and_administration_local_self_government_municipal_corporation_and_council")),
       ("sr13",32): ("राजस्थान राजव्यवस्था एवं प्रशासन","संवैधानिक एवं वैधानिक निकाय","लोकायुक्त",C("rajasthan_polity_and_administration_constitutional_and_statutory_bodies_lokayukta")),
-      ("sr13",39): ("राजस्थान कला एवं संस्कृति","लोक नृत्य एवं संगीत","अन्य लोक नृत्य",C("rajasthan_art_and_culture_folk_dance_and_music_other_folk_dances")),
+      ("sr13",39): ("राजस्थान कला एवं संस्कृति","लोक नृत्य एवं संगीत","राजस्थान के लोकगीत",C("rajasthan_art_and_culture_folk_dance_and_music_folk_songs")),
       ("sr13",41): ("राजस्थान भूगोल","झीलें, बाँध एवं नहरें","भूजल संरक्षण एवं जल जीवन मिशन",C("rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jivan")),
       ("sr13",43): ("राजस्थान कला एवं संस्कृति","महत्वपूर्ण पर्यटन स्थल","जिलावार पर्यटन स्थल",C("rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places")),
       ("sr13",63): ("राजस्थान अर्थव्यवस्था","कृषि एवं पशुपालन","कृषि एवं पशुपालक कल्याण योजनाएँ",C("rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes")),
@@ -325,6 +330,7 @@ def map_question(sid, qn, stem):
       ("sr14",19): ("भारत सामान्य अध्ययन","भारतीय अर्थव्यवस्था एवं कृषि","राष्ट्रीय अर्थव्यवस्था, बजट एवं वित्त",C("indian_economy_budget")),
       ("sr14",21): ("भारत सामान्य अध्ययन","पर्यावरण एवं जैव-विविधता","पर्यावरण कानून, जलवायु एवं प्रदूषण",C("indian_environment_laws_climate")),
       ("sr14",49): ("भारत सामान्य अध्ययन","समसामयिक घटनाएँ एवं विविध","सामान्य अध्ययन — अन्य",C("indian_general_studies_misc")),
+      ("sr14",90): ("राजस्थान कला एवं संस्कृति","मेले एवं त्योहार","अन्य प्रमुख मेले",C("rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs")),
       ("sr14",60): ("शैक्षिक मनोविज्ञान","प्रेरणा, संवेग एवं नैतिक विकास","प्रेरणा एवं अभिप्रेरक",C("educational_psychology_motivation")),
       ("sr14",62): ("शैक्षिक मनोविज्ञान","अधिगम एवं विकास","बाल विकास एवं विकासात्मक सिद्धांत",C("educational_psychology_child_development")),
       ("sr14",73): ("राजस्थान कला एवं संस्कृति","लोक नृत्य एवं संगीत","अन्य लोक नृत्य",C("rajasthan_art_and_culture_folk_dance_and_music_other_folk_dances")),
