@@ -944,10 +944,39 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(333));
+    expect(english, hasLength(453));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
+  });
+
+
+  test('SR-11, SR-12 and SR-15 common GK Q1-Q40 load as source-linked Hindi candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    for (final source in const <String>[
+      'SR-11',
+      'SR-12',
+      'SR-15',
+    ]) {
+      final rows = items
+          .where((item) => item.candidateId.startsWith('GK20DEC26-$source-Q'))
+          .toList();
+      expect(rows, hasLength(40), reason: source);
+      expect(rows.map((item) => item.questionNumber).toSet(), hasLength(40));
+      expect(rows.every((item) => item.questionTextHindi.isNotEmpty), isTrue);
+      expect(rows.every((item) => item.optionsHindi.length == 4), isTrue);
+      expect(rows.every((item) =>
+          item.optionsHindi.every((option) => option.text.isNotEmpty)), isTrue);
+      expect(rows.every((item) => item.answerInHindi.isNotEmpty), isTrue);
+      expect(rows.every((item) => item.explanationHindi?.isNotEmpty == true), isTrue);
+      expect(rows.every((item) =>
+          item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28'), isTrue);
+      expect(rows.every((item) =>
+          item.reviewStatus == 'NEEDS_REVIEW' &&
+          item.previousYearPaperLane ==
+              'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+          item.liveDatabaseWrite == false), isTrue);
+    }
   });
 
   test('topic filter does not assign unrelated old questions to cenotaphs and chhatris', () async {
