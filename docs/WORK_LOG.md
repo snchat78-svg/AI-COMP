@@ -938,3 +938,16 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Current GK batch remains 318 candidate appearances. The 330 specialist Ayurveda questions in SR-11/12/15 Q41–Q150 remain outside the requested GK/Hindi/English/Science subject scope; do not mix them into GK.
 
 **Resume next:** verify current-main CI runs; correct any remaining Flutter issue. Then continue page-level Hindi transcription and topic mapping review in the existing 318 candidates, and only promote candidates after reviewer approval. No PDF re-extraction.
+
+
+### 2026-12-23 — SR-11 to SR-15 topic/subtopic mapping correction
+
+- Audited all 318 Previous Exam candidates against `apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json` (311 canonical concepts) and the paper tracker.
+- Corrected 26 question appearances with a better existing canonical concept/subject/topic/subtopic assignment; normalized 3 additional SR-13 subtopic labels to exact catalogue names. No new concept IDs or taxonomy groups were created.
+- Examples: SR-13 Q14 → Cement Industry; Q42/Q49 → Rajasthan Export Commodities; Q57 → Indian Science / Biology & Health; Q78 → historical land classification and revenue; Q82 → Rajasthan historians and historical texts; SR-14 Q4 → Women & Child Commission; Q9 → Rajasthan High Court; Q10 → citizen services; Q14 → urban development/housing; Q80 → Marwar with Mewar cross-reference.
+- Added SR-14 Q80's Mewar related-concept cross-reference; existing concept-based Previous Exam retrieval can surface the one question in both Marwar and Mewar without duplicating the paper appearance.
+- Re-audit result: **318/318 source appearances have unique IDs, all 318 concept IDs resolve in the offline catalogue, all 318 subject/topic/subtopic labels exactly match their canonical catalogue entry, and all 318 tracker rows match the app JSON.** The candidates use 104 concepts across seven subject labels.
+- Added Flutter regression assertions for corrected assignments and the Marwar–Mewar related-topic retrieval. The latest Flutter CI on the mapping implementation SHA `db9deabb` and backend CI for current main were still running at log time; do not claim green until completed.
+- Every candidate remains `NEEDS_REVIEW` / candidate-only, `live_database_write=false`; this was a taxonomy alignment audit, not an independent factual/page-image review or verified-history promotion.
+
+**Resume next:** verify latest Actions results; then continue human/page-image transcription and answer/topic reviewer workflow. Do not re-extract the five source PDFs. The 330 Ayush specialist subject questions remain outside this GK intake.
