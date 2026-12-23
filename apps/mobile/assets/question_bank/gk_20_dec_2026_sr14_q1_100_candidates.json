@@ -5227,8 +5227,8 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "learner_display_status": "REVIEW_PENDING_OFFICIAL_KEY",
-      "answer_review_flag": "",
-      "explanation_hi": "💡 व्याख्या 👉 सही उत्तर (C) बेणेश्वर मेला – माघ अमावस्या • बेणेश्वर मेला (डूंगरपुर, सोम-माही-जाखम संगम) माघ पूर्णिमा को भरता है, अमावस्या को नहीं। • बाणगंगा (विराटनगर) — वैशाख पूर्णिमा ✔; डिग्गी कल्याणजी (टोंक) — श्रावण अमावस्या ✔; तेजाजी (परबतसर) — भाद्रपद शुक्ल दशमी ✔",
+      "answer_review_flag": "RPSC_MODEL_KEY_MATCHED; HINDI_REFERENCE_EXPLANATION_CONTRADICTS_SELECTED_OPTION; MANUAL_REVIEW_REQUIRED",
+      "explanation_hi": "RPSC model answer key के अनुसार सही उत्तर विकल्प 3 है: बेणेश्वर मेला – माघ अमावस्या। उपलब्ध हिन्दी संदर्भ-व्याख्या में इसी मेले की तिथि को विकल्प से अलग बताया गया है; अंतिम learner display से पहले आधिकारिक मेला-स्रोत और model key का स्वतंत्र मिलान आवश्यक है।",
       "answer_review_status": "OFFICIAL_KEY_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_TRANSCRIBED; PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING",
       "source_provenance": "USER_REPOSITORY_PDF; OCR_PAGE_LOCATOR; HINDI_REFERENCE; RPSC_ANSWER_KEY"
