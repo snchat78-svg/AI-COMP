@@ -58,7 +58,7 @@ jobs:
           sources = [
               ("SR-11", Path("docs/sources/11. gk RPSC 20 dec 26.pdf")),
               ("SR-12", Path("docs/sources/12.gk RPSC 20 Dec 26.pdf")),
-              ("SR-13", Path("docs/sources/13. gk rpsc 20 dec 2026.pdf")),
+              ("SR-13", Path("docs/sources/13. gk rpsc 20 Dec 2026.pdf")),
               ("SR-14", Path("docs/sources/14. gk RPSC 20 dec26.pdf")),
               ("SR-15", Path("docs/sources/15. gk RPSC 20dec 26.pdf")),
           ]
