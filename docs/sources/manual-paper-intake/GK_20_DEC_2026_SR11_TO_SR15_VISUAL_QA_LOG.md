@@ -95,9 +95,18 @@
 - Q11–Q20 correction already logged above: Q12 source options include `-1.66` and `-2.09`; both negative signs restored in JSON/tracker/answer display. All 20 rows across Q11–Q30 remain review pending.
 - Every SR-13 row remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. Official key match does not itself verify explanations or topic assignment.
 
+
+
+## Completed batch: SR-13 GK Q32–Q40 (Q31 deleted)
+
+- Scope: SR-13 Q32–Q40; visually checked source pages 11–14 (Q32 p.11, Q33–Q35 p.12, Q36–Q38 p.13, Q39–Q40 p.14). All nine source Hindi stems and four substantive answer choices match the original print; no correction was needed in this batch.
+- Q31 is intentionally excluded because the RPSC final key marks Q31 as deleted (`*`). Candidate data remains correctly at 98 questions and does not contain SR-13 Q31.
+- RPSC official final key Q32–Q40 option sequence **1, 3, 3, 1, 2, 2, 1, 4, 3** matches the candidate model-key sequence. Added a regression test for these nine entries and explicit Q31 exclusion.
+- Q32–Q40 remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. This page/key audit is not approval of explanations or topic mapping.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q32–Q40**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q41–Q50**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
