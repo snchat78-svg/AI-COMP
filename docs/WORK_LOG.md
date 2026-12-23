@@ -1053,3 +1053,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Prior Flutter failure traced to bundle-relative asset path mismatch was addressed in SR-11/12/15 Q31 JSON; newest Flutter run should be checked after all recent commits before concluding.
 
 **Exact resume point:** continue **SR-13 GK Q51–Q60** from source page renders and official final key. Inspect each Hindi stem/four choices/page locator, correct only proven issues, sync tracker/tests and update checkpoint. Q31 remains deleted and excluded. Do not redo SR-13 Q1–Q50 or SR-11/12/15 Q1–Q40.
+
+
+### 2026-12-23 — SR-13 GK Q51–Q80 source QA and explanation fixes
+
+- **Q51–Q60:** visual source review on PDF pp.17–19. Fixed Q54 stem `दीर्घकाली` → `दीर्घकालिक` and option1 `वूचेरेरिया बैंक्रोफ्टाई` → source print `वुचेरेरिया बैंक्रॉफ्टाई`; corrected answer/explanation and tracker. Official RPSC key sequence `1,4,3,1,2,3,1,1,4,2` matches; regression test added.
+- **Q61–Q70:** visual source review on PDF pp.19–22. No stem/option corrections. Fixed Q66 explanation conflict (answer `12.02%`, not 10.02%; Rajasthan Finance Dept Economic Review source linked) and Q69 explanation conflict (Under-23 head coach Renu Yadav; Deepali Sharma was Under-15; 01-Aug-2025 report linked). Official key sequence `3,1,3,4,1,2,1,1,4,1` matches; regression test added.
+- **Q71–Q80:** visual source review on PDF pp.23–26. No stem/option corrections. Fixed Q73 explanation to state I Creative Minds (not My Creative World); First India News dated 30-07-2025 confirms the organizer. Official key sequence `3,3,2,1,4,1,2,2,4,3` matches; regression test added.
+- Full SR-13 visual review is complete through Q80, excluding deleted Q31. Q88 is also deleted by the final key and remains absent. Earlier verified corrections remain: Q10 `कालितीर`; Q12 negative values `-1.66` and `-2.09`; Q43 UNESCO explanation.
+- All reviewed candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no answer rows promoted to learner Previous Exam/Quiz and no production database writes.
+- CI: recent Actions for current main head must be checked; backend suite has passed on recent snapshots; Flutter workflow after Q31 bundle-relative asset fix still needs exact current-head conclusion. Do not claim a signed/distributable APK without a separate verified signing run.
+
+**Exact resume point:** continue **SR-13 GK Q81–Q87, then Q89–Q90**. Q88 is deleted by RPSC final key and must not be added. Inspect source PDF pages (candidate locator says Q81 likely p.26, Q82–Q83 p.26; confirm each asset page), compare all Hindi stems/four content options and official-key values, correct proven discrepancies, update tests/QA log. Then Q91–Q100. After SR-13 completes, proceed SR-14 Q1–Q10. Do not recheck Q1–Q80 or re-extract candidate text.
