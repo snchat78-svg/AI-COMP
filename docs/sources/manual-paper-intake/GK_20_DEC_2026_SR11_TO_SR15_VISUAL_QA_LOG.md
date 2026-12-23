@@ -104,9 +104,19 @@
 - RPSC official final key Q32–Q40 option sequence **1, 3, 3, 1, 2, 2, 1, 4, 3** matches the candidate model-key sequence. Added a regression test for these nine entries and explicit Q31 exclusion.
 - Q32–Q40 remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. This page/key audit is not approval of explanations or topic mapping.
 
+
+
+## Completed batch: SR-13 GK Q41–Q50
+
+- Scope: SR-13 Q41–Q50; visually checked source PDF pages 14–17 (Q41 p.14, Q42–Q44 p.15, Q45–Q49 p.16, Q50 p.17). All ten Hindi stems and four substantive choices match the original pages; paper's fifth “अनुत्तरित प्रश्न” response is not a substantive MCQ option.
+- No question-stem/option transcription correction was required in Q41–Q50. Candidate page references remain as shown above.
+- Found and corrected a non-transcription explanation contradiction in Q43. The old explanation said “A,C,D” but then incorrectly claimed the final key counted only A,C. UNESCO World Heritage Centre's official records establish that Gagron, Ranthambore, Kumbhalgarh and Jaisalmer are members of “Hill Forts of Rajasthan”; Jaipur City and Jantar Mantar are separately listed UNESCO properties. The explanation now correctly supports option 3 (A,C,D), with links to official UNESCO pages: https://whc.unesco.org/en/list/247/, https://whc.unesco.org/en/list/1605/, https://whc.unesco.org/en/list/1338/.
+- Matched Q41–Q50 model-key numbers against RPSC official final key (03-12-2025): **4, 3, 3, 4, 1, 1, 2, 2, 4, 2**. All ten match. Added Flutter regression test for the key sequence and Q43 explanation's inclusion of Kumbhalgarh/Jaisalmer and Jantar Mantar, and absence of contradictory text.
+- All ten candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no live write or learner-bank/Quiz promotion.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q41–Q50**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q51–Q60**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
