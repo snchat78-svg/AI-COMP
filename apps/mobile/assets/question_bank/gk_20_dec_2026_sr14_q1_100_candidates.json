@@ -189,12 +189,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-14-Q004",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
+      "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_commissions_for_women_and_children",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
-      "canonical_topic": "राज्य प्रशासन एवं जनसेवाएँ",
-      "canonical_subtopic": "प्रशासनिक संस्थाएँ, सेवाएँ एवं राज्य पहल",
+      "canonical_topic": "राजस्थान के राज्य स्तरीय संस्थान",
+      "canonical_subtopic": "महिला एवं बाल आयोग",
       "question_number": 4,
       "question_text_hi": "निम्नलिखित में से किस आधार पर राज्य सरकार द्वारा राजस्थान राज्य महिला आयोग की अध्यक्ष को उनके पद से नहीं हटाया जा सकता है ?",
       "options_hi": [
@@ -479,12 +479,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-14-Q009",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
-      "canonical_topic": "राज्य प्रशासन एवं जनसेवाएँ",
-      "canonical_subtopic": "प्रशासनिक संस्थाएँ, सेवाएँ एवं राज्य पहल",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राजस्थान उच्च न्यायालय",
       "question_number": 9,
       "question_text_hi": "राजस्थान राज्य विधिक सेवा प्राधिकरण के मुख्य संरक्षक निम्नलिखित में से कौन है ?",
       "options_hi": [
@@ -537,12 +537,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-14-Q010",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_rti_and_citizen_services",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
-      "canonical_topic": "राज्य सरकार",
-      "canonical_subtopic": "राज्यपाल एवं राज्य कार्यपालिका",
+      "canonical_topic": "प्रशासन एवं कानून",
+      "canonical_subtopic": "सूचना का अधिकार एवं नागरिक सेवाएँ",
       "question_number": 10,
       "question_text_hi": "व्हाट्सएप चैटबॉट 'समाधान साथी' से सम्बन्धित निम्नलिखित कथनों पर विचार कीजिए : (I) इसे राजस्थान के मुख्यमंत्री द्वारा 11 मई, 2026 को प्रारंभ किया गया । (II) यह छात्रवृत्ति और पेन्शन दोनों ही प्रमुख सेवाओं के लिए एक एकीकृत डिजिटल मंच के रूप में कार्य करता है । सही उत्तर का चयन कीजिए :",
       "options_hi": [
@@ -595,12 +595,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-14-Q011",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
       "related_concept_ids": [],
       "related_topics": [],
-      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
-      "canonical_topic": "राज्य प्रशासन एवं जनसेवाएँ",
-      "canonical_subtopic": "प्रशासनिक संस्थाएँ, सेवाएँ एवं राज्य पहल",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
       "question_number": 11,
       "question_text_hi": "ज्ञान भारतम मिशन राजस्थान में नोडल विभाग तथा राज्य नोडल अधिकारी क्रमशः नियुक्त किया गया है :",
       "options_hi": [
@@ -769,12 +769,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-14-Q014",
-      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing",
       "related_concept_ids": [],
       "related_topics": [],
-      "canonical_subject": "राजस्थान भूगोल",
-      "canonical_topic": "झीलें, बाँध एवं नहरें",
-      "canonical_subtopic": "भूजल संरक्षण एवं जल जीवन मिशन",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "नगरीय विकास एवं आवासन",
       "question_number": 14,
       "question_text_hi": "राजस्थान के बजट 2026-27 के अनुसार, भिवाड़ी में जल भराव की समस्या के निराकरण के लिए किस-किस के सहयोग से कार्य करवाना प्रस्तावित है ?",
       "options_hi": [
@@ -827,12 +827,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-14-Q015",
-      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
       "canonical_topic": "राज्य सरकार",
-      "canonical_subtopic": "राज्यपाल एवं राज्य कार्यपालिका",
+      "canonical_subtopic": "मुख्यमंत्री एवं मंत्रिपरिषद",
       "question_number": 15,
       "question_text_hi": "अप्रैल 2026 में 'लोक सेवा दिवस' के अवसर पर प्रदान किए गए 'मुख्यमंत्री उत्कृष्टता पुरस्कार' की श्रेणी के साथ निम्नलिखित में से कौन सा संयोजन सही सुमेलित है ?",
       "options_hi": [
@@ -3906,7 +3906,7 @@
       "related_topics": [],
       "canonical_subject": "राजस्थान अर्थव्यवस्था",
       "canonical_topic": "कृषि एवं पशुपालन",
-      "canonical_subtopic": "पशुपालन एवं पशुधन",
+      "canonical_subtopic": "पशुपालन",
       "question_number": 68,
       "question_text_hi": "राजस्थान में पाई जाने वाली भेड़ों के नस्ल के सही समूह की पहचान कीजिए ।",
       "options_hi": [
@@ -4254,7 +4254,7 @@
       "related_topics": [],
       "canonical_subject": "राजस्थान अर्थव्यवस्था",
       "canonical_topic": "कृषि एवं पशुपालन",
-      "canonical_subtopic": "पशुपालन एवं पशुधन",
+      "canonical_subtopic": "पशुपालन",
       "question_number": 74,
       "question_text_hi": "वर्ष 2024-25 में राष्ट्रीय दुग्ध उत्पादन में राजस्थान का योगदान कितना था ?",
       "options_hi": [
@@ -4370,7 +4370,7 @@
       "related_topics": [],
       "canonical_subject": "राजस्थान भूगोल",
       "canonical_topic": "जलवायु एवं पर्यावरण",
-      "canonical_subtopic": "प्राकृतिक वनस्पति एवं संरक्षित क्षेत्र",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
       "question_number": 76,
       "question_text_hi": "भारत वन स्थिति रिपोर्ट-2023 के अनुसार, राजस्थान में अत्यंत सघन वन (VDF) के अंतर्गत कितना क्षेत्र (वर्ग किमी) सम्मिलित है ?",
       "options_hi": [
@@ -4486,7 +4486,7 @@
       "related_topics": [],
       "canonical_subject": "राजस्थान इतिहास",
       "canonical_topic": "मध्यकालीन राजस्थान",
-      "canonical_subtopic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "प्रारंभिक मुस्लिम आक्रमण एवं प्रतिरोध",
       "question_number": 78,
       "question_text_hi": "सुल्तान गयासुद्दीन बलबन द्वारा चित्तौड़ पर किये गये आक्रमण को मेवाड़ के किन प्रमुखों ने मिलकर विफल कर दिया था ?",
       "options_hi": [
@@ -4597,12 +4597,22 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-14-Q080",
-      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
-      "related_concept_ids": [],
-      "related_topics": [],
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_marwar",
+      "related_concept_ids": [
+        "catalog.rajasthan_history_medieval_rajasthan_mewar"
+      ],
+      "related_topics": [
+        {
+          "concept_id": "catalog.rajasthan_history_medieval_rajasthan_mewar",
+          "label": "मेवाड़",
+          "subject": "राजस्थान इतिहास",
+          "topic": "मध्यकालीन राजस्थान",
+          "subtopic": "मेवाड़"
+        }
+      ],
       "canonical_subject": "राजस्थान इतिहास",
       "canonical_topic": "मध्यकालीन राजस्थान",
-      "canonical_subtopic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "मारवाड़",
       "question_number": 80,
       "question_text_hi": "मारवाड़ में अजीत सिंह को उत्तराधिकारी बनाने के लिए औरंगजेब के विरुद्ध किस राजपूत शक्ति ने राठौड़ों का साथ दिया ?",
       "options_hi": [
