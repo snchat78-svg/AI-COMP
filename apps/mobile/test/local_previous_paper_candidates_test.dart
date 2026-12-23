@@ -1372,4 +1372,34 @@ void main() {
     );
   });
 
+  test('SR-13 GK Q1-Q10 source spelling and RPSC official final key match', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-13-Q') &&
+            item.questionNumber >= 1 &&
+            item.questionNumber <= 10)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[1, 3, 1, 2, 3, 2, 1, 3, 3, 4];
+
+    expect(sr13, hasLength(10));
+    expect(
+      sr13.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    final q10 = sr13.singleWhere((item) => item.questionNumber == 10);
+    expect(q10.questionTextHindi, contains('B. कालितीर'));
+    expect(q10.questionTextHindi, isNot(contains('B. कालीतीर')));
+    for (final item in sr13) {
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
