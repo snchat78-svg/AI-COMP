@@ -127,9 +127,17 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
       throw const FormatException('राजस्थान offline study data का प्रारूप सही नहीं है।');
     }
 
-    final subjects = (catalogueRaw['subjects'] as List)
+    final allCatalogueSubjects = (catalogueRaw['subjects'] as List)
         .whereType<Map>()
         .map((row) => Map<String, dynamic>.from(row))
+        .toList(growable: false);
+    // The offline Rajasthan study-space retains its five Rajasthan subjects.
+    // India GS and Educational Psychology are additional Previous Paper taxonomies.
+    final subjects = allCatalogueSubjects
+        .where((row) => !const <String>{
+              'भारत सामान्य अध्ययन',
+              'शैक्षिक मनोविज्ञान',
+            }.contains(row['subject_label']))
         .toList(growable: false);
     // Keep every bundled Class X Part 2 chapter in the same offline dataset so topic/subtopic filtering sees its questions.
     final questions = <Map<String, dynamic>>[
@@ -180,7 +188,7 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
           .map((row) => Map<String, dynamic>.from(row)),
     ];
 
-    final catalogueConceptIds = subjects
+    final catalogueConceptIds = allCatalogueSubjects
         .expand((subject) => (subject['topic_groups'] as List))
         .expand((group) => (group as Map)['subtopics'] as List)
         .map((subtopic) => (subtopic as Map)['concept_id'] as String)
