@@ -1413,3 +1413,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Source image artifact #17637517528 expires 2026-12-30 07:17 UTC. If it has expired at the next session, rerender only the required page images from the PDFs stored in `docs/sources/`; do not rerun text extraction or rebuild existing candidates.
 
 **NEXT ACTION — exact:** continue **SR-11/SR-12/SR-15 GK Q31–Q40** sequential visual/page review and per-paper key checks. Do not repeat Q1–Q30. Then process SR-13 and SR-14 independently.
+
+
+## 2026-12-23 — latest exact continuation: SR-11/12/15 common GK Q1–Q40 complete
+
+- Completed original-page visual QA for shared GK Q1–Q40 across SR-11/SR-12/SR-15: **120 paper appearances / 40 common stems**. The checked pages span 1–16. Each source-specific scan variation and page continuation was checked; exact details are recorded in docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md.
+- Source transcription corrections in the three candidate assets/tracker: Q9 जूतियां; Q11 कन्दौरा; Q13 exact choices खेतों / बस्तियां / जाड़या / केलड़ी; Q14 source-faithful stem; Q15 मानी जाती है? and लौहार; Q26 सिरवसा; Q29 तलवाड़ा (झील) – बीकानेर (जिला); Q30 preserves source माजय with English Mazam; Q31 printed map-based stem and options; Q32/Q33/Q34/Q35/Q36 source wording/options; Q38 गंगानगर rather than श्रीगंगानगर.
+- Fixed Q31's missing offline diagram: added source-cropped WebP, candidate JSON image references, optional image-asset field in the local candidate parser, question-card image rendering and pubspec bundle inclusion. Tests assert Q31's image and source text.
+- SR-11 Q1–Q40 answer option sequence has been checked against the RPSC official final answer key dated 28-10-2026, in four ten-question test blocks. SR-12 and SR-15 paper-specific answer key reconciliation remains pending; keep their JSON states pending.
+- All 318 batch candidates remain NEEDS_REVIEW, CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM, live_database_write=false. Visual proofread does not itself authorize verified learner bank/Quiz promotion or live DB write.
+- Existing rendered-page artifact #17637517528 expires 2026-12-30 07:17 UTC. For later paper batches, if needed use the existing artifact page renders; after expiry rerender required pages from PDFs already stored in GitHub. Do not repeat text extraction or candidate generation.
+
+**NEXT ACTION — exact:** start **SR-13 GK Q1–Q10**. Read original source page image(s), compare every Hindi stem and four options with the existing 98 SR-13 candidate asset, compare keyed options with its official final answer key, correct only proven discrepancies, update tracker and add regression assertions. Then continue SR-13 Q11–Q20 and consecutive blocks through Q100, excluding deleted Q31 and Q88. After SR-13, do SR-14 Q1–Q10 and consecutive blocks. Do not revisit the completed common GK Q1–Q40 for SR-11/12/15 unless a concrete new issue appears. Ayush specialist questions remain out of this GK scope.
