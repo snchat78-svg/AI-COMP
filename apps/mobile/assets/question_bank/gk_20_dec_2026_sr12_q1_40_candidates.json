@@ -625,7 +625,7 @@
       "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
       "canonical_subtopic": "आभूषण एवं पारंपरिक शिल्प",
       "question_number": 11,
-      "question_text_hi": "निम्नलिखित आभूषणों का उन्हें धारण किए जाने वाले अंगों से मिलान कीजिए: A. बारी, B. गजरा, C. कन्दोरा, D. लंगर; I. पाँव, II. कमर, III. हाथ, IV. नाक।",
+      "question_text_hi": "निम्नलिखित आभूषणों का उन्हें धारण किए जाने वाले अंगों से मिलान कीजिए: A. बारी, B. गजरा, C. कन्दौरा, D. लंगर; I. पाँव, II. कमर, III. हाथ, IV. नाक।",
       "options_hi": [
         {
           "key": "1",
@@ -751,15 +751,15 @@
       "options_hi": [
         {
           "key": "1",
-          "text": "खेत"
+          "text": "खेतों"
         },
         {
           "key": "2",
-          "text": "बस्ती / आवासीय समूह"
+          "text": "बस्तियां"
         },
         {
           "key": "3",
-          "text": "जाड़िया"
+          "text": "जाड़या"
         },
         {
           "key": "4",
@@ -767,7 +767,7 @@
         }
       ],
       "model_key_option_number": 2,
-      "answer_in_hindi": "विकल्प 2 — बस्ती / आवासीय समूह",
+      "answer_in_hindi": "विकल्प 2 — बस्तियां",
       "answer_review_flag": "",
       "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Panchkarma",
       "exam_year": 2025,
@@ -808,7 +808,7 @@
       "canonical_topic": "लोक नृत्य एवं संगीत",
       "canonical_subtopic": "लोक नाट्य",
       "question_number": 14,
-      "question_text_hi": "भील जनजाति के प्रसिद्ध ‘गवरी नृत्य’ के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_hi": "भील जनजाति द्वारा किए जाने वाले ‘गवरी नृत्य’ के विषय में निम्न में से कौन-सा कथन सत्य नहीं है?",
       "options_hi": [
         {
           "key": "1",
@@ -869,7 +869,7 @@
       "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
       "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
       "question_number": 15,
-      "question_text_hi": "मोरन देवी किस जाति की इष्ट देवी मानी जाती हैं?",
+      "question_text_hi": "मोरन देवी किस जाति की इष्ट देवी मानी जाती है?",
       "options_hi": [
         {
           "key": "1",
@@ -885,7 +885,7 @@
         },
         {
           "key": "4",
-          "text": "लुहार"
+          "text": "लौहार"
         }
       ],
       "model_key_option_number": 1,
