@@ -1688,4 +1688,51 @@ void main() {
     }
   });
 
+  test('SR-14 GK Q1-Q10 matches the official RPSC MODEL key only', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr14 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-14-Q') &&
+            item.questionNumber >= 1 &&
+            item.questionNumber <= 10)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const modelKey = <int>[2, 3, 4, 2, 1, 1, 3, 2, 1, 2];
+
+    expect(sr14, hasLength(10));
+    expect(
+      sr14.map((item) => item.modelKeyOptionNumber).toList(),
+      modelKey,
+    );
+    for (final item in sr14) {
+      expect(item.answerKeyStatus, 'RPSC_MODEL_ANSWER_KEY_2026-07-30');
+      expect(
+        item.answerReviewStatus,
+        'RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING',
+      );
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+
+    final q5 = sr14.singleWhere((item) => item.questionNumber == 5);
+    expect(q5.explanationHindi, contains('धारा 98'));
+    expect(q5.explanationHindi, contains('5120373'));
+
+    final q6 = sr14.singleWhere((item) => item.questionNumber == 6);
+    expect(q6.explanationHindi, contains('स्वतंत्र प्राथमिक'));
+    expect(q6.explanationHindi, contains('लंबित'));
+
+    final q7 = sr14.singleWhere((item) => item.questionNumber == 7);
+    expect(q7.explanationHindi, contains('1dir3-2026.pdf'));
+
+    final q10 = sr14.singleWhere((item) => item.questionNumber == 10);
+    expect(q10.explanationHindi, contains('d3gjs_NL4zY'));
+    expect(q10.explanationHindi, contains('28 अप्रैल 2026'));
+    expect(q10.explanationHindi, isNot(contains('11 मई 2026 को लॉन्च')));
+  });
+
 }
