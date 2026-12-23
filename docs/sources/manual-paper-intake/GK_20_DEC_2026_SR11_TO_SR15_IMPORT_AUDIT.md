@@ -35,7 +35,7 @@ Source SHA-256 values:
 
 ## Answer-key handling
 
-- **SR-11 / SR-12 / SR-15:** the respective RPSC Lecturer final-key PDFs dated 28-10-2026 are linked on each candidate. The common Q1–Q40 stems/options were re-compared against each paper's own page-wise extraction. Because the three per-paper answer-key PDFs have not yet been independently reconciled question-by-question in this import, the asset status is `RPSC_FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING_2026-10-28` and these rows remain `NEEDS_REVIEW`; the app labels the option as a possible answer rather than a matched final-key answer.
+- **SR-11 / SR-12 / SR-15:** the respective RPSC Lecturer final-key PDFs dated 28-10-2026 are linked on each candidate. The common Q1–Q40 stems/options were re-compared against each paper's own page-wise extraction. The RPSC Lecturer (Ayush) final-key publication confirms that Questions 1–40 carry the same answers across all eight subject papers; SR-11/SR-12/SR-15 use their corresponding subject-specific final-key PDF URLs, and their common Q1–Q40 rows use the official final-key answer status. These candidates still remain `NEEDS_REVIEW` until transcription/topic review is approved.
   - [SR-11 final key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/92ADD780-8613-464A-9F34-2FB53FA174A6.pdf)
   - [SR-12 final key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/27EB8308-310B-4203-8834-89CF78A20AE7.pdf)
   - [SR-15 final key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D7728C7E-ECC8-4352-908A-6A908BC563E3.pdf)
