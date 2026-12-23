@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 797 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 995 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(797));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(797));
+    expect(items, hasLength(995));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(995));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -938,6 +938,33 @@ void main() {
       sr8Subject.singleWhere((item) => item.questionNumber == 126).answerReviewFlag,
       contains('3 g/day'),
     );
+  });
+
+
+  test('SR-13 and SR-14 are source-located Hindi four-option key-matched candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-13-Q')).toList();
+    final sr14 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-14-Q')).toList();
+    expect(sr13, hasLength(98));
+    expect(sr14, hasLength(100));
+    expect(sr13.map((item) => item.questionNumber).toSet(), hasLength(98));
+    expect(sr13.any((item) => item.questionNumber == 31 || item.questionNumber == 88), isFalse);
+    expect(sr14.map((item) => item.questionNumber).toSet(), hasLength(100));
+    for (final group in <List<LocalPreviousPaperCandidate>>[sr13, sr14]) {
+      expect(group.every((item) => item.questionTextHindi.isNotEmpty), isTrue);
+      expect(group.every((item) => item.optionsHindi.length == 4), isTrue);
+      expect(group.every((item) => item.optionsHindi.every((option) => option.text.isNotEmpty)), isTrue);
+      expect(group.every((item) => item.modelKeyOptionNumber >= 1 && item.modelKeyOptionNumber <= 4), isTrue);
+      expect(group.every((item) => item.answerInHindi.isNotEmpty), isTrue);
+      expect(group.every((item) => item.explanationHindi?.isNotEmpty == true), isTrue);
+      expect(group.every((item) => item.pdfPage >= 2 && item.pdfPage <= 32), isTrue);
+      expect(group.every((item) => item.sourceReference.isNotEmpty), isTrue);
+      expect(group.every((item) => item.reviewStatus == 'NEEDS_REVIEW' &&
+          item.previousYearPaperLane == 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+          item.liveDatabaseWrite == false), isTrue);
+    }
+    expect(sr13.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03'), isTrue);
+    expect(sr14.every((item) => item.answerKeyStatus == 'RPSC_MODEL_ANSWER_KEY_2026-07-30'), isTrue);
   });
 
   test('English-section candidates preserve original English questions and all options', () async {

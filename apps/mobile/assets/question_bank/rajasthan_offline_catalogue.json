@@ -1371,6 +1371,201 @@
           ]
         }
       ]
+    },
+    {
+      "subject_id": "भारत सामान्य अध्ययन",
+      "subject_label": "भारत सामान्य अध्ययन",
+      "topic_groups": [
+        {
+          "topic_name": "भारत की राजव्यवस्था एवं संविधान",
+          "subtopics": [
+            {
+              "label": "संविधान एवं संवैधानिक प्रावधान",
+              "concept_id": "catalog.indian_polity_constitution"
+            },
+            {
+              "label": "संवैधानिक संस्थाएँ एवं निर्वाचन",
+              "concept_id": "catalog.indian_polity_constitutional_bodies"
+            },
+            {
+              "label": "न्यायपालिका एवं न्यायिक प्रक्रिया",
+              "concept_id": "catalog.indian_polity_judiciary"
+            }
+          ]
+        },
+        {
+          "topic_name": "भारत का इतिहास एवं राष्ट्रीय आंदोलन",
+          "subtopics": [
+            {
+              "label": "प्राचीन एवं मध्यकालीन भारत",
+              "concept_id": "catalog.indian_history_ancient_medieval"
+            },
+            {
+              "label": "आधुनिक भारत एवं राष्ट्रीय आंदोलन",
+              "concept_id": "catalog.indian_history_modern_national_movement"
+            },
+            {
+              "label": "सामाजिक-सांस्कृतिक इतिहास",
+              "concept_id": "catalog.indian_history_culture"
+            }
+          ]
+        },
+        {
+          "topic_name": "भारत का भूगोल एवं जनसंख्या",
+          "subtopics": [
+            {
+              "label": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+              "concept_id": "catalog.indian_geography_physical"
+            },
+            {
+              "label": "नदियाँ, जलवायु एवं मौसम",
+              "concept_id": "catalog.indian_geography_rivers_climate"
+            },
+            {
+              "label": "जनसंख्या एवं जनगणना",
+              "concept_id": "catalog.indian_geography_population"
+            },
+            {
+              "label": "मृदा, कृषि-भूगोल एवं भूमि उपयोग",
+              "concept_id": "catalog.indian_geography_soils_agriculture"
+            }
+          ]
+        },
+        {
+          "topic_name": "भारतीय अर्थव्यवस्था एवं कृषि",
+          "subtopics": [
+            {
+              "label": "राष्ट्रीय अर्थव्यवस्था, बजट एवं वित्त",
+              "concept_id": "catalog.indian_economy_budget"
+            },
+            {
+              "label": "उद्योग, व्यापार एवं निर्यात",
+              "concept_id": "catalog.indian_economy_industry_trade"
+            },
+            {
+              "label": "कृषि, फसल एवं ग्रामीण योजनाएँ",
+              "concept_id": "catalog.indian_economy_agriculture"
+            }
+          ]
+        },
+        {
+          "topic_name": "पर्यावरण एवं जैव-विविधता",
+          "subtopics": [
+            {
+              "label": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+              "concept_id": "catalog.indian_environment_laws_climate"
+            },
+            {
+              "label": "वन, जैव-विविधता एवं संरक्षण",
+              "concept_id": "catalog.indian_environment_biodiversity"
+            }
+          ]
+        },
+        {
+          "topic_name": "विज्ञान एवं प्रौद्योगिकी",
+          "subtopics": [
+            {
+              "label": "भौतिक एवं रासायनिक विज्ञान",
+              "concept_id": "catalog.indian_science_physical_chemical"
+            },
+            {
+              "label": "जीव विज्ञान एवं स्वास्थ्य",
+              "concept_id": "catalog.indian_science_biology_health"
+            },
+            {
+              "label": "अंतरिक्ष, रक्षा एवं प्रौद्योगिकी",
+              "concept_id": "catalog.indian_science_defence_technology"
+            }
+          ]
+        },
+        {
+          "topic_name": "समसामयिक घटनाएँ एवं विविध",
+          "subtopics": [
+            {
+              "label": "खेल, पुरस्कार एवं समसामयिकी",
+              "concept_id": "catalog.indian_current_affairs_sports_awards"
+            },
+            {
+              "label": "कला, संस्कृति एवं धर्म",
+              "concept_id": "catalog.indian_culture_religion"
+            },
+            {
+              "label": "तर्कशक्ति एवं गणितीय अभियोग्यता",
+              "concept_id": "catalog.indian_reasoning_quantitative"
+            },
+            {
+              "label": "सामान्य अध्ययन — अन्य",
+              "concept_id": "catalog.indian_general_studies_misc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "शैक्षिक मनोविज्ञान",
+      "subject_label": "शैक्षिक मनोविज्ञान",
+      "topic_groups": [
+        {
+          "topic_name": "अधिगम एवं विकास",
+          "subtopics": [
+            {
+              "label": "अधिगम सिद्धांत एवं रचनावाद",
+              "concept_id": "catalog.educational_psychology_learning_theories"
+            },
+            {
+              "label": "बाल विकास एवं विकासात्मक सिद्धांत",
+              "concept_id": "catalog.educational_psychology_child_development"
+            },
+            {
+              "label": "अधिगम आवश्यकताएँ एवं कक्षा-अनुप्रयोग",
+              "concept_id": "catalog.educational_psychology_classroom_learning"
+            }
+          ]
+        },
+        {
+          "topic_name": "बुद्धि, सृजनात्मकता एवं व्यक्तित्व",
+          "subtopics": [
+            {
+              "label": "बुद्धि एवं बहुबुद्धि सिद्धांत",
+              "concept_id": "catalog.educational_psychology_intelligence"
+            },
+            {
+              "label": "सृजनात्मकता एवं नवाचार",
+              "concept_id": "catalog.educational_psychology_creativity"
+            },
+            {
+              "label": "व्यक्तित्व एवं व्यक्तित्व सिद्धांत",
+              "concept_id": "catalog.educational_psychology_personality"
+            }
+          ]
+        },
+        {
+          "topic_name": "प्रेरणा, संवेग एवं नैतिक विकास",
+          "subtopics": [
+            {
+              "label": "प्रेरणा एवं अभिप्रेरक",
+              "concept_id": "catalog.educational_psychology_motivation"
+            },
+            {
+              "label": "संवेग एवं संवेगात्मक बुद्धिमत्ता",
+              "concept_id": "catalog.educational_psychology_emotions"
+            },
+            {
+              "label": "नैतिक एवं सामाजिक विकास",
+              "concept_id": "catalog.educational_psychology_moral_social_development"
+            }
+          ]
+        },
+        {
+          "topic_name": "समावेशी शिक्षा",
+          "subtopics": [
+            {
+              "label": "सार्वभौमिक अधिगम अभिकल्पना एवं समावेशन",
+              "concept_id": "catalog.educational_psychology_inclusive_education"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

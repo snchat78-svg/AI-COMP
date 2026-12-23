@@ -188,6 +188,10 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr12_q1_40_candidates.json';
   static const String _sr15GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr15_q1_40_candidates.json';
+  static const String _sr13GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr13_q1_100_candidates.json';
+  static const String _sr14GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr14_q1_100_candidates.json';
   static const String _sr9RajasthanGkAssetPath =
       'assets/question_bank/sr9_rajasthan_gk_q1_40_candidates.json';
   static const String _sr9ChemistryAssetPath =
@@ -374,6 +378,26 @@ class LocalPreviousPaperCandidates {
       sourceId: 'SR-15',
       examName: 'RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/15.',
+    );
+
+    final sr13GkRows = await _readSeriesGkAsset(
+      _sr13GkAssetPath,
+      sourceId: 'SR-13',
+      examName: 'RPSC Assistant Engineer DOP (A-4/2) Combined Competitive Examination 2024 — General Knowledge and General Science',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/13.',
+      expectedCount: 98,
+      expectedMaxQuestionNumber: 100,
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03',
+      excludedQuestionNumbers: const <int>{31, 88},
+    );
+    final sr14GkRows = await _readSeriesGkAsset(
+      _sr14GkAssetPath,
+      sourceId: 'SR-14',
+      examName: 'RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — General Knowledge Group-C',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/14.',
+      expectedCount: 100,
+      expectedMaxQuestionNumber: 100,
+      answerKeyStatus: 'RPSC_MODEL_ANSWER_KEY_2026-07-30',
     );
 
     final sr8SubjectDecoded =
@@ -1864,11 +1888,15 @@ class LocalPreviousPaperCandidates {
     required String sourceId,
     required String examName,
     required String sourcePathPrefix,
+    int expectedCount = 40,
+    int expectedMaxQuestionNumber = 40,
+    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',
+    Set<int> excludedQuestionNumbers = const <int>{},
   }) async {
     final decoded = jsonDecode(await rootBundle.loadString(assetPath));
     if (decoded is! Map<String, dynamic> ||
         decoded['items'] is! List ||
-        decoded['candidate_count'] != 40 ||
+        decoded['candidate_count'] != expectedCount ||
         decoded['review_status'] != 'NEEDS_REVIEW' ||
         decoded['live_database_write'] != false ||
         decoded['previous_year_paper_lane'] !=
@@ -1882,13 +1910,16 @@ class LocalPreviousPaperCandidates {
             ))
         .toList(growable: false);
     final numbers = rows.map((item) => item.questionNumber).toSet();
-    if (rows.length != 40 ||
-        rows.map((item) => item.candidateId).toSet().length != 40 ||
-        numbers.length != 40 ||
+    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
+    if (rows.length != expectedCount ||
+        rows.map((item) => item.candidateId).toSet().length != expectedCount ||
+        numbers.length != expectedCount ||
+        numbers.difference(expectedNumbers).isNotEmpty ||
+        expectedNumbers.difference(numbers).isNotEmpty ||
         rows.any((item) =>
             !item.candidateId.startsWith('GK20DEC26-$sourceId-Q') ||
             item.questionNumber < 1 ||
-            item.questionNumber > 40 ||
+            item.questionNumber > expectedMaxQuestionNumber ||
             item.examName != examName ||
             item.conceptId.isEmpty ||
             item.questionTextHindi.isEmpty ||
@@ -1902,7 +1933,7 @@ class LocalPreviousPaperCandidates {
             item.pdfPage < 1 ||
             item.sourceReference.isEmpty ||
             !item.sourcePdfUrl.startsWith(sourcePathPrefix) ||
-            item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28' ||
+            item.answerKeyStatus != answerKeyStatus ||
             item.reviewStatus != 'NEEDS_REVIEW' ||
             item.previousYearPaperLane !=
                 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
