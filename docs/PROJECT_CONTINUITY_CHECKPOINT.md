@@ -1402,3 +1402,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - All 318 source appearances remain candidate-only, `NEEDS_REVIEW`, and `live_database_write=false`. Visual page review does not approve them for learner Previous Exam/Quiz.
 
 **NEXT ACTION — exact:** continue **SR-11/SR-12/SR-15 GK Q21–Q30** from their page renders. Reconcile each paper's key separately and keep page provenance. Then Q31–Q40, then process SR-13 and SR-14 in their own sequential blocks. Do not repeat Q1–Q20 or re-extract page text.
+
+
+## 2026-12-23 — latest continuation: SR-11/12/15 common GK Q1–Q30
+
+- Completed page-image visual review for the common questions Q1–Q30 across SR-11/SR-12/SR-15: 90 paper appearances / 30 shared stems. Q1–Q10 checked pages 1–4, Q11–Q20 pages 4–9, Q21–Q30 pages 9–12. Each paper-specific page 1 and 5 variation was inspected separately; shared pages were cross-checked by image hashes.
+- Source transcription fixes in all three paper-specific candidate assets plus per-question tracker: Q9 option 3 `जूतियां`; Q11 `कन्दौरा`; Q13 options `खेतों / बस्तियां / जाड़या / केलड़ी` and answer label `विकल्प 2 — बस्तियां`; Q14 stem aligned with original wording; Q15 singular `मानी जाती है?` and option 4 `लौहार`; Q26 `C. सिरवसा`; Q29 option 3 `तलवाड़ा (झील) – बीकानेर (जिला)`; Q30 preserves printed Hindi `माजय` and shows `माजय (Mazam)` in the answer while explaining the English option transliteration.
+- Added Flutter regression assertions for the Q9, Q11–15, Q26/Q29/Q30 text corrections. SR-11 Q1–Q30 answer option numbers directly match the RPSC official final key dated 28-10-2026; exact sequences are in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`. SR-12 and SR-15 per-paper keys remain independently unreconciled; keep their status pending.
+- SR-13/SR-14 candidates remain structurally topic-mapped but page-image proofread has not started. All 318 candidates stay `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no reviewer promotion, production DB write or Quiz eligibility changes.
+- Source image artifact #17637517528 expires 2026-12-30 07:17 UTC. If it has expired at the next session, rerender only the required page images from the PDFs stored in `docs/sources/`; do not rerun text extraction or rebuild existing candidates.
+
+**NEXT ACTION — exact:** continue **SR-11/SR-12/SR-15 GK Q31–Q40** sequential visual/page review and per-paper key checks. Do not repeat Q1–Q30. Then process SR-13 and SR-14 independently.
