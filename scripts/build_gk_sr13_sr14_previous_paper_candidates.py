@@ -503,11 +503,16 @@ def update_common_gk_pages():
         pages=read_pages(sid)
         for item in obj["items"]:
             source=base["items"][item["question_number"]-1]
-            page,score=page_locator(
-                source["question_text_hi"],
-                pages,
-                " ".join(option["text"] for option in source.get("options_hi", [])),
-            )
+            marker = re.compile(r"General\\s+Knowledge\\s+"+str(item["question_number"])+r"\\b", re.I)
+            marked_pages = [pg for pg, page_text in pages.items() if marker.search(page_text)]
+            if marked_pages:
+                page,score=marked_pages[0],1.0
+            else:
+                page,score=page_locator(
+                    source["question_text_hi"],
+                    pages,
+                    " ".join(option["text"] for option in source.get("options_hi", [])),
+                )
             item["pdf_page"]=page
             item["source_reference"]=f"{item['exam_name']}; सामान्य ज्ञान प्रश्न {item['question_number']}; PDF पृष्ठ {page}"
             item["source_label"]=f"{item['exam_name']} — सामान्य ज्ञान प्रश्न {item['question_number']} (PDF पृष्ठ {page})"
