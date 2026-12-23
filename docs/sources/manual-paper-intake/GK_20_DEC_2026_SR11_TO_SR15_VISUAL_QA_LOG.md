@@ -202,9 +202,33 @@
 - RPSC official final-key sequence Q91–Q100 is **1, 3, 2, 1, 4, 4, 2, 3, 3, 3** and matches all candidate model keys. Added regression test for the sequence, full SR-13 count of 98 active candidates, deleted Q31/Q88 absence, official-key status and candidate-only/no-live-write rules.
 - **SR-13 intake/page QA closure:** all 98 active GK & GS question candidates have now been visually checked against stored source page renders in sequential blocks; official final-key option numbers have been matched for every active question. The paper's deleted Q31 and Q88 remain excluded. This does not constitute independent approval of every explanation/topic mapping; candidate states remain `NEEDS_REVIEW`.
 
+
+
+## Completed batch: SR-14 GK Q1–Q10
+
+- Scope: SR-14 RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — General Knowledge Group-C; visually checked PDF pages 2–5. Q1–Q2 p.2; Q3–Q5 p.3; Q6–Q9 p.4; Q10 p.5. All ten Hindi stems, all four substantive answer choices and page locators match the source-page renders; no transcription correction was required. The fifth printed “अनुत्तरित प्रश्न” response is an unattempted marker, not a content answer choice.
+- **Official key source:** updated the SR-14 candidate asset's top-level and all 100 per-question `answer_key_url` values from the CareerPower mirror to the direct RPSC-hosted PDF: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6EB3123-6EC7-4532-9C35-1DF7E17D73F7.pdf. The PDF header identifies exam date **14-07-2026** and **Model Answer Key Issue Date 30-07-2026**. This is the RPSC *model* answer key, not a final answer key. Source listing and direct official PDF are confirmed by the official RPSC link surfaced via the PYQSathi source-page link; the PDF itself is hosted at rpsc.rajasthan.gov.in.
+- Model-key sequence Q1–Q10 **2, 3, 4, 2, 1, 1, 3, 2, 1, 2** matches every SR-14 candidate model-key option.
+- Strengthened explanations with statutory/primary references:
+  - Q1: Rajasthan Panchayati Raj Act, 1994, sections 47 and 48(1): Zila Parishad meeting at least every three months; quorum one-third. India Code PDF: https://upload.indiacode.nic.in/showfile?actid=AC_RJ_83_1129_00001_00001_1563516015325&filename=complete_acts_of_panchayati_raj_1994.pdf&type=actfile.
+  - Q2: Rajasthan High Court Rules, 1952, rules 21–22 (appointment of Administrative Judge and administrative business): https://hcraj.nic.in/hcraj/hcraj_admin/uploadfile/rule/Rules_of_the_High_Court_Of_Judicature_for_Rajasthan_1952176163387168.pdf.
+  - Q3: Rajasthan Municipalities Act, 2009, section 55 (Executive Committee): https://www.lsg.urban.rajasthan.gov.in/content/dam/raj/udh/lsgs/lsg-jaipur/pdf/Rajasthan%20Municipal%20AcT%20English.pdf#page=31.
+  - Q4: Rajasthan State Commission for Women Act, 1999, section 8(e) requires absence without leave for **three consecutive** meetings, not two: https://indiacode.ecourtsindia.com/rajasthan-state-commission-women-act-1999/section/8/.
+  - Q5: Rajasthan Panchayati Raj Act, 1994 and 13-10-2026 Rajasthan Gazette notification (which recites earlier delegation notifications and authorises district collectors to appoint administrators; also describes handling resignation/replacement by a Gram Vikas Adhikari): https://egazette.servantsofknowledge.in/details/in.gazette.rajasthan_extraordinary.2026-10-13.5120373/. This is a later Gazette clarification of the delegated appointment process; it does not create a general free-standing power to dismiss administrators. Model-key answer remains only statement (I).
+  - Q7: ICAR-CAZRI office order dated 11-05-2026 confirms Dr. Hanuman Sahay Jat assumed Director charge on 08-05-2026: https://www.cazri.res.in/intra/pdf/circulars/1dir3-2026.pdf.
+  - Q8: PTI report dated 28-04-2026 confirms the Kunda ki Dhani/Dekla PM-KUSUM Component-C plant at 4.9 MW: https://www.moneycontrol.com/news/business/rajasthan-commissions-largest-solar-power-plant-under-pm-kusum-scheme-13902454.html.
+  - Q9: RSLSA official Patron-in-Chief page identifies the Rajasthan High Court Chief Justice as Patron-in-Chief: https://rajasthan.nalsa.gov.in/patron-in-chief/.
+  - Q10: Rajasthan DIPR's verified bulletin dated 28-04-2026 reports the launch of the Samadhan Saathi WhatsApp chatbot and its public-scheme information role: https://www.youtube.com/watch?v=d3gjs_NL4zY.
+- Q6 answer “सीकर” is retained from the RPSC model key. **Independent hometown verification remains unresolved:** this pass did not locate a reliable primary government bio/order confirming Shankar Lal Kumawat's native district. The Hindi explanation explicitly states that limitation rather than presenting an unverified independent fact.
+- Updated all 100 SR-14 `answer_review_status` fields to `RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING`. Candidate `answer_key_status` remains `RPSC_MODEL_ANSWER_KEY_2026-07-30`; no status has been promoted to final-key verified. Added a Flutter test for Q1–Q10 model-key order, exact model-key status, independent-review state, review-only/no-live-write guards, and the Q5/Q6/Q7/Q10 explanation safeguards.
+- All ten candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No learner Previous Exam/Quiz promotion or production DB write.
+
+**Review boundary:** this is complete visual transcription and official *model-key* comparison for SR-14 Q1–Q10, with several fact explanations cross-checked. Q6's native-district fact and RPSC final-answer-key reconciliation remain pending.
+
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-14 GK Q1–Q10**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-14 GK Q11–Q20**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
