@@ -965,18 +965,15 @@ void main() {
     }
     expect(sr13.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03'), isTrue);
     expect(sr14.every((item) => item.answerKeyStatus == 'RPSC_MODEL_ANSWER_KEY_2026-07-30'), isTrue);
-    expect(
-      sr13.singleWhere((item) => item.questionNumber == 19).answerReviewFlag,
-      contains('MANUAL_REVIEW_REQUIRED'),
-    );
-    expect(
-      sr13.singleWhere((item) => item.questionNumber == 41).answerReviewFlag,
-      contains('MANUAL_REVIEW_REQUIRED'),
-    );
-    expect(
-      sr14.singleWhere((item) => item.questionNumber == 90).answerReviewFlag,
-      contains('MANUAL_REVIEW_REQUIRED'),
-    );
+    expect(sr13.singleWhere((item) => item.questionNumber == 19).answerReviewFlag, isEmpty);
+    expect(sr13.singleWhere((item) => item.questionNumber == 19).answerReviewStatus,
+        contains('GOVT_ECONOMIC_REVIEW_MATCHED'));
+    expect(sr13.singleWhere((item) => item.questionNumber == 41).answerReviewFlag, isEmpty);
+    expect(sr13.singleWhere((item) => item.questionNumber == 41).answerReviewStatus,
+        contains('GOVT_ECONOMIC_REVIEW_MATCHED'));
+    expect(sr14.singleWhere((item) => item.questionNumber == 90).answerReviewFlag, isEmpty);
+    expect(sr14.singleWhere((item) => item.questionNumber == 90).answerReviewStatus,
+        contains('GOVT_TOURISM_REFERENCE_MATCHED'));
     expect(sr13.singleWhere((item) => item.questionNumber == 21).topic, contains('संविधान'));
     expect(sr13.singleWhere((item) => item.questionNumber == 25).subject, 'राजस्थान राजव्यवस्था एवं प्रशासन');
     expect(sr14.singleWhere((item) => item.questionNumber == 49).subject, 'भारत सामान्य अध्ययन');
