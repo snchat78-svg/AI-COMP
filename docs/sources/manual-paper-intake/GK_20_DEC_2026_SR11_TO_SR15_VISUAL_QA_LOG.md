@@ -16,9 +16,24 @@
 - Added a Flutter regression test that asserts Q9 option 3 is exactly “जूतियां” for SR-11, SR-12 and SR-15, and that the entries remain review-only.
 - **Review boundary unchanged:** all 30 appearances remain `NEEDS_REVIEW`, candidate-only, and `live_database_write=false`. This is source-page transcription QA plus the stated SR-11 key comparison—not expert reviewer approval, verified Previous Exam import, live DB write or Quiz promotion.
 
+
+## Completed batch: common Ayush GK Q11–Q20
+
+- Scope: SR-11, SR-12 and SR-15 Q11–Q20 = **30 paper appearances / 10 common question stems**. Visually inspected original source pages 4–9, including continuation pages for Q11, Q16, Q18 and Q20. SR-11, SR-12 and SR-15 page-5 renders were inspected separately because their image bytes differ; pages 6–9 were byte-identical across the three PDFs.
+- Source-faithful Hindi corrections applied to all three candidate assets and synchronized in the per-question tracker:
+  - Q11: corrected the ornament name in the stem from `कन्दोरा` to source spelling `कन्दौरा`.
+  - Q13: restored the four printed options exactly as `खेतों`, `बस्तियां`, `जाड़या`, `केलड़ी`; answer text now says `विकल्प 2 — बस्तियां` (the prior assets had normalized/expanded option text).
+  - Q14: replaced the paraphrased stem with the source-faithful Hindi wording beginning “भील जनजाति द्वारा किए जाने वाले ‘गवरी नृत्य’…”.
+  - Q15: corrected the stem verb to `मानी जाती है?` and option 4 from `लुहार` to source spelling `लौहार`.
+- SR-11 Q11–Q20 were matched against the RPSC official final answer key dated 28-10-2026 ([official PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/92ADD780-8613-464A-9F34-2FB53FA174A6.pdf)). Option sequence **2, 2, 2, 3, 1, 2, 3, 1, 2, 1** matches the candidate values.
+- SR-12 and SR-15 per-paper keys were not directly accessible for this check and remain `RPSC_FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING_2026-10-28`. Do not mark their keys independently reconciled.
+- Added regression tests for Q11/Q13/Q14/Q15 source text/options for all three papers, the review-only guard, and the SR-11 Q1–Q20 official-key option sequence. No review status or Quiz/learner-bank eligibility was changed.
+
+**Review boundary:** Q1–Q20 are visually proofread for the common SR-11/12/15 set; only SR-11 Q1–Q20 have direct official final-key comparison in this session. Every record remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-11/SR-12/SR-15 GK Q11–Q20**, using original-page renders. Do not revisit Q1–Q10 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-11/SR-12/SR-15 GK Q21–Q30**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
