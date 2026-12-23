@@ -1913,9 +1913,12 @@ class LocalPreviousPaperCandidates {
     final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
     final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
     final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
+    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
     if (rows.length != expectedCount ||
         rows.map((item) => item.candidateId).toSet().length != expectedCount ||
         numbers.length != expectedCount ||
+        numbers.difference(expectedNumbers).isNotEmpty ||
+        expectedNumbers.difference(numbers).isNotEmpty ||
         numbers.difference(expectedNumbers).isNotEmpty ||
         expectedNumbers.difference(numbers).isNotEmpty ||
         numbers.difference(expectedNumbers).isNotEmpty ||

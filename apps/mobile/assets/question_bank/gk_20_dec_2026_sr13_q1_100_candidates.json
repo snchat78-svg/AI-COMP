@@ -1526,12 +1526,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-13-Q027",
-      "concept_id": "catalog.indian_polity_constitution",
+      "concept_id": "catalog.indian_governance_disaster_management",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
-      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "canonical_subtopic": "आपदा प्रबंधन एवं आपदा प्राधिकरण",
       "question_number": 27,
       "question_text_hi": "जिला आपदा प्रबन्धन प्राधिकरण से सम्बन्धित निम्नलिखित कथनों पर विचार कीजिए : (I) इसकी स्थापना केन्द्र सरकार द्वारा अधिसूचना जारी कर की जाती है। (II) जिला कलक्टर इसका पदेन अध्यक्ष होता है। (III) जिला पुलिस अधीक्षक इसका पदेन सह-अध्यक्ष होता है।",
       "options_hi": [
@@ -2164,12 +2164,12 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-13-Q039",
-      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_other_folk_dances",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_songs",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
       "canonical_topic": "लोक नृत्य एवं संगीत",
-      "canonical_subtopic": "अन्य लोक नृत्य",
+      "canonical_subtopic": "राजस्थान के लोकगीत",
       "question_number": 39,
       "question_text_hi": "लोक-गायकों एवं संगीतकारों को प्रोत्साहित करने के लिए वर्ष 2025-26 के बजट में गवरी देवी कला केन्द्र की स्थापना निम्न में से किस स्थान पर प्रस्तावित की गई है?",
       "options_hi": [

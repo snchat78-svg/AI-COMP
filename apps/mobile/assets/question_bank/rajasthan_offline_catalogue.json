@@ -1390,6 +1390,10 @@
             {
               "label": "न्यायपालिका एवं न्यायिक प्रक्रिया",
               "concept_id": "catalog.indian_polity_judiciary"
+            },
+            {
+              "label": "आपदा प्रबंधन एवं आपदा प्राधिकरण",
+              "concept_id": "catalog.indian_governance_disaster_management"
             }
           ]
         },
