@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 677 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 797 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
     expect(items, hasLength(797));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(677));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(797));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
