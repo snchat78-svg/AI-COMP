@@ -1031,3 +1031,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - The map asset Flutter path mismatch on SR-11/12/15 has been fixed by changing all three candidate values to Flutter bundle-relative `assets/question_bank/...`. Check latest Actions before claiming Flutter tests/APK success; earlier failing runs used the repo-prefixed image path.
 
 **Exact resume point:** process **SR-13 GK Q32–Q40** next; Q31 is deleted by the official final key and is deliberately absent. Check source renders (pages likely p.11–13; confirm via candidate PDF page locators), compare all four options and official key, update tracker/test only for proven discrepancies. Do not redo SR-13 Q1–Q30 or SR-11/12/15 Q1–Q40.
+
+
+### 2026-12-23 — SR-13 GK Q21–Q30 and Q32–Q40 visual QA
+
+- Visually checked SR-13 Q21–Q30 on source pages 7–10 and Q32–Q40 on pages 11–14 (Q31 is deleted and excluded). Stems, page locators and four substantive Hindi choices matched the scans. The fifth `अनुत्तरित प्रश्न` response marker is not a content option.
+- No new transcription correction was needed in Q21–Q30 or Q32–Q40. Q32–Q40 key numbers after deleted Q31 match RPSC official sequence **1, 3, 3, 1, 2, 2, 1, 4, 3**; test asserts nine records and explicit Q31 absence. Q21–Q30 official key sequence **3, 1, 2, 3, 1, 2, 1, 4, 3, 1** also matched and has a regression test.
+- Combined SR-13 visual review is complete through Q40, with Q31 excluded. Earlier source corrections: Q10 spelling `कालितीर`; Q12 numeric options `-1.66` / `-2.09` and answer `विकल्प 1 — -1.66`.
+- CI: backend tests passed on checkpoint SHA `cb4ba7076d60`; the latest Flutter workflow after the map path correction is still running/queued as of this log update (run `51325150183` for SHA `14285354abbb`). Previous Flutter failure was a JSON asset-path prefix mismatch and is fixed in all three Q31 candidate assets. Do not state Flutter pass/APK build until the newest run completes.
+- All candidates stay `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no learner Previous Exam/Quiz promotion or production database write.
+
+**Exact resume point:** process **SR-13 GK Q41–Q50** next from source pages, compare all four substantive Hindi options and page locations with the official final key, correct only visual discrepancies, update tracker/tests and advance the checkpoint. Q31 remains excluded (deleted); do not repeat Q1–Q30 or Q32–Q40.
