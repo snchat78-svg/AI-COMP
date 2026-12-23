@@ -580,8 +580,6 @@ def update_common_gk_pages():
                     " ".join(option["text"] for option in source.get("options_hi", [])),
                 )
             item["pdf_page"]=page
-            item["answer_key_status"]="RPSC_FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING_2026-10-28"
-            item["answer_key_label"]="RPSC Final Answer Key dated 28-10-2026 — per-paper answer mapping pending"
             if item["concept_id"]=="candidate.general_science.botany.medicinal_plants":
                 item["concept_id"]="catalog.indian_science_medicinal_plants"
             if item["concept_id"] not in labels:
