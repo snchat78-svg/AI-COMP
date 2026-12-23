@@ -951,3 +951,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Every candidate remains `NEEDS_REVIEW` / candidate-only, `live_database_write=false`; this was a taxonomy alignment audit, not an independent factual/page-image review or verified-history promotion.
 
 **Resume next:** verify latest Actions results; then continue human/page-image transcription and answer/topic reviewer workflow. Do not re-extract the five source PDFs. The 330 Ayush specialist subject questions remain outside this GK intake.
+
+
+### 2026-12-23 — SR-11/12/15 common GK Q1–Q10 visual QA
+
+- Visually compared Q1–Q10 (30 paper appearances across SR-11, SR-12 and SR-15; 10 shared Hindi stems) against the original source PDF page renders. Checked all stems and four options across PDF pages 1–4; source page mapping and artifact details are preserved in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`.
+- Render evidence: successful extraction run [#51273948112](https://github.com/snchat78-svg/AI-COMP/actions/runs/51273948112), artifact [#17637517528](https://github.com/snchat78-svg/AI-COMP/actions/runs/51273948112/artifacts/17637517528), expires 2026-12-30 07:17 UTC. Pages 2–4 are byte-identical across the three common-GK source PDFs; each paper's page 1 was reviewed separately.
+- Corrected a source transcription discrepancy in all three candidate assets: SR-11/12/15 Q9 option 3 is printed as `जूतियां` (English source label “Jootiyam”), not singular `जूती`. New Flutter regression test locks the exact source spelling and confirms candidate-only/no-live-write guard remains active.
+- SR-11 Q1–Q10 option numbers were checked against RPSC's official final key dated 28-10-2026; sequence **1, 1, 2, 1, 2, 2, 1, 3, 4, 1** matches the ten candidate answers. SR-12 and SR-15 per-paper keys were **not** independently reconciled in this visual batch; their answer-key status remains reconciliation-pending.
+- No question counts, answer keys, topic IDs, explanations, production DB records or Quiz eligibility were promoted. The full five-paper inventory remains **318 review-only appearances / 238 distinct normalized stems**; all remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`.
+- This is partial page-image QA only. SR-11/12/15 Q11–Q40 and SR-13/SR-14 still require sequential visual review and independent topic/answer review. The 330 Ayush specialist-subject questions remain out of scope.
+
+**Exact resume point:** continue with common-set SR-11/SR-12/SR-15 GK Q11–Q20. Use original page renders, retain each paper's own provenance/page locator and separately reconcile its answer key. If artifact #17637517528 has expired, rerender pages from the stored PDFs only; do not redo the already persisted text extraction.
