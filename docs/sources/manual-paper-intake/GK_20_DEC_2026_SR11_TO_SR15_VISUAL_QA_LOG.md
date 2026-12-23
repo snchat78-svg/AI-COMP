@@ -64,9 +64,20 @@
 
 **Review boundary:** common-set Q1–Q40 are visually proofread across SR-11/12/15 (120 paper appearances / 40 stems); SR-11 Q1–Q40 are matched to its official final key. SR-12 and SR-15 still require their individual key reconciliation. All remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
 
+
+
+## Completed batch: SR-13 GK Q1–Q10
+
+- Scope: SR-13 Assistant Engineer DOP (A-4/2) GK & GS; source PDF pages 2–4. Visually checked the first ten Hindi stems and all four answer choices (question paper includes a fifth “अनुत्तरित प्रश्न” response which is an exam response status, not a content answer option; candidate data retains the four substantive choices).
+- The candidate page references for Q1–Q10 match PDF pages 2–4. No question is omitted from the numbered Q1–Q10 block; original question numbering and page provenance were retained.
+- **Correction:** Q10 irrigation project B is printed as `कालितीर`, not `कालीतीर`. Corrected the Hindi stem and explanation in SR-13 candidate JSON and synchronized the tracker row. All other Q1–Q10 stems/options were visually consistent with source page renders; no invented question or option was introduced.
+- Checked option numbers against RPSC official final answer key for Assistant Engineer (DOP A-4/2) Combined Competitive (Pre.) Exam 2024, GK & GS, exam held 28-09-2025, final key published 03-12-2025. Official PDF: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9A96BA68-3F69-4A14-A98A-987E06BC2AC7.pdf. Q1–Q10 sequence **1, 3, 1, 2, 3, 2, 1, 3, 3, 4** exactly matches the SR-13 candidate model-key options. Added a regression assertion for this sequence and Q10 source spelling.
+- Confirmed all 98 SR-13 candidates already identify the same official RPSC final-key PDF URL and `RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03`; no answer status was promoted.
+- Review remains separate from verification: all ten rows stay `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. The official option letter/number match is not expert approval of explanations or canonical topic placement.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q1–Q10**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q11–Q20**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
