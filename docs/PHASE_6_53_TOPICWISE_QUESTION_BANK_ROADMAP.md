@@ -1,3 +1,16 @@
+## 2026-12-23 — Exact-HEAD CI evidence and Flutter test-count correction (Phase 6.56)
+
+- App/data implementation: [9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0](https://github.com/snchat78-svg/AI-COMP/commit/9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0); focused regression-test correction: [7839b1487e9c24f642348d45cd6182a06c054866](https://github.com/snchat78-svg/AI-COMP/commit/7839b1487e9c24f642348d45cd6182a06c054866). The only test-fix change updates the English-section candidate count from 325 to 333 because all eight new candidates retain source English stems and options.
+- Backend workflow [#51261906208](https://github.com/snchat78-svg/AI-COMP/actions/runs/51261906208) on exact code/test HEAD `7839b1487e9c24f642348d45cd6182a06c054866`: **SUCCESS**; pytest job and API container image build both passed. The connector summary did not expose a reliable final test count for this exact run.
+- Flutter workflow [#51261906426](https://github.com/snchat78-svg/AI-COMP/actions/runs/51261906426) on the same exact code/test HEAD: Dart analysis **SUCCESS**; mobile client tests **SUCCESS**. At this checkpoint the release-mode Android APK build step was still **IN_PROGRESS**; APK verification/upload steps had not started and no artifact existed yet. The real Firebase distributable configuration gate was **SKIPPED**, so no Firebase-configured signed production APK is claimed.
+- The earlier Flutter run on implementation SHA `9369fec` failed only because the older expected English-section candidate count was 325; the eight new candidates made the correct count 333. That exact assertion was corrected in commit `7839b14`, and the newer exact-HEAD mobile tests passed. Do not use the earlier failure as the final status.
+- The newest artifact available before this build was artifact [#17624636638](https://github.com/snchat78-svg/AI-COMP/actions/runs/51239981473/artifacts/17624636638), built from older source SHA `afcc165e5244313c707385963f9c0ae8a680afc5` (26,250,644-byte ZIP, GitHub digest `sha256:6114f834490ef254d6dc6f899c509cc1866cfb7b3005de9135fa3a99324f2a6e`). Its ZIP was inspected and contained a 55,664,235-byte `app-release.apk` (SHA-256 `9c8f099310d3096cb6508ac6eacde466338dc727c7b99e3a49ab399058e35bb3`). It is an older CI test APK, not the current Q51–Q60 build, and must not be distributed as the latest app.
+- Exact code/test HEAD remains `7839b1487e9c24f642348d45cd6182a06c054866`; Phase states unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED**.
+
+**NEXT ACTION:** continue sequentially with SR-9 Chemistry Q61–Q70 from the preserved original-PDF page renders; keep Q53 and Q57 in the tracker as concept/diagram gates and keep every unreviewed candidate outside verified history and Quiz.
+
+---
+
 ## 2026-12-23 — SR-9 Chemistry Q51–Q60 incremental candidate intake (Phase 6.56)
 
 - Implementation commit: [9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0](https://github.com/snchat78-svg/AI-COMP/commit/9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0).

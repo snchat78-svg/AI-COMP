@@ -45,3 +45,9 @@ The separate Rajasthan one-liner coverage ledger was not changed: this audit rec
 ## Next action
 
 Continue sequentially with SR-9 Chemistry Q61–Q70 from the preserved original PDF page renders. Keep Q53 and Q57 visible as gated tracker entries, and do not mark the SR-9 batch or Phase 6.56 complete until the official key and independent subject-review gates pass.
+
+## CI evidence
+
+- Backend exact-head workflow [#51261906208](https://github.com/snchat78-svg/AI-COMP/actions/runs/51261906208) on test-fix commit `7839b1487e9c24f642348d45cd6182a06c054866`: pytest and API image build SUCCESS.
+- Flutter exact-head workflow [#51261906426](https://github.com/snchat78-svg/AI-COMP/actions/runs/51261906426) on the same commit: Dart analysis and mobile tests SUCCESS. At documentation time, release-mode APK build was still in progress; verification/upload had not run and no current artifact was available. Firebase distributable configuration gate was skipped.
+- The only test-fix was the English-section total from 325 to 333 to account for the eight additional candidates retaining English source stems/options. An earlier run failed that stale count; the newer exact-head mobile tests passed.

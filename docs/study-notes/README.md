@@ -1,3 +1,11 @@
+## 2026-12-23 — SR-9 Chemistry Q51–Q60 exact-HEAD CI update
+
+- Implementation: [9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0](https://github.com/snchat78-svg/AI-COMP/commit/9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0); Flutter test count correction: [7839b1487e9c24f642348d45cd6182a06c054866](https://github.com/snchat78-svg/AI-COMP/commit/7839b1487e9c24f642348d45cd6182a06c054866).
+- Backend exact-HEAD pytest + API image: PASS. Flutter exact-HEAD Dart analysis + mobile tests: PASS. Release-mode APK build was still running at this checkpoint; verify/upload not yet completed; Firebase signing gate skipped.
+- The Q51–Q60 audit records the 8 inserted review-only candidates and the two held question numbers Q53/Q57.
+
+---
+
 ## 2026-12-23 — SR-9 Chemistry Q51–Q60 incremental candidates
 
 - [Eight Hindi topic-wise candidates](RPSC_JUNIOR_CHEMIST_2025_CHEMISTRY_Q51_60_TOPICWISE_CANDIDATES.md) for Q51, Q52, Q54–Q56 and Q58–Q60. Q53 is held because no current canonical topic exists; Q57 is held because its question depends on an A/B/C source diagram not rendered by the current app.
