@@ -1,0 +1,29 @@
+# GK SR-11 to SR-15 — source-page visual QA log
+
+## Current checkpoint — 23 December 2026
+
+**Status: partial visual review only.** This file records completed source-page checks so later sessions can continue without repeating them. It does not approve or promote candidate questions.
+
+## Completed batch: common Ayush GK Q1–Q10
+
+- Scope: SR-11 (Samhita Maulik Siddhant), SR-12 (Panchkarma) and SR-15 (Kaumarbhritya), General Knowledge Q1–Q10. This is **30 paper appearances representing 10 common question stems**.
+- Source PDFs already stored in `docs/sources/`; page-wise text and manifest already persisted under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR11_TO_SR15/`. No source PDF was re-extracted for this QA batch.
+- The rendered-page artifact came from successful extraction workflow [#51273948112](https://github.com/snchat78-svg/AI-COMP/actions/runs/51273948112), artifact [#17637517528](https://github.com/snchat78-svg/AI-COMP/actions/runs/51273948112/artifacts/17637517528). It contains the original page renders for all five PDFs (SR-11 56 pages, SR-12 52, SR-13 32, SR-14 32, SR-15 53). Artifact expiry: **30 December 2026 07:17 UTC**.
+- Visually compared the Hindi stems and all four options for Q1–Q10 against PDF pages 1–4. Page sequence: Q1–Q2 p.1; Q3 spans p.1–2; Q4–Q5 p.2; Q6 spans p.2–3; Q7–Q8 p.3–4; Q9–Q10 p.4. The three paper-specific page-1 renders were separately inspected; pages 2–4 have identical rendered-image SHA-256 values across SR-11, SR-12 and SR-15, consistent with their common GK section.
+- **Transcription correction found and applied:** Q9, option 3 is printed as English “Jootiyam” with Hindi **“जूतियां”** on source PDF p.4. All three app candidate assets previously stored singular “जूती”. Corrected the Hindi option text in the SR-11, SR-12 and SR-15 JSON assets. The English source-option text and keyed answer were not changed.
+- SR-11 Q1–Q10 were also compared with the RPSC official final answer key dated 28-10-2026 ([official PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/92ADD780-8613-464A-9F34-2FB53FA174A6.pdf)). Keyed option sequence: **1, 1, 2, 1, 2, 2, 1, 3, 4, 1**. All ten candidate option numbers match this source key.
+- This batch did **not** independently reconcile the SR-12 and SR-15 per-paper answer-key PDFs. Their existing answer-key status remains `RPSC_FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING_2026-10-28`; do not mark those answers independently verified on the basis of the shared question text alone.
+- Added a Flutter regression test that asserts Q9 option 3 is exactly “जूतियां” for SR-11, SR-12 and SR-15, and that the entries remain review-only.
+- **Review boundary unchanged:** all 30 appearances remain `NEEDS_REVIEW`, candidate-only, and `live_database_write=false`. This is source-page transcription QA plus the stated SR-11 key comparison—not expert reviewer approval, verified Previous Exam import, live DB write or Quiz promotion.
+
+## Ordered continuation
+
+1. Continue with the next untouched common-set block, **SR-11/SR-12/SR-15 GK Q11–Q20**, using original-page renders. Do not revisit Q1–Q10 unless a new concrete discrepancy is found.
+2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
+3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
+4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
+5. Keep every candidate outside verified learner Previous Exam/Quiz until independent question transcription, answer and topic review are approved. Never change the `NEEDS_REVIEW` or no-live-write guard merely because an image batch was visually checked.
+
+### Render-artifact continuity
+
+The rendered images are currently available in artifact #17637517528 until its stated expiry. If continuation happens after the artifact expires, recreate **page renders only** from the repository-stored PDFs; the already persisted page-wise text, question assets and tracker do not need to be re-extracted. Record the new artifact/run ID here before continuing.
