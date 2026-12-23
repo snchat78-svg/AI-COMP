@@ -1892,7 +1892,7 @@ class LocalPreviousPaperCandidates {
     required String sourcePathPrefix,
     int expectedCount = 40,
     int expectedMaxQuestionNumber = 40,
-    String answerKeyStatus = 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28',
+    String answerKeyStatus = 'RPSC_FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING_2026-10-28',
     Set<int> excludedQuestionNumbers = const <int>{},
   }) async {
     final decoded = jsonDecode(await rootBundle.loadString(assetPath));
