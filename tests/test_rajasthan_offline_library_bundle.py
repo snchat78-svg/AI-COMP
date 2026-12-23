@@ -25,18 +25,22 @@ def _bundle():
     return history, history_parallel, parallel["items"], catalogue
 
 
-def test_rajasthan_offline_bundle_has_five_subjects_277_concepts_and_1621_core_candidates():
+def test_offline_bundle_keeps_five_rajasthan_subjects_plus_india_gs_and_psychology_support():
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 408
     assert len(history_parallel) == 166
     assert len(parallel) == 1047
     assert len(history) + len(history_parallel) + len(parallel) == 1621
-    assert [subject["subject_label"] for subject in catalogue["subjects"]] == [
+    assert [subject["subject_label"] for subject in catalogue["subjects"][:5]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
         "राजस्थान राजव्यवस्था एवं प्रशासन",
         "राजस्थान कला एवं संस्कृति",
         "राजस्थान अर्थव्यवस्था",
+    ]
+    assert [subject["subject_label"] for subject in catalogue["subjects"][5:]] == [
+        "भारत सामान्य अध्ययन",
+        "शैक्षिक मनोविज्ञान",
     ]
     concepts = [
         subtopic["concept_id"]
@@ -44,8 +48,9 @@ def test_rajasthan_offline_bundle_has_five_subjects_277_concepts_and_1621_core_c
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 277
+    assert len(concepts) == 309
     assert len(concepts) == len(set(concepts))
+    assert sum(len(group["subtopics"]) for subject in catalogue["subjects"][5:] for group in subject["topic_groups"]) == 32
 
 
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
