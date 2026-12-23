@@ -1538,3 +1538,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - SR-14 Q1–Q10 page QA/key matching also complete; Q6 evidence gap is documented. SR-13 98/98 active candidates page/key reviewed; Q31/Q88 deleted and excluded. SR-11/12/15 common GK Q1–Q40 visually reviewed; per-paper SR12/SR15 final-key match pending.
 
 **NEXT ACTION — exact:** continue **SR-14 GK Q21–Q30** from original page renders. Compare stems/four options/page locators, answer options against RPSC 30-07-2026 model key, independently verify explanation facts where possible, update candidate JSON/tests and QA evidence only for proven corrections. Then continue Q31–Q40 in order. Keep final-key reconciliation and all independent-review statuses pending until official evidence is found. Do not repeat SR-14 Q1–Q20 or SR-13 98/98.
+
+
+## 2026-12-23 — latest continuation: SR-14 GK Q1–Q30 complete (RPSC MODEL key only)
+
+- SR-14 Q21–Q30 page-image visual review completed on source pages 8–11; all ten Hindi stems, four substantive choices and page locators match. No transcription correction in this batch.
+- Direct RPSC one-page model-key PDF was checked: exam 14-07-2026; Model Answer Key issue date 30-07-2026. Q21–Q30 option sequence `2,4,1,3,2,4,2,2,4,2` matches candidates. This is **not** a final answer key.
+- Strengthened explanations: Q21 UNEP global municipal solid waste 2.1bn tonnes (2023); Q24 Cold Desert added as India's 13th UNESCO biosphere reserve in Himachal in Sep 2025; Q26 PM-AASHA's four official components PSS/PDPS/MIS/PSF; Q27 MSME exports share 48.58% (not 30%); Q28 Pavagada Solar Park is in Karnataka (not Punjab); Q29 US software-export destination 52.9% vs Europe's 32.8%; Q30 global services FDI 53.5% (not 65.3%), named sectors >88%, FY25 total exports $825.3bn / +6.1%.
+- Added Flutter regression test for Q21–Q30 key sequence and all key factual claims/guardrails. No question text/options changed, so tracker remains unchanged.
+- SR-14 Q1–Q30 source-page reviews completed; Q1–Q20 explanations/source caveats and Q21–Q30 facts are logged in the visual QA file. All 100 SR14 candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; model key only and final-key/independent-review pending. Previous unresolved primary-source gaps remain for Q6, Q11, Q14, Q15.
+- SR-13 remains completed with 98/98 active GK candidates page/key reviewed (Q31/Q88 deleted); SR11/12/15 shared GK Q1–Q40 visually reviewed, SR12/SR15 independent final key matching pending.
+
+**NEXT ACTION — exact:** continue **SR-14 GK Q31–Q40**. Check original page images, all Hindi stems/four substantive choices/page locators, compare key numbers to direct RPSC 30-07-2026 model PDF, improve explanations only where evidence is reliable, add tests and update audit/WORK_LOG/checkpoint. Do not repeat SR-14 Q1–Q30 or SR-13 98/98. Final answer-key reconciliation remains a separate pending phase.
