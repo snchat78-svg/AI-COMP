@@ -1479,6 +1479,10 @@
             {
               "label": "अंतरिक्ष, रक्षा एवं प्रौद्योगिकी",
               "concept_id": "catalog.indian_science_defence_technology"
+            },
+            {
+              "label": "औषधीय वनस्पतियाँ एवं वनस्पति विज्ञान",
+              "concept_id": "catalog.indian_science_medicinal_plants"
             }
           ]
         },

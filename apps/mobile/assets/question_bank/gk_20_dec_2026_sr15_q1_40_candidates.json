@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-23",
-  "description": "40 Hindi General Knowledge question appearances from RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya (SR-15, Q1–40). Same common GK content as the three other Ayush lecturer subject papers, with this examination's own official final answer key and source provenance. Four Hindi options, Hindi answer/explanation, source hash and PDF page. Review-only, not verified history or learner quiz. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR.",
+  "description": "40 Hindi General Knowledge question appearances from RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya (SR-15, Q1–40). Same common GK content as the three other Ayush lecturer subject papers, with this examination's own official final answer key and source provenance. Four Hindi options, Hindi answer/explanation, source hash and PDF page. Review-only, not verified history or learner quiz. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR.",
   "candidate_count": 40,
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
@@ -11,9 +11,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q001",
       "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_cuisine",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Social Life",
-      "canonical_subtopic": "Traditional Cuisine",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "राजस्थानी खान-पान",
       "question_number": 1,
       "question_text_hi": "राजस्थान का कौन-सा मुख्य अनाज ‘खीच’ अथवा ‘खीचड़ो’ बनाने में प्रयुक्त होता है?",
       "options_hi": [
@@ -72,9 +72,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q002",
       "concept_id": "catalog.rajasthan_art_and_culture_social_life_suriiti_and_positive_customs",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Social Life",
-      "canonical_subtopic": "Suriiti and Positive Customs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "सुरीतियाँ एवं लोक-संस्कार",
       "question_number": 2,
       "question_text_hi": "माघ मास की संक्रांति के दिन सूर्य-पूजा के लिए सात धान्यों से बनाई जाने वाली ‘खीच’ और ‘गुड़राब’ को क्या कहा जाता है?",
       "options_hi": [
@@ -133,9 +133,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q003",
       "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Ancient Civilization Sites",
-      "canonical_subtopic": "Ahar-Banas Culture",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्राचीन सभ्यता स्थल",
+      "canonical_subtopic": "आहड़-बनास संस्कृति",
       "question_number": 3,
       "question_text_hi": "ताम्रपाषाणकालीन आहड़ में चावल एवं बाजरे के प्रमाण किसने खोजे थे?",
       "options_hi": [
@@ -194,9 +194,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q004",
       "concept_id": "catalog.rajasthan_history_ancient_history_kalibangan",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Ancient Civilization Sites",
-      "canonical_subtopic": "Kalibangan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्राचीन सभ्यता स्थल",
+      "canonical_subtopic": "कालीबंगा",
       "question_number": 4,
       "question_text_hi": "कृषि के संदर्भ में प्राक्-हड़प्पा कालीन कालीबंगा से प्राप्त निम्नलिखित तथ्यों में से कौन-सा असत्य है?",
       "options_hi": [
@@ -255,9 +255,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q005",
       "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Ancient Civilization Sites",
-      "canonical_subtopic": "Ahar-Banas Culture",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्राचीन सभ्यता स्थल",
+      "canonical_subtopic": "आहड़-बनास संस्कृति",
       "question_number": 5,
       "question_text_hi": "आहड़ किस ताम्र-अयस्क के भंडारों के मध्य स्थित है?",
       "options_hi": [
@@ -316,9 +316,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q006",
       "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_non_metallic_minerals",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Agriculture and Resources",
-      "canonical_subtopic": "Non-Metallic Minerals",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "अधात्विक खनिज",
       "question_number": 6,
       "question_text_hi": "राजनगर-कांकरोली के पास स्थित रायलो पर्वत-श्रेणी में किस खनिज की प्रधानता है?",
       "options_hi": [
@@ -376,10 +376,10 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q007",
-      "concept_id": "candidate.general_science.botany.medicinal_plants",
-      "canonical_subject": "General Science",
-      "canonical_topic": "Biology",
-      "canonical_subtopic": "Medicinal Plants",
+      "concept_id": "catalog.indian_science_medicinal_plants",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "औषधीय वनस्पतियाँ एवं वनस्पति विज्ञान",
       "question_number": 7,
       "question_text_hi": "निम्नलिखित में से किस औषधीय पौधे को ‘कुष्ठनाशिनी’ भी कहा जाता है?",
       "options_hi": [
@@ -437,10 +437,10 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q008",
-      "concept_id": "candidate.general_science.botany.medicinal_plants",
-      "canonical_subject": "General Science",
-      "canonical_topic": "Biology",
-      "canonical_subtopic": "Medicinal Plants",
+      "concept_id": "catalog.indian_science_medicinal_plants",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "औषधीय वनस्पतियाँ एवं वनस्पति विज्ञान",
       "question_number": 8,
       "question_text_hi": "निम्नलिखित रोगों के उपचार में प्रयुक्त वनस्पतियों का सही मिलान चुनिए: A. अतिसार, B. पांडु रोग, C. मधुमेह, D. रक्तचाप; I. छोटी हरड़, II. गुड़मार के पत्ते, III. शतावरी के पत्ते, IV. अर्जुन की छाल।",
       "options_hi": [
@@ -499,9 +499,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q009",
       "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Language, Tribes and Traditions",
-      "canonical_subtopic": "Traditional Dress and Ornaments",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "पारंपरिक वेशभूषा एवं आभूषण",
       "question_number": 9,
       "question_text_hi": "‘मादिल’ निम्नलिखित में से किसका एक प्रकार था?",
       "options_hi": [
@@ -560,9 +560,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q010",
       "concept_id": "catalog.rajasthan_art_and_culture_social_life_suriiti_and_positive_customs",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Social Life",
-      "canonical_subtopic": "Suriiti and Positive Customs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "सुरीतियाँ एवं लोक-संस्कार",
       "question_number": 10,
       "question_text_hi": "सावित्री व्रत में किस वृक्ष की पूजा की जाती है?",
       "options_hi": [
@@ -621,9 +621,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q011",
       "concept_id": "catalog.rajasthan_art_and_culture_social_life_ornaments_and_crafts",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Social Life",
-      "canonical_subtopic": "Ornaments and Traditional Crafts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "आभूषण एवं पारंपरिक शिल्प",
       "question_number": 11,
       "question_text_hi": "निम्नलिखित आभूषणों का उन्हें धारण किए जाने वाले अंगों से मिलान कीजिए: A. बारी, B. गजरा, C. कन्दोरा, D. लंगर; I. पाँव, II. कमर, III. हाथ, IV. नाक।",
       "options_hi": [
@@ -682,9 +682,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q012",
       "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Fairs and Festivals",
-      "canonical_subtopic": "Other Major Fairs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "मेले एवं त्योहार",
+      "canonical_subtopic": "अन्य प्रमुख मेले",
       "question_number": 12,
       "question_text_hi": "राजस्थान में होली के अवसर पर मनाई जाने वाली निम्न परंपराओं का उनके स्थानों से सही मिलान कीजिए: A. कोड़ामार होली, B. लट्ठमार होली, C. भगोरिया होली, D. गिंदड़ नृत्य; I. श्री महावीरजी, II. भिनाय, III. शेखावाटी, IV. बाँसवाड़ा।",
       "options_hi": [
@@ -743,9 +743,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q013",
       "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_bhil",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Language, Tribes and Traditions",
-      "canonical_subtopic": "Bhil Tribe",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "भील जनजाति",
       "question_number": 13,
       "question_text_hi": "भीलों में ‘पाल’ किसे कहा जाता है?",
       "options_hi": [
@@ -804,9 +804,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q014",
       "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_theatre",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Folk Dance and Music",
-      "canonical_subtopic": "Folk Theatre",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "लोक नृत्य एवं संगीत",
+      "canonical_subtopic": "लोक नाट्य",
       "question_number": 14,
       "question_text_hi": "भील जनजाति के प्रसिद्ध ‘गवरी नृत्य’ के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
       "options_hi": [
@@ -865,9 +865,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q015",
       "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Language, Tribes and Traditions",
-      "canonical_subtopic": "Folk Deities",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
       "question_number": 15,
       "question_text_hi": "मोरन देवी किस जाति की इष्ट देवी मानी जाती हैं?",
       "options_hi": [
@@ -926,9 +926,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q016",
       "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_garasia",
-      "canonical_subject": "Rajasthan Art and Culture",
-      "canonical_topic": "Language, Tribes and Traditions",
-      "canonical_subtopic": "Garasia Tribe",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "गरासिया जनजाति",
       "question_number": 16,
       "question_text_hi": "गरासियों में निम्नलिखित में से कौन-सा विवाह-प्रकार प्रचलित नहीं था?",
       "options_hi": [
@@ -987,9 +987,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q017",
       "concept_id": "catalog.rajasthan_history_social_reform_arya_samaj_and_reform",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Social Reform in Princely States",
-      "canonical_subtopic": "Arya Samaj and Reform Societies",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "रियासतों में सामाजिक सुधार",
+      "canonical_subtopic": "आर्य समाज एवं सुधार सभाएँ",
       "question_number": 17,
       "question_text_hi": "राजस्थान में आर्य समाज के संदर्भ में निम्न कथनों पर विचार कीजिए: A. दयानंद सरस्वती 1864–65 में राजस्थान आए और करौली, कुशलगढ़, जयपुर तथा दूदू में प्रवचन दिए। B. वे 1881 में पुनः राजस्थान आए तथा बनेड़ा, शाहपुरा, उदयपुर और जोधपुर रियासतों में जागरूकता का प्रसार किया। सही विकल्प चुनिए।",
       "options_hi": [
@@ -1048,9 +1048,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q018",
       "concept_id": "catalog.rajasthan_history_social_reform_arya_samaj_and_reform",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Social Reform in Princely States",
-      "canonical_subtopic": "Arya Samaj and Reform Societies",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "रियासतों में सामाजिक सुधार",
+      "canonical_subtopic": "आर्य समाज एवं सुधार सभाएँ",
       "question_number": 18,
       "question_text_hi": "वाल्टरकृत हितकारिणी सभा के संदर्भ में कथनों पर विचार कीजिए: A. इसकी स्थापना 1888 में अजमेर में हुई थी। B. इसके पाँचों सदस्य अलग-अलग जातियों से संबंधित थे। सही कूट चुनिए।",
       "options_hi": [
@@ -1109,9 +1109,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q019",
       "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_public_awareness_press_literature",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Freedom Movement and Integration",
-      "canonical_subtopic": "Public Awareness, Press and Literary Consciousness",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "जनजागृति, प्रेस एवं साहित्यिक चेतना",
       "question_number": 19,
       "question_text_hi": "उन्नीसवीं सदी में राजस्थान में प्रकाशित समाचार-पत्रों का उनके प्रकाशन-स्थानों से मिलान कीजिए: A. मजहरुल सुरूर, B. सज्जन कीर्ति सुधारक, C. देश हितैषी, D. राजस्थान; i. उदयपुर, ii. ब्यावर, iii. भरतपुर, iv. अजमेर।",
       "options_hi": [
@@ -1170,9 +1170,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q020",
       "concept_id": "catalog.rajasthan_history_princely_states_rajputana_overview",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Princely States and Thikanas",
-      "canonical_subtopic": "Rajputana Princely State Overview",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजपूताना की प्रमुख रियासतें एवं ठिकाने",
+      "canonical_subtopic": "राजपूताना का रियासती स्वरूप",
       "question_number": 20,
       "question_text_hi": "राजस्थान में अंग्रेजों के अनुचित हस्तक्षेप का सबसे पहले विरोध निम्नलिखित में से किस शासक ने किया था?",
       "options_hi": [
@@ -1231,9 +1231,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q021",
       "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Peasant and Tribal Movements",
-      "canonical_subtopic": "Bijolia Movement",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "बिजौलिया किसान आंदोलन",
       "question_number": 21,
       "question_text_hi": "विजय सिंह पथिक ने किसान पंचायत से त्यागपत्र क्यों दिया था?",
       "options_hi": [
@@ -1292,9 +1292,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q022",
       "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Peasant and Tribal Movements",
-      "canonical_subtopic": "Praja Mandal Movements",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "प्रजामंडल आंदोलन",
       "question_number": 22,
       "question_text_hi": "‘मदन खादी कुटीर’ किस प्रजामंडल से संबंधित था?",
       "options_hi": [
@@ -1353,9 +1353,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q023",
       "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_tribal_resistance",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Peasant and Tribal Movements",
-      "canonical_subtopic": "Tribal Resistance",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "जनजातीय प्रतिरोध आंदोलन",
       "question_number": 23,
       "question_text_hi": "डूंगरपुर-बाँसवाड़ा के भील आंदोलन के संबंध में कौन-से कथन सही हैं? A. यह सामाजिक एवं धार्मिक सुधार आंदोलन था, जिसने बाद में राजनीतिक स्वरूप ग्रहण किया। B. सामाजिक जागरूकता के कारण भीलों ने ठाकुरों के आदेश मानने से इनकार किया। C. इस भील क्षेत्र में राज्य का आबकारी राजस्व घटा। D. गोविंदगिरि बेड़सा गाँव के कृषक भील थे। सही कूट चुनिए।",
       "options_hi": [
@@ -1414,9 +1414,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q024",
       "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Freedom Movement and Integration",
-      "canonical_subtopic": "Formation of Greater Rajasthan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "वृहद राजस्थान का गठन",
       "question_number": 24,
       "question_text_hi": "राजस्थान के एकीकरण के दौरान पी. सत्यनारायण राव समिति की अनुशंसा पर वन एवं सहकारिता विभाग निम्नलिखित में से कहाँ स्थापित किए गए?",
       "options_hi": [
@@ -1475,9 +1475,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q025",
       "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
-      "canonical_subject": "Rajasthan History",
-      "canonical_topic": "Freedom Movement and Integration",
-      "canonical_subtopic": "Formation of Greater Rajasthan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "वृहद राजस्थान का गठन",
       "question_number": 25,
       "question_text_hi": "कोटा के महाराव के एकीकरण प्रयासों के प्रति उदयपुर के महाराणा का क्या रुख था?",
       "options_hi": [
@@ -1536,9 +1536,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q026",
       "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Location and Physical Features",
-      "canonical_subtopic": "Aravalli Range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
       "question_number": 26,
       "question_text_hi": "राजस्थान के निम्नलिखित पर्वतीय शिखरों को उनकी ऊँचाई के आरोही क्रम में व्यवस्थित कीजिए: A. कुंभलगढ़, B. जेलिया डूंगरी, C. सिरवासा, D. देलवाड़ा। सही कूट चुनिए।",
       "options_hi": [
@@ -1597,9 +1597,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q027",
       "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Location and Physical Features",
-      "canonical_subtopic": "Aravalli Range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
       "question_number": 27,
       "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए: A. जयसमंद झील के पश्चिम में लसाड़िया का पठार स्थित है। B. भोराट पठार की औसत ऊँचाई 1,225 मीटर है। C. उदयपुर बेसिन को चारों ओर से घेरे भू-आकृति को ‘भाकर’ कहा जाता है। सही कथन चुनिए।",
       "options_hi": [
@@ -1658,9 +1658,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q028",
       "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_mahi_river",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Rivers and Drainage",
-      "canonical_subtopic": "Mahi River",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "माही नदी",
       "question_number": 28,
       "question_text_hi": "निम्नलिखित में से कौन-सी नदी अपना जल खंभात की खाड़ी में विसर्जित करती है?",
       "options_hi": [
@@ -1719,9 +1719,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q029",
       "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_major_lakes",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Lakes, Dams and Canals",
-      "canonical_subtopic": "Other Major Lakes",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "झीलें, बाँध एवं नहरें",
+      "canonical_subtopic": "अन्य प्रमुख झीलें",
       "question_number": 29,
       "question_text_hi": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
       "options_hi": [
@@ -1780,9 +1780,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q030",
       "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_sabarmati_river",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Rivers and Drainage",
-      "canonical_subtopic": "Sabarmati River",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "साबरमती नदी",
       "question_number": 30,
       "question_text_hi": "निम्नलिखित में से कौन-सी नदी साबरमती नदी की सहायक नदी है?",
       "options_hi": [
@@ -1841,9 +1841,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q031",
       "concept_id": "catalog.rajasthan_geography_climate_and_environment_climate_regions",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Climate and Environment",
-      "canonical_subtopic": "Climate Regions",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "जलवायु प्रदेश",
       "question_number": 31,
       "question_text_hi": "दिए गए राजस्थान के मानचित्र में छायांकित क्षेत्र में कौन-सा जलवायु प्रदेश पाया जाता है?",
       "options_hi": [
@@ -1902,9 +1902,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q032",
       "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Climate and Environment",
-      "canonical_subtopic": "Soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
       "question_number": 32,
       "question_text_hi": "राजस्थान में मध्यम काली मिट्टी का विस्तार किस प्रदेश में है?",
       "options_hi": [
@@ -1963,9 +1963,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q033",
       "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Climate and Environment",
-      "canonical_subtopic": "Natural Vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
       "question_number": 33,
       "question_text_hi": "राजस्थान के शुष्क सागवान वनों के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
       "options_hi": [
@@ -2024,9 +2024,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q034",
       "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Agriculture and Resources",
-      "canonical_subtopic": "Major Crops",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "प्रमुख फसलें",
       "question_number": 34,
       "question_text_hi": "दुर्गापुरा-65, चंबल-65 और राज-3070 आदि किस फसल की उन्नत किस्में हैं?",
       "options_hi": [
@@ -2085,9 +2085,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q035",
       "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Agriculture and Resources",
-      "canonical_subtopic": "Major Crops",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "प्रमुख फसलें",
       "question_number": 35,
       "question_text_hi": "राजस्थान में सोयाबीन के प्रमुख उत्पादक जिलों का सही युग्म कौन-सा है?",
       "options_hi": [
@@ -2146,9 +2146,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q036",
       "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_livestock",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Agriculture and Resources",
-      "canonical_subtopic": "Livestock",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "पशुधन",
       "question_number": 36,
       "question_text_hi": "राजस्थान में 2012 की पशुगणना की तुलना में 20वीं पशुगणना (2019) में किस पशुधन की वृद्धि दर ऋणात्मक नहीं रही?",
       "options_hi": [
@@ -2207,9 +2207,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q037",
       "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_livestock",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Agriculture and Resources",
-      "canonical_subtopic": "Livestock",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "पशुधन",
       "question_number": 37,
       "question_text_hi": "सूची-I के पशुधन का सूची-II की नस्लों से मिलान कीजिए: A. भेड़, B. ऊँट, C. भैंस, D. गौवंश; I. चनोथर, II. गोमठ, III. मेहसाना, IV. कांकरेज। सही कूट चुनिए।",
       "options_hi": [
@@ -2268,9 +2268,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q038",
       "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Population and Human Geography",
-      "canonical_subtopic": "Census 2011 Basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
       "question_number": 38,
       "question_text_hi": "जनगणना 2011 के अनुसार राजस्थान में कुल जनसंख्या में अनुसूचित जाति का प्रतिशत सर्वाधिक और न्यूनतम किस जिले में था?",
       "options_hi": [
@@ -2329,9 +2329,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q039",
       "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Population and Human Geography",
-      "canonical_subtopic": "Census 2011 Basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
       "question_number": 39,
       "question_text_hi": "जनगणना 2011 के अनुसार राजस्थान में निम्नलिखित में से किस जिला-युग्म का लिंगानुपात सबसे कम था?",
       "options_hi": [
@@ -2390,9 +2390,9 @@
     {
       "candidate_id": "GK20DEC26-SR-15-Q040",
       "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
-      "canonical_subject": "Rajasthan Geography",
-      "canonical_topic": "Population and Human Geography",
-      "canonical_subtopic": "Census 2011 Basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
       "question_number": 40,
       "question_text_hi": "जनगणना 2011 के अनुसार राजस्थान में क्रमशः सर्वाधिक ग्रामीण और नगरीय साक्षरता दर वाले जिले कौन-से थे?",
       "options_hi": [
