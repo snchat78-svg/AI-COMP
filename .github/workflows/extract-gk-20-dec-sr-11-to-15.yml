@@ -203,7 +203,24 @@ jobs:
             echo "No extraction text changes to persist."
           else
             git commit -m "Persist GK SR-11 to SR-15 page extraction text"
-            git push
+            # Other main-branch work may land while the five PDFs are being rendered.
+            # Rebase the extraction-only commit before pushing so source text is not lost.
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "::error::Could not rebase extraction output onto latest main."
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                echo "Persisted SR-11 to SR-15 source text on latest main."
+                exit 0
+              fi
+              echo "Push raced with another main update; retrying after fetch/rebase (attempt $attempt)."
+              sleep "$((attempt * 3))"
+            done
+            echo "::error::Could not persist extraction output after five safe push attempts."
+            exit 1
           fi
 
       - name: Publish extraction summary
