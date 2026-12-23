@@ -1381,3 +1381,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Flutter workflow [#51313084530](https://github.com/snchat78-svg/AI-COMP/actions/runs/51313084530) for mapping implementation SHA `db9deabb` passed Dart analysis and all mobile tests; release APK build/verification remained in progress and Firebase distributable gate was skipped. Backend workflow [#51313314289](https://github.com/snchat78-svg/AI-COMP/actions/runs/51313314289) remained in progress at handoff. Recheck latest workflows before reporting APK or current-main backend success.
 
 **Exact next action:** verify latest CI. Then page-image proofread question stems/options and the 3 earlier answer-explanation conflicts already reconciled against government sources; run independent answer/topic review. No PDF re-extraction. Keep the 330 Ayush specialist questions out of this GK batch.
+
+
+## 2026-12-23 — latest verified continuation point: SR-11/12/15 Q1–Q10 visual QA
+
+- Completed original-page visual review for the common GK questions Q1–Q10 across SR-11, SR-12 and SR-15: 30 exam appearances / 10 shared question stems. Stems and all four Hindi options were compared with source PDF pages 1–4; exact page evidence, artifact/run references and limits are recorded in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`.
+- Found and fixed one transcription error: Q9 option 3 is source-spelled `जूतियां`, not `जूती`. Updated all three source-specific candidate JSONs and added a Flutter regression test. No answer/topic changes.
+- SR-11 official RPSC final key Q1–Q10 independently checked; option sequence 1,1,2,1,2,2,1,3,4,1 matches candidates. SR-12 and SR-15 key reconciliation remains pending; do not infer their per-paper verification from shared question text.
+- All records remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No verified Previous Exam or Quiz promotion occurred. Full GK batch remains 318 exam appearances / 238 distinct stems.
+- CI at prior HEAD `4b8842e4e34c58f2cf491f1c98cef06d057b5ffe` had backend and Flutter workflows successful; the subsequent Q9 asset/test/document commits are newer and their exact-HEAD Actions must be checked before this increment is called CI-validated. Firebase distributable-signing gate remains a separate requirement.
+
+**NEXT ACTION — exact:** continue the next untouched block, **SR-11/SR-12/SR-15 GK Q11–Q20**, from original source page renders; retain source-specific locators and reconcile per-paper answer keys separately. Then proceed sequentially through Q21–Q40, followed by separate SR-13 and SR-14 blocks. If the page-render artifact expires (artifact #17637517528, expiry 2026-12-30 07:17 UTC), rerender pages from the PDFs already stored in the repository; do not repeat text extraction, candidate generation or the completed Q1–Q10 checks.
