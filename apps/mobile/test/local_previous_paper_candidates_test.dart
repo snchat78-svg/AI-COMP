@@ -1018,6 +1018,7 @@ void main() {
       expect(rows.every((item) => item.explanationHindi?.isNotEmpty == true), isTrue);
       expect(rows.every((item) =>
           item.answerKeyStatus == 'RPSC_FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING_2026-10-28'), isTrue);
+      expect(rows.every((item) => item.answerKeyLabel.contains('mapping pending')), isTrue);
       expect(rows.every((item) =>
           item.reviewStatus == 'NEEDS_REVIEW' &&
           item.previousYearPaperLane ==
