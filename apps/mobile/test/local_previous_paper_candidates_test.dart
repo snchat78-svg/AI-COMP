@@ -1798,4 +1798,74 @@ void main() {
     expect(q20.explanationHindi, contains('un.org'));
   });
 
+  test('SR-14 GK Q21-Q30 matches RPSC MODEL key and verified economic/environment facts', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr14 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-14-Q') &&
+            item.questionNumber >= 21 &&
+            item.questionNumber <= 30)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const modelKey = <int>[2, 4, 1, 3, 2, 4, 2, 2, 4, 2];
+
+    expect(sr14, hasLength(10));
+    expect(
+      sr14.map((item) => item.modelKeyOptionNumber).toList(),
+      modelKey,
+    );
+
+    for (final item in sr14) {
+      expect(item.answerKeyStatus, 'RPSC_MODEL_ANSWER_KEY_2026-07-30');
+      expect(
+        item.answerReviewStatus,
+        'RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING',
+      );
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+
+    final q21 = sr14.singleWhere((item) => item.questionNumber == 21);
+    expect(q21.explanationHindi, contains('2.1 बिलियन टन'));
+    expect(q21.explanationHindi, contains('unep.org'));
+
+    final q24 = sr14.singleWhere((item) => item.questionNumber == 24);
+    expect(q24.explanationHindi, contains('27 सितम्बर 2025'));
+    expect(q24.explanationHindi, contains('13'));
+    expect(q24.explanationHindi, contains('unesco.org'));
+
+    final q26 = sr14.singleWhere((item) => item.questionNumber == 26);
+    expect(q26.explanationHindi, contains('Price Support Scheme (PSS)'));
+    expect(q26.explanationHindi, contains('Price Deficit Payment Scheme (PDPS)'));
+    expect(q26.explanationHindi, contains('Market Intervention Scheme (MIS)'));
+    expect(q26.explanationHindi, contains('Price Stabilisation Fund (PSF)'));
+
+    final q27 = sr14.singleWhere((item) => item.questionNumber == 27);
+    expect(q27.explanationHindi, contains('48.58%'));
+    expect(q27.explanationHindi, contains('31.1%'));
+    expect(q27.explanationHindi, isNot(contains('30 प्रतिशत निर्यात')));
+
+    final q28 = sr14.singleWhere((item) => item.questionNumber == 28);
+    expect(q28.answerInHindi, 'विकल्प 2 — पावागढ़ सौर पार्क – पंजाब');
+    expect(q28.explanationHindi, contains('Pavagada'));
+    expect(q28.explanationHindi, contains('कर्नाटक'));
+    expect(q28.explanationHindi, contains('पंजाब में नहीं'));
+
+    final q29 = sr14.singleWhere((item) => item.questionNumber == 29);
+    expect(q29.explanationHindi, contains('अमेरिका'));
+    expect(q29.explanationHindi, contains('52.9%'));
+    expect(q29.explanationHindi, contains('32.8%'));
+    expect(q29.explanationHindi, contains('2% से 4.3%'));
+
+    final q30 = sr14.singleWhere((item) => item.questionNumber == 30);
+    expect(q30.explanationHindi, contains('53.5%'));
+    expect(q30.explanationHindi, contains('88% से अधिक'));
+    expect(q30.explanationHindi, contains('USD 825.3 billion'));
+    expect(q30.explanationHindi, contains('6.1%'));
+  });
+
 }
