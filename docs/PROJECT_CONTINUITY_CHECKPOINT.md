@@ -1505,3 +1505,13 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - After SR-13 Q91–Q100, transition to SR-14 Q1–Q10. Do not repeat already reviewed SR-11/12/15 Q1–Q40 or SR-13 Q1–Q90.
 
 **NEXT ACTION — exact:** start **SR-13 GK Q91–Q100**, verify original page images and exact Hindi text/options, official key sequence, answer explanations and PDF locators; correct only source-supported discrepancies, update tests/tracker/QA log. Then close SR-13 with explicit 98/98 accounting and begin SR-14 Q1–Q10.
+
+
+## 2026-12-23 — SR-13 completed; next exact phase SR-14 GK Q1–Q10
+
+- SR-13 GK & GS source-page visual QA is complete for **98/98 active candidate questions** through Q100. Q31 and Q88 are intentionally excluded as deleted by the RPSC final key. Last block Q91–Q100 on pp.29–31 all matched source stems/four options/page locators; official key sequence `1,3,2,1,4,4,2,3,3,3` matches. A test now guards 98 active rows plus Q31/Q88 absence.
+- Earlier SR13 corrections: Q10 `कालितीर`; Q12 negative options `-1.66` and `-2.09`; Q43 UNESCO explanation; Q54 source Hindi `दीर्घकालिक` / `वुचेरेरिया बैंक्रॉफ्टाई`; Q66 GSDP 12.02%; Q69 Renu Yadav (U-23) vs Deepali Sharma (U-15); Q73 I Creative Minds. Full references and block details are in the visual QA log.
+- All 98 active SR13 candidates remain review-only `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. Do not promote to learner Previous Exam/Quiz without independent reviewer/topic/explanation approval.
+- Previous stage SR11/12/15 common GK Q1–Q40 completed visually (120 appearances); SR11 key checked but SR12/SR15 per-paper key reconciliation still pending. Q31 shared map offline-display code/asset was added in that stage. Ayush specialist questions Q41–Q150 remain outside current general GK audit.
+
+**NEXT ACTION — exact:** start **SR-14 GK Q1–Q10** from the SR-14 source PDF and candidate JSON. Inspect every Hindi stem/four substantive options/page locator, match the independent SR14 official key, fix only proven differences, add/adjust regression tests and update tracker/visual QA log. Do not redo completed SR13 98/98.
