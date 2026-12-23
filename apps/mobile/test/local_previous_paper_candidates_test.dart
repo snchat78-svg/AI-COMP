@@ -965,6 +965,18 @@ void main() {
     }
     expect(sr13.every((item) => item.answerKeyStatus == 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03'), isTrue);
     expect(sr14.every((item) => item.answerKeyStatus == 'RPSC_MODEL_ANSWER_KEY_2026-07-30'), isTrue);
+    expect(
+      sr13.singleWhere((item) => item.questionNumber == 19).answerReviewFlag,
+      contains('MANUAL_REVIEW_REQUIRED'),
+    );
+    expect(
+      sr13.singleWhere((item) => item.questionNumber == 41).answerReviewFlag,
+      contains('MANUAL_REVIEW_REQUIRED'),
+    );
+    expect(
+      sr14.singleWhere((item) => item.questionNumber == 90).answerReviewFlag,
+      contains('MANUAL_REVIEW_REQUIRED'),
+    );
   });
 
   test('English-section candidates preserve original English questions and all options', () async {
