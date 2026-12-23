@@ -79,6 +79,7 @@ class LocalPreviousPaperCandidate {
     this.optionsEnglish = const [],
     this.explanationHindi,
     this.answerReviewFlag = '',
+    this.answerReviewStatus = '',
   });
 
   final String candidateId;
@@ -110,6 +111,7 @@ class LocalPreviousPaperCandidate {
   final List<String> optionsEnglish;
   final String? explanationHindi;
   final String answerReviewFlag;
+  final String answerReviewStatus;
 
   String get modelKeyOptionText {
     final index = modelKeyOptionNumber - 1;
@@ -171,6 +173,7 @@ class LocalPreviousPaperCandidate {
       optionsEnglish: englishOptions,
       explanationHindi: _optionalString(json['explanation_hi']),
       answerReviewFlag: _readString(json['answer_review_flag']),
+      answerReviewStatus: _readString(json['answer_review_status']),
     );
   }
 }
