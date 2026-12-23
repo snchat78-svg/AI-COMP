@@ -81,14 +81,21 @@ def read_pages(sid):
     if len(pages)<20: raise RuntimeError(f"{sid} page OCR incomplete: {len(pages)} pages")
     return pages
 
-def page_locator(stem, pages):
+def page_locator(stem, pages, extra=""):
     q=tokens(stem)
     scores=[]
     for pg, txt in pages.items():
         t=tokens(txt)
         scores.append((len(q&t)/max(1,len(q)),pg))
     scores.sort(reverse=True)
-    if not scores or scores[0][0] < 0.45:
+    if (not scores or scores[0][0] < 0.45) and extra:
+        q=tokens(stem+" "+extra)
+        scores=[]
+        for pg, txt in pages.items():
+            t=tokens(txt)
+            scores.append((len(q&t)/max(1,len(q)),pg))
+        scores.sort(reverse=True)
+    if not scores or scores[0][0] < 0.35:
         raise RuntimeError(f"Could not safely locate PDF page for question: {stem[:100]} scores={scores[:3]}")
     return scores[0][1], scores[0][0]
 
@@ -496,7 +503,11 @@ def update_common_gk_pages():
         pages=read_pages(sid)
         for item in obj["items"]:
             source=base["items"][item["question_number"]-1]
-            page,score=page_locator(source["question_text_hi"],pages)
+            page,score=page_locator(
+                source["question_text_hi"],
+                pages,
+                " ".join(option["text"] for option in source.get("options_hi", [])),
+            )
             item["pdf_page"]=page
             item["source_reference"]=f"{item['exam_name']}; सामान्य ज्ञान प्रश्न {item['question_number']}; PDF पृष्ठ {page}"
             item["source_label"]=f"{item['exam_name']} — सामान्य ज्ञान प्रश्न {item['question_number']} (PDF पृष्ठ {page})"
