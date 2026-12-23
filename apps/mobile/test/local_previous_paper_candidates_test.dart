@@ -1299,4 +1299,51 @@ void main() {
     );
   });
 
+  test('SR-11/12/15 GK Q31 keeps the shaded Rajasthan map available offline', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    for (final source in const <String>['SR-11', 'SR-12', 'SR-15']) {
+      final item = items.singleWhere(
+        (candidate) => candidate.candidateId == 'GK20DEC26-$source-Q031',
+      );
+      expect(
+        item.questionTextHindi,
+        'ऊपर दिए गए मानचित्र में छायांकित क्षेत्र में कौन सी जलवायु मिलती है?',
+      );
+      expect(
+        item.questionImageAsset,
+        'assets/question_bank/illustrations/sr11_q31_rajasthan_climate_zone.webp',
+      );
+      expect(
+        item.optionsHindi.map((option) => option.text).toList(),
+        <String>['उप आर्द्र', 'अति आर्द्र', 'आर्द्र', 'अर्द्ध शुष्क'],
+      );
+      expect(item.modelKeyOptionNumber, 1);
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
+  test('SR-11/12/15 GK Q38 source option says Ganganagar, not Shri Ganganagar', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    for (final source in const <String>['SR-11', 'SR-12', 'SR-15']) {
+      final item = items.singleWhere(
+        (candidate) => candidate.candidateId == 'GK20DEC26-$source-Q038',
+      );
+      expect(
+        item.optionsHindi[3].text,
+        'गंगानगर (अधिकतम) – डूँगरपुर (न्यूनतम)',
+      );
+      expect(
+        item.answerInHindi,
+        'विकल्प 4 — गंगानगर (अधिकतम) – डूँगरपुर (न्यूनतम)',
+      );
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
