@@ -48,9 +48,9 @@ def test_offline_bundle_keeps_five_rajasthan_subjects_plus_india_gs_and_psycholo
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 309
+    assert len(concepts) == 310
     assert len(concepts) == len(set(concepts))
-    assert sum(len(group["subtopics"]) for subject in catalogue["subjects"][5:] for group in subject["topic_groups"]) == 32
+    assert sum(len(group["subtopics"]) for subject in catalogue["subjects"][5:] for group in subject["topic_groups"]) == 33
 
 
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
