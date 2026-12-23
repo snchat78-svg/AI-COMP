@@ -193,9 +193,18 @@
 - Official final-key sequence for Q81–Q87 and Q89–Q90 is **4, 1, 2, 3, 3, 1, 1, 1, 3** and matches candidates. Added test asserting nine rows, exact sequence, explicit absence of Q88 and review-only/no-live-write guards.
 - All nine remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no production write or learner Previous Exam/Quiz promotion.
 
+
+
+## Completed batch: SR-13 GK Q91–Q100 — SR-13 source-page review complete
+
+- Scope: SR-13 Q91–Q100; visually inspected original PDF pages 29–31 (Q91–Q93 p.29, Q94–Q97 p.30, Q98–Q100 p.31). All ten Hindi stems, four substantive options and source page locators match the original paper. Fifth `अनुत्तरित प्रश्न` is not treated as a substantive answer choice.
+- No stem/option transcription correction was needed in Q91–Q100. Answers and explanations were checked for internal consistency in this pass; no further mismatch found.
+- RPSC official final-key sequence Q91–Q100 is **1, 3, 2, 1, 4, 4, 2, 3, 3, 3** and matches all candidate model keys. Added regression test for the sequence, full SR-13 count of 98 active candidates, deleted Q31/Q88 absence, official-key status and candidate-only/no-live-write rules.
+- **SR-13 intake/page QA closure:** all 98 active GK & GS question candidates have now been visually checked against stored source page renders in sequential blocks; official final-key option numbers have been matched for every active question. The paper's deleted Q31 and Q88 remain excluded. This does not constitute independent approval of every explanation/topic mapping; candidate states remain `NEEDS_REVIEW`.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q91–Q100**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-14 GK Q1–Q10**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
