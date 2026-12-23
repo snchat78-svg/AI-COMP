@@ -76,6 +76,7 @@ class LocalPreviousPaperCandidate {
     required this.previousYearPaperLane,
     required this.liveDatabaseWrite,
     this.originalQuestionTextEnglish,
+    this.questionImageAsset,
     this.optionsEnglish = const [],
     this.explanationHindi,
     this.answerReviewFlag = '',
@@ -108,6 +109,7 @@ class LocalPreviousPaperCandidate {
   final String previousYearPaperLane;
   final bool liveDatabaseWrite;
   final String? originalQuestionTextEnglish;
+  final String? questionImageAsset;
   final List<String> optionsEnglish;
   final String? explanationHindi;
   final String answerReviewFlag;
@@ -170,6 +172,7 @@ class LocalPreviousPaperCandidate {
       previousYearPaperLane: _readString(json['previous_year_paper_lane']),
       liveDatabaseWrite: json['live_database_write'] == true,
       originalQuestionTextEnglish: _optionalString(json['original_question_text_en']),
+      questionImageAsset: _optionalString(json['question_image_asset']),
       optionsEnglish: englishOptions,
       explanationHindi: _optionalString(json['explanation_hi']),
       answerReviewFlag: _readString(json['answer_review_flag']),
