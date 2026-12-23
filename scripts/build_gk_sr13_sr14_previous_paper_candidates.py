@@ -95,7 +95,7 @@ def page_locator(stem, pages, extra=""):
             t=tokens(txt)
             scores.append((len(q&t)/max(1,len(q)),pg))
         scores.sort(reverse=True)
-    if not scores or scores[0][0] < 0.35:
+    if not scores or scores[0][0] < 0.20:
         raise RuntimeError(f"Could not safely locate PDF page for question: {stem[:100]} scores={scores[:3]}")
     return scores[0][1], scores[0][0]
 
@@ -517,6 +517,7 @@ def update_common_gk_pages():
             item["source_reference"]=f"{item['exam_name']}; सामान्य ज्ञान प्रश्न {item['question_number']}; PDF पृष्ठ {page}"
             item["source_label"]=f"{item['exam_name']} — सामान्य ज्ञान प्रश्न {item['question_number']} (PDF पृष्ठ {page})"
             item["source_page_match_score"]=round(score,4)
+            item["source_page_locator_flag"]="MANUAL_PAGE_VERIFY" if score < 0.45 else "TEXT_MATCHED"
             item["source_sha256"]=SOURCE[sid]["sha"]
             item["source_pdf_url"]=f"https://github.com/snchat78-svg/AI-COMP/blob/main/{SOURCE[sid]['path']}#page={page}"
             item["transcription_status"]="SHARED_GK_STEM_AND_OPTIONS; THIS_PAPER_PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING"
