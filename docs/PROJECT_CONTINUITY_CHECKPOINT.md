@@ -1494,3 +1494,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Q31 map offline asset/model/card support was added for SR11/12/15 shared GK batch; Q31 JSON uses bundle-relative asset key. Current-head Flutter CI must be confirmed before claiming build success.
 
 **NEXT ACTION — exact:** continue **SR-13 GK Q81–Q87, then Q89–Q90**, skipping deleted Q88. Confirm page references in the candidate JSON, inspect source page renders, compare each Hindi stem/four options with the original, and verify answer numbers against RPSC official final key; update tests/QA log only for the exact block. Then Q91–Q100; SR14 Q1–Q10 after SR13 completes. Do not repeat Q1–Q80, nor rerun OCR/candidate generation. Preserve all review-only and no-live-write guards.
+
+
+## 2026-12-23 — latest continuation: SR-13 GK through Q90 complete (Q31/Q88 deleted)
+
+- Source-page visual review is complete through SR-13 GK Q90, with officially deleted Q31 and Q88 excluded. Q81–Q83 page26; Q84–Q86 page27; Q87/Q89/Q90 page28. Hindi stems, four answer options and page locators match the scan for this batch; no corrections required.
+- RPSC final-key sequence for Q81–Q87 plus Q89–Q90 is `4,1,2,3,3,1,1,1,3`; candidates match and a regression test asserts nine records and missing Q88.
+- Prior blocks and corrections through Q80 remain in this file's earlier entries and `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`. Important corrections: Q10 `कालितीर`; Q12 `-1.66`/`-2.09`; Q43 UNESCO explanation; Q54 source spelling; Q66 GSDP growth 12.02%; Q69 Renu Yadav U23 coach; Q73 I Creative Minds.
+- All candidates remain review-only (`NEEDS_REVIEW`, candidate-only, `live_database_write=false`); no promotion or live write. SR-13 question bank has 98 candidates because Q31/Q88 are deleted.
+- After SR-13 Q91–Q100, transition to SR-14 Q1–Q10. Do not repeat already reviewed SR-11/12/15 Q1–Q40 or SR-13 Q1–Q90.
+
+**NEXT ACTION — exact:** start **SR-13 GK Q91–Q100**, verify original page images and exact Hindi text/options, official key sequence, answer explanations and PDF locators; correct only source-supported discrepancies, update tests/tracker/QA log. Then close SR-13 with explicit 98/98 accounting and begin SR-14 Q1–Q10.
