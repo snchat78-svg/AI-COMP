@@ -1436,3 +1436,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Completed preceding stage: SR-11/12/15 common GK Q1–Q40 visually reviewed (120 appearances). SR-11 Q1–Q40 directly matched against its official key; SR-12/SR-15 keys pending independently. Q31 map asset has been added to offline question cards.
 
 **NEXT ACTION — exact:** continue **SR-13 GK Q11–Q20** using original source renders and the same official final answer key. Inspect every Hindi stem/four content options/page number, correct only source-evidenced mismatches, update tracker and regression tests. Continue blocks in order through SR-13 Q100, excluding question numbers 31 and 88 (officially deleted), then start SR-14 Q1–Q10. Do not revisit completed SR-13 Q1–Q10 or SR-11/12/15 Q1–Q40. No text extraction/candidate generation rerun; use current page render artifact #17637517528 while it exists, then rerender only required images from stored PDFs after expiry.
+
+
+## 2026-12-23 — latest continuation: SR-13 GK Q1–Q20 complete
+
+- SR-13 GK Q1–Q10 page review completed on source pages2–4. Corrected Q10 `B. कालितीर` to match scan. Official key sequence `1,3,1,2,3,2,1,3,3,4` matched; regression test added.
+- SR-13 GK Q11–Q20 page review completed on source pages4–7. Corrected Q12 options 1/3 by restoring minus signs: `-1.66`, `-2.09`; answer display is now `विकल्प 1 — -1.66`. Tracker and regression test synchronized.
+- RPSC official final-key sequence Q11–Q20 is `2,1,4,1,4,1,4,2,4,3`, and all ten candidate key numbers match. Official PDF: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9A96BA68-3F69-4A14-A98A-987E06BC2AC7.pdf (published 03-12-2025). Candidate answer-key status remains official-key labelled, but each item stays `NEEDS_REVIEW` pending independent review of explanation and topic mapping.
+- Earlier SR-11/12/15 Q1–Q40 common visual review completed. Their Q31 map image support has a CI correction: JSON image paths now use Flutter bundle-relative `assets/question_bank/...`, consistent with pubspec and expected test. Recheck latest Flutter Actions before claiming success.
+- No question rows have been promoted; live database writes remain false. Ayush specialist questions Q41–Q150 stay outside GK-only intake. SR-13 Q31/Q88 are deleted by official key and intentionally absent from its 98 candidate rows.
+
+**NEXT ACTION — exact:** continue **SR-13 GK Q21–Q30** from original PDF page renders, compare all stems/four content options and answer key, then update only proven corrections and regression tests. Next SR-13 Q31–Q40, skipping deleted Q31 and keeping numbering intact; proceed to Q100. Do not redo SR-13 Q1–Q20 or SR-11/12/15 Q1–Q40. Use existing extracted page renders; no text re-extraction/candidate rebuild.
