@@ -1103,9 +1103,13 @@ class _TopicQuestionBankDetailScreenState
     final answerOption = item.modelKeyOptionText;
     final hasOfficialFinalKey =
         item.answerKeyStatus.contains('OFFICIAL_FINAL_ANSWER_KEY');
+    final hasFinalKeyAvailablePending =
+        item.answerKeyStatus.contains('FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING');
     final answerMessage = hasOfficialFinalKey
         ? 'RPSC की आधिकारिक अंतिम उत्तर-कुंजी के अनुसार सही उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption'
-        : 'RPSC मॉडल उत्तर-कुंजी के अनुसार अस्थायी उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption';
+        : hasFinalKeyAvailablePending
+            ? 'RPSC की अंतिम उत्तर-कुंजी उपलब्ध है; इस प्रश्न का विकल्प-मिलान लंबित है। संभावित उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption'
+            : 'RPSC मॉडल उत्तर-कुंजी के अनुसार अस्थायी उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption';
     return Card(
       key: ValueKey('pyq-candidate-${item.candidateId}'),
       child: Padding(
