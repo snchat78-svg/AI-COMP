@@ -39,9 +39,9 @@ Source SHA-256 values:
   - [SR-11 final key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/92ADD780-8613-464A-9F34-2FB53FA174A6.pdf)
   - [SR-12 final key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/27EB8308-310B-4203-8834-89CF78A20AE7.pdf)
   - [SR-15 final key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D7728C7E-ECC8-4352-908A-6A908BC563E3.pdf)
-- **SR-13:** candidates are linked to the RPSC official final key dated 03-12-2025. Q31 and Q88 are excluded because the final key deletes them. Q19 and Q41 have explicit manual-review flags because the available Hindi explanation text conflicts with the keyed answer/factual statement.
+- **SR-13:** candidates are linked to the RPSC official final key dated 03-12-2025. Q31 and Q88 are excluded because the final key deletes them. The earlier Q19/Q41 explanation conflicts have now been resolved against the Government of Rajasthan Economic Review 2024-25: Table 6.1 ranks Sikar first for 2024 domestic tourist visits, and the review explicitly identifies JICA as the funding agency for RWSLIP. Hindi explanations and government-source links were updated in the app candidates; transcription/topic review remains pending.
   - [SR-13 RPSC final key](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9A96BA68-3F69-4A14-A98A-987E06BC2AC7.pdf)
-- **SR-14:** the linked source is the RPSC Model Answer Key dated 30-07-2026, **not a final key**. Q90 is flagged because the Hindi reference explanation contradicts the selected option about the fair date.
+- **SR-14:** the linked source is the RPSC Model Answer Key dated 30-07-2026, **not a final key**. The earlier Q90 explanation conflict is now resolved against Rajasthan Tourism's official Dungarpur page, which states that the Baneshwar fair is held on Magh Purnima; thus option 3 (Magh Amavasya) is the incorrectly matched pair, consistent with the RPSC model key. The Hindi explanation and government-source link were updated; independent transcription/topic review remains pending.
   - [SR-14 model-key copy](https://www.careerpower.in/blog/wp-content/uploads/2026/07/30165246/RPSC-Group-C.pdf)
 
 ## App integration and review status
@@ -63,7 +63,7 @@ Quality checks on the final five candidate assets:
 - Every `concept_id` exists in the master catalogue (311 total topic concepts).
 - 238 distinct normalized Hindi question stems; 80 repeat appearances explained by the common SR-11/SR-12/SR-15 GK set.
 - SR-13 Q31/Q88 are not imported.
-- Manual-review explanation flags: SR-13 Q19, SR-13 Q41 and SR-14 Q90.
+- The three earlier answer/explanation conflict flags (SR-13 Q19/Q41 and SR-14 Q90) were cleared only after cross-checking the Rajasthan Government Economic Review 2024-25 and Rajasthan Tourism official pages. Their `answer_review_status` now records the government-source match, while the overall candidate `review_status` remains `NEEDS_REVIEW` for independent transcription/topic review.
 
 ## Out of scope / next work
 
