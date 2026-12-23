@@ -1,0 +1,41 @@
+name: Fetch SR-14 public cross-check reference
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fetch-sr14-reference-page.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  fetch-reference:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch public question and answer reference
+        shell: bash
+        run: |
+          python - <<'PY'
+          import requests
+          from bs4 import BeautifulSoup
+          from pathlib import Path
+          url = "https://risecivils.com/pyq/2nd-grade/2025/groupc-gk/en/"
+          response = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0 AI-COMP research cross-check"})
+          response.raise_for_status()
+          html = response.text
+          soup = BeautifulSoup(html, "html.parser")
+          title = soup.title.get_text(" ", strip=True) if soup.title else ""
+          text = soup.get_text("\\n", strip=True)
+          Path("sr14-reference.html").write_text(html, encoding="utf-8")
+          Path("sr14-reference.txt").write_text(title + "\\n\\n" + text, encoding="utf-8")
+          print(f"Fetched {len(html)} HTML bytes; {len(text)} visible text characters; title={title!r}")
+          PY
+      - name: Upload cross-check snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: sr14-public-reference-inspection
+          path: |
+            sr14-reference.html
+            sr14-reference.txt
+          retention-days: 7
