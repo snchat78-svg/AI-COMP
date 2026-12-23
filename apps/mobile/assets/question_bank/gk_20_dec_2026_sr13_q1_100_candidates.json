@@ -3041,11 +3041,11 @@
       "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
       "canonical_subtopic": "जीव विज्ञान एवं स्वास्थ्य",
       "question_number": 54,
-      "question_text_hi": "मानव के अधःपाद (लोअर लिम्ब) की लसीका वाहिकाओं (लिम्फैटिक वेसेल्स) में दीर्घकाली शोथ के लिए उत्तरदायी रोगाणु है :",
+      "question_text_hi": "मानव के अधःपाद (लोअर लिम्ब) की लसीका वाहिकाओं (लिम्फैटिक वेसेल्स) में दीर्घकालिक शोथ के लिए उत्तरदायी रोगाणु है :",
       "options_hi": [
         {
           "key": "1",
-          "text": "वूचेरेरिया बैंक्रोफ्टाई"
+          "text": "वुचेरेरिया बैंक्रॉफ्टाई"
         },
         {
           "key": "2",
@@ -3061,7 +3061,7 @@
         }
       ],
       "model_key_option_number": 1,
-      "answer_in_hindi": "विकल्प 1 — वूचेरेरिया बैंक्रोफ्टाई",
+      "answer_in_hindi": "विकल्प 1 — वुचेरेरिया बैंक्रॉफ्टाई",
       "exam_name": "RPSC Assistant Engineer DOP (A-4/2) Combined Competitive Examination 2024 — General Knowledge and General Science",
       "exam_year": 2025,
       "exam_date": "2025-09-28",
@@ -3085,7 +3085,7 @@
       "live_database_write": false,
       "learner_display_status": "REVIEW_PENDING_OFFICIAL_KEY",
       "answer_review_flag": "",
-      "explanation_hi": "💡 व्याख्या 👉 सही उत्तर (A) वूचेरेरिया बैंक्रोफ्टाई • वूचेरेरिया बैंक्रोफ्टाई — फाइलेरिया (हाथीपाँव), लसीका वाहिकाओं में दीर्घकालिक सूजन; वाहक — क्यूलेक्स मच्छर",
+      "explanation_hi": "💡 व्याख्या 👉 सही उत्तर (A) वुचेरेरिया बैंक्रॉफ्टाई • वुचेरेरिया बैंक्रॉफ्टाई — फाइलेरिया (हाथीपाँव) का रोगाणु; लसीका वाहिकाओं में दीर्घकालिक सूजन; वाहक — क्यूलेक्स मच्छर।",
       "answer_review_status": "OFFICIAL_KEY_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "transcription_status": "HINDI_STEM_AND_FOUR_OPTIONS_TRANSCRIBED; PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING",
       "source_provenance": "USER_REPOSITORY_PDF; OCR_PAGE_LOCATOR; HINDI_REFERENCE; RPSC_ANSWER_KEY"
