@@ -46,9 +46,27 @@
 
 **Review boundary:** common-set Q1–Q30 are now visually proofread across SR-11/12/15 (90 paper appearances / 30 stems); direct official answer-key matching in this session is complete for SR-11 Q1–Q30 only. All 90 appearances remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
 
+
+## Completed batch: common Ayush GK Q31–Q40
+
+- Scope: SR-11, SR-12 and SR-15 Q31–Q40 = **30 paper appearances / 10 shared question stems**. Compared source renders for PDF pages 12–16. Pages 12–15 are byte-identical across the three PDFs. Page 16 differs later in the Ayush specialist section, but Q39–Q40's question text and options were visually checked and are the same in all three papers.
+- Source corrections across the three candidate JSONs and tracker:
+  - Q31: restored the printed Hindi stem `ऊपर दिए गए मानचित्र में छायांकित क्षेत्र में कौन सी जलवायु मिलती है?` and four printed choices `उप आर्द्र / अति आर्द्र / आर्द्र / अर्द्ध शुष्क`.
+  - **Q31 diagram completeness fix:** the source question depends on a shaded Rajasthan climate-region map. The old candidate card had only a text/PDF-page reference and therefore could not show the map in the offline app. Cropped the map from the stored source PDF render, committed `apps/mobile/assets/question_bank/illustrations/sr11_q31_rajasthan_climate_zone.webp`, added optional `question_image_asset` handling in the local candidate model and rendered it inside the review-pending question card. Registered the WebP in `pubspec.yaml`. The same common map asset is referenced by SR-11/12/15 Q31.
+  - Q32: restored the source options `मरुस्थल / अर्द्ध मरुस्थल / अरावली / हाड़ौती पठार`.
+  - Q33: aligned the question and all four Hindi options to the printed source text.
+  - Q34: restored the printed crop-variety stem and choice suffixes `गेहूँ की / जौ की / बाजरा की / सोयाबीन की`.
+  - Q35 and Q36: aligned the Hindi stems to the printed question wording.
+  - Q38 option 4: corrected `श्रीगंगानगर` to the source-printed `गंगानगर`; updated the answer display accordingly.
+- SR-11 Q31–Q40 candidate option numbers match the RPSC official final key dated 28-10-2026: **1, 4, 3, 1, 1, 2, 2, 4, 3, 4**. Together with previously checked Q1–Q30, SR-11 GK Q1–Q40 now has direct final-key option comparison. A regression test locks this Q31–Q40 sequence.
+- SR-12 and SR-15 per-paper final key files remain unreconciled; their candidate key status has not been promoted. The same question text/map across papers is not proof of their own answer-key correspondence.
+- Regression tests cover the Q31 image path and text/options, Q38 printed district-name option, and review-only/no-live-write guard. No candidate was promoted to verified learner Previous Exam or Quiz.
+
+**Review boundary:** common-set Q1–Q40 are visually proofread across SR-11/12/15 (120 paper appearances / 40 stems); SR-11 Q1–Q40 are matched to its official final key. SR-12 and SR-15 still require their individual key reconciliation. All remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-11/SR-12/SR-15 GK Q31–Q40**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q1–Q10**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
