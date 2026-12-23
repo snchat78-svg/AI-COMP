@@ -1008,3 +1008,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Source and official-key evidence are recorded in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`.
 
 **Exact resume point:** continue **SR-13 GK Q11–Q20** from original page renders, verify four source options and page locators, compare to the same official final key, correct only proven discrepancies, sync tracker and tests. Then continue ten-question blocks. Do not repeat SR-13 Q1–Q10 or completed SR-11/12/15 Q1–Q40. Exclude deleted SR-13 Q31 and Q88; keep SR-11/12/15 Ayush specialist questions Q41–Q150 outside the GK scope.
+
+
+### 2026-12-23 — SR-13 GK Q11–Q20 source-page QA and answer values
+
+- Visually checked SR-13 GK Q11–Q20 on original PDF pages 4–7, including every Hindi stem and four substantive answer options. Q11/Q12 are on p.4, Q13–Q15 p.5, Q16–Q19 p.6, and Q20 p.7.
+- Corrected a significant numeric transcription error in Q12: restored minus signs in choices 1 and 3 (`-1.66` and `-2.09`) and corrected the answer display to `विकल्प 1 — -1.66`. The explanation had already described the 1.66% decrease. Synced tracker.
+- Checked Q11–Q20 model keys with the RPSC official final key published 03-12-2025; sequence **2, 1, 4, 1, 4, 1, 4, 2, 4, 3** matches the candidate rows. Added regression test for this sequence and both negative numeric choices.
+- Q11/Q13–Q20 had no other proven source transcription changes in this visual batch. SR-13 Q1–Q10 separately reviewed pages2–4; corrected Q10 `कालितीर` and verified official key sequence `1,3,1,2,3,2,1,3,3,4`.
+- Flutter CI failure during Q31 map support was traced to JSON storing a repository-prefixed path rather than a Flutter bundle-relative asset path. Corrected SR-11/12/15 Q31 image references to `assets/question_bank/illustrations/sr11_q31_rajasthan_climate_zone.webp`; pubspec registration and test expected path are unchanged. Latest rerun is not yet confirmed at this entry; verify latest Actions.
+- All records remain review-only: `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. No reviewer promotion, Quiz/learner-bank visibility or live database write.
+
+**Exact resume point:** continue SR-13 GK **Q21–Q30**, checking page renders, four substantive choices and the official final key; sync any proven corrections in JSON/tracker/tests. Continue sequential blocks to Q100, excluding deleted Q31 and Q88. Do not repeat Q1–Q20 or SR-11/12/15 Q1–Q40.
