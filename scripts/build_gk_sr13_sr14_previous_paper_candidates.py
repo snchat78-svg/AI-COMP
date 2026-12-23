@@ -162,6 +162,7 @@ NEW_TAXONOMY = {
   "विज्ञान एवं प्रौद्योगिकी": [
    ("भौतिक एवं रासायनिक विज्ञान","indian_science_physical_chemical"),
    ("जीव विज्ञान एवं स्वास्थ्य","indian_science_biology_health"),
+   ("औषधीय वनस्पतियाँ एवं वनस्पति विज्ञान","indian_science_medicinal_plants"),
    ("अंतरिक्ष, रक्षा एवं प्रौद्योगिकी","indian_science_defence_technology"),
   ],
   "समसामयिक घटनाएँ एवं विविध": [
@@ -574,6 +575,8 @@ def update_common_gk_pages():
                     " ".join(option["text"] for option in source.get("options_hi", [])),
                 )
             item["pdf_page"]=page
+            if item["concept_id"]=="candidate.general_science.botany.medicinal_plants":
+                item["concept_id"]="catalog.indian_science_medicinal_plants"
             if item["concept_id"] not in labels:
                 raise RuntimeError(f"SR-{n} Q{item['question_number']}: concept is not present in the Hindi master catalogue")
             item["canonical_subject"],item["canonical_topic"],item["canonical_subtopic"]=labels[item["concept_id"]]
