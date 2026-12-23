@@ -1042,3 +1042,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - All candidates stay `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no learner Previous Exam/Quiz promotion or production database write.
 
 **Exact resume point:** process **SR-13 GK Q41–Q50** next from source pages, compare all four substantive Hindi options and page locations with the official final key, correct only visual discrepancies, update tracker/tests and advance the checkpoint. Q31 remains excluded (deleted); do not repeat Q1–Q30 or Q32–Q40.
+
+
+### 2026-12-23 — SR-13 GK Q41–Q50 source QA and Q43 explanation correction
+
+- Visually checked Q41–Q50 against the original SR-13 PDF pages 14–17: Q41 p.14; Q42–Q44 p.15; Q45–Q49 p.16; Q50 p.17. All ten Hindi stems/four substantive answer choices and page locators matched the source renders.
+- Q43's answer explanation contained a contradiction: it selected (A),(C),(D), then said official key only counted (A),(C). Corrected the explanation using UNESCO official listings: Hill Forts of Rajasthan includes Gagron/Ranthambore/Kumbhalgarh/Jaisalmer; Jaipur City and Jantar Mantar are individually listed. Correct option 3 (A,C,D). Added official UNESCO URLs in the Hindi explanation and a regression guard.
+- RPSC official final-key sequence Q41–Q50 **4, 3, 3, 4, 1, 1, 2, 2, 4, 2** matches candidate model-key values. Added regression test for the ten positions and corrected Q43 explanation.
+- No question transcription change was required in Q41–Q50. All candidates remain review-only (`NEEDS_REVIEW`, candidate-only, `live_database_write=false`); no Previous Exam/Quiz promotion or production DB write.
+- Prior Flutter failure traced to bundle-relative asset path mismatch was addressed in SR-11/12/15 Q31 JSON; newest Flutter run should be checked after all recent commits before concluding.
+
+**Exact resume point:** continue **SR-13 GK Q51–Q60** from source page renders and official final key. Inspect each Hindi stem/four choices/page locator, correct only proven issues, sync tracker/tests and update checkpoint. Q31 remains deleted and excluded. Do not redo SR-13 Q1–Q50 or SR-11/12/15 Q1–Q40.
