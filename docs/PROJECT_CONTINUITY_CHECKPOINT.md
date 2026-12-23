@@ -1447,3 +1447,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - No question rows have been promoted; live database writes remain false. Ayush specialist questions Q41–Q150 stay outside GK-only intake. SR-13 Q31/Q88 are deleted by official key and intentionally absent from its 98 candidate rows.
 
 **NEXT ACTION — exact:** continue **SR-13 GK Q21–Q30** from original PDF page renders, compare all stems/four content options and answer key, then update only proven corrections and regression tests. Next SR-13 Q31–Q40, skipping deleted Q31 and keeping numbering intact; proceed to Q100. Do not redo SR-13 Q1–Q20 or SR-11/12/15 Q1–Q40. Use existing extracted page renders; no text re-extraction/candidate rebuild.
+
+
+## 2026-12-23 — latest continuation: SR-13 GK Q1–Q30 complete
+
+- Source-page visual review is complete for SR-13 GK Q1–Q30. Q1–Q10: pages2–4; Q11–Q20: pages4–7; Q21–Q30: pages7–10. Stems and four substantive choices match, with exact source corrections below. The fifth paper response `अनुत्तरित प्रश्न` is not a content option.
+- Proven source corrections: Q10 irrigation project B is `कालितीर` (not `कालीतीर`); Q12 answer choice 1 is `-1.66` and choice 3 is `-2.09` (previously both minus signs had been omitted). Tracker and tests synced.
+- RPSC official final-key sequences checked: Q1–Q10 `1,3,1,2,3,2,1,3,3,4`; Q11–Q20 `2,1,4,1,4,1,4,2,4,3`; Q21–Q30 `3,1,2,3,1,2,1,4,3,1`. All match candidate model-key numbers. Official PDF URL is logged in the visual QA log.
+- All records stay `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no promotion to verified learner Previous Exam or Quiz. Explanation and topic review still required.
+- SR-11/12/15 shared GK Q1–Q40 is complete; 120 paper appearances visually proofread and Q31 offline map asset/UI support added. SR-12/SR-15 independent final key comparisons remain pending. Their Q41+ Ayush subjects remain out of this GK-only scope.
+- Flutter CI previously failed only because Q31's candidate image path included `apps/mobile/`; JSON path is now corrected to bundle-relative form. Latest workflows still need confirmation.
+
+**NEXT ACTION — exact:** continue **SR-13 GK Q32–Q40**, skipping Q31 (officially deleted). Confirm actual PDF page locators from the candidate asset, inspect each original page, compare four choices with the official final key, sync tracker/test if a discrepancy is found. Then advance SR-13 Q41–Q50 through Q100 (skip deleted Q88), then SR-14 Q1–Q10. Do not repeat SR-13 Q1–Q30 or SR-11/12/15 Q1–Q40. Use repository source PDFs and existing rendered pages; no candidate re-generation/re-extraction.
