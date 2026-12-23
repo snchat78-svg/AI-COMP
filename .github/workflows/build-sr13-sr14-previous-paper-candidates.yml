@@ -1,0 +1,57 @@
+name: Build SR-13 and SR-14 Previous Paper candidates
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/build_gk_sr13_sr14_previous_paper_candidates.py'
+      - 'docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR11_TO_SR15/**'
+      - 'docs/sources/13. gk rpsc 20 Dec 2026.pdf'
+      - 'docs/sources/14. gk RPSC 20 dec26.pdf'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-comp-sr13-sr14-import-main
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install parser dependencies
+        run: python -m pip install --disable-pip-version-check beautifulsoup4 requests
+      - name: Build Hindi previous-paper candidate assets and integrate in app
+        run: python scripts/build_gk_sr13_sr14_previous_paper_candidates.py
+      - name: Validate generated JSON
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for name, count in [("sr13", 98), ("sr14", 100)]:
+              p=Path(f"apps/mobile/assets/question_bank/gk_20_dec_2026_{name}_q1_100_candidates.json")
+              d=json.loads(p.read_text(encoding="utf-8"))
+              assert len(d["items"]) == count == d["candidate_count"], name
+              assert all(len(x["options_hi"]) == 4 and x["explanation_hi"] for x in d["items"]), name
+              assert all(x["concept_id"] and x["pdf_page"] for x in d["items"]), name
+          PY
+      - name: Commit generated candidate bank and app integration
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr13_q1_100_candidates.json apps/mobile/assets/question_bank/gk_20_dec_2026_sr14_q1_100_candidates.json apps/mobile/assets/question_bank/gk_20_dec_2026_sr11_q1_40_candidates.json apps/mobile/assets/question_bank/gk_20_dec_2026_sr12_q1_40_candidates.json apps/mobile/assets/question_bank/gk_20_dec_2026_sr15_q1_40_candidates.json apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json apps/mobile/lib/data/local_previous_paper_candidates.dart apps/mobile/pubspec.yaml apps/mobile/test/local_previous_paper_candidates_test.dart
+          if git diff --cached --quiet; then
+            echo "No generated changes."
+            exit 0
+          fi
+          git commit -m "content: add SR-13 and SR-14 Hindi previous-paper candidates"
+          git pull --rebase origin main
+          git push origin HEAD:main
