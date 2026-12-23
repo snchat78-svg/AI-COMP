@@ -979,6 +979,61 @@ void main() {
     expect(sr14.singleWhere((item) => item.questionNumber == 49).subject, 'भारत सामान्य अध्ययन');
     expect(sr14.singleWhere((item) => item.questionNumber == 54).subject, 'शैक्षिक मनोविज्ञान');
     expect(sr14.singleWhere((item) => item.questionNumber == 90).topic, contains('मेले'));
+
+    // SR-13: route each question to its actual canonical topic/subtopic.
+    final sr13Q14 = sr13.singleWhere((item) => item.questionNumber == 14);
+    expect(sr13Q14.conceptId, 'catalog.rajasthan_economy_minerals_and_industry_cement_industry');
+    expect(sr13Q14.subtopic, 'सीमेंट उद्योग');
+    final sr13Q16 = sr13.singleWhere((item) => item.questionNumber == 16);
+    expect(sr13Q16.topic, 'भारत की राजव्यवस्था एवं संविधान');
+    expect(sr13Q16.subtopic, 'संविधान एवं संवैधानिक प्रावधान');
+    final sr13Q36 = sr13.singleWhere((item) => item.questionNumber == 36);
+    expect(sr13Q36.subtopic, 'औद्योगिक नीतियाँ, MSME एवं क्लस्टर');
+    final sr13Q42 = sr13.singleWhere((item) => item.questionNumber == 42);
+    expect(sr13Q42.topic, 'व्यापार एवं वाणिज्य');
+    expect(sr13Q42.subtopic, 'राजस्थान की प्रमुख निर्यात वस्तुएँ');
+    final sr13Q46 = sr13.singleWhere((item) => item.questionNumber == 46);
+    expect(sr13Q46.conceptId, 'catalog.indian_science_physical_chemical');
+    final sr13Q57 = sr13.singleWhere((item) => item.questionNumber == 57);
+    expect(sr13Q57.conceptId, 'catalog.indian_science_biology_health');
+    final sr13Q66 = sr13.singleWhere((item) => item.questionNumber == 66);
+    expect(sr13Q66.subtopic, 'लोक वित्त की मूल बातें');
+    final sr13Q70 = sr13.singleWhere((item) => item.questionNumber == 70);
+    expect(sr13Q70.subtopic, 'राज्य वित्त आयोग');
+    final sr13Q78 = sr13.singleWhere((item) => item.questionNumber == 78);
+    expect(sr13Q78.conceptId,
+        'catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue');
+    final sr13Q82 = sr13.singleWhere((item) => item.questionNumber == 82);
+    expect(sr13Q82.subtopic, 'राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ');
+
+    // SR-14: correct government, economy, environment and medieval-history lanes.
+    final sr14Q4 = sr14.singleWhere((item) => item.questionNumber == 4);
+    expect(sr14Q4.subtopic, 'महिला एवं बाल आयोग');
+    final sr14Q9 = sr14.singleWhere((item) => item.questionNumber == 9);
+    expect(sr14Q9.subtopic, 'राजस्थान उच्च न्यायालय');
+    final sr14Q10 = sr14.singleWhere((item) => item.questionNumber == 10);
+    expect(sr14Q10.topic, 'प्रशासन एवं कानून');
+    final sr14Q11 = sr14.singleWhere((item) => item.questionNumber == 11);
+    expect(sr14Q11.subtopic, 'राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ');
+    final sr14Q14 = sr14.singleWhere((item) => item.questionNumber == 14);
+    expect(sr14Q14.subtopic, 'नगरीय विकास एवं आवासन');
+    final sr14Q15 = sr14.singleWhere((item) => item.questionNumber == 15);
+    expect(sr14Q15.subtopic, 'मुख्यमंत्री एवं मंत्रिपरिषद');
+    expect(sr14.singleWhere((item) => item.questionNumber == 68).subtopic, 'पशुपालन');
+    expect(sr14.singleWhere((item) => item.questionNumber == 74).subtopic, 'पशुपालन');
+    expect(sr14.singleWhere((item) => item.questionNumber == 76).subtopic, 'प्राकृतिक वनस्पति');
+    expect(sr14.singleWhere((item) => item.questionNumber == 78).subtopic,
+        'प्रारंभिक मुस्लिम आक्रमण एवं प्रतिरोध');
+    final sr14Q80 = sr14.singleWhere((item) => item.questionNumber == 80);
+    expect(sr14Q80.conceptId, 'catalog.rajasthan_history_medieval_rajasthan_marwar');
+    expect(sr14Q80.relatedConceptIds,
+        contains('catalog.rajasthan_history_medieval_rajasthan_mewar'));
+    expect(sr14Q80.relatedTopics.single.label, 'मेवाड़');
+    final mewarRows = await LocalPreviousPaperCandidates.loadForConcept(
+      'catalog.rajasthan_history_medieval_rajasthan_mewar',
+    );
+    expect(mewarRows.any((item) => item.candidateId == sr14Q80.candidateId), isTrue);
+
     final sr11 = items.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-11-Q007');
     expect(sr11.subject, 'भारत सामान्य अध्ययन');
     expect(sr11.topic, 'विज्ञान एवं प्रौद्योगिकी');
