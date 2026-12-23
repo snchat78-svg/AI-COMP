@@ -1392,3 +1392,13 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - CI at prior HEAD `4b8842e4e34c58f2cf491f1c98cef06d057b5ffe` had backend and Flutter workflows successful; the subsequent Q9 asset/test/document commits are newer and their exact-HEAD Actions must be checked before this increment is called CI-validated. Firebase distributable-signing gate remains a separate requirement.
 
 **NEXT ACTION — exact:** continue the next untouched block, **SR-11/SR-12/SR-15 GK Q11–Q20**, from original source page renders; retain source-specific locators and reconcile per-paper answer keys separately. Then proceed sequentially through Q21–Q40, followed by separate SR-13 and SR-14 blocks. If the page-render artifact expires (artifact #17637517528, expiry 2026-12-30 07:17 UTC), rerender pages from the PDFs already stored in the repository; do not repeat text extraction, candidate generation or the completed Q1–Q10 checks.
+
+
+## 2026-12-23 — latest continuation: SR-11/12/15 common GK Q1–Q20
+
+- Completed original-page visual comparison for common GK Q1–Q20 across SR-11/SR-12/SR-15 (60 paper appearances / 20 shared stems), with each paper's page-5 render inspected separately and continuation-page boundaries checked.
+- Corrected source transcription in all three candidate assets and the per-question tracker: Q9 option 3 `जूतियां`; Q11 ornament name `कन्दौरा`; Q13 options `खेतों / बस्तियां / जाड़या / केलड़ी` and answer label `विकल्प 2 — बस्तियां`; Q14 question stem aligned to the source; Q15 singular verb `मानी जाती है?` and option 4 `लौहार`. Regression tests lock these text values while preserving review-only state.
+- SR-11 official RPSC final key dated 28-10-2026 directly checked for Q1–Q20. Sequence: Q1–Q10 `1,1,2,1,2,2,1,3,4,1`; Q11–Q20 `2,2,2,3,1,2,3,1,2,1`. New test asserts all twenty option numbers match this exact sequence. SR-12 and SR-15 per-paper key PDFs have not been independently reconciled; their answer-key statuses remain pending.
+- All 318 source appearances remain candidate-only, `NEEDS_REVIEW`, and `live_database_write=false`. Visual page review does not approve them for learner Previous Exam/Quiz.
+
+**NEXT ACTION — exact:** continue **SR-11/SR-12/SR-15 GK Q21–Q30** from their page renders. Reconcile each paper's key separately and keep page provenance. Then Q31–Q40, then process SR-13 and SR-14 in their own sequential blocks. Do not repeat Q1–Q20 or re-extract page text.
