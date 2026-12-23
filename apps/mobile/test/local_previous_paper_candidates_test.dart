@@ -1235,4 +1235,68 @@ void main() {
     );
   });
 
+  test('SR-11/12/15 common GK Q21-Q30 matches original-page Hindi spellings', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    for (final source in const <String>['SR-11', 'SR-12', 'SR-15']) {
+      final q26 = items.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-$source-Q026',
+      );
+      expect(q26.questionTextHindi, contains('C. सिरवसा'));
+
+      final q29 = items.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-$source-Q029',
+      );
+      expect(
+        q29.optionsHindi[2].text,
+        'तलवाड़ा (झील) – बीकानेर (जिला)',
+      );
+      expect(
+        q29.answerInHindi,
+        'विकल्प 3 — तलवाड़ा (झील) – बीकानेर (जिला)',
+      );
+
+      final q30 = items.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-$source-Q030',
+      );
+      expect(q30.optionsHindi[0].text, 'माजय');
+      expect(q30.answerInHindi, 'विकल्प 1 — माजय (Mazam)');
+      expect(q30.explanationHindi, contains('Mazam'));
+
+      for (final item in <LocalPreviousPaperCandidate>[q26, q29, q30]) {
+        expect(item.reviewStatus, 'NEEDS_REVIEW');
+        expect(
+          item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+        );
+        expect(item.liveDatabaseWrite, isFalse);
+      }
+    }
+  });
+
+  test('SR-11 GK Q21-Q30 option numbers match the official final answer key', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr11 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-11-Q') &&
+            item.questionNumber >= 21 &&
+            item.questionNumber <= 30)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[4, 2, 3, 4, 3, 2, 2, 1, 3, 1];
+
+    expect(sr11, hasLength(10));
+    expect(
+      sr11.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    expect(sr11.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(
+      sr11.every((item) =>
+          item.previousYearPaperLane ==
+              'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+          item.liveDatabaseWrite == false),
+      isTrue,
+    );
+  });
+
 }
