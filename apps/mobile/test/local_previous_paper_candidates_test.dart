@@ -1167,4 +1167,72 @@ void main() {
     }
   });
 
+  test('SR-11/12/15 common GK Q11-Q20 text matches original-page transcription', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    for (final source in const <String>['SR-11', 'SR-12', 'SR-15']) {
+      final q11 = items.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-$source-Q011',
+      );
+      expect(q11.questionTextHindi, contains('कन्दौरा'));
+
+      final q13 = items.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-$source-Q013',
+      );
+      expect(
+        q13.optionsHindi.map((option) => option.text).toList(),
+        <String>['खेतों', 'बस्तियां', 'जाड़या', 'केलड़ी'],
+      );
+      expect(q13.answerInHindi, 'विकल्प 2 — बस्तियां');
+
+      final q14 = items.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-$source-Q014',
+      );
+      expect(q14.questionTextHindi, startsWith('भील जनजाति द्वारा किए जाने वाले'));
+
+      final q15 = items.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-$source-Q015',
+      );
+      expect(q15.questionTextHindi, endsWith('मानी जाती है?'));
+      expect(q15.optionsHindi[3].text, 'लौहार');
+
+      for (final item in <LocalPreviousPaperCandidate>[q11, q13, q14, q15]) {
+        expect(item.reviewStatus, 'NEEDS_REVIEW');
+        expect(
+          item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+        );
+        expect(item.liveDatabaseWrite, isFalse);
+      }
+    }
+  });
+
+  test('SR-11 GK Q1-Q20 option numbers match the official final answer key', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr11 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-11-Q') &&
+            item.questionNumber >= 1 &&
+            item.questionNumber <= 20)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[
+      1, 1, 2, 1, 2, 2, 1, 3, 4, 1,
+      2, 2, 2, 3, 1, 2, 3, 1, 2, 1,
+    ];
+
+    expect(sr11, hasLength(20));
+    expect(
+      sr11.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    expect(sr11.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
+    expect(
+      sr11.every((item) =>
+          item.previousYearPaperLane ==
+              'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
+          item.liveDatabaseWrite == false),
+      isTrue,
+    );
+  });
+
 }
