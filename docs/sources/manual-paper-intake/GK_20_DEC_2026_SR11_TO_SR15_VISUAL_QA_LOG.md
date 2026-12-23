@@ -31,9 +31,24 @@
 
 **Review boundary:** Q1–Q20 are visually proofread for the common SR-11/12/15 set; only SR-11 Q1–Q20 have direct official final-key comparison in this session. Every record remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
 
+
+## Completed batch: common Ayush GK Q21–Q30
+
+- Scope: SR-11, SR-12 and SR-15 Q21–Q30 = **30 paper appearances / 10 common question stems**. Inspected source PDF pages 9–12; continuation boundaries for Q23 and Q26 were checked. Rendered pages 9–12 are byte-identical across all three source PDFs.
+- Source-faithful corrections applied to all three paper-specific JSON candidate assets and synchronized in the CSV tracker:
+  - Q26: corrected peak name from `सिरवासा` to printed `सिरवसा`.
+  - Q29 option 3: corrected to printed `तलवाड़ा (झील) – बीकानेर (जिला)`.
+  - Q30 option 1: preserved the original Hindi print `माजय`; the English option identifies it as “Mazam”. To avoid hiding the print variation while retaining identification, the answer display is `विकल्प 1 — माजय (Mazam)`, and the Hindi explanation records that the standard river name is माजम (Mazam). Do not silently normalize the source option back to `माजम`.
+- SR-11 Q21–Q30 candidate option sequence matches the RPSC official final key dated 28-10-2026: **4, 2, 3, 4, 3, 2, 2, 1, 3, 1**. Combined SR-11 Q1–Q30 sequence is now covered by the regression tests.
+- SR-12 and SR-15 per-paper answer keys are still not independently reconciled; their candidate key status remains reconciliation-pending. Shared paper text is not a substitute for paper-specific answer-key matching.
+- Added Flutter regression coverage for Q26/Q29/Q30 exact Hindi spellings, the Q30 English “Mazam” trace, review-only guardrails and SR-11 Q21–Q30 key sequence.
+- A spelling distinction is retained intentionally for Q29 option 1: the candidate uses the standard place-name `पचपदरा` while the corresponding English option spells “Pachpadra”; the source scan's Hindi letterform is not as unambiguous as the three corrected items above. This is not counted as a proven correction.
+
+**Review boundary:** common-set Q1–Q30 are now visually proofread across SR-11/12/15 (90 paper appearances / 30 stems); direct official answer-key matching in this session is complete for SR-11 Q1–Q30 only. All 90 appearances remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-11/SR-12/SR-15 GK Q21–Q30**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-11/SR-12/SR-15 GK Q31–Q40**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
