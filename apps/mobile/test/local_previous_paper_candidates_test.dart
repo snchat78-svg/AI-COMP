@@ -1521,4 +1521,36 @@ void main() {
     }
   });
 
+  test('SR-13 GK Q51-Q60 matches RPSC key and Q54 source spelling', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-13-Q') &&
+            item.questionNumber >= 51 &&
+            item.questionNumber <= 60)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[1, 4, 3, 1, 2, 3, 1, 1, 4, 2];
+
+    expect(sr13, hasLength(10));
+    expect(
+      sr13.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    final q54 = sr13.singleWhere((item) => item.questionNumber == 54);
+    expect(q54.questionTextHindi, contains('में दीर्घकालिक शोथ'));
+    expect(q54.optionsHindi[0].text, 'वुचेरेरिया बैंक्रॉफ्टाई');
+    expect(q54.answerInHindi, 'विकल्प 1 — वुचेरेरिया बैंक्रॉफ्टाई');
+    expect(q54.explanationHindi, contains('दीर्घकालिक सूजन'));
+    for (final item in sr13) {
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
