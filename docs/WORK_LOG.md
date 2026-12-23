@@ -913,3 +913,16 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Phase states unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED** at operational official-source reachability. Previous Exam verified lists remain empty until all official-paper/final-key/extraction/topic/reviewer gates pass. No production DB, migration, secrets, reviewer credentials or candidate status were changed.
 
 **NEXT ACTION:** obtain the supported Batch 18 page-render artifact and exact page locators for all five RGEO concepts, then perform image-based QA; do not advance to Phase 6.57 until every Phase 6.56 gate passes.
+
+
+## 2026-12-23 — GK Previous Paper SR-11 to SR-15
+
+- Confirmed the five SR-11 to SR-15 PDFs already stored in `docs/sources/`; corrected the extraction workflow's case-sensitive source path and output folder names. Persisted full page-wise OCR text and page inventory in `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR11_TO_SR15/`.
+- Confirmed SR-11/SR-12/SR-15 share GK Q1–Q40 by comparing question-numbered page text in each source PDF with the existing shared GK set. Preserved per-paper identity, source hash and individual page locators.
+- Added 40 SR-11, 40 SR-12, 40 SR-15, 98 valid SR-13 and 100 SR-14 GK candidates. SR-13 Q31/Q88 excluded per official final key. 318 examination appearances represent 238 distinct normalized Hindi stems.
+- Integrated all five JSON assets with `LocalPreviousPaperCandidates`, registered them in `pubspec.yaml`, kept review-only/zero-live-write guardrails, and added Flutter test coverage. Added India General Studies and Educational Psychology concepts without changing the five-subject Rajasthan offline study screen.
+- Added per-question CSV tracker (including SR-13 deleted rows) and detailed import audit. Conflicting explanation references at SR-13 Q19/Q41 and SR-14 Q90 are explicitly flagged for manual review. SR-14 remains model-key status; final-key status is not claimed.
+- App candidates contain four Hindi options, answer, explanation, topic/subtopic mapping and page provenance. No production DB writes or independent reviewer approval were performed.
+- Scope note: the next 110 questions in each SR-11/SR-12/SR-15 paper are specialist Ayurveda subject questions, not part of this GK batch.
+
+**Resume:** answer-key reconciliation + page image proofread + manual resolution of Q19/Q41/Q90 + reviewer gate. Do not re-extract source PDFs. If scope expands, start SR-11/12/15 specialist Ayurveda Q41–Q150 as a separate subject-wise intake.
