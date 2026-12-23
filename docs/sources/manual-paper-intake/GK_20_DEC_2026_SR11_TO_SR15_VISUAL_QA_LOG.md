@@ -85,9 +85,19 @@
 - Q11, Q13–Q20 stems/options matched the visible Hindi source print in this pass; no other proven correction was made. Answers and explanations remain review pending despite official key option matching.
 - All SR-13 rows remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no verified Previous Exam/Quiz promotion or production write occurred.
 
+
+
+## Completed batch: SR-13 GK Q21–Q30
+
+- Scope: SR-13 GK Q21–Q30; visually checked source PDF pages 7–10 (Q21 p.7; Q22–Q24 p.8; Q25–Q28 p.9; Q29–Q30 p.10). All ten Hindi stems and four substantive choices match the source renders; the fifth `अनुत्तरित प्रश्न` line is a no-response marker and is not represented as a substantive option.
+- No new source-transcription correction was required in Q21–Q30. Candidate page locators and Hindi wording/options match the displayed original print.
+- RPSC official final key sequence **3, 1, 2, 3, 1, 2, 1, 4, 3, 1** matches the SR-13 candidate model-key options. Added regression test for all ten positions and the candidate-only/no-live-write guard.
+- Q11–Q20 correction already logged above: Q12 source options include `-1.66` and `-2.09`; both negative signs restored in JSON/tracker/answer display. All 20 rows across Q11–Q30 remain review pending.
+- Every SR-13 row remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. Official key match does not itself verify explanations or topic assignment.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q21–Q30**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q32–Q40**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
