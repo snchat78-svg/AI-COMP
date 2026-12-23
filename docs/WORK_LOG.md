@@ -974,3 +974,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Common-set page proofread now covers Q1–Q20 across 3 papers (60 appearance checks). The full GK batch remains 318 appearances / 238 normalized Hindi stems. SR-11/12/15 Q21–Q40 and SR-13/SR-14 visual review are still outstanding. Ayush specialist-subject questions remain out of scope.
 
 **Exact resume point:** continue with SR-11/SR-12/SR-15 common GK Q21–Q30; use original page renders, keep source-specific page references, and reconcile each paper's answer key independently. Do not rework Q1–Q20 unless a concrete new discrepancy appears.
+
+
+### 2026-12-23 — SR-11/12/15 common GK Q21–Q30 visual QA
+
+- Visually reviewed the common GK Q21–Q30 against original source renders for pages 9–12 across SR-11/SR-12/SR-15 (30 paper appearances / 10 shared question stems); those rendered page bytes are identical across the three papers. Source evidence and page map are in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`.
+- Corrected source transcription in all three paper assets and the CSV tracker: Q26 `C. सिरवसा`; Q29 option 3 `तलवाड़ा (झील) – बीकानेर (जिला)`; Q30 printed Hindi option `माजय` (English option “Mazam”), with answer display `माजय (Mazam)` and explanation retaining the transliteration distinction.
+- SR-11 Q21–Q30 option numbers match its official RPSC final key dated 28-10-2026: **4, 2, 3, 4, 3, 2, 2, 1, 3, 1**. Regression coverage added for the SR-11 key sequence and corrected Q26/Q29/Q30 text while retaining the candidate-only guard.
+- SR-12 and SR-15 individual answer-key PDFs remain un-reconciled; their per-paper answer-key status is unchanged. No Quiz/learner-bank promotion or production database write was made.
+- Shared-set visual review is now through Q1–Q30 (90 exam appearances / 30 stems). Full five-paper GK inventory remains 318 review-only appearances / 238 normalized unique stems. All remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+
+**Exact resume point:** continue with SR-11/SR-12/SR-15 common GK Q31–Q40 using original page renders. After that, move sequentially to SR-13 and SR-14 visual review. Do not redo Q1–Q30 or re-extract text.
