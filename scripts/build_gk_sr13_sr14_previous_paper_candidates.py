@@ -549,6 +549,13 @@ def update_common_gk_pages():
     # SR-11/12/15 share GK Q1-40 with the earlier SR-8 candidates, but every PDF has
     # its own physical page location. Recalculate each page against that paper's OCR.
     base=json.loads((BANK/"gk_20_dec_2026_sr8_q1_40_candidates.json").read_text(encoding="utf-8"))
+    catalogue=json.loads(CATALOG.read_text(encoding="utf-8"))
+    labels={
+        sub["concept_id"]:(subject["subject_label"],group["topic_name"],sub["label"])
+        for subject in catalogue["subjects"]
+        for group in subject["topic_groups"]
+        for sub in group["subtopics"]
+    }
     for n in (11,12,15):
         sid=f"sr-{n}"
         path=BANK/f"gk_20_dec_2026_sr{n}_q1_40_candidates.json"
@@ -567,6 +574,9 @@ def update_common_gk_pages():
                     " ".join(option["text"] for option in source.get("options_hi", [])),
                 )
             item["pdf_page"]=page
+            if item["concept_id"] not in labels:
+                raise RuntimeError(f"SR-{n} Q{item['question_number']}: concept is not present in the Hindi master catalogue")
+            item["canonical_subject"],item["canonical_topic"],item["canonical_subtopic"]=labels[item["concept_id"]]
             item["source_reference"]=f"{item['exam_name']}; सामान्य ज्ञान प्रश्न {item['question_number']}; PDF पृष्ठ {page}"
             item["source_label"]=f"{item['exam_name']} — सामान्य ज्ञान प्रश्न {item['question_number']} (PDF पृष्ठ {page})"
             item["source_page_match_score"]=round(score,4)
