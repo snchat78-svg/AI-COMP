@@ -1471,3 +1471,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - All candidate rows remain review-only and no live writes are performed. Ayush specialist question set SR11/12/15 Q41–Q150 stays separate from this SR-13 GK & GS paper; SR13 Q31 and Q88 remain excluded because deleted by the final key.
 
 **NEXT ACTION — exact:** continue **SR-13 GK Q41–Q50** from original page renders and official final key; inspect all four substantive Hindi choices, answer, explanation and PDF-page reference; sync only proven corrections, add tests if changes occur, then continue Q51–Q60. Do not revisit Q1–Q30 or Q32–Q40; Q31 is deleted. Do not re-extract text or regenerate candidates.
+
+
+## 2026-12-23 — latest continuation: SR-13 GK Q1–Q50 complete (Q31 deleted)
+
+- Original-page visual QA complete for SR-13 Q41–Q50 on pages14–17. All ten Hindi stems/four content options/page locators matched the original scan; no transcription correction needed.
+- Corrected the flawed Q43 explanation: option 3 (A,C,D) is supported by official UNESCO listings. Hill Forts of Rajasthan includes Gagron, Ranthambore, Kumbhalgarh and Jaisalmer; Jaipur City and Jantar Mantar are separately listed. Official URLs are embedded in the explanation. Regression test checks the rationale and key sequence.
+- SR-13 Q41–Q50 official RPSC final-key sequence: `4,3,3,4,1,1,2,2,4,2`; all match. Tests also cover Q1–Q10, Q11–Q20 (including Q12 minus signs), Q21–Q30, and Q32–Q40 (Q31 absent).
+- SR-13 corrections so far: Q10 `कालितीर`; Q12 options `-1.66` and `-2.09` and answer `-1.66`; Q43 explanation corrected with UNESCO source links. Q31 deleted and Q88 deleted by the official final key; do not add either to the candidate bank.
+- All candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. The paper is GK & GS; continue SR-13 through Q100. Only the separate SR-11/12/15 Ayush specialist sections are out of this specific GK batch.
+- SR-11/12/15 common GK Q1–Q40 source-page review remains complete; SR11 answer key checked, SR12/SR15 individual keys pending. Q31 offline map asset path now uses Flutter bundle-relative form; confirm latest Flutter Actions.
+
+**NEXT ACTION — exact:** continue **SR-13 GK Q51–Q60**, inspect each original page, verify four substantive Hindi answer options, exact page reference and official RPSC key, correct only established discrepancies, then sync tests/tracker/QA log. Continue sequentially to Q100, skipping deleted Q88; after SR13 start SR14 Q1–Q10. Do not repeat SR-13 Q1–Q50 or SR-11/12/15 Q1–Q40. No text re-extraction/candidate rebuild.
