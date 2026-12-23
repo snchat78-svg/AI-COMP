@@ -1540,7 +1540,7 @@
       "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
       "canonical_subtopic": "अरावली पर्वतमाला",
       "question_number": 26,
-      "question_text_hi": "राजस्थान के निम्नलिखित पर्वतीय शिखरों को उनकी ऊँचाई के आरोही क्रम में व्यवस्थित कीजिए: A. कुंभलगढ़, B. जेलिया डूंगरी, C. सिरवासा, D. देलवाड़ा। सही कूट चुनिए।",
+      "question_text_hi": "राजस्थान के निम्नलिखित पर्वतीय शिखरों को उनकी ऊँचाई के आरोही क्रम में व्यवस्थित कीजिए: A. कुंभलगढ़, B. जेलिया डूंगरी, C. सिरवसा, D. देलवाड़ा। सही कूट चुनिए।",
       "options_hi": [
         {
           "key": "1",
@@ -1735,7 +1735,7 @@
         },
         {
           "key": "3",
-          "text": "तालवाड़ा झील – बीकानेर जिला"
+          "text": "तलवाड़ा (झील) – बीकानेर (जिला)"
         },
         {
           "key": "4",
@@ -1743,7 +1743,7 @@
         }
       ],
       "model_key_option_number": 3,
-      "answer_in_hindi": "विकल्प 3 — तालवाड़ा झील – बीकानेर जिला",
+      "answer_in_hindi": "विकल्प 3 — तलवाड़ा (झील) – बीकानेर (जिला)",
       "answer_review_flag": "",
       "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya",
       "exam_year": 2025,
@@ -1788,7 +1788,7 @@
       "options_hi": [
         {
           "key": "1",
-          "text": "माजम"
+          "text": "माजय"
         },
         {
           "key": "2",
@@ -1804,7 +1804,7 @@
         }
       ],
       "model_key_option_number": 1,
-      "answer_in_hindi": "विकल्प 1 — माजम",
+      "answer_in_hindi": "विकल्प 1 — माजय (Mazam)",
       "answer_review_flag": "",
       "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya",
       "exam_year": 2025,
@@ -1828,7 +1828,7 @@
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
       "related_concept_ids": [],
       "related_topics": [],
-      "explanation_hi": "माजम नदी साबरमती की सहायक नदी है। साबरमती नदी का जलग्रहण क्षेत्र राजस्थान और गुजरात में फैला है तथा इसकी कई छोटी सहायक नदियाँ क्षेत्रीय अपवाह में योगदान देती हैं।",
+      "explanation_hi": "प्रश्नपत्र के अंग्रेज़ी विकल्प में नदी का नाम “Mazam” और हिन्दी पंक्ति में “माजय” मुद्रित है। यह साबरमती की सहायक नदी है; मानक नाम माजम (Mazam) है।",
       "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "source_shared_gk_group": "GK20DEC26-COMMON-GK-Q030",
       "transcription_status": "SHARED_GK_STEM_AND_OPTIONS; THIS_PAPER_PDF_PAGE_MATCHED; HUMAN_PROOFREAD_PENDING",
