@@ -1020,3 +1020,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - All records remain review-only: `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. No reviewer promotion, Quiz/learner-bank visibility or live database write.
 
 **Exact resume point:** continue SR-13 GK **Q21–Q30**, checking page renders, four substantive choices and the official final key; sync any proven corrections in JSON/tracker/tests. Continue sequential blocks to Q100, excluding deleted Q31 and Q88. Do not repeat Q1–Q20 or SR-11/12/15 Q1–Q40.
+
+
+### 2026-12-23 — SR-13 GK Q21–Q30 source-page QA
+
+- Visually checked Q21–Q30 against source PDF pages 7–10: Q21 p.7, Q22–Q24 p.8, Q25–Q28 p.9 and Q29–Q30 p.10. Hindi stems and four substantive choices matched the original renders; the fifth unattempted response marker is not a substantive MCQ option.
+- No transcription correction was needed in Q21–Q30. Candidate page locators and option ordering remain unchanged.
+- Compared model-key options to RPSC official final key: **3, 1, 2, 3, 1, 2, 1, 4, 3, 1**; all ten match. Added regression test.
+- SR-13 Q1–Q30 visual QA complete. Corrections in the first two blocks: Q10 `कालितीर` and Q12 negative-option signs `-1.66` / `-2.09`. Candidate answers remain review-only pending independent explanation/topic review.
+- The map asset Flutter path mismatch on SR-11/12/15 has been fixed by changing all three candidate values to Flutter bundle-relative `assets/question_bank/...`. Check latest Actions before claiming Flutter tests/APK success; earlier failing runs used the repo-prefixed image path.
+
+**Exact resume point:** process **SR-13 GK Q32–Q40** next; Q31 is deleted by the official final key and is deliberately absent. Check source renders (pages likely p.11–13; confirm via candidate PDF page locators), compare all four options and official key, update tracker/test only for proven discrepancies. Do not redo SR-13 Q1–Q30 or SR-11/12/15 Q1–Q40.
