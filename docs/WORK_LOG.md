@@ -1098,3 +1098,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Candidate inventory remains 100 SR-14 questions; every record remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No learner Previous Exam/Quiz promotion or production database write.
 
 **Exact resume point:** continue **SR-14 GK Q11–Q20**. Inspect original PDF page renders, all Hindi stems/four substantive options/page locators, compare answers with the RPSC-hosted 30-07-2026 MODEL key (not final), and independently review factual explanations. Q6 hometown-source gap remains open; final RPSC key not located/verified in this session. Do not repeat SR-14 Q1–Q10 or completed SR-13 98/98.
+
+
+### 2026-12-23 — SR-14 GK Q11–Q20 visual QA, official model key and explanation evidence
+
+- Visually checked original source pages 5–8: Q11 p.5; Q12–Q14 p.6; Q15–Q17 p.7; Q18–Q20 p.8. All ten Hindi question stems, four substantive options and page locators matched. No question/option transcription fix required; fifth `अनुत्तरित प्रश्न` is only a no-response marker.
+- Matched answer sequence **1,4,3,2,3,1,4,2,1,3** against the RPSC-hosted 30-07-2026 MODEL answer key. RPSC PDF header identifies it as `Model Answer Key`, exam date 14-07-2026; it is not a final key.
+- Strengthened/clarified explanations: Q12 Rashtradoot report says both men/women Kho-Kho teams received runner-up trophies (so men winner-trophy statement is false); Q13 TOI confirms Jaipur beat Ganganagar 21–19,21–16; Q17 official IJR report confirms Rajasthan rank 3 and ranking methodology uses 11 indicators, not 21; Q18 Royal Meteorological Society confirms Bora is a cold, dry katabatic wind descending to the Adriatic; Q20 UN WPP 2024 lists Germany 84,696 thousand in 2024.
+- Q11, Q14 and Q15 remain explicitly model-key-based because the original appointment order, direct Budget 2026–27 paragraph and official recipient-wise award list were not located in this review. Their explanation text now clearly identifies independent primary confirmation as pending. Q6 hometown verification remains open from previous batch.
+- Added regression test for SR-14 Q11–Q20 exact model-key sequence, source-backed facts, evidence gaps, model-key status, independent/final-key pending flags and review-only/no-live-write guard.
+- SR-14 remains 100/100 candidates, all `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. All 100 retain `answer_key_status=RPSC_MODEL_ANSWER_KEY_2026-07-30` and `answer_review_status=RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING`. No candidate is learner Previous Exam/Quiz promoted.
+
+**Exact resume point:** continue **SR-14 GK Q21–Q30** from source-page renders. Match all Hindi stems/four substantive options/page locators against the original paper and answer numbers against the 30-07-2026 RPSC *model* key; strengthen explanations from primary sources and preserve unresolved status where proof is missing. After Q21–Q30 update the visual QA log, regression tests, WORK_LOG and checkpoint. Do not redo SR-14 Q1–Q20 or SR-13 98/98. Final-key reconciliation remains an open separate task.
