@@ -1065,3 +1065,12 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - CI: recent Actions for current main head must be checked; backend suite has passed on recent snapshots; Flutter workflow after Q31 bundle-relative asset fix still needs exact current-head conclusion. Do not claim a signed/distributable APK without a separate verified signing run.
 
 **Exact resume point:** continue **SR-13 GK Q81–Q87, then Q89–Q90**. Q88 is deleted by RPSC final key and must not be added. Inspect source PDF pages (candidate locator says Q81 likely p.26, Q82–Q83 p.26; confirm each asset page), compare all Hindi stems/four content options and official-key values, correct proven discrepancies, update tests/QA log. Then Q91–Q100. After SR-13 completes, proceed SR-14 Q1–Q10. Do not recheck Q1–Q80 or re-extract candidate text.
+
+
+### 2026-12-23 — SR-13 GK Q81–Q87 and Q89–Q90 source-page QA (Q88 deleted)
+
+- Inspected original source pages 26–28: Q81–Q83 p.26; Q84–Q86 p.27; Q87/Q89/Q90 p.28. All nine included Hindi stems and four substantive options match the scans; no textual correction required. Q88 is deleted in RPSC final key and intentionally absent from candidate JSON.
+- Official RPSC final-key sequence Q81–Q87 and Q89–Q90: **4, 1, 2, 3, 3, 1, 1, 1, 3**. Candidate keys match. Regression test asserts nine candidates, exact sequence, absence of Q88 and review-only/no-write rules.
+- Combined SR-13 source visual review is complete through Q90 except deleted Q31/Q88. Corrections and explanation fixes through Q80 are detailed in the visual QA log. All questions remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+
+**Exact resume point:** process **SR-13 GK Q91–Q100** from source PDF page renders and RPSC final key. Compare all Hindi stems/four substantive options and page locations, fix only proven source/explanation errors, sync tracker/tests and record completion. Do not re-review Q1–Q90 (except investigate new concrete defect); Q31 and Q88 remain deleted.
