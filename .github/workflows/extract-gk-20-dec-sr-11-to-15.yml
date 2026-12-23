@@ -1,0 +1,220 @@
+name: extract-gk-20-dec-sr-11-to-15
+run-name: "Extract GK 20 Dec SR-11 to SR-15 source papers"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-gk-20-dec-sr-11-to-15.yml"
+      - "docs/sources/11. gk RPSC 20 dec 26.pdf"
+      - "docs/sources/12.gk RPSC 20 Dec 26.pdf"
+      - "docs/sources/13. gk rpsc 20 Dec 2026.pdf"
+      - "docs/sources/14. gk RPSC 20 dec26.pdf"
+      - "docs/sources/15. gk RPSC 20dec 26.pdf"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-comp-gk-20-dec-sr-11-to-15-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout source papers
+        uses: actions/checkout@v4
+
+      - name: Install PDF renderer and Hindi-English OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned PDF parser
+        run: python -m pip install --disable-pip-version-check pypdf==5.1.0
+
+      - name: Extract every page and render source images for SR-11 to SR-15
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from __future__ import annotations
+          import csv
+          import hashlib
+          import json
+          import re
+          import subprocess
+          from pathlib import Path
+          from pypdf import PdfReader
+
+          sources = [
+              ("SR-11", Path("docs/sources/11. gk RPSC 20 dec 26.pdf")),
+              ("SR-12", Path("docs/sources/12.gk RPSC 20 Dec 26.pdf")),
+              ("SR-13", Path("docs/sources/13. gk rpsc 20 dec 2026.pdf")),
+              ("SR-14", Path("docs/sources/14. gk RPSC 20 dec26.pdf")),
+              ("SR-15", Path("docs/sources/15. gk RPSC 20dec 26.pdf")),
+          ]
+          out = Path("paper-extraction")
+          out.mkdir(parents=True, exist_ok=True)
+          manifest = {
+              "series": "GK 20 Dec 2026 — SR 11–15",
+              "extraction_commit": "${{ github.sha }}",
+              "available_sources": [],
+              "quality_boundary": (
+                  "Text/OCR is a transcription candidate only. Every question stem, "
+                  "all options, answer, explanation and question numbering require "
+                  "visual review against the corresponding rendered original page."
+              )
+          }
+          csv_rows = []
+
+          for source_id, source in sources:
+              if not source.is_file():
+                  raise SystemExit(f"{source_id}: expected PDF missing: {source}")
+              payload = source.read_bytes()
+              reader = PdfReader(str(source), strict=False)
+              if reader.is_encrypted or not reader.pages:
+                  raise SystemExit(f"{source_id}: encrypted or empty PDF.")
+              source_out = out / source_id.lower()
+              image_dir = source_out / "page-images"
+              image_dir.mkdir(parents=True, exist_ok=True)
+              prefix = image_dir / "page"
+              subprocess.run(
+                  ["pdftoppm", "-r", "150", "-jpeg", "-jpegopt", "quality=82",
+                   str(source), str(prefix)],
+                  check=True
+              )
+              rendered = sorted(
+                  image_dir.glob("page-*.jpg"),
+                  key=lambda p: int(p.stem.rsplit("-", 1)[1])
+              )
+              if len(rendered) != len(reader.pages):
+                  raise SystemExit(
+                      f"{source_id}: rendered {len(rendered)} images for {len(reader.pages)} PDF pages."
+                  )
+
+              page_records, chunks = [], []
+              for page_no, page in enumerate(reader.pages, start=1):
+                  text_layer = (page.extract_text() or "").strip()
+                  devanagari_count = len(re.findall(r"[\u0900-\u097F]", text_layer))
+                  extracted, method, ocr_text = text_layer, "embedded-text", ""
+                  if len(text_layer) < 160 or devanagari_count < 35:
+                      image_path = rendered[page_no - 1]
+                      result = subprocess.run(
+                          ["tesseract", str(image_path), "stdout", "-l", "hin+eng", "--psm", "3"],
+                          check=True, capture_output=True, text=True
+                      )
+                      ocr_text = result.stdout.strip()
+                      if len(ocr_text) > len(extracted):
+                          extracted, method = ocr_text, "tesseract-hin+eng"
+                  image_path = rendered[page_no - 1]
+                  page_records.append({
+                      "pdf_page": page_no,
+                      "method": method,
+                      "text_layer_characters": len(text_layer),
+                      "text_layer_devanagari_characters": devanagari_count,
+                      "ocr_characters": len(ocr_text),
+                      "selected_characters": len(extracted),
+                      "rendered_image": image_path.relative_to(out).as_posix(),
+                      "needs_visual_review": True
+                  })
+                  chunks.append(
+                      f"\n\n===== {source_id} | PDF PAGE {page_no} | {method} | "
+                      f"{len(extracted)} chars =====\n{extracted}"
+                  )
+                  csv_rows.append({
+                      "source_id": source_id,
+                      "source_file": source.name,
+                      "pdf_page": page_no,
+                      "method": method,
+                      "text_layer_characters": len(text_layer),
+                      "text_layer_devanagari_characters": devanagari_count,
+                      "ocr_characters": len(ocr_text),
+                      "selected_characters": len(extracted),
+                      "image": image_path.relative_to(out).as_posix()
+                  })
+              (source_out / "all_pages.txt").write_text("".join(chunks), encoding="utf-8")
+              manifest["available_sources"].append({
+                  "source_id": source_id,
+                  "path": source.as_posix(),
+                  "file_name": source.name,
+                  "status": "EXTRACTED",
+                  "size_bytes": len(payload),
+                  "sha256": hashlib.sha256(payload).hexdigest(),
+                  "pdf_pages": len(reader.pages),
+                  "rendered_images": len(rendered),
+                  "total_selected_text_characters": sum(x["selected_characters"] for x in page_records),
+                  "embedded_text_pages": sum(x["method"] == "embedded-text" for x in page_records),
+                  "ocr_pages": sum(x["method"] == "tesseract-hin+eng" for x in page_records),
+                  "pages": page_records
+              })
+
+          if len(manifest["available_sources"]) != 5:
+              raise SystemExit("Incomplete SR-11 to SR-15 source inventory.")
+          (out / "manifest.json").write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
+          )
+          with (out / "page-index.csv").open("w", newline="", encoding="utf-8-sig") as handle:
+              writer = csv.DictWriter(handle, fieldnames=list(csv_rows[0].keys()))
+              writer.writeheader()
+              writer.writerows(csv_rows)
+
+          for item in manifest["available_sources"]:
+              print(
+                  f"{item['source_id']}: pages={item['pdf_pages']}, "
+                  f"rendered={item['rendered_images']}, embedded={item['embedded_text_pages']}, "
+                  f"ocr={item['ocr_pages']}, sha256={item['sha256']}, "
+                  f"chars={item['total_selected_text_characters']}"
+              )
+          print("SR-11 to SR-15: page-wise extraction and image rendering complete; visual/content QA remains mandatory.")
+          PY
+
+      - name: Upload page-wise text, source hashes, manifests and rendered page images
+        uses: actions/upload-artifact@v4
+        with:
+          name: gk-20-dec-sr-11-to-15-page-extraction
+          path: paper-extraction/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Persist extracted text and source inventory in Git
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR11_TO_SR15"
+          mkdir -p "$target"
+          cp paper-extraction/manifest.json "$target/manifest.json"
+          cp paper-extraction/page-index.csv "$target/page-index.csv"
+          for source in sr11 sr12 sr13 sr14 sr15; do
+            cp "paper-extraction/$source/all_pages.txt" "$target/$source-all-pages.txt"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          if git diff --cached --quiet; then
+            echo "No extraction text changes to persist."
+          else
+            git commit -m "Persist GK SR-11 to SR-15 page extraction text"
+            git push
+          fi
+
+      - name: Publish extraction summary
+        if: always()
+        run: |
+          {
+            echo "## GK 20 Dec 2026 — SR-11 to SR-15"
+            echo
+            echo "- All five PDFs are required and processed page by page."
+            echo "- Every page is rendered; text is extracted from embedded text or Hindi-English OCR."
+            echo "- Page-indexed text and source hashes are persisted in Git; rendered images remain in the workflow artifact."
+            echo "- OCR does not establish answer correctness, topic mapping or verified Previous Exam status."
+            echo "- No live database write or Quiz promotion occurs in this workflow."
+          } >> "$GITHUB_STEP_SUMMARY"
