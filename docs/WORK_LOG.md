@@ -1074,3 +1074,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Combined SR-13 source visual review is complete through Q90 except deleted Q31/Q88. Corrections and explanation fixes through Q80 are detailed in the visual QA log. All questions remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
 
 **Exact resume point:** process **SR-13 GK Q91–Q100** from source PDF page renders and RPSC final key. Compare all Hindi stems/four substantive options and page locations, fix only proven source/explanation errors, sync tracker/tests and record completion. Do not re-review Q1–Q90 (except investigate new concrete defect); Q31 and Q88 remain deleted.
+
+
+### 2026-12-23 — SR-13 GK Q91–Q100 and 98/98 page-review closure
+
+- Visually inspected original source PDF pages 29–31: Q91–Q93 p.29, Q94–Q97 p.30, Q98–Q100 p.31. All ten Hindi stems, four substantive options and page locators match; no transcription correction needed.
+- RPSC official final key Q91–Q100 sequence **1, 3, 2, 1, 4, 4, 2, 3, 3, 3** matches candidates. Added regression test for the last block and a 98-candidate count guard, with Q31 and Q88 absent.
+- **SR-13 review coverage now complete:** 98 active GK & GS candidates visually page-checked and key-option matched, in sequence through Q100. Q31 and Q88 remain excluded because the official final key deleted them. Candidate count = 98, not 100; no gap is being silently treated as an unreviewed question.
+- Explanation corrections across SR13: Q43 official UNESCO site list rationale; Q66 corrected GSDP rate to 12.02%; Q69 corrected U-23 women's coach to Renu Yadav (Deepali Sharma was U-15); Q73 corrected award organizer to I Creative Minds. Source links in candidate explanations and the visual QA log. Text fixes Q10 `कालितीर`, Q12 `-1.66`/`-2.09`, Q54 `दीर्घकालिक` and `वुचेरेरिया बैंक्रॉफ्टाई`.
+- All candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. This is source transcription and official answer-key matching, not expert approval of all topic mappings or Quiz publication.
+
+**Exact resume point:** begin **SR-14 GK Q1–Q10** from its own source PDF page renders. Verify the SR-14 official final key independently; do not reuse SR-13 key or infer from shared papers. Update its tracker rows/tests/QA log for confirmed mismatches only. SR-13's 98 active candidates are complete; do not redo them.
