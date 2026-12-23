@@ -1845,27 +1845,27 @@
       "canonical_topic": "जलवायु एवं पर्यावरण",
       "canonical_subtopic": "जलवायु प्रदेश",
       "question_number": 31,
-      "question_text_hi": "दिए गए राजस्थान के मानचित्र में छायांकित क्षेत्र में कौन-सा जलवायु प्रदेश पाया जाता है?",
+      "question_text_hi": "ऊपर दिए गए मानचित्र में छायांकित क्षेत्र में कौन सी जलवायु मिलती है?",
       "options_hi": [
         {
           "key": "1",
-          "text": "उप-आर्द्र जलवायु"
+          "text": "उप आर्द्र"
         },
         {
           "key": "2",
-          "text": "अति आर्द्र जलवायु"
+          "text": "अति आर्द्र"
         },
         {
           "key": "3",
-          "text": "आर्द्र जलवायु"
+          "text": "आर्द्र"
         },
         {
           "key": "4",
-          "text": "अर्द्ध-शुष्क जलवायु"
+          "text": "अर्द्ध शुष्क"
         }
       ],
       "model_key_option_number": 1,
-      "answer_in_hindi": "विकल्प 1 — उप-आर्द्र जलवायु",
+      "answer_in_hindi": "विकल्प 1 — उप आर्द्र",
       "answer_review_flag": "",
       "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Panchkarma",
       "exam_year": 2025,
@@ -1897,7 +1897,8 @@
       "source_sha256": "5e27501cb8cc6ac12b1260259ce327b48d732b06b4009902563aab8ba2448b6c",
       "source_id": "SR-12",
       "source_page_match_score": 1,
-      "source_page_locator_flag": "TEXT_MATCHED"
+      "source_page_locator_flag": "TEXT_MATCHED",
+      "question_image_asset": "apps/mobile/assets/question_bank/illustrations/sr11_q31_rajasthan_climate_zone.webp"
     },
     {
       "candidate_id": "GK20DEC26-SR-12-Q032",
@@ -1910,15 +1911,15 @@
       "options_hi": [
         {
           "key": "1",
-          "text": "मरुस्थलीय प्रदेश"
+          "text": "मरुस्थल"
         },
         {
           "key": "2",
-          "text": "अर्द्ध-शुष्क प्रदेश"
+          "text": "अर्द्ध मरुस्थल"
         },
         {
           "key": "3",
-          "text": "अरावली प्रदेश"
+          "text": "अरावली"
         },
         {
           "key": "4",
@@ -1967,23 +1968,23 @@
       "canonical_topic": "जलवायु एवं पर्यावरण",
       "canonical_subtopic": "प्राकृतिक वनस्पति",
       "question_number": 33,
-      "question_text_hi": "राजस्थान के शुष्क सागवान वनों के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+      "question_text_hi": "राजस्थान के शुष्क सागवान वनों के संदर्भ में निम्नलिखित में से कौन सा कथन सही है?",
       "options_hi": [
         {
           "key": "1",
-          "text": "ये वन 40 से 70 सेमी वर्षा वाले क्षेत्रों में पाए जाते हैं।"
+          "text": "40 सेमी से 70 सेमी वर्षा वाले भागों में ये वन मिलते हैं।"
         },
         {
           "key": "2",
-          "text": "ये वन कुल वन क्षेत्र का 20 प्रतिशत हैं।"
+          "text": "संपूर्ण वन क्षेत्र का 20 प्रतिशत ये वन हैं।"
         },
         {
           "key": "3",
-          "text": "इन वनों का विस्तार मुख्यतः राजस्थान के दक्षिणी भाग में है।"
+          "text": "राजस्थान के दक्षिणी भाग की मुख्यतः इन वनों का विस्तार है।"
         },
         {
           "key": "4",
-          "text": "इन्हें शीतोष्ण वन भी कहा जाता है।"
+          "text": "इन्हें शीतोष्ण वन भी कहते हैं।"
         }
       ],
       "model_key_option_number": 3,
@@ -2028,23 +2029,23 @@
       "canonical_topic": "कृषि एवं संसाधन",
       "canonical_subtopic": "प्रमुख फसलें",
       "question_number": 34,
-      "question_text_hi": "दुर्गापुरा-65, चंबल-65 और राज-3070 आदि किस फसल की उन्नत किस्में हैं?",
+      "question_text_hi": "दुर्गापुरा – 65, चंबल -65, राज -3070 आदि उन्नत किस्में हैं :-",
       "options_hi": [
         {
           "key": "1",
-          "text": "गेहूँ"
+          "text": "गेहूँ की"
         },
         {
           "key": "2",
-          "text": "जौ"
+          "text": "जौ की"
         },
         {
           "key": "3",
-          "text": "बाजरा"
+          "text": "बाजरा की"
         },
         {
           "key": "4",
-          "text": "सोयाबीन"
+          "text": "सोयाबीन की"
         }
       ],
       "model_key_option_number": 1,
@@ -2089,7 +2090,7 @@
       "canonical_topic": "कृषि एवं संसाधन",
       "canonical_subtopic": "प्रमुख फसलें",
       "question_number": 35,
-      "question_text_hi": "राजस्थान में सोयाबीन के प्रमुख उत्पादक जिलों का सही युग्म कौन-सा है?",
+      "question_text_hi": "राजस्थान में सोयाबीन के मुख्य उत्पादक जिलों का सही युग्म है :-",
       "options_hi": [
         {
           "key": "1",
@@ -2150,7 +2151,7 @@
       "canonical_topic": "कृषि एवं संसाधन",
       "canonical_subtopic": "पशुधन",
       "question_number": 36,
-      "question_text_hi": "राजस्थान में 2012 की पशुगणना की तुलना में 20वीं पशुगणना (2019) में किस पशुधन की वृद्धि दर ऋणात्मक नहीं रही?",
+      "question_text_hi": "पशुगणना 2012 की तुलना में 20वीं पशुगणना 2019 (राजस्थान) में किस पशुधन की नकारात्मक वृद्धि दर नहीं रही ?",
       "options_hi": [
         {
           "key": "1",
@@ -2288,11 +2289,11 @@
         },
         {
           "key": "4",
-          "text": "श्रीगंगानगर (अधिकतम) – डूँगरपुर (न्यूनतम)"
+          "text": "गंगानगर (अधिकतम) – डूँगरपुर (न्यूनतम)"
         }
       ],
       "model_key_option_number": 4,
-      "answer_in_hindi": "विकल्प 4 — श्रीगंगानगर (अधिकतम) – डूँगरपुर (न्यूनतम)",
+      "answer_in_hindi": "विकल्प 4 — गंगानगर (अधिकतम) – डूँगरपुर (न्यूनतम)",
       "answer_review_flag": "",
       "exam_name": "RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Panchkarma",
       "exam_year": 2025,
