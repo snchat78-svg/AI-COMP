@@ -1483,3 +1483,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - SR-11/12/15 common GK Q1–Q40 source-page review remains complete; SR11 answer key checked, SR12/SR15 individual keys pending. Q31 offline map asset path now uses Flutter bundle-relative form; confirm latest Flutter Actions.
 
 **NEXT ACTION — exact:** continue **SR-13 GK Q51–Q60**, inspect each original page, verify four substantive Hindi answer options, exact page reference and official RPSC key, correct only established discrepancies, then sync tests/tracker/QA log. Continue sequentially to Q100, skipping deleted Q88; after SR13 start SR14 Q1–Q10. Do not repeat SR-13 Q1–Q50 or SR-11/12/15 Q1–Q40. No text re-extraction/candidate rebuild.
+
+
+## 2026-12-23 — latest continuation: SR-13 GK Q1–Q80 complete (Q31 deleted)
+
+- Completed visual source-page review through Q80 for SR-13 GK & GS. Blocks and pages: Q1–10 pp.2–4; Q11–20 pp.4–7; Q21–30 pp.7–10; Q32–40 pp.11–14; Q41–50 pp.14–17; Q51–60 pp.17–19; Q61–70 pp.19–22; Q71–80 pp.23–26. Q31 and Q88 are deleted by official final key and intentionally excluded.
+- Corrections recorded in JSON/tracker/tests: Q10 `कालितीर`; Q12 options `-1.66`/`-2.09`; Q43 UNESCO explanation; Q54 `दीर्घकालिक` and `वुचेरेरिया बैंक्रॉफ्टाई`; Q66 explanation growth rate `12.02%`; Q69 U-23 coach explanation `रेनू यादव` (not Deepali); Q73 award organizer explanation `आई क्रिएटिव माइंड्स` (not My Creative World).
+- Official RPSC key blocks matched: Q51–60 `1,4,3,1,2,3,1,1,4,2`; Q61–70 `3,1,3,4,1,2,1,1,4,1`; Q71–80 `3,3,2,1,4,1,2,2,4,3`. Earlier blocks Q1–50 also logged with their sequences. Added tests for each block and fact corrections.
+- All candidates remain `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, and `live_database_write=false`. No verified bank promotion or Quiz availability change.
+- Q31 map offline asset/model/card support was added for SR11/12/15 shared GK batch; Q31 JSON uses bundle-relative asset key. Current-head Flutter CI must be confirmed before claiming build success.
+
+**NEXT ACTION — exact:** continue **SR-13 GK Q81–Q87, then Q89–Q90**, skipping deleted Q88. Confirm page references in the candidate JSON, inspect source page renders, compare each Hindi stem/four options with the original, and verify answer numbers against RPSC official final key; update tests/QA log only for the exact block. Then Q91–Q100; SR14 Q1–Q10 after SR13 completes. Do not repeat Q1–Q80, nor rerun OCR/candidate generation. Preserve all review-only and no-live-write guards.
