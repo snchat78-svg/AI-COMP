@@ -68,3 +68,18 @@ The last validated mobile build (Phase 6.51, 16 October) passed dependency resol
 7. Refresh the mobile dashboard and confirm the readiness counts increase. Start and submit a timed test only when the eligible count is nonzero; check historical provenance on questions pulled from exam history.
 
 **Resume checkpoint:** Phase 6.52 pool integration → approved official TCP + certificate-validated TLS → nonzero persisted discovery → extraction/OCR → official answer-key reconciliation → source-backed exam history → readiness endpoint and mobile test. Never treat an empty-queue green job as end-to-end completion. Do not restart Phase 1 or reimplement Phases 2.2–2.4.
+
+
+## 2026-12-23 content-work checkpoint — GK Previous Paper SR-11 to SR-15
+
+This content batch is separate from the existing Phase 6.56 official-source pipeline; it does not change or bypass that phase's verification gates.
+
+- Processed the GK/GS section for all five source PDFs and added **318 examination-context candidate entries**: SR-11 40, SR-12 40, SR-13 98, SR-14 100 and SR-15 40. SR-13 Q31/Q88 are excluded because the RPSC official final key deletes them.
+- The first 40 GK questions in SR-11/SR-12/SR-15 match across those three papers. Each paper keeps its own exam identity, answer-key reference and source-PDF page. Total distinct normalized Hindi stems: 238; repeated exam appearances: 80.
+- Every candidate has a Hindi stem, four Hindi options, Hindi answer/explanation, concept mapping and source-page provenance. The master topic catalogue now has 311 subtopic concepts, including India General Studies and Educational Psychology; the offline Rajasthan Study screen continues to expose only its original five Rajasthan subjects.
+- All 318 records intentionally remain `NEEDS_REVIEW` and `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`; no production DB writes or reviewer approvals were made. Manual explanation flags: SR-13 Q19/Q41 and SR-14 Q90. SR-14 is linked to a model key, not a final key. SR-11/12/15 final-key answers still require per-paper question-by-question independent reconciliation.
+- Detailed records: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_QUESTION_TRACKER.csv`; audit: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_IMPORT_AUDIT.md`.
+
+**Scope boundary:** SR-11, SR-12 and SR-15 contain 110 specialist Ayurveda questions each after GK Q1–Q40. Those 330 subject-specialist questions are not part of this GK import and remain outside this batch.
+
+**Next content actions:** complete independent answer-key reconciliation and page-image proofread; resolve the three flagged explanations; obtain reviewer approval before any promotion to the verified learner question bank. Only after that, proceed to any wider specialist Ayurveda import as its own subject-wise batch. Do not repeat the SR-11–SR-15 extraction or replace these trackers.
