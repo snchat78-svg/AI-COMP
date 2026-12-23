@@ -1654,4 +1654,38 @@ void main() {
     }
   });
 
+  test('SR-13 GK Q91-Q100 matches RPSC final key and closes all 98 active candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-13-Q'))
+        .toList();
+    final lastBlock = sr13
+        .where((item) => item.questionNumber >= 91 && item.questionNumber <= 100)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[1, 3, 2, 1, 4, 4, 2, 3, 3, 3];
+
+    expect(sr13, hasLength(98));
+    expect(lastBlock, hasLength(10));
+    expect(
+      lastBlock.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    expect(
+      sr13.any((item) =>
+          item.candidateId == 'GK20DEC26-SR-13-Q031' ||
+          item.candidateId == 'GK20DEC26-SR-13-Q088'),
+      isFalse,
+    );
+    for (final item in lastBlock) {
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
