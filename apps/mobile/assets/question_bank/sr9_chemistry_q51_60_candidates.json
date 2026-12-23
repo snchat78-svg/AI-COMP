@@ -1,0 +1,658 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-23",
+  "dataset_id": "GK20DEC26-SR9-CHEMISTRY-Q51-60",
+  "description": "Eight Hindi four-option review-only candidates from SR-9 Chemistry Q51, Q52 and Q54-Q56, Q58-Q60. Q53 is held because its computer/digital-storage topic has no current canonical concept; Q57 is held because its source diagram is essential and the candidate screen has no diagram renderer. Official model-key options were not matched in this run.",
+  "candidate_count": 8,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "paper_inventory": {
+    "source_id": "SR-9",
+    "paper_question_total": 150,
+    "gk_question_range": "1-40",
+    "chemistry_question_range": "41-150",
+    "current_batch_question_numbers": [
+      51,
+      52,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60
+    ],
+    "held_question_numbers": [
+      {
+        "question_number": 53,
+        "pdf_page": 12,
+        "reason": "Computer/digital storage units; no matching existing canonical concept in the current Phase 6.56 topic catalogue. Do not mis-map or begin Phase 6.57."
+      },
+      {
+        "question_number": 57,
+        "pdf_page": 13,
+        "reason": "Question depends on the printed A/B/C molecular-structure diagram. The current Previous Paper candidate renderer cannot show that diagram, so a text-only item would be incomplete."
+      }
+    ],
+    "source_pdf_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2"
+  },
+  "answer_key": {
+    "label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+    "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+    "archive_url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=AK",
+    "archive_listing_date": "2026-02-23",
+    "status": "OFFICIAL_MODEL_KEY_LISTED; DIRECT_PDF_NOT_RETRIEVED_IN_THIS_RUN; NO_OPTION_RECONCILIATION_CLAIMED",
+    "final_key_status": "NOT_LOCATED",
+    "note": "Answer options in these candidates were independently derived from the question text and subject principles; they are not claimed to match the RPSC model or final key."
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q051",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Analytical Chemistry — कमजोर क्षार ऐनायन विनिमयक",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "question_number": 51,
+      "question_text_hi": "निम्नलिखित स्थिर-आयन स्पीशीज़ में से कौन-सी दुर्बल क्षार ऐनायन-विनिमयक को प्रदर्शित करती है?",
+      "original_question_text_en": "Which of the following fixed-ion species represents a weak-base anion exchanger?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "–CH₂CH₂N⁺(CH₂CH₃)₃"
+        },
+        {
+          "key": "2",
+          "text": "–CH₂CH₂N⁺(CH₃)₃"
+        },
+        {
+          "key": "3",
+          "text": "–NH₃⁺"
+        },
+        {
+          "key": "4",
+          "text": "–CH₂N⁺(CH₃)₃"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "–CH₂CH₂N⁺(CH₂CH₃)₃"
+        },
+        {
+          "key": "2",
+          "text": "–CH₂CH₂N⁺(CH₃)₃"
+        },
+        {
+          "key": "3",
+          "text": "–NH₃⁺"
+        },
+        {
+          "key": "4",
+          "text": "–CH₂N⁺(CH₃)₃"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — –NH₃⁺",
+      "explanation_hi": "दुर्बल-क्षार ऐनायन-विनिमयक में प्राथमिक, द्वितीयक या तृतीयक अमीन जैसे प्रोटोनीकृत होने वाले अमीन समूह होते हैं। विकल्प 3 में –NH₃⁺ प्राथमिक अमीन-आधारित समूह दर्शाता है। इसके विपरीत चतुर्थक अमोनियम समूह प्रबल-क्षार ऐनायन-विनिमयकों के विशिष्ट कार्यात्मक समूह होते हैं।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 51, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 51",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 51, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q052",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Nuclear Chemistry — कार्बन-14 रेडियोधर्मी क्षय एवं अर्द्धायु",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "question_number": 52,
+      "question_text_hi": "¹⁴C, β⁻ क्षय द्वारा ¹⁴N में 5730 वर्ष की अर्द्धायु के साथ क्षयित होता है। यदि 1 g कार्बन नमूने में प्रारम्भ में प्रति मिनट ‘x’ विघटन होते हैं, तो 10,000 वर्ष बाद उसकी सक्रियता (विघटन प्रति मिनट) कितनी होगी?",
+      "original_question_text_en": "¹⁴C decays to ¹⁴N by β⁻ decay with a half-life of 5730 years. If a 1 g sample of carbon has an initial activity of x disintegrations per minute, what will its activity be after 10,000 years?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "x²e⁻¹·²¹"
+        },
+        {
+          "key": "2",
+          "text": "xe⁻¹·²¹"
+        },
+        {
+          "key": "3",
+          "text": "xe⁺¹·²¹"
+        },
+        {
+          "key": "4",
+          "text": "x²e⁺¹·²¹"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "x²e⁻¹·²¹"
+        },
+        {
+          "key": "2",
+          "text": "xe⁻¹·²¹"
+        },
+        {
+          "key": "3",
+          "text": "xe⁺¹·²¹"
+        },
+        {
+          "key": "4",
+          "text": "x²e⁺¹·²¹"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — xe⁻¹·²¹ विघटन प्रति मिनट",
+      "explanation_hi": "रेडियोधर्मी क्षय प्रथम-कोटि प्रक्रिया है और सक्रियता A = A₀e⁻λt से घटती है। λ = ln 2 / 5730 वर्ष⁻¹ रखने पर 10,000 वर्ष के लिए λt लगभग 1.21 आता है। अतः A = xe⁻¹·²¹ विघटन प्रति मिनट होगा।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 52, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 52",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 52, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=12",
+      "pdf_page": 12,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q054",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Volumetric Analysis — प्राथमिक मानक",
+      "concept_id": "catalog.general_science_chemistry_acids_bases_and_salts",
+      "question_number": 54,
+      "question_text_hi": "अम्ल-क्षार अनुमापन में प्राथमिक मानक के रूप में निम्नलिखित में से किस पदार्थ का उपयोग किया जा सकता है?",
+      "original_question_text_en": "Which of the following substances may be used as a primary standard in acid-base titrations?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सोडियम टेट्राबोरेट (बोरेक्स)"
+        },
+        {
+          "key": "2",
+          "text": "सिल्वर नाइट्रेट"
+        },
+        {
+          "key": "3",
+          "text": "शुद्ध लौह"
+        },
+        {
+          "key": "4",
+          "text": "शुद्ध जस्ता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sodium tetraborate"
+        },
+        {
+          "key": "2",
+          "text": "Silver nitrate"
+        },
+        {
+          "key": "3",
+          "text": "Pure iron"
+        },
+        {
+          "key": "4",
+          "text": "Pure zinc"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सोडियम टेट्राबोरेट (बोरेक्स)",
+      "explanation_hi": "सोडियम टेट्राबोरेट (बोरेक्स) शुद्ध, स्थिर और निश्चित संघटन वाला पदार्थ है। इसे उपयुक्त दशाओं में सही द्रव्यमान तक तौलकर प्राथमिक मानक विलयन बनाने में उपयोग किया जा सकता है। इसलिए दिए गए विकल्पों में यह अम्ल-क्षार अनुमापन के लिए उपयुक्त प्राथमिक मानक है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 54, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 54",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 54, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q055",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Polymer Chemistry — डेक्रॉन / पॉलीएथिलीन टेरेफ्थेलेट",
+      "concept_id": "catalog.general_science_chemistry_carbon_compounds",
+      "question_number": 55,
+      "question_text_hi": "300°C पर धातु ऑक्साइडों की उपस्थिति में एथिलीन ग्लाइकॉल की डाइमिथाइल टेरेफ्थेलेट के साथ अभिक्रिया से कौन-सा बहुलक बनता है?",
+      "original_question_text_en": "The reaction of ethylene glycol with dimethyl terephthalate, in the presence of metal oxides at 300 °C, gives which polymer?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टेफ़लॉन"
+        },
+        {
+          "key": "2",
+          "text": "डेक्रॉन"
+        },
+        {
+          "key": "3",
+          "text": "निओप्रीन रबर"
+        },
+        {
+          "key": "4",
+          "text": "ऑरलॉन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Teflon"
+        },
+        {
+          "key": "2",
+          "text": "Dacron"
+        },
+        {
+          "key": "3",
+          "text": "Neoprene rubber"
+        },
+        {
+          "key": "4",
+          "text": "Orlon"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — डेक्रॉन (पॉलीएथिलीन टेरेफ्थेलेट, PET)",
+      "explanation_hi": "एथिलीन ग्लाइकॉल और डाइमिथाइल टेरेफ्थेलेट संघनन बहुलकीकरण द्वारा पॉलीएथिलीन टेरेफ्थेलेट (PET) बनाते हैं। PET का प्रसिद्ध व्यापारिक नाम डेक्रॉन है। टेफ़लॉन, निओप्रीन और ऑरलॉन अलग-अलग मोनोमर से बनने वाले बहुलक हैं।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 55, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 55",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 55, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q056",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Nuclear Chemistry — आइसोडायफर एवं न्यूट्रॉन-अधिक्य",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "question_number": 56,
+      "question_text_hi": "⁶⁵₂₉Cu का आइसोडायफर निम्नलिखित में से कौन-सा है?",
+      "original_question_text_en": "Which of the following is an isodiaphere of ⁶⁵₂₉Cu?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "²⁴₁₁Na"
+        },
+        {
+          "key": "2",
+          "text": "⁵⁶₂₆Fe"
+        },
+        {
+          "key": "3",
+          "text": "⁶⁰₂₇Co"
+        },
+        {
+          "key": "4",
+          "text": "⁵⁵₂₄Cr"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "²⁴₁₁Na"
+        },
+        {
+          "key": "2",
+          "text": "⁵⁶₂₆Fe"
+        },
+        {
+          "key": "3",
+          "text": "⁶⁰₂₇Co"
+        },
+        {
+          "key": "4",
+          "text": "⁵⁵₂₄Cr"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ⁵⁵₂₄Cr",
+      "explanation_hi": "आइसोडायफर नाभिकों में न्यूट्रॉन संख्या और प्रोटॉन संख्या का अंतर (N−Z) समान होता है। ⁶⁵₂₉Cu के लिए N−Z = 36−29 = 7 है। ⁵⁵₂₄Cr के लिए N−Z = 31−24 = 7 है। इसलिए ⁵⁵₂₄Cr इसका आइसोडायफर है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 56, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 56",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 56, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q058",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Organic Chemistry — ऐल्किल मूलकों की स्थिरता एवं स्थितिज ऊर्जा",
+      "concept_id": "catalog.general_science_chemistry_carbon_compounds",
+      "question_number": 58,
+      "question_text_hi": "दी गई स्पीशीज़ की स्थितिज ऊर्जाओं का घटता क्रम चुनिए। (A) प्रोपेन, (B) प्रोपाइल मूलक, (C) आइसोप्रोपाइल मूलक।",
+      "original_question_text_en": "Choose the decreasing order of potential energies for the following species: (A) Propane, (B) Propyl radical, (C) Isopropyl radical.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "B > C > A"
+        },
+        {
+          "key": "2",
+          "text": "C > B > A"
+        },
+        {
+          "key": "3",
+          "text": "B > A > C"
+        },
+        {
+          "key": "4",
+          "text": "A > B > C"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "B > C > A"
+        },
+        {
+          "key": "2",
+          "text": "C > B > A"
+        },
+        {
+          "key": "3",
+          "text": "B > A > C"
+        },
+        {
+          "key": "4",
+          "text": "A > B > C"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — B > C > A",
+      "explanation_hi": "प्रोपाइल प्राथमिक मूलक की तुलना में आइसोप्रोपाइल द्वितीयक मूलक अधिक स्थिर होता है, क्योंकि उसमें हाइपरसंयुग्मन और प्रेरण प्रभाव से अधिक स्थिरीकरण मिलता है। अधिक स्थिर प्रजाति की स्थितिज ऊर्जा कम होती है। संतृप्त अणु प्रोपेन इन मूलकों से अधिक स्थिर है; इसलिए ऊर्जा का घटता क्रम प्रोपाइल मूलक > आइसोप्रोपाइल मूलक > प्रोपेन है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 58, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 58",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 58, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=13",
+      "pdf_page": 13,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q059",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Biochemistry — माइकेलिस–मेन्टेन एन्ज़ाइम गतिकी",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "question_number": 59,
+      "question_text_hi": "दी गई एन्ज़ाइम-उत्प्रेरित अभिक्रिया माइकेलिस–मेन्टेन गतिकी का अनुसरण करती है: E + S ⇌ [ES] → P + E। अधिकतम अभिक्रिया दर (Vmax) तथा टर्नओवर संख्या (TON) क्रमशः क्या हैं?",
+      "original_question_text_en": "The enzyme-catalysed reaction follows Michaelis–Menten kinetics: E + S ⇌ [ES] → P + E. The maximum reaction rate (Vmax) and turnover number (TON) are respectively:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Vmax = k₂[ES]; TON = k₂"
+        },
+        {
+          "key": "2",
+          "text": "Vmax = k₂[ES]; TON = k₂[E₀]"
+        },
+        {
+          "key": "3",
+          "text": "Vmax = k₂[E₀]; TON = k₂"
+        },
+        {
+          "key": "4",
+          "text": "Vmax = k₂[E₀]; TON = k₂[E₀]"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Vmax = k₂[ES]; TON = k₂"
+        },
+        {
+          "key": "2",
+          "text": "Vmax = k₂[ES]; TON = k₂[E₀]"
+        },
+        {
+          "key": "3",
+          "text": "Vmax = k₂[E₀]; TON = k₂"
+        },
+        {
+          "key": "4",
+          "text": "Vmax = k₂[E₀]; TON = k₂[E₀]"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — Vmax = k₂[E₀] और TON = k₂",
+      "explanation_hi": "अधिकतम दर पर एन्ज़ाइम सक्रिय स्थलों का लगभग पूरा भाग सब्सट्रेट से जुड़ा होता है, इसलिए [ES] लगभग कुल एन्ज़ाइम सांद्रता [E₀] के बराबर होती है। इस दशा में Vmax = k₂[E₀] होता है। एक सक्रिय स्थल द्वारा प्रति इकाई समय में उत्पाद बनने की अधिकतम संख्या (turnover number) k₂ है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 59, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 59",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 59, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-9-Q060",
+      "source_id": "SR-9",
+      "exam_name": "RPSC Junior Chemist (PHED) Examination 2025",
+      "exam_year": 2025,
+      "exam_date": "2026-02-01",
+      "paper_name": "Paper-I — General Knowledge and Concerned Subject",
+      "paper_code": "01",
+      "booklet_code": "CJP-26",
+      "language": "Hindi",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "Inorganic Chemistry — स्पिन-मात्र चुंबकीय आघूर्ण",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "question_number": 60,
+      "question_text_hi": "केवल स्पिन-आधारित सूत्र के अनुसार निम्नलिखित में से किस स्पीशीज़ का चुंबकीय आघूर्ण सर्वाधिक है?",
+      "original_question_text_en": "According to the spin-only formula, which of the following species has the highest magnetic moment?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Cr²⁺"
+        },
+        {
+          "key": "2",
+          "text": "Ni²⁺"
+        },
+        {
+          "key": "3",
+          "text": "Cu²⁺"
+        },
+        {
+          "key": "4",
+          "text": "Ti³⁺"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cr²⁺"
+        },
+        {
+          "key": "2",
+          "text": "Ni²⁺"
+        },
+        {
+          "key": "3",
+          "text": "Cu²⁺"
+        },
+        {
+          "key": "4",
+          "text": "Ti³⁺"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — Cr²⁺",
+      "explanation_hi": "स्पिन-मात्र चुंबकीय आघूर्ण μ = √[n(n+2)] BM होता है, जहाँ n अयुग्मित इलेक्ट्रॉनों की संख्या है। Cr²⁺ का d⁴ विन्यास सामान्य उच्च-स्पिन दशा में चार अयुग्मित इलेक्ट्रॉन देता है। Ni²⁺ (d⁸) में दो तथा Cu²⁺ (d⁹) और Ti³⁺ (d¹) में एक-एक अयुग्मित इलेक्ट्रॉन होते हैं। अतः Cr²⁺ का चुंबकीय आघूर्ण सर्वाधिक है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_FACT_REVIEW",
+      "exam_reference": "RPSC Junior Chemist (PHED) Examination 2025, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 60, परीक्षा तिथि 01-02-2026",
+      "source_label": "RPSC Junior Chemist (PHED) 2025 — Chemistry प्रश्न 60",
+      "source_reference": "मूल RPSC प्रश्न-पत्र, Paper Code 01, Booklet CJP-26, Chemistry प्रश्न 60, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.%20gk%20RPSC%2020%20dec%2026.pdf#page=14",
+      "pdf_page": 14,
+      "source_sha256": "9962d7f58b3605891bf5e3742777a7f63bd2a48368029ec62baa9c3559dfb6f2",
+      "answer_key_label": "RPSC Official Model Answer Key — Junior Chemist (PHED), Paper Code 01, listed 23-02-2026; option match was not completed in this run; final key not located",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5D3186D-80CE-4540-AE53-0AF18E4ADD2A.pdf",
+      "answer_key_status": "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED",
+      "answer_review_status": "INDEPENDENT_ANSWER_DRAFT_NOT_RECONCILED_TO_OFFICIAL_MODEL_KEY_OR_FINAL_KEY",
+      "answer_review_flag": "OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED; FINAL_KEY_NOT_LOCATED; INDEPENDENT_ANSWER_DRAFT_ONLY",
+      "canonical_mapping_status": "EXISTING_GENERAL_SCIENCE_CONCEPT_REUSED; SPECIALIZED_SUBTOPIC_REQUIRES_INDEPENDENT_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_ONLY_CANDIDATE; NOT_VERIFIED_PREVIOUS_EXAM; OFFICIAL_MODEL_KEY_OPTION_PENDING",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_WITH_VERIFIED_SHA256; RPSC_OFFICIAL_MODEL_KEY_ARCHIVE_ENTRY_LISTED",
+      "source_transcription_status": "VISUALLY_TRANSCRIBED_FROM_RENDERED_ORIGINAL_PDF_PAGE; INDEPENDENT_PROOFREADING_PENDING"
+    }
+  ]
+}

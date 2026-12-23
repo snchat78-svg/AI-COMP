@@ -110,7 +110,27 @@ def test_sr9_section_split_and_topicwise_candidate_batch():
     assert {item["question_number"]: item["model_key_option_number"] for item in chemistry_items} == {
         41: 3, 42: 3, 43: 3, 44: 1, 45: 4, 46: 1, 47: 3, 48: 4, 49: 4, 50: 4
     }
-    assert imported == expected_gk | expected_chemistry
+    chemistry_next_path = ROOT / "apps/mobile/assets/question_bank/sr9_chemistry_q51_60_candidates.json"
+    chemistry_next = json.loads(chemistry_next_path.read_text(encoding="utf-8"))
+    chemistry_next_items = chemistry_next["items"]
+    expected_chemistry_next = {51, 52, 54, 55, 56, 58, 59, 60}
+    assert chemistry_next["candidate_count"] == 8
+    assert {item["question_number"] for item in chemistry_next_items} == expected_chemistry_next
+    assert len({item["candidate_id"] for item in chemistry_next_items}) == 8
+    assert all(item["canonical_subject"] == "General Science" for item in chemistry_next_items)
+    assert all(item["canonical_topic"] == "Chemistry" for item in chemistry_next_items)
+    assert all(len(item["options_hi"]) == 4 and len(item["options_en"]) == 4 for item in chemistry_next_items)
+    assert all(item["answer_key_status"] == "OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED" for item in chemistry_next_items)
+    assert all(item["review_status"] == "NEEDS_REVIEW" and item["live_database_write"] is False for item in chemistry_next_items)
+    assert {item["question_number"]: item["model_key_option_number"] for item in chemistry_next_items} == {
+        51: 3, 52: 2, 54: 1, 55: 2, 56: 4, 58: 1, 59: 3, 60: 1
+    }
+    assert imported == expected_gk | expected_chemistry | expected_chemistry_next
+    assert {int(row["question_number"]) for row in rows if int(row["question_number"]) in {53, 57} and row["previous_paper_app_status"] == "NOT_IMPORTED"} == {53, 57}
+    sr9_q53 = next(row for row in rows if int(row["question_number"]) == 53)
+    assert sr9_q53["canonical_topic_status"] == "NO_EXISTING_CANONICAL_CONCEPT; PHASE_6_57_GATED"
+    sr9_q57 = next(row for row in rows if int(row["question_number"]) == 57)
+    assert sr9_q57["previous_paper_app_status"] == "NOT_IMPORTED"
     sr9_q33 = next(row for row in rows if int(row["question_number"]) == 33)
     assert sr9_q33["previous_paper_app_status"] == "IMPORTED_TO_REVIEW_ONLY_LOCAL_CANDIDATE_ASSET"
     assert sr9_q33["answer_key_status"] == "MODEL_KEY_OPTION_MATCHED; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING"

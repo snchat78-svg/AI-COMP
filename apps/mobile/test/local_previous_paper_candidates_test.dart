@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 669 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 677 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(669));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(669));
+    expect(items, hasLength(677));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(677));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -982,4 +982,43 @@ void main() {
     expect(items.every((item) => item.conceptId == concept), isTrue);
     expect(items.every((item) => item.subtopic == 'Rathore'), isTrue);
   });
+
+  test('SR-9 Chemistry Q51-Q60 imports eight Hindi review candidates and withholds Q53/Q57', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final chemistry = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-9-Q') &&
+            item.questionNumber >= 51 &&
+            item.questionNumber <= 60)
+        .toList();
+    const expectedKeys = <int, int>{
+      51: 3, 52: 2, 54: 1, 55: 2, 56: 4, 58: 1, 59: 3, 60: 1,
+    };
+    expect(chemistry, hasLength(8));
+    expect(chemistry.map((item) => item.questionNumber).toSet(),
+        expectedKeys.keys.toSet());
+    expect(chemistry.every((item) => item.subject == 'General Science'), isTrue);
+    expect(chemistry.every((item) => item.topic == 'Chemistry'), isTrue);
+    for (final item in chemistry) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi?.isNotEmpty, isTrue);
+      expect(item.pdfPage, inInclusiveRange(12, 14));
+      expect(item.answerKeyStatus,
+          'OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED');
+      expect(item.answerReviewFlag,
+          contains('OFFICIAL_RPSC_MODEL_KEY_OPTION_NOT_MATCHED'));
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(chemistry.any((item) => item.questionNumber == 53), isFalse);
+    expect(chemistry.any((item) => item.questionNumber == 57), isFalse);
+  });
+
 }

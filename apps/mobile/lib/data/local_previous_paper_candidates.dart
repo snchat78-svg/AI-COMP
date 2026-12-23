@@ -186,6 +186,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/sr9_rajasthan_gk_q1_40_candidates.json';
   static const String _sr9ChemistryAssetPath =
       'assets/question_bank/sr9_chemistry_q41_50_candidates.json';
+  static const String _sr9ChemistryNextAssetPath =
+      'assets/question_bank/sr9_chemistry_q51_60_candidates.json';
   static const String _sr6GkAssetPath =
       'assets/question_bank/sr6_gk_q1_10_candidates.json';
   static const String _sr6GkNextAssetPath =
@@ -840,6 +842,59 @@ class LocalPreviousPaperCandidates {
                 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
             item.liveDatabaseWrite)) {
       throw const FormatException('SR-9 Chemistry Q41-Q50 must be unique Hindi four-option, page-located review-only candidates.');
+    }
+
+
+    final sr9ChemistryNextDecoded =
+        jsonDecode(await rootBundle.loadString(_sr9ChemistryNextAssetPath));
+    if (sr9ChemistryNextDecoded is! Map<String, dynamic> ||
+        sr9ChemistryNextDecoded['items'] is! List ||
+        sr9ChemistryNextDecoded['candidate_count'] != 8 ||
+        sr9ChemistryNextDecoded['review_status'] != 'NEEDS_REVIEW' ||
+        sr9ChemistryNextDecoded['live_database_write'] != false ||
+        sr9ChemistryNextDecoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('SR-9 Chemistry Q51-Q60 review-candidate asset guard is invalid.');
+    }
+    final sr9ChemistryNextRows = (sr9ChemistryNextDecoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    const expectedSr9ChemistryNextQuestions = <int>{
+      51, 52, 54, 55, 56, 58, 59, 60,
+    };
+    final sr9ChemistryNextQuestionNumbers =
+        sr9ChemistryNextRows.map((item) => item.questionNumber).toSet();
+    if (sr9ChemistryNextRows.length != 8 ||
+        sr9ChemistryNextRows.map((item) => item.candidateId).toSet().length != 8 ||
+        sr9ChemistryNextQuestionNumbers.difference(expectedSr9ChemistryNextQuestions).isNotEmpty ||
+        expectedSr9ChemistryNextQuestions.difference(sr9ChemistryNextQuestionNumbers).isNotEmpty ||
+        sr9ChemistryNextRows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-9-Q') ||
+            item.subject != 'General Science' ||
+            item.topic != 'Chemistry' ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.examName != 'RPSC Junior Chemist (PHED) Examination 2025' ||
+            item.pdfPage < 12 ||
+            item.pdfPage > 14 ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/9.') ||
+            item.answerKeyStatus != 'OFFICIAL_RPSC_MODEL_KEY_LISTED_OPTION_NOT_MATCHED_FINAL_KEY_NOT_LOCATED' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException('SR-9 Chemistry Q51-Q60 candidates must be eight unique Hindi four-option page-located review-only items; diagram/topic-gated questions stay out.');
     }
 
     final sr6GkDecoded = jsonDecode(await rootBundle.loadString(_sr6GkAssetPath));
@@ -1740,6 +1795,7 @@ class LocalPreviousPaperCandidates {
       ...rows,
       ...sr9Rows,
       ...sr9ChemistryRows,
+      ...sr9ChemistryNextRows,
       ...sr6GkRows,
       ...sr6GkNextRows,
       ...sr6GkThirdRows,
