@@ -482,6 +482,11 @@ def make_asset(sid, parsed, pages):
             exp=("आधिकारिक RPSC अंतिम उत्तर-कुंजी के अनुसार सही उत्तर "
                  f"विकल्प {key} है: {option}। उपलब्ध हिन्दी संदर्भ-व्याख्या में उत्तर/तथ्य को लेकर विरोधाभास मिला है; "
                  "इसलिए अंतिम learner display से पहले प्रश्न, अंतिम कुंजी और संबंधित सरकारी स्रोत का स्वतंत्र मिलान आवश्यक है।")
+        if sid=="sr14" and qn==90:
+            flag="RPSC_MODEL_KEY_MATCHED; HINDI_REFERENCE_EXPLANATION_CONTRADICTS_SELECTED_OPTION; MANUAL_REVIEW_REQUIRED"
+            exp=("RPSC model answer key के अनुसार सही उत्तर "
+                 f"विकल्प {key} है: {option}। उपलब्ध हिन्दी संदर्भ-व्याख्या में इसी मेले की तिथि को विकल्प से अलग बताया गया है; "
+                 "अंतिम learner display से पहले आधिकारिक मेला-स्रोत और model key का स्वतंत्र मिलान आवश्यक है।")
         items.append({
           "candidate_id":f"GK20DEC26-{source_id}-Q{qn:03d}",
           "concept_id":concept,
