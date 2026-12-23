@@ -459,6 +459,7 @@ def integrate_loader_and_tests():
       examName: 'RPSC Assistant Engineer DOP (A-4/2) Combined Competitive Examination 2024 — General Knowledge and General Science',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/13.',
       expectedCount: 98,
+      expectedMaxQuestionNumber: 100,
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03',
       excludedQuestionNumbers: const <int>{31, 88},
     );
@@ -468,6 +469,7 @@ def integrate_loader_and_tests():
       examName: 'RPSC Senior Teacher (Sec. Edu. Deptt.) Competitive Examination 2025 — General Knowledge Group-C',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/14.',
       expectedCount: 100,
+      expectedMaxQuestionNumber: 100,
       answerKeyStatus: 'RPSC_MODEL_ANSWER_KEY_2026-07-30',
     );
 
