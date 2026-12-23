@@ -114,9 +114,29 @@
 - Matched Q41–Q50 model-key numbers against RPSC official final key (03-12-2025): **4, 3, 3, 4, 1, 1, 2, 2, 4, 2**. All ten match. Added Flutter regression test for the key sequence and Q43 explanation's inclusion of Kumbhalgarh/Jaisalmer and Jantar Mantar, and absence of contradictory text.
 - All ten candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no live write or learner-bank/Quiz promotion.
 
+
+
+## Completed batch: SR-13 GK Q51–Q60
+
+- Scope: SR-13 Q51–Q60; visually inspected original source PDF pages 17–19 (Q51–Q53 p.17, Q54–Q57 p.18, Q58–Q60 p.19). All ten stems and four substantive options were compared with source-page images; fifth “अनुत्तरित प्रश्न” response marker is not treated as an answer choice.
+- **Source correction Q54:** stem wording is `में दीर्घकालिक शोथ` (candidate previously had `दीर्घकाली शोथ`); option 1 is printed `वुचेरेरिया बैंक्रॉफ्टाई` (candidate had `वूचेरेरिया बैंक्रोफ्टाई`). Corrected question, option, answer display and explanation in SR-13 JSON; synchronized Q54 tracker row.
+- Other Q51–Q53 and Q55–Q60 Hindi question stems/options and page references matched the source images; no further text corrections were needed.
+- RPSC official final key Q51–Q60 sequence **1, 4, 3, 1, 2, 3, 1, 1, 4, 2** matches all candidate model keys. Added Flutter regression assertion for the sequence and Q54 source spelling; all rows remain review-only.
+- Full candidate status remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no promoted Previous Exam/Quiz or live database write.
+
+
+## Completed batch: SR-13 GK Q61–Q70
+
+- Scope: SR-13 Q61–Q70; visually inspected source PDF pages 19–22 (Q61 p.19, Q62–Q63 p.20, Q64–Q67 p.21, Q68–Q70 p.22). All ten Hindi stems, four substantive answer choices and page locators matched original source scans; no new stem/option transcription fixes were needed.
+- Corrected two contradictory explanations:
+  - Q66 answer is **12.02%**; the prior explanation incorrectly said 10.02%. Rajasthan Government Economic Review 2024–25 reports current-price GSDP growth of 12.02% for 2024–25. Corrected Hindi explanation and embedded the Finance Department's official source link: https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf#page=38.
+  - Q69 answer is **रेनू यादव** for Rajasthan Under-23 women's team. Prior explanation's final clause incorrectly named Deepali Sharma; the 1-Aug-2025 team-staff report identifies Renu Yadav as U-23 head coach and Deepali Sharma as U-15 head coach. Corrected the explanation and added the contemporary report link: https://epaper.rashtradoot.com/uploads/newspaper/2347758119RDKota-1august2025.pdf#page=10.
+- RPSC official final-key Q61–Q70 sequence **3, 1, 3, 4, 1, 2, 1, 1, 4, 1** matches all candidate model keys. Added regression test for the sequence and corrected Q66/Q69 explanation facts.
+- All ten candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; official key match does not itself verify canonical topic placement or grant learner-bank eligibility.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-13 GK Q51–Q60**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-13 GK Q71–Q80**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
