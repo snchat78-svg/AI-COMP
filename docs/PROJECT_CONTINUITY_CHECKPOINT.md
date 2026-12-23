@@ -1515,3 +1515,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Previous stage SR11/12/15 common GK Q1–Q40 completed visually (120 appearances); SR11 key checked but SR12/SR15 per-paper key reconciliation still pending. Q31 shared map offline-display code/asset was added in that stage. Ayush specialist questions Q41–Q150 remain outside current general GK audit.
 
 **NEXT ACTION — exact:** start **SR-14 GK Q1–Q10** from the SR-14 source PDF and candidate JSON. Inspect every Hindi stem/four substantive options/page locator, match the independent SR14 official key, fix only proven differences, add/adjust regression tests and update tracker/visual QA log. Do not redo completed SR13 98/98.
+
+
+## 2026-12-23 — latest continuation: SR-14 GK Q1–Q10 complete
+
+- Visual source-page review complete for SR-14 Q1–Q10 on PDF pp.2–5. All ten Hindi stems, four substantive choices and PDF page locators match; no text transcription correction. The printed fifth `अनुत्तरित प्रश्न` is a no-response marker and correctly remains outside the four MCQ options.
+- Updated every SR-14 candidate `answer_key_url` (top-level and all 100 items) from a mirror to the direct RPSC-hosted Model Answer Key PDF: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6EB3123-6EC7-4532-9C35-1DF7E17D73F7.pdf. PDF header: exam 14-07-2026; Model Answer Key issued 30-07-2026. **It is not a final key.**
+- Q1–Q10 model-key sequence `2,3,4,2,1,1,3,2,1,2` matches. All 100 SR-14 records have `answer_review_status=RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING` and `answer_key_status=RPSC_MODEL_ANSWER_KEY_2026-07-30`. Added regression test for Q1–Q10 sequence/status plus review-only/no-live-write guard.
+- Strengthened Q1–Q5, Q7–Q10 Hindi explanations with Act/Rules/official/credible-source links. Q5 appointment/removal nuance cites Rajasthan Panchayati Raj Act and 13-10-2026 Gazette clarification. Q7 links the official CAZRI joining order. Q10 links Rajasthan DIPR's verified 28-04-2026 bulletin.
+- **Open evidence gap:** Q6 `सीकर` remains the RPSC model-key answer; no reliable primary government source for Shankar Lal Kumawat's native district was found, so the explanation states independent hometown verification is pending. **Final RPSC key reconciliation for SR-14 is also pending** (no final key located/verified in this session).
+- All SR-14 candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. No learner Previous Exam/Quiz promotion or database writes. Completed SR-13 remains 98/98 active questions page/key reviewed; Q31 and Q88 deleted and excluded. SR-11/12/15 shared GK Q1–Q40 visual review complete; SR12/SR15 paper-specific key reconciliation remains pending.
+
+**NEXT ACTION — exact:** continue **SR-14 GK Q11–Q20** from original source page renders. Compare every stem/four substantive options/page locator against SR-14 PDF; match option number against official RPSC MODEL key dated 30-07-2026; cross-check factual explanations, update tracker/tests only for proven mismatches, and append this checkpoint. Keep the final-key gap explicit. Do not redo SR-14 Q1–Q10 or SR-13 98/98.
