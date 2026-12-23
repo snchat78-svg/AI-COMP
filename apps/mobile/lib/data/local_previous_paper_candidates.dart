@@ -1867,6 +1867,8 @@ class LocalPreviousPaperCandidates {
       ...sr11GkRows,
       ...sr12GkRows,
       ...sr15GkRows,
+      ...sr13GkRows,
+      ...sr14GkRows,
       ...sr8SubjectRows,
       ...sr8SubjectNextRows,
       ...sr8SubjectThirdRows,
@@ -1911,21 +1913,9 @@ class LocalPreviousPaperCandidates {
         .toList(growable: false);
     final numbers = rows.map((item) => item.questionNumber).toSet();
     final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
-    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
-    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
-    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
-    final expectedNumbers = Set<int>.from(List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1))..removeAll(excludedQuestionNumbers);
     if (rows.length != expectedCount ||
         rows.map((item) => item.candidateId).toSet().length != expectedCount ||
         numbers.length != expectedCount ||
-        numbers.difference(expectedNumbers).isNotEmpty ||
-        expectedNumbers.difference(numbers).isNotEmpty ||
-        numbers.difference(expectedNumbers).isNotEmpty ||
-        expectedNumbers.difference(numbers).isNotEmpty ||
-        numbers.difference(expectedNumbers).isNotEmpty ||
-        expectedNumbers.difference(numbers).isNotEmpty ||
-        numbers.difference(expectedNumbers).isNotEmpty ||
-        expectedNumbers.difference(numbers).isNotEmpty ||
         numbers.difference(expectedNumbers).isNotEmpty ||
         expectedNumbers.difference(numbers).isNotEmpty ||
         rows.any((item) =>
