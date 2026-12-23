@@ -226,9 +226,30 @@
 **Review boundary:** this is complete visual transcription and official *model-key* comparison for SR-14 Q1–Q10, with several fact explanations cross-checked. Q6's native-district fact and RPSC final-answer-key reconciliation remain pending.
 
 
+
+
+## Completed batch: SR-14 GK Q11–Q20
+
+- Scope: SR-14 General Knowledge Group-C; visually checked original PDF pages 5–8. Q11 p.5; Q12–Q14 p.6; Q15–Q17 p.7; Q18–Q20 p.8. All ten Hindi stems, four substantive options, and page locators matched the page images; no stem/option transcription correction was needed. The printed fifth “अनुत्तरित प्रश्न” is a no-response marker, not an MCQ content option.
+- Matched the question numbers to the direct RPSC-hosted **Model Answer Key** (exam 14-07-2026; model key issued 30-07-2026). Official sequence Q11–Q20: **1, 4, 3, 2, 3, 1, 4, 2, 1, 3**. This is explicitly a model key, not a final key. Official PDF: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6EB3123-6EC7-4532-9C35-1DF7E17D73F7.pdf.
+- Explanation strengthening/corrections:
+  - Q11: kept model-key pairing (Rajasthan Oriental Research Institute, Jodhpur; Director, Rajasthan Sanskrit Academy, Jaipur), but explicitly says independent primary appointment order was not found. The government RORI page identifies the institute; secondary exam-current-affairs sources provide the pairing, but do not substitute for the original appointment notification.
+  - Q12: clarified that a contemporaneous Rashtradoot report dated 11-05-2026 says **both men's and women's Kho-Kho teams received runner-up trophies**; thus statement that the men's team received the winner's trophy is incorrect. Source, e-paper p.7: https://epaper.rashtradoot.com/uploads/newspaper/2415672174RDjalore-11may2026.pdf#page=7.
+  - Q13: added match detail from The Times of India (04-05-2026): Jaipur beat Ganganagar **21–19, 21–16** in the boys' final: https://timesofindia.indiatimes.com/city/jaipur/jaipur-win-both-boys-and-girls-titles-at-rajasthan-sub-junior-state-shootingball-championship-in-jodhpur/articleshow/130809666.cms.
+  - Q14: retained model-key answer (Government of India and Haryana Government) but clearly states the original Budget 2026–27 paragraph was not independently retrieved/matched in this review. It links the Rajasthan Finance Department budget documents index; this fact remains model-key-only pending direct document confirmation.
+  - Q15: retained Gayatri A. Rathore — Innovation from the RPSC model key; the award recipient-wise official order/list was not located, so independent primary confirmation is pending.
+  - Q17: corrected/expanded explanation from the official India Justice Report 2026. Rajasthan is ranked **third** among large and mid-sized states (p.26); methodology says ranking is based on **11 indicators**, not 21 (p.18): https://indiajusticereport.org/files/IJR_Consumer%20Justice%20Report_2026_English.pdf#page=18.
+  - Q18: added Royal Meteorological Society reference confirming Bora is a cold, dry katabatic wind descending toward the Adriatic, not the Caspian coast: https://www.rmets.org/metmatters/anabatic-and-katabatic-flow-metmatters-guide-mountain-winds.
+  - Q20: added UN World Population Prospects 2024 source. Germany's 2024 population is listed as **84,696 thousand**: https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/files/documents/2024/Jul/wpp2024_summary_of_results_final_web.pdf#page=69.
+- Added a Flutter regression test for the ten-option model-key sequence, evidence links/factual statements, model-key-only answer status, independent-review-pending caveats, and candidate-only/no-live-write restrictions.
+- All 100 SR-14 candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. All have `answer_key_status=RPSC_MODEL_ANSWER_KEY_2026-07-30` and `answer_review_status=RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING`. No row has been promoted to final-key verified, learner Previous Exam, or Quiz.
+
+**Review boundary:** SR-14 Q1–Q20 now have source-page visual transcription QA and answer-number matching to the RPSC model key. Independent primary-source gaps remain for Q6 hometown, Q11 appointment, Q14 Budget detail, Q15 award recipient/category; final RPSC answer-key reconciliation remains pending.
+
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-14 GK Q11–Q20**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-14 GK Q21–Q30**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
