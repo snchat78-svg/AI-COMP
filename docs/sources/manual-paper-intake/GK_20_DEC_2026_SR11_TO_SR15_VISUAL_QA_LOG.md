@@ -247,9 +247,29 @@
 **Review boundary:** SR-14 Q1–Q20 now have source-page visual transcription QA and answer-number matching to the RPSC model key. Independent primary-source gaps remain for Q6 hometown, Q11 appointment, Q14 Budget detail, Q15 award recipient/category; final RPSC answer-key reconciliation remains pending.
 
 
+
+
+## Completed batch: SR-14 GK Q21–Q30
+
+- Scope: SR-14 General Knowledge Group-C; visually checked original page renders pp.8–11. Q21 p.8; Q22–Q25 p.9; Q26–Q28 p.10; Q29–Q30 p.11. All ten Hindi stems, four substantive options, and page locators match the source scans; no question/option transcription correction was required. The fifth printed "अनुत्तरित प्रश्न" is a no-response marker, not a content option.
+- **Official model-key comparison:** read the original one-page RPSC PDF directly from the Commission's website. It identifies the 14-07-2026 exam and is explicitly titled **Model Answer Key**, issued 30-07-2026. Q21–Q30 sequence **2, 4, 1, 3, 2, 4, 2, 2, 4, 2** matches all ten candidate model-key options. Direct RPSC PDF: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6EB3123-6EC7-4532-9C35-1DF7E17D73F7.pdf. It is not a final answer key.
+- Strengthened source-backed explanations:
+  - Q21: explained that UNEP's published global municipal solid waste estimate is 2.1 billion tonnes in 2023, which supports the "over 2 billion tonnes" choice; UNEP projects 3.8 billion tonnes by 2050. The explanation cites the UNEP waste information page, and carefully distinguishes that published municipal-waste estimate from the paper's GEO-7 wording: https://www.unep.org/en/what-we-do/chemicals-and-pollution-action/moving-towards-zero-waste.
+  - Q24: UNESCO announced Cold Desert Biosphere Reserve's inclusion in the World Network on 27-09-2025, bringing India's total to 13; the reserve is in Himachal Pradesh's Lahaul–Spiti region. UNESCO sources: https://www.unesco.org/en/articles/5th-wcbr-designates-cold-desert-indias-13th-unesco-biosphere-reserve and https://www.unesco.org/en/mab/cold-desert.
+  - Q26: listed all four PM-AASHA components — PSS, PDPS, MIS and PSF — and explains why the three components named in the question are all included. Ministry of Agriculture & Farmers Welfare / PIB release, 12-08-2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155528&lang=2&reg=48.
+  - Q27: corrected the factual explanation: Economic Survey 2025–26 gives MSME contributions as 35.4% of manufacturing, **48.58% of exports**, and 31.1% of GDP; MSMEs are the second-largest employer after agriculture. Therefore the question's ~30% export share statement is not correct. Finance Ministry / PIB, 29-01-2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219984&lang=1&reg=1.
+  - Q28: corrected the explanation's park name to **Pavagada (पावागड़ा)**. The answer option wording was not altered because it reproduces the source paper; the explanation clarifies that Pavagada Solar Park is in Pavagada taluk, Tumakuru district, **Karnataka**, not Punjab. Official Tumakuru District Administration page: https://tumkur.nic.in/en/solar-park/.
+  - Q29: Economic Survey 2025–26 confirms that the US remained the largest destination for Indian software exports in FY25 (52.9% share); Europe's share rose to 32.8% but remained smaller. It also confirms India's global commercial-services-export share increased from 2% to 4.3%, computer services exceeded two-thirds of software-services exports, and services surplus cushioned the merchandise deficit. Source: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf (paras 4.18, 4.20, 4.59).
+  - Q30: Economic Survey 2025–26 para 7.9 gives global services FDI average as **53.5%** during 2022–24 (not 65.3%), while the four named sectors together absorbed over 88% of services FDI. Para 4.20 says FY25 total exports grew 6.1% to a record USD 825.3 billion, primarily because of services exports. Hence only statements (ii) and (iii) are correct, matching model-key option 2. Source: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf (paras 7.9 and 4.20).
+- Added a Flutter regression test for the exact Q21–Q30 RPSC model-key sequence, model-key/final-key-pending/independent-review-pending status, review-only/no-write guards, and the source-backed Q21/Q24/Q26/Q27/Q28/Q29/Q30 facts.
+- All candidates remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; each keeps `answer_key_status=RPSC_MODEL_ANSWER_KEY_2026-07-30` and `answer_review_status=RPSC_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING`. No previous-exam learner-bank or Quiz promotion, no live database write.
+
+**Review boundary:** SR-14 Q21–Q30 text/options/page references are visually checked and option numbers match the RPSC **model** key. Independent final-key reconciliation remains pending. All SR-14 review statuses remain pending as above.
+
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-14 GK Q21–Q30**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched common-set block, **SR-14 GK Q31–Q40**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
