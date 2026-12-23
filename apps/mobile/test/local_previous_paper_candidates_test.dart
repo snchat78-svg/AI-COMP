@@ -977,6 +977,14 @@ void main() {
       sr14.singleWhere((item) => item.questionNumber == 90).answerReviewFlag,
       contains('MANUAL_REVIEW_REQUIRED'),
     );
+    expect(sr13.singleWhere((item) => item.questionNumber == 21).topic, contains('संविधान'));
+    expect(sr13.singleWhere((item) => item.questionNumber == 25).subject, 'राजस्थान राजव्यवस्था एवं प्रशासन');
+    expect(sr14.singleWhere((item) => item.questionNumber == 49).subject, 'भारत सामान्य अध्ययन');
+    expect(sr14.singleWhere((item) => item.questionNumber == 54).subject, 'शैक्षिक मनोविज्ञान');
+    expect(sr14.singleWhere((item) => item.questionNumber == 90).topic, contains('मेले'));
+    final sr11 = items.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-11-Q007');
+    expect(sr11.subject, 'भारत सामान्य अध्ययन');
+    expect(sr11.topic, 'विज्ञान एवं प्रौद्योगिकी');
   });
 
   test('English-section candidates preserve original English questions and all options', () async {
