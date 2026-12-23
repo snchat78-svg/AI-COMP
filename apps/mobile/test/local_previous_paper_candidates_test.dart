@@ -1591,4 +1591,36 @@ void main() {
     }
   });
 
+  test('SR-13 GK Q71-Q80 key sequence and Q73 award organizer explanation match', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-13-Q') &&
+            item.questionNumber >= 71 &&
+            item.questionNumber <= 80)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[3, 3, 2, 1, 4, 1, 2, 2, 4, 3];
+
+    expect(sr13, hasLength(10));
+    expect(
+      sr13.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    final q73 = sr13.singleWhere((item) => item.questionNumber == 73);
+    expect(q73.answerInHindi, 'विकल्प 2 — आई क्रिएटिव माइंड्स');
+    expect(q73.explanationHindi, contains('आई क्रिएटिव माइंड्स'));
+    expect(q73.explanationHindi, isNot(contains('माय क्रिएटिव वर्ल्ड समूह')));
+
+    for (final item in sr13) {
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(
+        item.previousYearPaperLane,
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
+      );
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
