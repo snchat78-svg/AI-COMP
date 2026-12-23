@@ -182,6 +182,12 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/rpsc_previous_year_question_candidates.json';
   static const String _sr8AssetPath =
       'assets/question_bank/gk_20_dec_2026_sr8_q1_40_candidates.json';
+  static const String _sr11GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr11_q1_40_candidates.json';
+  static const String _sr12GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr12_q1_40_candidates.json';
+  static const String _sr15GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr15_q1_40_candidates.json';
   static const String _sr9RajasthanGkAssetPath =
       'assets/question_bank/sr9_rajasthan_gk_q1_40_candidates.json';
   static const String _sr9ChemistryAssetPath =
@@ -350,6 +356,25 @@ class LocalPreviousPaperCandidates {
         'SR-8 candidates must be complete Hindi, four-option, final-key sourced and review-only.',
       );
     }
+
+    final sr11GkRows = await _readSeriesGkAsset(
+      _sr11GkAssetPath,
+      sourceId: 'SR-11',
+      examName: 'RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Samhita Maulik Siddhant',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/11.',
+    );
+    final sr12GkRows = await _readSeriesGkAsset(
+      _sr12GkAssetPath,
+      sourceId: 'SR-12',
+      examName: 'RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Panchkarma',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/12.',
+    );
+    final sr15GkRows = await _readSeriesGkAsset(
+      _sr15GkAssetPath,
+      sourceId: 'SR-15',
+      examName: 'RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/15.',
+    );
 
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
@@ -1815,6 +1840,9 @@ class LocalPreviousPaperCandidates {
       ...sr10GkFourthRows,
       ...sr10GkFifthRows,
       ...sr8Rows,
+      ...sr11GkRows,
+      ...sr12GkRows,
+      ...sr15GkRows,
       ...sr8SubjectRows,
       ...sr8SubjectNextRows,
       ...sr8SubjectThirdRows,
@@ -1831,6 +1859,59 @@ class LocalPreviousPaperCandidates {
     }
     return List.unmodifiable(allRows);
   }
+  static Future<List<LocalPreviousPaperCandidate>> _readSeriesGkAsset(
+    String assetPath, {
+    required String sourceId,
+    required String examName,
+    required String sourcePathPrefix,
+  }) async {
+    final decoded = jsonDecode(await rootBundle.loadString(assetPath));
+    if (decoded is! Map<String, dynamic> ||
+        decoded['items'] is! List ||
+        decoded['candidate_count'] != 40 ||
+        decoded['review_status'] != 'NEEDS_REVIEW' ||
+        decoded['live_database_write'] != false ||
+        decoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw FormatException('$sourceId GK candidate asset review guard is invalid.');
+    }
+    final rows = (decoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    final numbers = rows.map((item) => item.questionNumber).toSet();
+    if (rows.length != 40 ||
+        rows.map((item) => item.candidateId).toSet().length != 40 ||
+        numbers.length != 40 ||
+        rows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-$sourceId-Q') ||
+            item.questionNumber < 1 ||
+            item.questionNumber > 40 ||
+            item.examName != examName ||
+            item.conceptId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            item.pdfPage < 1 ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith(sourcePathPrefix) ||
+            item.answerKeyStatus != 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-10-28' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw FormatException('$sourceId GK must be 40 unique Hindi four-option, source-located, final-key sourced and review-only candidates.');
+    }
+    return rows;
+  }
+
 }
 
 String _readString(Object? value) => value is String ? value.trim() : '';
