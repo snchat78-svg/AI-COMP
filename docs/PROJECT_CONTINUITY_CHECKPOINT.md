@@ -1459,3 +1459,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Flutter CI previously failed only because Q31's candidate image path included `apps/mobile/`; JSON path is now corrected to bundle-relative form. Latest workflows still need confirmation.
 
 **NEXT ACTION — exact:** continue **SR-13 GK Q32–Q40**, skipping Q31 (officially deleted). Confirm actual PDF page locators from the candidate asset, inspect each original page, compare four choices with the official final key, sync tracker/test if a discrepancy is found. Then advance SR-13 Q41–Q50 through Q100 (skip deleted Q88), then SR-14 Q1–Q10. Do not repeat SR-13 Q1–Q30 or SR-11/12/15 Q1–Q40. Use repository source PDFs and existing rendered pages; no candidate re-generation/re-extraction.
+
+
+## 2026-12-23 — latest continuation: SR-13 GK through Q40 complete
+
+- Source-page visual checks completed for SR-13 Q21–Q30 (pages7–10) and Q32–Q40 (pages11–14); Q31 is deleted by the RPSC official final key and remains excluded. All reviewed stems/four content options and PDF page locators matched source renders; no changes needed in these blocks.
+- Official final key sequences matched: Q21–Q30 `3,1,2,3,1,2,1,4,3,1`; Q32–Q40 `1,3,3,1,2,2,1,4,3`. Regression tests added, including a check that Q31 is absent.
+- SR-13 corrections to date: Q10 printed irrigation scheme name `कालितीर`; Q12 restores negative signs in choices `-1.66` and `-2.09`, with answer `विकल्प 1 — -1.66`. All corrections are reflected in candidate data/tracker/tests.
+- Previous shared batch: SR-11/12/15 GK Q1–Q40 visually proofread (120 appearances), SR-11 Q1–Q40 key matched; SR12/SR15 keys remain independently pending. Q31 map question in that batch now has bundled offline image UI support. Q31 path is corrected bundle-relative for SR11/12/15.
+- CI: backend tests pass on SHA `cb4ba7076d60`; latest Flutter run `51325150183` for SHA `14285354abbb` was queued/in progress when checkpoint was written. Confirm its conclusion before claiming Flutter build/test success. No production APK/distribution signed claim is made.
+- All candidate rows remain review-only and no live writes are performed. Ayush specialist question set SR11/12/15 Q41–Q150 stays separate from this SR-13 GK & GS paper; SR13 Q31 and Q88 remain excluded because deleted by the final key.
+
+**NEXT ACTION — exact:** continue **SR-13 GK Q41–Q50** from original page renders and official final key; inspect all four substantive Hindi choices, answer, explanation and PDF-page reference; sync only proven corrections, add tests if changes occur, then continue Q51–Q60. Do not revisit Q1–Q30 or Q32–Q40; Q31 is deleted. Do not re-extract text or regenerate candidates.
