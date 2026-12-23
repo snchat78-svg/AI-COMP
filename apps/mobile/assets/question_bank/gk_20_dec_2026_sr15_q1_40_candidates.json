@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-23",
-  "description": "40 Hindi General Knowledge question appearances from RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya (SR-15, Q1–40). Same common GK content as the three other Ayush lecturer subject papers, with this examination's own official final answer key and source provenance. Four Hindi options, Hindi answer/explanation, source hash and PDF page. Review-only, not verified history or learner quiz. Page locators recalculated against this paper's own source PDF OCR.",
+  "description": "40 Hindi General Knowledge question appearances from RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Kaumarbhritya (SR-15, Q1–40). Same common GK content as the three other Ayush lecturer subject papers, with this examination's own official final answer key and source provenance. Four Hindi options, Hindi answer/explanation, source hash and PDF page. Review-only, not verified history or learner quiz. Page locators recalculated against this paper's own source PDF OCR. Page locators recalculated against this paper's own source PDF OCR.",
   "candidate_count": 40,
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
@@ -66,7 +66,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q002",
@@ -126,7 +127,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q003",
@@ -186,7 +188,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q004",
@@ -246,7 +249,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q005",
@@ -306,7 +310,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q006",
@@ -366,7 +371,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q007",
@@ -426,7 +432,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q008",
@@ -486,7 +493,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q009",
@@ -546,7 +554,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q010",
@@ -606,7 +615,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q011",
@@ -666,7 +676,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q012",
@@ -726,7 +737,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q013",
@@ -786,7 +798,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q014",
@@ -846,7 +859,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q015",
@@ -906,7 +920,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q016",
@@ -966,7 +981,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q017",
@@ -1026,7 +1042,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q018",
@@ -1086,7 +1103,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q019",
@@ -1146,7 +1164,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q020",
@@ -1206,7 +1225,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q021",
@@ -1266,7 +1286,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q022",
@@ -1326,7 +1347,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q023",
@@ -1386,7 +1408,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q024",
@@ -1446,7 +1469,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q025",
@@ -1506,7 +1530,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q026",
@@ -1566,7 +1591,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q027",
@@ -1626,7 +1652,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q028",
@@ -1686,7 +1713,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q029",
@@ -1746,7 +1774,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q030",
@@ -1806,7 +1835,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q031",
@@ -1866,7 +1896,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q032",
@@ -1926,7 +1957,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q033",
@@ -1986,7 +2018,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q034",
@@ -2046,7 +2079,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q035",
@@ -2106,7 +2140,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q036",
@@ -2166,7 +2201,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q037",
@@ -2226,7 +2262,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q038",
@@ -2286,7 +2323,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q039",
@@ -2346,7 +2384,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     },
     {
       "candidate_id": "GK20DEC26-SR-15-Q040",
@@ -2406,7 +2445,8 @@
       "answer_review_status": "FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
       "source_sha256": "0e6be0a2b0be77081a1578d488f407e38b42872fcb134c8bfb91adc678cc0c54",
       "source_id": "SR-15",
-      "source_page_match_score": 1.0
+      "source_page_match_score": 1.0,
+      "source_page_locator_flag": "TEXT_MATCHED"
     }
   ],
   "source_id": "SR-15",
