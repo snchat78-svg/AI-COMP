@@ -1463,4 +1463,31 @@ void main() {
     }
   });
 
+  test('SR-13 GK Q32-Q40 (after deleted Q31) matches source key order', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr13 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-13-Q') &&
+            item.questionNumber >= 32 &&
+            item.questionNumber <= 40)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const officialKey = <int>[1, 3, 3, 1, 2, 2, 1, 4, 3];
+
+    expect(sr13, hasLength(9));
+    expect(
+      sr13.map((item) => item.modelKeyOptionNumber).toList(),
+      officialKey,
+    );
+    expect(
+      items.any((item) => item.candidateId == 'GK20DEC26-SR-13-Q031'),
+      isFalse,
+    );
+    for (final item in sr13) {
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2025-12-03');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
 }
