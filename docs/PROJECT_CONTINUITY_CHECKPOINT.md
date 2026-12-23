@@ -1351,3 +1351,19 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Phase states unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED** at operational official-source reachability. Previous Exam verified lists remain empty until all official-paper/final-key/extraction/topic/reviewer gates pass. No production DB, migration, secrets, reviewer credentials or candidate status were changed.
 
 **NEXT ACTION:** obtain the supported Batch 18 page-render artifact and exact page locators for all five RGEO concepts, then perform image-based QA; do not advance to Phase 6.57 until every Phase 6.56 gate passes.
+
+
+## 2026-12-23 — SR-11 to SR-15 GK batch continuation state
+
+**User request handled:** extract the SR-11 to SR-15 GK/GS sections from the PDFs already present in `docs/sources/`, add all in-scope questions to the app's Previous Exam review lane, retain Hindi options/answers/explanations and topic/subtopic provenance, and update this checkpoint.
+
+- Source PDFs and page OCR are already committed. Extraction folder: `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR11_TO_SR15/`.
+- Added assets: `gk_20_dec_2026_sr11_q1_40_candidates.json`, `sr12_q1_40_candidates.json`, `sr13_q1_100_candidates.json`, `sr14_q1_100_candidates.json`, `sr15_q1_40_candidates.json` under `apps/mobile/assets/question_bank/`.
+- App loader includes SR-11/SR-12/SR-13/SR-14/SR-15 assets in the aggregate candidate list; `pubspec.yaml` registers the assets; Previous Exam review UI recognizes RPSC final-key labels without mislabelling SR-14's model key.
+- Final inventory: **318 app candidate appearances / 238 distinct normalized question stems**. SR11 40, SR12 40, SR13 98, SR14 100, SR15 40. Tracker includes 320 rows because it records SR-13 Q31 and Q88 as deleted (not imported).
+- All candidates have 4 non-empty Hindi options, Hindi answer/explanation, source PDF page, source SHA-256 and a concept ID present in the 311-concept catalogue. Candidate status remains NEEDS_REVIEW, live_database_write=false.
+- Manual-answer/explanation flags: SR-13 Q19, Q41; SR-14 Q90. SR-14 has only the 30-07-2026 model answer key. SR-11/12/15 use their 28-10-2026 RPSC final key references, but per-paper answer matching remains to be independently reconciled.
+- Tracker: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_QUESTION_TRACKER.csv`; audit: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_IMPORT_AUDIT.md`.
+- **Scope is GK only:** SR-11/12/15 Q41–Q150 are 110 specialist Ayurveda questions per paper (330 total) and have not been imported as part of this GK batch. Do not claim those specialist sections are complete.
+
+**Next action:** verify the latest Flutter/pytest workflow results on current main; then independently reconcile each answer-key PDF, visually proofread question pages, resolve Q19/Q41/Q90, and seek reviewer approval before moving candidates into the verified learner bank. The next conversation should resume here and must not rerun extraction.
