@@ -963,3 +963,14 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - This is partial page-image QA only. SR-11/12/15 Q11–Q40 and SR-13/SR-14 still require sequential visual review and independent topic/answer review. The 330 Ayush specialist-subject questions remain out of scope.
 
 **Exact resume point:** continue with common-set SR-11/SR-12/SR-15 GK Q11–Q20. Use original page renders, retain each paper's own provenance/page locator and separately reconcile its answer key. If artifact #17637517528 has expired, rerender pages from the stored PDFs only; do not redo the already persisted text extraction.
+
+
+### 2026-12-23 — SR-11/12/15 common GK Q11–Q20 visual QA
+
+- Visually checked all ten common GK questions and their four options against SR-11/12/15 PDF page renders 4–9. The page-5 scan differs between SR-11 and SR-12/15 and was inspected separately; pages 6–9 are identical across the three paper renders. Full page map and artifact references are in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR11_TO_SR15_VISUAL_QA_LOG.md`.
+- Corrected source-faithful Hindi across the SR-11, SR-12 and SR-15 candidate JSON files and synchronized the tracker: Q11 `कन्दौरा`; Q13 options `खेतों / बस्तियां / जाड़या / केलड़ी` and answer text `विकल्प 2 — बस्तियां`; Q14 source-faithful question stem; Q15 singular `मानी जाती है?` and option 4 `लौहार`.
+- Matched SR-11 Q11–Q20 candidate option numbers with RPSC official final key (published 28-10-2026): **2, 2, 2, 3, 1, 2, 3, 1, 2, 1**. Combined with Q1–Q10, the SR-11 Q1–Q20 sequence is covered by a Flutter regression test against the official key.
+- Direct per-paper answer-key reconciliation for SR-12 and SR-15 remains pending; their JSON `answer_key_status` values were not changed. No verified/learner-bank promotion or live write was performed; all candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+- Common-set page proofread now covers Q1–Q20 across 3 papers (60 appearance checks). The full GK batch remains 318 appearances / 238 normalized Hindi stems. SR-11/12/15 Q21–Q40 and SR-13/SR-14 visual review are still outstanding. Ayush specialist-subject questions remain out of scope.
+
+**Exact resume point:** continue with SR-11/SR-12/SR-15 common GK Q21–Q30; use original page renders, keep source-specific page references, and reconcile each paper's answer key independently. Do not rework Q1–Q20 unless a concrete new discrepancy appears.
