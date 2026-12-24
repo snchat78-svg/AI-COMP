@@ -35,6 +35,9 @@ tax_marker = "    taxonomy.ensure_taxonomy()"
 tax_patch = """    taxonomy.NEW_TAXONOMY.setdefault("भारत सामान्य अध्ययन", {}).setdefault(
         "भारत का इतिहास एवं राष्ट्रीय आंदोलन", []
     ).append(("इतिहास के विविध विषय एवं कालक्रम", "indian_history_general_topics_and_chronology"))
+    taxonomy.NEW_TAXONOMY.setdefault("राजस्थान इतिहास", {}).setdefault(
+        "राजस्थान इतिहास के विविध विषय", []
+    ).append(("विविध ऐतिहासिक तथ्य एवं संदर्भ", "rajasthan_history_general_topics_and_events"))
 """
 if tax_marker not in source:
     raise SystemExit("Taxonomy insertion point not found")
@@ -145,7 +148,7 @@ old_rj = "            return taxonomy.map_question('other',qn,stem)"
 new_rj = (
     "            mapped=taxonomy.map_question('other',qn,stem)\n"
     "            if mapped[2]=='सामान्य अध्ययन — अन्य':\n"
-    "                return M('राजस्थान इतिहास','राजस्थान के प्रमुख व्यक्तित्व','राजस्थान के प्रमुख व्यक्तित्व','rajasthan_history_important_personalities_rajasthan_important_personalities')\n"
+    "                return M('राजस्थान इतिहास','राजस्थान इतिहास के विविध विषय','विविध ऐतिहासिक तथ्य एवं संदर्भ','rajasthan_history_general_topics_and_events')\n"
     "            return mapped"
 )
 if old_rj not in source:
