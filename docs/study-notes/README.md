@@ -1,5 +1,7 @@
 ## 2026-12-24 — Rajasthan Geography Batch 28
 
+Subject totals: History 599, Geography 240, Polity & Administration 217, Art & Culture 412, Economy 158.
+
 - [Batch 28 audit](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-24-28.md): five dated CGWB 2021–22 Table 4 basin-area candidates (RGEO-RBC-001–005), all NEEDS_REVIEW.
 - [Batch 28 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-24-28-SOURCE-PREFLIGHT.md): official URL, exact table/page locators, duplicate scope and unresolved 14/15-basin publication difference.
 - Batch 18 page-image gate was re-attempted through supported routes and remains blocked; no visual QA is claimed.
