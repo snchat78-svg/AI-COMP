@@ -83,3 +83,17 @@ This content batch is separate from the existing Phase 6.56 official-source pipe
 **Scope boundary:** SR-11, SR-12 and SR-15 contain 110 specialist Ayurveda questions each after GK Q1–Q40. Those 330 subject-specialist questions are not part of this GK import and remain outside this batch.
 
 **Next content actions:** complete independent answer-key reconciliation and page-image proofread; resolve the three flagged explanations; obtain reviewer approval before any promotion to the verified learner question bank. Only after that, proceed to any wider specialist Ayurveda import as its own subject-wise batch. Do not repeat the SR-11–SR-15 extraction or replace these trackers.
+
+
+## 2026-12-24 content continuation — SR-19 to SR-25 / SR-21 Q1-Q10
+
+This is a manual-user-source Previous Paper content lane under Phase 6.56. It does **not** clear the official-source connectivity gate in Phase 2.2, and it does not promote any item into the verified history or Quiz pool.
+
+- SR-19..SR-25 tracker inventory remains **900** paper appearances. Current app candidate assets contain **805** rows: SR-19 100, SR-20 148, SR-21 10, SR-22 98, SR-23 149, SR-24 150, SR-25 150. Five questions remain excluded because the RPSC final-key record marks them deleted (SR-20 Q68/Q149; SR-22 Q6/Q28; SR-23 Q116).
+- Corrected SR-21's earlier OCR-based identity mismatch by inspecting the original cover image from artifact #17765181559. It is PTI & Librarian (Sanskrit College Education), Paper-III, General Studies of Rajasthan; exam 03-05-2025, Paper Code 40 / Booklet SPL-25. The previous Secondary Education / 03-10-2025 blocker was false.
+- Added SR-21 Q1-Q10 with source-image matching on PDF pp.2-3, four substantive Hindi options, Hindi answers/explanations, official RPSC model-key option matches and mapped subtopics. RPSC key is a model key issued 15-05-2025; final-key reconciliation and independent review remain pending. Q4 uses a new offline-only Rajasthan-script subtopic.
+- Aggregate offline Previous Paper candidate count is **2040** and English-original count is **743**. The new items are `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No production DB mutation, VERIFIED promotion, Previous Exam approval or Quiz admission occurred.
+- Regression coverage added for loader counts, model-key values, option counts, page locators, concept-ID namespace and subject → topic → subtopic navigation. Exact-head backend and Flutter GitHub Actions are running; record pass/fail and APK artifact only after the same-head jobs finish.
+- Detailed tracker: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_QUESTION_TRACKER.csv`; visual QA: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_VISUAL_QA_LOG.md`; full import audit: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_IMPORT_AUDIT.md`.
+
+**Next content slice:** SR-21 Q11-Q20, in order, with original page-image proof, exact four-option transcription, official model-key position, Hindi explanation, canonical concept mapping, tracker update and tests. Keep Phase 6.56 `IN_PROGRESS`; Phase 6.57 remains gated until official syllabus inventory/mapping and independent-review acceptance are satisfied. Continue to show Phase 2.2's approved-official-HTTPS blocker separately.
