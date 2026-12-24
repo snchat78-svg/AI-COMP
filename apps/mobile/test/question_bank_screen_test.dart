@@ -1319,4 +1319,52 @@ void main() {
     }
   });
 
+
+  testWidgets(
+      'SR-21 Q1-Q10 candidates open under their mapped Previous Exam topics and subtopics',
+      (tester) async {
+    LocalPreviousPaperCandidates.resetForTests();
+    addTearDown(LocalPreviousPaperCandidates.resetForTests);
+    final candidates = await LocalPreviousPaperCandidates.loadAll();
+    final samples = <LocalPreviousPaperCandidate>[
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q002'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q003'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q006'),
+    ];
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/topics') ||
+          request.url.path.endsWith('/question-bank/previous-papers') ||
+          request.url.path.endsWith('/question-bank/one-liners') ||
+          request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {'limit': 100, 'offset': 0, 'returned': 0, 'total_count': 0, 'has_more': false},
+        });
+      }
+      return jsonResponse({'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}}, 500);
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+    for (final sample in samples) {
+      await tester.pumpWidget(MaterialApp(
+        home: QuestionBankScreen(api: api, subjectId: sample.subject, enableContentSync: false, previousPapersOnly: true),
+      ));
+      await tester.enterText(find.byType(TextField), sample.subtopic);
+      final mainTopic = find.text(questionBankHindiLabel(sample.topic)).first;
+      await pumpUntilFound(tester, mainTopic);
+      expect(mainTopic, findsOneWidget);
+      final subtopic = find.text(questionBankHindiLabel(sample.subtopic)).first;
+      await pumpUntilFound(tester, subtopic);
+      expect(subtopic, findsOneWidget);
+      await tester.tap(subtopic);
+      await pumpUntilFound(tester, find.text(sample.questionTextHindi));
+      expect(find.byKey(ValueKey('pyq-candidate-${sample.candidateId}')), findsOneWidget);
+      expect(find.textContaining(sample.examName), findsOneWidget);
+      expect(find.textContaining(sample.modelKeyOptionText), findsWidgets);
+      expect(find.textContaining(sample.explanationHindi ?? ''), findsOneWidget);
+      expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
+    }
+  });
+
 }
