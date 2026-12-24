@@ -1229,6 +1229,7 @@ void main() {
         scrollable: find.byType(Scrollable).first,
       );
       expect(mainTopic, findsOneWidget);
+      expect(find.textContaining('उपलब्ध स्रोत-आधारित प्रश्न'), findsOneWidget);
 
       final subtopic = find.text(questionBankHindiLabel(sample.subtopic)).first;
       await tester.scrollUntilVisible(
