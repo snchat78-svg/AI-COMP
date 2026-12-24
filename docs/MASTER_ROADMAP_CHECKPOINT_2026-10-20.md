@@ -97,3 +97,18 @@ This is a manual-user-source Previous Paper content lane under Phase 6.56. It do
 - Detailed tracker: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_QUESTION_TRACKER.csv`; visual QA: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_VISUAL_QA_LOG.md`; full import audit: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_IMPORT_AUDIT.md`.
 
 **Next content slice:** SR-21 Q11-Q20, in order, with original page-image proof, exact four-option transcription, official model-key position, Hindi explanation, canonical concept mapping, tracker update and tests. Keep Phase 6.56 `IN_PROGRESS`; Phase 6.57 remains gated until official syllabus inventory/mapping and independent-review acceptance are satisfied. Continue to show Phase 2.2's approved-official-HTTPS blocker separately.
+
+
+## 2026-12-24 — Manual Previous Paper content lane: SR-21 Q1-Q20
+
+This remains a Phase 6.56 source-backed review-only content increment, not a Phase 6.57 sign-off and not a replacement for the official-source connectivity gate tracked under Phase 2.2.
+
+- SR-21 cover corrected to PTI & Librarian (Sanskrit College Education Department), Paper-III General Studies of Rajasthan, 03-05-2025, Paper Code 40 / Booklet SPL-25.
+- SR-21 Q1-Q20 now have source-image checked Hindi questions, four substantive options, RPSC 15-05-2025 model-key options, Hindi explanatory drafts and canonical subject/topic/subtopic mappings. Source pages 2-5 were visually checked.
+- App candidate asset count for SR-19..SR-25 is **815** of 900 paper appearances; the five RPSC-deleted questions remain excluded. SR-21 has 20 imported and 80 remaining.
+- Aggregate offline Previous Paper candidates: **2050**; English-original candidates: **753**. Two offline-only concepts were added (Bikaner painting style; Ghudla festival).
+- All candidates remain NEEDS_REVIEW, candidate-only and live_database_write=false. No final-key approval, production DB write, migration or Quiz promotion.
+- Updated content tests, Flutter Previous Exam topic-navigation regression tests, tracker and QA log. The old Q1-Q10 asset filename was replaced by the truthful Q1-Q20 filename.
+- Current workflow status is being verified against exact main HEAD; do not claim an APK or CI pass until successful jobs complete.
+
+**Next action:** SR-21 Q21-Q30, sequentially, with the same source-image/key/explanation/taxonomy/test gates. Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains gated; Phase 2.2 official-source HTTPS/access blocker remains separate and active.
