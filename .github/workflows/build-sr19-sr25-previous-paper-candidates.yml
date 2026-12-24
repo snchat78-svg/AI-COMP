@@ -8,7 +8,6 @@ on:
     paths:
       - "scripts/build_sr19_sr25_previous_paper_candidates.py"
       - "scripts/build_sr19_sr25_previous_paper_candidates_impl.py"
-      - "scripts/sr19_sr25_payload/**"
       - ".github/workflows/build-sr19-sr25-previous-paper-candidates.yml"
       - "docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25/**"
       - "docs/sources/19. Gk .pdf"
