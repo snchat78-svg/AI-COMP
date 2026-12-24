@@ -1090,6 +1090,25 @@ void main() {
     expect(rowssr18.every((item) => item.reviewStatus == 'NEEDS_REVIEW' &&
         item.previousYearPaperLane == 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' &&
         item.liveDatabaseWrite == false), isTrue);
+    final sr16to18 = <LocalPreviousPaperCandidate>[
+      ...rowssr16,
+      ...rowssr17,
+      ...rowssr18,
+    ];
+    expect(sr16to18, hasLength(240));
+    expect(sr16to18.every((item) => item.topic.isNotEmpty && item.subtopic.isNotEmpty), isTrue);
+    expect(
+      sr16to18.every((item) => item.subtopic != 'सामान्य अध्ययन — अन्य'),
+      isTrue,
+      reason: 'SR-16 to SR-18 candidates should use specific topic/subtopic mappings.',
+    );
+    expect(
+      sr16to18.every((item) =>
+          !((item.explanationHindi ?? '').contains('है। है।') ||
+            (item.explanationHindi ?? '').contains('हैं। है।'))),
+      isTrue,
+      reason: 'Hindi answer explanations must not repeat the copula.',
+    );
   });
 
   test('English-section candidates preserve original English questions and all options', () async {
