@@ -1,0 +1,4953 @@
+
+
+===== SR-20 | PDF PAGE 1 | tesseract-hin+eng | 7059 chars =====
+|
+
+पुस्तिका में पृष्ठों की संख्या 32
+Number of Pages in Booklet : 32
+पुस्तिका में प्रश्नों की संख्या: 50
+
+IRP-25
+
+जनसम्पर्क "अधिकारी Gray एवं जनसन्पर्क विभाग )पतिभेभी key - 9०००
+परीज्ञा Pete = २३/०5/2०2८ ;
+
+ae
+—— get aah
+श्न-पुस्तिका संख्या व बारकोड/
+Question Booklet No. & Barcode
+
+No. of Questions in Booklet : 50
+
+इस प्रश्न-पुस्तिका को तब तक न खोलें जब तक
+[कहा न जाए | Do not open this Question
+Booklet until you are asked to do so.
+
+83290
+
+Paper Code : 77 pee
+
+समय : 02:30 घण्टे + 0 मिनट अतिरिक्त*
+
+Time : 02:30 Hours + 0 Minutes Extra*
+
+Sub : G.K. & Concerned Subject
+
+अधिकतम अंक : 50
+Maximum Marks : 50
+
+किसी दावे/आपत्ति पर कोई विचार नहीं किया जायेगा।
+
+| should ensure that :
+
+'प्रहन-पुस्तिका के पेपर की सील|पॉलिथीन बैग को खोलने पर प्रश्न-पत्र हल करने से पूर्व परीक्षार्थी यह सुनिश्चित कर ले कि :
+| *.. प्रइन-पुस्तिका संख्या तथा ओ.एम.आर. उत्तर-पत्रक पर अंकित बारकोड संख्या समान हैं।
+
++ प्रश्न-पुस्तिका एवं ओ.एम.आर. उत्तर-पत्रक के सभी पृष्ठ व सभी प्रश्न सही मुद्रित | समस्त प्रश्न, जैसा कि ऊपर वर्णित है, उपलब्ध हैं तथा कोई भी पृष्ठ कम नहीं है/ मुद्रण त्रुटि नहीं है।
+| किसी भी प्रकार की विसंगति या दोषपूर्ण होने पर परीक्षार्थी वीक्षक से दूसरा प्र्न-पत्र प्राप्त कर लें । यह सुनिश्चित करने की जिम्मेदारी अभ्यर्थी की होगी । परीक्षा प्रारम्भ होने के 5 मिनट पश्चात्‌ ऐसे
+
+| On opening the paper seal/polythene bag of the Question Booklet before attempting the question paper, the candidate
+
++ Question Booklet Number and Barcode Number of OMR Answer Sheet are same.
+
++ All pages & Questions of Question Booklet and OMR Answer Sheet are properly printed. All questions as
+| __ mentioned above are available and no page is missing/misprinted.
+
+If there is any discrepancy/defect, candidate must obtain another Question Booklet from Invigilator. Candidate himself shall
+\ be responsible for ensuring this. No claim/objection in this regard will be entertained after five minutes of start of examination.
+
+में प्रश्न के उत्तर को गलत माना जाएगा |
+4. OMR उत्तर-पत्रक इस प्रश्न-पुस्तिका के अन्दर रखा है | जब आपको प्रश्न-
+पल खोलने को कहा जाए, तो उत्तर-पत्रक निकाल कर ध्यान से केवल
+नौले बॉल पॉइंट पेन ले विवरण भरें ।
+
+5. कृपया अपना रोल तम्बर ओ.एम.आर, उत्तर-पत्रक पर सावधानीपूर्वक सही
+भरें । गलत रोल नम्बर भरने पर परीक्षार्थी स्वयं उत्तरदायी होगा ।
+
+6. ओ.एम.आर. उत्तर-पत्रक में करेक्शन पेन/व्हाईंटनर,/सफेदा का उपयोग
+निषिदूध है |
+
+7... प्रत्येक गलत उत्तर के लिए प्रश्न 3 भाग काटा जायेगा | गलत उत्तर से तात्पर्य
+Sg उत्तर अथवा किसी भी प्रश्न के एक से अधिक उत्तर से है |
+
+8. प्रत्येक प्रश्न के पाँच विकस्प दिये गये हैं, fhe wore, 2, 3, 4, 5 अंकित किया गया
+है की At vache eT (उनमें से केवल एक गोले (बबल) को उत्तर-पत्रक
+'फरनीले बॉल पॉइंट पेन से गहरा कला है।
+
+9. यदि आप प्रश्न का उत्तर नहीं देना चाहते हैं तो उत्तर-पत्रक में पांचवें (5) विकल्प
+को गहरा करें | यदि पांच में से कोई भी गोला गहरा नहीं किया जाता है, तो ऐसे
+प्रश्न के लिये प्रश्न अंक का LS भाग काटा जायेगा |
+
+L0.8 प्रश्न-पत्र हल करने के उपरांत अभ्यर्थी अनिवार्य रूप से ओ.एम.आर. उत्तर-पत्रक
+जाँच लें कि समस्त प्रश्नों के लिये एक विकल्प (गोला) भर दिया गया है । इसके
+'लिये ही निर्धारित समय 0 मिनट का अतिरिक्त समय दिया गया |
+
+L4, यदि अभ्यर्थी 0% से अधिक प्रसनों में पांच विकर्पो में से कोई भी विकल्प अंकित
+नहीं करता है तो उसको अयोग्य माना जायेगा |
+
+2, बदि किसी प्रश्न में किसी प्रकार की कोई मुद्रण या तथ्यात्मक्‌ प्रकार की A हो
+तो प्रश्न के हिन्दी तथा अंग्रेजी रूपान्तरों में से अंग्रेजी ware मान्य होगा |
+
+3, मोबाइल फोन अथवा अन्य किसी इलेक्ट्रोनिक यंत्र का परीक्षा हॉल में प्रयोग
+पूर्णतया वर्जित है । यदि किसी अभ्यर्यी के पास ऐसी कोई वर्जित सामग्री मिलती
+है तो उसके विदद्ध आयोग द्वारा नियमानुसार कार्यवाही की जायेगी ।
+
+चेतावनी : अगर कोई अभ्यर्थी नकल करते पकड़ा जाता है या उसके पास से कोई अनधिकृत
+
+सामग्री पाई जाती है, तो sa अभ्यर्यी के विरुद्ध पुलिस में प्रायमिकी दर्ज कराते हुए और
+
+राजस्थान सार्वजनिक परीक्षा (भर्ती में अनुचित साधनों की रोकथाम अध्युपाय) अधिनियम,
+
+2022 तथा अन्‍य प्रभावी कानूत एवं आयोग के नियमों-प्राबधानों के तहत कार्यवाही की जाएगी।
+
+साथ ही आयोग ऐसे अभ्यर्थी को भविष्य में होने वाली आयोग की समस्त परीक्षाओं से विवर्णित
+
+कर सकता है ।
+
+‘@ | परीक्षार्थियों के लिए निर्देश Ble INSTRUCTIONS FOR CANDIDATES
+५ इक wer fee ow विजय wert afar है... I, It is mandatory to fill one option for each question.
+2. खो कानों के अंक शबाते है । 4: All questions camry equal ma.  वतराण th
+: answer is tobe given foreach question. If more 0
+3. प्र॒त्वेक प्रश्न का मात्र एक ही उत्तर दीजिए । एक से अधिक उत्तर देने की दशा fone answers are marked, है would be treated es Paria ert
+4
+
+‘The OMR Answer Sheet is inside this Question Booklet.
+When you are directed to open the Question: Booklet, take
+out the Answer Sheet and fill in the particulars carefully with
+Blue Ball Point Pen only
+
+5. Please correctly fill your Roll Number in OMR Answer
+Sheet. Candidates will themselves be responsible for filling
+wrong Roll No.
+
+6. Use of Correction Pen/Whitener in the OMR Answer
+Sheet is striclty forbidden.
+
+7. V3 part of the mark(s) of each question will be deducted
+for each wrong answer. A wrong answer means an incorrect
+answer or more than one answers for any question.
+
+8. Each question has five options marked as I, 2, 3, 4, 5. You
+have fo darken only one circle (bubble) indicating, the
+correct answer on the Answer Sheet using BLUE BALL
+POINT PEN.
+
+9. If you are not attempting a question then you have to
+
+en the circle ‘S’. If mone of the five circles is
+ened, one third (I/3) part of the marks of question
+shall be ‘deducted.
+
+40.* After solving question | paper, candidate _ must
+ascertain that he/she has darkened one of the circles
+(bubbles) for each of the questions. Extra time of 0
+minutes beyond scheduled time, is provided for this.
+
+Il, A candidate who has not darkened any of the five circles
+in more than 0% questions shall be disqualified.
+
+2.. If there is any sort of ambiguity/mistake either of printi
+or factual nature then out of Hindi and English Versi
+question, the English Version will be treated standard,
+
+I3. Mobile Phone or any other electronic gadget in the
+examination hall is strictly prohibited. A candidate
+found with any of such objectionable material with
+him/her will be strictly dealt with as per rules.
+
+Warning If» candidate is found copying or if any unauthorized
+
+material is found in his/her possession, F.LR. would be lodged
+
+against hinvher in the Police Station and he/she would be liable to
+be prosecuted under Rajasthan Public Examination (Measures
+
+for Prevention of Unfair means in Recruitment) Act, 2022
+
+any other laws applicable and Commission’s Rules-
+
+Regulations. Commission may also debar him/her permanently
+
+from all future examinations.
+
+|उत्तर-पत्रक में दो प्रतियाँ हैं - मूल प्रति और कार्बन प्रति। परीक्षा समाप्ति पर परीक्षा कक्ष छोड़ने से पूर्व ‘
+नहीं करें । वीक्षक उत्तर-पत्रक की मूल प्रति को अपने पास जमा कर, कार्बन प्रति को मूल प्रति से कट लाइन से मोड़ कर सावधानीपूर्वक अलग कर परीक्षार्थी को सूेंगे, जिसे were ora साथ|
+ले जायेंगे | परीक्षार्थी को उत्तर-पत्रक की कार्बन प्रति चयन प्रक्रिया पूर्ण होने तक सुरक्षित रखनी होगी एवं आयोग द्वारा माँगे जाने पर प्रस्तुत करनी होगी।
+
+परीक्षार्थी उत्तर-पत्रक की दोनो प्रतियाँ वीक्षक को a, we स्वयं कार्बन प्रति अलग]
+
+77-0
+
+===== SR-20 | PDF PAGE 2 | tesseract-hin+eng | 1731 chars =====
+राजस्थान में लिग्नाइट भण्डार कहाँ स्थित हैं ?
+Q) पलाना, कपूरड़ी, मेड़ता रोड
+
+(2) Syl, सानू, पलाना
+
+(3) पलाना, मेड़ता रोड, सानू
+
+(4) मेड़ता रोड, अगूचा, पलाना
+
+(5) अनुत्तरित प्रश्न
+
+किस चीनी मिल में डिस्टिलरी है ?
+Q) दी मेवाड़ शुगर मिल
+
+(2) दी केशोराय पाटन शुगर मिल
+(38) उदयपुर शुगर मिल
+
+(4) गंगानगर शुगर मिल
+
+(5) अनुत्तरित प्रश्न
+
+निम्नलिखित में से कौन सी wah राजस्थान में
+“संकल्प' योजना का क्रियान्वयन कर रही है ?
+
+(0) RSLDC (2) RIICO
+
+(3) DOIT (4) RTDC
+
+(5) अभुत्तरित प्रश्न
+
+सूची-] को aah के साथ सुमेलित कीजिए तथा
+सूची के नीचे दिए गए कूट का प्रयोग कर सही
+उत्तर चुनिए :
+
+wt el
+(खनिज) (खनन क्षेत्र)
+A. रॉक फॉस्फेट i जामसर
+8. एस्बेस्टॉस मं. नात की नेरी
+९. अभ्रक iii, अडूका-अदवानी
+D. जिप्सम iv. खेरवाड़ा
+
+कूट :
+
+As 6:58
+qd) i ii iii iv
+(2) iv cli: «Hed
+(8)s-Ui, iv ed
+(A) ave ieee
+
+(5) अभुत्तरित प्रश्न
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+2
+
+25
+
+Where are Lignite reserves found
+in Rajasthan ?
+
+(7) Palana, Kapuradi, Merata road
+(2) Kapuradi, Sanu, Palana
+
+(3) Palana, Merata Road, Sanu
+(4) Merata road, Agoocha, Palana
+(5) Question not attempted
+
+Which sugar mill has a distillery ?
+(0) The Mewar Sugar Mill
+
+(2) The Keshorai Patan Sugar Mill
+(83) Udaipur Sugar Mill
+
+(4) Ganganagar Sugar Mill
+
+(5) Question not attempted
+
+Which of the following agency is
+
+implementing the ‘SANKALP’
+scheme in Rajasthan ?
+
+(0) RSLDC (2) RIICO
+
+(3) DOIT (4) RTDC
+
+(5) Question not attempted
+
+Match List-I with List-II and select
+the correct answer by using the
+codes given below the lists :
+
+List-I List-II
+(Minerals) (Mining Areas)
+
+A. Rock i, Jamsar
+
+Phosphate
+B. Asbestos . ii. Naat ki Neri
+6. Mica iii, Aduka-Adwani
+D. Gypsum iv. Kherwara
+Code :
+
+AS. 8
+
+c D
+
+(Ora गे पं आय 5 कुछ
+
+हक ४:४7 आफ cad
+
+(8) ii iv ti i
+
+4 wv oi ii i
+
+(5) Question not attempted
+
+77
+
+===== SR-20 | PDF PAGE 3 | tesseract-hin+eng | 2356 chars =====
+7
+
+जनवरी 2025 में, राजस्थान के निम्नलिखित में से
+किस शहर में भारत सरकार के महिला एवं बाल
+विकास मंत्रालय ने चिन्तन शिविर' का आयोजन
+किया?
+
+(Ql) जयपुर (2)
+
+(3) जोधपुर (4)
+
+(5) अनुत्तरित प्रश्न
+
+भारत के रक्षा मंत्रालय ने वर्ष 2025 को घोषित
+किया है
+
+Q) सुधारों का वर्ष
+
+(2) परिवर्तन का वर्ष
+
+(8) उन्नति का वर्ष
+
+(4) कृत्रिम बुद्धिमत्ता का वर्ष
+
+(5) agate प्रश्न
+
+निम्नलिखित कथनों पर विचार करें
+
+6) सशस्त्र सीमा बल (SSB) का 6ावाँ
+स्थापना दिवस समारोह 20 दिसंबर, 2024
+को पश्चिम बंगाल के सिलीगुड़ी में
+आयोजित किया गया |
+
+(8) केंद्रीय रक्षा मंत्री श्री राजनाथ सिंह मुख्य
+अतिथि के रूप में समारोह में शामिल हुए
+
+= feu गए कथनों में से कौन सा/से सही है,
+
+2
+
+(7) केवल 6)
+
+(2) केबल (ii)
+
+(3) 6) और 60) दोनों
+
+(4) नतो 0) और न ही 6)
+
+(5) अनुत्तरित प्रश्न
+
+निम्नलिखित sent पर विचार करें :
+
+6) काम्या कार्तिकेयन सभी सात महाद्वीपों की
+सबसे ऊँची चोटियों पर चढ़ने वाली दुनिया
+की सबसे कम उम्र की महिला हैं।
+
+(9) उन्हें खेल श्रेणी में प्रधानमंत्री राष्ट्रीय बाल
+पुरस्कार-2024 से सम्मानित किया गया है।
+
+ne feu गए कथरनों में से कौन सा/से सही है/
+
+i 4
+
+Q) केबल 0)
+
+(2) केबल (ii)
+
+(3) 6) और 69) दोनों
+
+(4) नतो 6) और न ही Gi)
+
+(5) अभुत्तरित प्रश्न
+
+| 5.
+
+In January 2025, at which of the
+following cities of Rajasthan, the
+Ministry of Women and Child
+Development, Government of India
+has hosted a ‘Chintan Shivir’ ?
+
+QQ) Jaipur (2) Udaipur
+
+(3) Jodhpur (4) Bikaner
+
+(5) Question not attempted
+
+Ministry of Defence of India has
+declared the year 2025 as:
+
+(7). Year of Reforms
+
+(2) Year of Revolution
+
+(8) Year of Growth
+
+(4) Year of Artificial Intelligence
+(5) Question not attempted
+
+Consider the following statements :
+
+(i) The 65 Raising Day function
+of Sashastra Seema Bal (SSB)
+was held on 20% December,
+2024 at Siliguri in West Bengal.
+
+(ii) Union Defence Minister Shri
+Rajnath Singh attended the
+function as the Chief Guest.
+
+Which of the statements given
+
+above is/are correct ?
+
+(0) Only @)
+
+(2) Only Gi)
+
+(3) Both () and (ii)
+
+(4) Neither () nor (ii)
+
+(5) Question not attempted
+
+Consider the following statements :
+
+(i) Kamya Karthikeyan is the
+world’s youngest female ever
+to summit the highest peaks
+on all seven continents.
+
+(i) She has been awarded
+Pradhan Mantri Rashtriya
+Bal Puraskar - 2024 in sports
+category.
+
+Which of the statements given
+
+above is/are correct ?
+
+(l) Only (9)
+
+(2) Only Gi)
+
+(8) Both @ and (i)
+
+(4) Neither (i) nor (7)
+
+(5) Question not attempted =
+
+===== SR-20 | PDF PAGE 4 | tesseract-hin+eng | 2303 chars =====
+0.
+
+॥.
+
+42.
+
+3.
+
+इंडोनेशिया के राष्ट्रपति, जो 26 जनवरी, 2025
+को भारत के 76वें गणतंत्र दिवस समारोह के मुख्य
+अतिथि थे, का नाम है :
+
+(2) मेगाबती सुकर्णोपुत्री
+
+(2) जोको विडोडो
+
+(8) प्रबोबों सुबियांटो
+
+(4) सुसीलो बंबांग
+
+(5) अभनुत्तरित प्रश्न
+
+बरेली में आयोजित sat एलीट x नेशनल
+
+बॉक्सिंग चैंपियनशिप-2025 में 85 से 90 किलो
+ग्राम वर्ग में राजस्थान के किस खिलाड़ी ने कांस्य
+पदक जीता ?
+
+Q) पंकज जैन (2) सुभाष राणा
+
+(3) हर्ष चौधरी (4) नीरज चौधरी
+
+(5) अनुत्तरित प्रश्न
+
+राजस्थान में “कर्मभूमि से agai” अभियान
+
+सम्बन्धित है -
+
+Q) वर्षाजल संचयन से
+
+(2) स्मारुकों के संरक्षण से
+
+(3) विद्यालयों wa महाविद्यालयों के लिए
+क्राउडफंडिंग से
+
+(4) गाँवों के विकास से
+
+(5) अभनुत्तरित प्रश्न
+
+जनवरी 2025 में, भारत सरकार के नवीन एवं
+
+नवीकरणीय ऊर्जा मंत्रालय ने पीएम कुसुम योजना
+के कंपोनेंट 'ए' के तहत राजस्थान को कितने
+
+मेगावाट के अतिरिक्त आवंटन को मंजूरी दी ?
+QQ) पाँच हजार (2) सात हजार
+(3) आठ हजार (4) नौ हजार
+
+(5) अभुत्तरित प्रश्न
+
+निम्नलिखित में से किस देश ने अभी तक अंतरिक्ष
+डॉकिंग में सफलता प्राप्त नहीं की है ?
+
+() संयुक्त राज्य अमेरिका
+
+(2) जर्मनी
+
+(3) रूस
+
+(4) चीन
+
+(5) अनुत्तरित प्रश्न
+
+| 9.
+
+| वा;
+
+| a2.
+
+|
+|
+|
+॥
+|
+| 8,
+|
+|
+|
+|
+
+4
+
+The name of President of Indonesia,
+who was chief guest for India’s 76%
+Republic Day celebrations on
+26 January, 2025 is:
+
+(l) Megawati Sukarnoputri
+
+(2) 700० Widodo
+
+(3) Prabowo Subianto
+
+(4) Susilo Bambang
+
+(5) Question not attempted
+
+Which player of Rajasthan won the
+bronze medal in the 85 to 90 kg
+category in the 8 Elite Men
+National Boxing Championship-
+2025 held in Bareilly ?
+
+(7) Pankaj Jain
+
+(2) Subhash Rana
+
+(3) Harsh Chaudhary
+
+(4) Neeraj Chaudhary
+
+(5) Question not attempted
+
+The “Karmabhumi Se Matrubhumi”
+
+Abhiyan in Rajasthan is related to —
+
+(l) Rainwater Harvesting
+
+(2) Conservation of Monuments
+
+(3) Crowdfunding for schools and
+colleges
+
+(4) Development of Villages
+
+(5) Question not attempted
+
+In January 2025, the Ministry of New
+and Renewable Energy, Government
+of India has approved additional
+allocation of how many Megawatts to
+Rajasthan under component ‘A’ of
+PM KUSUM scheme ?
+
+()_ Five thousand
+
+(2) Seven thousand
+
+(3) Eight thousand
+
+(4) Nine thousand
+
+(6) Question not attempted
+
+Which of the following countries
+has not achieved success in space
+docking ?
+(l) United States of America
+(2) Germany
+(3) Russia
+(4) China
+(5) Question not attempted
+77
+
+===== SR-20 | PDF PAGE 5 | tesseract-hin+eng | 2246 chars =====
+4.
+
+5.
+
+77
+
+भारत के संविधान के संदर्भ में निम्नलिखित कथनों |
+
+पर विचार कीजिए : |
+
+() अंगीकृत किए जाने के समय, संविधान में |
+395 अनुच्छेद, 8 अनुसूचियाँ और |
+लगभग ,45,000 शब्द थे ।
+
+() संविधान के प्रत्येक अनुच्छेद पर संविधान |
+सभा के सदस्यों द्वारा बहस की गई,
+जिन्होंने संविधान बनाने के लिए i3°aa
+और 69 दिन बैठक की |
+
+निम्नलिखित में से सही विकल्प का चयन कीजिए :
+
+() केवल कथन () सही है।
+
+(2) केवल कथन (IT) सही है। |
+
+(8) दोनों कथन © एवं (ा) सही हैं। |
+
+(4) दोनों कथन () एवं () सही नहीं हैं ।
+
+(5) अभनुत्तरित प्रश्न
+
+राजस्थान सरकार द्वारा जारी की गई दीर्घकालीन
+सहकारी कृषि एबं अकृषि ऋण ब्याज अनुदान
+योजना 2024-25 के बारे में निम्नलिखित कथनों
+पर बिचार करें :
+
+(A) दीर्घकालीन कृषि क्रणों का समय/“पर
+चुकारा करने पर 7% ब्याज अनुदान दिया
+जाएगा |
+
+(8) अकृषि mul का समय पर चुकारा करने पर
+4% ब्याज अनुदान दिया जाएगा।
+
+सही विकल्प का चयन कीजिए :
+
+(Q) केवल कथन (A) सही है |
+
+(2) केवल कथन (B) सही है।
+
+(3) कथन (A) तथा (B) दोनों ही सही हैं |
+(4) कथन (A) तथा (8) दोनों ही गलत हैं ।
+(5) अभनुत्तरित प्रश्न
+
+fo 2 न कस 32 लत 2 अब अल ली दही रकम किन मजा मलिक हल मी बल
+
+4. Consider the following statements
+
+with reference to the Constitution
+
+of India :
+
+(@ At the time of its adoption,
+the Constitution contained
+395 Articles, 8 Schedules and
+about ,45,000 words.
+
+(I) Every Article in the
+Constitution was debated by
+the members of Constituent
+Assembly who sat for 3
+sessions and 69 days to
+frame the Constitution.
+
+Select the correct option among the
+
+following :
+
+(J) Only statement (I) is correct.
+
+(2) Only statement (II) is correct.
+
+(8) Both statements (I) and (II)
+are correct.
+
+(4) Both statements (I) and (I)
+are not correct.
+
+(5) Question not attempted
+
+Consider the following statements
+regarding the Interest Subvention
+Scheme 2024-25 for long term
+cooperative agricultural and non-
+agricultural loans launched by
+Government of Rajasthan :
+
+(A) A 7% interest subsidy will be
+given on long term
+agricultural loans on the
+repayment on time.
+
+(B) A 4% interest subsidy will be
+given on _ non-agricultural
+loans on the repayment on
+time.
+
+Select the correct option :
+
+(2) Only statement (A) is correct.
+
+(2) Only statement (B) is correct.
+
+(8) Both statements (A) and (B)
+are correct.
+
+(4) Both statements (A) and (B)
+are incorrect.
+
+(5) Question not attempted
+
+===== SR-20 | PDF PAGE 6 | tesseract-hin+eng | 2119 chars =====
+6. भारत के संविधान में उल्लिखित मौलिक कर्त्तव्यों
+के संबंध में निम्मलिखित में से कौन सा युग्प सही
+
+7
+
+सुमेलित नहीं है ?
+
+(7) 5-5@) - भारत की प्रभुता, एकता
+और अखंडता -की रक्षा करे
+और उसे अक्षुण्ण रखे ।
+
+(2) 5i-5@) - देश की रक्षा->करे और
+आह्वान किए जाने पर राष्ट्र
+की सेवा करे |
+
+(3) 5i-5(8) - वैज्ञानिक दृष्टिकोण,
+ama और ज्ञानार्जन
+तथा सुधार की भावना का
+विकास करे |
+
+(4) 5-5@) - सार्वजनिक संपत्ति को
+सुरक्षित रखे और हिंसा से
+Rel
+
+(5) अभुत्तरित प्रश्न
+
+पर विचार कीजिए :
+
+(6)
+
+a
+
+arse 2 के अनुसार, किसी नागरिक
+को, उसके प्राण या दैहिक स्वतंत्रता से
+विधि द्वारा स्थापित प्रक्रिया के:अनुसार ही
+वंचित किया जाएगा, अन्यथा नहीं |
+अनुच्छेद 28() के अनुसार, राज्य-निधि
+से पूर्णतः पोषित किसी शिक्षा संस्था में कोई
+धार्मिक शिक्षा नहीं दी जाएगी |
+
+सही विकल्प चुनिए :
+
+(0)
+(2)
+(3)
+@
+(5)
+
+|
+॥
+|
+|
+|
+॥
+॥
+|
+।
+|
+|
+|
+|
+|
+॥
+|
+|
+भारतीय संविधान के संदर्भ में निम्नलिखित कथनों ।
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+6
+
+केवल कथन (I) सही है।
+
+केवल कथन (I) सही है।
+
+दोनों कथन () तथा (7) सही हैं।।
+दोनों कथन () तथा (ID) सही नहीं हैं ।
+अमनुत्तरित प्रश्न
+
+6. Which of the following pair is not
+
+वप
+
+correctly
+
+matched regarding
+
+Fundamental Duties as mentioned
+in the Constitution of India ?
+
+q@
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+5-A(¢) - To uphold and
+protect the
+sovereignty, unity
+and integrity of
+India.
+
+To defend the
+country and render
+national service
+when called upon
+to do so.
+
+To develop the
+scientific temper,
+humanism and the
+spirit of inquiry
+and reform.
+
+To safeguard
+public property and
+to abjure violence.
+Question not attempted
+
+5-A(d) -
+
+5-A(g) -
+
+5i-A@) -
+
+Consider the following statements
+with reference to the Constitution
+of India :
+
+0)
+
+ता)
+
+According to Article 2l, No
+citizen shall be deprived of his
+life or personal liberty except
+according to procedure
+established by law.
+
+According to Article 28(), No
+religious instruction shall be
+provided in any educational
+institution wholly maintained
+out of State funds.
+
+Select the correct option :
+
+()
+(2)
+(8)
+(4)
+
+(5)
+
+Only statement (I) is correct.
+Only statement (II) is correct.
+Both statements (I) and (II)
+are correct.
+Both statements (I) and (II)
+are not correct.
+Question not attempted
+
+aif
+
+===== SR-20 | PDF PAGE 7 | tesseract-hin+eng | 2013 chars =====
+8.
+
+9.
+
+20.
+
+77
+
+aeh-l को aah से सुमेलित करें और सूची के
+नीचे दिए गये कूट का उपयोग करके सही उत्तर
+चुनें 3
+सूची-ा
+
+सूची-ा |
+(राज्य) (विधानसभा की सदस्य
+संख्या)
+A. गुजरात i. 229 |
+8. केरल मं. 40
+0. तेलंगाना iii, 82
+D. पंजाब iv. 7 |
+Re: |
+A BC D |
+
+(Do AP 8057
+(Cares .. छ. 5६ |
+(8). हो... pe obs civ
+@ Bi हर ai
+(5) अभनु्तरित प्रश्न
+
+निम्नलिखित में से किस समिति ने यह सिफारिश की |
+कि मुख्य निर्वाचन आयुक्त की नियुक्ति राष्ट्रपति
+द्वारा भारत के मुख्य न्यायाधीश और लोक सभा में
+विपक्ष के नेता के परामर्श द्वारा की जानी चाहिए ?
+Q) इन्द्रजीत गुप्त समिति
+
+(2) तारकुण्डे समिति
+
+(8) सादिक अली समिति
+
+(4) दिनेश गोस्वामी समिति
+
+(5) अभनुत्तरित प्रश्न
+
+भारतीय संविधान के किस अनुच्छेद में, अनुच्छेद
+99 के तहत शपथ लेने या प्रतिज्ञान करने से पहले
+या अर्हित न होते हुए या निरहित किये जाने पर
+संसद के किसी भी सदन के सदस्य के रूप में बैठने
+और मतदान करने पर शास्ति का प्रावधान है ?
+
+() अनुच्छेद 70॥ (2) अनुच्छेद 02
+(3) अनुच्छेद 03 (4) अनुच्छेद l04
+(5) अभुत्तरित प्रश्न
+
+Fig peta ee 2.07 अहम ले लीक ee
+
+8.
+
+9.
+
+20.
+
+Match List-I with List-II and select
+the correct answer by using the
+codes given below the lists :
+
+List-I List-II
+(States) (Number of
+Legislative
+Assembly members)
+A. Gujarat 75% जाओ
+8. Kerala मं, 440
+C. Telangana ili. 82
+D. Punjab Ie TL:
+Code
+
+A B CC D
+Qi tie Siva
+Q) मे की av
+(907 iat ly:
+(4) ii 2 iy 2 ai
+(5) Question not attempted
+
+Which of the following Committees
+has recommended that the
+appointment of the Chief Election
+Commissioner should be made by
+the President in consultation with
+the Chief Justice of India and the
+leader of opposition in the Lok
+Sabha ?
+
+(7) Indrajeet Gupta Committee
+(2) Tarkunde Committee
+
+(3) Sadik Ali Committee
+
+(4) Dinesh Goswami Committee
+(5) Question not attempted
+
+Which Article of the Constitution
+of India provides Penalty for
+sitting and voting as a member of
+either houses of parliament before
+making oath or affirmation under
+Article 99 or when not qualified or
+when disqualified ?
+(7) Article 0l (2) Article l02
+(8) Article 03 (4) Article l04
+(5) Question not attempted
+
+a
+
+===== SR-20 | PDF PAGE 8 | tesseract-hin+eng | 1961 chars =====
+2i. निम्नलिखित में से किस समिति ने 6-24 वर्ष की | 2.
+
+22.
+
+28.
+
+आयु के बच्चों के लिए शिक्षा को मौलिक |
+अधिकार बनाने के लिए संविधान में संशोधन की |
+सिफारिश की ?
+
+(2) बी.पी. जीवन रेड्डी समिति
+(2) मुही राम सैकिया समिति
+(3) डी.एस. कोठारी समिति
+(4) जे.एस. वर्मा समिति
+
+(5) अनुत्तरित प्रश्न
+
+आरटीआई अधिनियम, 2005 के निम्नलिखित में
+से कौन से अध्याय में सूचना आयोगों की शक्तियों
+ब कार्यों का उल्लेख किया गया है ?
+
+(7) Hee It (2) अध्यायाए
+(3) अध्यायए (4) अध्याय शा
+(5) अभनुत्तरित प्रश्न
+
+पंचायती राज के संबंध में निम्नलिखित कथनों पर
+विचार कीजिए :
+
+() बलवबंत राय मेहता कमेटी ने सुझाव दिया
+कि पुराने जिला बोर्डों को समाप्त करके
+तीन-स्तरीय पंचायती राज व्यवस्था लागू
+की जाए।
+
+(7) जी.के.बी. we समिति का गठन योजना
+आयोग द्वारा 25 मई, 985 को किया
+गया।
+
+सही विकल्प चुनिए :
+
+Ql) केवल कथन () सही है।
+
+(2) केवल कथन (I) सही है।
+
+(3) दोनों कथन () तथा (7) सही हैं।
+(4) दोनों कथन () तथा (7) सही नहीं हैं ।
+(5) aan प्रश्न
+
+22.
+
+28.
+
+Which of the following committees
+recommended amendment in the
+Constitution to make education as
+a Fundamental Right for children
+in the-age group of 6-4 years ?
+
+(7) 8.7, Jeevan Reddy Committee
+(2) Muhi Ram Saikia Committee
+(3) 0.8. Kothari Committee
+
+(4) J.S. Verma Committee
+
+(5) Question not attempted
+
+In which of the following Chapters
+of the RTI Act, 2005 the powers
+and functions of the Information
+Commissions are mentioned ?
+
+(0) Chapter III (2) Chapter IV
+(3) ChapterV (4) Chapter VI
+(5) Question not attempted
+
+Consider the following statements
+regarding Panchayati Raj :
+
+@ = Balwant Rai Mehta
+Committee suggested that the
+old District Boards should be
+abolished and a_ three-tier
+Panchayati Raj System
+should be implemented.
+
+(Il) G.K.V. Rao Committee was
+constituted by the Planning
+Commission on 25% May, 985.
+
+Select.the correct option :
+
+() Only statement (I) is correct.
+
+(2) Only statement (II) is correct.
+
+(8) Both statements (I) and (II)
+are correct.
+
+(4) Both statements () and (II)
+are not correct.
+
+(5) Question not attempted
+77
+
+===== SR-20 | PDF PAGE 9 | tesseract-hin+eng | 2405 chars =====
+24.
+
+25.
+
+26.
+
+27.
+
+28.
+
+77
+
+Mi भारती के अधीन ये दो इकाइयाँ कार्य करती
+QQ) आजतक - तेज
+
+(2) दूरदर्शन - आकाशवाणी
+(3) मेटा -एक्स
+
+(4) रेडियो सिटी - रेडियो मिर्ची
+(5) अभुत्तरित प्रश्न
+
+विजय सिंह पथिक ने किस-समाचार-पत्र के
+माध्यम से “बिजोलिया कृषक आंदोलन” को
+विख्यात किया था ?
+(Q) प्रताप
+
+(3) नवभारत
+
+(5) अनुत्तरित प्रश्न
+i949 में किस समाचार एजेंसी ने रॉयटर्स को
+खरीदा था?
+
+() यूनाइटेड प्रेस ऑफ इंडिया (यूपीआई)
+
+(2) प्रेस ट्रस्ट ऑफ इंडिया (पीटीआई)
+
+(3) यूनाइटेड न्यूज ऑफ इंडिया (यूएनआई)
+(4) हिंदुस्तान समाचार
+
+(5) अभनुत्तरित प्रश्न
+
+(2) प्रभात
+(4) लोकवाणी
+
+शैक्षिक उद्देश्यों के लिए निर्मित भारत का प्रथम
+उपग्रह है :
+
+(0) इनसेट (2) आर्यभटूट
+
+(3) कार्टोसेट-2 . (4) जीसेट8
+
+(5) अभुत्तरित प्रश्न
+
+केंद्रीय रोज़गार गारंटी परिषद (CEGC) के संबंध
+
+में निम्नलिखित eri पर विचार करें :
+
+6) इसका गठन भारत AR द्वारा महात्मा
+गांधी राष्ट्रीय ग्रामीण रोज़गार गारंटी
+अधिनियम (MGNREGA) 2005 की
+धारा 7 के तहत किया गया है।
+
+Gi) केंद्रीय रोजगार गारंटी परिषद की 22वीं
+बैठक 23.02.2024 "को आयोजित की
+गई थी |
+
+ऊपर दिए गए seri में से कौन सा/से सही है/
+
+हैं?
+
+(l) केवल 6)
+
+(2) केबल (i)
+
+(3) 0)और 6) दोनों. «
+
+(4) नतो 6) और न ही Gi)
+
+(5) अनुत्तरित प्रश्न
+
+|
+|
+|
+|
+|
+|
+|
+|
+
+9
+
+24,
+
+25.
+
+| 26.
+
+27.
+
+28.
+
+These two units are working under
+the umbrella of Prasar Bharti :
+
+(2) Aajtak —Tez
+
+(2) Doordarshan - Akashvani
+
+(8) Meta—X
+
+(4) Radio City — Radio Mirchi
+
+(5) Question not attempted
+
+Through which newspaper did
+Vijay Singh Pathik make the
+“Bijolia Krishak Andolan” famous ?
+(2). Pratap (2) Prabhat
+(3) Navbharat (4) Lokvani
+(5) Question not attempted
+
+Which news bought
+Reuters in 949 ?
+
+(l) United Press of India (UPI)
+(2) Press Trust of India (PTI)
+
+(3) United News of India (UNI)
+(4) Hindustan Samachar
+
+(5) Question not attempted
+
+Which of the following is India’s
+
+agency
+
+first satellite designed for
+educational purposes ?
+(0 INSAT
+
+(2) Aryabhatt
+
+(3) CARTOSAT-2
+
+(4) GSAT3
+
+(5) Question not attempted
+
+Consider the following statements
+
+regarding The Central Employment
+
+Guarantee Council (CEGC) :
+
+@ It is constituted by the
+Government of India under
+Section 7 of the Mahatma
+
+Gandhi National Rural
+Employment Guarantee Act
+(MGNREGA) of 2005.
+
+(ii) The 2274 Meeting of the Central
+Employment Guarantee Council
+was held on 23.02.2024.
+
+Which of the statements given
+
+above is/are correct ?
+
+q@y
+(2)
+(8)
+(4)
+(5)
+
+Only (i)
+Only (ii)
+Both (i) and (ii)
+Neither (i) nor (ii)
+Question not attempted
+oO
+
+2 eee ee 2:-333%33%/4०:-५०.ह
+
+===== SR-20 | PDF PAGE 10 | tesseract-hin+eng | 2285 chars =====
+29.
+
+30.
+
+3l.
+
+82.
+
+33.
+
+34.
+
+‘elec ee eo eee
+
+इंटरनेट के संदर्भ में अवांछित मेल के लिए किस
+शब्द का उपयोग किया जाता है ?
+
+(fei (2) बॉट्स
+(3) स्पैम (4) मैलबेयर
+(5) अनुत्तरित प्रश्न
+
+कौन सा समाचार-पत्र विश्व में पहले aa
+समाचार-पत्र के रूप में जाना जाता है ?
+
+Q) न्यूयॉर्क टाइम्स
+
+(2) शिकागो ट्रिब्यून
+
+(3) सैन जोस मर्करी न्यूज़
+(4) पालो अल्टो साप्ताहिक
+(5) अभुत्तरित प्रश्न
+
+अजमेर से प्रकाशित समाचार-पत्र 'त्यागभूमि' के
+संपादकीय दायित्व से कौन जुड़े रहे ?
+
+Q पं. लज्जाराम मेहता
+
+(2) पं. सिद्धराज ager
+
+(3) पं. चन्द्रधर शर्मा 'गुलेरी'
+
+(4) पं. हरिभाऊ उपाध्याय
+
+(5) अभुत्तरित प्रश्न
+
+राजस्थान के सूचना एवं जनसंपर्क निदेशालय की
+ओरे से प्रकाशित पत्रिका का नाम है -
+
+(2) ग्रामीण राजस्थान (2) मधुमती
+
+(3) राजस्थान सुजस (4) शिविरा
+
+(5) अनुत्तरित प्रश्न
+
+किसने कहा था - पत्रकारिता जल्दी में लिखा
+गया साहित्य है ' ?
+Q) मैथ्यू अर्नाल्ड
+(3) प्रो. ब्लेयर
+(5) अभनुत्तरित प्रश्न
+
+दीक्षा' (DIKSHA) पोर्टल का निर्माण
+को ध्यान में रखकर किया गया है।
+उच्च शिक्षा
+
+कॉर्पोरेट प्रशिक्षण
+
+प्रतियोगी परीक्षाओं की तैयारी
+
+विदुयालयी अध्यापक व छात्र
+
+अनुत्तरित प्रश्न
+
+(2) जे.जे. सिडलर
+(4) एम. स्पेंसर
+
+(0)
+(2)
+(3)
+(4)
+(5)
+
+| 29,
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+40
+
+30.
+
+3l.
+
+82.
+
+38.
+
+34.
+
+What term is used to describe
+unsolicited mail in the context of
+Internet ?
+
+() Phishing (2) Bots
+(3) Spam (4) Malware
+(5) Question not attempted
+
+Which newspaper is known as the
+first Web newspaper in the world ?
+(7) The New York Times
+
+(2) Chicago Tribune
+
+(3) The San Jose Mercury News
+(4) The Palo Alto Weekly
+
+(5) Question not attempted
+
+Who among the following was
+associated with the editorial
+responsibility of ‘Tyagbhoomi’
+newspaper published from Ajmer ?
+(7) Pt. Lajja Ram Mehta
+(2) Pt. Siddhraj Dhaddha
+(8) Pt. Chandradhar
+‘Guleri’
+
+(4) Pt. Haribhau Upadhyay*
+(5) Question not attempted
+
+Name of magazine published by
+the Directorate of Information and
+Public Relations in Rajasthan is —
+() Grameen Rajasthan
+
+(2) Madhumati
+
+(8) Rajasthan Sujas
+
+(4) Shivira
+
+(5) Question not attempted
+
+Sharma
+
+Who said ‘Journalism is Literature
+in hurry’?
+
+(7) Mathew Arnold
+
+(2) J.J. Sidlar
+
+(8) Prof. Blair
+
+(4) M. Spencer
+
+(5) Question not attempted
+DES portal is mainly designed
+re
+
+()
+(2)
+@)
+
+(4)
+(5)
+
+Higher education
+
+Corporate training
+Competitive examination
+preparation
+
+School teachers & students
+Question not attempted
+
+a
+
+===== SR-20 | PDF PAGE 11 | tesseract-hin+eng | 1747 chars =====
+35.
+
+36.
+
+37.
+
+38.
+
+39.
+
+77
+
+स्कूप क्या है? 85.
+
+QQ) ऐसी ख़बर जो सिर्फ आपके पास है
+(2) रिपोर्टिंग बीट का नाम
+
+(3) एक औज़ार
+
+(4) मोबाइल एप |
+(5) अनुत्तरित प्रश्न
+
+995 में शुरू हुई भारत की पहली वेबसाइट कौन | 96
+
+सीथी?
+Q) याहू |
+(2) इंडिया वर्ल्ड डॉट कॉम |
+(3) ऑरकुट
+
+(4) विकिपिडिया
+(5) अभनुत्तरित प्रश्न
+
+माइक्रो-ब्लॉगिंग क्‍या है ?
+
+QQ) ब्लॉगिंग sit te मेसेज का समन्वित रूप
+(2) छोटे-छोटे ब्लॉग
+
+(3) इंटरनेट की छोटी स्टोरी
+
+(4) ब्लॉग और ब्लॉग का समन्वित रूप
+
+(5) अभुत्तरित प्रश्न
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+मीडिया सर्टिफिकेशन एंड मॉनिटरिंग कमेटी कब |
+काम करती है? |
+Q) आपदा के समय |
+(9) चुनाव के समय |
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+(3) बी आई पी विजिट के समय
+(4) युद्ध के समय
+(5) अभुत्तरित प्रश्न
+
+सही युग्म पहचानिए :
+(अखबार) (संपादक)
+Q) भारत मित्र - शिवराम पांडे
+
+(2) हिंदी प्रदीप. - बालकृष्ण भट्ट
+(3) भारत जीवन - झाबरमल शर्मा
+(4) हिंदुस्तान “- राजा रामचन्द्र सिंह
+(5) agate प्रश्न
+
+What is Scoop ?
+
+(l) Exclusive news which only
+you have
+
+(2) Name of a reporting beat
+
+(8) A tool
+
+(4) A mobile app
+
+(5) Question not attempted
+
+Which was the first website
+launched in India in 995 ?
+
+(2): Yahoo
+
+(2), India World dot com
+
+(8) Orkut
+
+(4) Wikipedia
+
+(5) Question not attempted
+
+. What is Microblogging ?
+
+(7). Combine form of blogging and
+- instant message
+(2), Small blogs
+(3) Small story on internet
+(4), Integrated form of Blog and
+Vlog
+(5) Question not attempted
+
+When does Media Certification and
+Monitoring Committee work ?
+
+(7) During disaster
+
+(2), Election time
+
+(3), VIP visits
+
+(4) War time
+
+(8): Question not attempted
+Identify the correct pair :
+
+(Newspaper) (Editor)
+(0) Bharat Mitra — Shivram
+
+Pandey
+(2). Hindi - Balkrishna
+Pradeep Bhatt
+(3): Bharat. — Jhabarmal
+Jeevan Sharma
+(4) Hindustan Raja
+Ramchandra
+Singh
+
+(5). Question not attempted
+
+===== SR-20 | PDF PAGE 12 | tesseract-hin+eng | 2030 chars =====
+40.
+
+4l.
+
+42.
+
+43.
+
+44.
+
+टी.वी. को 'माइंड मैनेजर किसने कहा ?
+
+(Q) लुइस अलयूसर (2) हंरबर्ट शिलर
+(3) डगलस कैलनर (4) एम. टचमैन
+(5) अनुत्तरित प्रश्न
+
+सही युग्म पहचानिए :
+
+Q तमाशा - बंगाल
+
+(2) यक्षगान - ओडिशा
+
+(3) नौटंकी - are
+
+(4) भवई - गुजरात
+
+(5) अभुत्तरित प्रश्न
+
+“जादुई गुणक' (मैजिक मल्टीप्लायर) शब्द किसने
+
+प्रतिपादित किया ?
+
+QQ) fae aa
+
+(2) अब्राहम ऑसवाल्ड
+
+(3) टिम रोजर्स
+
+(4) पॉल जीन यंग
+
+(5) sake प्रश्न
+
+Reh आधार पर eh और सूची-]] के उत्तरों
+का सही मिलान कीजिए :
+
+सूची-ा Piatt
+
+A. उपभोग एवं संतुष्टि i, मैक्लुहान
+का सिद्धांत :
+B. कल्टीवेशन का सिद्धांत... ii, -995
+C. मीडियम इज द॑ मेसेज iii, काटूज
+0. इंडियन रीडरशिप सर्वे iv. गर्बनर
+Re:
+Ae Be
+
+(2) ii iii iv
+(8). dibs ay Rie
+@isiv,. = ai) 58
+(5) agaita we
+
+“पेड ap के ख़िलाफ oad का अधिकार
+किसे है ?
+
+() मीडिया पर्यवेक्षक कमेटी
+
+(2) मीडिया कार्यकर्ता कमेटी
+
+(3) मीडिया सर्टिफिकेशन एंड मॉनिटरिंग कमेटी
+(4) मीडिया पत्रकार कमेटी
+
+(5) अनुत्तरित प्रश्न
+
+Eee
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+।
+|
+|
+|
+|
+|
+|
+|
+॥
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+22
+
+40.
+
+4,
+
+42.
+
+43.
+
+44,
+
+Who said - ‘TV is a mind manager’ ?
+(l) Luis Alyusar
+
+(2) Herbert Shillar
+
+(8) Douglas Callener
+
+(4) M. Touchman
+
+(5) Question not attempted
+
+Identify the correct pair :
+
+(7) Tamasha - Bengal
+
+(2) Yakshagan - Odisha
+
+(3) Nautanki — Andhra Pradesh
+(4) Bhavayee — Gujarat
+
+(5) Question not attempted
+
+Who coined the term ‘Magic
+Multiplier’?
+
+(0) Wilber Schramm
+
+(2) Abraham Osswald
+
+(83) Tim Rogers
+
+(4) Paul Jean Young
+
+(5) Question not attempted
+
+On the basis of the codes given,
+correlate the correct answer of
+List-I & List-II :
+List-I
+A. Uses and I:
+Gratification
+theory
+B. Cultivation
+theory
+C. Medium is
+the message
+D. Indian
+Readership
+Survey
+Code:
+AU BCD
+QD adv Silesia.
+i
+
+List-II
+McLuhan
+
+ii, 995
+iii. Katz
+
+iv. Gerbner
+
+(2) ii iti iv
+
+(8 था
+
+(4) iv ii i ii
+
+(5) Question not attempted
+
+Who has the right to take action
+
+against ‘Paid News’?
+
+(l) Media Observer Committee
+
+(2) Media Worker Committee
+
+(8) Media _ Certification
+Monitoring Committee
+
+(4) Media Journalist Committee
+
+(5) Question not attempted
+
+and
+
+7
+
+===== SR-20 | PDF PAGE 13 | tesseract-hin+eng | 2267 chars =====
+45.
+
+46.
+
+47.
+
+48.
+
+27
+
+कथन (A) : टैम और इनटैम का विलय ad | 45.
+
+2002 में हुआ |
+कारण (R) : टैम और इनटैम के बिलय से टैम
+मीडिया रिसर्च बना |
+
+qd)
+(2
+(3)
+
+(4)
+(5)
+
+(A) व (09) दोनों सही हैं और (8), (A)
+की सही व्याख्या है।
+
+(A) व (R) दोनों सही हैं परंतु (8), (A)
+की सही व्याख्या नहीं है ।
+
+(A) सही है परंतु (8) गलत है।
+
+(A) गलत है परंतु (8) सही है।
+
+अनुत्तरित प्रश्न
+
+ge के आधार पर Gel व सूची-] का सही
+मिलान कीजिए :
+
+सूची-ा ae
+A. defagy i, वेबसाइट का पता
+8. फायरवाल 7. इंटरनेट की गति
+0. tet मं. कंप्यूटर की सुरक्षा
+9. यूआर एल iv. Acael का समन्वय
+Be:
+
+Ay osBsC 24D.
+@ i it ii iv
+9 ive sii 9: A
+(8) iv’ Sai TEE SL
+@ i ii iv i
+(5) अभुत्तरित प्रश्न
+
+इन्हें पुराने से नए. (वर्ष के आधार पर) क्रम में
+
+लगाएँ :
+
+() बीबीसी, कृषि दर्शन, बॉम्बे दूरदर्शन, साइट
+(2) कृषि दर्शन, बॉम्बे दूरदर्शन, साइट, बीबीसी
+(3) बीबीसी, साइट, बॉम्बे दूरदर्शन, कृषि दर्शन
+
+(4) बॉम्बे दूरदर्शन, साइट, कृषि दर्शन, बीबीसी |
+
+(5) अभनुत्तरित प्रश्न
+
+इनमें से “दर्शक अनुसंधान' का तरीका नहीं हैं:
+@ री-काल मेथड (2) कंज्यूमर पैनल
+(3) टैम मीटर (4) बोल्टामीटर tas
+(5) अनुत्तरित प्रश्न
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+43
+
+46.
+
+47.
+
+Assertion (A) : In year 2002, TAM
+and IN-TAM were merged.
+
+Reason (R) : After the merger of
+TAM and IN-TAM, TAM
+Media Research was formed.
+
+(ay
+
+(2)
+
+(3)
+(4)
+(5)
+
+Both (A) and (R) are true and
+@) is the correct explanation
+of (A).
+
+Both (A) and (R) are true but
+(R) is not the correct
+explanation of (A).
+
+(A) is true but (R) is false.
+
+(A) is false but (R) is true.
+Question not attempted
+
+On the basis of code, match the
+correct pair of List-I & List-II :
+
+List-I List-II
+A. Band-width i. Address of
+Website
+B. Firewall ii. Speed of
+Internet
+C. Gateway iii. Safety of
+Computer
+D. URL iv. Integration
+of Networks
+Code:
+A Bc¢cOD
+(Cyne! ii iti iv
+(2) ays Sa Sai a
+(8): Hiv aus said a
+(4) ab a iv a
+
+(5) Question not attempted
+Arrange these from old to new (on
+
+the basis of the year) sequence :
+() 880, Krishi Darshan,
+
+(2)
+(8)
+(4)
+(5)
+
+Bombay Doordarshan, SITE
+Krishi Darshan, Bombay
+Doordarshan, SITE, BBC
+BBC, SITE, Bombay
+Doordarshan, Krishi Darshan
+Bombay Doordarshan, SITE,
+Krishi Darshan, BBC
+Question not attempted
+
+Which of the following is not a
+method of ‘Audience Research’ ?
+
+(yy
+(2)
+(3)
+(4)
+(5)
+
+Re-call method
+Consumer panel
+TAM meter
+Voltameter method
+
+Question not attempted
+o
+
+===== SR-20 | PDF PAGE 14 | tesseract-hin+eng | 1708 chars =====
+49.
+
+50.
+
+5l.
+
+52.
+
+53.
+
+54.
+
+“डिजिटल डिवाइड' शब्द के प्रतिपादक हैं ;
+Q लैरी पेज (2) जॉर्ज फोरमैन
+(3) लैरी इविंग (4) गैरी थॉमस
+(5) अभनुत्तरित प्रश्न |
+
+चंदा समिति ने रेडियो/टीवी पर अपनी रिपोर्ट कब
+सौंपी ?
+
+(7). 962
+
+(3) 966
+
+(5) अभुत्तरित प्रश्न
+
+963
+970
+
+(2)
+(4)
+
+|
+शुरुआती वर्ष के आधार पर पुराने से नए क्रम में
+लगाएँ : |
+Q) रॉयटर, पीटीआई, यूएनआई, भाषा |
+(2) भाषा, पीटीआई, रॉयटर, यूएनआई
+(3) यूएनआई, भाषा, Tae, पीटीआई
+(4) Tae, पीटीआई, भाषा, यूएनआई
+(5) अभनुत्तरित प्रश्न |
+
+भारत की पहली रेडियो बुमेन' थीं - |
+QQ) ऊषा मेहता (2) ऊषा बनर्जी
+(8) ऊषा सक्सेना (4) ऊषाप्रधान |
+(5) अभुत्तरित प्रश्न
+
+|
+इनमें से राजस्थान & “clea का एक रूप |
+a: |
+(Q) चकरी (2) गरबा |
+(3) घूमर (4) ख्याल |
+(5) अनुत्तरित प्रश्न |
+इनमें से इमेज फाइल फार्मेट है : क्‍
+Q) जेपीइजी |
+(3) डीओसी |
+(5) अभुत्तरित प्रश्न |
+
+टीएक्सटी
+एक्सएमएल
+
+(2)
+(4)
+
+4
+
+4
+
+5
+
+5
+
+5
+
+54.
+
+9.
+
+0.
+
+L.
+
+3.
+4,
+
+Who coined the word
+Divide’?
+
+(Larry Page
+
+(2) George Foreman
+
+(3) Larry Irving
+
+(4) Garry Thomas
+
+(5) Question not attempted
+
+Digital
+
+When did Chanda Committee
+submit the report on Radio/TV?
+
+(). 962 (2) 963
+
+(3) 966 (4) 970
+
+(5) Question not attempted
+
+Arrange these on the basis of
+starting year from old to new one:
+(0) Reuters, PTI, UNI, Bhasha
+(2) Bhasha, PTI, Reuters, UNI
+(3) UNI, Bhasha, Reuters, PTI
+
+(4) Reuters, PTI, Bhasha, UNI
+
+(5) Question not attempted
+
+. The first ‘Radio Woman’ of India
+
+was —
+
+(0) Usha Mehta
+
+(2) Usha Banerjee
+
+(8) Usha Saxena
+
+(4) Usha Pradhan
+
+(5) Question not attempted
+
+Which of the following is a form of
+Loknatya of Rajasthan ?
+
+(५). Chakri (2) Garba
+(3) Ghoomar (4) Khyal
+(5) Question not attempted
+
+Which of the following is Image file
+format ?
+
+(0) JPEG (2) TXT
+
+(3) DOC (4) XML
+
+(5) Question not attempted
+
+7
+
+===== SR-20 | PDF PAGE 15 | tesseract-hin+eng | 2523 chars =====
+H a पर पत्रकारिता सम्बन्धी लेखन को कहते
+6) स्टॉकिंग
+(3) फिशिंग
+(5) अभनुत्तरित प्रश्न
+
+. लेखन के संदर्भ में शैली पुस्तक क्या मानकींकृत
+करती है?
+(]) लेखन शैली और रचनात्मकता
+
+|
+
+(2) ब्लॉगिंग |
+|
+
+|
+
+|
+
+|
+
+(2) संक्षेपण, शीर्षक, विराम चिह्न और तिथियाँ |
+|
+
+|
+
+|
+
+|
+
+|
+
+(4) सर्फिंग
+
+(3) वाक्य की लंबाई और पैराग्राफ़ संरचना
+
+(4) औपचारिक बनाम अनौपचारिक भाषा का
+उपयोग
+
+(5) agate प्रश्न
+
+. एक पाठक की रुचि, सहानुभूति या प्रेरणा (तब
+उत्पन्न होती है जब लोगों की समस्याओं, चिंतांओं
+या उपलब्धियों को के रूप में प्रस्तुत
+किया जाता है।
+
+QQ) मौसमी फीचर
+
+(2) पुरानी यादों से जुड़ी खबरों |
+(3) मानवीय रुचि वाले फीचर
+(4) rts
+
+(5) अभुत्तरित प्रश्न |
+
+. पत्रकारिता में दो तरह की खबरें होती हैं - हार्ड
+
+और सॉफ्ट । इस संबंध में,
+
+Q) “हार्ड न्यूज़" जटिल विषयों, जैसे विज्ञान
+और selma के बारे में है और “सॉफ्ट
+न्यूज़" मनोरंजन और फैशन जैसी चीजों के |
+बारे में है। ।
+
+(2) “हार्ड न्यूज़" की कहानियाँ लंबी, जटिल |
+वाक्यों वाली होती हैं, जबकि “सॉफ्ट |
+न्यूज़" की कहानियाँ छोटी, सरल वाक्यों |
+बाली होती हैं । |
+
+(3) “हार्ड न्यूज़" गंभीर विषयों और हाल की |
+घटनाओं के बारे में है और “सॉफ्ट |
+
+मानवीय रुचि की कहानियों को संदर्भित |
+
+|
+|
+|
+|
+
+करता है।
+
+(4) “हार्ड न्यूज़” कहानियाँ हमेशा 2,000 शब्द
+या उससे अधिक होती हैं, और “सॉफ्ट
+न्यूज़" कहानियाँ कभी भी 500 शब्दों से
+अधिक नहीं होती हैं |
+
+(5) अनुत्तरित प्रश्न
+
+45
+
+Journalistic writing work on
+Internet is called -
+
+(7) Stocking (2) Blogging
+
+(8) Phishing (4) Surfing
+
+(5) Question not attempted
+
+What does a style book standardize
+
+in terms of writing ?
+
+(7). Writing style and creativity
+
+(2) Abbreviations, titles,
+punctuation and dates
+
+(3) Sentence length and
+paragraph structure
+
+(4) The use of formal vs. informal
+language
+
+(5) Question not attempted
+
+. A reader’s interest, sympathy or
+
+motivation are evoked when
+people’s problems, concerns or
+achievements are presented in
+
+(7) Seasonal features
+
+(2) Nostalgia features
+
+(8) Human Interest features
+(4) Trend stories
+
+(5) Question not attempted
+
+There are two types of news stories
+in Journalism : hard and soft. In
+this regard,
+
+(.) “hard news” is about
+complicated topics, like science
+and economics, and “soft
+news” is about things like
+entertainment and fashion.
+
+(2) “hard news” stories have long,
+complicated sentences, and
+“soft news” stories have short,
+simple sentences.
+
+(3) “hard news” is about serious
+topics and recent events, and
+“soft news” refers to human
+interest stories.
+
+(4) “hard news” stories are
+always 2,000 words or more,
+and “soft news” stories never
+exceed 500 words.
+
+(5) Question not attempted
+
+o
+
+25 5 ४ ee ee 00:43]
+
+===== SR-20 | PDF PAGE 16 | tesseract-hin+eng | 2222 chars =====
+59.
+
+60.
+
+6l.
+
+62.
+
+निम्नलिखित में से किस पर एक रिपोर्टर की | 59. Which of the
+
+जिम्मेदारी के रूप में जोर दिया गया है ?
+
+QQ) व्यक्तिगंत राय और भावनाओं को व्यक्त
+करना
+
+कहानी के दोनों पक्षों को निष्पक्ष रूप से
+प्रस्तुत करना |
+सनसनीखेज सुर्खियाँ बनाना
+पूर्वाग्रह के आधार पर लिखना
+अनुत्तरित प्रश्न
+
+(2)
+
+(3)
+(4)
+(5)
+
+बेब लेखन परंपरागत मीडिया लेखन से किस प्रकार | "/*
+
+भिन्‍न है?
+
+QQ) यह रेखीय पाठ की तुलना में हाइपर टेक्स्ट
+को वरीयता देता है।
+
+यह उप-शीर्षकों के प्रयोग से बचता है |
+
+यह संवादात्मक ही होता है |
+
+यह ग्राफिक्स काग्रयोग कम करता है। |
+अनुत्तरित प्रश्न |
+
+(2)
+(3)
+(4)
+(5)
+
+पेग का दूसरा नाम है -
+
+Q) हुक (2) छोटी कहानी
+(3) फोटो कैप्शन (4) बॉक्स समाचार |
+(5) अनुत्तरित प्रश्न |
+
+समाचार रिपोर्टिंग में उलटे पिरामिड की संरचना ।
+
+विशेष रूप से क्यों उपयोगी'है ?
+
+Q) यह पाठकों को महत्वपूर्ण जानकारी के
+लिए पूरा लेख पढ़ने के लिए प्रोत्साहित
+
+॥
+
+|
+
+करता है। |
+
+(29) यह सुनिश्चित करता है कि पाठक मुख्य |
+बिंदुओं को समझें, भले ही वे केवल |
+शुरुआत ही क्यों न पढ़ें | |
+
+(8) यह समाचार Spaced की ओर ले |
+जाने वाला एक नाटकीय निर्माण प्रदान |
+करता है। |
+
+(4) यह राय और संपादकीय को शुरू में ही |
+शामिल करने की अनुमति देता है। |
+
+(5) अभुत्तरित प्रश्न ४
+
+36
+
+6l.
+
+62.
+
+following is
+
+emphasized as a_ reporter's
+responsibility ?
+(2) To express personal opinions
+
+and emotions
+
+(2) To present both sides of the
+story impartially
+
+(8) To create sensational headlines
+
+(4) To write based on prejudice
+
+(5) Question not attempted
+
+How is the writing for web
+
+different from writing for
+
+traditional media ?
+
+(0) It prioritises hypertext over
+linear text.
+
+(2) It avoids using sub-heads.
+
+(8) It demands a conversational
+
+tone only.
+
+It discourages use of graphics.
+
+Question not attempted
+
+(4)
+(5)
+
+A peg is another name for
+(0) Hook
+
+(2) Short story
+
+(8) Photo caption
+
+(4) Box news item
+
+(5) Question not attempted
+
+Why is the inverted pyramid
+structure especially useful in news
+reporting ?
+
+(7) It encourages readers to read
+the entire article for critical
+information.
+
+It ensures readers understand
+the main points even if they
+only read the beginning.
+
+It provides a dramatic build-
+up leading to the climax of the
+story.
+
+It allows for the inclusion of
+opinions and editorials upfront.
+Question not attempted
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+77
+
+===== SR-20 | PDF PAGE 17 | tesseract-hin+eng | 2320 chars =====
+68.
+
+64.
+
+65.
+
+66.
+
+67.
+
+77
+
+किकर एक छोटा वाक्यांश है -
+
+Q शीर्षक के ऊपर (2) तस्वीर के नीचे
+(3) एकबॉक्‍्समें (4) प्रिन्ट-लाइन में
+(5) अभनुत्तरित प्रश्न
+
+किस भारतीय समाचार-पत्र ने सबसे पहले ब्रॉडशीट
+आकार को घटाकर 35 cm x 57.8 cm किया
+था?
+
+@) दडंडियन एक्सप्रेस
+
+(2) “द हिंदुस्तान टाइम्स
+
+(8) दटाइम्स ऑफ इंडिया
+
+(4) द पॉयनीयर
+
+(5) अनुत्तरित प्रश्न
+
+मास्टहेड कहाँ स्थित होता है ?
+Q) मुख्य पृष्ठ के शीर्ष पर
+(2) मुख्य पृष्ठ के नीचे
+
+(3) अंतिम पृष्ठ के शीर्ष पर |
+(4) अंतिम पृष्ठ के नीचे
+
+(5) अभुत्तरित प्रश्न |
+
+समाचार-पत्र की प्रिंट-लाइन में किनका नाम
+प्रकाशित करना अनिवार्य है ?
+
+(l) लेखक, संवाददाता, संपादक
+
+(2) वरिष्ठ संवाददाता, वरिष्ठ संपादक, प्रकाशक
+(3) मुद्रक, प्रकाशक, संपादक
+
+(4) मालिक, संवाददाता, संपादक
+
+(5) अभुत्तरित प्रश्न
+
+|
+एक फीचर लेख लिखने की समय-सीमा की |
+तुलना एक समाचार कहानी से कैसे की जाती है? |
+QQ) फीचर लेख को समाचार कहानी की तरह |
+
+|
+
+ही एक निर्धारित समय-सीमा के भीतर
+लिखा जाना चाहिए |
+फीचर लेख की समय-सीमा soya at
+अधिक आरामदायक और लचीली होती है।
+फीचर लेख समय-सीमा में पा करने के |
+लिए जल्दबाजी में लिखा जाता है। |
+फीचर लेख को लिखने के लिए किसी |
+|
+
+(2)
+(3)
+
+(4)
+समय-सीमा की आवश्यकता नहीं होती है |
+
+(5) अभनुत्तरित प्रश्न
+7
+
+63.
+
+64.
+
+65.
+
+66.
+
+67.
+
+Kicker is a short phrase -
+
+(l) Above the headline
+
+(2) Below a photograph
+
+(3) Inabox
+
+(4) In the print-line
+
+(5) Question not attempted
+Which Indian Newspaper first
+reduced broadsheet size to 35 cm x
+57.8 cm:?
+
+(l)_ The Indian Express
+
+(2) TheHindustan Times
+
+(3) TheTimes of India
+
+(4) The Pioneer
+
+(5) Question not attempted
+
+The masthead appears on —
+(0) Top of front page
+
+(2) Bottom of front page
+(3) Top of last page
+
+(4) Bottom of last page
+
+(5) Question not attempted
+
+Which of the following are to be
+
+published in the print-line of a
+
+newspaper mandatorily ?
+
+(0) Writer, Correspondent, Editor
+
+(2) Senior Correspondent, Senior
+Editor, Publisher
+
+(3). Printer, Publisher, Editor
+
+(4) Owner, Correspondent, Editor
+
+(5) Question not attempted
+
+How does the timelime for writing
+a feature article compare to that of
+a news story ?
+
+(7) A feature article must be
+written under a tight deadline
+like a news story.
+
+A feature article has a more
+relaxed, comparatively
+flexible timeline.
+
+A feature article is written in
+a rush to meet deadlines.
+
+A feature article requires no
+timeline for writing.
+
+Question not attempted
+
+(2)
+
+(3)
+(4)
+
+(5)
+oa
+
+===== SR-20 | PDF PAGE 18 | tesseract-hin+eng | 1948 chars =====
+68.
+
+69.
+
+70.
+
+वा.
+
+72.
+
+73.
+
+एसोसिएटेड प्रेस समाचार सेवा कब प्रारंभ हुई ?
+
+(0) 926 (2) 928
+(3) 938 (4) 982
+(5) अभनुत्तरित प्रश्न
+
+टॉप लाइन का सम्बन्ध है -
+
+() समाचार लेखन (2) फोटो संपादन
+(3) कैप्शन लेखन (4) पृष्ठ लेआउट,
+(5) अभनुत्तरित प्रश्न
+
+‘5 डब्ल्यू wa’ की अवधारणा किसने दी ?
+
+Q) डब्ल्यू.एल. रिवर्स
+
+(2) जे. जानसन
+
+(3) रूडयार्ड किपलिंग
+
+(4) जॉन कैरोल
+
+(5) अभुत्तरित प्रश्न
+
+हेमंत मोरपारिया, सुधीर तैलंग और मारियो मिरांडा
+का सम्बन्ध मीडिया की किस विधा से है ?
+
+Q) वीडियो संपादन (2) कार्टून
+
+(8) मुद्रण (4) समाचार संपादन
+(5) अनुत्तरित प्रश्न
+
+किसी समाचार के आमुख पैराग्राफ में क्या
+आवश्यक होता है?
+
+(Q) बिस्तृत भूमिका बनाना
+
+(2) घटना के मुख्य बिंदुओं पर ध्यान देना
+
+(3) पूर्वाग्रह आधारित सूचनाएँ
+
+(4) निजी बिचार से समाप्त करना
+
+(5) अभुत्तरित प्रश्न
+
+सही युग्म पहचानिए :
+
+(प्रकाशन स्थल)
+जयपुर
+जोधपुर
+बूंदी
+अजमेर
+अनुत्तरित प्रश्न
+
+(समाचार-पत्र)
+राजस्थान समाचार
+राजपूताना गजट
+सर्वहित
+समाचार ands
+
+0)
+(2)
+(8)
+(4)
+(5)
+
+| 68.
+
+38
+
+69.
+
+70.
+
+7.
+
+72.
+
+When did the news service
+Associated Press start ?
+
+(7) 926 (2) 928
+
+(8) 938 (4) 932
+
+(5) Question not attempted
+
+Top-line is associate with -
+(2) News writing
+
+(2) Photo editing
+
+(8) Caption writing
+
+(4) Page layout
+
+(5) Question not attempted
+
+Who gave the concept of 5जशप्त! ?
+() W.L. Reverse
+
+(2) J. Janson
+
+(3) Rudyard Kipling
+
+(4) John Karole
+
+(5) Question not attempted
+
+Hemant Morparia, Sudhir Tailang
+
+and Mario Miranda are related to
+
+which genre of media ?
+
+(7) Video Editing
+
+(2) Cartoon
+
+(3) Printing
+
+(4) News Editing
+
+(5) Question not attempted
+
+What is essential in a Lead
+
+paragraph of a news story ?
+
+(7) Providing detailed background
+
+(2) Focusing on the main points
+of the incident
+
+(8) Biased information
+
+(4) Ending with a personal opinion
+
+(5) Question not attempted
+
+Identify the correct pair :
+(Publication (Newspaper)
+Place)
+
+(7) Jaipur -— Rajasthan
+Samachar
+
+(2) Jodhpur — Rajputana
+Gazette
+
+(3) Bundi -  Sarvahit
+
+(4) Ajmer - Samachar
+Martand
+
+(5) Question not attempted
+77
+
+===== SR-20 | PDF PAGE 19 | tesseract-hin+eng | 2009 chars =====
+74, निम्नलिखित में से कौन पहले जनसंपर्क सलाहकार | 74.
+
+75.
+
+76.
+
+गा
+
+78.
+
+जप
+
+.विवरण देती है, ताकि यह प्रदर्शित किया जा सके
+
+के तौर पर व्यापक रूप से जाने जाते हैं ?
+() feted. बरनम
+
+७) आइबीली |
+(3) एंड्रयू जैक्सन
+(4) Marnie
+(5) अभुत्तरित प्रश्न
+
+एक आवधिक प्रकाशन जो कर्मचारियों या संगठन
+की विभिन्‍न उपलब्धियों, उनके बच्चों, परिवारों का
+
+कि संगठन एक परिवार है और सभी को एक |
+उद्देश्य की ओर काम करना चाहिए, उसे कहा
+जाता है :
+
+Q@ पत्र
+
+(3) गृह पत्रिका
+(5) अभुत्तरित प्रश्न
+
+कॉर्पोरेट पहचान है -
+
+(0) संस्थान द्वारा निर्मित
+
+(2) कर्मचारी द्वारा निर्मित
+(3) उपभोक्ता द्वारा निर्मित
+(4) उपभोक्ता का विश्वास |
+(5) अनुत्तरित प्रश्न |
+
+जनसंपर्क के लिए परसुएशन दृष्टिकोण का प्रवर्तन
+किसने किया है?
+
+() जी.आर. मिलर
+
+(2) ग्रुनिग और ग्रुनिग
+
+(8) एड़वर्ड एल. बरनेस
+
+(4) नागर और एलन
+
+(5) अनुत्तरित प्रश्न
+
+निम्नलिखित में से कौन वरिष्ठतम है ?
+(Q) प्रधान संपादक
+
+(2) मुख्य उप-संपादक
+
+(8) कार्यकारी संपादक
+
+(4) वरिष्ठ संवाददाता
+
+(5) अनुत्तरित प्रश्न
+
+(2) परिपत्र
+(4) नोटिस बोर्ड
+
+ig
+
+75.
+
+76.
+
+प्रा
+
+Who among the following is widely
+known as the first public relations
+practitioner ?
+
+(0) Phineas T. Barnum
+
+(2) Ivy Lee
+
+(8) Andrew Jackson
+
+(4) Sir Walter Raleigh
+
+(5) Question not attempted
+
+A periodical which gives details of
+various achievements of the
+employees or organization, their
+children, families so as to depict
+that the organization is a family
+and all have to work towards one
+objective is called
+
+(0) Letter
+
+(2) Cireular
+
+(3) House Journal
+
+(4) Notice board
+
+(5) Question not attempted
+
+Corporate identity is —
+
+(0). created by organisations
+(2) created by employees
+(3) created by consumers
+(4) consumers’ belief
+
+(6) Question not attempted
+
+Who pioneered the persuasion
+approach in public relations ?
+
+(0) G.R. Miller
+
+(2) Grunig and Grunig
+
+(3) Edward L. Bernays
+
+(4) Nager and Allen
+
+(5) Question not attempted
+
+Who is the senior most from
+amongst the following ?
+
+(0). Editor-in-chief
+
+(2) Chief-sub-editor
+
+(3) Executive editor
+
+(4) Senior correspondent
+
+(5) Question not attempted
+o
+
+Rarer eg rr a ee ee
+
+===== SR-20 | PDF PAGE 20 | tesseract-hin+eng | 2088 chars =====
+79.
+
+80.
+
+8i.
+
+जनसंपर्क और प्रोपेगेंडा के बीच मुख्य अंतर क्या है ? |
+
+(00) जनसंपर्क हमेशा अल्पकालिक आधार पर |
+काम करता है, जबकि प्रोपेगेंडा |
+दीर्घकालिक होता है | |
+
+(29) जनसंपर्क तथ्यों पर आधारित सकारात्मक |
+छवि बनाने का लक्ष्य रखते हैं, जबकि |
+प्रोपेगेंडा में तथ्यों का हेरफेर और दबाव |
+डाला जाता है।
+
+(8) प्रोपेगेंडा खुले संचार का उपयोग करता है;
+जबकि जनसंपर्क गोपनीयता का उपयोग |
+करता है। |
+
+(4) जनसंपर्क हमेशा नकारात्मक होता है, ॥
+जबकि प्रोपेगेंडा सकारात्मक होता है । |
+
+(5) अभनुत्तरित प्रश्न |
+
+'एप्पल' कंपनी के 'पीआर कैंपेन' का क्या नाम था? |
+
+Q) इमैजिन अदर्स (2) थिंक राइट ।
+
+(3) थिंक डिफरेंट. (4) थिंक फास्ट ॥
+
+(5) अनुत्तरित प्रश्न |
+
+जनसंपर्क विशेषज्ञों द्वारा प्रायः अपनाया जाने वाला...|
+
+RAISE | RAISE सूत्र का अर्थ है:
+
+Q) रिसर्च, एक्टिविटी, इम्प्लीमेंटेटन ऑफ़ |
+Best sik एफर्ट |
+
+(2) रिसर्च, अडेप्शन, इस्प्लीमेंटेशन ऑफ़ |
+स्ट्रेटेनी और इबैल्यूएशन |
+
+(3) रिलेशन, एक्टिविटी, इम्प्लीमेंटेशन ऑफ़-|
+Sart sik इफेक्टिवनेस |
+
+(4) रिलेशन, अडेप्शन, इम्प्लीमेंटेशन, स्ट्रेटेजी- |
+और एफर्ट |
+
+(5) अभुत्तरित प्रश्न |
+
+20
+
+79.
+
+80.
+
+8.
+
+What is the primary difference
+
+between Public Relations and
+Propaganda ?
+(0) Public Relations always
+
+operates on a short-term basis,
+while propaganda is long-term.
+(2) Public Relations aims to create
+a favourable image based on
+facts, while propaganda uses
+manipulation and suppression
+
+of facts.
+(3) Propaganda uses open
+communication, whereas
+
+Public Relations uses secrecy.
+(4) Public Relations is always
+negative, while propaganda is
+positive.
+(5) Question not attempted
+
+What was the name of ‘PR
+Campaign’ of ‘Apple’ Company ?
+
+(7) Imagine others
+
+(2) Think Right
+
+(8) Think Different
+
+(4). Think Fast
+
+(5) Question not attempted
+
+The formula most frequently
+adopted by public relations
+practitioners is the RAISE
+formula. The RAISE formula
+stands for
+
+(J) Research, Activity,
+
+Implementation of Strategy
+and Effort
+
+(2) Research, Adaption,
+Implementation of Strategy
+and Evaluation
+
+(3) Relation, Activity,
+Implementation of Strategy
+and Effectiveness
+
+(4) Relation, Adaption,
+Implementation, Strategy and
+Effort
+
+(5) Question not attempted
+
+77
+
+===== SR-20 | PDF PAGE 21 | tesseract-hin+eng | 2015 chars =====
+82,
+
+83.
+
+84.
+
+85.
+
+86.
+
+87.
+
+77
+
+निम्नलिखित में से सही कथन है :
+
+Q) जनसंपर्क एक प्रबंधकीय कार्य है।
+
+(2) जनसंपर्क एक-मार्गीय प्रक्रिया है ।
+
+(3) जनसंपर्क एक कम अवधि की प्रक्रिया है ।
+(4) जनसंपर्क में एक गतिविधि शामिल है | |
+(5) अभुत्तरित प्रश्न
+
+Rol का विज्ञापन में अर्थ है -
+() राइट ऑफ इंफॉर्मेशन
+(2) रिटर्न ऑन इन्बेस्टमेंट
+(3) रिटेंशन ऑफ इंटरेस्ट
+(4) Wer ऑफ इंबेस्टमेंट
+(5) अभुत्तरित प्रश्न
+
+“पब्लिक स्फीयर' शब्द किसने प्रतिपादित किया ?
+(0) विलियमचर्च (2) जूरेगन हेबरमास
+(3) जेरार्ड फिशर_ (4) थॉमस कोहलर
+(5) अनुत्तरित प्रश्न
+
+इनमें से कौन पीआर एजेंसी नहीं है ?
+
+Q) जेनेसिस (2) परफेक्ट रिलेशंस
+(3) बीसीसीआई (4) 20-20 मीडिया |
+(5) अभुत्तरित प्रश्न
+
+पी आई बी का पूरा नाम है -
+
+Q) प्रेस इंफॉर्मेशन ब्यूरो
+
+(2) प्रेस इंडिया ब्यूरो
+
+(8) प्रेस इंटरनेशनल ब्यूरो
+
+(4) प्रेस इंफॉर्मेशन बिजनेस
+
+(5) अनुत्तरित प्रश्न
+
+“सौर कार्यन' परियोजना किस राज्य ने शुरू की ?
+() उत्तराखंड (2) STAT प्रदेश
+(3) मध्य प्रदेश (4) तमिलनाडु
+(5) अनुत्तरित प्रश्न
+
+१ व
+
+82.
+
+83.
+
+84.
+
+88.
+
+86.
+
+Which of the following is a correct
+
+statement ?
+
+(॥) Public Relation is a
+management function.
+
+(2) Public Relation is a one-way
+process.
+
+(8) Public Relation is a short-
+
+(4
+
+©)
+
+term process.
+Public Relation
+single activity.
+Question not attempted
+
+Rol in advertising stands for
+
+(7). Right of information
+
+(2) Return on investment
+
+(3) Retention of interest
+
+(4) Rule of investment
+
+(5) Question not attempted
+
+Who coined the word - ‘Public
+Sphere’ ?
+
+(2) Willium Church
+
+(2) dJirgen Habermas
+
+(3) Jerard Fischer
+
+(4) Thomas Kohllar
+
+(5) Question not attempted
+
+Which of the following is not a PR
+agency ?
+
+(0). Genesis
+
+(2) Perfect Relations
+
+(3) BCCI
+
+(4) 20-20 Media
+
+(5) Question not attempted
+
+Full name of PIB is —
+
+(0). Press Information Bureau
+(2) Press India Bureau
+
+(3) Press International Bureau
+(4) Press Information Business
+(5) Question not attempted
+
+Which state —_ launched
+‘Saurkaryan’ project ?
+
+(0) Uttarakhand
+
+(2) Andhra Pradesh
+
+(3) Madhya Pradesh
+
+(4) Tamil Nadu
+
+(5) Question not attempted
+
+covers a
+
+the
+
+oe eee ee Cee eee
+
+===== SR-20 | PDF PAGE 22 | tesseract-hin+eng | 2302 chars =====
+88.
+
+89.
+
+90.
+
+9i.
+
+92.
+
+93.
+
+94,
+
+“बेबरटाइजिंग' का इनमें से संबंध है |
+Q) इंटरनेट पर विज्ञापन
+
+(2) वेबपेज की दुनिया
+
+(3) होमपेज की सामग्री
+
+(4) इंटरनेट की गति
+
+(5) अभुत्तरित प्रश्न
+
+पब्लिक रिलेशंस सोसायटी ऑफ इंडिया का गठन
+कब हुआ?
+
+(0) 956
+
+(3) 958
+
+(5) अनुत्तरित प्रश्न
+पारम्परिक ओ ओ एच मीडिया का अर्थ है =
+
+Q) होडिंग लगाना (2) केनोपी लगवाना
+(3) लाउडस्पीकर (4) स्क्रीन प्रिन्टिंग
+(5) अभुत्तरित प्रश्न
+
+“पब्लिक इंफॉर्मेशन' मॉडल किसने दिया ? |]
+Q) पी.टी.बर्नन (2) आइबीली
+
+(3) wasn (4) फिलिप किचेन
+(5) अभनुत्तरित प्रश्न
+
+“इफेक्टिब पब्लिक रिलेशंस' पुस्तक किसने
+लिखी ?
+
+Q) बिल्बर श्रैम
+(3) जॉर्ज गर्बनर
+(5) अनुत्तरित प्रश्न
+
+“सी एस आर' का क्‍या अर्थ है ?
+
+Ql) कस्टमर सैटिसफैक्शन रिपोर्ट
+(2) कम्यूनिटी सपोर्ट रिसोर्सेज
+
+(3) कॉर्पोरेट सोशल रिस्पांसिबिलिटी
+(4) क्राइसिस सोल्यूशन रिकवरी
+
+(5) अभनुत्तरित प्रश्न
+
+|
+
+|
+
+|
+
+|
+निम्नलिखित में से कौन सा जनसंपर्क का |
+नहीं है ? |
+|
+
+|
+
+|
+
+|
+
+957 |
+960
+
+(2)
+@)
+
+(2) ई. गोडार्ड
+(4) कटलिप एंड सेंटर
+
+(09) अच्छे मीडिया संबंध बनाए रखना |
+(2) जनसंपर्क कार्यक्रम विकसित करना |
+(3) प्रत्यक्ष बिक्री उत्पन्न करना ।
+(4) जनसंपर्क की संकल्पनाओं/अवधारणाओं
+की व्याख्या करना |
+(5) अनुत्तरित प्रश्न
+22
+
+88.
+
+92.
+
+93.
+
+Which of the following is related to
+the ‘Webertising’ ?
+
+(2) Advertisement on Internet
+
+(2) World of Webpage
+
+(3) Contents of Homepage
+
+(4) Speed of Internet
+
+(5) Question not attempted
+
+. When was Public Relations Society
+
+of India formed ?
+
+(0) 956 (2) 957
+(3) 958 (4) 960
+(5) Question not attempted
+
+. Traditional OOH media is -
+
+(2) Displaying Hoardings
+(2) Canopy Placing
+
+(3) Loudspeakers
+
+(4) Screen Printing
+
+(5) Question not attempted
+
+. Who gave the ‘Public Information’
+
+model ?
+
+(0) P.T. Burnum
+
+(2) Ivy Lee
+
+(3) Edward Burnease
+
+(4) Philip Kitchen
+
+(5) Question not attempted
+
+Who wrote the book ‘Effective
+Public Relations’ ?
+
+(7) Wilber Schramm
+
+(2) E. Godard
+
+(8) George Gerbener
+
+(4) Cutlip and Center
+
+(5) Question not attempted
+
+‘CSR’ stands for
+
+(7) Customer Satisfaction Report
+
+(2) Community Support Resources
+(3) Corporate Social Responsibility
+(4) Crisis Solution Recovery
+
+(5) Question not attempted
+
+. Which of the following is not an
+
+objective of Public Relations ?
+
+(l) Maintain good media relations
+
+(2) Develop public relations
+programs
+
+(3) Generate direct sales
+
+(4) Explain public relations
+concepts
+
+(5) Question not attempted
+
+7
+
+===== SR-20 | PDF PAGE 23 | tesseract-hin+eng | 2313 chars =====
+95.
+
+96.
+
+97.
+
+98.
+
+99.
+
+00.
+
+02.
+
+02.
+
+77
+
+“उत्कर्ष' का विलोम है - |
+(0) wat (2) उत्कृष्ट
+(8) समुत्कर्ष (4) अपकर्ष
+
+(5) अभुत्तरित प्रश्न
+
+निम्नांकित में से 'पर' उपसर्ग से निर्मित शब्द है : |
+(Q) परामर्श (2) परास्त
+(3) परायण @ पराभव
+(5) अनुत्तरित प्रश्न |
+निम्नलिखित में से किस शब्द में दो से अधिक |
+उपसर्गों का प्रयोग हुआ है ?
+
+Q) अभ्युत्थान (2) abla |
+(3) प्॒त्युत्पन्‍न (4)
+
+(5) अनुत्तरित प्रश्न
+
+“यज्ञ के tid के रूप में कार्य करने वाला' -
+वाक्यांश Fl उपयुक्त शब्द है -
+
+(7) ऋत्विज्‌ Q) ऋजुक्‌
+
+(3) क्रषि (4) ऋषभ
+
+(5) अभुत्तरित प्रश्न
+
+निम्नांकित में से सुमेलित विकल्प नहीं है :
+
+Q दोबार जन्म लेने बाला - द्विज
+
+(2) जो पृथ्वी से संबद्धहै। - पार्थिव
+(3) शक्ति से संबद्ध - शैव
+
+(4) जो किसी की ओर से है - प्रतिनिधि
+(5) अभनुत्तरित प्रश्न
+
+निम्नलिखित में से किस शब्द का संधि-विच्छेद |
+सही नहीं है ?
+
+(0) wa = लघु+ sft
+
+(2) अब्ज = अपू+ज
+
+(8) deta = तत्‌+ लीन
+
+(4) wae = षट्‌+ मास
+
+(5) अभनुत्तरित प्रश्न
+
+व्यंजन संधि से निर्मित शब्द नहीं है -
+
+Q) छत्रच्छाया (2) जगदुगुरु
+
+(3) संकल्प
+
+(5) अनुत्तरित प्रश्न
+
+|
+
+|
+
+|
+
+|
+
+|
+
+(4) पित्राज्ञा |
+“बिलोम शब्द' का उपयुक्त उदाहरण नहीं है - |
+Q) गौरब - लाघव (2) जंगम - स्थावर |
+(3) आमिष - सामिष (4) निवृत्ति - प्रवृत्ति |
+(5) अभुत्तरित प्रश्न |
+
+23
+
+03.
+
+04.
+
+| 05.
+
+06.
+
+407.
+
+08.
+
+09.
+
+शुद्ध वाक्य है -
+
+Q) चारों बेदों का नाम बताओ |
+
+(2) जैन साहित्य ill त में लिखा गया है |
+(3) वे लोग विविध से परिचित थे |
+(4) श्रोताओं में कई श्रेणी के लोग थे ।
+(5) अनुत्तरित प्रश्न
+
+“उपस्कर' शब्द का अंग्रेजी पारिभाषिक शब्द है -
+(7) equipment (2) evade
+
+(8) exhaust (4) exclusive
+(5) अभुत्तरित प्रश्न
+
+“प्राधिकृत' के लिए अंग्रेजी शब्द है -
+
+(7) AUTHORIZED
+
+(2) AUTHENTIC
+
+(3) AUGMENTATION
+
+(4) AUCTION
+
+(5) अनुत्तरित प्रश्न
+
+निम्नलिखित में सहीं अनुवाद नहीं है :
+
+() यथा अधिसूचित - as notified
+
+(2) आवेदन करना - apply to
+
+(3) विधिवत्‌ भरा हुआ - duly filled in
+(4) यथासंभव - so far as practicable
+(5) अभनुत्तरित प्रश्न
+
+किस विकल्प में SHIFT शब्द 'पारी' के अर्थ में
+प्रयुक्त नहीं हुआ है: ?
+
+(0) SHIFT
+
+(2) SHIFT - PREMIUM
+
+(3) SHIFT - SYSTEM
+
+(4) SHIFT - TRANSFER
+
+(5) अनुत्तरित प्रश्न
+
+*अधिवासी' के लिए उपयुक्त अंग्रेजी शब्द है -
+(0 DOMICILED
+
+(2) DOMICILE
+
+(3) DORMITORY
+
+(4) DOMINANT
+
+(5) अनुत्तरित प्रश्न
+
+निम्नांकित में से किस विकल्प के सभी शब्द वर्तनी
+की दृष्टि से शुद्ध हैं ?
+
+(2) अत्युक्ति, अनाधिकार
+
+(2) श्वेतांगी, सिंहिणी
+
+(3) यशथेष्ट, cafes
+
+(4) महत्त्व, पश्चाताप
+
+(5) अभुत्तरित प्रश्न
+
+===== SR-20 | PDF PAGE 24 | tesseract-hin+eng | 1489 chars =====
+20.
+
+वा.
+
+42.
+
+Fill in the blank with the correct
+
+tense form :
+
+This is the first time that I
+her sing.
+
+hear
+
+had hear
+
+(6)
+(2)
+(8)
+(4)
+(5)
+
+have heard
+have been hearing
+
+Question not attempted
+
+Choose the option which gives the |
+correct passive voice of the given
+sentence :
+
+Somebody has paid for your meal.
+
+(0)
+
+Your meal was paid for by
+somebody.
+
+(2
+(3)
+(4)
+6)
+
+Your meal is paid for.
+Your meal had been paid for. |
+‘Your meal has been paid for. |
+
+Question not attempted
+
+Fill in the blank with the correct
+tense form :
+
+She did not know how long she
+in bed, unconscious.
+
+qa)
+(2)
+(3)
+(4)
+6)
+
+had been laying
+had been lying
+have been lain
+
+have been laided
+
+Question not attempted
+24
+
+3.
+
+4.
+
+Choose the option that gives the
+correct indirect form of the given
+sentence :
+
+She said, ‘Shall I ever win a gold
+medal ?”
+
+(7) She wondered if she would
+ever win a gold medal.
+
+(2) She wondered would she win
+a gold medal!
+
+(8) She wondered should she win
+a gold medal ?
+
+(4) She asked if she should win a
+gold medal ?
+
+(5) Question not attempted
+
+Choose the grammatically correct
+
+Active voice for the following
+sentence :
+
+By the end of the year, ten projects
+
+will have been approved.
+
+(7) They are going to approved
+ten projects by the end of the
+year.
+
+(2) They will have to approved
+ten projects by the end of the
+
+year.
+
+(3) They will approve ten projects
+
+by the end of the year.
+
+(4) They will have approved ten
+projects by the end of the
+
+year.
+
+(5) Question not attempted
+
+7
+
+===== SR-20 | PDF PAGE 25 | tesseract-hin+eng | 1449 chars =====
+i5. Fill in the blank with correct | 8. Fill in the blank with the most
+
+6.
+
+पाप,
+
+& 24
+
+determiner :
+
+They are paid wages by
+hour. |
+
+(0). the
+(2
+@)
+@
+()
+
+an
+a
+zero article
+
+Question not attempted |
+
+Fill in the blank with the correct |
+determiner :
+
+has a separate box and.
+a number.
+
+(0)
+(2)
+(8)
+(4
+6)
+
+Every
+All
+Each
+Few |
+
+Question not attempted
+
+Choose the correct option to change
+
+the narration from Direct to
+
+Indirect :
+
+“I have to go home now’, she
+
+explained.
+
+() She explained to him that she
+have to go home just now.
+
+(2) She explained to him that she
+
+had to go home then.
+(3)
+to him.
+
+She promised to him that she
+would have to go home now.
+
+(4
+
+Question not attempted
+
+॥
+
+|
+
+|
+
+|
+
+!
+
+|
+
+She promised to go home then’
+
+|
+
+|
+
+(5) |
+
+25
+
+ay
+
+L
+
+9.
+
+20.
+
+appropriate preposition :
+
+Covishield
+antidote
+
+qa)
+(2)
+(3)
+(4)
+(5)
+
+proved effective
+
+COVID-9.
+
+for
+of
+to
+from
+
+Question not attempted
+
+Choose the option that is the
+correct Hindi translation of the
+following sentence :
+
+Neither did he send any letter nor
+informed me by telegram.
+
+Q) ना तो सूचना संदेश भेजा ना ही तार भेजा
+उसने ।
+
+उसने न तो मुझे कोई पत्र भेजा और न ही
+तार द्वारा/से सूचना दी ।
+
+उसने न पत्र और न ही तार से कोई संदेश दी |
+
+सूचना पत्र या तार से वह मुझे दे देता ।
+
+(2)
+
+(9)
+(4)
+(5) Question not attempted
+
+Fill in the blank with a correct
+preposition :
+
+The whole thing was just too awful
+to think .
+
+(0) with
+(2) off
+(8) about
+(4)
+(5)
+
+beyond
+
+Question not attempted
+
+===== SR-20 | PDF PAGE 26 | tesseract-hin+eng | 2248 chars =====
+2, Choose the option that is an exact
+
+22.
+
+translation of the following sentence :
+
+The company agreed to provide
+indemnity for any legal costs
+
+qa)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+Choose the appropriate translation
+of the given sentence :
+
+The economic progress will depend
+on national savings.
+
+(0)
+
+(2)
+
+@)
+
+(4)
+
+(5)
+
+|
+|
+|
+|
+incurred during the law suits. |
+|
+|
+॥
+|
+॥
+|
+
+क्षतिपूर्ति होनेघर कम्पनी ने कानूनी मुकदमा
+दायर करने की सहमति दी |
+
+सहमति होने -प्र ही कम्पनी ने अपकृत्य
+दायर करने की सहमति माँगी |
+
+कंपनी ने मुकदमों के दौरान हुए किसी भी
+कानूनी नुकसान (खर्च) के लिये क्षतिपूर्ति
+प्रदान करने पर सहमति दी ।
+
+कानूनी कार्यवाही के बिना कम्पनी क्षतिपूर्ति
+देने के लिये सहमत नहीं थी ।
+
+Question not attempted |
+
+राष्ट्रीय. बचत एवं आर्थिक प्रगति
+पर्यायवाची है।
+
+राष्ट्रीय बचत आर्थिक प्रगति पर निर्भर
+करती है।
+
+आर्थिक प्रगति- राष्ट्रीय बचत पर निर्भर
+होगी |
+
+राष्ट्रीय बचत आर्थिक प्रगति पर आधारित
+है।
+
+Question not attempted
+
+26
+
+23. Choose the option that is an exact
+translation of the following sentence :
+Lahaul-Spiti, the largest district in
+Himachal Pradesh, is a vast area
+of high mountains and a narrow
+valley.
+
+QQ) लाहौल-स्पीति हिमाचल प्रदेश का सबसे
+बड़ा जिला है जो कि ऊँचे पर्वतों का
+विशाल क्षेत्र और एक सँकरी घाटी है |
+
+(2) लाहौल-स्पीति एक बड़ा जिला है जो
+हिमालय पर्वतों और सँकरी घाटियों का
+एक विशाल प्रदेश है।
+
+(3) लाहौल-स्पीति में ऊँचे हिमालय पर्वत हैं
+और सँकरी गलियाँ हैं एक बड़े जिले में ।
+
+(4) लाहौल-स्पीति एक ऊँचे पर्वतीय पहाड़ों
+और सँकरी गलियों का हिमाचल बड़ा
+प्रदेश है।
+
+(5) Question not attempted
+
+24. Choose the correct translation of
+the following sentence :
+
+A number of cases are referred to
+this department for granting pension
+to eligible family members of those
+who have suddenly disappeared or
+whose whereabouts are not known.
+
+Q) जो खो गये हों या जिनका अता-पता न हो
+उनके परिवार वाले इस विभाग में पेंशन की
+पात्रता प्रस्तुत कर सकते हैं ।
+
+(2) यह विभाग उन सबको पेंशन के पात्र
+समझता है जो लापता हो गए हों या जिनका
+कोई अता-पता न हो ।
+
+(3) इस विभाग को ऐसे कर्मचारियों के परिवारों
+के सदस्यों को पेंशन देने के अनेक मामले
+भेजे जाते हैं जो अचानक लापता हो गए हैं
+या जिनका कोई अता-पता नहीं है।
+
+(4) अचानक लापता होने पर या अता-पता नहीं
+होने पर पात्रता रखने वाले कर्मचारी परिवारों
+को यह विभाग पेंशन प्रदान करता |
+
+(5) Question not attempted
+
+प्र
+
+===== SR-20 | PDF PAGE 27 | tesseract-hin+eng | 2380 chars =====
+25.
+
+26.
+
+]27.
+
+28.
+
+29.
+
+7
+
+निम्नलिखित में से मेवाड़ के बप्पा रावल के बारे में
+असत्य कथन है :
+
+QQ) बप्पा की राजधानी चाबंड थी |
+
+(2) बप्पा ने कैलाशपुरी में एकलिंगजी के मंदिर
+का निर्माण करवाया |
+
+सी.बी. वैद्य ने बप्पा की तुलना फ्रांसीसी
+सेनापति चार्ल्स मार्टेल से की है।
+
+गौरी शंकर हीराचंद ओझा के अनुसार,
+बप्पा का वास्तविक नाम कालभोज था |
+अनुत्तरित प्रश्न
+
+(9)
+(4)
+(5)
+राजपूताना के किस शासक के लेखन से उन्हें
+संस्कृत, प्राकृत, कर्नाटकी, मेदपाटी और महाराष्ट्री
+भाषाओं का ज्ञान होने की जानकारी मिलती है?
+Q) जसवंत सिंह (2) कुम्भा
+
+(3) मालदेव (4) सवाई जयसिंह
+(5) अभुत्तरित प्रश्न
+
+निम्न में से किस कछवाहा शासक ने आमेर को
+अपनी राजधानी के रूप में स्थापित किया ?
+
+(l) दुलहराय (2) काकिल देव
+
+(3) कुन्तल (4) ares
+
+(5) अभुत्तरित प्रश्न
+
+क्रिमिनल ट्राइब्स एक्ट के विरोध में अप्रैल 944 |
+
+में नीम-का-थाना में आयोजित मीणाओं का एक
+ऐतिहासिक अधिवेशन किसकी अध्यक्षता में
+आयोजित हुआ ?
+
+Q) पण्डित बंशीधर शर्मा
+
+(2) मोतीलाल asad
+
+(3) मुनि मगन सागर
+
+(4) लक्ष्मी नारायण झिड़वाल
+
+(5) अभुत्तरित प्रश्न
+
+निम्नलिखित में से कौन सा पुरास्थल युग्म सुमेलित
+नहीं है ?
+
+(2) बिजबा
+(2) नोह
+(8) सुनारी
+(4) जोधपुरा
+(5) agate ae
+
+अलबर
+भरतपुर
+झालावाड़
+जयपुर
+
+प25.
+|
+
+| 26.
+
+उप,
+
+428.
+
+|
+|
+|
+|
+|
+| 729.
+|
+|
+|
+|
+|
+|
+
+27
+
+Which of the following is an
+
+incorrect statement about Bappa
+
+Rawal of Mewar ?
+
+(7) Bappa’s capital was Chavand.
+
+(2) Bappa built the temple of
+Eklingji in Kailashpuri.
+
+(8) ९.५. Vaidya has compared
+
+Bappa with the French
+
+Commander Charles Martel.
+
+According to Gauri Shankar
+
+Hirachand Ojha, Bappa’s real
+
+name was Kalbhoj.
+
+(5) Question not attempted
+
+The writings of which Rajputana ruler
+
+reveal his knowledge of Sanskrit,
+
+Prakrit, Karnataki, Medpati and.
+
+Maharashtri languages ?
+
+(l) Jaswant Singh
+
+(2) Kumbha
+
+(3) Maldeo
+
+(4) Sawai Jaisingh
+
+(5) Question not attempted
+
+Which of the following Kachhwaha
+
+ruler established Amber as his
+
+capital ?
+
+(7) Dulha Rai
+
+(3) Kuntal
+
+6)
+
+(4)
+
+(2) Kakil Dev
+(4) Janhad
+Question not attempted
+
+Under whose chairmanship was a
+historic convention of Minas held
+at Neem-ka-thana in April, 944 to
+protest the Criminal Tribes Act ?
+
+(7) Pandit Banshidhar Sharma
+(2) Motilal Tejawat
+
+(8) Muni Magan Sagar
+
+(4) Lakshmi Narayan Jhirwal
+
+(5) Question not attempted
+Which one of the following pairs of
+
+archaeological sites is not correctly
+matched ?
+
+(0) Bijwa — Alwar
+(2) Noh - Bharatpur
+(3), Sunari - Jhalawar
+(4) Jodhpura - Jaipur
+
+(5) Question not attempted
+
+===== SR-20 | PDF PAGE 28 | tesseract-hin+eng | 2103 chars =====
+30.
+
+3i.
+
+32.
+
+33.
+
+34.
+
+35.
+
+यूनाइटेड स्टेट्स ऑफ ग्रेटर राजस्थान में शामिल
+
+'रियासती राज्यों की संख्या है :
+
+qa i9 (2) 6
+
+(8) ॥7 (4) 8
+
+(5) अभुत्तरित प्रश्न
+
+राजस्थान के किस किले को गवर्नर जनरल
+
+'विलियम बैंटिंक द्वारा दुनिया का दूसरा जिब्राल्टर'
+
+कहा गया है? |
+
+QQ) अजमेर का तारागढ़
+
+(2) बूंदी का तारागढ़
+
+(3) सवाई माधोपुर का रणथम्भौर
+
+(4) जयपुर का नाहरगढ़
+
+(5) अनुत्तरित प्रश्न
+
+भरतपुर संग्रहालय में सुरक्षित यक्ष-यक्षिणी की
+
+प्रतिमाएँ किस काल से संबंधित हैं ?
+
+(2) मौर्यकालीन
+
+(9) शुंग-कुषाणकालीन
+
+(3) गुप्तकालीन ॥
+
+(4) हर्षवर्धनकालीन |
+
+(5) aqaita we
+
+देवगढ़ शैली के चित्रकारों में कौन शामिल नहीं
+
+थे? |
+
+(Q) बगता और हस्चंद
+
+(2) ae प्रथम और कंबला द्वितीय
+
+(3) चोखा और बैजनाथ
+
+(4) घासीराम और तुलसीराम |
+
+(5) अभनुत्तरित प्रश्न |
+
+निम्नलिखित में से सुषिर ara नहीं है : |
+
+(0) बाँसुरी (2) अलगोजा |
+
+(9) भपंग (4) शहनाई |
+|
+|
+|
+|
+|
+|
+
+(5) अभनुत्तरित प्रश्न
+
+*राजपूताना मध्य भारत सभा' का तीसरा अधिवेशन
+किस स्थान पर हुआ ?
+(7) जोधपुर
+(8) अजमेर
+(5) अभनुत्तरित प्रश्न
+
+(2) नागपुर
+(4) दिल्‍ली
+
+28
+
+30.
+
+3l.
+
+482.
+
+|
+
+34.
+35.
+
+The number of princely states,
+included in United States of
+Greater Rajasthan are :
+
+(0) i9 (2) 6
+
+(3) 7 (4) 8
+
+(5) Question not attempted
+
+Which fort of Rajasthan was called
+
+‘the second Gibraltar of the world’
+
+by the Governor General William
+
+Bentinck ?
+
+(0) Taragarh of Ajmer
+
+(2) Taragarh of Bundi
+
+(8) Ranthambore of
+Madhopur
+
+(4) Nahargarh of Jaipur
+
+(5) Question not attempted
+
+Sawai
+
+To which period do The Statues of
+Yaksha-Yakshini preserved in
+Bharatpur Museum belong ?
+
+(2). Mauryan period
+
+(2) Sunga-Kushan period
+
+(3) Gupta period
+
+(4) Harshvardhan period
+
+(5) Question not attempted
+
+. Who were not included among the
+
+painters of Deogarh style ?
+
+(7) Bagta and Harchand
+
+(2) Kanwala I and Kanwala II
+(3) Chokha and Baijnath
+
+(4) Ghasi Ram and Tulsi Ram
+(5) Question not attempted
+
+Which among the following is not a
+wind instrument ?
+
+() Flute (2) Algoza
+
+(8) Bhapang (4) Shehnai
+
+(5) Question not attempted
+
+At which place did the third
+session of ‘Rajputana Madhya
+Bharat Sabha’ take place ?
+(2) Jodhpur (2) Nagpur
+(3) Ajmer (4) Delhi
+(5) Question not attempted
+
+77.
+
+===== SR-20 | PDF PAGE 29 | tesseract-hin+eng | 2115 chars =====
+36.
+
+37.
+
+38,
+
+39.
+
+40.
+
+4.
+
+7
+
+बगड़ावतों की कथा के area में बजाए जाने वाला
+वाद्य कौनसा है?
+Q) खाज़
+
+(3) तम्बूरा
+
+(5) अभनु्तरित प्रश्न
+
+निम्नांकित विद्वानों में से अहीरवाटी ऐतिहासिक
+काव्य 'भीमविलास' के लेखक कौन हैं?
+
+Q) जोधराज (2) मंगतराम भारद्वाज
+(3) कविशंकर राव (4) पंडित रामानन्द |
+(5) अभुत्तरित प्रश्न
+
+(2) रावणहत्था
+(4) SRR
+
+निम्नलिखित में से कौन सा युग्म सुमेलित नहीं है ?
+(Q) बुद्धिरासो - जललाह |
+(2) बीसलदेव रासो - नरपति |
+(3) जसवंत जसो.- after
+
+(4) wom - दलपत
+
+(5) अभुत्तरित प्रश्न
+
+मारवाड़ का मैदान व मेवाड़ उच्च प्रदेश को अलग j
+करने वाली पहाड़ियाँ हैं -
+
+Q) कुचामन की पहाड़ियाँ
+
+(2) तोराबटी पहाड़ियाँ
+
+(3) मेरबाड़ा पहाड़ियाँ
+
+(4) शाकम्भरी पहाड़ियाँ
+
+(5) अभनुत्तरित प्रश्न
+
+‘at, परवेरिया, शिवपुर और देबारी' हैं :
+(2) मध्य अरावली के दरें
+(2) हाड़ौती का पठार
+(3) मेवाड़ की पहाड़ियाँ
+(4) बनास मैदान की नदियाँ
+(5) अनुत्तरित प्रश्न
+
+|
+|
+|
+|
+निम्नांकित में से कौन सा युग्म सुमेलित नहीं है? |
+Q) जसनाथजी - पीपासर |
+(2) मावजी साबला |
+(3) want धुवन ॥
+(4) सुन्दरदासजी - दौसा |
+(5) अभुत्तरित प्रश्न |
+
+29
+
+87.
+
+38.
+
+39.
+
+40.
+
+4.
+
+| 36. Which musical instrument is
+
+played while reciting the story of
+Bagdawats ?
+
+(l) Ravaaz (2) Ravan Hattha
+(3) Tambura (4) Jantar
+
+(5) Question not attempted
+Which one of the following scholars
+was the author of the Ahirwati
+historical poetry ‘Bhimvilas’ ?
+
+(7) Jodhraj
+
+(2) Mangatram Bhardwaj
+
+(8) Kavi Shankar Rao
+
+(4) Pandit Ramanand
+
+(5) Question not attempted
+
+Which one of the following pairs is
+not correctly matched ?
+
+(7). BuddhiRaso - Jallah
+
+(2) Bisaldev Raso — Narpati
+
+(8) Jaswant Jas6 — Shreedhar
+(4) Khuman Raso - Dalpat
+
+(5) Question not attempted
+
+Which hills separates plains of
+Marwar and Mewar highlands ?
+
+(2) Kuchaman hills
+
+(2) Torawati hills
+
+(3) Merwara hills
+
+(4) Shakambhari hills
+
+(5) Question not attempted
+
+‘Bar, Parveria, Shivpur and Debari’
+are:
+
+(7) Passes of Central Aravalli
+
+(2) Hadoti Plateau
+
+(3) Mewar Hills
+
+(4) Rivers of Banas Plain
+
+(5) Question not attempted
+
+Which one of the following pairs is
+not correctly matched ?
+
+(2) Jasnath ji — Pipasar
+(2) Mavji — Sabla
+(8) Dhanna ji — Dhuvan
+(4) Sunder Das ji - Dausa
+(5) Question not attempted
+
+===== SR-20 | PDF PAGE 30 | tesseract-hin+eng | 2302 chars =====
+42.
+
+43.
+
+44,
+
+45.
+
+निम्नलिखित में राजस्थान की झीलों का पूर्व से
+
+पश्चिम दिशा में सही क्रम कौन सा है ?
+
+QQ) सिलीसेढ़ - कायलाना - गढ़ीसर -
+'फाई सागर
+
+(2) फाई सागर - सिलीसेढ़ - कायलाना -
+गढ़ीसर
+
+गढ़ीसर - कायलाना - फाई सागर =
+सिलीसेढ़
+
+(8)
+
+(4) सिलीसेढ़ - फाई सागर - कायलाना =
+गढ़ीसर
+
+(5) अभनुत्तरित प्रश्न
+
+कथन (A) : राजस्थान मानसूनी पवनों के प्रभाव
+क्षेत्र में होते हुए भी कम वर्षा प्राप्त करता
+है।
+
+कारण (R) : अराबली पर्वत श्रेणी की दिशा
+मानसून की अरब सागरीय शाखा के
+समानान्तर होती है |
+
+(A) और (09) दोनों सही हैं तथा (8),
+(5) की सही व्याख्या है।
+
+(A) और (8) दोनों सही हैं परन्तु (8),
+(A) की सही व्याख्या नहीं है ।
+
+(5) सही है परन्तु (8) गलत है।
+
+(A) गलत है परन्तु (R) सही है।
+
+अनुत्तरित प्रश्न
+
+qa)
+2)
+
+(3)
+(4)
+(5)
+
+निम्नलिखित में से कौन सी मृदा का प्रकार
+राजस्थान के शुष्क क्षेत्र में पाया जाता है ?
+
+Q) वर्टीसोल्स (2) इनसेप्टीसोल्स
+(3) एन्टिसोल्स (4) अल्फीसोल्स
+(5) अभुत्तरित प्रश्न
+
+राजस्थान में नदियों के जलग्रहण-क्षेत्र के अनुसार
+सही अबरोही क्रम है :
+
+Q) चम्बल -बनास -लूनी - माही
+
+(2) चम्बल -माही - बनास - लूनी
+
+(3) बनास -लूनी -चम्बल - माही
+(4) बनास -चम्बल -माही -लूनी
+(5) अनुत्तरित प्रश्न
+
+| 42.
+
+43.
+
+44.
+
+|
+|
+|
+|
+| 45.
+|
+|
+|
+|
+|
+|
+30
+
+Which one of the following is the
+correct sequence of Lakes in
+Rajasthan from East to West ?
+
+(4)_ Siliserh - Kailana - Gadisar —
+Foysagar
+
+(2) Foysagar — Siliserh - Kailana
+— Gadisar
+
+(8) Gadisar - Kailana - Foysagar
+—Siliserh
+
+(4) Siliserh — Foysagar - Kailana
+—Gadisar
+
+(5) Question not attempted
+
+Assertion (A) : Rajasthan being in
+the influence zone of monsoon
+winds receives less rainfall.
+
+Reason (R) : Aravalli ranges lie
+
+parallel to the direction of
+
+Arabian sea branch of
+
+monsoon.
+
+Both (A) and (R) are true and
+
+(R) is the correct explanation
+
+of (A).
+
+Both (A) and (R) are true but
+
+(R) is not the correct
+
+explanation of (A).
+
+(3) (A) is true but (R) is false.
+
+(4) (8) is false but (R) is true.
+
+(5) Question not attempted
+
+Which of the following soil types is
+found in the arid region of
+Rajasthan ?
+
+(7) Vertisols
+(8) Entisols
+(5)
+
+(ly
+
+(2)
+
+(2) Inceptisols
+(4). Alfisols
+Question not attempted
+
+The correct descending order of
+rivers according to catchment area
+in Rajasthan is :
+
+(2) Chambal— Banas - Luni-Mahi
+(2) Chambal - Mahi-— Banas - Luni
+(3) Banas —Luni—Chambal - Mahi
+(4) Banas —Chambal— Mahi - Luni
+(5) Question not attempted
+
+77
+
+===== SR-20 | PDF PAGE 31 | tesseract-hin+eng | 2103 chars =====
+46.
+
+77
+
+47.
+
+448.
+
+49,
+
+204 की जनगणना के अनुसार, राजस्थान के |
+औसत लिंगानुपात से अधिक लिंगानुपात वाले |
+जिलों की संख्या है - |
+qd) 8 (2), 05 |
+(3) 0 (4)
+(5) agate
+
+3
+
+जनगणना 20 के अनुसार, निम्नांकित जिलों में
+से कौन से जिले में न्यूनतम जनसंख्या थी ?
+
+(Q) राजसमंद (2) बूंदी
+
+(3) प्रतापगढ़ (4) सिरोही
+
+(5) अनुत्तरित प्रश्न
+
+“मरुस्थलीकरण' के प्रमुख कारणों से सम्बन्धित
+निम्नलिखित कथनों पर विचार कीजिए : |
+(A) उच्च तापमान व न्यून वर्षा
+(8) जनसंख्या वृद्धि
+(0) बायु प्रदूषण
+
+नीचे दिए गए कूट का उपयोग कर सही उत्तर |
+चुनिए :
+
+(0) (A), (8) तथा (0) सही हैं।
+(2) (8) तथा (0) सही हैं।
+
+(3) (5) तथा (8) सही हैं। |
+(4) केवल (8) सही है। |
+(5) अनुत्तरित प्रश्न
+
+“केन्द्रीय शुष्क क्षेत्र अनुसंधान dea’ किस वर्ष
+में स्थापित किया गया था ?
+(l)  954 (2)
+(3) 956 (4)
+(5) अभनुत्तरित प्रश्न
+
+955
+957
+
+निम्नलिखित में से किस क्षेत्र में उपोष्ण पर्वतीय वन
+
+|
+|
+|
+|
+|
+पाये जाते हैं ? |
+Q) मध्य अरावली पर्वतीय क्षेत्र |
+(2) उत्तर अरावली पर्वतीय क्षेत्र |
+(3) पश्चिम अरावली पर्वतीय क्षेत्र j
+(4) आबू पर्वतीय क्षेत्र |
+(5) अनुत्तरित प्रश्न |
+
+* थे
+
+46.
+
+47,
+
+48,
+
+49.
+
+50.
+
+According to census 20ll, the
+number of districts having sex
+ratio higher than the average sex
+ratio of Rajasthan is —
+
+(60) 8 (2) 05
+
+(3) 0 (4) 8
+
+(5) Question not attempted
+
+As per the census 20ll, which
+district of the following had the
+lowest population ?
+
+(2) Rajsamand (2) Bundi
+
+(3) Pratapgarh (4) Sirohi
+
+(5) Question not attempted
+
+Consider the following statements
+
+regarding major causes of
+
+‘Desertification’ :
+
+(A) High Temperature and Low
+rainfall
+
+(B) Population Growth
+
+(C) Air Pollution
+
+Select the correct answer using the
+
+code given below :
+
+(4) (A), (8) and (C) are correct.
+
+(2) (B) and (C) are correct.
+
+(3) (A) and (8) are correct.
+
+(4) Only (A) is correct.
+
+(5) Question not attempted
+
+In which year ‘Central Arid Zone
+
+Research Institute’ was established ?
+
+() 954 (2) 955
+
+(8) 956 (4) 957
+
+(5) Question not attempted
+
+In which of the following regions
+sub-tropical Hilly forests are found ?
+(0) Central Aravalli hills area
+
+(2) North Aravalli hills area
+
+(3) West Aravalli hills area
+
+(4) Abu hills area
+
+(5) Question not attempted
+
+===== SR-20 | PDF PAGE 32 | tesseract-hin+eng | 55 chars =====
+77
+
+3
+
+रफ कार्य के लिए स्थान / SPACE FOR ROUGH WORK
+
+32
