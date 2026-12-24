@@ -1222,21 +1222,16 @@ void main() {
         ),
       ));
 
+      // Filter to the candidate's mapped subtopic rather than scrolling a
+      // large, lazily-built topic list in the widget test.
+      await tester.enterText(find.byType(TextField), sample.subtopic);
       final mainTopic = find.text(questionBankHindiLabel(sample.topic)).first;
-      await tester.scrollUntilVisible(
-        mainTopic,
-        240,
-        scrollable: find.byType(Scrollable).first,
-      );
+      await pumpUntilFound(tester, mainTopic);
       expect(mainTopic, findsOneWidget);
       expect(find.textContaining('उपलब्ध स्रोत-आधारित प्रश्न'), findsOneWidget);
 
       final subtopic = find.text(questionBankHindiLabel(sample.subtopic)).first;
-      await tester.scrollUntilVisible(
-        subtopic,
-        240,
-        scrollable: find.byType(Scrollable).first,
-      );
+      await pumpUntilFound(tester, subtopic);
       expect(subtopic, findsOneWidget);
       await tester.tap(subtopic);
       await pumpUntilFound(tester, find.text(sample.questionTextHindi));
@@ -1301,19 +1296,14 @@ void main() {
         ),
       ));
 
+      // Filter to the candidate's mapped subtopic rather than scrolling a
+      // large, lazily-built topic list in the widget test.
+      await tester.enterText(find.byType(TextField), sample.subtopic);
       final mainTopic = find.text(questionBankHindiLabel(sample.topic)).first;
-      await tester.scrollUntilVisible(
-        mainTopic,
-        240,
-        scrollable: find.byType(Scrollable).first,
-      );
+      await pumpUntilFound(tester, mainTopic);
       expect(mainTopic, findsOneWidget);
       final subtopic = find.text(questionBankHindiLabel(sample.subtopic)).first;
-      await tester.scrollUntilVisible(
-        subtopic,
-        240,
-        scrollable: find.byType(Scrollable).first,
-      );
+      await pumpUntilFound(tester, subtopic);
       expect(subtopic, findsOneWidget);
       await tester.tap(subtopic);
       await pumpUntilFound(tester, find.text(sample.questionTextHindi));
