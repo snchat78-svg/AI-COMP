@@ -955,6 +955,10 @@
             {
               "label": "विमुक्त, घुमंतू एवं अर्ध-घुमंतू समुदाय",
               "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_dnt_nt_snt_communities"
+            },
+            {
+              "label": "राजस्थानी लिपि एवं लेखन परंपरा",
+              "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_script_and_writing_forms"
             }
           ]
         },
