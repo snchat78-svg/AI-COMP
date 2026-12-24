@@ -1,3 +1,14 @@
+## 2026-12-24 — SR-19 to SR-25 source intake started
+
+- Added the page-wise Hindi/English PDF extraction workflow in commit [bef84a0](https://github.com/snchat78-svg/AI-COMP/commit/bef84a0aaef4e62b897fa01efa32a687e6ed58be): `.github/workflows/extract-gk-20-dec-sr-19-to-25.yml`.
+- Seven expected source PDFs are present in `docs/sources`: `19. Gk .pdf`, `20. gk.pdf`, `21. gk.pdf`, `22. gk.pdf`, `23. gk.pdf`, `24. gk.pdf`, `25. gk.pdf`. Initial byte sizes from the main tree: 18,693,264; 17,481,798; 14,593,072; 2,095,865; 2,777,348; 2,064,142; 1,923,826 respectively.
+- GitHub Actions extraction run [#51577217771](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) is running. Its job has completed checkout, system PDF renderer/Hindi-English OCR installation and pinned pypdf installation; page extraction/rendering is in progress.
+- No question count, exam identity, answer key or app import is claimed yet. No question asset, production database row, verified status or quiz item was created in this intake-start checkpoint.
+- **Duplicate rule:** each paper appearance must have its own candidate ID keyed by SR number + question number. Identical/repeated questions across SR-19…SR-25 must not be deduplicated; preserve each exam/paper reference and page locator.
+- **Next:** obtain the seven-page inventory, page-wise text and rendered-image artifact; establish every paper's question-number range; inspect page images for missing/garbled questions; classify Rajasthan GK, Indian GK/GS, Hindi, English, Science and Mathematics into appropriate Hindi subject/topic/subtopic; add Hindi answers and question-specific explanations; persist assets, no-omission tracker, tests and exact next-step checkpoint on main. Keep records review-only until independent answer/transcription/topic review.
+
+---
+
 ## 2026-12-24 — SR16 Q1–Q40 visual proof and explanation quality triage
 
 - Compared all 40 SR-16 candidate Hindi stems and four options to rendered original source pages p.2–p.15; confirmed candidate page locators. All matched visually; no transcription/option correction required. Updated 40 tracker rows to visual-match status (commit [b2e1a47](https://github.com/snchat78-svg/AI-COMP/commit/b2e1a472d74b1391fc301ffa626e3f0a1789d46c)). Audit page map/proofing result is recorded in [390f85d](https://github.com/snchat78-svg/AI-COMP/commit/390f85d7a15c3243aa76ca39d5e1493d3b9c18f7).
