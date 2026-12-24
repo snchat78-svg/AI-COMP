@@ -135,8 +135,8 @@ classify_patch = r'''    def M(subject, topic, subtopic, suffix):
     # History papers need a history-specific destination, never a generic GS bucket.
     if sid in ('sr24','sr25'):
         return M("भारत सामान्य अध्ययन", "भारत का इतिहास एवं राष्ट्रीय आंदोलन", "इतिहास के विविध विषय एवं कालक्रम", "indian_history_general_topics_and_chronology")
-\'''
-if !source.includes(classify_marker):
+'''
+if classify_marker not in source:
     raise SystemExit("Classification insertion point not found")
 source = source.replace(classify_marker, classify_patch + classify_marker, 1)
 
@@ -152,5 +152,4 @@ if old_rj not in source:
     raise SystemExit("History mapping fallback point not found")
 source = source.replace(old_rj, new_rj, 1)
 implementation.write_text(source, encoding="utf-8")
-runpy.run_path(str(implementation), run_name="__main__")
 runpy.run_path(str(implementation), run_name="__main__")
