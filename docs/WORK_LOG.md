@@ -1,3 +1,18 @@
+## 2026-12-24 — SR-21 Q11-Q20 source-image batch imported
+
+- Visually checked source PDF pages 3-5 for SR-21 Q11-Q20; all Hindi stems, four substantive options and page locators match the original paper. The no-response bubble was excluded.
+- Matched provisional answers to the RPSC official model key issued 15-05-2025: **3, 2, 4, 1, 3, 1, 3, 4, 2, 1**. Model key only; final-key reconciliation remains pending.
+- Added 10 Hindi question/answer/explanation candidates with original English stems/options and exact source-page references. Consolidated asset: gk_20_dec_2026_sr21_q1_20_candidates.json; loaded into Previous Exam subject/topic/subtopic navigation.
+- Added two offline-only concepts: Bikaner painting style and Ghudla festival. Updated loader count/max question, pubspec registration, data test, widget navigation test, tracker, import audit and QA log.
+- SR19-SR25 candidate count now **815**; total offline Previous Paper candidates **2050**; English-original entries **753**; tracker still has 900 original paper appearances and 5 official-final-key deleted questions excluded.
+- All SR-21 Q1-Q20 remain NEEDS_REVIEW, candidate-only, no verified/Quiz promotion or live DB write.
+- Exact backend CI had previously exposed a stale offline-catalogue test that still expected only the older subject set; it was updated to reflect the actual five supplementary subjects and current catalogue concept count. New exact-HEAD CI is pending; no pass is claimed until it completes.
+- Visual evidence and source citations are recorded in GK_20_DEC_2026_SR19_TO_SR25_VISUAL_QA_LOG.md.
+
+**Exact resume point:** continue SR-21 Q21-Q30 from original PDF page renders. Do not repeat Q1-Q20. Verify each stem, four options and page locator, answer key, explanation and canonical mapping before importing.
+
+---
+
 ## 2026-12-24 — SR-21 identity corrected; Q1-Q10 visually verified and imported
 
 - Corrected SR-21 identity after re-reading original rendered cover image (artifact #17765181559): PTI & Librarian (Sanskrit College Education), Paper-III General Studies of Rajasthan, exam date 03-05-2025, Paper Code 40 / Booklet SPL-25. The earlier OCR-based “Secondary Education / 03-10-2025” blocker was false.
