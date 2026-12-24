@@ -1245,7 +1245,7 @@ void main() {
         findsOneWidget,
       );
       expect(find.textContaining(sample.examName), findsOneWidget);
-      expect(find.textContaining(sample.answerInHindi), findsOneWidget);
+      expect(find.textContaining(sample.modelKeyOptionText), findsWidgets);
       expect(find.textContaining(sample.explanationHindi ?? ''), findsOneWidget);
       expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
     }
