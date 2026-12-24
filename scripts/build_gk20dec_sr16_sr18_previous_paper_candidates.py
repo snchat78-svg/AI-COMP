@@ -44,7 +44,7 @@ S = {
 "key_label":"RPSC Model Answer Key dated 28-07-2026 — Group-B (reproduced copy)",
 "key_url":"https://rajasthanvacancy.in/wp-content/uploads/2026/07/RPSC-2nd-Grade-Teacher-Answer-Key-2026-GK-GROUP-B.pdf",
 "ref":"https://pyqsaarthi.com/paper/rpsc-senior-teacher-2nd-grade-gk-2025-20260713/",
-"keys":[4,3,2,1,1,1,3,2,2,1,3,2,2,1,3,1,1,4,2,3,1,4,1,1,4,2,2,4,4,3,2,2,1,3,1,2,2,1,3,2,3,2,3,3,4,1,4,3,3,1,4,3,2,1,3,3,3,3,2,1,2,1,1,4,4,2,1,3,1,2,4,1,2,2,2,3,1,4,3,3,2,4,4,2,1,3,1,2,1,2,3,2,1,4,2,3,4,1,1,2],
+"keys":[4,3,2,1,1,1,3,2,2,1,3,2,2,1,3,1,1,4,2,3,1,4,1,1,4,2,2,4,4,3,2,2,1,3,1,2,2,1,3,2,3,2,3,3,4,1,4,3,3,1,4,3,2,1,3,3,3,3,2,1,2,1,1,4,4,2,1,3,1,2,4,1,2,2,2,3,1,2,2,1,2,4,4,2,1,3,1,2,3,4,2,1,3,3,1,3,2,1,1,2],
 "pages":[(1,3,2),(4,6,3),(7,9,4),(10,12,5),(13,14,6),(15,18,7),(19,21,8),(22,24,9),(25,29,10),(30,34,11),(35,37,12),(38,41,13),(42,43,14),(44,45,15),(46,49,16),(50,53,17),(54,58,18),(59,62,19),(63,66,20),(67,71,21),(72,74,22),(75,77,23),(78,80,24),(81,83,25),(84,86,26),(87,89,27),(90,92,28),(93,95,29),(96,98,30),(99,100,31)]
 },
 "sr18": {
@@ -119,6 +119,12 @@ def explanation(stem, answer, number, sid):
     return f"सही उत्तर {answer} है। प्रश्न में पूछा गया तथ्य/अवधारणा इसी विकल्प से मेल खाती है; संबंधित परिभाषा और उसके प्रयोग को साथ में समझें।"
 
 def build():
+    taxonomy.NEW_TAXONOMY.setdefault("शैक्षिक मनोविज्ञान", {}).setdefault(
+        "स्वरूप एवं आधार", []
+    ).append(("शिक्षा मनोविज्ञान की प्रकृति एवं विशेषताएँ", "educational_psychology_nature_and_scope"))
+    taxonomy.NEW_TAXONOMY.setdefault("शैक्षिक मनोविज्ञान", {}).setdefault(
+        "जीवन एवं करियर कौशल", []
+    ).append(("21वीं सदी के कौशल", "educational_psychology_21st_century_skills"))
     taxonomy.ensure_taxonomy()
     catalogue = json.loads((BANK/"rajasthan_offline_catalogue.json").read_text(encoding="utf-8"))
     concepts = {sub["concept_id"] for subject in catalogue["subjects"] for group in subject["topic_groups"] for sub in group["subtopics"]}
@@ -134,9 +140,39 @@ def build():
             key = meta["keys"][qn-1]
             if row["answer"] != key:
                 raise RuntimeError(f"{sid} Q{qn}: reference answer {row['answer']} != RPSC key {key}")
-            subject, topic, subtopic, concept = taxonomy.map_question("other", qn, row["stem"])
-            if sid == "sr18" and 54 <= qn <= 63:
-                subject,topic,subtopic,concept = ("भारत सामान्य अध्ययन","समसामयिक घटनाएँ एवं विविध","तर्कशक्ति एवं गणितीय अभियोग्यता",taxonomy.C("indian_reasoning_quantitative"))
+            if sid == "sr17" and 81 <= qn <= 100:
+                psych = {
+                    81: ("प्रेरणा, संवेग एवं नैतिक विकास", "प्रेरणा एवं अभिप्रेरक", "educational_psychology_motivation"),
+                    82: ("बुद्धि, सृजनात्मकता एवं व्यक्तित्व", "व्यक्तित्व एवं व्यक्तित्व सिद्धांत", "educational_psychology_personality"),
+                    83: ("अधिगम एवं विकास", "अधिगम सिद्धांत एवं रचनावाद", "educational_psychology_learning_theories"),
+                    84: ("अधिगम एवं विकास", "अधिगम आवश्यकताएँ एवं कक्षा-अनुप्रयोग", "educational_psychology_classroom_learning"),
+                    85: ("बुद्धि, सृजनात्मकता एवं व्यक्तित्व", "बुद्धि एवं बहुबुद्धि सिद्धांत", "educational_psychology_intelligence"),
+                    86: ("अधिगम एवं विकास", "अधिगम आवश्यकताएँ एवं कक्षा-अनुप्रयोग", "educational_psychology_classroom_learning"),
+                    87: ("अधिगम एवं विकास", "बाल विकास एवं विकासात्मक सिद्धांत", "educational_psychology_child_development"),
+                    88: ("अधिगम एवं विकास", "अधिगम सिद्धांत एवं रचनावाद", "educational_psychology_learning_theories"),
+                    89: ("बुद्धि, सृजनात्मकता एवं व्यक्तित्व", "व्यक्तित्व एवं व्यक्तित्व सिद्धांत", "educational_psychology_personality"),
+                    90: ("बुद्धि, सृजनात्मकता एवं व्यक्तित्व", "सृजनात्मकता एवं नवाचार", "educational_psychology_creativity"),
+                    91: ("जीवन एवं करियर कौशल", "21वीं सदी के कौशल", "educational_psychology_21st_century_skills"),
+                    92: ("अधिगम एवं विकास", "अधिगम सिद्धांत एवं रचनावाद", "educational_psychology_learning_theories"),
+                    93: ("प्रेरणा, संवेग एवं नैतिक विकास", "संवेग एवं संवेगात्मक बुद्धिमत्ता", "educational_psychology_emotions"),
+                    94: ("अधिगम एवं विकास", "अधिगम सिद्धांत एवं रचनावाद", "educational_psychology_learning_theories"),
+                    95: ("अधिगम एवं विकास", "अधिगम आवश्यकताएँ एवं कक्षा-अनुप्रयोग", "educational_psychology_classroom_learning"),
+                    96: ("स्वरूप एवं आधार", "शिक्षा मनोविज्ञान की प्रकृति एवं विशेषताएँ", "educational_psychology_nature_and_scope"),
+                    97: ("बुद्धि, सृजनात्मकता एवं व्यक्तित्व", "बुद्धि एवं बहुबुद्धि सिद्धांत", "educational_psychology_intelligence"),
+                    98: ("अधिगम एवं विकास", "बाल विकास एवं विकासात्मक सिद्धांत", "educational_psychology_child_development"),
+                    99: ("अधिगम एवं विकास", "अधिगम आवश्यकताएँ एवं कक्षा-अनुप्रयोग", "educational_psychology_classroom_learning"),
+                    100: ("प्रेरणा, संवेग एवं नैतिक विकास", "प्रेरणा एवं अभिप्रेरक", "educational_psychology_motivation"),
+                }[qn]
+                subject, topic, subtopic = "शैक्षिक मनोविज्ञान", psych[0], psych[1]
+                concept = taxonomy.C(psych[2])
+            elif sid == "sr18" and 54 <= qn <= 61:
+                subject, topic, subtopic, concept = ("भारत सामान्य अध्ययन", "समसामयिक घटनाएँ एवं विविध", "तर्कशक्ति एवं गणितीय अभियोग्यता", taxonomy.C("indian_reasoning_quantitative"))
+            elif sid == "sr18" and qn == 63:
+                subject, topic, subtopic, concept = ("भारत सामान्य अध्ययन", "समसामयिक घटनाएँ एवं विविध", "तर्कशक्ति एवं गणितीय अभियोग्यता", taxonomy.C("indian_reasoning_quantitative"))
+            elif sid == "sr18" and qn == 62:
+                subject, topic, subtopic, concept = ("राजस्थान कला एवं संस्कृति", "चित्रकला एवं हस्तशिल्प", "राजस्थान की चित्रकलाएँ एवं कलाकार", taxonomy.C("rajasthan_art_and_culture_painting_and_handicrafts_other_painting_styles"))
+            else:
+                subject, topic, subtopic, concept = taxonomy.map_question("other", qn, row["stem"])
             if concept not in concepts:
                 raise RuntimeError(f"{sid} Q{qn}: unmapped/non-catalogue concept {concept}")
             answer_text = row["options"][key-1]["text"]
