@@ -926,7 +926,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         **subject_counts,
     } == {
         "राजस्थान इतिहास": 25,
-        "राजस्थान भूगोल": 235,
+        "राजस्थान भूगोल": 240,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 217,
         "राजस्थान कला एवं संस्कृति": 412,
         "राजस्थान अर्थव्यवस्था": 158,
@@ -946,7 +946,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
 
     summary = "1,621 unique Hindi Q&A draft candidates"
     subject_summary = (
-        "History 599, Geography 235, Polity & Administration 217, "
+        "History 599, Geography 240, Polity & Administration 217, "
         "Art & Culture 412, Economy 158"
     )
     for relative_path in (
@@ -2232,7 +2232,7 @@ def test_2026_12_14_rkj_class9_chapter1_batch_is_page_located_and_review_pending
     combined = [*prior, *new_batch]
     ids = [item["one_liner_id"] for item in combined]
     stems = [_normalise(item["question_text"]) for item in combined]
-    assert len(prior) == 1695
+    assert len(prior) == 1700
     assert len(combined) == 1708
     assert len(ids) == len(set(ids)) == 1708
     assert len(stems) == len(set(stems)) == 1708

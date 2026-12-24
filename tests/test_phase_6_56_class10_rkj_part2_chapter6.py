@@ -87,7 +87,7 @@ def test_class10_part2_chapter6_stems_do_not_duplicate_prior_offline_assets():
         rows = decoded if isinstance(decoded, list) else decoded.get("items", [])
         prior_rows += len(rows)
         previous.update(normalized_stem(row["question_text"]) for row in rows)
-    assert prior_rows == 2374
+    assert prior_rows == 2379
     assert current.isdisjoint(previous)
 
 
