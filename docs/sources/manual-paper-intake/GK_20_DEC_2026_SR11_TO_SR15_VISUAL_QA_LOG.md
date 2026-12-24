@@ -281,9 +281,23 @@
 **Review boundary:** SR-14 Q31–Q40 stems/options/pages are visually matched, model-key numbers match, and Q33 has direct official statistical backing. The RPSC final answer key and independent reviewer/topic approval are still pending for the entire SR-14 set.
 
 
+
+
+## Completed batch: SR-14 GK Q41–Q50 — source-page visual QA (24 December 2026)
+
+- Recovered and inspected the existing page-render artifact **#17637517528** (gk-20-dec-sr-11-to-15-page-extraction, run [#51273948112](https://github.com/snchat78-svg/AI-COMP/actions/runs/51273948112)); it was still available and had not expired. No unsupported screenshot endpoint or mirror was used.
+- Visually compared the Hindi stems and four substantive answer options against the original SR-14 scan: **Q41 p.15; Q42–Q45 p.16; Q46–Q49 p.17; Q50 p.18**. All ten page locators, question numbers, Hindi stems and four option texts match the rendered source pages. The printed fifth “अनुत्तरित प्रश्न” marker is not treated as a fifth content option. No transcription correction was required.
+- Added primary/reference sources to the Hindi explanations for Q41 (Constitution Articles 64–65), Q42 (India Code 2023 Act s.7), Q43 (MEA original Nehru–Liaquat Agreement), Q44 (PIB UPI launch and India–Sri Lanka DPI cooperation), Q45 (official Constitution Article 139), Q48 (IGNOU development principles), Q49 (Quad Foreign Ministers' Joint Statement) and Q50 (NCBI Kohlberg overview). Q46–Q47 remain limited to the current answer/explanation draft; no unsupported independent theory claim was added.
+- Candidate metadata still records RPSC's **30-07-2026 MODEL** key, not a final key. The official model-key PDF URL was attempted again in this run but was inaccessible through the supported web retrieval route; this run therefore does **not** claim a fresh key re-fetch or final-key reconciliation. Previously recorded model-key option values are preserved: **1,2,1,2,3,2,2,3,4,2**.
+- Added tests/test_sr14_q41_q50_page_qa.py to guard the ten contiguous question IDs, exact source PDF pages, model-key option sequence as currently recorded, existing concept mappings, four Hindi options, source digest, and all NEEDS_REVIEW / no-live-write / not-in-learner-PYQ restrictions.
+- All ten candidates remain NEEDS_REVIEW; topic mappings remain pending independent review; answer-key final reconciliation and human proofreading remain pending. No production DB write, migration, reviewer credential, verified-history promotion, Quiz promotion or learner Previous Exam publication occurred.
+- Rajasthan five-subject/41-topic/244-concept hierarchy and Rajasthan one-liner coverage MD/CSV were not changed: this is a separate SR-14 national-GK paper-candidate audit, not a Rajasthan coverage-library increment.
+
+**Next exact action:** continue **SR-14 GK Q51–Q60** from the preserved page renders, using pages 18–20 as indicated by the tracker (confirm each locator), and keep the same model-key/final-key/reviewer gates.
+
 ## Ordered continuation
 
-1. Continue with the next untouched common-set block, **SR-14 GK Q41–Q50**, using original-page renders. Do not revisit Q1–Q20 unless a new concrete discrepancy is found.
+1. Continue with the next untouched block, **SR-14 GK Q51–Q60**, using original-page renders. Do not revisit Q1–Q50 unless a new concrete discrepancy is found.
 2. Continue Q21–Q40 for the same three papers; preserve each paper's own PDF page locator and answer-key identity even where the question pages are shared.
 3. Then visually inspect SR-13 Q1–Q100 and SR-14 Q1–Q100 in sequential blocks. Keep SR-13 Q31 and Q88 excluded because the official final key deleted them.
 4. Reconcile each paper's official answer key independently. SR-14 currently has a model key, not a final key.
