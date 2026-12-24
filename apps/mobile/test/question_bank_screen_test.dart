@@ -1321,7 +1321,7 @@ void main() {
 
 
   testWidgets(
-      'SR-21 Q1-Q10 candidates open under their mapped Previous Exam topics and subtopics',
+      'SR-21 Q1-Q20 candidates open under their mapped Previous Exam topics and subtopics',
       (tester) async {
     LocalPreviousPaperCandidates.resetForTests();
     addTearDown(LocalPreviousPaperCandidates.resetForTests);
@@ -1330,6 +1330,14 @@ void main() {
       candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q002'),
       candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q003'),
       candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q006'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q011'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q012'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q013'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q014'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q016'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q018'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q019'),
+      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q020'),
     ];
     final mock = MockClient((request) async {
       if (request.url.path.endsWith('/question-bank/topics') ||
