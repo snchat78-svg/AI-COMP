@@ -1,3 +1,16 @@
+## 2026-12-24 — SR16 Q1–Q40 page-image review and Flutter CI repair
+
+- Fixed `local_previous_paper_candidates_test.dart`: Senior Teacher aggregate expectation 300 → 400 (SR-17 adds 100 candidates). Commit [87ffad1](https://github.com/snchat78-svg/AI-COMP/commit/87ffad1f70f454f527216cf618ee7703287fc403).
+- Fixed the SR-11–SR-15 and SR-16–SR-18 Previous Exam route widget tests to search for the selected subtopic instead of repeatedly scrolling the large lazy list. Test-only change; commit [2d5e2ee](https://github.com/snchat78-svg/AI-COMP/commit/2d5e2ee162c3d1dd1600d08325634244ecd1f228).
+- Backend workflow [#51531395223](https://github.com/snchat78-svg/AI-COMP/actions/runs/51531395223) passed pytest and API container build on the code/test head. Flutter [#51531395230](https://github.com/snchat78-svg/AI-COMP/actions/runs/51531395230) has Dart analysis passed, but mobile tests remained in progress at the latest check; release APK/test artifact steps were pending. Firebase distributable configuration gate was skipped, so no distributable APK is claimed.
+- Inspected rendered SR-16 original paper pages p.2–p.15 from artifact #17741757643 and compared all 40 Hindi stems, four-option sets and page locators with the candidate JSON. All 40 matched visually; p.1 is cover/instructions and p.16 blank. No transcription correction was needed.
+- Updated all 40 SR-16 rows in `GK_20_DEC_2026_SR16_TO_SR18_QUESTION_TRACKER.csv` to `PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; HUMAN_FACT_AND_EXPLANATION_REVIEW_PENDING`, commit [b2e1a47](https://github.com/snchat78-svg/AI-COMP/commit/b2e1a472d74b1391fc301ffa626e3f0a1789d46c). Audit and source flags updated in [390f85d](https://github.com/snchat78-svg/AI-COMP/commit/390f85d7a15c3243aa76ca39d5e1493d3b9c18f7).
+- Q6 Jaipur/Ajmer secondary-source conflict and Q8 Khadlai Ashram statements remain unresolved for content approval; generic draft explanations and taxonomy mapping require additional review. Q1–Q40 still all `NEEDS_REVIEW`.
+- No production database write, VERIFIED/Quiz promotion or schema migration.
+
+**NEXT:** independently review SR-16 Q1–Q40 facts, explanations and mapped topic/subtopic; resolve Q6 and Q8 using stronger sources. Then proceed sequentially to SR-17 Q1–Q100 image proofreading. First recheck Flutter run #51531395230; do not report APK success until release build, verification and upload finish.
+
+---
 ## 2026-12-24 — SR16–SR18: 240 Hindi Previous Paper candidates topic-mapped
 
 - Source PDFs inspected and extracted page by page. Source identity and hashes are recorded in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_IMPORT_AUDIT.md`; extraction text, source manifest, per-page index and rendered-image artifact are preserved under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR16_TO_SR18/`.
