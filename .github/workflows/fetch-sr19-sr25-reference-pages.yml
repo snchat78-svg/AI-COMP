@@ -14,7 +14,7 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -41,56 +41,68 @@ jobs:
               "sr24_assistant_prof_history_ii.html": "https://www.yourmocktest.com/pyq/uppsc-assistant-professor/rpsc-assistant-professor-12th-sept-2024-history-paper-2-previous-year-paper",
               "sr25_assistant_prof_history_i.html": "https://www.yourmocktest.com/pyq/uppsc-assistant-professor/rpsc-assistant-professor-12th-sept-2024-history-paper-1-previous-year-paper",
           }
+          pdf_refs = {
+              "sr20_rpsc_model_key.pdf": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3E912BB9-735C-4B1F-B58C-92E8F2C829C8.pdf",
+              "sr21_related_sanskrit_model_key.pdf": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+              "sr22_rpsc_final_key.pdf": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/85D50212-3DCD-4CB5-B3C4-AD49E0FFA34E.pdf",
+              "sr23_rpsc_final_key.pdf": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8F659D53-B8DD-47BE-8CA6-E56AA1A9BE05.pdf",
+          }
           out = Path("reference-pages")
           out.mkdir(exist_ok=True)
           headers = {
               "User-Agent": "Mozilla/5.0 (compatible; AI-COMP paper-source cross-check/1.0)",
               "Accept-Language": "hi,en-US,en;q=0.9",
           }
+          session = requests.Session()
           def fetch(item):
               name, url = item
               last = None
               for attempt in range(3):
                   try:
-                      response = requests.get(url, timeout=50, headers=headers)
+                      response = session.get(url, timeout=60, headers=headers)
                       response.raise_for_status()
                       body = response.content
                       (out / name).write_bytes(body)
-                      return {"file":name,"url":url,"status":response.status_code,"bytes":len(body),
+                      result={"file":name,"url":url,"status":response.status_code,"bytes":len(body),
                               "sha256":hashlib.sha256(body).hexdigest(),"content_type":response.headers.get("content-type")}
+                      print(result)
+                      return result
                   except Exception as exc:
                       last = str(exc)
                       time.sleep(2 ** attempt)
-              return {"file":name,"url":url,"error":last}
+              result={"file":name,"url":url,"error":last}
+              print(result)
+              return result
           meta=[]
-          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-              for result in pool.map(fetch, refs.items()):
-                  meta.append(result)
-                  print(result)
-          # Fetch SR-21 individual question pages Q11-Q100.
-          sr21 = out / "sr21_pti_librarian_rise.html"
-          if sr21.exists():
-              soup = BeautifulSoup(sr21.read_text(encoding="utf-8", errors="replace"), "html.parser")
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+              meta.extend(pool.map(fetch,refs.items()))
+              meta.extend(pool.map(fetch,pdf_refs.items()))
+          # UnlockIAS has one canonical detail page per question; fetch all 150.
+          unlock = out / "sr23_ras_pre_unlockias_hindi.html"
+          if unlock.exists():
+              soup=BeautifulSoup(unlock.read_text(encoding="utf-8",errors="replace"),"html.parser")
               links={}
-              for node in soup.select(".pq-ql"):
-                  text=node.get_text(" ",strip=True)
-                  m=re.search(r"Q\.?\s*(\d+)",text,re.I)
-                  a=node.find("a",href=True)
-                  if m and a:
-                      qn=int(m.group(1))
-                      links[qn]=urljoin("https://risecivils.com",a["href"])
+              base="https://www.unlockias.in"
+              for a in soup.find_all("a",href=True):
+                  href=a["href"]
+                  if "/ras-2024-prelims-question-paper-hindi/q" not in href:
+                      continue
+                  label=a.get_text(" ",strip=True)
+                  m=re.search(r"(?:प्र\.?|Q\.?|Question\s*)\s*(\d+)",label,re.I)
+                  if m:
+                      links[int(m.group(1))]=urljoin(base,href)
+              print(f"UnlockIAS question detail links discovered: {len(links)}")
               def fetch_q(item):
                   qn,url=item
-                  result=fetch((f"sr21_q{qn:03d}.html",url))
+                  result=fetch((f"sr23_q{qn:03d}.html",url))
                   result["question_number"]=qn
                   return result
-              with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-                  qmeta=list(pool.map(fetch_q,sorted(links.items())))
-              meta.extend(qmeta)
-              print(f"SR-21 individual reference pages fetched: {len(qmeta)}")
+              with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+                  meta.extend(pool.map(fetch_q,sorted(links.items())))
           (out / "manifest.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
-          if any("error" in item for item in meta):
-              raise SystemExit("One or more reference pages could not be downloaded.")
+          failures=[x for x in meta if "error" in x]
+          if failures:
+              raise SystemExit(f"{len(failures)} reference downloads failed.")
           PY
       - name: Upload temporary reference snapshots for parser validation
         uses: actions/upload-artifact@v4
