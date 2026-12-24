@@ -1,3 +1,12 @@
+## 2026-12-24 — SR16–SR18 source intake and extraction checkpoint
+
+- Identified three uploaded source PDFs in `docs/sources`: SR-16 (11,604,816 bytes; Git blob `3fde208265c85b1828eb2956031c8e9b3b6b0345`), SR-17 (19,736,000 bytes; blob `64d56e2a816f6d56948f81127a6f0731180a0083`), SR-18 (24,445,491 bytes; blob `125f47f33f3ab548e007304dbb276bdea466fe9d`).
+- Added a page-wise extractor and GitHub Actions workflow. First extraction run [#51522300017](https://github.com/snchat78-svg/AI-COMP/actions/runs/51522300017) is processing the PDFs; corrected-script fallback run [#51522523257](https://github.com/snchat78-svg/AI-COMP/actions/runs/51522523257) is pending. No PDF page/question counts or exam identities are claimed yet.
+- Durable audit created: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_IMPORT_AUDIT.md`. All three sources, job IDs, the exact current stopping point and ordered next steps are recorded there.
+- No question, answer, explanation, canonical mapping, app candidate asset or production DB row has been imported in this intake checkpoint. Await source text/page renders; preserve original-paper page locator, separate paper appearances, and NEEDS_REVIEW status.
+
+**NEXT ACTION:** inspect the successful extraction manifest/page text and every rendered source page; establish paper identity and complete question-number inventory; then build the no-omission tracker and review-only app assets. Do not guess question counts or answer keys.
+
 ## 2026-12-24 — SR11–SR15 Previous Exam review-status clarity
 
 - UI copy commit: [c0a2618ab54a25d128d9d7bf616b558df64fef12](https://github.com/snchat78-svg/AI-COMP/commit/c0a2618ab54a25d128d9d7bf616b558df64fef12). The Previous Exam subject/topic screen now explicitly explains that source-based items are visible as **समीक्षा लंबित** and must not be treated as verified or Quiz-eligible until independent topic review and any required final-key reconciliation are complete.
