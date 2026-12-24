@@ -8,6 +8,7 @@ on:
     paths:
       - "scripts/build_sr19_sr25_previous_paper_candidates.py"
       - "scripts/build_sr19_sr25_previous_paper_candidates_impl.py"
+      - "scripts/sr19_sr25_payload/**"
       - ".github/workflows/build-sr19-sr25-previous-paper-candidates.yml"
       - "docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25/**"
       - "docs/sources/19. Gk .pdf"
@@ -112,6 +113,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scripts/build_sr19_sr25_previous_paper_candidates.py
           git add scripts/build_sr19_sr25_previous_paper_candidates_impl.py
+          git add scripts/sr19_sr25_payload/
           git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr19_q1_100_candidates.json
           git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr20_q1_150_candidates.json
           git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr22_q1_100_candidates.json
