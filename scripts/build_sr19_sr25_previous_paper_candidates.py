@@ -42,7 +42,7 @@ source = source.replace(tax_marker, tax_patch + tax_marker, 1)
 
 # Add targeted, deterministic mappings for common Rajasthan/Indian GS, PR and pedagogy concepts.
 classify_marker = "    if sid in ('sr24','sr25'):\\n"
-classify_patch = r\'''    def M(subject, topic, subtopic, suffix):
+classify_patch = r'''    def M(subject, topic, subtopic, suffix):
         return (subject, topic, subtopic, 'catalog.' + suffix)
 
     # Rajasthan arts, society and administration.
