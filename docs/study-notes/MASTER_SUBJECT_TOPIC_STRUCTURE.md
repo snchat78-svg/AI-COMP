@@ -1,3 +1,5 @@
+Subject totals (2026-12-24 snapshot): History 599, Geography 240, Polity & Administration 217, Art & Culture 412, Economy 158.
+
 # मास्टर विषय–टॉपिक–उपविषय संरचना — RBSE full-book increment 2026-12-13
 
 Historical core-bundle baseline: 1,621 unique Hindi Q&A draft candidates — History 599, Geography 235, Polity & Administration 217, Art & Culture 412, Economy 158.
