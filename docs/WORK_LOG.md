@@ -1,3 +1,13 @@
+## 2026-12-24 — SR11–SR15 topic/subtopic navigation regression
+
+- Starting main HEAD: `70f711143449c71b3507463b70fbe3291071d705`; test-only commit: [bd6ff9118847f8a535aec74923eff6b543886b73](https://github.com/snchat78-svg/AI-COMP/commit/bd6ff9118847f8a535aec74923eff6b543886b73).
+- Confirmed the app already wires local SR-11, SR-12, SR-13, SR-14 and SR-15 candidate assets into `LocalPreviousPaperCandidates`. `PreviousExamSubjectsScreen` merges local candidate subjects; `QuestionBankScreen(previousPapersOnly: true)` builds the chapter/subtopic list from canonical subject/topic/subtopic fields; the detail view filters candidates by canonical `concept_id` (including declared related concept IDs) and renders the Hindi question, four options, provisional/final-key boundary, answer and explanation in a visibly review-pending card.
+- Added a Flutter widget regression test using actual asset records SR-11 Q1, SR-12 Q1, SR-13 Q14, SR-14 Q4 and SR-15 Q1. It opens each candidate through its mapped subject → topic → subtopic route and asserts the paper-specific candidate card, Hindi answer and explanation appear; it also asserts the item is not presented as a verified answer.
+- Exact-HEAD checks are running on the test commit: Flutter mobile workflow [#51509414236](https://github.com/snchat78-svg/AI-COMP/actions/runs/51509414236) and backend workflow [#51509414240](https://github.com/snchat78-svg/AI-COMP/actions/runs/51509414240). No pass/fail or APK artifact is claimed until those runs finish.
+- Scope was deliberately limited to navigation regression coverage. The 318 SR-11–SR-15 source-paper appearances remain `NEEDS_REVIEW` and candidate-only; no answer-key approval, independent human review, VERIFIED/Previous Exam publication, quiz admission, live database write or migration was performed.
+
+**NEXT ACTION:** verify both exact-HEAD Actions runs. If the new widget test fails, fix only the failing navigation/assertion and rerun. Once Flutter analysis/tests and the release build are confirmed, record the exact artifact/commit. Keep Phase 6.56 active and do not use Phase 6.57 taxonomy migration as a shortcut around the independent-review gate.
+
 ## 2026-12-24 — Batch 28 exact-HEAD CI diagnosis and Flutter retry
 
 - Reconciled current main HEAD `f3b6ca946fc88a37858929f0a74ca67a41547f33`; the previous Batch 28 increment is already present. Open PRs #129, #145 and #146 were inspected for awareness only; no branch or PR lane was created.
