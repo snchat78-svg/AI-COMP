@@ -1,0 +1,50 @@
+# GK 20 Dec 2026 — SR-19 to SR-25 import audit
+
+## Extraction result
+
+The page-wise extraction workflow [#51577217771](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) completed successfully. It rendered all pages, selected embedded text or Hindi-English Tesseract OCR page by page, uploaded the page-image artifact, and persisted the OCR text and manifest on `main`.
+
+- Rendered pages: **216** (32 + 32 + 24 + 24 + 40 + 32 + 32).
+- Source artifact: [gk-20-dec-sr-19-to-25-page-extraction, artifact #17765181559](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771).
+- Persistent OCR: `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25/`.
+- Manifest SHA-256 values are listed below. OCR is a transcription candidate; it is not independent page-image proof or fact approval.
+
+## Paper inventory
+
+| ID | Cover identity / subject | Booklet / paper code | Pages | Expected questions | Source file | Source SHA-256 |
+|---|---|---:|---:|---:|---|---|
+| SR-19 | School Lecturer & Coach (Secondary Education Department) Group Exam 2024 — Paper-I GK; cover records exam date 03-07-2025 | CSL-25 / OC | 32 | 100 | `docs/sources/19. Gk .pdf` | `58d24cec2c3e8242b336ba11f4c923d5d7dc0660507952afd5c9a59e24c7dbbd` |
+| SR-20 | Public Relations Officer (Information & Public Relations Department) Competitive Exam 2024 — GK & Concerned Subject; exam 17-05-2025 | IRP-25 / 77 | 32 | 150 | `docs/sources/20. gk.pdf` | `bc941b60346415d19a1f740e19e58bc984a871f355a1e3c7e79a487570f6c47d` |
+| SR-21 | PTI & Librarian (Secondary Education Department) Exam 2024 — Paper-III, General Studies of Rajasthan; cover handwriting records 03-10-2025 | SPL-25 / 40 | 24 | 100 | `docs/sources/21. gk.pdf` | `b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe` |
+| SR-22 | Librarian Grade-II (School Education) Competitive Exam 2024 — Paper-I GK; exam 16-02-2025 | GSL-25 / 25 | 24 | 100 | `docs/sources/22. gk.pdf` | `ce854488d157d848dafa844b428ed08e21fd241f190a5f7d77fd25d956dd8c40` |
+| SR-23 | Rajasthan State & Subordinate Services Combined (Pre.) Competitive Exam 2024 — GK & GS; exam 02-02-2025 | ASR-24 / 00 | 40 | 150 | `docs/sources/23. gk.pdf` | `bc8b5030962d6c8b37a66dd88949005572133fb5e6061c4a7c05528a009aebf9` |
+| SR-24 | Assistant Professor (College Education Department) Exam 2024 — Paper-II History-II; cover records 12-09-2024 | PAS-24 / 16 | 32 | 150 | `docs/sources/24. gk.pdf` | `3fe0b76ea11a26f521947dabd81204de50a1d24cbac6e948a1f5e250bc6989f0` |
+| SR-25 | Assistant Professor (College Education Department) Exam 2024 — Paper-I History-I; cover records 12-09-2024 | PAS-24 / 15 | 32 | 150 | `docs/sources/25. gk.pdf` | `33b315d6b05606102fc30c83ad723f8d80b0e9d330d4d36a8c96c58e25e5cdfb` |
+
+**Inventory total: 900 paper appearances** (100 + 150 + 100 + 100 + 150 + 150 + 150). The 900 count is the printed booklet count from the seven cover pages, not an estimate from OCR.
+
+## Answer / explanation sources identified
+
+- SR-19: TopKaro page for School Lecturer Paper-I 2024 Group-C reports all 100 questions, explanations and RPSC final key dated 27-02-2026: https://topkaro.com/rpsc/school-lecturer/previous-year-papers/2024-group-c
+- SR-20: PYQ Saarthi PRO 2024 page reports 150 questions and explanations; exam date 17-05-2025. The RPSC official model answer key is dated 26-05-2025: https://pyqsaarthi.com/paper/rpsc-public-relation-officer-g-k-and-concerned-subject-2024/ ; official key: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3E912BB9-735C-4B1F-B58C-92E8F2C829C8.pdf
+- SR-21: RISE Civil Services has a 100-question Librarian & PTI Rajasthan GS paper with key/explanations and the first question matches the uploaded scan. Its page title identifies a Sanskrit College sitting (03-05-2025), while the uploaded booklet cover identifies PTI & Librarian Secondary Education and handwritten date 03-10-2025. Use it only as a question/answer cross-check until the paper identity/key provenance is reconciled: https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/en/
+- SR-22: PYQ Saarthi has all 100 questions/explanations; RPSC final answer key published 11-08-2025: https://pyqsaarthi.com/paper/rpsc-librarian-grade-ii-g-k-paper-i-2024/ ; official final key: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/85D50212-3DCD-4CB5-B3C4-AD49E0FFA34E.pdf
+- SR-23: GovtExamKit provides a retyped 150-question paper and official-answer-key references: https://govtexamkit.com/exams/rj-ras/papers/rpsc-ras-2024-pre/ ; paper PDF: https://rajras.in/wp-content/uploads/2025/10/RAS-Pre-Paper-2024.pdf
+- SR-24: YourMockTest page matches uploaded Paper-II History-II Q1 and provides bilingual questions, answers and explanations for 150 questions: https://www.yourmocktest.com/pyq/uppsc-assistant-professor/rpsc-assistant-professor-12th-sept-2024-history-paper-2-previous-year-paper
+- SR-25: YourMockTest page matches uploaded Paper-I History-I Q1 and provides bilingual questions, answers and explanations for 150 questions: https://www.yourmocktest.com/pyq/uppsc-assistant-professor/rpsc-assistant-professor-12th-sept-2024-history-paper-1-previous-year-paper
+
+## Import rules and quality gates
+
+1. Create 900 unique IDs using `GK20DEC26-SR-19-Q001` … `GK20DEC26-SR-25-Q150` as appropriate. Never deduplicate across papers: repeated stems retain separate paper references and source page locators.
+2. Preserve all actual four answer choices in Hindi; preserve source English stem/options when present. Never treat the fifth “Question not attempted” bubble as a content answer choice.
+3. Map each question to the appropriate Hindi subject → topic → subtopic. Expected domains include Rajasthan history/geography/polity/economy/culture; Indian history/polity/geography/economy/environment/science; Mathematics/reasoning; Hindi; English; and specialist subjects including Public Relations/Journalism and History.
+4. Store Hindi answer and an explanation that actually explains the relevant fact, rule, formula, event, author, text or concept. Do not populate a batch with empty or generic filler explanations.
+5. Keep model/final key provenance explicit. Deleted/withdrawn/ambiguous key entries must remain flagged and must not be guessed.
+6. Each candidate remains `NEEDS_REVIEW` and outside verified history/Quiz until transcription, answer and taxonomy review is complete. No live database write or taxonomy migration is authorized by this import.
+7. Before considering a paper complete, verify question-number continuity against its cover count, compare OCR stems/options with rendered source pages, validate source refs/page locators, and test that the local Previous Exam topic/subtopic route displays each record.
+
+## Exact current stopping point
+
+- Extraction is complete and all 900 cover-listed appearances are inventoried.
+- No SR-19…SR-25 candidate assets or app loader entries have been created yet.
+- **Next implementation:** begin with SR-19 Q1–Q100, using TopKaro + RPSC final key; then proceed SR-20 Q1–Q150, SR-21 Q1–Q100, SR-22 Q1–Q100, SR-23 Q1–Q150, SR-24 Q1–Q150 and SR-25 Q1–Q150. Persist each completed verified batch, not all at the end.
