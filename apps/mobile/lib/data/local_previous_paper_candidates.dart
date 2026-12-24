@@ -194,6 +194,12 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr12_q1_40_candidates.json';
   static const String _sr15GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr15_q1_40_candidates.json';
+  static const String _sr16GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr16_q1_40_candidates.json';
+  static const String _sr17GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr17_q1_100_candidates.json';
+  static const String _sr18GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr18_q1_100_candidates.json';
   static const String _sr13GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr13_q1_100_candidates.json';
   static const String _sr14GkAssetPath =
@@ -404,6 +410,35 @@ class LocalPreviousPaperCandidates {
       expectedCount: 100,
       expectedMaxQuestionNumber: 100,
       answerKeyStatus: 'RPSC_MODEL_ANSWER_KEY_2026-07-30',
+    );
+
+
+    final sr16GkRows = await _readSeriesGkAsset(
+      _sr16GkAssetPath,
+      sourceId: 'SR-16',
+      examName: 'RPSC Agriculture Department Exam 2024 — General Knowledge (Paper-I)',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/16.',
+      expectedCount: 40,
+      expectedMaxQuestionNumber: 40,
+      answerKeyStatus: 'RPSC_MODEL_ANSWER_KEY_2025-12-09',
+    );
+    final sr17GkRows = await _readSeriesGkAsset(
+      _sr17GkAssetPath,
+      sourceId: 'SR-17',
+      examName: 'RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — General Knowledge Group-B',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/17.',
+      expectedCount: 100,
+      expectedMaxQuestionNumber: 100,
+      answerKeyStatus: 'RPSC_MODEL_ANSWER_KEY_2026-07-28_GROUP_B_REPRODUCED_COPY',
+    );
+    final sr18GkRows = await _readSeriesGkAsset(
+      _sr18GkAssetPath,
+      sourceId: 'SR-18',
+      examName: 'RPSC Sub-Inspector / Platoon Commander Combined Competitive Examination 2025 — GK & GS Paper-II',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/18.',
+      expectedCount: 100,
+      expectedMaxQuestionNumber: 100,
+      answerKeyStatus: 'RPSC_MODEL_ANSWER_KEY_2026-04-07_REPRODUCED_COPY',
     );
 
     final sr8SubjectDecoded =
@@ -1884,7 +1919,10 @@ class LocalPreviousPaperCandidates {
       ...sr8SubjectSeventhRows,
       ...sr8SubjectEighthRows,
       ...sr8SubjectNinthRows,
-    ];
+
+      ...sr16GkRows,
+      ...sr17GkRows,
+      ...sr18GkRows,    ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
       throw const FormatException('Previous-paper candidate IDs must be unique across all assets.');

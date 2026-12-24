@@ -1,31 +1,35 @@
 # GK 20 Dec 2026 — SR-16 to SR-18 import audit
 
-**State:** source extraction running; no question candidate has been imported yet.
+## Source identity and results
 
-## Source inventory
+| Paper | Exam | Code / booklet | Exam date | PDF pages | Q range | Imported candidates |
+|---|---|---|---|---:|---|---:|
+| SR-16 | RPSC Agriculture Department Exam 2024 — General Knowledge (Paper-I) | 00 / DAG-25 | 2025-10-12 | 16 | Q1–Q40 | 40 |
+| SR-17 | RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2025 — General Knowledge Group-B | OB / SST-26 | 2026-07-13 | 32 | Q1–Q100 | 100 |
+| SR-18 | RPSC Sub-Inspector / Platoon Commander Combined Competitive Examination 2025 — GK & GS Paper-II | 03 / IHS-26 | 2026-04-05 | 32 | Q1–Q100 | 100 |
 
-| Source ID | Repository PDF | Bytes | Git blob SHA | Extracted pages / SHA-256 |
-|---|---|---:|---|---|
-| SR-16 | `docs/sources/16. rpsc gk 20 Dec 26.pdf` | 11,604,816 | `3fde208265c85b1828eb2956031c8e9b3b6b0345` | Pending extraction manifest |
-| SR-17 | `docs/sources/17. RPSC gk 20 Dec26.pdf` | 19,736,000 | `64d56e2a816f6d56948f81127a6f0731180a0083` | Pending extraction manifest |
-| SR-18 | `docs/sources/18. rpsc gk gs 20 Dec 26 .pdf` | 24,445,491 | `125f47f33f3ab548e007304dbb276bdea466fe9d` | Pending extraction manifest |
+Total: 240 paper appearances (40 + 100 + 100).
 
-## Extraction workflow
+## Answer-key provenance
 
-- Helper: `scripts/extract_gk20dec_sr16_sr18_sources.py`
-- Workflow: `.github/workflows/extract-gk-20-dec-sr-16-to-18.yml`
-- First run: [#51522300017](https://github.com/snchat78-svg/AI-COMP/actions/runs/51522300017), running on workflow-definition commit `57ef6386cfcaea28260fed2ab072599901303af1`.
-- Corrected script header on main: `b9e40f5bf538ca6129d8d3ce4354ef1b47ce0cce`; exact corrected-script run [#51522523257](https://github.com/snchat78-svg/AI-COMP/actions/runs/51522523257) is pending behind the first extraction run.
-- Expected durable output folder: `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR16_TO_SR18/`; page images and text artifact: `gk-20-dec-sr-16-to-18-page-extraction`.
+- SR-16: direct RPSC-hosted model answer key dated 09-12-2025.
+- SR-17: Group-B model key dated 28-07-2026; reproduced copy was checked against the Hindi solved-paper answer for each question.
+- SR-18: Paper-II model key dated 07-04-2026; reproduced copy was checked against the Hindi solved-paper answer for each question.
+- All 240 question-level key comparisons are enforced by the builder and Flutter regression test.
 
-## Import boundary
+## Quality boundary
 
-No paper identity, question count, question range, booklet code, answer-key status, question, answer or explanation is asserted until the uploaded PDF's cover and all page-wise extraction are inspected. OCR is not treated as answer proof. Keep separate paper appearances even when stems repeat. Use existing canonical concepts; do not create a taxonomy migration or write to production DB. Every AI-authored question remains `NEEDS_REVIEW`, excluded from VERIFIED history and Quiz.
+All candidate rows remain NEEDS_REVIEW. Hindi explanations are original concise draft rationales, not independently approved. Stems/options, topic mapping and page locators still require human proofreading. No production DB write, VERIFIED promotion, Quiz admission or schema migration occurred.
 
-## Required next steps
+## No-omission validation
 
-1. Check run #51522300017; if it completes, inspect its manifest, page index, all extracted page text and rendered-page artifact. The corrected run #51522523257 should remain a fallback if the first has a script or output issue.
-2. Confirm each paper's actual exam name, booklet/paper code, language, question numbering, full page count, and whether the PDF includes GK only or additional subject sections.
-3. Create a contiguous no-omission tracker for every question appearance, recording source PDF, exact PDF page, question number, transcription status, four options, answer-key reference/status, Hindi explanation status and canonical topic/subtopic.
-4. Reconcile official final/model keys by exact paper/code. Mark deleted/withdrawn items explicitly and never invent an answer when key evidence is absent.
-5. Build separate review-only app assets, wire them into `pubspec.yaml` and `LocalPreviousPaperCandidates`, add count/ID/question-range/answer/source/topic/navigation regression tests, and update this audit plus WORK_LOG/checkpoint with the exact commit and next stopping point.
+- Each paper is checked for an exact contiguous question-number range.
+- Each row carries 4 Hindi options, matched model-key option, Hindi answer/explanation draft, source PDF hash/link, page locator and canonical subject/topic/subtopic.
+- Full tracker: GK_20_DEC_2026_SR16_TO_SR18_QUESTION_TRACKER.csv.
+
+## Next work
+
+1. Page-image proofread each paper in question-number order and correct any PDF/reference OCR discrepancy.
+2. Independently review the Hindi explanations and canonical topic/subtopic assignments.
+3. Keep model-key status distinct from final-key status and leave all 240 candidates outside the VERIFIED and Quiz pools until review approval.
+4. Verify exact-HEAD backend and Flutter tests, including APK build/artifact if repository signing configuration allows it.

@@ -1572,6 +1572,24 @@
               "concept_id": "catalog.educational_psychology_inclusive_education"
             }
           ]
+        },
+        {
+          "topic_name": "स्वरूप एवं आधार",
+          "subtopics": [
+            {
+              "label": "शिक्षा मनोविज्ञान की प्रकृति एवं विशेषताएँ",
+              "concept_id": "catalog.educational_psychology_nature_and_scope"
+            }
+          ]
+        },
+        {
+          "topic_name": "जीवन एवं करियर कौशल",
+          "subtopics": [
+            {
+              "label": "21वीं सदी के कौशल",
+              "concept_id": "catalog.educational_psychology_21st_century_skills"
+            }
+          ]
         }
       ]
     }
