@@ -807,6 +807,10 @@
             {
               "label": "अन्य प्रमुख मेले",
               "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs"
+            },
+            {
+              "label": "घुड़ला त्योहार",
+              "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_ghudla_festival"
             }
           ]
         },
@@ -885,6 +889,10 @@
             {
               "label": "राजस्थान की लोककलाएँ",
               "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_folk_art_forms"
+            },
+            {
+              "label": "बीकानेर चित्रशैली",
+              "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_bikaner_school"
             }
           ]
         },
