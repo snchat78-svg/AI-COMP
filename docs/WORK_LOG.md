@@ -1,3 +1,17 @@
+## 2026-12-24 — SR16–SR18: 240 Hindi Previous Paper candidates topic-mapped
+
+- Source PDFs inspected and extracted page by page. Source identity and hashes are recorded in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_IMPORT_AUDIT.md`; extraction text, source manifest, per-page index and rendered-image artifact are preserved under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR16_TO_SR18/`.
+- **SR-16:** RPSC Agriculture Department Exam 2024, Paper-I GK, paper 00 / booklet DAG-25, 12-10-2025, PDF 16 pages, Q1–Q40 (40).
+- **SR-17:** RPSC Senior Teacher 2025, Paper-I GK Group-B, paper OB / booklet SST-26, 13-07-2026, PDF 32 pages, Q1–Q100 (100).
+- **SR-18:** RPSC Sub-Inspector / Platoon Commander 2025, Paper-II GK & GS, paper 03 / booklet IHS-26, 05-04-2026, PDF 32 pages, Q1–Q100 (100).
+- Added **240** Hindi four-option candidate rows with paper-specific question number, PDF page, source PDF/hash/URL, answer-key URL/status, canonical subject/topic/subtopic, Hindi answer and explanation draft. Full 240-row no-omission tracker: `GK_20_DEC_2026_SR16_TO_SR18_QUESTION_TRACKER.csv`. Question-number continuity and per-question key-option/reference comparisons are hard-checked by the builder workflow.
+- Candidate assets are bundled in `pubspec.yaml`, loaded by `LocalPreviousPaperCandidates`, and visible in the existing Previous Exam topic/subtopic route as review-pending cards. Canonical catalogue now includes two additional Education Psychology and two International Relations subtopics; no duplicate question store or schema migration was added.
+- Builder workflow [#51526603701](https://github.com/snchat78-svg/AI-COMP/actions/runs/51526603701) succeeded after the explanation-prefix correction. Final 40/100/100 assets have zero generic “सामान्य अध्ययन — अन्य” mappings and automated inspection found no repeated “है। है।” / “हैं। है।” explanation prefix.
+- Exact-main backend workflow [#51526749191](https://github.com/snchat78-svg/AI-COMP/actions/runs/51526749191): pytest and API image build **SUCCESS**. Exact-main Flutter workflow [#51526749089](https://github.com/snchat78-svg/AI-COMP/actions/runs/51526749089): Dart analysis **PASS**; mobile tests were **IN_PROGRESS** at this checkpoint. Release build/artifact not yet confirmed. Real Firebase distributable-config gate was skipped, so no Firebase-configured distributable APK is claimed.
+- All 240 records remain `NEEDS_REVIEW`, candidate-only; SR-16 has an RPSC-hosted model key, SR-17 and SR-18 have reproduced copies of RPSC model keys. Question transcription, explanation and topic mapping require independent human proofread; no final-key/VERIFIED/Quiz promotion, production DB write or migration occurred.
+
+**NEXT ACTION:** verify exact-main Flutter mobile test and release APK steps. Fix only a confirmed test failure. Then page-image proofread all 240 Hindi stems/options in question order, independently review explanations/topic mappings, and reconcile any final keys before approval.
+
 ## 2026-12-24 — SR16–SR18 source intake and extraction checkpoint
 
 - Identified three uploaded source PDFs in `docs/sources`: SR-16 (11,604,816 bytes; Git blob `3fde208265c85b1828eb2956031c8e9b3b6b0345`), SR-17 (19,736,000 bytes; blob `64d56e2a816f6d56948f81127a6f0731180a0083`), SR-18 (24,445,491 bytes; blob `125f47f33f3ab548e007304dbb276bdea466fe9d`).
