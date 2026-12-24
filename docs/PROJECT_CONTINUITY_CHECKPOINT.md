@@ -1,3 +1,16 @@
+## 2026-12-24 — Batch 28 exact-HEAD CI diagnosis and Flutter retry
+
+- Reconciled current main HEAD `f3b6ca946fc88a37858929f0a74ca67a41547f33`; the previous Batch 28 increment is already present. Open PRs #129, #145 and #146 were inspected for awareness only; no branch or PR lane was created.
+- Exact-HEAD backend workflow [#51506957005](https://github.com/snchat78-svg/AI-COMP/actions/runs/51506957005): **SUCCESS**; pytest and API container image build both passed. The job summary does not expose a reliable pytest count.
+- Exact-HEAD Flutter workflow [#51506956796](https://github.com/snchat78-svg/AI-COMP/actions/runs/51506956796): Dart analysis **PASS**; mobile tests **141 passed**. Release APK build failed because Maven Central returned HTTP **429 Too Many Requests** while resolving Kotlin Gradle artifacts; this is a transient dependency-rate-limit failure, not a source/test failure. APK verification/upload were skipped; no APK artifact exists for this HEAD. Firebase distributable configuration gate was skipped.
+- Reran only the failed Flutter job (attempt 2) on the same exact SHA; GitHub accepted the retry and it was **QUEUED** at checkpoint time. No Gradle dependency/security workaround was introduced. Latest listed APK artifact #17736023126 belongs to older SHA `a1e8b947a7402ddeeef50d6bcaa0e47f80938359`, so it is not a Batch 28 artifact.
+- Batch 28 content remains 5 source-attributed Rajasthan Geography candidates RGEO-RBC-001–005, all NEEDS_REVIEW. No visual QA, independent review, live DB write, migration, syllabus approval, PYQ/VERIFIED/Previous Exam promotion or quiz change is claimed.
+- Phase states unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED**.
+
+**NEXT ACTION:** verify attempt 2 of Flutter workflow #51506956796 on the exact main SHA; if APK build succeeds, verify/upload its CI test artifact and record the artifact ID/digest, otherwise preserve the precise external dependency blocker.
+
+---
+
 ## 2026-12-24 — Rajasthan-first continuation after Batch 18 image-gate recheck (Phase 6.56)
 
 - Live main before this content commit: e7cf3f644fc3d0f4f1a158bd956c021b56c5371a. Open PRs #129, #145 and #146 inspected for awareness only; no PR/branch lane created. Exact starting-HEAD backend run [#51504271932](https://github.com/snchat78-svg/AI-COMP/actions/runs/51504271932) passed; Flutter [#51504271913](https://github.com/snchat78-svg/AI-COMP/actions/runs/51504271913) was still running when this increment began. Newest available APK artifact #17661479077 is from an earlier run/HEAD, not this starting HEAD; it is not evidence of a fresh APK for this change.
