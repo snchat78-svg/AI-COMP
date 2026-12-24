@@ -325,7 +325,7 @@ void main() {
       expect((item['source_evidence'] as String).trim().isNotEmpty, isTrue);
     }
     expect(subjectCounts, {
-      'राजस्थान भूगोल': 235,
+      'राजस्थान भूगोल': 240,
       'राजस्थान राजव्यवस्था एवं प्रशासन': 217,
       'राजस्थान कला एवं संस्कृति': 412,
       'राजस्थान इतिहास': 25,

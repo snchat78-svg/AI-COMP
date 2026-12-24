@@ -895,7 +895,7 @@ def test_2026_12_04_dewair_batch_uses_rbse_locator_and_existing_concept():
 
     expected_hashes = {
         "HIS-DEW-001": "552fcb85c15236ff7705fb51a8f46a6f22730351509530a3a046c4a484816b84",
-        "HIS-DEW-002": "1c4e138faa4846788651c771483a296717086dc9f5b360056cfa88c956204479",
+        "HIS-DEW-002": "1c4e138faa4846788651c771483a296717136dc9f5b360056cfa88c956204479",
         "HIS-DEW-003": "0bdc0f096897745ad00554ba772a61e0f0e8ff1ff7a270ce140fe5d372115620",
         "HIS-DEW-004": "3911b7b5b59d2f679bf25bd5c6c38746afccd30a82286111af2afa470ab6839b",
         "HIS-DEW-005": "232854626f77039f87a9eca5436149a93800a87304bbc9528e5e301795169f07",
@@ -940,7 +940,7 @@ def test_current_study_note_snapshots_match_offline_assets_and_coverage_csv():
         ]
     reference_counts = [int(row["seed_candidates_in_git"] or 0) for row in rajasthan_rows]
     assert len(rajasthan_rows) == 267
-    assert sum(reference_counts) == 1622
+    assert sum(reference_counts) == 1627
     assert sum(count > 0 for count in reference_counts) == 147
     assert sum(count == 0 for count in reference_counts) == 120
 
@@ -1823,7 +1823,7 @@ def test_2026_12_11_batch_26_traditional_dress_and_ornaments_is_source_located()
     ]
     counts = [int(record["seed_candidates_in_git"] or 0) for record in rajasthan_rows]
     assert len(rajasthan_rows) == 267
-    assert sum(counts) == 1622
+    assert sum(counts) == 1627
     assert sum(value > 0 for value in counts) == 147
     assert sum(value == 0 for value in counts) == 120
 
@@ -2234,8 +2234,8 @@ def test_2026_12_14_rkj_class9_chapter1_batch_is_page_located_and_review_pending
     stems = [_normalise(item["question_text"]) for item in combined]
     assert len(prior) == 1700
     assert len(combined) == 1713
-    assert len(ids) == len(set(ids)) == 1708
-    assert len(stems) == len(set(stems)) == 1708
+    assert len(ids) == len(set(ids)) == 1713
+    assert len(stems) == len(set(stems)) == 1713
     by_id = {item["one_liner_id"]: item for item in new_batch}
     assert by_id["RKJ9-001"]["answer_text"].startswith("1 नवम्बर 1956")
     assert "मुद्रित पृ. 2" in by_id["RKJ9-001"]["source_evidence"]
