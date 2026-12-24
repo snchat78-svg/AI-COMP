@@ -1,3 +1,16 @@
+## 2026-12-24 — SR16 Q1–Q40 visual review + explanation quality triage
+
+- SR-16 source-page image proofing is complete for Q1–Q40: original rendered PDF pages 2–15 were compared with each candidate Hindi stem, four options and page locator; all match. No omission/transcription mismatch was found. Tracker marks all 40 SR-16 rows `PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; HUMAN_FACT_AND_EXPLANATION_REVIEW_PENDING` (commit [b2e1a47](https://github.com/snchat78-svg/AI-COMP/commit/b2e1a472d74b1391fc301ffa626e3f0a1789d46c)); detailed audit page map is in [46cfcf2](https://github.com/snchat78-svg/AI-COMP/commit/46cfcf29c0f6e8da0c25249f639ab8afb406d8e2).
+- Explanation scan found 26/40 template/fallback drafts. Q7 and Q13 are now improved with source-specific explanations in builder [6ed8473](https://github.com/snchat78-svg/AI-COMP/commit/6ed84737c79900fcf459d09817796440ed351b00) and bundled app asset [421e213](https://github.com/snchat78-svg/AI-COMP/commit/421e2137f0c4656ccfc7ce942cd1e88f73c5f37b). **24/40 remain** template/fallback quality flags. Their explanation status remains draft/needs independent review.
+- Taxonomy triage flags Q6, Q7, Q10, Q17, Q22 and Q40 for more precise topic/subtopic assignment. Q6 has a Jaipur/Ajmer secondary-source conflict: RPSC model key says Jaipur; secondary sources disagree. Q8's Khadlai Ashram assertions still need reliable primary historical reconciliation. No answer or taxonomy was changed during this triage.
+- Flutter test fixes remain in commits [87ffad1](https://github.com/snchat78-svg/AI-COMP/commit/87ffad1f70f454f527216cf618ee7703287fc403) and [2d5e2ee](https://github.com/snchat78-svg/AI-COMP/commit/2d5e2ee162c3d1dd1600d08325634244ecd1f228). Backend run [#51531395223](https://github.com/snchat78-svg/AI-COMP/actions/runs/51531395223) passed pytest and API image build. Flutter run [#51533531976](https://github.com/snchat78-svg/AI-COMP/actions/runs/51533531976) is **IN_PROGRESS** on Q7/Q13 content-code head; earlier Flutter run #51531395230 is also still reported in progress with mobile tests not completed. APK build/verification/upload has not been reached; Firebase distributable-config gate skipped.
+- All 240 SR16–SR18 records remain `NEEDS_REVIEW`, candidate-only; no final-key approval, VERIFIED/Quiz promotion, production DB write or migration.
+
+**EXACT STOPPING POINT:** SR-16 Q1–Q40 page-image transcription review complete. Explanation quality triage complete; Q7 and Q13 improved, 24 explanations still flagged. SR-17/SR-18 page-image proofread and independent subject-content validation are not yet complete.
+
+**NEXT ACTION:** Continue SR-16 Q1–Q40 fact/explanation review, resolve Q6 and Q8 and the flagged taxonomy items; revise the remaining template explanations in small question-specific batches. Then proceed sequentially to SR-17 Q1–Q100 page-image proofing. Check Flutter run #51533531976 before reporting mobile test or APK status.
+
+---
 ## 2026-12-24 — SR16 Q1–Q40 page-image proof + Flutter test stabilization
 
 - Resumed from the 240-item SR16–SR18 candidate import. No re-extraction, duplicate import or question-data rewrite was performed.
