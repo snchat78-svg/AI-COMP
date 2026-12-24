@@ -275,7 +275,7 @@ void main() {
     ) as Map<String, dynamic>;
     final adhyayanRows = (adhyayan['items'] as List).cast<Map<String, dynamic>>();
 
-    expect(parallel.length, 1047);
+    expect(parallel.length, 1052);
     expect(historyParallel.length, 166);
     expect(adhyayanRows.length, 74);
     expect(adhyayanRows.every((item) => item['verification_status'] == 'NEEDS_REVIEW'), isTrue);

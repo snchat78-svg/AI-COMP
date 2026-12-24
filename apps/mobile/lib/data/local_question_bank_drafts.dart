@@ -56,7 +56,7 @@ class LocalQuestionBankDrafts {
 
   /// Total bundled draft rows across all sixteen offline Rajasthan assets.
   // Includes Class IX supplements and 1,023 Class X Part 2 Chapter 1–7 and 9–10 rows.
-  static const int totalCount = 3031;
+  static const int totalCount = 3036;
 
   static Future<List<TopicOneLinerItem>>? _cachedAll;
 

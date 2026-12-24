@@ -265,7 +265,7 @@ void main() {
     expect(classTenRows.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(classTenRows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
     expect(data.itemsForConcept('catalog.rajasthan_history_historical_regions_historical_regional_names').length, 2);
-    expect(data.itemsForConcept('catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification').length, 3);
+    expect(data.itemsForConcept('catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification').length, 8);
     expect(data.itemsForConcept('catalog.rajasthan_economy_trade_and_commerce_merchant_families').length, 3);
     final history = data.subjects.singleWhere((subject) => subject['subject_label'] == 'राजस्थान इतिहास');
     expect((history['topic_groups'] as List).whereType<Map>().map((group) => group['topic_name']), contains('ऐतिहासिक प्रदेश एवं क्षेत्रीय नाम'));
