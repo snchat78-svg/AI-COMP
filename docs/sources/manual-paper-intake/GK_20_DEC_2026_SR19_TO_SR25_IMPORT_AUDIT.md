@@ -73,3 +73,18 @@ The page-wise extraction workflow [#51577217771](https://github.com/snchat78-svg
 - Visual QA record: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_VISUAL_QA_LOG.md`.
 
 **Exact next action:** process **SR-21 Q11-Q20** from original page renders in order. Verify Hindi stem/four content options/page locators, use the official model key (final-key reconciliation pending), add Hindi explanation from the RISE reference with independent review pending, and synchronize tracker/assets/tests. Do not redo Q1-Q10 or restore the incorrect Secondary Education / 03-10-2025 identity.
+
+
+## SR-21 Batch C — Q11-Q20 imported — 2026-12-24
+
+- Added 10 additional Hindi Previous Paper candidates, SR-21 Q11-Q20. Original source pages: Q11 PDF p.3; Q12-Q18 PDF p.4; Q19-Q20 PDF p.5. All stems, four substantive MCQ options and page locators were compared with rendered source images. The fifth “Question not attempted” response bubble remains excluded.
+- RPSC official model-key positions for Q11-Q20: **3, 2, 4, 1, 3, 1, 3, 4, 2, 1**. Final-key reconciliation and independent review remain pending.
+- Added Hindi answer and explanatory draft for each question, with supporting reference checks: Rajasthan literature/Raas; Ranakpur temple; Bikaner painting school; Rajasthan Kesari/Wardha; Charchari; Bulak; tourism industry status; Ghudla; Rao Chandrasen; and Rajasthan rulers in 1857.
+- Added two exact offline-only taxonomy subtopics: **बीकानेर चित्रशैली** and **घुड़ला त्योहार**. Other questions map to existing canonical concepts, including temple architecture, PR/journalism, folk songs, traditional ornaments, tourism economy, Rathore dynasty and 1857 rebellion.
+- Candidate asset consolidated as gk_20_dec_2026_sr21_q1_20_candidates.json, loader and pubspec updated, old Q1-Q10 filename removed. Regression test now validates all 20 key positions, four options, page locators, concept namespace, review status and non-Quiz/non-DB lane. Topic navigation widget samples cover the new mapped subject/subtopics.
+- Updated all 20 SR-21 tracker rows: correct Sanskrit College identity/date, official model-key options, original PDF page numbers and topic/subtopic mappings. The total tracker remains **900** source-paper appearances.
+- Current SR-19..SR-25 review candidates in app assets: **815** (SR-19 100, SR-20 148, SR-21 20, SR-22 98, SR-23 149, SR-24 150, SR-25 150). Five deleted questions remain excluded. Aggregate offline Previous Paper candidate count: **2050**; English-original candidates: **753**.
+- All SR-21 Q1-Q20 remain NEEDS_REVIEW, candidate-only, live_database_write=false. No final-key/VERIFIED promotion, Previous Exam approval, Quiz admission, production DB write or migration was performed.
+- Supporting references used for the explanation drafts include: Rajasthan Tourism Ranakpur Temple page; Rajasthan Board Class X History & Culture; VMOU Rajasthan history / journalism material; RajRAS/Rajasthan Gyan subject notes; Rajasthan Tourism Policy 2020; IGNOU Ek Bharat Shreshtha Bharat Rajasthan section; and RISE Civil Services exact-paper key. The RPSC official model key remains the answer-option source.
+
+**Exact next action:** process **SR-21 Q21-Q30** sequentially from source PDF p.5 onward. Visually verify stems/four options/page locators, cross-check official model-key options, research answer/explanation facts, add canonical subject/topic/subtopic mappings, then synchronize asset, loader, tracker, tests and QA log. Do not redo Q1-Q20 or promote candidates.
