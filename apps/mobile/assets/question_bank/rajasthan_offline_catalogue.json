@@ -1506,6 +1506,19 @@
               "concept_id": "catalog.indian_general_studies_misc"
             }
           ]
+        },
+        {
+          "topic_name": "अंतरराष्ट्रीय संबंध",
+          "subtopics": [
+            {
+              "label": "भारत के पड़ोसी देशों से संबंध",
+              "concept_id": "catalog.international_relations_foreign_policy_and_panchsheel"
+            },
+            {
+              "label": "अंतरराष्ट्रीय संगठन",
+              "concept_id": "catalog.international_relations_international_organizations"
+            }
+          ]
         }
       ]
     },
