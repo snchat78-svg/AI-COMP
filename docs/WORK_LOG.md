@@ -1,3 +1,17 @@
+## 2026-12-24 — SR-21 identity corrected; Q1-Q10 visually verified and imported
+
+- Corrected SR-21 identity after re-reading original rendered cover image (artifact #17765181559): PTI & Librarian (Sanskrit College Education), Paper-III General Studies of Rajasthan, exam date 03-05-2025, Paper Code 40 / Booklet SPL-25. The earlier OCR-based “Secondary Education / 03-10-2025” blocker was false.
+- Reconciled the booklet against the RPSC official model answer key issued 15-05-2025 and RISE's 100-question bilingual reference. Original source-image pages 2-3 were checked for Q1-Q10; all Hindi stems, four content options and PDF page locators match. Official model-key sequence: **1, 4, 3, 3, 3, 4, 4, 1, 2, 2**.
+- Added SR-21 Q1-Q10 to `apps/mobile/assets/question_bank/gk_20_dec_2026_sr21_q1_10_candidates.json` and wired it into `LocalPreviousPaperCandidates` and `pubspec.yaml`. Hindi explanations are included; original English stems/options are retained. Every item stays `NEEDS_REVIEW`, candidate-only and `live_database_write=false`.
+- Added the offline-only “राजस्थानी लिपि एवं लेखन परंपरा” concept for Q4, updated the 900-row no-omission tracker for all SR-21 question numbers, and added data + Previous Exam navigation regression tests.
+- Counts: SR-19..SR-25 local review assets **805**; aggregate offline Previous Paper candidates **2040**; English-original entries **743**. The five RPSC-deleted questions remain excluded. SR-21 Q11-Q100 are not yet imported; the full paper is not complete.
+- No final-key reconciliation, independent-review sign-off, VERIFIED/Quiz promotion, live DB write or migration occurred.
+- Detailed evidence: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_VISUAL_QA_LOG.md`.
+
+**Exact resume point:** continue SR-21 Q11-Q20 from source PDF page renders; verify Hindi stems, four options and page locators, add Hindi answers/explanations using the RISE reference and official model key (final-key reconciliation pending), then synchronize tracker/assets/tests. Do not redo Q1-Q10 or restore the false Secondary Education / 03-10-2025 identity.
+
+---
+
 ## 2026-12-24 — SR-19 to SR-25 Import Batch A: 795 candidates added
 
 - Candidate assets and app wiring added for SR-19, SR-20, SR-22, SR-23, SR-24 and SR-25. Exact counts: 100, 148, 98, 149, 150 and 150 respectively = **795 review-only paper appearances**. Five paper questions were deleted in the official final-key record/reproduced explanation pages (SR-20 Q68/Q149; SR-22 Q6/Q28; SR-23 Q116) and remain tracker-only.
