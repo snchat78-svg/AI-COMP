@@ -1,3 +1,12 @@
+## 2026-12-24 — SR11–SR15 Previous Exam review-status clarity
+
+- UI copy commit: [c0a2618ab54a25d128d9d7bf616b558df64fef12](https://github.com/snchat78-svg/AI-COMP/commit/c0a2618ab54a25d128d9d7bf616b558df64fef12). The Previous Exam subject/topic screen now explicitly explains that source-based items are visible as **समीक्षा लंबित** and must not be treated as verified or Quiz-eligible until independent topic review and any required final-key reconciliation are complete.
+- Extended real-asset navigation regression test: [e83cd93c3bf58fc0c9c8927adb0661ebca04912b](https://github.com/snchat78-svg/AI-COMP/commit/e83cd93c3bf58fc0c9c8927adb0661ebca04912b). The test checks that this honest status guidance appears before opening the real mapped subtopics for SR-11 Q1, SR-12 Q1, SR-13 Q14, SR-14 Q4 and SR-15 Q1; the detail view must display the source-linked card, answer option and Hindi explanation without labeling it verified.
+- Exact code/test workflows: Flutter [#51509784438](https://github.com/snchat78-svg/AI-COMP/actions/runs/51509784438) and backend [#51509784252](https://github.com/snchat78-svg/AI-COMP/actions/runs/51509784252) are **IN_PROGRESS** on test head `e83cd93c3bf58fc0c9c8927adb0661ebca04912b`. Do not claim the new widget test or a fresh APK passed until exact results are available.
+- Candidate scope remains **318 paper appearances / 238 distinct stems**, all `NEEDS_REVIEW`; no human review, VERIFIED/Previous Exam approval, quiz admission, production DB write or migration occurred.
+
+**NEXT ACTION:** verify the exact code/test workflows above and the fresh APK artifact if the release build and upload steps succeed. Keep every paper appearance under its mapped canonical subject/topic/subtopic and preserve the review-only boundary.
+
 ## 2026-12-24 — SR11–SR15 real-candidate topic navigation check
 
 - Starting main HEAD: `70f711143449c71b3507463b70fbe3291071d705`; test-only commit: [bd6ff9118847f8a535aec74923eff6b543886b73](https://github.com/snchat78-svg/AI-COMP/commit/bd6ff9118847f8a535aec74923eff6b543886b73).
