@@ -205,7 +205,7 @@ class LocalPreviousPaperCandidates {
   static const String _sr20GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr20_q1_150_candidates.json';
   static const String _sr21GkAssetPath =
-      'assets/question_bank/gk_20_dec_2026_sr21_q1_10_candidates.json';
+      'assets/question_bank/gk_20_dec_2026_sr21_q1_20_candidates.json';
   static const String _sr22GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr22_q1_100_candidates.json';
   static const String _sr23GkAssetPath =
@@ -480,8 +480,8 @@ class LocalPreviousPaperCandidates {
       sourceId: 'SR-21',
       examName: 'RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf',
-      expectedCount: 10,
-      expectedMaxQuestionNumber: 10,
+      expectedCount: 20,
+      expectedMaxQuestionNumber: 20,
       answerKeyStatus: 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING',
     );
 
