@@ -46,6 +46,8 @@ void main() {
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
       expect(item.optionsEnglish, hasLength(4));
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.conceptId, isNot(startsWith('catalog.catalog.')));
       expect(item.pdfPage, item.questionNumber <= 5 ? 2 : 3);
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING');
       expect(item.answerReviewStatus, contains('FINAL_KEY_RECONCILIATION_PENDING'));
