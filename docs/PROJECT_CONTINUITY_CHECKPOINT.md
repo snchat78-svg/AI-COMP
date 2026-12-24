@@ -1,3 +1,16 @@
+## 2026-12-24 — SR-19 to SR-25 extraction complete; import not yet started
+
+- Workflow [#51577217771](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) **SUCCESS**. Seven source PDFs fully rendered and text-extracted: **216 pages**. Artifact [#17765181559](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) contains all rendered page images; OCR manifest/page index/text are persisted in Git under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25/`.
+- Cover inventory: **900 question appearances** — SR19 100; SR20 150; SR21 100; SR22 100; SR23 150; SR24 150; SR25 150. Details and SHA-256 values: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_IMPORT_AUDIT.md`.
+- Sources identified: SR19 School Lecturer & Coach Paper-I GK; SR20 Public Relations Officer GK & Concerned Subject; SR21 PTI & Librarian Secondary Education Paper-III Rajasthan GS; SR22 Librarian Grade-II Paper-I GK; SR23 RAS Pre GK & GS; SR24 Assistant Professor History-II; SR25 Assistant Professor History-I.
+- Answer/explanation reference pages are inventoried in the audit. SR21 reference has an exam-identity discrepancy (the web cross-check names the Sanskrit College sitting, uploaded booklet says Secondary Education); do not treat its key as verified until resolved. SR23 answer page source has paper/final-key links; SR24/25 currently have secondary explanatory answer references.
+- **Do not deduplicate across SRs.** Every source-paper occurrence needs a distinct candidate ID, paper-specific source reference and its PDF page.
+- **Exact stopping point:** extraction and paper inventory complete; **zero** SR19–SR25 question candidates have yet been created/loaded in the app. Extraction workflow success is not question import success.
+
+**NEXT ACTION:** begin with SR-19 Q1–Q100 using the matched TopKaro/RPSC final-key source; then continue SR20 → SR21 → SR22 → SR23 → SR24 → SR25. Build Hindi question/options, key-backed Hindi answer and specific explanation, map canonical subject/topic/subtopic, preserve English source text/options when available, record original PDF page and paper ref, and add loader/tests. Keep all new rows NEEDS_REVIEW and outside Quiz/verified history until source-image, answer and taxonomy review. Update this checkpoint after each imported batch with exact row counts and next question number.
+
+---
+
 ## 2026-12-24 — SR-19 to SR-25 source intake: extraction running
 
 - Added workflow `.github/workflows/extract-gk-20-dec-sr-19-to-25.yml` in commit [bef84a0](https://github.com/snchat78-svg/AI-COMP/commit/bef84a0aaef4e62b897fa01efa32a687e6ed58be). It requires and page-renders all seven PDFs, extracts embedded text with Hindi-English OCR fallback, writes a page index/source-hash manifest, uploads rendered-page evidence, and persists page-wise text to Git.
