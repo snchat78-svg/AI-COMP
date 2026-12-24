@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-13",
-  "description": "Rajasthan-first offline source-attributed Hindi one-liner drafts. All candidates remain NEEDS_REVIEW; they are not verified PYQs or live database rows. On 2026-12-12, 18 direct source-located questions were added across the existing Luni, Banas and Mahi River concepts; the erroneous Banas tributary relationship in RGEO-011 was corrected to the direct basin report. Batch 26's independent page-image gate remains separate and unresolved. On 2026-12-12, 42 source-attributed candidates were added within six existing concepts: rainfall (6), climate regions (6), irrigation (8), animal husbandry (6), Rajasthan High Court (8), and State Finance Commission (8). IMD rainfall normals are for 1951–2000; Output–Outcome Budget figures are FY 2026–27 targets. All additions remain NEEDS_REVIEW. On 2026-12-12, five source-located Hindi candidates (RGEO-THAR-004–008) were added to the existing Thar Desert concept using Rajasthan Forest Department's Technical Manual on Soil & Water Conservation (printed p.11) and Rajasthan State Environment Policy 2010 (printed p.16); all remain NEEDS_REVIEW. On 2026-12-13, six Rajasthan cement-industry candidates RECO-CEM-001–006 were added to the existing Cement Industry concept from the Rajasthan Department of Mines & Geology Limestone page (last updated 03-12-2026); all remain NEEDS_REVIEW. On 2026-12-13, 24 additional source-text-cross-checked candidates RAC-DRESS-041–064 extended the existing Batch 26 traditional dress and ornaments concept using official RBSE Class X Chapter 4 searchable text at printed pp.59–63. No rendered page images were obtained; all 64 remain NEEDS_REVIEW pending visual page inspection, independent review and topic-completeness approval. On 2026-12-13, two further printed-p.63 candidates RAC-DRESS-063–064 cover children's hansuli, kade, moti/loong and the name kaddulya; the subsequent najarya and solid-gold murki lines are after the printed p.63 footer on p.64 and remain excluded. On 2026-12-13, user-supplied complete RBSE Class X History and Culture of Rajasthan PDF was visually inspected across its chapter pages; a 140-question chapter-spanning Hindi increment RBSE-HC-001–140 was added to existing Rajasthan concepts. Chapter 4 p.59–63 existing RAC-DRESS-001–064 were preserved; eight new p.64 jewellery/ornament-craft candidates complete its remaining source section. Questions cover chapters 1–3 and 5–11 plus chapter 4 continuation. Every new row is source-page located, deduplicated against the 1,481 existing bundle and kept NEEDS_REVIEW pending independent reviewer; not verified PYQs or live DB entries.",
+  "generated_on": "2026-12-24",
+  "description": "Rajasthan-first offline source-attributed Hindi one-liner drafts. All candidates remain NEEDS_REVIEW; they are not verified PYQs or live database rows. On 2026-12-12, 18 direct source-located questions were added across the existing Luni, Banas and Mahi River concepts; the erroneous Banas tributary relationship in RGEO-011 was corrected to the direct basin report. Batch 26's independent page-image gate remains separate and unresolved. On 2026-12-12, 42 source-attributed candidates were added within six existing concepts: rainfall (6), climate regions (6), irrigation (8), animal husbandry (6), Rajasthan High Court (8), and State Finance Commission (8). IMD rainfall normals are for 1951–2000; Output–Outcome Budget figures are FY 2026–27 targets. All additions remain NEEDS_REVIEW. On 2026-12-12, five source-located Hindi candidates (RGEO-THAR-004–008) were added to the existing Thar Desert concept using Rajasthan Forest Department's Technical Manual on Soil & Water Conservation (printed p.11) and Rajasthan State Environment Policy 2010 (printed p.16); all remain NEEDS_REVIEW. On 2026-12-13, six Rajasthan cement-industry candidates RECO-CEM-001–006 were added to the existing Cement Industry concept from the Rajasthan Department of Mines & Geology Limestone page (last updated 03-12-2026); all remain NEEDS_REVIEW. On 2026-12-13, 24 additional source-text-cross-checked candidates RAC-DRESS-041–064 extended the existing Batch 26 traditional dress and ornaments concept using official RBSE Class X Chapter 4 searchable text at printed pp.59–63. No rendered page images were obtained; all 64 remain NEEDS_REVIEW pending visual page inspection, independent review and topic-completeness approval. On 2026-12-13, two further printed-p.63 candidates RAC-DRESS-063–064 cover children's hansuli, kade, moti/loong and the name kaddulya; the subsequent najarya and solid-gold murki lines are after the printed p.63 footer on p.64 and remain excluded. On 2026-12-13, user-supplied complete RBSE Class X History and Culture of Rajasthan PDF was visually inspected across its chapter pages; a 140-question chapter-spanning Hindi increment RBSE-HC-001–140 was added to existing Rajasthan concepts. Chapter 4 p.59–63 existing RAC-DRESS-001–064 were preserved; eight new p.64 jewellery/ornament-craft candidates complete its remaining source section. Questions cover chapters 1–3 and 5–11 plus chapter 4 continuation. Every new row is source-page located, deduplicated against the 1,481 existing bundle and kept NEEDS_REVIEW pending independent reviewer; not verified PYQs or live DB entries. On 2026-12-24, five dated Hindi candidates RGEO-RBC-001–005 were added under the existing Rajasthan Geography river-basin-classification concept from CGWB Ground Water Year Book Rajasthan 2021–22, Table 4 (printed p.16/PDF p.25). All remain NEEDS_REVIEW; the PDF text was accessible but page-image screenshot retrieval failed.",
   "items": [
     {
       "one_liner_id": "KALB-004",
@@ -15277,6 +15277,76 @@
       "source_evidence": "RBSE-HC-140 — राजस्थान माध्यमिक शिक्षा बोर्ड, कक्षा 10, History and Culture of Rajasthan; मुद्रित पृ. 64; उपविषय: आभूषण निर्माण एवं केंद्र। उपयोगकर्ता द्वारा साझा की गई PDF की पृष्ठ-छवि से तथ्य का स्रोत-मिलान किया गया; स्वतंत्र reviewer की अंतिम स्वीकृति लंबित।",
       "verification_status": "NEEDS_REVIEW",
       "importance_score": 0.88
+    },
+    {
+      "one_liner_id": "RGEO-RBC-001",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "subject": "राजस्थान भूगोल",
+      "topic": "नदियाँ एवं अपवाह तंत्र",
+      "subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_text": "CGWB की Ground Water Year Book Rajasthan 2021–22 की तालिका 4 में शेखावाटी नदी बेसिन का क्षेत्रफल कितना दर्ज है?",
+      "answer_text": "9,751 वर्ग किलोमीटर।",
+      "language_code": "hi",
+      "source_url": "https://www.cgwb.gov.in/old_website/Regions/WR/Reports/GWY%20Book%20Rajasthan%202021-22%20English.pdf#page=25",
+      "source_evidence": "RGEO-RBC-001 — Central Ground Water Board, Western Region Jaipur, Ground Water Year Book Rajasthan 2021–22 (September 2022), Table 4 “Distribution and Density of NHS (monitored) in River Basins”, printed p.16 / PDF p.25, column “Area in sq km”; शेखावाटी = 9,751 sq km. यह 2021–22 रिपोर्ट का दिनांकित तालिका-आँकड़ा है, वर्तमान मापन/अपडेट का दावा नहीं।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.82
+    },
+    {
+      "one_liner_id": "RGEO-RBC-002",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "subject": "राजस्थान भूगोल",
+      "topic": "नदियाँ एवं अपवाह तंत्र",
+      "subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_text": "CGWB की Ground Water Year Book Rajasthan 2021–22 की तालिका 4 में घग्घर नदी बेसिन का क्षेत्रफल कितना दर्ज है?",
+      "answer_text": "5,202 वर्ग किलोमीटर।",
+      "language_code": "hi",
+      "source_url": "https://www.cgwb.gov.in/old_website/Regions/WR/Reports/GWY%20Book%20Rajasthan%202021-22%20English.pdf#page=25",
+      "source_evidence": "RGEO-RBC-002 — Central Ground Water Board, Western Region Jaipur, Ground Water Year Book Rajasthan 2021–22 (September 2022), Table 4 “Distribution and Density of NHS (monitored) in River Basins”, printed p.16 / PDF p.25, column “Area in sq km”; घग्घर = 5,202 sq km. यह 2021–22 रिपोर्ट का दिनांकित तालिका-आँकड़ा है, वर्तमान मापन/अपडेट का दावा नहीं।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.82
+    },
+    {
+      "one_liner_id": "RGEO-RBC-003",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "subject": "राजस्थान भूगोल",
+      "topic": "नदियाँ एवं अपवाह तंत्र",
+      "subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_text": "CGWB की Ground Water Year Book Rajasthan 2021–22 की तालिका 4 में बाणगंगा नदी बेसिन का क्षेत्रफल कितना दर्ज है?",
+      "answer_text": "8,583 वर्ग किलोमीटर।",
+      "language_code": "hi",
+      "source_url": "https://www.cgwb.gov.in/old_website/Regions/WR/Reports/GWY%20Book%20Rajasthan%202021-22%20English.pdf#page=25",
+      "source_evidence": "RGEO-RBC-003 — Central Ground Water Board, Western Region Jaipur, Ground Water Year Book Rajasthan 2021–22 (September 2022), Table 4 “Distribution and Density of NHS (monitored) in River Basins”, printed p.16 / PDF p.25, column “Area in sq km”; बाणगंगा = 8,583 sq km. यह 2021–22 रिपोर्ट का दिनांकित तालिका-आँकड़ा है, वर्तमान मापन/अपडेट का दावा नहीं।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.82
+    },
+    {
+      "one_liner_id": "RGEO-RBC-004",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "subject": "राजस्थान भूगोल",
+      "topic": "नदियाँ एवं अपवाह तंत्र",
+      "subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_text": "CGWB की Ground Water Year Book Rajasthan 2021–22 की तालिका 4 में सुकली नदी बेसिन का क्षेत्रफल कितना दर्ज है?",
+      "answer_text": "990 वर्ग किलोमीटर।",
+      "language_code": "hi",
+      "source_url": "https://www.cgwb.gov.in/old_website/Regions/WR/Reports/GWY%20Book%20Rajasthan%202021-22%20English.pdf#page=25",
+      "source_evidence": "RGEO-RBC-004 — Central Ground Water Board, Western Region Jaipur, Ground Water Year Book Rajasthan 2021–22 (September 2022), Table 4 “Distribution and Density of NHS (monitored) in River Basins”, printed p.16 / PDF p.25, column “Area in sq km”; सुकली = 990 sq km. यह 2021–22 रिपोर्ट का दिनांकित तालिका-आँकड़ा है, वर्तमान मापन/अपडेट का दावा नहीं।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.82
+    },
+    {
+      "one_liner_id": "RGEO-RBC-005",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "subject": "राजस्थान भूगोल",
+      "topic": "नदियाँ एवं अपवाह तंत्र",
+      "subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_text": "CGWB की Ground Water Year Book Rajasthan 2021–22 की तालिका 4 में पश्चिमी बनास नदी बेसिन का क्षेत्रफल कितना दर्ज है?",
+      "answer_text": "1,831 वर्ग किलोमीटर।",
+      "language_code": "hi",
+      "source_url": "https://www.cgwb.gov.in/old_website/Regions/WR/Reports/GWY%20Book%20Rajasthan%202021-22%20English.pdf#page=25",
+      "source_evidence": "RGEO-RBC-005 — Central Ground Water Board, Western Region Jaipur, Ground Water Year Book Rajasthan 2021–22 (September 2022), Table 4 “Distribution and Density of NHS (monitored) in River Basins”, printed p.16 / PDF p.25, column “Area in sq km”; पश्चिमी बनास = 1,831 sq km. यह 2021–22 रिपोर्ट का दिनांकित तालिका-आँकड़ा है, वर्तमान मापन/अपडेट का दावा नहीं।",
+      "verification_status": "NEEDS_REVIEW",
+      "importance_score": 0.82
     }
   ]
 }

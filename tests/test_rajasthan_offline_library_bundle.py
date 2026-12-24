@@ -29,8 +29,8 @@ def test_offline_bundle_keeps_five_rajasthan_subjects_plus_india_gs_and_psycholo
     history, history_parallel, parallel, catalogue = _bundle()
     assert len(history) == 408
     assert len(history_parallel) == 166
-    assert len(parallel) == 1047
-    assert len(history) + len(history_parallel) + len(parallel) == 1621
+    assert len(parallel) == 1052
+    assert len(history) + len(history_parallel) + len(parallel) == 1626
     assert [subject["subject_label"] for subject in catalogue["subjects"][:5]] == [
         "राजस्थान इतिहास",
         "राजस्थान भूगोल",
@@ -56,7 +56,7 @@ def test_offline_bundle_keeps_five_rajasthan_subjects_plus_india_gs_and_psycholo
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
-    assert len({item["one_liner_id"] for item in items}) == 1621
+    assert len({item["one_liner_id"] for item in items}) == 1626
     for item in items:
         assert item["language_code"] == "hi", item["one_liner_id"]
         assert item["verification_status"] == "NEEDS_REVIEW", item["one_liner_id"]
@@ -70,7 +70,7 @@ def test_offline_bundle_has_no_exact_normalised_duplicate_question_stems():
     history, history_parallel, parallel, _ = _bundle()
     items = [*history, *history_parallel, *parallel]
     stems = [_normalise(item["question_text"]) for item in items]
-    assert len(stems) == 1621
+    assert len(stems) == 1626
     assert len(stems) == len(set(stems))
 
 
@@ -92,7 +92,7 @@ def test_parallel_subject_draft_counts_match_the_five_subject_dashboard():
     _, _, parallel, _ = _bundle()
     counts = Counter(item["subject"] for item in parallel)
     assert counts == {
-        "राजस्थान भूगोल": 235,
+        "राजस्थान भूगोल": 240,
         "राजस्थान राजव्यवस्था एवं प्रशासन": 217,
         "राजस्थान कला एवं संस्कृति": 412,
         "राजस्थान अर्थव्यवस्था": 158,
@@ -2404,3 +2404,34 @@ def test_chapter10_candidates_are_source_located_deduplicated_and_offline_mapped
     pubspec = (ROOT / "apps" / "mobile" / "pubspec.yaml").read_text(encoding="utf-8")
     asset_name = "rajasthan_ko_jano_class10_part2_chapter10_drafts.json"
     assert asset_name in loader and asset_name in screen_loader and asset_name in pubspec
+
+
+def test_2026_12_24_river_basin_area_batch_is_source_backed_and_review_only():
+    _, _, parallel, _ = _bundle()
+    items = {item["one_liner_id"]: item for item in parallel}
+    expected = {
+        "RGEO-RBC-001": ("शेखावाटी", "9,751"),
+        "RGEO-RBC-002": ("घग्घर", "5,202"),
+        "RGEO-RBC-003": ("बाणगंगा", "8,583"),
+        "RGEO-RBC-004": ("सुकली", "990"),
+        "RGEO-RBC-005": ("पश्चिमी बनास", "1,831"),
+    }
+    source_url = "https://www.cgwb.gov.in/old_website/Regions/WR/Reports/GWY%20Book%20Rajasthan%202021-22%20English.pdf#page=25"
+    for item_id, (basin, area) in expected.items():
+        item = items[item_id]
+        assert item["concept_id"] == "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification"
+        assert (item["subject"], item["topic"], item["subtopic"]) == (
+            "राजस्थान भूगोल", "नदियाँ एवं अपवाह तंत्र", "अपवाह बेसिन एवं नदी वर्गीकरण"
+        )
+        assert basin in item["question_text"]
+        assert "2021–22" in item["question_text"]
+        assert item["answer_text"] == f"{area} वर्ग किलोमीटर।"
+        assert item["source_url"] == source_url
+        assert "Table 4" in item["source_evidence"]
+        assert "printed p.16 / PDF p.25" in item["source_evidence"]
+        assert item["verification_status"] == "NEEDS_REVIEW"
+        assert item["language_code"] == "hi"
+    ids = [item["one_liner_id"] for item in parallel]
+    stems = [_normalise(item["question_text"]) for item in parallel]
+    assert len(ids) == len(set(ids))
+    assert len(stems) == len(set(stems))

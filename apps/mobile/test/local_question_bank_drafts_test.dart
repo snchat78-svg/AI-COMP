@@ -12,7 +12,7 @@ void main() {
 
   test('bundled offline Hindi drafts include all sixteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.length, 3031);
+    expect(items.length, 3036);
     expect(LocalQuestionBankDrafts.totalCount, 3031);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
@@ -95,7 +95,7 @@ void main() {
     expect(classTen.every((item) => item.sourceEvidence.contains('मुद्रित पृ.')), isTrue);
     expect(classTen.every((item) => item.sourceUrl == 'https://rajeduboard.rajasthan.gov.in/books/left.htm'), isTrue);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_history_historical_regions_historical_regional_names')).length, 2);
-    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification')).length, 3);
+    expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification')).length, 8);
     expect((await LocalQuestionBankDrafts.loadForConcept('catalog.rajasthan_economy_trade_and_commerce_merchant_families')).length, 3);
   });
 

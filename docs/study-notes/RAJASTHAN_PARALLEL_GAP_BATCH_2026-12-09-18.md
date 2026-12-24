@@ -47,3 +47,11 @@ Source map and limits: [Batch 18 source preflight](RAJASTHAN_PARALLEL_GAP_BATCH_
 - Updated `RGEO-URB-001–005` source URLs/evidence locators in the canonical offline JSON to this later official edition. The historical values remain explicitly labelled Census 2011, not present-day population estimates.
 - The PDF text is searchable, but the required page screenshot endpoint failed again on 2026-12-10. This is source-text cross-check only, not visual verification or independent reviewer approval. All five rows remain `NEEDS_REVIEW`; no live DB write or VERIFIED/PYQ promotion occurred.
 - Exact source text: https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf — heading and figures at printed p.71.
+
+
+## 2026-12-24 — supported page-image recovery attempt
+
+- Re-attempted the official RBSE Class X PDF and Government of Rajasthan Economic Review 2024–25 PDF through the supported document-open route; both returned “URL is not accessible via this tool”. The Mines & Geology and RRECL official HTML pages also returned the same access error in this run.
+- Checked the GitHub Actions artifact archive across the first five artifact pages for a Batch 18 / RGEO / geography / page-render / screenshot artifact; no matching artifact was available. The earlier tracked screenshot endpoint remains inaccessible.
+- No local re-render, mirror, TLS bypass, alternate host or unsupported endpoint was used. Batch 18 Q&A page-image visual QA and independent approval remain BLOCKED; all 25 records stay NEEDS_REVIEW. The source URLs and page/section locators remain preserved in the preflight.
+- Because the page-image gate remains unavailable, this run did not edit or promote any Batch 18 question. A separate, non-duplicative source-backed Geography depth increment was selected instead; see Batch 28.

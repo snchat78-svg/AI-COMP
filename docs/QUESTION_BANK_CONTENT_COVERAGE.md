@@ -1,3 +1,12 @@
+## 2026-12-24 — Rajasthan river-basin area increment (Batch 28)
+
+- Added five Hindi one-liner drafts RGEO-RBC-001–005 under the existing Rajasthan Geography → नदियाँ एवं अपवाह तंत्र → अपवाह बेसिन एवं नदी वर्गीकरण concept.
+- Source: Central Ground Water Board, Western Region Jaipur, Ground Water Year Book Rajasthan 2021–22, Table 4 “Distribution and Density of NHS (monitored) in River Basins”, printed p.16 / PDF p.25. Date-stamped values: Shekhawati 9,751; Ghaggar 5,202; Banganga 8,583; Sukli 990; West Banas 1,831 sq km. These are the report's 2021–22 table values, not claimed as current updates.
+- Exact/semantic duplicate preflight across the 17 Rajasthan JSON assets found no existing basin-area Q&A for these five basin/value pairs. The concept already had three separate Class X Chapter 1 candidates; the combined concept count is now eight. No new concept, topic or hierarchy.
+- A separate CGWB Master Plan (2020) describes 14 basins, while the 2021–22 Year Book says 15 main basins; no “total basins” question was created and the counts were not merged.
+- The Year Book text and Table 4 were searchable. The supported PDF screenshot call for PDF p.25 returned “URL is not accessible via this tool”; no image-based QA is claimed. All five additions remain NEEDS_REVIEW and require independent review.
+- Offline bundle grows from 3,031 to **3,036** rows; the parallel-subject asset grows from 1,047 to **1,052**, with Geography from 235 to **240**. Asset count remains 16. No core DB seed, live DB query/write, migration, syllabus approval, PYQ/VERIFIED promotion or Previous Exam publication.
+
 > **Scope note (2026-12-22):** This markdown and companion CSV track the separate Rajasthan offline one-liner/study-note candidate library. SR-6–SR-10 Previous Paper appearances are recorded separately in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv` and paper-specific candidate assets; do not add those records to one-liner totals or treat either count as live DB/verified content.
 
 ## 2026-12-17 — RBSE कक्षा 10 राजस्थान को जानो भाग 2, अध्याय 10 coverage handoff

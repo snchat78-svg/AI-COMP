@@ -1,3 +1,16 @@
+## 2026-12-24 — Rajasthan-first continuation after Batch 18 image-gate recheck (Phase 6.56)
+
+- Live main before this content commit: e7cf3f644fc3d0f4f1a158bd956c021b56c5371a. Open PRs #129, #145 and #146 inspected for awareness only; no PR/branch lane created. Exact starting-HEAD backend run [#51504271932](https://github.com/snchat78-svg/AI-COMP/actions/runs/51504271932) passed; Flutter [#51504271913](https://github.com/snchat78-svg/AI-COMP/actions/runs/51504271913) was still running when this increment began. Newest available APK artifact #17661479077 is from an earlier run/HEAD, not this starting HEAD; it is not evidence of a fresh APK for this change.
+- Batch 18 image attempt: official RBSE and Economic Review PDFs could not be opened; supported screenshot call for the new CGWB PDF p.25 also failed. No Batch 18 render artifact was found in the first five artifact pages. No mirrors, local re-render or endpoint/TLS bypass used. Batch 18 remains 25/25 NEEDS_REVIEW with visual QA blocked.
+- Bounded alternate Rajasthan work: added five source-attributed Hindi candidates RGEO-RBC-001–005 under the existing river-basin-classification concept from CGWB Ground Water Year Book Rajasthan 2021–22, Table 4, printed p.16/PDF p.25. Exact basin values and dated report context are recorded in the Batch 28 audit. The concept's total offline candidates rise from 3 to 8.
+- Updated the offline JSON asset, Python and Flutter regression tests, coverage CSV/Markdown, Batch 18 blocker logs, study-notes index, WORK_LOG, checkpoint, phase registry and roadmap. Offline bundle rises 3,031 → 3,036 rows; parallel asset 1,047 → 1,052; Geography 235 → 240. Existing catalogue hierarchy is unchanged; no taxonomy/DB seed change.
+- CGWB Master Plan 2020 says 14 river basins, while its 2021–22 Year Book says 15 main basins. No total-count question was added; no unsupported reconciliation. All five new records remain NEEDS_REVIEW. No DB query/write, migration, reviewer action, syllabus approval, PYQ/VERIFIED/Previous Exam promotion or quiz change.
+- Exact new-HEAD CI and release-mode APK verification are pending. Phase states unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED**.
+
+**NEXT ACTION:** run exact-HEAD backend pytest/API build and Flutter analyze/mobile tests/release APK verification for Batch 28; record test counts and artifact only if verified.
+
+---
+
 ## 2026-12-23 — Exact-HEAD CI evidence and Flutter test-count correction (Phase 6.56)
 
 - App/data implementation: [9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0](https://github.com/snchat78-svg/AI-COMP/commit/9369fecf1fb2d8acf6bfdd50ca7ef3b54c38a8c0); focused regression-test correction: [7839b1487e9c24f642348d45cd6182a06c054866](https://github.com/snchat78-svg/AI-COMP/commit/7839b1487e9c24f642348d45cd6182a06c054866). The only test-fix change updates the English-section candidate count from 325 to 333 because all eight new candidates retain source English stems and options.
