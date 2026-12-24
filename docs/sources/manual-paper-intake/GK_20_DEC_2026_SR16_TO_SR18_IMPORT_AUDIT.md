@@ -33,3 +33,24 @@ All candidate rows remain NEEDS_REVIEW. Hindi explanations are original concise 
 2. Independently review the Hindi explanations and canonical topic/subtopic assignments.
 3. Keep model-key status distinct from final-key status and leave all 240 candidates outside the VERIFIED and Quiz pools until review approval.
 4. Verify exact-HEAD backend and Flutter tests, including APK build/artifact if repository signing configuration allows it.
+
+## Initial SR-16 Q1–Q10 review — 2026-12-24
+
+Scope is deliberately limited to comparing the ten candidate stems/options and PDF-page locators with the preserved OCR text extracted from the source PDF. This is **not** a page-image sign-off; image-level proofreading and independent content approval remain open.
+
+- Source locator check: Q1–Q4 → PDF p.2; Q5–Q7 → p.3; Q8–Q9 → p.4; Q10 → p.5. Candidate records carry those same page numbers.
+- The Hindi stems/options for Q1–Q10 align with the corresponding Hindi blocks in the preserved extracted text. OCR itself contains ambiguous glyphs in some option labels, so the paper scan remains the final transcription reference.
+- The direct RPSC model key dated 09-12-2025 gives Q1–Q10 option sequence **2, 2, 4, 1, 3, 3, 3, 1, 4, 4**. The ten candidate `model_key_option_number` values match this sequence. This is a MODEL key, not a final-key approval.
+- Q1: Hindwi's catalogue attributes *द्रौपदी-विनय* to रामनाथ कविया. Current explanation is only a minimal answer restatement and should be improved before approval.
+- Q6: RPSC's model key gives option 3 (जयपुर), while multiple secondary exam-preparation pages give option 2 (अजमेर) for the same question wording. Preserve the model-key option as a provisional source record, but require primary historical evidence and any RPSC final key before approval.
+- Q7: secondary Rajasthan-history references place the देश-हितैषिणी सभा at उदयपुर on 2 July 1877 under महाराणा सज्जन सिंह. Current answer option 3 aligns, but its explanation is generic and should be replaced with the date/place/purpose context after source review.
+- Q8: RPSC's model key gives option 1 (both statements incorrect). A specialist secondary history note flags the Khadlai Ashram attribution and distinguishes it from related Bagar Seva Mandir / anti-liquor work. The founder and the exact objective in statement (B) need primary-source reconciliation; do not treat the model-key match as historical verification.
+- Q3, Q6, Q7, Q8 and Q10 currently have generic or insufficiently explanatory draft rationales. These remain explanation-review items; no approval was applied.
+- No candidate JSON, answer, topic mapping, review status or learner/Quiz data was changed during this check. All ten remain `NEEDS_REVIEW`.
+
+References checked:
+- RPSC Agriculture Department Exam 2024 Paper-I GK model key: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/41B1C02B-4748-4E32-BE1E-DBDC71A5D71F.pdf
+- *द्रौपदी-विनय* attribution: https://www.hindwi.org/khand-kavya/draupadi-winay-raamnath-kaviya-khand-kavya
+- देश-हितैषिणी सभा context: https://ignitebitacademy.co.in/rbse-books/raj-adhyayan-2/004-social-reforms-and-eradication-of-evil-practices-in-rajastha
+- Q6 conflicting secondary answers: https://rajrevision.pages.dev/rpsc/agriculture/Agriculture-DepttExam-2024/read and https://zonetech.in/question-answer/where-was-the-headquarters-of-%27rajputana-prantiya-sabha%27-established--c19f633ff5d8
+- Khadlai Ashram attribution caveat: https://risecivils.com/content/ras/prelims/rajasthan-history/tribal-movements/
