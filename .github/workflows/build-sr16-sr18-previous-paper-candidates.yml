@@ -1,0 +1,124 @@
+name: build-sr16-sr18-previous-paper-candidates
+run-name: "Build topic-mapped SR-16 to SR-18 Previous Paper candidates"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/build-sr16-sr18-previous-paper-candidates.yml"
+      - "scripts/build_gk20dec_sr16_sr18_previous_paper_candidates.py"
+      - "scripts/build_gk_sr13_sr14_previous_paper_candidates.py"
+      - "docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR16_TO_SR18/**"
+      - "apps/mobile/lib/data/local_previous_paper_candidates.dart"
+      - "apps/mobile/pubspec.yaml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-comp-gk-20-dec-sr-16-to-18-candidate-build
+  cancel-in-progress: false
+
+jobs:
+  build-candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install parser dependencies
+        run: python -m pip install --disable-pip-version-check requests beautifulsoup4
+
+      - name: Build candidates with exact question and RPSC model-key checks
+        run: python scripts/build_gk20dec_sr16_sr18_previous_paper_candidates.py
+
+      - name: Validate generated candidates and tracker coverage
+        run: |
+          python - <<'PY'
+          import csv, json
+          from pathlib import Path
+
+          specs = {
+              "sr16": (40, 40),
+              "sr17": (100, 100),
+              "sr18": (100, 100),
+          }
+          total = 0
+          all_ids = set()
+          for sid, (expected, max_q) in specs.items():
+              path = Path(f"apps/mobile/assets/question_bank/gk_20_dec_2026_{sid}_q1_{max_q}_candidates.json")
+              obj = json.loads(path.read_text(encoding="utf-8"))
+              rows = obj["items"]
+              numbers = {row["question_number"] for row in rows}
+              assert len(rows) == expected, (sid, len(rows))
+              assert numbers == set(range(1, max_q + 1)), sid
+              assert len({row["candidate_id"] for row in rows}) == expected, sid
+              assert all(len(row["options_hi"]) == 4 for row in rows), sid
+              assert all(row["question_text_hi"] and row["answer_in_hindi"] and row["explanation_hi"] for row in rows), sid
+              assert all(row["review_status"] == "NEEDS_REVIEW" and not row["live_database_write"] for row in rows), sid
+              assert all(row["concept_id"] and row["canonical_topic"] and row["canonical_subtopic"] for row in rows), sid
+              assert all(row["pdf_page"] >= 2 for row in rows), sid
+              for row in rows:
+                  if row["candidate_id"] in all_ids:
+                      raise AssertionError(f"duplicate candidate id: {row['candidate_id']}")
+                  all_ids.add(row["candidate_id"])
+              total += len(rows)
+          with Path("docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_QUESTION_TRACKER.csv").open(encoding="utf-8-sig") as f:
+              tracker = list(csv.DictReader(f))
+          assert len(tracker) == 240, len(tracker)
+          assert len({row["candidate_id"] for row in tracker}) == 240
+          assert total == 240
+          print("Validated 240 paper appearances; no question-number gaps; all remain review-only.")
+          PY
+
+      - name: Commit assets, loader, tracker and audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr16_q1_40_candidates.json
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr17_q1_100_candidates.json
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr18_q1_100_candidates.json
+          git add apps/mobile/lib/data/local_previous_paper_candidates.dart
+          git add apps/mobile/pubspec.yaml
+          git add apps/mobile/test/local_previous_paper_candidates_test.dart
+          git add apps/mobile/lib/data/question_bank_content_sync.dart 2>/dev/null || true
+          git add apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json
+          git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_IMPORT_AUDIT.md
+          git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_QUESTION_TRACKER.csv
+          git commit -m "Add 240 topic-mapped SR-16 to SR-18 review candidates"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Cannot safely rebase generated SR-16 to SR-18 candidates."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Published SR-16 to SR-18 review candidates on main."
+              exit 0
+            fi
+            sleep "$((attempt * 3))"
+          done
+          echo "::error::Could not publish the candidate batch after five safe push attempts."
+          exit 1
+
+      - name: Publish summary
+        if: always()
+        run: |
+          {
+            echo "## SR-16 to SR-18 candidate build"
+            echo
+            echo "- Expected/imported paper appearances: 240 (SR-16 40; SR-17 100; SR-18 100)."
+            echo "- Exact question-number ranges and all RPSC model-key option numbers are validated before write."
+            echo "- All candidates remain NEEDS_REVIEW and Quiz/verified-history excluded."
+            echo "- Explanations are original concise drafts and require independent review."
+          } >> "$GITHUB_STEP_SUMMARY"
