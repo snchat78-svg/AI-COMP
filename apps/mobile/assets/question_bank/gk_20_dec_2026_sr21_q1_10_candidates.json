@@ -1,0 +1,766 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-24",
+  "description": "10 original-paper-matched Hindi Previous Paper review candidates (SR-21 Q1-Q10), checked against rendered source pages and the RPSC official model answer key. Final-key and independent explanation/topic review remain pending.",
+  "source_id": "SR-21",
+  "source_file": "docs/sources/21. gk.pdf",
+  "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+  "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/",
+  "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q001",
+      "concept_id": "catalog.catalog.rajasthan_art_and_culture_education_and_literature_rajasthani_language_and_dialects",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थानी भाषा एवं बोलियाँ",
+      "question_number": 1,
+      "question_text_hi": "राजस्थानी भाषा के संदर्भ में निम्न कथनों पर विचार कीजिए –\n(अ) मध्यकालीन राजस्थानी भाषा में “गीत” और “दूहा” प्रमुख छंद थे।\n(ब) इस समय पिंगल भाषा का प्रचलन हुआ, जिस पर ब्रज भाषा का प्रभाव था।\nनीचे दिये गये विकल्पों में से सही उत्तर का चयन कीजिए –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(अ) एवं (ब) दोनों सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (ब) सही है।"
+        },
+        {
+          "key": "3",
+          "text": "(अ) एवं (ब) दोनों सही नहीं हैं।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (अ) सही है।"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (अ) एवं (ब) दोनों सही हैं।",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "SR-21 — प्रश्न 1, PDF पृष्ठ 2",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 1; PDF पृष्ठ 2; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=2",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "Consider the following statements regarding the Rajasthani language – (A) In the Medieval Rajasthani Language “Geet” and “Dooha” were the prominent verse (Chand). (B) Pingal became prevalent at this time which has influence of Braj Language. Choose the right answer from the options given below -",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (A) and (B) are correct."
+        },
+        {
+          "key": "2",
+          "text": "Only (B) is correct."
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B) are not correct."
+        },
+        {
+          "key": "4",
+          "text": "Only (A) is correct."
+        }
+      ],
+      "explanation_hi": "मध्यकालीन राजस्थानी (डिंगल) काव्य में ‘गीत’ और ‘दूहा’ प्रमुख छंद माने जाते थे। इसी काल में पिंगल शैली का प्रचलन भी हुआ, जिसमें ब्रज भाषा का स्पष्ट प्रभाव था। इसलिए दोनों कथन सही हैं।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q002",
+      "concept_id": "catalog.catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
+      "question_number": 2,
+      "question_text_hi": "किस लोक देवता का मेला भाद्रपद कृष्ण पक्ष नवमी को आयोजित होता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मीराबाई"
+        },
+        {
+          "key": "2",
+          "text": "तेजाजी"
+        },
+        {
+          "key": "3",
+          "text": "रामदेव"
+        },
+        {
+          "key": "4",
+          "text": "गोगाजी"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गोगाजी",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "SR-21 — प्रश्न 2, PDF पृष्ठ 2",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 2; PDF पृष्ठ 2; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=2",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "The fair of which folk deity is held on Bhadrapada Krishna Paksha Navami?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mirabai"
+        },
+        {
+          "key": "2",
+          "text": "Tejaji"
+        },
+        {
+          "key": "3",
+          "text": "Ramdev"
+        },
+        {
+          "key": "4",
+          "text": "Gogaji"
+        }
+      ],
+      "explanation_hi": "गोगाजी का प्रमुख मेला भाद्रपद कृष्ण नवमी (गोगा नवमी) को हनुमानगढ़ जिले के गोगामेड़ी में आयोजित होता है। लोकपरंपरा में गोगाजी को सर्पों के देवता और ‘जाहरपीर’ के रूप में पूजा जाता है। उनका जन्मस्थान ददरेवा (चूरू) माना जाता है।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q003",
+      "concept_id": "catalog.catalog.rajasthan_history_peasant_and_tribal_movements_eki_movement",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "एकी आंदोलन",
+      "question_number": 3,
+      "question_text_hi": "मेवाड़ राज्य के भील किसे अवतारी पुरुष मानते थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विजय सिंह पथिक"
+        },
+        {
+          "key": "2",
+          "text": "गोविन्द गुरु"
+        },
+        {
+          "key": "3",
+          "text": "मोतीलाल तेजावत"
+        },
+        {
+          "key": "4",
+          "text": "रामनारायण चौधरी"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — मोतीलाल तेजावत",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "SR-21 — प्रश्न 3, PDF पृष्ठ 2",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 3; PDF पृष्ठ 2; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=2",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "Whom did the Bhils of the Mewar State consider as an incarnate man?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Vijay Singh Pathik"
+        },
+        {
+          "key": "2",
+          "text": "Govind Guru"
+        },
+        {
+          "key": "3",
+          "text": "Motilal Tejawat"
+        },
+        {
+          "key": "4",
+          "text": "Ramnarayan Chaudhary"
+        }
+      ],
+      "explanation_hi": "मोतीलाल तेजावत ने 1921 में मेवाड़-भोमट क्षेत्र के भीलों के एकी आंदोलन का नेतृत्व किया। मेवाड़ के भील उन्हें अवतारी पुरुष मानते थे और ‘बावजी’ कहकर संबोधित करते थे। इसलिए सही उत्तर मोतीलाल तेजावत है।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q004",
+      "concept_id": "catalog.catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_script_and_writing_forms",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "राजस्थानी लिपि एवं लेखन परंपरा",
+      "question_number": 4,
+      "question_text_hi": "राजस्थानी लिपि को किस रूप में लिखा जाता था?\n(i) महाजनी\n(ii) कामदारी\n(iii) शास्त्री\nसही विकल्प चुनिये –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(ii), (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (ii)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii), (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(i), (iii)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (i), (ii), (iii)",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "SR-21 — प्रश्न 4, PDF पृष्ठ 2",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 4; PDF पृष्ठ 2; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=2",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "In which form was Rajasthani script written? (i) Mahajani (ii) Kamdari (iii) Shastri. Choose the correct option -",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(ii), (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (ii)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii), (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(i), (iii)"
+        }
+      ],
+      "explanation_hi": "राजस्थानी लेखन-परंपरा में महाजनी, कामदारी और शास्त्री—तीनों रूपों का उल्लेख मिलता है। महाजनी का प्रयोग व्यापारी, कामदारी का प्रयोग राज्य के कामदार/कार्यालयी कर्मचारी और शास्त्री रूप का उपयोग पंडितों द्वारा शास्त्रीय लेखन में किया जाता था। इसलिए तीनों सही हैं।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q005",
+      "concept_id": "catalog.catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "बिजोलिया किसान आंदोलन",
+      "question_number": 5,
+      "question_text_hi": "निम्न में से किन समाचार पत्रों में बिजोलिया किसान आन्दोलन की खबरें प्रकाशित हुईं?\n(i) प्रभा\n(ii) प्रताप\n(iii) केसरी\n(iv) वेंकटेश्वर समाचार\nसही विकल्प चुनिये –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i), (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii), (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii), (iii), (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(ii), (iii), (iv)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (i), (ii), (iii), (iv)",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "SR-21 — प्रश्न 5, PDF पृष्ठ 2",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 5; PDF पृष्ठ 2; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=2",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "In which of the following newspapers were the news of Bijolia Peasant Movement published? (i) Prabha (ii) Pratap (iii) Kesari (iv) Venkateshwar Samachar. Choose the correct option -",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i), (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii), (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii), (iii), (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(ii), (iii), (iv)"
+        }
+      ],
+      "explanation_hi": "बिजोलिया किसान आंदोलन की खबरें प्रभा, प्रताप, केसरी और वेंकटेश्वर समाचार—चारों पत्रों में प्रकाशित हुईं। विजय सिंह पथिक के प्रयासों से आंदोलन को व्यापक प्रचार मिला; प्रताप ने इसे विशेष प्रमुखता दी।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q006",
+      "concept_id": "catalog.catalog.rajasthan_history_historical_sources_archaeological_excavations",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत",
+      "canonical_subtopic": "पुरातात्विक उत्खनन एवं अवशेष",
+      "question_number": 6,
+      "question_text_hi": "बागोर पुरास्थल के संदर्भ में कौनसे कथन सही हैं?\n(1) यह कोठारी नदी के तट पर स्थित है।\n(2) स्थानीय लोग इसे ‘महासती’ के नाम से जानते हैं।\n(3) इसके उत्खनन कार्य से डॉ. वी.एन. मिश्रा सम्बद्ध रहे।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (1) और (2) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (1) और (3) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (2) और (3) सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "(1), (2) और (3) सभी सही हैं।"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (1), (2) और (3) सभी सही हैं।",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "SR-21 — प्रश्न 6, PDF पृष्ठ 3",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 6; PDF पृष्ठ 3; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=3",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "Which sentences are correct regarding Bagor archaeological site? (1) It is situated on the bank of Kothari river. (2) Local people know it as ‘Mahasati’. (3) Dr. V.N. Misra was associated with its excavation.",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (1) and (2) are correct."
+        },
+        {
+          "key": "2",
+          "text": "Only (1) and (3) are correct."
+        },
+        {
+          "key": "3",
+          "text": "Only (2) and (3) are correct."
+        },
+        {
+          "key": "4",
+          "text": "(1), (2) and (3) all are correct."
+        }
+      ],
+      "explanation_hi": "बागोर (भीलवाड़ा) कोठारी नदी के तट पर स्थित एक महत्वपूर्ण मध्यपाषाण पुरास्थल है। इसके टीले को स्थानीय लोग ‘महासती’ कहते हैं। इसके उत्खनन कार्य से डॉ. वी.एन. मिश्रा जुड़े थे। इसलिए तीनों कथन सही हैं।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q007",
+      "concept_id": "catalog.catalog.rajasthan_art_and_culture_religion_and_philosophy_vaishnava_sampradayas",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "धर्म एवं दर्शन",
+      "canonical_subtopic": "वैष्णव संप्रदाय एवं पीठ",
+      "question_number": 7,
+      "question_text_hi": "सलेमाबाद में निम्बार्क पीठ के संस्थापक निम्न में से कौन थे?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हरिव्यास"
+        },
+        {
+          "key": "2",
+          "text": "दामोदर"
+        },
+        {
+          "key": "3",
+          "text": "विष्णु स्वामी"
+        },
+        {
+          "key": "4",
+          "text": "परशुराम देव"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — परशुराम देव",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "SR-21 — प्रश्न 7, PDF पृष्ठ 3",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 7; PDF पृष्ठ 3; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=3",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "Who among the following was the founder of Nimbark Peeth in Salemabad?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Harivyas"
+        },
+        {
+          "key": "2",
+          "text": "Damodar"
+        },
+        {
+          "key": "3",
+          "text": "Vishnu Swami"
+        },
+        {
+          "key": "4",
+          "text": "Parshuram Dev"
+        }
+      ],
+      "explanation_hi": "राजस्थान में निम्बार्क संप्रदाय का प्रमुख पीठ सलेमाबाद (अजमेर क्षेत्र) में स्थित है। इसकी स्थापना 16वीं शताब्दी में परशुराम देवाचार्य ने की थी। इसलिए सही विकल्प परशुराम देव है।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q008",
+      "concept_id": "catalog.catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "प्रारंभिक मुस्लिम आक्रमण एवं प्रतिरोध",
+      "question_number": 8,
+      "question_text_hi": "मेड़ता के पास हुए युद्ध में अलाउद्दीन खिलजी के किस सेनानायक एवं उसकी पत्नी को कान्हड़ देव की सेना ने बंदी बना लिया था?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शम्स खाँ"
+        },
+        {
+          "key": "2",
+          "text": "कमालुद्दीन गुर्ग"
+        },
+        {
+          "key": "3",
+          "text": "नुसरत खाँ"
+        },
+        {
+          "key": "4",
+          "text": "उलूग खाँ"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — शम्स खाँ",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "SR-21 — प्रश्न 8, PDF पृष्ठ 3",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 8; PDF पृष्ठ 3; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=3",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "In the battle near Merta which general of Alauddin Khilji and his wife were taken captive by Kanhad Dev's army?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shams Khan"
+        },
+        {
+          "key": "2",
+          "text": "Kamaluddin Gurg"
+        },
+        {
+          "key": "3",
+          "text": "Nusrat Khan"
+        },
+        {
+          "key": "4",
+          "text": "Ulugh Khan"
+        }
+      ],
+      "explanation_hi": "पद्मनाभ रचित ‘कान्हड़दे प्रबंध’ में जालौर के चौहान शासक कान्हड़देव के अलाउद्दीन खिलजी से संघर्ष का वर्णन मिलता है। मेड़ता के निकट युद्ध में कान्हड़देव की सेना ने खिलजी सेनानायक शम्स खाँ और उसकी पत्नी को बंदी बनाया था।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q009",
+      "concept_id": "catalog.catalog.rajasthan_history_major_dynasties_chauhan",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्रमुख राजवंश",
+      "canonical_subtopic": "चौहान वंश",
+      "question_number": 9,
+      "question_text_hi": "चाहमान शासक विग्रहराज चतुर्थ के संदर्भ में निम्न में से कौनसा कथन सत्य नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उन्होंने अजमेर में एक संस्कृत विद्यालय का निर्माण करवाया।"
+        },
+        {
+          "key": "2",
+          "text": "उसने ललित विग्रह नाटक की रचना की।"
+        },
+        {
+          "key": "3",
+          "text": "सोमदेव उनका राजकवि था।"
+        },
+        {
+          "key": "4",
+          "text": "उन्होंने दिल्ली के तोमर और चालुक्य शासकों को पराजित करके चौहान राज्य का विस्तार किया।"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — उसने ललित विग्रह नाटक की रचना की।",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "SR-21 — प्रश्न 9, PDF पृष्ठ 3",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 9; PDF पृष्ठ 3; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=3",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "Which of the following statement is not correct regarding Chahamana ruler Vigraharaja IV?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He built a Sanskrit school at Ajmer."
+        },
+        {
+          "key": "2",
+          "text": "He wrote the Drama Lalit Vigrah."
+        },
+        {
+          "key": "3",
+          "text": "Somdeva was his royal-poet."
+        },
+        {
+          "key": "4",
+          "text": "He expanded the Chauhan kingdom by defeating Tomars of Delhi and Chalukya rulers."
+        }
+      ],
+      "explanation_hi": "विग्रहराज चतुर्थ (बीसलदेव) ने ‘हरिकेलि’ नाटक की रचना की थी। ‘ललित विग्रहराज’ के रचयिता उनके राजकवि सोमदेव थे। इसलिए यह कथन कि विग्रहराज ने स्वयं ‘ललित विग्रह’ नाटक लिखा, सही नहीं है।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q010",
+      "concept_id": "catalog.catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "राजस्थानी साहित्य",
+      "question_number": 10,
+      "question_text_hi": "राजस्थानी भाषा का निम्न में से कौनसा ग्रंथ गद्य एवं पद्य दोनों में लिखा गया?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कान्हड़दे प्रबंध"
+        },
+        {
+          "key": "2",
+          "text": "अचलदास खींची री वचनिका"
+        },
+        {
+          "key": "3",
+          "text": "हरिकेलि"
+        },
+        {
+          "key": "4",
+          "text": "वेलि किसन रुक्मणी री"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अचलदास खींची री वचनिका",
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "SR-21 — प्रश्न 10, PDF पृष्ठ 3",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 10; PDF पृष्ठ 3; पेपर कोड 40; पुस्तिका SPL-25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=3",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "original_question_text_en": "Which of the following work of Rajasthani language was written in both prose and poetry?",
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kanhadde Prabandh"
+        },
+        {
+          "key": "2",
+          "text": "Achaldas Khichi Ri Vachanika"
+        },
+        {
+          "key": "3",
+          "text": "Harikeli"
+        },
+        {
+          "key": "4",
+          "text": "Veli Krisan – Rukmani Ri"
+        }
+      ],
+      "explanation_hi": "‘अचलदास खींची री वचनिका’ शिवदास गाडण की रचना है। वचनिका शैली में गद्य और पद्य दोनों का मिश्रण मिलता है। यह रचना 1423 ई. में गागरोन के अचलदास खींची और मालवा के सुल्तान होशंगशाह के संघर्ष से संबंधित है। इसलिए यही सही विकल्प है।",
+      "explanation_status": "HINDI_EXPLANATION_FROM_RISE_REFERENCE; NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; RPSC_MODEL_KEY_OPTION_MATCHED; RISE_REFERENCE_MATCHED",
+      "source_provenance": "USER_REPOSITORY_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY; RISE_CIVIL_SERVICES_QUESTION_ANSWER_EXPLANATION_REFERENCE",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    }
+  ]
+}
