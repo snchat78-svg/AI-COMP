@@ -264,7 +264,7 @@ def topic_mapping(sid, qn, stem):
         ("sr17",22): M("राजस्थान इतिहास","मध्यकालीन राजस्थान","मेवाड़","rajasthan_history_medieval_rajasthan_mewar"),
         ("sr17",23): M("राजस्थान इतिहास","स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण","राजस्थान में 1857 का विद्रोह","rajasthan_history_freedom_movement_and_integration_revolt_of_1857_in_rajasthan"),
         ("sr17",24): M("राजस्थान इतिहास","स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण","प्रजामंडल आंदोलन","rajasthan_history_freedom_movement_and_integration_public_awareness_press_literature"),
-        ("sr17",25): M("राजस्थान कला एवं संस्कृति","मेले एवं त्योहार","त्योहार एवं पंचांग","rajasthan_art_and_culture_fairs_and_festivals_festivals_and_calendar"),
+        ("sr17",25): M("राजस्थान कला एवं संस्कृति","मेले एवं त्योहार","त्योहार एवं पंचांग","rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs"),
         ("sr17",26): M("राजस्थान कला एवं संस्कृति","भाषा, जनजातियाँ एवं परंपराएँ","लोकदेवता एवं लोकदेवियाँ","rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities"),
         ("sr17",27): M("राजस्थान कला एवं संस्कृति","चित्रकला एवं हस्तशिल्प","बंधेज एवं लहरिया","rajasthan_art_and_culture_painting_and_handicrafts_bandhani_and_leheriya"),
         ("sr17",28): M("राजस्थान इतिहास","ऐतिहासिक स्रोत","सिक्के","rajasthan_history_historical_sources_coins"),
@@ -454,6 +454,12 @@ def build():
     taxonomy.NEW_TAXONOMY.setdefault("शैक्षिक मनोविज्ञान", {}).setdefault(
         "जीवन एवं करियर कौशल", []
     ).append(("21वीं सदी के कौशल", "educational_psychology_21st_century_skills"))
+    taxonomy.NEW_TAXONOMY.setdefault("भारत सामान्य अध्ययन", {}).setdefault(
+        "अंतरराष्ट्रीय संबंध", []
+    ).extend([
+        ("भारत के पड़ोसी देशों से संबंध", "international_relations_foreign_policy_and_panchsheel"),
+        ("अंतरराष्ट्रीय संगठन", "international_relations_international_organizations"),
+    ])
     taxonomy.ensure_taxonomy()
     catalogue = json.loads((BANK/"rajasthan_offline_catalogue.json").read_text(encoding="utf-8"))
     concepts = {sub["concept_id"] for subject in catalogue["subjects"] for group in subject["topic_groups"] for sub in group["subtopics"]}
