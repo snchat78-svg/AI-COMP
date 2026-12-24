@@ -13,7 +13,7 @@ void main() {
   test('bundled offline Hindi drafts include all sixteen assets and the original five Chapter 2 site concepts', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
     expect(items.length, 3036);
-    expect(LocalQuestionBankDrafts.totalCount, 3031);
+    expect(LocalQuestionBankDrafts.totalCount, 3036);
     final rbseHistoryCulture = items
         .where((item) => item.oneLinerId.startsWith('RBSE-HC-'))
         .toList(growable: false);
@@ -251,7 +251,7 @@ void main() {
 
   test('local draft IDs are unique and never marked verified', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
-    expect(items.map((item) => item.oneLinerId).toSet().length, 3031);
+    expect(items.map((item) => item.oneLinerId).toSet().length, 3036);
     expect(items.any((item) => item.verificationStatus == 'VERIFIED'), isFalse);
     expect(items.every((item) => item.languageCode == 'hi'), isTrue);
     expect(items.every((item) => item.sourceUrl?.startsWith('https://') == true), isTrue);
