@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 1235 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2030 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(1235));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(1235));
+    expect(items, hasLength(2030));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2030));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -1111,11 +1111,69 @@ void main() {
     );
   });
 
+  test('SR-19, SR-20, SR-22 to SR-25 are source-linked Hindi four-option review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+
+    final sr19 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-19-Q')).toList()
+      ..sort((a,b) => a.questionNumber.compareTo(b.questionNumber));
+    expect(sr19, hasLength(100));
+    expect(sr19.map((item) => item.questionNumber).toSet(), hasLength(100));
+    expect(sr19.every((item) => item.questionTextHindi.isNotEmpty && item.optionsHindi.length == 4 &&
+        item.answerInHindi.isNotEmpty && item.explanationHindi?.isNotEmpty == true &&
+        item.topic.isNotEmpty && item.subtopic.isNotEmpty && item.pdfPage >= 2 &&
+        item.reviewStatus == 'NEEDS_REVIEW' && !item.liveDatabaseWrite), isTrue);
+
+    final sr20 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-20-Q')).toList()
+      ..sort((a,b) => a.questionNumber.compareTo(b.questionNumber));
+    expect(sr20, hasLength(148));
+    expect(sr20.map((item) => item.questionNumber).toSet(), hasLength(148));
+    expect(sr20.every((item) => item.questionTextHindi.isNotEmpty && item.optionsHindi.length == 4 &&
+        item.answerInHindi.isNotEmpty && item.explanationHindi?.isNotEmpty == true &&
+        item.topic.isNotEmpty && item.subtopic.isNotEmpty && item.pdfPage >= 2 &&
+        item.reviewStatus == 'NEEDS_REVIEW' && !item.liveDatabaseWrite), isTrue);
+
+    final sr22 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-22-Q')).toList()
+      ..sort((a,b) => a.questionNumber.compareTo(b.questionNumber));
+    expect(sr22, hasLength(98));
+    expect(sr22.map((item) => item.questionNumber).toSet(), hasLength(98));
+    expect(sr22.every((item) => item.questionTextHindi.isNotEmpty && item.optionsHindi.length == 4 &&
+        item.answerInHindi.isNotEmpty && item.explanationHindi?.isNotEmpty == true &&
+        item.topic.isNotEmpty && item.subtopic.isNotEmpty && item.pdfPage >= 2 &&
+        item.reviewStatus == 'NEEDS_REVIEW' && !item.liveDatabaseWrite), isTrue);
+
+    final sr23 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-23-Q')).toList()
+      ..sort((a,b) => a.questionNumber.compareTo(b.questionNumber));
+    expect(sr23, hasLength(149));
+    expect(sr23.map((item) => item.questionNumber).toSet(), hasLength(149));
+    expect(sr23.every((item) => item.questionTextHindi.isNotEmpty && item.optionsHindi.length == 4 &&
+        item.answerInHindi.isNotEmpty && item.explanationHindi?.isNotEmpty == true &&
+        item.topic.isNotEmpty && item.subtopic.isNotEmpty && item.pdfPage >= 2 &&
+        item.reviewStatus == 'NEEDS_REVIEW' && !item.liveDatabaseWrite), isTrue);
+
+    final sr24 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-24-Q')).toList()
+      ..sort((a,b) => a.questionNumber.compareTo(b.questionNumber));
+    expect(sr24, hasLength(150));
+    expect(sr24.map((item) => item.questionNumber).toSet(), hasLength(150));
+    expect(sr24.every((item) => item.questionTextHindi.isNotEmpty && item.optionsHindi.length == 4 &&
+        item.answerInHindi.isNotEmpty && item.explanationHindi?.isNotEmpty == true &&
+        item.topic.isNotEmpty && item.subtopic.isNotEmpty && item.pdfPage >= 2 &&
+        item.reviewStatus == 'NEEDS_REVIEW' && !item.liveDatabaseWrite), isTrue);
+
+    final sr25 = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-25-Q')).toList()
+      ..sort((a,b) => a.questionNumber.compareTo(b.questionNumber));
+    expect(sr25, hasLength(150));
+    expect(sr25.map((item) => item.questionNumber).toSet(), hasLength(150));
+    expect(sr25.every((item) => item.questionTextHindi.isNotEmpty && item.optionsHindi.length == 4 &&
+        item.answerInHindi.isNotEmpty && item.explanationHindi?.isNotEmpty == true &&
+        item.topic.isNotEmpty && item.subtopic.isNotEmpty && item.pdfPage >= 2 &&
+        item.reviewStatus == 'NEEDS_REVIEW' && !item.liveDatabaseWrite), isTrue);
+  });
+
   test('English-section candidates preserve original English questions and all options', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(333));
+    expect(english, hasLength(733));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);

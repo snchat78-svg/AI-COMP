@@ -32,6 +32,12 @@ flutter:
     - assets/question_bank/gk_20_dec_2026_sr12_q1_40_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr15_q1_40_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr18_q1_100_candidates.json
+    - assets/question_bank/gk_20_dec_2026_sr19_q1_100_candidates.json
+    - assets/question_bank/gk_20_dec_2026_sr20_q1_150_candidates.json
+    - assets/question_bank/gk_20_dec_2026_sr22_q1_100_candidates.json
+    - assets/question_bank/gk_20_dec_2026_sr23_q1_150_candidates.json
+    - assets/question_bank/gk_20_dec_2026_sr24_q1_150_candidates.json
+    - assets/question_bank/gk_20_dec_2026_sr25_q1_150_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr17_q1_100_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr16_q1_40_candidates.json
     - assets/question_bank/illustrations/sr11_q31_rajasthan_climate_zone.webp

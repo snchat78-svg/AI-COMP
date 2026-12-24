@@ -1605,6 +1605,111 @@
           ]
         }
       ]
+    },
+    {
+      "subject_id": "हिन्दी भाषा",
+      "subject_label": "हिन्दी भाषा",
+      "topic_groups": [
+        {
+          "topic_name": "हिन्दी व्याकरण एवं भाषा ज्ञान",
+          "subtopics": [
+            {
+              "label": "शब्द-भंडार, पर्यायवाची एवं विलोम",
+              "concept_id": "catalog.hindi_vocabulary_synonyms_antonyms"
+            },
+            {
+              "label": "संधि एवं समास",
+              "concept_id": "catalog.hindi_grammar_sandhi_samas"
+            },
+            {
+              "label": "उपसर्ग, प्रत्यय एवं शब्द-रचना",
+              "concept_id": "catalog.hindi_grammar_morphology"
+            },
+            {
+              "label": "वाक्य-शुद्धि एवं वाक्य-विन्यास",
+              "concept_id": "catalog.hindi_grammar_sentence_correction"
+            },
+            {
+              "label": "रस, छंद एवं अलंकार",
+              "concept_id": "catalog.hindi_poetics_ras_chhand_alankar"
+            },
+            {
+              "label": "मुहावरे एवं लोकोक्तियाँ",
+              "concept_id": "catalog.hindi_idioms_proverbs"
+            },
+            {
+              "label": "अशुद्धि-शोधन एवं विराम-चिह्न",
+              "concept_id": "catalog.hindi_grammar_proofreading_punctuation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "अंग्रेज़ी भाषा",
+      "subject_label": "अंग्रेज़ी भाषा",
+      "topic_groups": [
+        {
+          "topic_name": "English Grammar and Vocabulary",
+          "subtopics": [
+            {
+              "label": "Synonyms and Antonyms",
+              "concept_id": "catalog.english_vocabulary_synonyms_antonyms"
+            },
+            {
+              "label": "Idioms and Phrases",
+              "concept_id": "catalog.english_vocabulary_idioms_phrases"
+            },
+            {
+              "label": "Tenses, Voice and Narration",
+              "concept_id": "catalog.english_grammar_tenses_voice_narration"
+            },
+            {
+              "label": "Sentence Correction and Usage",
+              "concept_id": "catalog.english_grammar_sentence_correction"
+            },
+            {
+              "label": "Prepositions, Articles and Conjunctions",
+              "concept_id": "catalog.english_grammar_prepositions_articles"
+            },
+            {
+              "label": "Comprehension and Writing",
+              "concept_id": "catalog.english_reading_comprehension_writing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "जनसंपर्क एवं पत्रकारिता",
+      "subject_label": "जनसंपर्क एवं पत्रकारिता",
+      "topic_groups": [
+        {
+          "topic_name": "जनसंपर्क एवं संचार",
+          "subtopics": [
+            {
+              "label": "जनसंपर्क के सिद्धांत एवं कार्य",
+              "concept_id": "catalog.public_relations_fundamentals"
+            },
+            {
+              "label": "मास कम्युनिकेशन एवं मीडिया",
+              "concept_id": "catalog.public_relations_mass_communication_media"
+            },
+            {
+              "label": "पत्रकारिता, समाचार एवं लेखन",
+              "concept_id": "catalog.public_relations_journalism_news_writing"
+            },
+            {
+              "label": "विज्ञापन, अभियान एवं जनमत",
+              "concept_id": "catalog.public_relations_advertising_campaigns"
+            },
+            {
+              "label": "मीडिया कानून, नैतिकता एवं संगठन",
+              "concept_id": "catalog.public_relations_media_law_ethics"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

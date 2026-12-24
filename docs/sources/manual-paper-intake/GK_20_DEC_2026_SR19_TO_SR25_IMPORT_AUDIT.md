@@ -48,3 +48,15 @@ The page-wise extraction workflow [#51577217771](https://github.com/snchat78-svg
 - Extraction is complete and all 900 cover-listed appearances are inventoried.
 - No SR-19…SR-25 candidate assets or app loader entries have been created yet.
 - **Next implementation:** begin with SR-19 Q1–Q100, using TopKaro + RPSC final key; then proceed SR-20 Q1–Q150, SR-21 Q1–Q100, SR-22 Q1–Q100, SR-23 Q1–Q150, SR-24 Q1–Q150 and SR-25 Q1–Q150. Persist each completed verified batch, not all at the end.
+
+
+## SR-19 to SR-25 Import Batch A — 2026-12-24
+
+- Added **795 source-attributed Hindi review candidates** to the local app assets: SR-19 100; SR-20 148; SR-22 98; SR-23 149; SR-24 150; SR-25 150. Five questions are absent from the answerable app assets because the answer-source pages identify them as deleted by RPSC: SR-20 Q68/Q149, SR-22 Q6/Q28, SR-23 Q116. They remain in the 900-row tracker with explicit `EXCLUDED_BY_OFFICIAL_FINAL_KEY` status and are not assigned invented options/answers.
+- SR-21 Q1-Q100 are transcription-inventory rows only and remain blocked from app import because the uploaded booklet cover identifies a different sitting (PTI & Librarian Secondary Education Department, SPL-25, handwritten 03-10-2025) from the readily available RPSC/Rise key (Sanskrit College Education, 03-05-2025). The uploaded scan's later questions differ; do not apply that unrelated key.
+- Every imported record has its own SR-specific candidate ID, four Hindi options, Hindi answer, translated/original Hindi explanation, exact source-paper question number, PDF page match, paper reference and canonical topic/subtopic. Repeated questions are intentionally retained across separate paper IDs.
+- All 795 records remain `NEEDS_REVIEW`, candidate-only, live_database_write=false; no verified-history, Quiz or production DB write. Source-page transcription and answer-key reconciliation still require independent review.
+- Aggregate offline candidates expected: **2030**. English-original records expected: **733** (previous 333 + SR-19 100 + SR-24/25 300).
+
+**NEXT:** investigate the correct SR-21 answer key/source; image-proof question/options for the 795 imported records; reconcile SR-20/22 model/final key and SR-24/25 secondary answers; improve any taxonomy fallback flags; then continue with SR-21 only when answers are supported.
+

@@ -1,3 +1,14 @@
+## 2026-12-24 — SR-19 to SR-25 Import Batch A: 795 candidates added
+
+- Candidate assets and app wiring added for SR-19, SR-20, SR-22, SR-23, SR-24 and SR-25. Exact counts: 100, 148, 98, 149, 150 and 150 respectively = **795 review-only paper appearances**. Five paper questions were deleted in the official final-key record/reproduced explanation pages (SR-20 Q68/Q149; SR-22 Q6/Q28; SR-23 Q116) and remain tracker-only.
+- SR-21 Q1-Q100 remain answer-source blocked; do not reuse the distinct Sanskrit College Paper-III key for the Secondary Education SPL-25 booklet.
+- Each asset row carries SR-specific ID, Hindi question/options/answer/explanation, page locator, source SHA/reference and canonical topic/subtopic. Duplicate stems across papers are not deduplicated.
+- All imported rows are NEEDS_REVIEW and not Quiz/verified/DB eligible. Aggregate local candidate count expected: 2030; English-original count expected: 733.
+
+**NEXT:** resolve SR-21 key provenance; perform page-image proofread and independent key/topic review of the 795 imported records; verify Flutter exact-HEAD tests; then resume at SR-21 Q1 only after answer source is established.
+
+---
+
 ## 2026-12-24 — SR-19 to SR-25 extraction complete; import not yet started
 
 - Workflow [#51577217771](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) **SUCCESS**. Seven source PDFs fully rendered and text-extracted: **216 pages**. Artifact [#17765181559](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) contains all rendered page images; OCR manifest/page index/text are persisted in Git under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25/`.

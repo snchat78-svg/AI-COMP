@@ -200,6 +200,18 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr17_q1_100_candidates.json';
   static const String _sr18GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr18_q1_100_candidates.json';
+  static const String _sr19GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr19_q1_100_candidates.json';
+  static const String _sr20GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr20_q1_150_candidates.json';
+  static const String _sr22GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr22_q1_100_candidates.json';
+  static const String _sr23GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr23_q1_150_candidates.json';
+  static const String _sr24GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr24_q1_150_candidates.json';
+  static const String _sr25GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr25_q1_150_candidates.json';
   static const String _sr13GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr13_q1_100_candidates.json';
   static const String _sr14GkAssetPath =
@@ -439,6 +451,67 @@ class LocalPreviousPaperCandidates {
       expectedCount: 100,
       expectedMaxQuestionNumber: 100,
       answerKeyStatus: 'RPSC_MODEL_ANSWER_KEY_2026-04-07_REPRODUCED_COPY',
+    );
+
+    final sr19Rows = await _readSeriesGkAsset(
+      _sr19GkAssetPath,
+      sourceId: 'SR-19',
+      examName: 'RPSC School Lecturer & Coach (Secondary Education Department) Competitive Exam 2024 — Paper-I General Knowledge',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/19. Gk .pdf',
+      expectedCount: 100,
+      expectedMaxQuestionNumber: 100,
+      answerKeyStatus: 'RPSC_FINAL_KEY_2026-02-27_REPRODUCED_BY_TOPKARO',
+      excludedQuestionNumbers: const <int>{},
+    );
+    final sr20Rows = await _readSeriesGkAsset(
+      _sr20GkAssetPath,
+      sourceId: 'SR-20',
+      examName: 'RPSC Public Relations Officer (Information & Public Relations Department) Competitive Exam 2024 — GK & Concerned Subject',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/20. gk.pdf',
+      expectedCount: 148,
+      expectedMaxQuestionNumber: 150,
+      answerKeyStatus: 'PYQ_SAARTHI_ANSWER_SOURCE_RPSC_MODEL_KEY_2025-05-26_RECONCILIATION_PENDING',
+      excludedQuestionNumbers: const <int>{68,149},
+    );
+    final sr22Rows = await _readSeriesGkAsset(
+      _sr22GkAssetPath,
+      sourceId: 'SR-22',
+      examName: 'RPSC Librarian Grade-II (School Education Department) Competitive Exam 2024 — Paper-I General Knowledge',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/22. gk.pdf',
+      expectedCount: 98,
+      expectedMaxQuestionNumber: 100,
+      answerKeyStatus: 'PYQ_SAARTHI_ANSWER_SOURCE_RPSC_FINAL_KEY_2025-08-11_RECONCILIATION_PENDING',
+      excludedQuestionNumbers: const <int>{6,28},
+    );
+    final sr23Rows = await _readSeriesGkAsset(
+      _sr23GkAssetPath,
+      sourceId: 'SR-23',
+      examName: 'RPSC Rajasthan State & Subordinate Services Combined Competitive Exam 2024 — Preliminary GK & GS',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/23. gk.pdf',
+      expectedCount: 149,
+      expectedMaxQuestionNumber: 150,
+      answerKeyStatus: 'UNLOCKIAS_REPRODUCED_RPSC_FINAL_KEY_DELETED_Q116',
+      excludedQuestionNumbers: const <int>{116},
+    );
+    final sr24Rows = await _readSeriesGkAsset(
+      _sr24GkAssetPath,
+      sourceId: 'SR-24',
+      examName: 'RPSC Assistant Professor (College Education Department) Exam 2024 — Paper-II History-II',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/24. gk.pdf',
+      expectedCount: 150,
+      expectedMaxQuestionNumber: 150,
+      answerKeyStatus: 'YOURMOCKTEST_SECONDARY_ANSWER_EXPLANATION_RPSC_FINAL_KEY_NOT_RECONCILED',
+      excludedQuestionNumbers: const <int>{},
+    );
+    final sr25Rows = await _readSeriesGkAsset(
+      _sr25GkAssetPath,
+      sourceId: 'SR-25',
+      examName: 'RPSC Assistant Professor (College Education Department) Exam 2024 — Paper-I History-I',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/25. gk.pdf',
+      expectedCount: 150,
+      expectedMaxQuestionNumber: 150,
+      answerKeyStatus: 'YOURMOCKTEST_SECONDARY_ANSWER_EXPLANATION_RPSC_FINAL_KEY_NOT_RECONCILED',
+      excludedQuestionNumbers: const <int>{},
     );
 
     final sr8SubjectDecoded =
@@ -1922,7 +1995,14 @@ class LocalPreviousPaperCandidates {
 
       ...sr16GkRows,
       ...sr17GkRows,
-      ...sr18GkRows,    ];
+      ...sr18GkRows,
+      ...sr19Rows,
+      ...sr20Rows,
+      ...sr22Rows,
+      ...sr23Rows,
+      ...sr24Rows,
+      ...sr25Rows,
+    ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
       throw const FormatException('Previous-paper candidate IDs must be unique across all assets.');
