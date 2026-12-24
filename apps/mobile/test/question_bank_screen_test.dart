@@ -1157,4 +1157,98 @@ void main() {
   });
 
 
+
+  testWidgets(
+      'SR-11 to SR-15 real candidates open under their mapped topic and subtopic',
+      (tester) async {
+    LocalPreviousPaperCandidates.resetForTests();
+    addTearDown(LocalPreviousPaperCandidates.resetForTests);
+
+    final candidates = await LocalPreviousPaperCandidates.loadAll();
+    final samples = <LocalPreviousPaperCandidate>[
+      candidates.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-SR-11-Q001',
+      ),
+      candidates.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-SR-12-Q001',
+      ),
+      candidates.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-SR-13-Q014',
+      ),
+      candidates.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-SR-14-Q004',
+      ),
+      candidates.singleWhere(
+        (item) => item.candidateId == 'GK20DEC26-SR-15-Q001',
+      ),
+    ];
+
+    expect(samples.map((item) => item.conceptId).every((id) => id.isNotEmpty), isTrue);
+    expect(samples.map((item) => item.topic).every((topic) => topic.isNotEmpty), isTrue);
+    expect(samples.map((item) => item.subtopic).every((subtopic) => subtopic.isNotEmpty), isTrue);
+
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/topics') ||
+          request.url.path.endsWith('/question-bank/previous-papers') ||
+          request.url.path.endsWith('/question-bank/one-liners') ||
+          request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100,
+            'offset': 0,
+            'returned': 0,
+            'total_count': 0,
+            'has_more': false,
+          },
+        });
+      }
+      return jsonResponse(
+        {'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}},
+        500,
+      );
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    for (final sample in samples) {
+      await tester.pumpWidget(MaterialApp(
+        home: QuestionBankScreen(
+          api: api,
+          subjectId: sample.subject,
+          enableContentSync: false,
+          previousPapersOnly: true,
+        ),
+      ));
+
+      final mainTopic = find.text(questionBankHindiLabel(sample.topic)).first;
+      await tester.scrollUntilVisible(
+        mainTopic,
+        240,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(mainTopic, findsOneWidget);
+
+      final subtopic = find.text(questionBankHindiLabel(sample.subtopic)).first;
+      await tester.scrollUntilVisible(
+        subtopic,
+        240,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(subtopic, findsOneWidget);
+      await tester.tap(subtopic);
+      await pumpUntilFound(tester, find.text(sample.questionTextHindi));
+
+      expect(
+        find.byKey(ValueKey('pyq-candidate-${sample.candidateId}')),
+        findsOneWidget,
+      );
+      expect(find.textContaining(sample.examName), findsOneWidget);
+      expect(find.textContaining(sample.answerInHindi), findsOneWidget);
+      expect(find.textContaining(sample.explanationHindi ?? ''), findsOneWidget);
+      expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
+    }
+  });
+
 }
