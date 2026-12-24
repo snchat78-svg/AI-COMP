@@ -34,15 +34,12 @@ jobs:
         uses: actions/checkout@v4
         with:
           sparse-checkout: |
-            scripts/build_sr19_sr25_previous_paper_candidates.py
-            scripts/sr19_sr25_payload
-            scripts/build_gk_sr13_sr14_previous_paper_candidates.py
-            apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json
-            apps/mobile/lib/data/local_previous_paper_candidates.dart
+            scripts
+            apps/mobile/assets/question_bank
+            apps/mobile/lib/data
             apps/mobile/pubspec.yaml
             apps/mobile/test/local_previous_paper_candidates_test.dart
-            docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25
-            docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_IMPORT_AUDIT.md
+            docs/sources/manual-paper-intake
             docs/WORK_LOG.md
             docs/PROJECT_CONTINUITY_CHECKPOINT.md
           sparse-checkout-cone-mode: false
