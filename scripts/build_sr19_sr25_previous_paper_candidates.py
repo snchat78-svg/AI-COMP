@@ -16,4 +16,16 @@ if actual_sha256 != expected_sha256:
     raise SystemExit(f"Builder payload integrity failure: {actual_sha256}")
 implementation = Path(__file__).with_name("build_sr19_sr25_previous_paper_candidates_impl.py")
 implementation.write_bytes(gzip.decompress(compressed))
+source = implementation.read_text(encoding="utf-8")
+marker = "    last=None\n    for attempt in range(5):"
+fallback = (
+    "    if re.fullmatch(r'\\d+(?:[.,]\\d+)?(?:%|‰)?', text): return text\n"
+    "    if re.fullmatch(r'[A-Da-d]', text): return text.upper()\n"
+    "    if re.fullmatch(r'[A-Z]{1,5}', text): return text\n"
+    + marker
+)
+if marker not in source:
+    raise SystemExit("Hindi translation fallback insertion point not found")
+source = source.replace(marker, fallback, 1)
+implementation.write_text(source, encoding="utf-8")
 runpy.run_path(str(implementation), run_name="__main__")
