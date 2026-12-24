@@ -41,12 +41,7 @@ jobs:
               "sr24_assistant_prof_history_ii.html": "https://www.yourmocktest.com/pyq/uppsc-assistant-professor/rpsc-assistant-professor-12th-sept-2024-history-paper-2-previous-year-paper",
               "sr25_assistant_prof_history_i.html": "https://www.yourmocktest.com/pyq/uppsc-assistant-professor/rpsc-assistant-professor-12th-sept-2024-history-paper-1-previous-year-paper",
           }
-          pdf_refs = {
-              "sr20_rpsc_model_key.pdf": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3E912BB9-735C-4B1F-B58C-92E8F2C829C8.pdf",
-              "sr21_related_sanskrit_model_key.pdf": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
-              "sr22_rpsc_final_key.pdf": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/85D50212-3DCD-4CB5-B3C4-AD49E0FFA34E.pdf",
-              "sr23_rpsc_final_key.pdf": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8F659D53-B8DD-47BE-8CA6-E56AA1A9BE05.pdf",
-          }
+          pdf_refs = {}
           out = Path("reference-pages")
           out.mkdir(exist_ok=True)
           headers = {
@@ -100,9 +95,11 @@ jobs:
               with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
                   meta.extend(pool.map(fetch_q,sorted(links.items())))
           (out / "manifest.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
-          failures=[x for x in meta if "error" in x]
-          if failures:
-              raise SystemExit(f"{len(failures)} reference downloads failed.")
+          failed_html=[x for x in meta if "error" in x and x.get("file","").endswith(".html")]
+          if failed_html:
+              raise SystemExit(f"{len(failed_html)} HTML question/explanation reference downloads failed.")
+          if any("error" in x for x in meta):
+              print("Some optional official-key file hosts were unavailable; preserve those key-provenance blockers in the audit.")
           PY
       - name: Upload temporary reference snapshots for parser validation
         uses: actions/upload-artifact@v4
