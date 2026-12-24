@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Restore and execute the audited SR-19..SR-25 builder implementation."""
+"""Restore and execute the audited SR-19..SR-25 Hindi builder implementation with ordinal fallback."""
 import base64
 import gzip
 import hashlib
