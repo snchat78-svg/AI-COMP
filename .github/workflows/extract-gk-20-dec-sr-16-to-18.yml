@@ -1,0 +1,101 @@
+name: extract-gk-20-dec-sr-16-to-18
+run-name: "Extract GK 20 Dec SR-16 to SR-18 source papers"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-gk-20-dec-sr-16-to-18.yml"
+      - "scripts/extract_gk20dec_sr16_sr18_sources.py"
+      - "docs/sources/16. rpsc gk 20 Dec 26.pdf"
+      - "docs/sources/17. RPSC gk 20 Dec26.pdf"
+      - "docs/sources/18. rpsc gk gs 20 Dec 26 .pdf"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-comp-gk-20-dec-sr-16-to-18-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout source papers
+        uses: actions/checkout@v4
+
+      - name: Install PDF renderer and Hindi-English OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned PDF parser
+        run: python -m pip install --disable-pip-version-check pypdf==5.1.0
+
+      - name: Extract and render every page for SR-16 to SR-18
+        run: python scripts/extract_gk20dec_sr16_sr18_sources.py
+
+      - name: Upload page-wise text, source hashes, manifests and rendered page images
+        uses: actions/upload-artifact@v4
+        with:
+          name: gk-20-dec-sr-16-to-18-page-extraction
+          path: paper-extraction/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Persist extraction text and source inventory in Git
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR16_TO_SR18"
+          mkdir -p "$target"
+          cp paper-extraction/manifest.json "$target/manifest.json"
+          cp paper-extraction/page-index.csv "$target/page-index.csv"
+          for source in sr-16 sr-17 sr-18; do
+            cp "paper-extraction/$source/all_pages.txt" "$target/$source-all-pages.txt"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          if git diff --cached --quiet; then
+            echo "No extraction text changes to persist."
+          else
+            git commit -m "Persist GK SR-16 to SR-18 page extraction text"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "::error::Could not rebase extraction output onto latest main."
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                echo "Persisted SR-16 to SR-18 source text on latest main."
+                exit 0
+              fi
+              echo "Push raced with another main update; retrying (attempt $attempt)."
+              sleep "$((attempt * 3))"
+            done
+            echo "::error::Could not persist extraction output after five safe push attempts."
+            exit 1
+          fi
+
+      - name: Publish extraction summary
+        if: always()
+        run: |
+          {
+            echo "## GK 20 Dec 2026 — SR-16 to SR-18"
+            echo
+            echo "- All three source PDFs are required and processed page by page."
+            echo "- Every page is rendered and text is extracted from embedded text or Hindi-English OCR."
+            echo "- Page-indexed text, source hashes and manifest are persisted in Git; rendered images are in the Actions artifact."
+            echo "- Text/OCR alone does not establish question completeness, answer correctness, topic mapping or verified Previous Exam status."
+            echo "- No production database write or Quiz promotion occurs in this workflow."
+          } >> "$GITHUB_STEP_SUMMARY"
