@@ -1,4 +1,5 @@
-# Source-extraction helper for the three source PDFs; no candidate promotion occurs here.\nfrom __future__ import annotations
+# Source-extraction helper for the three source PDFs; no candidate promotion occurs here.
+from __future__ import annotations
 
 import csv
 import hashlib
