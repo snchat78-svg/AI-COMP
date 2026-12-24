@@ -313,7 +313,7 @@ void main() {
     expect(classTenPart2Rows.every((item) => item['language_code'] == 'hi'), isTrue);
     expect(classTenPart2Rows.every((item) => (item['source_evidence'] as String).contains('PDF पृ.')), isTrue);
     expect(classTenPart2Rows.every((item) => (item['source_evidence'] as String).contains('मुद्रित पृ.')), isTrue);
-    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length + koJanoRows.length + koJanoChapters2to8Rows.length + classTenPart2Rows.length, 2041);
+    expect(408 + historyParallel.length + parallel.length + adhyayanRows.length + koJanoRows.length + koJanoChapters2to8Rows.length + classTenPart2Rows.length, 2046);
 
     final subjectCounts = <String, int>{};
     for (final item in parallel) {

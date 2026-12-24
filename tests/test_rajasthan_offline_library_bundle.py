@@ -2233,7 +2233,7 @@ def test_2026_12_14_rkj_class9_chapter1_batch_is_page_located_and_review_pending
     ids = [item["one_liner_id"] for item in combined]
     stems = [_normalise(item["question_text"]) for item in combined]
     assert len(prior) == 1700
-    assert len(combined) == 1708
+    assert len(combined) == 1713
     assert len(ids) == len(set(ids)) == 1708
     assert len(stems) == len(set(stems)) == 1708
     by_id = {item["one_liner_id"]: item for item in new_batch}

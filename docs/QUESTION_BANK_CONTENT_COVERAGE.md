@@ -5,6 +5,7 @@
 - Exact/semantic duplicate preflight across the 17 Rajasthan JSON assets found no existing basin-area Q&A for these five basin/value pairs. The concept already had three separate Class X Chapter 1 candidates; the combined concept count is now eight. No new concept, topic or hierarchy.
 - A separate CGWB Master Plan (2020) describes 14 basins, while the 2021–22 Year Book says 15 main basins; no “total basins” question was created and the counts were not merged.
 - The Year Book text and Table 4 were searchable. The supported PDF screenshot call for PDF p.25 returned “URL is not accessible via this tool”; no image-based QA is claimed. All five additions remain NEEDS_REVIEW and require independent review.
+- Subject totals: History 599, Geography 240, Polity & Administration 217, Art & Culture 412, Economy 158.
 - Offline bundle grows from 3,031 to **3,036** rows; the parallel-subject asset grows from 1,047 to **1,052**, with Geography from 235 to **240**. Asset count remains 16. No core DB seed, live DB query/write, migration, syllabus approval, PYQ/VERIFIED promotion or Previous Exam publication.
 
 > **Scope note (2026-12-22):** This markdown and companion CSV track the separate Rajasthan offline one-liner/study-note candidate library. SR-6–SR-10 Previous Paper appearances are recorded separately in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR6_TO_SR10_QUESTION_TRACKER.csv` and paper-specific candidate assets; do not add those records to one-liner totals or treat either count as live DB/verified content.
