@@ -14,7 +14,7 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -24,12 +24,15 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check requests beautifulsoup4
           python - <<'PY'
-          import hashlib, json, time
+          import concurrent.futures, hashlib, json, re, time
           from pathlib import Path
+          from urllib.parse import urljoin
           import requests
+          from bs4 import BeautifulSoup
 
           refs = {
               "sr19_topkaro.html": "https://topkaro.com/rpsc/school-lecturer/previous-year-papers/2024-group-c",
+              "sr19_rise_hindi.html": "https://risecivils.com/pyq/1st-grade/2024/groupc-gk/",
               "sr20_pro_pyqsaarthi.html": "https://pyqsaarthi.com/paper/rpsc-public-relation-officer-g-k-and-concerned-subject-2024/",
               "sr21_pti_librarian_rise.html": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/en/",
               "sr22_librarian_gk_pyqsaarthi.html": "https://pyqsaarthi.com/paper/rpsc-librarian-grade-ii-g-k-paper-i-2024/",
@@ -39,34 +42,52 @@ jobs:
           }
           out = Path("reference-pages")
           out.mkdir(exist_ok=True)
-          session = requests.Session()
-          session.headers.update({
+          headers = {
               "User-Agent": "Mozilla/5.0 (compatible; AI-COMP paper-source cross-check/1.0)",
-              "Accept-Language": "en-US,en;q=0.9,hi;q=0.8",
-          })
-          meta = []
-          for name, url in refs.items():
+              "Accept-Language": "hi,en-US,en;q=0.9",
+          }
+          def fetch(item):
+              name, url = item
               last = None
               for attempt in range(3):
                   try:
-                      response = session.get(url, timeout=45)
+                      response = requests.get(url, timeout=50, headers=headers)
                       response.raise_for_status()
                       body = response.content
                       (out / name).write_bytes(body)
-                      meta.append({
-                          "file": name, "url": url, "status": response.status_code,
-                          "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest(),
-                          "content_type": response.headers.get("content-type"),
-                      })
-                      print(f"{name}: HTTP {response.status_code}; bytes={len(body)}; sha256={hashlib.sha256(body).hexdigest()}")
-                      break
+                      return {"file":name,"url":url,"status":response.status_code,"bytes":len(body),
+                              "sha256":hashlib.sha256(body).hexdigest(),"content_type":response.headers.get("content-type")}
                   except Exception as exc:
                       last = str(exc)
                       time.sleep(2 ** attempt)
-              else:
-                  meta.append({"file": name, "url": url, "error": last})
-                  print(f"FAILED {name}: {last}")
-          (out / "manifest.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+              return {"file":name,"url":url,"error":last}
+          meta=[]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              for result in pool.map(fetch, refs.items()):
+                  meta.append(result)
+                  print(result)
+          # Fetch SR-21 individual question pages Q11-Q100.
+          sr21 = out / "sr21_pti_librarian_rise.html"
+          if sr21.exists():
+              soup = BeautifulSoup(sr21.read_text(encoding="utf-8", errors="replace"), "html.parser")
+              links={}
+              for node in soup.select(".pq-ql"):
+                  text=node.get_text(" ",strip=True)
+                  m=re.search(r"Q\.?\s*(\d+)",text,re.I)
+                  a=node.find("a",href=True)
+                  if m and a:
+                      qn=int(m.group(1))
+                      links[qn]=urljoin("https://risecivils.com",a["href"])
+              def fetch_q(item):
+                  qn,url=item
+                  result=fetch((f"sr21_q{qn:03d}.html",url))
+                  result["question_number"]=qn
+                  return result
+              with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+                  qmeta=list(pool.map(fetch_q,sorted(links.items())))
+              meta.extend(qmeta)
+              print(f"SR-21 individual reference pages fetched: {len(qmeta)}")
+          (out / "manifest.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
           if any("error" in item for item in meta):
               raise SystemExit("One or more reference pages could not be downloaded.")
           PY
