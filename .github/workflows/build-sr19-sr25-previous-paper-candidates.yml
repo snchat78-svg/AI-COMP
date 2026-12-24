@@ -1,0 +1,157 @@
+name: build-sr19-sr25-previous-paper-candidates
+run-name: "Build Hindi topic-mapped Previous Paper candidates SR-19 to SR-25"
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_sr19_sr25_previous_paper_candidates.py"
+      - "scripts/build_sr19_sr25_previous_paper_candidates_impl.py"
+      - ".github/workflows/build-sr19-sr25-previous-paper-candidates.yml"
+      - "docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25/**"
+      - "docs/sources/19. Gk .pdf"
+      - "docs/sources/20. gk.pdf"
+      - "docs/sources/21. gk.pdf"
+      - "docs/sources/22. gk.pdf"
+      - "docs/sources/23. gk.pdf"
+      - "docs/sources/24. gk.pdf"
+      - "docs/sources/25. gk.pdf"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-comp-sr19-sr25-candidate-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout latest main and source papers
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned parser and HTTP dependencies
+        run: python -m pip install --disable-pip-version-check requests==2.32.3 beautifulsoup4==4.12.3
+
+      - name: Restore and run auditable candidate builder
+        run: |
+          set -euo pipefail
+          python -m py_compile scripts/build_sr19_sr25_previous_paper_candidates.py
+          python scripts/build_sr19_sr25_previous_paper_candidates.py
+          python -m py_compile scripts/build_sr19_sr25_previous_paper_candidates_impl.py
+
+      - name: Validate all paper appearances and review-only boundary
+        run: |
+          python - <<'PY'
+          import csv, json
+          from pathlib import Path
+
+          specs = {
+              "sr19": (100, 100, set()),
+              "sr20": (148, 150, {68, 149}),
+              "sr22": (98, 100, {6, 28}),
+              "sr23": (149, 150, {116}),
+              "sr24": (150, 150, set()),
+              "sr25": (150, 150, set()),
+          }
+          total = 0
+          ids = set()
+          for sid, (expected, max_q, excluded) in specs.items():
+              p = Path(f"apps/mobile/assets/question_bank/gk_20_dec_2026_{sid}_q1_{max_q}_candidates.json")
+              obj = json.loads(p.read_text(encoding="utf-8"))
+              rows = obj["items"]
+              expected_numbers = set(range(1, max_q + 1)) - excluded
+              numbers = {x["question_number"] for x in rows}
+              assert len(rows) == expected, (sid, len(rows), expected)
+              assert numbers == expected_numbers, (sid, sorted(expected_numbers - numbers), sorted(numbers - expected_numbers))
+              assert obj["candidate_count"] == expected
+              assert obj["review_status"] == "NEEDS_REVIEW"
+              assert obj["live_database_write"] is False
+              assert obj["previous_year_paper_lane"] == "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM"
+              for x in rows:
+                  assert x["candidate_id"] not in ids, x["candidate_id"]
+                  ids.add(x["candidate_id"])
+                  assert x["candidate_id"].startswith(f"GK20DEC26-SR-{sid[2:]}-Q")
+                  assert x["question_text_hi"].strip()
+                  assert len(x["options_hi"]) == 4 and all(o["text"].strip() for o in x["options_hi"])
+                  assert 1 <= x["model_key_option_number"] <= 4
+                  assert x["answer_in_hindi"].strip()
+                  assert x["explanation_hi"].strip()
+                  assert x["canonical_subject"] and x["canonical_topic"] and x["canonical_subtopic"] and x["concept_id"]
+                  assert x["source_reference"] and x["source_pdf_url"] and x["source_sha256"]
+                  assert x["pdf_page"] >= 2
+                  assert x["review_status"] == "NEEDS_REVIEW" and x["live_database_write"] is False
+              total += len(rows)
+
+          tracker_path = Path("docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_QUESTION_TRACKER.csv")
+          with tracker_path.open(encoding="utf-8-sig", newline="") as f:
+              tracker = list(csv.DictReader(f))
+          assert len(tracker) == 900, len(tracker)
+          assert sum(x["app_asset_status"] == "IMPORTED_TO_LOCAL_REVIEW_CANDIDATE_ASSET" for x in tracker) == 795
+          assert sum(x["source_id"] == "SR-21" for x in tracker) == 100
+          assert sum(x["review_status"] == "EXCLUDED_BY_OFFICIAL_FINAL_KEY" for x in tracker) == 5
+          assert total == 795
+          print("Validated 795 answerable review candidates across 6 papers.")
+          print("Validated 100 SR-21 blocked source records and 5 deleted questions in the 900-row no-omission tracker.")
+          print("No cross-paper deduplication: source-specific IDs are unique.")
+          PY
+
+      - name: Commit candidate assets, taxonomy, tracker and app integration
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/build_sr19_sr25_previous_paper_candidates.py
+          git add scripts/build_sr19_sr25_previous_paper_candidates_impl.py
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr19_q1_100_candidates.json
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr20_q1_150_candidates.json
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr22_q1_100_candidates.json
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr23_q1_150_candidates.json
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr24_q1_150_candidates.json
+          git add apps/mobile/assets/question_bank/gk_20_dec_2026_sr25_q1_150_candidates.json
+          git add apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json
+          git add apps/mobile/lib/data/local_previous_paper_candidates.dart
+          git add apps/mobile/pubspec.yaml
+          git add apps/mobile/test/local_previous_paper_candidates_test.dart
+          git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_QUESTION_TRACKER.csv
+          git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_IMPORT_AUDIT.md
+          git add docs/WORK_LOG.md
+          git add docs/PROJECT_CONTINUITY_CHECKPOINT.md
+          git commit -m "Add 795 topic-mapped SR-19 to SR-25 review candidates"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Could not safely rebase SR-19 to SR-25 candidate batch."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Published SR-19 to SR-25 candidate assets on main."
+              exit 0
+            fi
+            sleep "$((attempt * 3))"
+          done
+          echo "::error::Could not publish candidate batch after five safe push attempts."
+          exit 1
+
+      - name: Publish build summary
+        if: always()
+        run: |
+          {
+            echo "## SR-19 to SR-25 Previous Paper candidate batch"
+            echo
+            echo "- 795 answerable paper appearances built: SR-19 100; SR-20 148; SR-22 98; SR-23 149; SR-24 150; SR-25 150."
+            echo "- SR-21 Q1-Q100 remain source-inventory only because the located key is for a different Sanskrit College sitting."
+            echo "- Five final-key deleted questions remain in the 900-row tracker, not as answerable MCQs."
+            echo "- All generated app candidates remain NEEDS_REVIEW and outside Quiz/verified history."
+            echo "- Repeated questions across different papers retain separate SR-specific candidate IDs and references."
+          } >> "$GITHUB_STEP_SUMMARY"
