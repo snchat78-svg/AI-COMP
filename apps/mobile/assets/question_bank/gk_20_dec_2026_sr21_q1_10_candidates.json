@@ -14,7 +14,7 @@
   "items": [
     {
       "candidate_id": "GK20DEC26-SR-21-Q001",
-      "concept_id": "catalog.catalog.rajasthan_art_and_culture_education_and_literature_rajasthani_language_and_dialects",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_rajasthani_language_and_dialects",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
@@ -89,7 +89,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q002",
-      "concept_id": "catalog.catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
@@ -164,7 +164,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q003",
-      "concept_id": "catalog.catalog.rajasthan_history_peasant_and_tribal_movements_eki_movement",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_eki_movement",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान इतिहास",
@@ -239,7 +239,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q004",
-      "concept_id": "catalog.catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_script_and_writing_forms",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_script_and_writing_forms",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
@@ -314,7 +314,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q005",
-      "concept_id": "catalog.catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान इतिहास",
@@ -389,7 +389,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q006",
-      "concept_id": "catalog.catalog.rajasthan_history_historical_sources_archaeological_excavations",
+      "concept_id": "catalog.rajasthan_history_historical_sources_archaeological_excavations",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान इतिहास",
@@ -464,7 +464,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q007",
-      "concept_id": "catalog.catalog.rajasthan_art_and_culture_religion_and_philosophy_vaishnava_sampradayas",
+      "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_vaishnava_sampradayas",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
@@ -539,7 +539,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q008",
-      "concept_id": "catalog.catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान इतिहास",
@@ -614,7 +614,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q009",
-      "concept_id": "catalog.catalog.rajasthan_history_major_dynasties_chauhan",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान इतिहास",
@@ -689,7 +689,7 @@
     },
     {
       "candidate_id": "GK20DEC26-SR-21-Q010",
-      "concept_id": "catalog.catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature",
       "related_concept_ids": [],
       "related_topics": [],
       "canonical_subject": "राजस्थान कला एवं संस्कृति",
