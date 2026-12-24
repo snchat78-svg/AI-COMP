@@ -1,3 +1,14 @@
+## 2026-12-24 — SR-19 to SR-25 extraction completed; 900-question import inventory established
+
+- Extraction workflow [#51577217771](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) **SUCCESS**. All 7 PDFs rendered (216 pages total), embedded text/Hindi-English OCR extracted, page images uploaded as artifact [#17765181559](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771), and page-wise text/manifest persisted under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR19_TO_SR25/`.
+- Confirmed cover-listed question counts: SR-19 100; SR-20 150; SR-21 100; SR-22 100; SR-23 150; SR-24 150; SR-25 150 = **900 paper appearances**. Full source paths, page counts, hashes, identity and provenance caveats are recorded in [SR19–SR25 import audit](https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/GK_20_DEC_2026_SR19_TO_SR25_IMPORT_AUDIT.md).
+- Identified question/answer/explanation cross-check references for all seven. Important caveat: SR-21 web cross-check is titled PTI & Librarian Sanskrit College, while the uploaded cover is PTI & Librarian Secondary Education Department; first question matches but paper identity/key provenance needs reconciliation before answer approval. SR-23 reference provides official-key answers; SR-24/25 secondary explanation pages are not yet an RPSC final-key match.
+- Duplicate policy confirmed: create separate candidate IDs per paper appearance; keep identical stems in separate papers with individual SR/question/PDF-page reference.
+- No question candidates, answers, explanations, topic mappings or learner/Quiz records have yet been added for SR-19…SR-25. The 900 figure is the booklet cover inventory, not an imported-row count.
+- Next exact sequence: SR-19 Q1–Q100, SR-20 Q1–Q150, SR-21 Q1–Q100, SR-22 Q1–Q100, SR-23 Q1–Q150, SR-24 Q1–Q150, SR-25 Q1–Q150. Each batch must include Hindi stem/options, Hindi answer, question-specific Hindi explanation, canonical topic/subtopic, source page/reference and answer-key provenance; review-only until proofed.
+
+---
+
 ## 2026-12-24 — SR-19 to SR-25 source intake started
 
 - Added the page-wise Hindi/English PDF extraction workflow in commit [bef84a0](https://github.com/snchat78-svg/AI-COMP/commit/bef84a0aaef4e62b897fa01efa32a687e6ed58be): `.github/workflows/extract-gk-20-dec-sr-19-to-25.yml`.
