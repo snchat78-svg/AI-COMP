@@ -1,3 +1,14 @@
+## 2026-12-24 — SR16 Q1–Q40 visual proof and explanation quality triage
+
+- Compared all 40 SR-16 candidate Hindi stems and four options to rendered original source pages p.2–p.15; confirmed candidate page locators. All matched visually; no transcription/option correction required. Updated 40 tracker rows to visual-match status (commit [b2e1a47](https://github.com/snchat78-svg/AI-COMP/commit/b2e1a472d74b1391fc301ffa626e3f0a1789d46c)). Audit page map/proofing result is recorded in [390f85d](https://github.com/snchat78-svg/AI-COMP/commit/390f85d7a15c3243aa76ca39d5e1493d3b9c18f7).
+- Explanation scan: 26/40 were generic/template drafts. Improved Q7 with the 2 July 1877 Udaipur / Maharana Sajjan Singh / social-reform purpose context, and Q13 with the four specific folk-song match explanations. Builder change [6ed8473](https://github.com/snchat78-svg/AI-COMP/commit/6ed84737c79900fcf459d09817796440ed351b00); matching app data change [421e213](https://github.com/snchat78-svg/AI-COMP/commit/421e2137f0c4656ccfc7ce942cd1e88f73c5f37b). 24/40 remain generic/fallback quality flags.
+- Taxonomy triage flags Q6 (organization/association concept), Q7 (social reform association wording), Q10 (Maharana Pratap alliance/Mewar resistance), Q17 (physical geography subtopic), Q22 (PLFS labour statistics) and Q40 (RERA regulatory tribunal). Q6 model-key option is Jaipur but some secondary notes disagree with Ajmer; Q8 Khadlai Ashram statements still require stronger historical verification.
+- Flutter test-only repairs: aggregate count 300 → 400 [87ffad1](https://github.com/snchat78-svg/AI-COMP/commit/87ffad1f70f454f527216cf618ee7703287fc403); changed two route tests from scrolling to subtopic search [2d5e2ee](https://github.com/snchat78-svg/AI-COMP/commit/2d5e2ee162c3d1dd1600d08325634244ecd1f228). Backend [#51531395223](https://github.com/snchat78-svg/AI-COMP/actions/runs/51531395223) passed pytest/API image build. Flutter [#51533531976](https://github.com/snchat78-svg/AI-COMP/actions/runs/51533531976) is in progress; APK steps pending and Firebase config gate skipped.
+- No change to final-key status, `NEEDS_REVIEW`, app publication/Quiz pool, database or schema.
+
+**NEXT:** complete source-backed explanation and canonical-subtopic review for SR-16; address Q6/Q8 and taxonomy flags; then begin SR-17 image proofing. Recheck Flutter #51533531976.
+
+---
 ## 2026-12-24 — SR16 Q1–Q40 page-image review and Flutter CI repair
 
 - Fixed `local_previous_paper_candidates_test.dart`: Senior Teacher aggregate expectation 300 → 400 (SR-17 adds 100 candidates). Commit [87ffad1](https://github.com/snchat78-svg/AI-COMP/commit/87ffad1f70f454f527216cf618ee7703287fc403).
