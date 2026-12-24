@@ -1,3 +1,18 @@
+## 2026-12-24 — SR16 Q1–Q40 page-image proof + Flutter test stabilization
+
+- Resumed from the 240-item SR16–SR18 candidate import. No re-extraction, duplicate import or question-data rewrite was performed.
+- Fixed the aggregate Flutter candidate-count assertion (Senior Teacher total 300 → 400, because SR-17 contributes 100) in [87ffad1](https://github.com/snchat78-svg/AI-COMP/commit/87ffad1f70f454f527216cf618ee7703287fc403). Stabilized the two large previous-paper navigation widget tests by using their existing subtopic search instead of scrolling the lazy-loaded topic list in [2d5e2ee](https://github.com/snchat78-svg/AI-COMP/commit/2d5e2ee162c3d1dd1600d08325634244ecd1f228). App navigation logic and question assets were not changed by these test fixes.
+- Exact-code-head backend run [#51531395223](https://github.com/snchat78-svg/AI-COMP/actions/runs/51531395223): pytest and API image build **SUCCESS**. Flutter run [#51531395230](https://github.com/snchat78-svg/AI-COMP/actions/runs/51531395230): Dart analysis **PASS**; mobile tests were still **IN_PROGRESS** at the latest status check; release APK build, verification and upload were pending. Real Firebase distributable-config gate was skipped. No new APK artifact is confirmed.
+- SR-16 page-image proofreading: rendered source pages PDF p.2–p.15 were inspected against the 40 candidate records. All Q1–Q40 Hindi stems, four-option sets and PDF page locators visually matched; no omission/transcription/option mismatch was found in this pass. p.1 is the booklet cover/instructions; p.16 is blank. Full page render source is preserved in extraction artifact #17741757643.
+- Tracker commit [b2e1a47](https://github.com/snchat78-svg/AI-COMP/commit/b2e1a472d74b1391fc301ffa626e3f0a1789d46c) marks all 40 SR-16 transcription rows as PDF-image matched while keeping factual/explanation review pending. Audit commit [390f85d](https://github.com/snchat78-svg/AI-COMP/commit/390f85d7a15c3243aa76ca39d5e1493d3b9c18f7) records the page map, QA boundary and content flags.
+- Content flags retained: SR-16 Q6 has conflicting secondary accounts for Jaipur/Ajmer (RPSC model key says Jaipur); Q8's Khadlai Ashram founder/objective statements need stronger historical evidence; several explanations remain generic and topic assignments need independent review. None of these were promoted or silently corrected.
+- All 240 SR16–SR18 candidates remain `NEEDS_REVIEW`, candidate-only. No final-key approval, VERIFIED promotion, Quiz admission, live DB write or migration occurred.
+
+**EXACT STOPPING POINT:** SR-16 Q1–Q40 visual transcription/page-locator check is complete. Content/explanation/topic review is not complete. SR-17 and SR-18 page-image review has not started.
+
+**NEXT ACTION (Phase 6.56):** review SR-16 Q1–Q40 explanations and canonical topic/subtopic fit, resolve Q6/Q8 with reliable evidence, and only then start SR-17 Q1–Q100 page-image proofreading. Keep all candidate rows outside VERIFIED/Quiz until independent content approval.
+
+---
 ## 2026-12-24 — SR16–SR18: 240 Hindi Previous Paper candidates topic-mapped
 
 - Source PDFs inspected and extracted page by page. Source identity and hashes are recorded in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_IMPORT_AUDIT.md`; extraction text, source manifest, per-page index and rendered-image artifact are preserved under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR16_TO_SR18/`.
