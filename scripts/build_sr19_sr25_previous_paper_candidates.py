@@ -22,6 +22,7 @@ fallback = (
     "    if re.fullmatch(r'\\d+(?:[.,]\\d+)?(?:%|‰)?', text): return text\n"
     "    if re.fullmatch(r'[A-Da-d]', text): return text.upper()\n"
     "    if re.fullmatch(r'[A-Z]{1,5}', text): return text\n"
+    "    if re.fullmatch(r'[A-D0-9,\\s./+\\-]+', text): return text\n"
     "    if re.fullmatch(r'\\d+[A-Za-z]{1,3}|[A-Za-z]{1,3}\\d+[A-Za-z0-9]*', text): return text\n"
     + marker
 )
