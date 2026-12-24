@@ -1,3 +1,17 @@
+## 2026-12-24 — SR-19 to SR-25 source intake: extraction running
+
+- Added workflow `.github/workflows/extract-gk-20-dec-sr-19-to-25.yml` in commit [bef84a0](https://github.com/snchat78-svg/AI-COMP/commit/bef84a0aaef4e62b897fa01efa32a687e6ed58be). It requires and page-renders all seven PDFs, extracts embedded text with Hindi-English OCR fallback, writes a page index/source-hash manifest, uploads rendered-page evidence, and persists page-wise text to Git.
+- GitHub Actions run [#51577217771](https://github.com/snchat78-svg/AI-COMP/actions/runs/51577217771) is in progress. Checkout and PDF/OCR dependencies succeeded; page-by-page render/extraction is running. No paper question totals, exam identities, answers or import counts are yet confirmed.
+- Exact source paths: `docs/sources/19. Gk .pdf` through `docs/sources/25. gk.pdf` (names are recorded in the workflow). Their sizes are inventoried in the top SR-19…SR-25 entry in `docs/WORK_LOG.md`.
+- Duplicate policy: do not deduplicate repeated question stems across papers. Every occurrence gets a unique SR-specific candidate ID and keeps its own exam name, question number, source PDF hash, PDF page and paper reference.
+- Required import scope: Hindi questions/options/answers/explanations for Rajasthan GK, Indian GK/GS, Hindi, English, Science and Mathematics where those sections occur; map each to its appropriate subject/topic/subtopic; do not force language questions into general GK. Keep all generated candidates review-only until content/key/topic checks.
+
+**EXACT STOPPING POINT:** workflow run #51577217771, job 159410113898, step “Extract and render every page for SR-19 to SR-25” in progress. No new candidate assets or Previous Paper rows have been created yet.
+
+**NEXT ACTION:** obtain manifest, page text and rendered image artifact; identify each exam/paper and exact question-number range; inspect rendered page images and build a no-omission tracker; then add topic-mapped Hindi candidates including Hindi answers and question-specific explanations, preserve repeated paper appearances, wire assets into the existing Previous Exam topic/subtopic route, add count/unique-ID/source-reference tests, and update WORK_LOG + this checkpoint with exact counts and next unfinished batch. Do not claim a paper complete before page-image proof and no-gap validation.
+
+---
+
 ## 2026-12-24 — SR16 Q1–Q40 visual review + explanation quality triage
 
 - SR-16 source-page image proofing is complete for Q1–Q40: original rendered PDF pages 2–15 were compared with each candidate Hindi stem, four options and page locator; all match. No omission/transcription mismatch was found. Tracker marks all 40 SR-16 rows `PDF_IMAGE_VISUAL_MATCHED_Q_TEXT_AND_FOUR_OPTIONS; PAGE_LOCATOR_MATCHED; HUMAN_FACT_AND_EXPLANATION_REVIEW_PENDING` (commit [b2e1a47](https://github.com/snchat78-svg/AI-COMP/commit/b2e1a472d74b1391fc301ffa626e3f0a1789d46c)); detailed audit page map is in [46cfcf2](https://github.com/snchat78-svg/AI-COMP/commit/46cfcf29c0f6e8da0c25249f639ab8afb406d8e2).
