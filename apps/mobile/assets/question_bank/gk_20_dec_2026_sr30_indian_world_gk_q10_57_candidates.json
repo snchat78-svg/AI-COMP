@@ -1,0 +1,2410 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-30 Indian and World GK priority-stage candidates from RPSC Senior Teacher Grade-II Paper-I Group-B. All clear deferred Indian/World GK questions completed; Q49 had been deleted by RPSC and was not part of the deferred queue.",
+  "candidate_count": 29,
+  "source_question_count": 29,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Added the 29 deferred Indian/World GK questions: Q10,Q16,Q29-Q32,Q34-Q48,Q50-Q57. Q49 is deleted by RPSC final key and is not included in this deferred batch. Q11 and Q12 were also deleted in the key and were not part of the existing candidate/deferred queue. All candidates remain review-only until independent proofreading and original page-image QA are completed.",
+  "source_manifest": {
+    "source_id": "SR-30",
+    "file_name": "30. gk.pdf",
+    "path": "docs/sources/30. gk.pdf",
+    "sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+    "pdf_pages": 24,
+    "total_questions": 100,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+    "exam_date": "2023-07-30",
+    "paper_name": "General Knowledge (Paper-I, Group B)",
+    "paper_code": "OB",
+    "booklet_code": "STB-22",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "deferred_question_numbers": [
+    10,
+    16,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q010",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 10,
+      "question_text_hi": "राज्यपाल द्वारा प्रख्यापित अध्यादेश की मंजूरी किससे आवश्यक है?",
+      "question_text_en": "The approval of an ordinance promulgated by the Governor is necessary by whom?",
+      "original_question_text_en": "The approval of an ordinance promulgated by the Governor is necessary by whom?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रपति द्वारा"
+        },
+        {
+          "key": "2",
+          "text": "राज्य विधानमंडल द्वारा"
+        },
+        {
+          "key": "3",
+          "text": "राज्य मंत्रिपरिषद द्वारा"
+        },
+        {
+          "key": "4",
+          "text": "इनमें से कोई नहीं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "By the President"
+        },
+        {
+          "key": "2",
+          "text": "By the State Legislature"
+        },
+        {
+          "key": "3",
+          "text": "By the State Council of Ministers"
+        },
+        {
+          "key": "4",
+          "text": "None of these"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राज्य विधानमंडल",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 10",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 10, PDF page 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "संविधान के अनुच्छेद 213 के अनुसार राज्यपाल का अध्यादेश विधानमंडल के पुनः समवेत होने पर उसके समक्ष रखा जाता है। विधानमंडल के पुनः बैठने के छह सप्ताह बाद वह प्रभावहीन हो जाता है, यदि उसे पहले स्वीकृति न मिले या निरस्त न किया जाए। राज्यपाल को अध्यादेश जारी करने की शक्ति विधानमंडल के सत्र में न होने पर मिलती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q016",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 16,
+      "question_text_hi": "भारतीय संविधान की 11वीं अनुसूची में कितने विषय सम्मिलित हैं?",
+      "question_text_en": "The number of subjects included in the Eleventh Schedule of the Constitution of India is",
+      "original_question_text_en": "The number of subjects included in the Eleventh Schedule of the Constitution of India is",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "22"
+        },
+        {
+          "key": "2",
+          "text": "29"
+        },
+        {
+          "key": "3",
+          "text": "25"
+        },
+        {
+          "key": "4",
+          "text": "18"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "22"
+        },
+        {
+          "key": "2",
+          "text": "29"
+        },
+        {
+          "key": "3",
+          "text": "25"
+        },
+        {
+          "key": "4",
+          "text": "18"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 29 विषय",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 16",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 16, PDF page 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "73वें संविधान संशोधन अधिनियम, 1992 द्वारा 11वीं अनुसूची जोड़ी गई। इसमें पंचायतों को सौंपे जा सकने वाले 29 विषय सूचीबद्ध हैं। तुलना के लिए, 12वीं अनुसूची में नगरपालिकाओं से संबंधित 18 विषय हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q029",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 29,
+      "question_text_hi": "गलत युग्म का चुनाव कीजिए: सीमावर्ती सागर — महासागर।",
+      "question_text_en": "Select the incorrect pair: Marginal Sea — Ocean.",
+      "original_question_text_en": "Select the incorrect pair: Marginal Sea — Ocean.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बेरिंग सागर — प्रशांत महासागर"
+        },
+        {
+          "key": "2",
+          "text": "बाल्टिक सागर — अटलांटिक महासागर"
+        },
+        {
+          "key": "3",
+          "text": "लाल सागर — हिन्द महासागर"
+        },
+        {
+          "key": "4",
+          "text": "ओखोत्स्क सागर — अटलांटिक महासागर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bering Sea — Pacific Ocean"
+        },
+        {
+          "key": "2",
+          "text": "Baltic Sea — Atlantic Ocean"
+        },
+        {
+          "key": "3",
+          "text": "Red Sea — Indian Ocean"
+        },
+        {
+          "key": "4",
+          "text": "Sea of Okhotsk — Atlantic Ocean"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ओखोत्स्क सागर — अटलांटिक महासागर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 29",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 29, PDF page 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "ओखोत्स्क सागर रूस और जापान के बीच स्थित प्रशांत महासागर का सीमांत सागर है, अटलांटिक का नहीं। बेरिंग सागर प्रशांत, बाल्टिक सागर अटलांटिक का भाग और लाल सागर हिन्द महासागर से जुड़ा है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q030",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 30,
+      "question_text_hi": "निम्नलिखित में से किस क्षेत्र में अत्यंत शांत स्थिति रहती है तथा पवन की क्षैतिज गति का अभाव रहता है?",
+      "question_text_en": "Which zone experiences very calm conditions and a lack of horizontal movement of wind?",
+      "original_question_text_en": "Which zone experiences very calm conditions and a lack of horizontal movement of wind?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10° उत्तरी अक्षांश से 10° दक्षिणी अक्षांश के बीच"
+        },
+        {
+          "key": "2",
+          "text": "दोनों गोलार्द्धों में 50° से 60° के बीच"
+        },
+        {
+          "key": "3",
+          "text": "दक्षिणी गोलार्द्ध में 50° से 60° के बीच"
+        },
+        {
+          "key": "4",
+          "text": "दोनों गोलार्द्धों में 80° से 90° के बीच"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Between 10° N and 10° S"
+        },
+        {
+          "key": "2",
+          "text": "Between 50° and 60° in both hemispheres"
+        },
+        {
+          "key": "3",
+          "text": "Between 50° and 60° in the Southern Hemisphere"
+        },
+        {
+          "key": "4",
+          "text": "Between 80° and 90° in both hemispheres"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 10° उत्तरी से 10° दक्षिणी अक्षांश के बीच",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 30",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 30, PDF page 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "यह भूमध्यरेखीय निम्न-दाब पेटी है, जिसे डोलड्रम्स भी कहते हैं। यहाँ गर्म वायु ऊपर उठती है और सतह के पास पवन की क्षैतिज गति बहुत कमजोर होती है, इसलिए शांत दशाएँ मिलती हैं। 50°–60° अक्षांशों में इसके विपरीत प्रबल पछुआ पवनें चलती हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q031",
+      "concept_id": "catalog.indian_environment_laws_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+      "question_number": 31,
+      "question_text_hi": "विश्व ओजोन दिवस कब मनाया जाता है?",
+      "question_text_en": "When is World Ozone Day celebrated?",
+      "original_question_text_en": "When is World Ozone Day celebrated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "5 जून"
+        },
+        {
+          "key": "2",
+          "text": "16 सितंबर"
+        },
+        {
+          "key": "3",
+          "text": "22 मई"
+        },
+        {
+          "key": "4",
+          "text": "25 दिसंबर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "5 June"
+        },
+        {
+          "key": "2",
+          "text": "16 September"
+        },
+        {
+          "key": "3",
+          "text": "22 May"
+        },
+        {
+          "key": "4",
+          "text": "25 December"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 16 सितंबर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 31",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 31, PDF page 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "16 सितंबर को विश्व ओजोन दिवस मनाया जाता है। इसी दिन 1987 में ओजोन परत को क्षति पहुँचाने वाले पदार्थों पर मॉन्ट्रियल प्रोटोकॉल पर हस्ताक्षर हुए थे। 5 जून विश्व पर्यावरण दिवस और 22 मई जैव-विविधता दिवस है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q032",
+      "concept_id": "catalog.indian_geography_population",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "जनसंख्या एवं जनगणना",
+      "question_number": 32,
+      "question_text_hi": "2023 के अनुमान के अनुसार कुल जनसंख्या के आधार पर निम्न देशों का सही अवरोही क्रम कौन-सा है? A. यूनाइटेड किंगडम, B. जापान, C. बांग्लादेश, D. मिस्र।",
+      "question_text_en": "According to 2023 estimates, what is the correct descending order of these countries by total population? A. United Kingdom, B. Japan, C. Bangladesh, D. Egypt.",
+      "original_question_text_en": "According to 2023 estimates, what is the correct descending order of these countries by total population? A. United Kingdom, B. Japan, C. Bangladesh, D. Egypt.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "C, A, B और D"
+        },
+        {
+          "key": "2",
+          "text": "C, B, D और A"
+        },
+        {
+          "key": "3",
+          "text": "B, C, A और B"
+        },
+        {
+          "key": "4",
+          "text": "D, B, C और A"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "C, A, B and D"
+        },
+        {
+          "key": "2",
+          "text": "C, B, D and A"
+        },
+        {
+          "key": "3",
+          "text": "B, C, A and B"
+        },
+        {
+          "key": "4",
+          "text": "D, B, C and A"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — C, B, D और A",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 32",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 32, PDF page 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "2023 के अनुमान में बांग्लादेश की जनसंख्या लगभग 17.3 करोड़, जापान की 12.3 करोड़, मिस्र की 11.3 करोड़ और यूनाइटेड किंगडम की 6.8 करोड़ थी। इसलिए अवरोही क्रम बांग्लादेश, जापान, मिस्र और यूनाइटेड किंगडम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q034",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 34,
+      "question_text_hi": "हिमालय की निम्नलिखित चोटियों में से कौन-सी सबसे पश्चिम में स्थित है?",
+      "question_text_en": "Which of the following is the westernmost peak among the given Himalayan peaks?",
+      "original_question_text_en": "Which of the following is the westernmost peak among the given Himalayan peaks?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गौरीशंकर"
+        },
+        {
+          "key": "2",
+          "text": "मकालू"
+        },
+        {
+          "key": "3",
+          "text": "नामचा बरवा"
+        },
+        {
+          "key": "4",
+          "text": "धौलागिरि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gauri Shankar"
+        },
+        {
+          "key": "2",
+          "text": "Makalu"
+        },
+        {
+          "key": "3",
+          "text": "Namcha Barwa"
+        },
+        {
+          "key": "4",
+          "text": "Dhaulagiri"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — धौलागिरि",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 34",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 34, PDF page 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दिए गए चार विकल्पों में धौलागिरि (पश्चिमी नेपाल) सबसे पश्चिम में स्थित है। ध्यान दें कि संपूर्ण हिमालय का पश्चिमी छोर नंगा पर्वत है, लेकिन वह इस प्रश्न के विकल्पों में नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q035",
+      "concept_id": "catalog.indian_geography_rivers_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "नदियाँ, जलवायु एवं मौसम",
+      "question_number": 35,
+      "question_text_hi": "पूर्णा, गिरना और पांजरा किस नदी की सहायक नदियाँ हैं?",
+      "question_text_en": "Purna, Girna and Panjara are tributaries of which river?",
+      "original_question_text_en": "Purna, Girna and Panjara are tributaries of which river?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ब्राह्मणी"
+        },
+        {
+          "key": "2",
+          "text": "कावेरी"
+        },
+        {
+          "key": "3",
+          "text": "नर्मदा"
+        },
+        {
+          "key": "4",
+          "text": "ताप्ती (तापी)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Brahmani"
+        },
+        {
+          "key": "2",
+          "text": "Cauvery"
+        },
+        {
+          "key": "3",
+          "text": "Narmada"
+        },
+        {
+          "key": "4",
+          "text": "Tapti (Tapi)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ताप्ती (तापी)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 35",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 35, PDF page 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "पूर्णा, गिरना और पांजरा तापी नदी की बाईं ओर से मिलने वाली सहायक नदियाँ हैं। तापी का उद्गम मध्य प्रदेश के मुलताई में होता है और यह पश्चिम की ओर बहकर खंभात की खाड़ी में गिरती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q036",
+      "concept_id": "catalog.indian_environment_biodiversity",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "वन, जैव-विविधता एवं संरक्षण",
+      "question_number": 36,
+      "question_text_hi": "तेंदू, पलाश, बेल और खैर किस प्रकार के वनों के सामान्य वृक्ष हैं?",
+      "question_text_en": "Tendu, Palas, Bel and Khair are common trees of which type of forests?",
+      "original_question_text_en": "Tendu, Palas, Bel and Khair are common trees of which type of forests?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आर्द्र पर्णपाती वन"
+        },
+        {
+          "key": "2",
+          "text": "शुष्क पर्णपाती वन"
+        },
+        {
+          "key": "3",
+          "text": "उष्णकटिबंधीय काँटेदार वन"
+        },
+        {
+          "key": "4",
+          "text": "पर्वतीय वन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Moist Deciduous Forests"
+        },
+        {
+          "key": "2",
+          "text": "Dry Deciduous Forests"
+        },
+        {
+          "key": "3",
+          "text": "Tropical Thorn Forests"
+        },
+        {
+          "key": "4",
+          "text": "Montane Forests"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — शुष्क पर्णपाती वन",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 36",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 36, PDF page 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "तेंदू, पलाश, बेल और खैर उष्णकटिबंधीय शुष्क पर्णपाती वनों के सामान्य वृक्ष हैं। ऐसे वन प्रायः लगभग 70–100 सेमी वर्षा वाले क्षेत्रों में मिलते हैं। आर्द्र पर्णपाती वनों में सागवान और साल अधिक प्रसिद्ध हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q037",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सामान्य अध्ययन — अन्य",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 37,
+      "question_text_hi": "इडुक्की जलविद्युत परियोजना किस राज्य में स्थित है?",
+      "question_text_en": "The Idukki Hydel Power Project is located in which state?",
+      "original_question_text_en": "The Idukki Hydel Power Project is located in which state?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "महाराष्ट्र"
+        },
+        {
+          "key": "2",
+          "text": "तमिलनाडु"
+        },
+        {
+          "key": "3",
+          "text": "केरल"
+        },
+        {
+          "key": "4",
+          "text": "कर्नाटक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Maharashtra"
+        },
+        {
+          "key": "2",
+          "text": "Tamil Nadu"
+        },
+        {
+          "key": "3",
+          "text": "Kerala"
+        },
+        {
+          "key": "4",
+          "text": "Karnataka"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केरल",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 37",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 37, PDF page 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "इडुक्की जलविद्युत परियोजना केरल के इडुक्की जिले में पेरियार नदी पर स्थित है। इसका बाँध कुरवन और कुरथी पहाड़ियों के बीच बनाया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q038",
+      "concept_id": "catalog.indian_science_physical_chemical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "भौतिक एवं रासायनिक विज्ञान",
+      "question_number": 38,
+      "question_text_hi": "कौन-सा परमाणु शक्ति केंद्र — राज्य युग्म सही सुमेलित नहीं है?",
+      "question_text_en": "Which Atomic Power Station — State pair is not correctly matched?",
+      "original_question_text_en": "Which Atomic Power Station — State pair is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कैगा — कर्नाटक"
+        },
+        {
+          "key": "2",
+          "text": "नरोरा — उत्तर प्रदेश"
+        },
+        {
+          "key": "3",
+          "text": "काकरापार — महाराष्ट्र"
+        },
+        {
+          "key": "4",
+          "text": "कलपक्कम — तमिलनाडु"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kaiga — Karnataka"
+        },
+        {
+          "key": "2",
+          "text": "Narora — Uttar Pradesh"
+        },
+        {
+          "key": "3",
+          "text": "Kakrapar — Maharashtra"
+        },
+        {
+          "key": "4",
+          "text": "Kalpakkam — Tamil Nadu"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — काकरापार — महाराष्ट्र",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 38",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 38, PDF page 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "काकरापार परमाणु ऊर्जा केंद्र गुजरात में स्थित है, महाराष्ट्र में नहीं। कैगा कर्नाटक, नरोरा उत्तर प्रदेश और कलपक्कम तमिलनाडु में हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q039",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 39,
+      "question_text_hi": "अप्रैल–नवंबर 2022 के दौरान भारत के शीर्ष तीन निर्यात गंतव्य कौन-से देश थे?",
+      "question_text_en": "Which three countries were India's top export destinations during April–November 2022?",
+      "original_question_text_en": "Which three countries were India's top export destinations during April–November 2022?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अमेरिका, संयुक्त अरब अमीरात और चीन"
+        },
+        {
+          "key": "2",
+          "text": "अमेरिका, संयुक्त अरब अमीरात और नीदरलैंड"
+        },
+        {
+          "key": "3",
+          "text": "अमेरिका, सऊदी अरब और चीन"
+        },
+        {
+          "key": "4",
+          "text": "अमेरिका, सऊदी अरब और संयुक्त अरब अमीरात"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "USA, UAE and China"
+        },
+        {
+          "key": "2",
+          "text": "USA, UAE and Netherlands"
+        },
+        {
+          "key": "3",
+          "text": "USA, Saudi Arabia and China"
+        },
+        {
+          "key": "4",
+          "text": "USA, Saudi Arabia and UAE"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अमेरिका, संयुक्त अरब अमीरात और नीदरलैंड",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 39",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 39, PDF page 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अप्रैल–नवंबर 2022 में भारत के निर्यात के शीर्ष तीन गंतव्य अमेरिका, संयुक्त अरब अमीरात और नीदरलैंड थे। चीन और सऊदी अरब भारत के प्रमुख आयात स्रोतों में भी आते हैं, लेकिन इस अवधि के शीर्ष तीन निर्यात गंतव्य नहीं थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q040",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 40,
+      "question_text_hi": "‘वैश्वीकरण’ (Globalization) शब्द को किसने प्रचलित किया?",
+      "question_text_en": "Who coined or popularised the term ‘Globalization’?",
+      "original_question_text_en": "Who coined or popularised the term ‘Globalization’?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पीटर ड्रकर"
+        },
+        {
+          "key": "2",
+          "text": "अल्फ्रेड मार्शल"
+        },
+        {
+          "key": "3",
+          "text": "थियोडोर लेविट"
+        },
+        {
+          "key": "4",
+          "text": "मेरी पार्सले"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Peter Drucker"
+        },
+        {
+          "key": "2",
+          "text": "Alfred Marshall"
+        },
+        {
+          "key": "3",
+          "text": "Theodore Levitt"
+        },
+        {
+          "key": "4",
+          "text": "Mary Parsley"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — थियोडोर लेविट",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 40",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 40, PDF page 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "हार्वर्ड बिजनेस स्कूल के प्रोफेसर थियोडोर लेविट ने 1983 के अपने लेख ‘The Globalization of Markets’ के माध्यम से इस शब्द को लोकप्रिय बनाया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q041",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 41,
+      "question_text_hi": "भारतीय वस्त्र उद्योग के संबंध में निम्नलिखित कथनों पर विचार कीजिए। (A) यह भारत में लगभग 4.5 करोड़ लोगों को प्रत्यक्ष रोजगार देता है। (B) सरकार ने वस्त्र उद्योग की पूरी मूल्य-श्रृंखला के लिए सभी राज्यों में PM MITRA पार्क स्थापित करने की मंजूरी दी है। सही विकल्प चुनिए।",
+      "question_text_en": "Which of the following statements are correct regarding the Indian Textile Industry? (A) It directly employs about 4.5 crore people in India. (B) The government approved PM MITRA Parks in all states to develop modern infrastructure for the entire textile value chain.",
+      "original_question_text_en": "Which of the following statements are correct regarding the Indian Textile Industry? (A) It directly employs about 4.5 crore people in India. (B) The government approved PM MITRA Parks in all states to develop modern infrastructure for the entire textile value chain.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन (A) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (B) सही है"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (B) दोनों सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "न तो (A), न ही (B) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement (A) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Only statement (B) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Neither (A) nor (B) is correct"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल कथन (A) सही है",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 41",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 41, PDF page 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "वस्त्र क्षेत्र भारत में लगभग 4.5 करोड़ लोगों को प्रत्यक्ष रोजगार देता है। कथन (B) गलत है, क्योंकि PM MITRA योजना के अंतर्गत सात पार्क सात राज्यों में स्वीकृत किए गए थे, सभी राज्यों में नहीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q042",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 42,
+      "question_text_hi": "विश्व बैंक की वर्ष 2019 की ‘ईज ऑफ डूइंग बिजनेस’ (EODB) रैंकिंग में भारत का विश्व में कौन-सा स्थान था?",
+      "question_text_en": "What was India's position in the World Bank's 2019 Ease of Doing Business (EODB) ranking?",
+      "original_question_text_en": "What was India's position in the World Bank's 2019 Ease of Doing Business (EODB) ranking?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "63वाँ"
+        },
+        {
+          "key": "2",
+          "text": "72वाँ"
+        },
+        {
+          "key": "3",
+          "text": "121वाँ"
+        },
+        {
+          "key": "4",
+          "text": "142वाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "63rd"
+        },
+        {
+          "key": "2",
+          "text": "72nd"
+        },
+        {
+          "key": "3",
+          "text": "121st"
+        },
+        {
+          "key": "4",
+          "text": "142nd"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 63वाँ",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 42",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 42, PDF page 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अक्टूबर 2019 में प्रकाशित World Bank Doing Business रिपोर्ट (Doing Business 2020) में भारत 190 अर्थव्यवस्थाओं में 63वें स्थान पर था। पिछली रिपोर्ट में भारत 77वें स्थान पर था। विश्व बैंक ने 2021 में इस रिपोर्ट को बंद कर दिया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q043",
+      "concept_id": "catalog.indian_economy_agriculture",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "कृषि, फसल एवं ग्रामीण योजनाएँ",
+      "question_number": 43,
+      "question_text_hi": "दुग्ध उत्पादन की दृष्टि से भारत का विश्व में कौन-सा स्थान है?",
+      "question_text_en": "What is India's rank in the world in terms of milk production?",
+      "original_question_text_en": "What is India's rank in the world in terms of milk production?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पहला"
+        },
+        {
+          "key": "2",
+          "text": "छठा"
+        },
+        {
+          "key": "3",
+          "text": "आठवाँ"
+        },
+        {
+          "key": "4",
+          "text": "दसवाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "First"
+        },
+        {
+          "key": "2",
+          "text": "Sixth"
+        },
+        {
+          "key": "3",
+          "text": "Eighth"
+        },
+        {
+          "key": "4",
+          "text": "Tenth"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पहला",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 43",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 43, PDF page 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत 1998 से विश्व का सबसे बड़ा दुग्ध उत्पादक देश रहा है। देश के दुग्ध उत्पादन में श्वेत क्रांति और ऑपरेशन फ्लड की प्रमुख भूमिका रही।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q044",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 44,
+      "question_text_hi": "UNCTAD की विश्व निवेश रिपोर्ट 2022 के अनुसार वर्ष 2021 में प्रत्यक्ष विदेशी निवेश प्राप्त करने वाले शीर्ष 20 मेजबान देशों में भारत का स्थान क्या था?",
+      "question_text_en": "According to UNCTAD's World Investment Report 2022, what was India's rank among the top 20 host economies for FDI inflows in 2021?",
+      "original_question_text_en": "According to UNCTAD's World Investment Report 2022, what was India's rank among the top 20 host economies for FDI inflows in 2021?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाँचवाँ"
+        },
+        {
+          "key": "2",
+          "text": "छठा"
+        },
+        {
+          "key": "3",
+          "text": "सातवाँ"
+        },
+        {
+          "key": "4",
+          "text": "दसवाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fifth"
+        },
+        {
+          "key": "2",
+          "text": "Sixth"
+        },
+        {
+          "key": "3",
+          "text": "Seventh"
+        },
+        {
+          "key": "4",
+          "text": "Tenth"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सातवाँ",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 44",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 44, PDF page 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "UNCTAD की World Investment Report 2022 में 2021 के FDI प्रवाह के आधार पर भारत सातवें स्थान पर था। उस वर्ष भारत में लगभग 45 अरब अमेरिकी डॉलर का प्रत्यक्ष विदेशी निवेश आया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q045",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 45,
+      "question_text_hi": "भारत में संघीय व्यवस्था और प्रांतीय स्वायत्तता किस भारत सरकार अधिनियम के अंतर्गत प्रारम्भ की गई?",
+      "question_text_en": "Under which Government of India Act were Federation and Provincial Autonomy introduced in India?",
+      "original_question_text_en": "Under which Government of India Act were Federation and Provincial Autonomy introduced in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारत सरकार अधिनियम, 1935"
+        },
+        {
+          "key": "2",
+          "text": "भारत सरकार अधिनियम, 1947"
+        },
+        {
+          "key": "3",
+          "text": "भारत सरकार अधिनियम, 1861"
+        },
+        {
+          "key": "4",
+          "text": "भारत सरकार अधिनियम, 1909"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Government of India Act, 1935"
+        },
+        {
+          "key": "2",
+          "text": "Government of India Act, 1947"
+        },
+        {
+          "key": "3",
+          "text": "Government of India Act, 1861"
+        },
+        {
+          "key": "4",
+          "text": "Government of India Act, 1909"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भारत सरकार अधिनियम, 1935",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 45",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 45, PDF page 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत सरकार अधिनियम, 1935 ने अखिल भारतीय संघ की परिकल्पना की और प्रांतों में द्वैध शासन समाप्त करके प्रांतीय स्वायत्तता लागू की। प्रस्तावित संघ पूरी तरह लागू नहीं हो पाया, लेकिन प्रांतीय स्वायत्तता लागू हुई।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q046",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 46,
+      "question_text_hi": "भारतीय संविधान में 11वाँ मौलिक कर्तव्य किस वर्ष जोड़ा गया?",
+      "question_text_en": "In which year was the 11th Fundamental Duty added to the Constitution of India?",
+      "original_question_text_en": "In which year was the 11th Fundamental Duty added to the Constitution of India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2002"
+        },
+        {
+          "key": "2",
+          "text": "2001"
+        },
+        {
+          "key": "3",
+          "text": "2000"
+        },
+        {
+          "key": "4",
+          "text": "2003"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2002"
+        },
+        {
+          "key": "2",
+          "text": "2001"
+        },
+        {
+          "key": "3",
+          "text": "2000"
+        },
+        {
+          "key": "4",
+          "text": "2003"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 2002",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 46",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 46, PDF page 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "86वें संविधान संशोधन अधिनियम, 2002 द्वारा अनुच्छेद 51A(k) जोड़ा गया। इसके अंतर्गत माता-पिता या अभिभावक का कर्तव्य है कि वे 6 से 14 वर्ष के बच्चे को शिक्षा के अवसर उपलब्ध कराएँ। पहले 1976 में 42वें संशोधन से दस मौलिक कर्तव्य जोड़े गए थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q047",
+      "concept_id": "catalog.indian_polity_judiciary",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "न्यायपालिका एवं न्यायिक प्रक्रिया",
+      "question_number": 47,
+      "question_text_hi": "उच्चतम न्यायालय ने निःशुल्क शिक्षा के अधिकार को निम्नलिखित में से किस अधिकार का हिस्सा माना है?",
+      "question_text_en": "The Supreme Court has made the Right to Free Education part of which of the following rights?",
+      "original_question_text_en": "The Supreme Court has made the Right to Free Education part of which of the following rights?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अभिव्यक्ति की स्वतंत्रता का अधिकार"
+        },
+        {
+          "key": "2",
+          "text": "जीवन का अधिकार"
+        },
+        {
+          "key": "3",
+          "text": "सांस्कृतिक एवं शैक्षिक अधिकार"
+        },
+        {
+          "key": "4",
+          "text": "शोषण के विरुद्ध अधिकार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Right to Freedom of Expression"
+        },
+        {
+          "key": "2",
+          "text": "Right to Life"
+        },
+        {
+          "key": "3",
+          "text": "Cultural and Educational Rights"
+        },
+        {
+          "key": "4",
+          "text": "Right against Exploitation"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जीवन का अधिकार",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 47",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 47, PDF page 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मोहि‍नी जैन (1992) और उन्नीकृष्णन मामले (1993) में उच्चतम न्यायालय ने 14 वर्ष तक की शिक्षा को अनुच्छेद 21 के जीवन के अधिकार का अंग माना। बाद में 86वें संशोधन ने 6–14 वर्ष के बच्चों के लिए अनुच्छेद 21A जोड़ा।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q048",
+      "concept_id": "catalog.indian_history_modern_national_movement",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का इतिहास एवं राष्ट्रीय आंदोलन",
+      "canonical_subtopic": "आधुनिक भारत एवं राष्ट्रीय आंदोलन",
+      "question_number": 48,
+      "question_text_hi": "विभाजन के परिणामस्वरूप पाकिस्तान के लिए अलग संविधान सभा बनने और कुछ प्रांतों के प्रतिनिधियों के सदस्य न रहने के बाद भारत की संविधान सभा की कुल सदस्यता कितनी रह गई थी?",
+      "question_text_en": "After Partition, when a separate Constituent Assembly was set up for Pakistan and representatives of some provinces ceased to be members, what was the total membership of India's Constituent Assembly?",
+      "original_question_text_en": "After Partition, when a separate Constituent Assembly was set up for Pakistan and representatives of some provinces ceased to be members, what was the total membership of India's Constituent Assembly?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "270"
+        },
+        {
+          "key": "2",
+          "text": "229"
+        },
+        {
+          "key": "3",
+          "text": "299"
+        },
+        {
+          "key": "4",
+          "text": "289"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "270"
+        },
+        {
+          "key": "2",
+          "text": "229"
+        },
+        {
+          "key": "3",
+          "text": "299"
+        },
+        {
+          "key": "4",
+          "text": "289"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 299 सदस्य",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 48",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 48, PDF page 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "संविधान सभा की मूल सदस्य संख्या 389 थी। भारत-विभाजन के बाद पाकिस्तान के लिए अलग संविधान सभा बनने से भारत की संविधान सभा की सदस्य संख्या घटकर 299 रह गई।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q050",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 50,
+      "question_text_hi": "भारतीय संविधान का कौन-सा अनुच्छेद अंतरराष्ट्रीय शांति और सुरक्षा की अभिवृद्धि करता है?",
+      "question_text_en": "Which Article of the Constitution of India seeks to promote international peace and security?",
+      "original_question_text_en": "Which Article of the Constitution of India seeks to promote international peace and security?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 49"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 50"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 51"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 52"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 49"
+        },
+        {
+          "key": "2",
+          "text": "Article 50"
+        },
+        {
+          "key": "3",
+          "text": "Article 51"
+        },
+        {
+          "key": "4",
+          "text": "Article 52"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अनुच्छेद 51",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 50",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 50, PDF page 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अनुच्छेद 51 राज्य को अंतरराष्ट्रीय शांति और सुरक्षा बढ़ाने, राष्ट्रों के बीच न्यायसंगत एवं सम्मानजनक संबंध बनाए रखने तथा अंतरराष्ट्रीय विधि और संधियों के प्रति सम्मान को प्रोत्साहित करने का निर्देश देता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q051",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 51,
+      "question_text_hi": "किसी क्षेत्र को अनुसूचित क्षेत्र घोषित करने की शक्ति किसके पास है?",
+      "question_text_en": "Who has the power to declare an area as a Scheduled Area?",
+      "original_question_text_en": "Who has the power to declare an area as a Scheduled Area?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उस राज्य के मुख्यमंत्री"
+        },
+        {
+          "key": "2",
+          "text": "प्रधानमंत्री"
+        },
+        {
+          "key": "3",
+          "text": "उस राज्य के राज्यपाल"
+        },
+        {
+          "key": "4",
+          "text": "राष्ट्रपति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chief Minister of that State"
+        },
+        {
+          "key": "2",
+          "text": "Prime Minister"
+        },
+        {
+          "key": "3",
+          "text": "Governor of that State"
+        },
+        {
+          "key": "4",
+          "text": "President"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राष्ट्रपति",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 51",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 51, PDF page 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "पाँचवीं अनुसूची के अनुच्छेद 244(1) के अंतर्गत राष्ट्रपति किसी क्षेत्र को अनुसूचित क्षेत्र घोषित कर सकते हैं। बाद में क्षेत्र की सीमा में बदलाव भी राष्ट्रपति आदेश द्वारा किया जा सकता है। राज्यपाल का दायित्व ऐसे क्षेत्रों के प्रशासन और रिपोर्ट से जुड़ा है, घोषणा करने से नहीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q052",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 52,
+      "question_text_hi": "निम्नलिखित में से कौन-सा विकल्प सही नहीं है?",
+      "question_text_en": "Which of the following options is not correct?",
+      "original_question_text_en": "Which of the following options is not correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सामूहिक उत्तरदायित्व — अनुच्छेद 75(3)"
+        },
+        {
+          "key": "2",
+          "text": "मंत्रियों की नियुक्ति — अनुच्छेद 75(1)"
+        },
+        {
+          "key": "3",
+          "text": "व्यक्तिगत उत्तरदायित्व — अनुच्छेद 75(2)"
+        },
+        {
+          "key": "4",
+          "text": "मंत्री को पद की शपथ — अनुच्छेद 75(5)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Collective Responsibility — Article 75(3)"
+        },
+        {
+          "key": "2",
+          "text": "Appointment of Ministers — Article 75(1)"
+        },
+        {
+          "key": "3",
+          "text": "Individual Responsibility — Article 75(2)"
+        },
+        {
+          "key": "4",
+          "text": "Oath of Office to a Minister — Article 75(5)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मंत्री को पद की शपथ — अनुच्छेद 75(5)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 52",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 52, PDF page 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मंत्री को पद और गोपनीयता की शपथ राष्ट्रपति अनुच्छेद 75(4) के अंतर्गत दिलाते हैं। अनुच्छेद 75(5) कहता है कि जो मंत्री लगातार छह महीने तक संसद के किसी सदन का सदस्य नहीं रहता, वह मंत्री नहीं रह सकता। बाकी युग्म सही हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q053",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 53,
+      "question_text_hi": "निम्नलिखित में से कौन-सा विकल्प सही नहीं है?",
+      "question_text_en": "Which of the following options is not correct?",
+      "original_question_text_en": "Which of the following options is not correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कार्यपालिका से न्यायपालिका का पृथक्करण — अनुच्छेद 50"
+        },
+        {
+          "key": "2",
+          "text": "समान नागरिक संहिता — अनुच्छेद 44"
+        },
+        {
+          "key": "3",
+          "text": "प्रबंधन में श्रमिकों की भागीदारी — अनुच्छेद 42A"
+        },
+        {
+          "key": "4",
+          "text": "ग्राम पंचायत — अनुच्छेद 40"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Separation of Judiciary from Executive — Article 50"
+        },
+        {
+          "key": "2",
+          "text": "Uniform Civil Code — Article 44"
+        },
+        {
+          "key": "3",
+          "text": "Participation of Workers in Management — Article 42A"
+        },
+        {
+          "key": "4",
+          "text": "Village Panchayat — Article 40"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — प्रबंधन में श्रमिकों की भागीदारी — अनुच्छेद 42A",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 53",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 53, PDF page 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "उद्योगों के प्रबंधन में श्रमिकों की भागीदारी का प्रावधान अनुच्छेद 43A में है, जिसे 42वें संशोधन से जोड़ा गया था। अनुच्छेद 42A नहीं, बल्कि अनुच्छेद 42 न्यायसंगत और मानवीय कार्य दशाओं तथा मातृत्व सहायता से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q054",
+      "concept_id": "catalog.international_relations_foreign_policy_and_panchsheel",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "भारत की विदेश नीति एवं पंचशील",
+      "question_number": 54,
+      "question_text_hi": "स्वतंत्रता से पहले दिल्ली में एशियाई संबंध सम्मेलन कब प्रारम्भ हुआ था?",
+      "question_text_en": "Before Independence, when did the Asian Relations Conference start in Delhi?",
+      "original_question_text_en": "Before Independence, when did the Asian Relations Conference start in Delhi?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "14 फरवरी, 1947"
+        },
+        {
+          "key": "2",
+          "text": "27 फरवरी, 1947"
+        },
+        {
+          "key": "3",
+          "text": "21 मार्च, 1947"
+        },
+        {
+          "key": "4",
+          "text": "23 मार्च, 1947"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "14 February 1947"
+        },
+        {
+          "key": "2",
+          "text": "27 February 1947"
+        },
+        {
+          "key": "3",
+          "text": "21 March 1947"
+        },
+        {
+          "key": "4",
+          "text": "23 March 1947"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 23 मार्च, 1947",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 54",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 54, PDF page 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "एशियाई संबंध सम्मेलन 23 मार्च 1947 को दिल्ली में प्रारम्भ हुआ था और 2 अप्रैल तक चला। इसका आयोजन भारतीय विश्व मामले परिषद (ICWA) ने किया था। भारत उस समय स्वतंत्र नहीं हुआ था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q055",
+      "concept_id": "catalog.international_relations_international_organizations",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "अंतरराष्ट्रीय संगठन",
+      "question_number": 55,
+      "question_text_hi": "भारतीय विश्व मामले परिषद (Indian Council of World Affairs) की स्थापना किस वर्ष हुई थी?",
+      "question_text_en": "In which year was the Indian Council of World Affairs established?",
+      "original_question_text_en": "In which year was the Indian Council of World Affairs established?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1939"
+        },
+        {
+          "key": "2",
+          "text": "1943"
+        },
+        {
+          "key": "3",
+          "text": "1945"
+        },
+        {
+          "key": "4",
+          "text": "1948"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1939"
+        },
+        {
+          "key": "2",
+          "text": "1943"
+        },
+        {
+          "key": "3",
+          "text": "1945"
+        },
+        {
+          "key": "4",
+          "text": "1948"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 1943",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 55",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 55, PDF page 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारतीय विश्व मामले परिषद (ICWA) की स्थापना 1943 में नई दिल्ली में हुई थी। यह अंतरराष्ट्रीय संबंधों और विदेश नीति पर अनुसंधान करने वाली संस्था है। इसी परिषद ने 1947 में दिल्ली में एशियाई संबंध सम्मेलन का आयोजन किया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q056",
+      "concept_id": "catalog.international_relations_foreign_policy_and_panchsheel",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "भारत की विदेश नीति एवं पंचशील",
+      "question_number": 56,
+      "question_text_hi": "शीतयुद्धोत्तर विश्व में ‘सभ्यताओं के टकराव’ का विचार किसने दिया?",
+      "question_text_en": "Who gave the idea of the ‘Clash of Civilizations’ in the post-Cold War world?",
+      "original_question_text_en": "Who gave the idea of the ‘Clash of Civilizations’ in the post-Cold War world?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हेनरी किसिंजर"
+        },
+        {
+          "key": "2",
+          "text": "जोसेफ नाए"
+        },
+        {
+          "key": "3",
+          "text": "सेमुअल पी. हंटिंगटन"
+        },
+        {
+          "key": "4",
+          "text": "रिचर्ड रोजक्रेंस"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Henry Kissinger"
+        },
+        {
+          "key": "2",
+          "text": "Joseph Nye"
+        },
+        {
+          "key": "3",
+          "text": "Samuel P. Huntington"
+        },
+        {
+          "key": "4",
+          "text": "Richard Rosecrance"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सेमुअल पी. हंटिंगटन",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 56",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 56, PDF page 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सेमुअल पी. हंटिंगटन ने 1993 में Foreign Affairs में प्रकाशित लेख में ‘Clash of Civilizations’ की अवधारणा प्रस्तुत की और 1996 में इसी विषय पर पुस्तक प्रकाशित की।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q057",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 57,
+      "question_text_hi": "सूची-P को सूची-R से सुमेलित कीजिए: (a) ए.आई.ए.डी.एम.के. (b) बी.जे.डी. (c) आई.एन.एल.डी. (d) समाजवादी पार्टी। सूची-R में स्थापना वर्ष: (i) 1997 (ii) 1972 (iii) 1999 (iv) 1992। सही कूट चुनिए।",
+      "question_text_en": "Match List-P with List-R: (a) AIADMK (b) BJD (c) INLD (d) Samajwadi Party. Years: (i) 1997 (ii) 1972 (iii) 1999 (iv) 1992. Choose the correct code.",
+      "original_question_text_en": "Match List-P with List-R: (a) AIADMK (b) BJD (c) INLD (d) Samajwadi Party. Years: (i) 1997 (ii) 1972 (iii) 1999 (iv) 1992. Choose the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "a-ii, b-iii, c-i, d-iv"
+        },
+        {
+          "key": "2",
+          "text": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "key": "3",
+          "text": "a-ii, b-i, c-iii, d-iv"
+        },
+        {
+          "key": "4",
+          "text": "a-i, b-iii, c-iv, d-ii"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a-ii, b-iii, c-i, d-iv"
+        },
+        {
+          "key": "2",
+          "text": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "key": "3",
+          "text": "a-ii, b-i, c-iii, d-iv"
+        },
+        {
+          "key": "4",
+          "text": "a-i, b-iii, c-iv, d-ii"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — a-ii, b-i, c-iii, d-iv",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_TRANSCRIPTION_AND_EXPLANATION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PDF_OCR_RECONCILED_WITH_INDEPENDENT_QUESTION_PAGE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-30 | Senior Teacher Grade-II GK Group-B — प्रश्न 57",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, Booklet STB-22, Question 57, PDF page 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "AIADMK की स्थापना 1972, बीजू जनता दल की 1997, इंडियन नेशनल लोकदल की 1999 और समाजवादी पार्टी की 1992 में हुई थी। इसलिए सही मिलान क्रमशः ii, i, iii और iv है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b"
+      ]
+    }
+  ]
+}
