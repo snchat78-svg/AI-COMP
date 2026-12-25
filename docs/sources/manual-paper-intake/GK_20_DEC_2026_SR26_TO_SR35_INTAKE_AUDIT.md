@@ -247,3 +247,16 @@ undefined
 - Relevant integration commits: pubspec `5aa55946312b13781ee588e8429333be27f6f81a`; offline loader `a949dd5b50968c6affb16f5e4f37a4d132f0abc3`; test/count `047f17ad89e5ee60420e36dd072585a9c3822d71`; tracker `ccdf1acb2b7f28cbeda3d9693a2fa0d5dff508fe`.
 
 **NEXT:** perform SR-30 cover verification and page-image extraction, Rajasthan GK/GS first. Continue global Rajasthan-first sweep through SR-35 before processing the SR-29 deferred Indian GK questions.
+
+
+## 2026-12-25 — SR-30 Rajasthan GK/GS priority intake (24 candidates)
+
+- Source: docs/sources/30. gk.pdf; RPSC Senior Teacher (Secondary Education Dept.) Comp. Exam 2022, General Knowledge (Paper-I, Group-B), booklet STB-22, paper code OB, exam date 30-07-2023, 100 questions, 24 PDF pages; source SHA-256 6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c.
+- Official Group-B final key published 29-02-2024: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf.
+- Added 24 Rajasthan GK/GS candidates: Q1–Q9, Q13–Q15, Q17–Q23, Q25–Q28, Q33. Topics include Rajasthan folk deities, painting, festivals, integration, tribes, dialects, state administration, RPSC, HRC, local government, current affairs, animal insurance, industry recognition and sportspersons.
+- Q10 (Governor's ordinance approval) and Q16 (11th Schedule) classified as Indian GK and deferred. Official final-key deletions Q11, Q12, Q24 are separately preserved in excluded_questions. Q49, Q94 and Q100 also have '*' in the final key and are marked for later category-stage audit.
+- Assets: Q1–9 (c836aab), Q13–15 (b0b08f1), Q17–23 (d077e3e), Q25–28 (968f8ed) and Q33 (85c7b6c). Registered in pubspec and offline loader. New concept mappings all validated; tests assert 24 items, expected keys/pages/options/explanations/deletion audit. Global expected count now 2,519.
+- New 100-row tracker GK_20_DEC_2026_SR30_QUESTION_TRACKER.csv; 24 Rajasthan candidates, 3 Rajasthan-deleted items, Indian/world GK deferred, rest of paper section to be categorized on later pass.
+- Candidate-only, NEEDS_REVIEW, live_database_write=false. No student-facing import or live database write.
+
+**NEXT:** continue SR-31 Rajasthan GK/GS first; complete the SR-26–SR-35 Rajasthan GK/GS sweep before processing deferred Indian GK, then move to Hindi/English/Math/Science.
