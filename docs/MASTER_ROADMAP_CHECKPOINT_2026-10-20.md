@@ -6,6 +6,14 @@
 
 ## Executive status
 
+### Manual Previous Paper content checkpoint — 25 December 2026 (SR-1 closed)
+
+Phase 6.56 manual content progress: SR-1 Q1-Q100 is now imported into Flutter as 99 active, source-page visual-matched review candidates. The official RPSC 29-06-2026 final key deletes Q52, which is excluded. Consolidated asset path is apps/mobile/assets/question_bank/sr1_gk_q1_100_candidates.json; loader and regression tests now assert the 99 active records and aggregate 2,229 candidate count. All candidates remain NEEDS_REVIEW and candidate-only; no VERIFIED/Quiz promotion, live database write or migration. SR-1 Q58 has a retained specialist-review flag for printed systematic-sampling notation.
+
+SR-3 and SR-4 already have their common GK Q1-Q40 (40 each) imported. SR-2 has 150 OCR records but final-key option order still needs content-based reconciliation; its Q1-Q10 is now the next slice. SR-3 Q41-Q150 and SR-4 Q41-Q150 (excluding deleted Q139) remain pending. SR-5 still has no PDF in the current main source tree. Detailed audit and QA logs: docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR5_IMPORT_AUDIT.md and GK_20_DEC_2026_SR1_Q1_TO_Q100_VISUAL_QA_LOG.md.
+
+Exact next content action: begin SR-2 Q1-Q10 from source-page images, segment the four actual choices, reconcile each correct answer by answer content to RPSC final key, map topics/subtopics and write Hindi explanation drafts. Keep Phase 6.56 IN_PROGRESS; Phase 6.57 remains gated. Do not treat this manual import lane as resolving the separate Phase 2.2 official-source connectivity blocker.
+
 ### Latest manual Previous Paper content checkpoint — 25 December 2026
 
 The manual Previous Paper content lane (Phase 6.56) has added 80 review-only app candidates from SR-3 Q1-Q40 and SR-4 Q1-Q40. The two app assets are registered in Flutter's asset bundle and loaded through the existing Previous Exam topic/subtopic route. The aggregate offline candidate-loader expectation is 2,130. All 80 rows are source-located and have Hindi question/options, answer, explanation draft and canonical concept mapping, but per-paper PDF-image proofread and independent review remain pending. They are NOT VERIFIED, not promoted into the final learner bank/Quiz, and no live DB write was made.
