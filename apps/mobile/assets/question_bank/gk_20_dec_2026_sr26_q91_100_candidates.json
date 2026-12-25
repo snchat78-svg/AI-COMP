@@ -1,0 +1,815 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-26 Q91-Q100: final ten page-image-matched Hindi Previous Paper candidate appearances from RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24. Four substantive Hindi options, English provenance, RPSC official model-key answers, Hindi explanations, exact source pages and existing topic/subtopic mappings; review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q91-Q94 original PDF p.20; Q95-Q98 p.21; Q99-Q100 p.22. All matched to original page images. RPSC official model key dated 22-10-2024. Later final-key reconciliation is not established. Review flags remain for Q93-Q95 and Q97 where a primary record or statement-level reconciliation is pending.",
+  "source_manifest": {
+    "source_id": "SR-26",
+    "file_name": "26. gk.pdf",
+    "sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+    "pdf_pages": 24,
+    "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+    "exam_date": "2024-09-08",
+    "booklet_code": "PAS-24",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q091",
+      "concept_id": "catalog.indian_science_defence_technology",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "अंतरिक्ष, रक्षा एवं प्रौद्योगिकी",
+      "question_number": 91,
+      "question_text_hi": "जुलाई 2024 में जयपुर स्थित सप्त शक्ति कमान की कमान किसने संभाली?",
+      "question_text_en": "Who took over the command of the Sapta Shakti Command located in Jaipur in July 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लेफ्टिनेंट जनरल मनोज सेठ"
+        },
+        {
+          "key": "2",
+          "text": "लेफ्टिनेंट जनरल सुधीर सेठ"
+        },
+        {
+          "key": "3",
+          "text": "लेफ्टिनेंट जनरल रूपेन्द्र सिंह"
+        },
+        {
+          "key": "4",
+          "text": "लेफ्टिनेंट जनरल मनजिंदर सिंह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lt. Gen. Manoj Seth"
+        },
+        {
+          "key": "2",
+          "text": "Lt. Gen. Sudhir Seth"
+        },
+        {
+          "key": "3",
+          "text": "Lt. Gen. Rupender Singh"
+        },
+        {
+          "key": "4",
+          "text": "Lt. Gen. Manjinder Singh"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लेफ्टिनेंट जनरल मनजिंदर सिंह",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 91",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 91, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "रक्षा मंत्रालय की 1 जुलाई 2024 की PIB विज्ञप्ति के अनुसार लेफ्टिनेंट जनरल मनजिंदर सिंह ने जयपुर स्थित सप्त शक्ति कमान (दक्षिण पश्चिमी कमान) की कमान संभाली थी।",
+      "supporting_source_urls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2030043&lang=2&reg=48"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q092",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक क्षेत्र",
+      "question_number": 92,
+      "question_text_hi": "राजस्थान राज्य के बजट 2024–25 की घोषणानुसार ‘सेरामिक्स’ एवं ‘दुर्लभ मृदा तत्वों’ के लिए सेंटर ऑफ एक्सीलेंस क्रमशः कहाँ स्थापित किए जाएंगे?",
+      "question_text_en": "As per the Rajasthan State Budget 2024–25, where will Centres of Excellence for Ceramics and Rare Earth Elements respectively be established?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजमेर एवं उदयपुर"
+        },
+        {
+          "key": "2",
+          "text": "बीकानेर एवं उदयपुर"
+        },
+        {
+          "key": "3",
+          "text": "भरतपुर एवं अजमेर"
+        },
+        {
+          "key": "4",
+          "text": "भरतपुर एवं बीकानेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ajmer and Udaipur"
+        },
+        {
+          "key": "2",
+          "text": "Bikaner and Udaipur"
+        },
+        {
+          "key": "3",
+          "text": "Bharatpur and Ajmer"
+        },
+        {
+          "key": "4",
+          "text": "Bharatpur and Bikaner"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बीकानेर एवं उदयपुर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 92",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 92, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के परिवर्तित बजट 2024–25 में सिरेमिक क्षेत्र के लिए सेंटर ऑफ एक्सीलेंस बीकानेर तथा दुर्लभ मृदा तत्वों के लिए उदयपुर में प्रस्तावित है।",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2024-2025%20%28Modified%20Budget%29/Budget2024-25English.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q093",
+      "concept_id": "catalog.indian_science_defence_technology",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "अंतरिक्ष, रक्षा एवं प्रौद्योगिकी",
+      "question_number": 93,
+      "question_text_hi": "हाल ही में, भारतीय सेना के कोणार्क कोर की बोगरा ब्रिगेड ने ‘NEEV’ परियोजना के अंतर्गत बालिकाओं को सशक्त बनाने की परियोजना किस गाँव में प्रारंभ की?",
+      "question_text_en": "Recently, in which village did the Bagra Brigade of Konark Corps of the Indian Army start a project to empower girls under Project NEEV?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चुरली, अजमेर"
+        },
+        {
+          "key": "2",
+          "text": "चूली, बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "खासा का खेड़ा, चित्तौड़गढ़"
+        },
+        {
+          "key": "4",
+          "text": "भवानी खेड़ा, अजमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Churali, Ajmer"
+        },
+        {
+          "key": "2",
+          "text": "Chuli, Barmer"
+        },
+        {
+          "key": "3",
+          "text": "Khasa ka Khera, Chittorgarh"
+        },
+        {
+          "key": "4",
+          "text": "Bhawani Khera, Ajmer"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — चूली, बाड़मेर",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_2; PROJECT_LAUNCH_PRIMARY_RECORD_NOT_LOCATED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 93",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 93, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; PROJECT_LOCATION_PRIMARY_RECORD_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में विकल्प 2 (चूली, बाड़मेर) सही है। यह प्रश्न कोणार्क कोर की बोगरा ब्रिगेड द्वारा बालिकाओं के सशक्तिकरण हेतु शुरू की गई NEEV परियोजना के स्थान से संबंधित है। स्थानीय सैन्य/जिला परियोजना विज्ञप्ति का स्वतंत्र मिलान बाकी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q094",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राष्ट्रीय उद्यान एवं अभयारण्य",
+      "question_number": 94,
+      "question_text_hi": "राजस्थान में दूसरा खरमोर प्रजनन केंद्र कहाँ स्थापित किया जाएगा?",
+      "question_text_en": "Where will the second Kharmor (Lesser Florican) breeding centre be established in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोटा की कनवास तहसील में"
+        },
+        {
+          "key": "2",
+          "text": "बारां की अंता तहसील में"
+        },
+        {
+          "key": "3",
+          "text": "अजमेर की भिनाय तहसील में"
+        },
+        {
+          "key": "4",
+          "text": "भरतपुर की कुम्हेर तहसील में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "In Kanwas Tehsil of Kota"
+        },
+        {
+          "key": "2",
+          "text": "In Antah Tehsil of Baran"
+        },
+        {
+          "key": "3",
+          "text": "In Bhinay Tehsil of Ajmer"
+        },
+        {
+          "key": "4",
+          "text": "In Kumher Tehsil of Bharatpur"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बारां की अंता तहसील में",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_2; FOREST_DEPARTMENT_PRIMARY_LOCATION_RECORD_NOT_RECONCILED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 94",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 94, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; BREEDING_CENTRE_PRIMARY_RECORD_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में विकल्प 2 (बारां जिले की अंता तहसील) सही दिया गया है। खरमोर/लेसर फ्लोरिकन के प्रजनन केंद्र के स्थान की वन विभाग की प्राथमिक अधिसूचना से स्वतंत्र पुष्टि अभी लंबित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q095",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राज्य विधानमंडल",
+      "question_number": 95,
+      "question_text_hi": "राजस्थान विधानसभा की याचिका समिति का अध्यक्ष किसे नियुक्त किया गया है?",
+      "question_text_en": "Who has been appointed as Chairman of the Committee on Petitions in the Rajasthan Legislative Assembly?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जेठानंद व्यास"
+        },
+        {
+          "key": "2",
+          "text": "हमीर सिंह भायल"
+        },
+        {
+          "key": "3",
+          "text": "गणेश घोघरा"
+        },
+        {
+          "key": "4",
+          "text": "कंवर लाल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jethanand Vyas"
+        },
+        {
+          "key": "2",
+          "text": "Hameer Singh Bhayal"
+        },
+        {
+          "key": "3",
+          "text": "Ganesh Ghoghra"
+        },
+        {
+          "key": "4",
+          "text": "Kanwar Lal"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — हमीर सिंह भायल",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_2; ASSEMBLY_COMMITTEE_CONSTITUTION_NOTIFICATION_NOT_RECONCILED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 95",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 95, मूल PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; ASSEMBLY_NOTIFICATION_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में समिति के अध्यक्ष के रूप में विकल्प 2 (हमीर सिंह भायल) दिया गया है। विधानसभा की समिति गठन संबंधी मूल अधिसूचना से अंतिम स्वतंत्र मिलान आवश्यक है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q096",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_health_services_and_arogya",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "स्वास्थ्य सेवाएँ एवं आरोग्य योजना",
+      "question_number": 96,
+      "question_text_hi": "राजस्थान के बजट का कितना प्रतिशत हिस्सा, वित्तीय वर्ष 2024–25 में चिकित्सा एवं स्वास्थ्य क्षेत्र हेतु प्रावधानित है?",
+      "question_text_en": "What percentage of Rajasthan's budget is provisioned for the medical and health sector in financial year 2024–25?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "8.26%"
+        },
+        {
+          "key": "2",
+          "text": "6.74%"
+        },
+        {
+          "key": "3",
+          "text": "9.58%"
+        },
+        {
+          "key": "4",
+          "text": "5.29%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "8.26%"
+        },
+        {
+          "key": "2",
+          "text": "6.74%"
+        },
+        {
+          "key": "3",
+          "text": "9.58%"
+        },
+        {
+          "key": "4",
+          "text": "5.29%"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 8.26%",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 96",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 96, मूल PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के परिवर्तित बजट 2024–25 में चिकित्सा एवं स्वास्थ्य क्षेत्र के लिए ₹27,660 करोड़ का प्रावधान बताया गया है, जो कुल बजट का 8.26 प्रतिशत है।",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2024-2025%20%28Modified%20Budget%29/Budget2024-25English.pdf#page=46"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q097",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक नीतियाँ, MSME एवं क्लस्टर",
+      "question_number": 97,
+      "question_text_hi": "राजस्थान में प्रस्तावित MSME पॉलिसी–2024 के संबंध में निम्न कथनों पर विचार कीजिए— (A) राज्य में हैंडलूम, हस्तशिल्प एवं MSME सेक्टर के 50 क्लस्टर्स 3 वर्षों में विकसित किए जाएंगे। (B) प्रथम चरण में इस वर्ष 25 क्लस्टर्स के लिए 50 करोड़ रुपये व्यय किए जाएंगे। (C) प्रत्येक जिले के MSME विकास एवं सुविधा केंद्रों को सूचना प्रौद्योगिकी सक्षम कर अधिक सुविधायुक्त बनाया जाएगा। उपर्युक्त में से सही कथन है/हैं—",
+      "question_text_en": "With respect to Rajasthan's proposed MSME Policy 2024, consider the statements: (A) 50 clusters of handloom, handicraft and MSME sectors will be developed in the state in 3 years. (B) In the first phase this year, Rs.50 crore will be spent for 25 clusters. (C) MSME Development and Facilitation Centres in every district will be made more facility-equipped by making them IT-enabled. Which statement(s) is/are correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) एवं (B)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) एवं (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) एवं (C)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A) and (B)"
+        },
+        {
+          "key": "2",
+          "text": "Only (A)"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) and (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (C)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (A)",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_2; STATEMENTS_B_C_POLICY_TEXT_RECONCILIATION_PENDING; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 97",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 97, मूल PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; POLICY_TEXT_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में केवल कथन (A) सही माना गया है। नीति में तीन वर्षों में 50 क्लस्टर विकसित करने का प्रावधान है; कथन (B) और (C) को मॉडल उत्तरकुंजी सही नहीं मानती। इन दोनों कथनों के शब्दांकन का मूल नीति/घोषणा से अंतिम मिलान बाकी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q098",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_information_commission",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राज्य सूचना आयोग",
+      "question_number": 98,
+      "question_text_hi": "हाल ही में राजस्थान के मुख्य सूचना आयुक्त एवं सूचना आयुक्तों की नियुक्ति की गई है। निम्नलिखित में से कौन-सा नाम इन नई नियुक्तियों में शामिल नहीं है?",
+      "question_text_en": "Recently, appointments of Chief Information Commissioner and Information Commissioners of Rajasthan have been made. Which of the following names is not included in these new appointments?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मोहन लाल लाठर"
+        },
+        {
+          "key": "2",
+          "text": "टीका राम शर्मा"
+        },
+        {
+          "key": "3",
+          "text": "अशोक कुमार पारख"
+        },
+        {
+          "key": "4",
+          "text": "सुरेश चंद गुप्ता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mohan Lal Lathar"
+        },
+        {
+          "key": "2",
+          "text": "Tika Ram Sharma"
+        },
+        {
+          "key": "3",
+          "text": "Ashok Kumar Parakh"
+        },
+        {
+          "key": "4",
+          "text": "Suresh Chand Gupta"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अशोक कुमार पारख",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 98",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 98, मूल PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजभवन राजस्थान की 9 जुलाई 2024 की शपथ संबंधी विज्ञप्ति में मुख्य सूचना आयुक्त मोहन लाल लाठर तथा सूचना आयुक्त सुरेश चंद गुप्ता, महेंद्र कुमार पारख और टीका राम शर्मा के नाम हैं। विकल्प में दिया गया ‘अशोक कुमार पारख’ उस सूची में नहीं है।",
+      "supporting_source_urls": [
+        "https://lokbhavan.rajasthan.gov.in/content/dam/lokbhavan/pdf/pressnotes/2024/July/Governor%20-%20Oath%20Press%20note%20-%209.7.2024.pdf#page=1"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q099",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_mining_economy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "खनन अर्थव्यवस्था",
+      "question_number": 99,
+      "question_text_hi": "इंडिया स्टोनमार्ट–2026 के बारे में निम्न कथनों पर विचार कीजिए— (A) इसका राजस्थान में आयोजन 5 फरवरी, 2026 से प्रस्तावित है। (B) यह इंडिया स्टोनमार्ट का 12वाँ संस्करण होगा। (C) इसके आयोजन के लिए CDOS एवं लघु उद्योग भारती के मध्य समझौता ज्ञापन पर हस्ताक्षर किए गए। उपर्युक्त में से सही कथन हैं—",
+      "question_text_en": "Consider the following statements about India Stonemart 2026: (A) Its organisation in Rajasthan is proposed from 5 February 2026. (B) This will be the 12th edition of India Stonemart. (C) CDOS and Laghu Udyog Bharati have recently signed an MoU for its organisation. Which statements are correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) एवं (B)"
+        },
+        {
+          "key": "2",
+          "text": "(B) एवं (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A) एवं (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) एवं (C)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A) and (B)"
+        },
+        {
+          "key": "2",
+          "text": "(B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A) and (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) and (C)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) एवं (C)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 99",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 99, मूल PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "CDOS/आयोजक और भारत के दूतावासों के कार्यक्रम विवरण के अनुसार इंडिया स्टोनमार्ट 2026, 5–8 फरवरी 2026 को जयपुर में 13वें संस्करण के रूप में आयोजित होना था। 12वाँ संस्करण 1–4 फरवरी 2024 को हो चुका था; इसलिए कथन (B) गलत है। 2024 में CDOS, लघु उद्योग भारती और RIICO के बीच आयोजन हेतु त्रिपक्षीय समझौता हुआ था, इसलिए (A) और (C) सही हैं।",
+      "supporting_source_urls": [
+        "https://www.eoibeijing.gov.in/page/india-stonemart-2026-05-08-february-2026/",
+        "https://app.stonemart-india.in/p/india-stonemart-2026-set-to-propel-rajasthans-stone-industry-onto-the-global-stage-fcytolyde7rwhomws",
+        "https://cdos-india.com/india-stonemart/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q100",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 100,
+      "question_text_hi": "राजस्थान सरकार के बजट 2024–25 में, स्पोर्ट्स लाइफ इंश्योरेंस योजना के तहत अंतरराष्ट्रीय पदक विजेताओं के लिए सुरक्षा कवर की अधिकतम प्रस्तावित राशि क्या है?",
+      "question_text_en": "In the Rajasthan Government Budget 2024–25, what is the proposed maximum amount of security coverage for international medal winners under the Sports Life Insurance Scheme?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "75 लाख रुपये"
+        },
+        {
+          "key": "2",
+          "text": "50 लाख रुपये"
+        },
+        {
+          "key": "3",
+          "text": "1 करोड़ रुपये"
+        },
+        {
+          "key": "4",
+          "text": "25 लाख रुपये"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "₹75 lakh"
+        },
+        {
+          "key": "2",
+          "text": "₹50 lakh"
+        },
+        {
+          "key": "3",
+          "text": "₹1 crore"
+        },
+        {
+          "key": "4",
+          "text": "₹25 lakh"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 25 लाख रुपये",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 100",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 100, मूल PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के परिवर्तित बजट 2024–25 के खेल संबंधी प्रावधान में अंतरराष्ट्रीय पदक विजेताओं के लिए स्पोर्ट्स लाइफ इंश्योरेंस योजना के तहत दुर्घटना एवं जीवन बीमा सुरक्षा कवर अधिकतम ₹25 लाख तक प्रस्तावित किया गया है।",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2024-2025%20%28Modified%20Budget%29/Budget2024-25English.pdf#page=44"
+      ]
+    }
+  ]
+}
