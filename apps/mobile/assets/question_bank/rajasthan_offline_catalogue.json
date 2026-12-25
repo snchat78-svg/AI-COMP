@@ -1493,6 +1493,14 @@
             {
               "label": "श्रम बाजार एवं PLFS",
               "concept_id": "catalog.indian_economy_labour_market_and_plfs"
+            },
+            {
+              "label": "मुद्रा आपूर्ति एवं मौद्रिक समुच्चय",
+              "concept_id": "catalog.indian_economy_money_supply_and_monetary_aggregates"
+            },
+            {
+              "label": "बहुआयामी गरीबी एवं गरीबी अनुमान",
+              "concept_id": "catalog.indian_economy_multidimensional_poverty"
             }
           ]
         },
