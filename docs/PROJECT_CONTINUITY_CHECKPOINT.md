@@ -1,3 +1,17 @@
+## 2026-12-25 — SR-27 identified; Q1–Q10 imported as review candidates
+
+- SR-27 source is `docs/sources/27 gk .pdf`: RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, G.K. & Concerned Subject; exam date **25-08-2024**; booklet OSA-24; 32 pages; 150 questions; source SHA-256 `2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf`.
+- RPSC official final answer key: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf`, published **01-04-2025**. Use final-key status `RPSC_OFFICIAL_FINAL_KEY_2025-04-01`, not SR-26's unrelated model key.
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q1_10_candidates.json` for Q1–Q10, matched to original source pages 2–3. Hindi/English questions, four choices, final-key answer number, Hindi explanations and exact existing concept/topic mappings included.
+- Registered SR-27 Q1–Q10 asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`; dedicated Flutter test added. Created tracker `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR27_QUESTION_TRACKER.csv` with ten mapped rows.
+- Question option key order: **1,1,2,3,4,1,4,4,3,2**. All ten remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; not student-visible.
+- Asset commit `1ee86d8`; pubspec `65668b4`; loader `595ea0e`; test `97303ab`; tracker `d3010de19d7bd2a7cdf4d0f563182c166ba59632` (replace with returned commit below). CI status must be checked against exact test commit.
+- SR-26 remains complete as candidate extraction Q1–Q100 (not yet promoted/verified). SR-27 current contiguous candidate range: **Q1–Q10 of 150**.
+
+**EXACT NEXT ACTION:** SR-27 Q11–Q20 from original source PDF page 4 onward, using the official final key, and map all items to existing Rajasthan GK / statistics / mathematics / agriculture topics. Keep unique IDs for this paper.
+
+---
+
 ## 2026-12-25 — SR-26 Q1–Q100 extraction and candidate intake complete
 
 - Completed SR-26 question appearances Q81–Q100 in two final ten-question assets:
