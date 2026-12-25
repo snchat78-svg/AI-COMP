@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-30 Q1-Q9: source-page-matched Rajasthan GK/GS candidates from Senior Teacher (Secondary Education Department) Competitive Exam 2022, GK Group-B, booklet STB-22. Includes Hindi and English stems, four options, RPSC official final-key answer, Hindi explanation, exact PDF page and canonical topic/subtopic. Review-only.",
+  "candidate_count": 9,
+  "source_question_count": 11,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Original PDF page images inspected. Official RPSC final answer key published 29-02-2024. Q10 and Q16 are general Indian constitutional topics and are deferred to Indian GK priority stage. Q11, Q12 and Q24 have '*' in the official final key and are preserved separately, not converted into answerable MCQs. All valid candidates require independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-30",
+    "file_name": "30. gk.pdf",
+    "sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+    "pdf_pages": 24,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+    "exam_date": "2023-07-30",
+    "booklet_code": "STB-22",
+    "paper_code": "OB",
+    "total_questions": 100,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 11,
+      "pdf_page": 3,
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 11, मूल PDF पृष्ठ 3",
+      "question_text_hi": "आपातकाल के दौरान राजस्थान के मुख्यमंत्री कौन थे?",
+      "question_text_en": "Who was the Chief Minister of Rajasthan during Emergency?",
+      "options_hi": [
+        "मोहनलाल सुखाड़िया",
+        "हरिदेव जोशी",
+        "शिवचरण माथुर",
+        "भैरोंसिंह शेखावत"
+      ],
+      "options_en": [
+        "Mohanlal Sukhadia",
+        "Hari Dev Joshi",
+        "Shiv Charan Mathur",
+        "Bhairon Singh Shekhawat"
+      ],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key published 29-02-2024 marks Q11 with '*'; preserved for audit only."
+    },
+    {
+      "question_number": 12,
+      "pdf_page": 3,
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 12, मूल PDF पृष्ठ 3",
+      "question_text_hi": "मध्यकाल में खांगा एक प्रकार का ______ था।",
+      "question_text_en": "Khanga in medieval times was a type of ______.",
+      "options_hi": [
+        "जूता",
+        "आभूषण",
+        "वस्त्र",
+        "सिर का पहनावा (पगड़ी)"
+      ],
+      "options_en": [
+        "Footwear",
+        "Ornament",
+        "Garment",
+        "Head Wear (Turban)"
+      ],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key published 29-02-2024 marks Q12 with '*'; preserved for audit only."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q001",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
+      "question_number": 1,
+      "question_text_hi": "तिलवाड़ा का मेला निम्नलिखित किस लोक देवता की स्मृति में भरता है?",
+      "question_text_en": "The fair of Tilwara is held in the memory of which of the following Folk Gods?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संत मावजी"
+        },
+        {
+          "key": "2",
+          "text": "मल्लीनाथजी"
+        },
+        {
+          "key": "3",
+          "text": "देवनारायणजी"
+        },
+        {
+          "key": "4",
+          "text": "वीर फत्ताजी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "St. Mavji"
+        },
+        {
+          "key": "2",
+          "text": "Mallinathji"
+        },
+        {
+          "key": "3",
+          "text": "Dev Narainji"
+        },
+        {
+          "key": "4",
+          "text": "Veer Fattaji"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मल्लीनाथजी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 1",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 1, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "तिलवाड़ा का प्रसिद्ध मेला मारवाड़ के लोकदेवता रावल मल्लीनाथजी की स्मृति में लूणी नदी के किनारे आयोजित होता है। मेला पशु व्यापार के लिए भी प्रसिद्ध है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q002",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_saints_and_sects",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "संत एवं संप्रदाय",
+      "question_number": 2,
+      "question_text_hi": "बीकानेर के निकट समराथल को किसने अपना कर्म-स्थल बनाया?",
+      "question_text_en": "Who made Sambharathal near Bikaner as his workplace?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गोगाजी"
+        },
+        {
+          "key": "2",
+          "text": "पाबूजी"
+        },
+        {
+          "key": "3",
+          "text": "धन्नाजी"
+        },
+        {
+          "key": "4",
+          "text": "जाम्भोजी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gogaji"
+        },
+        {
+          "key": "2",
+          "text": "Pabuji"
+        },
+        {
+          "key": "3",
+          "text": "Dhannaji"
+        },
+        {
+          "key": "4",
+          "text": "Jambhoji"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जाम्भोजी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 2",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 2, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जाम्भोजी ने बीकानेर के निकट समराथल धोरों को अपना कर्म-स्थल बनाया और वहीं 1485 ई. में बिश्नोई संप्रदाय की स्थापना की।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q003",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_temples",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "स्थापत्य एवं विरासत",
+      "canonical_subtopic": "मंदिर",
+      "question_number": 3,
+      "question_text_hi": "निम्नलिखित में से कौन-सा मंदिर, मंदिर स्थापत्य कला की मारू-गुर्जर शैली का उदाहरण है?",
+      "question_text_en": "Which one of the following temples belongs to the Maru-Gurjar style of temple architecture?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "समाधीश्वर मंदिर (चित्तौड़ दुर्ग में स्थित)"
+        },
+        {
+          "key": "2",
+          "text": "किराडू का सोमेश्वर मंदिर"
+        },
+        {
+          "key": "3",
+          "text": "आऊवा का कामेश्वर मंदिर"
+        },
+        {
+          "key": "4",
+          "text": "नागदा के सास-बहू के मंदिर (उदयपुर के पास)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Samadhishwar temple (Chittor fort)"
+        },
+        {
+          "key": "2",
+          "text": "Someshwar temple of Kiradu"
+        },
+        {
+          "key": "3",
+          "text": "Kameshwar temple of Auwa"
+        },
+        {
+          "key": "4",
+          "text": "Sas-Bahu temples of Nagda (near Udaipur)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — समाधीश्वर मंदिर, चित्तौड़ दुर्ग",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 3",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 3, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम कुंजी विकल्प 1 निर्धारित करती है। दिए गए विकल्पों में समाधीश्वर मंदिर मारू-गुर्जर स्थापत्य शैली का उदाहरण है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q004",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_kishangarh_school",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "किशनगढ़ चित्रशैली",
+      "question_number": 4,
+      "question_text_hi": "कलाकार निहालचंद चित्रकला के किस स्कूल से संबंधित हैं?",
+      "question_text_en": "Artist Nihal Chand is associated with which school of painting?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "किशनगढ़ स्कूल"
+        },
+        {
+          "key": "2",
+          "text": "ढूँढाड़ स्कूल"
+        },
+        {
+          "key": "3",
+          "text": "मेवाड़ स्कूल"
+        },
+        {
+          "key": "4",
+          "text": "हाड़ौती स्कूल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kishangarh School"
+        },
+        {
+          "key": "2",
+          "text": "Dhundhar School"
+        },
+        {
+          "key": "3",
+          "text": "Mewar School"
+        },
+        {
+          "key": "4",
+          "text": "Hadoti School"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — किशनगढ़ स्कूल",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 4",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 4, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "निहालचंद किशनगढ़ चित्रशैली के प्रसिद्ध चित्रकार थे। इस शैली में बनी ‘बणी-ठणी’ चित्रकृति विशेष रूप से प्रसिद्ध है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q005",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_gangaur",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "मेले एवं त्योहार",
+      "canonical_subtopic": "गणगौर",
+      "question_number": 5,
+      "question_text_hi": "राजस्थान में त्योहारों की शुरुआत श्रावणी तीज से होती है और अंत ______ से होता है।",
+      "question_text_en": "The festivals of Rajasthan start with Shravani Teej and end with ______.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हरियाली तीज"
+        },
+        {
+          "key": "2",
+          "text": "चतरा चौथ"
+        },
+        {
+          "key": "3",
+          "text": "शीतलाष्टमी"
+        },
+        {
+          "key": "4",
+          "text": "गणगौर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hariyali Teej"
+        },
+        {
+          "key": "2",
+          "text": "Chatra Chauth"
+        },
+        {
+          "key": "3",
+          "text": "Sheetla Asthmi"
+        },
+        {
+          "key": "4",
+          "text": "Gangaur"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गणगौर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 5",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 5, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के पारंपरिक त्योहारों का वार्षिक क्रम श्रावणी तीज से शुरू होकर गणगौर पर समाप्त माना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q006",
+      "concept_id": "catalog.rajasthan_history_princely_states_sirohi",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजपूताना की प्रमुख रियासतें एवं ठिकाने",
+      "canonical_subtopic": "सिरोही रियासत",
+      "question_number": 6,
+      "question_text_hi": "सिरोही राज्य का राजस्थान में पूर्ण विलय कब हुआ था?",
+      "question_text_en": "When was Sirohi state fully merged into Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "5 जनवरी, 1949"
+        },
+        {
+          "key": "2",
+          "text": "1 नवम्बर, 1956"
+        },
+        {
+          "key": "3",
+          "text": "15 जनवरी, 1950"
+        },
+        {
+          "key": "4",
+          "text": "25 जनवरी, 1950"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "5 January, 1949"
+        },
+        {
+          "key": "2",
+          "text": "1 November, 1956"
+        },
+        {
+          "key": "3",
+          "text": "15 January, 1950"
+        },
+        {
+          "key": "4",
+          "text": "25 January, 1950"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 1 नवम्बर, 1956",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 6",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 6, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सिरोही रियासत का पूर्ण विलय 1 नवम्बर 1956 को राज्य पुनर्गठन के समय राजस्थान में हुआ।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q007",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_other_folk_dances",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "लोक नृत्य एवं संगीत",
+      "canonical_subtopic": "अन्य लोक नृत्य",
+      "question_number": 7,
+      "question_text_hi": "गवरी नृत्य का संबंध किस जनजाति से है?",
+      "question_text_en": "With which tribe is the Gavari Dance associated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कालबेलिया"
+        },
+        {
+          "key": "2",
+          "text": "भील"
+        },
+        {
+          "key": "3",
+          "text": "बंजारा"
+        },
+        {
+          "key": "4",
+          "text": "गरासिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kalbeliya"
+        },
+        {
+          "key": "2",
+          "text": "Bhil"
+        },
+        {
+          "key": "3",
+          "text": "Banjara"
+        },
+        {
+          "key": "4",
+          "text": "Garasiya"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भील",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 7",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 7, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "गवरी मेवाड़ क्षेत्र में भील जनजाति का प्रमुख धार्मिक एवं लोकनाट्य-आधारित नृत्य है। इसमें शिव और भस्मासुर से जुड़ी कथाएँ प्रस्तुत की जाती हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q008",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_dialects",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "राजस्थानी बोलियाँ",
+      "question_number": 8,
+      "question_text_hi": "अहीरवाटी बोली राजस्थान के किस क्षेत्र में बोली जाती है?",
+      "question_text_en": "In which region of Rajasthan is ‘Ahirwati’ dialect spoken?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मारवाड़"
+        },
+        {
+          "key": "2",
+          "text": "मेवाड़"
+        },
+        {
+          "key": "3",
+          "text": "ढूँढाड़"
+        },
+        {
+          "key": "4",
+          "text": "मेवात"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Marwar"
+        },
+        {
+          "key": "2",
+          "text": "Mewar"
+        },
+        {
+          "key": "3",
+          "text": "Dhundhar"
+        },
+        {
+          "key": "4",
+          "text": "Mewat"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मेवात",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 8",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 8, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अहीरवाटी बोली राजस्थान के मेवात क्षेत्र में बोली जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q009",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "वृहद राजस्थान का गठन",
+      "question_number": 9,
+      "question_text_hi": "किस संविधान संशोधन अधिनियम द्वारा राजस्थान में राजप्रमुख के पद को समाप्त कर दिया गया था?",
+      "question_text_en": "By which Constitution Amendment Act was the office of Rajpramukh abolished in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाँचवाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "2",
+          "text": "छठा संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "3",
+          "text": "सातवाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "4",
+          "text": "आठवाँ संविधान संशोधन अधिनियम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fifth Constitution Amendment Act"
+        },
+        {
+          "key": "2",
+          "text": "Sixth Constitution Amendment Act"
+        },
+        {
+          "key": "3",
+          "text": "Seventh Constitution Amendment Act"
+        },
+        {
+          "key": "4",
+          "text": "Eighth Constitution Amendment Act"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सातवाँ संविधान संशोधन अधिनियम",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 9",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 9, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सातवें संविधान संशोधन अधिनियम, 1956 के बाद राज्यों के पुनर्गठन के साथ राजप्रमुख का पद समाप्त हुआ और राज्यपाल की व्यवस्था लागू हुई।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    }
+  ]
+}
