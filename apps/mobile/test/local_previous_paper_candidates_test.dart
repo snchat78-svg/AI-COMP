@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2461 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2494 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2461));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2461));
+    expect(items, hasLength(2494));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2494));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3302,6 +3302,135 @@ void main() {
     expect(sr29[4].answerInHindi, 'विकल्प 2 — 9 केंद्रीय विद्यालय');
     expect(sr29[5].answerInHindi, contains('राजस्थान–29.98 GW'));
     expect(sr29.last.answerInHindi, contains('दोनों कथन असत्य'));
+  });
+
+
+  test('SR-29 Q81-Q90 municipality law questions are mapped, final-key matched and review-only', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-29-Q') && item.questionNumber >= 81 && item.questionNumber <= 90).toList()..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const keys = <int,int>{81:3,82:3,83:4,84:3,85:4,86:1,87:1,88:3,89:1,90:2};
+    const pages = <int,int>{81:22,82:22,83:23,84:23,85:23,86:23,87:23,88:24,89:24,90:24};
+    expect(rows, hasLength(10));
+    expect(rows.map((x)=>x.questionNumber).toList(), <int>[81,82,83,84,85,86,87,88,89,90]);
+    for(final item in rows) {
+      expect(item.examName, 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others');
+      expect(item.examDate, '2025-03-23');
+      expect(item.modelKeyOptionNumber, keys[item.questionNumber]);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, 'catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009');
+      expect(item.pdfPage, pages[item.questionNumber]);
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(rows.first.answerInHindi, 'विकल्प 3 — तीन माह');
+    expect(rows[1].answerInHindi, 'विकल्प 3 — राज्य सरकार');
+    expect(rows[2].answerInHindi, contains('पाँच सौ रुपये'));
+    expect(rows[3].answerInHindi, 'विकल्प 3 — केवल एक वार्ड');
+    expect(rows[4].answerInHindi, 'विकल्प 4 — नियम 19');
+    expect(rows[5].answerInHindi, 'विकल्प 1 — उच्च न्यायालय');
+    expect(rows[6].answerInHindi, 'विकल्प 1 — उस पर प्रभाव नहीं पड़ेगा');
+    expect(rows[7].answerInHindi, 'विकल्प 3 — धारा 220');
+    expect(rows[8].answerInHindi, 'विकल्प 1 — मुख्य नगरपालिका अधिकारी');
+    expect(rows.last.answerInHindi, contains('धारा 62(1)'));
+  });
+
+  test('SR-29 Q91-Q100 municipality law questions are mapped and final-key matched', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-29-Q') && item.questionNumber >= 91 && item.questionNumber <= 100).toList()..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const keys = <int,int>{91:3,92:2,93:3,94:4,95:4,96:3,97:4,98:2,99:1,100:2};
+    const pages = <int,int>{91:24,92:24,93:25,94:25,95:25,96:25,97:26,98:26,99:26,100:26};
+    expect(rows, hasLength(10));
+    expect(rows.map((x)=>x.questionNumber).toList(), <int>[91,92,93,94,95,96,97,98,99,100]);
+    for(final item in rows) {
+      expect(item.modelKeyOptionNumber, keys[item.questionNumber]);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, 'catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009');
+      expect(item.pdfPage, pages[item.questionNumber]);
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(rows.first.answerInHindi, 'विकल्प 3 — 13 वार्ड');
+    expect(rows[1].answerInHindi, 'विकल्प 2 — संज्ञेय एवं जमानतीय');
+    expect(rows[2].answerInHindi, 'विकल्प 3 — 20 प्रतिशत भूखण्ड');
+    expect(rows[3].answerInHindi, 'विकल्प 4 — एक सप्ताह');
+    expect(rows[4].answerInHindi, 'विकल्प 4 — 15 जनवरी');
+    expect(rows[5].answerInHindi, 'विकल्प 3 — 7 दिन');
+    expect(rows[6].answerInHindi, 'विकल्प 4 — नियम 6');
+    expect(rows[7].answerInHindi, 'विकल्प 2 — राज्य सरकार');
+    expect(rows[8].answerInHindi, 'विकल्प 1 — अध्यक्ष');
+    expect(rows.last.answerInHindi, contains('धारा 108(b)'));
+  });
+
+  test('SR-29 Q101-Q110 municipality law questions are mapped and final-key matched', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-29-Q') && item.questionNumber >= 101 && item.questionNumber <= 110).toList()..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const keys = <int,int>{101:4,102:4,103:2,104:1,105:3,106:2,107:4,108:3,109:4,110:1};
+    const pages = <int,int>{101:26,102:27,103:27,104:27,105:27,106:28,107:28,108:28,109:28,110:28};
+    expect(rows, hasLength(10));
+    expect(rows.map((x)=>x.questionNumber).toList(), <int>[101,102,103,104,105,106,107,108,109,110]);
+    for(final item in rows) {
+      expect(item.modelKeyOptionNumber, keys[item.questionNumber]);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, 'catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009');
+      expect(item.pdfPage, pages[item.questionNumber]);
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(rows.first.answerInHindi, 'विकल्प 4 — जिला कलेक्टर');
+    expect(rows[1].answerInHindi, 'विकल्प 4 — 7 दिन');
+    expect(rows[2].answerInHindi, 'विकल्प 2 — 7 दिन');
+    expect(rows[3].answerInHindi, 'विकल्प 1 — राज्यपाल');
+    expect(rows[4].answerInHindi, 'विकल्प 3 — एक वर्ष');
+    expect(rows[5].answerInHindi, 'विकल्प 2 — मुख्य नगरपालिका अधिकारी');
+    expect(rows[6].answerInHindi, 'विकल्प 4 — 7 दिनों के भीतर');
+    expect(rows[7].answerInHindi, 'विकल्प 3 — मुख्य नगरपालिका अधिकारी');
+    expect(rows[8].answerInHindi, 'विकल्प 4 — संबंधित जिला न्यायाधीश');
+    expect(rows.last.answerInHindi, 'विकल्प 1 — साधारण सामान्य बैठक');
+  });
+
+  test('SR-29 Rajasthan-specific HRIDAY, PMAY-U and AMRUT candidates Q114-Q116 are included', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-29-Q') && item.questionNumber >= 114 && item.questionNumber <= 116).toList()..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const keys = <int,int>{114:1,115:2,116:4};
+    const concepts = <int,String>{
+      114:'catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing',
+      115:'catalog.rajasthan_economy_energy_and_infrastructure_rajasthan_urban_housing_pmay_u',
+      116:'catalog.rajasthan_economy_energy_and_infrastructure_amrut_2_0_water_supply',
+    };
+    expect(rows, hasLength(3));
+    expect(rows.map((x)=>x.questionNumber).toList(), <int>[114,115,116]);
+    for(final item in rows) {
+      expect(item.modelKeyOptionNumber, keys[item.questionNumber]);
+      expect(item.conceptId, concepts[item.questionNumber]);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.pdfPage, item.questionNumber == 114 ? 29 : 30);
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(rows.first.answerInHindi, 'विकल्प 1 — 1 शहर');
+    expect(rows[1].answerInHindi, 'विकल्प 2 — ₹1.5 लाख प्रति आवास');
+    expect(rows.last.answerInHindi, 'विकल्प 4 — वर्ष 2025–2026 तक');
   });
 
 }
