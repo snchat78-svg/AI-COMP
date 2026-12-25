@@ -1,0 +1,2502 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 Indian and World GK priority-stage candidates for RPSC Revenue Officer Grade-II and Executive Officer Grade-IV Comp. Re-Exam 2022, G.K. & Others, held 23-03-2025. Includes all 30 deferred Indian/World GK items at Q43, Q45, Q47, Q51, Q53, Q55-Q58, Q60-Q63, Q66, Q71-Q80, Q111-Q113, Q117, Q118 and Q120.",
+  "candidate_count": 30,
+  "source_question_count": 30,
+  "exam_total_question_count": 120,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Added 30 deferred Indian/World GK questions from the prior SR-29 tracker. Q54 was marked deleted by RPSC and was not part of the deferred queue; it is recorded as excluded. Remaining Rajasthan-specific questions and concerned law questions are already processed or separated. Original OCR image QA and independent proof-reading still pending; do not promote learner-facing until review complete.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "path": "docs/sources/29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "total_questions": 120,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "paper_name": "G.K. & Others",
+    "paper_code": "01",
+    "booklet_code": "ORE-25",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 54,
+      "pdf_page": 14,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key marks Q54 with '*'; excluded and not reintroduced from the source OCR."
+    }
+  ],
+  "deferred_question_numbers": [
+    43,
+    45,
+    47,
+    51,
+    53,
+    55,
+    56,
+    57,
+    58,
+    60,
+    61,
+    62,
+    63,
+    66,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    111,
+    112,
+    113,
+    117,
+    118,
+    120
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q043",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 43,
+      "question_text_hi": "राज्य सभा के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following statements regarding the Rajya Sabha is not correct?",
+      "original_question_text_en": "Which of the following statements regarding the Rajya Sabha is not correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रपति द्वारा राज्य सभा के लिए मनोनीत सदस्य साहित्य, विज्ञान, कला और सामाजिक सेवा जैसे क्षेत्रों में विशेष ज्ञान या व्यावहारिक अनुभव रखते हैं।"
+        },
+        {
+          "key": "2",
+          "text": "राज्य सभा एक स्थायी सदन है और इसका विघटन नहीं होता। इसके एक-तिहाई सदस्य प्रत्येक दूसरे वर्ष के पश्चात सेवानिवृत्त होते हैं।"
+        },
+        {
+          "key": "3",
+          "text": "ओडिशा और राजस्थान राज्य सभा में समान संख्या में प्रतिनिधि भेजते हैं।"
+        },
+        {
+          "key": "4",
+          "text": "1970 में, इंदिरा गांधी के प्रधानमंत्रित्व काल में राज्य सभा में महिला सदस्यों की संख्या सबसे अधिक थी।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Members nominated by the President to the Rajya Sabha have special knowledge or practical experience in literature, science, art and social service."
+        },
+        {
+          "key": "2",
+          "text": "The Rajya Sabha is a permanent House and is not subject to dissolution. One-third of its members retire after every second year."
+        },
+        {
+          "key": "3",
+          "text": "Odisha and Rajasthan send an equal number of representatives to the Rajya Sabha."
+        },
+        {
+          "key": "4",
+          "text": "In 1970, during Indira Gandhi's prime ministership, the number of women members in the Rajya Sabha was the highest."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1970 में महिला सदस्यों की संख्या सर्वाधिक होने वाला कथन गलत है।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 43",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 43, PDF page 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राज्य सभा में राष्ट्रपति द्वारा 12 सदस्यों का मनोनयन साहित्य, विज्ञान, कला और सामाजिक सेवा में विशेष ज्ञान या अनुभव के आधार पर किया जाता है। यह स्थायी सदन है और इसके लगभग एक-तिहाई सदस्य प्रत्येक दो वर्ष में सेवानिवृत्त होते हैं। ओडिशा और राजस्थान की राज्य सभा सीटों की संख्या समान है। लेकिन महिला सदस्यों की संख्या 1970 में सर्वाधिक होने का कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q045",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 45,
+      "question_text_hi": "नेशनल सर्विस वॉलंटियर स्कीम (NSVS) एवं राष्ट्रीय सद्भावना योजना (RSY) को मिलाकर किस योजना को क्रियान्वित किया गया?",
+      "question_text_en": "Which scheme was implemented by amalgamating the National Service Volunteer Scheme (NSVS) and the Rashtriya Sadbhawana Yojana (RSY)?",
+      "original_question_text_en": "Which scheme was implemented by amalgamating the National Service Volunteer Scheme (NSVS) and the Rashtriya Sadbhawana Yojana (RSY)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नेशनल यूथ कॉर्प्स"
+        },
+        {
+          "key": "2",
+          "text": "नेशनल यूथ वॉलंटियर स्कीम"
+        },
+        {
+          "key": "3",
+          "text": "नेशनल यूथ एडवाइजरी काउंसिल"
+        },
+        {
+          "key": "4",
+          "text": "नेहरू युवा केंद्र"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "National Youth Corps"
+        },
+        {
+          "key": "2",
+          "text": "National Youth Volunteer Scheme"
+        },
+        {
+          "key": "3",
+          "text": "National Youth Advisory Council"
+        },
+        {
+          "key": "4",
+          "text": "Nehru Yuva Kendra"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नेशनल यूथ कॉर्प्स",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 45",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 45, PDF page 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "नेशनल सर्विस वॉलंटियर स्कीम और राष्ट्रीय सद्भावना योजना को मिलाकर नेशनल यूथ कॉर्प्स बनाया गया। इस योजना के अंतर्गत युवाओं को सामुदायिक सेवा, राष्ट्रीय एकता और विकास गतिविधियों में स्वयंसेवक के रूप में भाग लेने का अवसर दिया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q047",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 47,
+      "question_text_hi": "मौलिक अधिकारों के बारे में कौन-से कथन सही हैं? (i) कुछ मौलिक अधिकार केवल नागरिकों को दिए गए हैं। (ii) कुछ मौलिक अधिकार कार्यपालिका के विरुद्ध हैं, लेकिन विधायिका पर कोई प्रतिबंध नहीं लगाते। (iii) कुछ मौलिक अधिकारों का उद्देश्य विधायी शक्ति पर निरपेक्ष प्रतिबंध है। (iv) सभी मौलिक अधिकार राज्य के साथ-साथ निजी व्यक्तियों द्वारा अधिकारों के हनन के विरुद्ध भी उपलब्ध हैं।",
+      "question_text_en": "Which statements about Fundamental Rights are correct? (i) Some Fundamental Rights are granted only to citizens. (ii) Some Fundamental Rights are directed against the executive but impose no limitation on the legislature. (iii) Some Fundamental Rights are intended as absolute limitations on legislative power. (iv) All Fundamental Rights are available against the State as well as violations by private individuals.",
+      "original_question_text_en": "Which statements about Fundamental Rights are correct? (i) Some Fundamental Rights are granted only to citizens. (ii) Some Fundamental Rights are directed against the executive but impose no limitation on the legislature. (iii) Some Fundamental Rights are intended as absolute limitations on legislative power. (iv) All Fundamental Rights are available against the State as well as violations by private individuals.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (i), (iii) और (iv) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (i), (ii) और (iii) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) और (iii) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (i), (ii) और (iv) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (i), (iii) and (iv) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (i), (ii) and (iii) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (i) and (iii) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (i), (ii) and (iv) are correct"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (i), (ii) और (iii) सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 47",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 47, PDF page 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कुछ मौलिक अधिकार केवल नागरिकों को मिलते हैं, जबकि कुछ सभी व्यक्तियों को उपलब्ध हैं। कुछ अधिकारों का मुख्य संरक्षण कार्यपालिका के विरुद्ध है और कुछ विधायी शक्ति पर भी सीमा लगाते हैं। कथन (iv) गलत है क्योंकि सभी मौलिक अधिकार निजी व्यक्तियों के विरुद्ध लागू नहीं होते; कुछ अधिकार, जैसे अनुच्छेद 15(2), 17, 23 और 24, निजी व्यक्तियों के विरुद्ध भी प्रभावी हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q051",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 51,
+      "question_text_hi": "संविधान सभा के संबंध में निम्नलिखित में से कौन-से कथन गलत हैं? (A) संविधान सभा की पहली बैठक 9 दिसंबर 1946 को नई दिल्ली के कॉन्स्टिट्यूशन हॉल में हुई, जिसे अब संसद भवन का सेंट्रल हॉल कहा जाता है। (B) संविधान सभा को संविधान निर्माण में ग्यारह सत्रों के साथ लगभग तीन वर्ष लगे। (C) हाउस कमेटी के अध्यक्ष राजेंद्र प्रसाद थे। (D) पश्चिम बंगाल का प्रतिनिधित्व 29 सदस्यों ने किया।",
+      "question_text_en": "Which statements regarding the Constituent Assembly are incorrect? (A) Its first meeting was held on 9 December 1946 in Constitution Hall, now the Central Hall of Parliament House. (B) It took almost three years and eleven sessions to complete the Constitution. (C) The Chairman of the House Committee was Rajendra Prasad. (D) West Bengal was represented by 29 members.",
+      "original_question_text_en": "Which statements regarding the Constituent Assembly are incorrect? (A) Its first meeting was held on 9 December 1946 in Constitution Hall, now the Central Hall of Parliament House. (B) It took almost three years and eleven sessions to complete the Constitution. (C) The Chairman of the House Committee was Rajendra Prasad. (D) West Bengal was represented by 29 members.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (D) दोनों गलत हैं"
+        },
+        {
+          "key": "2",
+          "text": "(B) और (C) दोनों गलत हैं"
+        },
+        {
+          "key": "3",
+          "text": "(C) और (D) दोनों गलत हैं"
+        },
+        {
+          "key": "4",
+          "text": "(A), (C) और (D) गलत हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (A) and (D) are incorrect"
+        },
+        {
+          "key": "2",
+          "text": "Both (B) and (C) are incorrect"
+        },
+        {
+          "key": "3",
+          "text": "Both (C) and (D) are incorrect"
+        },
+        {
+          "key": "4",
+          "text": "(A), (C) and (D) are incorrect"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (C) और (D) दोनों गलत हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 51",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 51, PDF page 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "संविधान सभा की पहली बैठक 9 दिसंबर 1946 को हुई और संविधान निर्माण की प्रक्रिया लगभग तीन वर्ष तथा ग्यारह सत्रों में पूरी हुई। हाउस कमेटी के अध्यक्ष डॉ. पट्टाभि सीतारमैया थे, राजेंद्र प्रसाद नहीं। पश्चिम बंगाल से 29 नहीं, 19 सदस्य प्रतिनिधित्व करते थे। इसलिए (C) और (D) गलत हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q053",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 53,
+      "question_text_hi": "अभिकथन (A): संसद का प्रथम दायित्व मंत्रिमंडल प्रदान करना और उसे उत्तरदायी बनाए रखना है। कारण (R): मंत्रिमंडल की जिम्मेदारी लोकप्रिय सदन के प्रति है; इसकी सदस्यता अनिवार्य रूप से उसी सदन तक सीमित नहीं है। सही विकल्प चुनिए।",
+      "question_text_en": "Assertion (A): The first function of Parliament is to provide the Cabinet and hold it responsible. Reason (R): The Cabinet is responsible to the popular House, but its membership is not necessarily restricted to that House. Choose the correct option.",
+      "original_question_text_en": "Assertion (A): The first function of Parliament is to provide the Cabinet and hold it responsible. Reason (R): The Cabinet is responsible to the popular House, but its membership is not necessarily restricted to that House. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A सही है, लेकिन R गलत है"
+        },
+        {
+          "key": "2",
+          "text": "R सही है, लेकिन A गलत है"
+        },
+        {
+          "key": "3",
+          "text": "A और R दोनों सही हैं तथा R, A की उचित व्याख्या है"
+        },
+        {
+          "key": "4",
+          "text": "A और R दोनों सही हैं, लेकिन R, A की उचित व्याख्या नहीं है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A is true, but R is false"
+        },
+        {
+          "key": "2",
+          "text": "R is true, but A is false"
+        },
+        {
+          "key": "3",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "4",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अभिकथन और कारण दोनों सही हैं, लेकिन कारण अभिकथन की उचित व्याख्या नहीं है।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 53",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 53, PDF page 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=14",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "संसदीय शासन में मंत्रिमंडल का गठन और उसे विधायिका के प्रति उत्तरदायी बनाए रखना संसद का प्रमुख कार्य है। मंत्रिमंडल की सामूहिक जिम्मेदारी लोक सभा के प्रति होती है, जबकि मंत्री राज्य सभा के सदस्य भी हो सकते हैं। अतः दोनों कथन सही हैं, लेकिन कारण अभिकथन के प्रथम कार्य का प्रत्यक्ष स्पष्टीकरण नहीं देता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q055",
+      "concept_id": "catalog.indian_polity_constitutional_bodies",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संवैधानिक संस्थाएँ एवं निर्वाचन",
+      "question_number": 55,
+      "question_text_hi": "किस संविधान संशोधन के परिणामस्वरूप भारत का निर्वाचन आयोग संसद और राज्यों की विधानमंडलों के चुनावों से संबंधित संदेहों तथा विवादों के निर्णय के लिए निर्वाचन न्यायाधिकरण नियुक्त नहीं कर सकता?",
+      "question_text_en": "Which Constitutional Amendment resulted in the Election Commission of India no longer appointing Election Tribunals to decide doubts and disputes arising out of elections to Parliament and State Legislatures?",
+      "original_question_text_en": "Which Constitutional Amendment resulted in the Election Commission of India no longer appointing Election Tribunals to decide doubts and disputes arising out of elections to Parliament and State Legislatures?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "19वाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "2",
+          "text": "44वाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "3",
+          "text": "76वाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "4",
+          "text": "42वाँ संविधान संशोधन अधिनियम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "19th Constitutional Amendment Act"
+        },
+        {
+          "key": "2",
+          "text": "44th Constitutional Amendment Act"
+        },
+        {
+          "key": "3",
+          "text": "76th Constitutional Amendment Act"
+        },
+        {
+          "key": "4",
+          "text": "42nd Constitutional Amendment Act"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 19वाँ संविधान संशोधन अधिनियम",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 55",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 55, PDF page 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=15",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "19वें संविधान संशोधन अधिनियम, 1966 ने निर्वाचन न्यायाधिकरणों की व्यवस्था समाप्त की। इसके बाद चुनाव याचिकाओं के निपटारे का अधिकार उच्च न्यायालयों को दिया गया। इसलिए सही उत्तर 19वाँ संविधान संशोधन है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q056",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 56,
+      "question_text_hi": "भारतीय संविधान के बारे में निम्नलिखित में से कौन-से कथन सही हैं? (i) यह अमेरिकी न्यायिक सर्वोच्चता और ब्रिटिश संसदीय सर्वोच्चता के बीच का मार्ग अपनाता है। (ii) यह ब्रिटिश संसदीय सर्वोच्चता के स्थान पर सीमित सरकार के सिद्धांत को प्राथमिकता देता है। (iii) यह ‘कानून की उचित प्रक्रिया’ के बजाय ‘कानून द्वारा स्थापित प्रक्रिया’ के सिद्धांत का अनुसरण करता है।",
+      "question_text_en": "Which statements about the Indian Constitution are correct? (i) It adopts a middle path between American judicial supremacy and British parliamentary supremacy. (ii) It prefers limited government over the British doctrine of parliamentary supremacy. (iii) It follows 'procedure established by law' rather than 'due process of law'.",
+      "original_question_text_en": "Which statements about the Indian Constitution are correct? (i) It adopts a middle path between American judicial supremacy and British parliamentary supremacy. (ii) It prefers limited government over the British doctrine of parliamentary supremacy. (iii) It follows 'procedure established by law' rather than 'due process of law'.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i), (ii) और (iii) सभी सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (ii) और (iii) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) और (iii) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (i) और (ii) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "All of (i), (ii) and (iii) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (ii) and (iii) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (i) and (iii) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (i) and (ii) are correct"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — तीनों कथन सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 56",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 56, PDF page 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=15",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारतीय संविधान न्यायपालिका और संसद दोनों की सर्वोच्चता के बीच संतुलन बनाता है। यह सीमित सरकार तथा लिखित संविधान के माध्यम से शक्ति पर नियंत्रण रखता है। अनुच्छेद 21 में जीवन और व्यक्तिगत स्वतंत्रता से वंचित करने के लिए ‘कानून द्वारा स्थापित प्रक्रिया’ का उल्लेख है; बाद की न्यायिक व्याख्या ने इसे अधिक न्यायसंगत बनाया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q057",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 57,
+      "question_text_hi": "प्रस्तावना से संबंधित निम्नलिखित में से कौन-से कथन गलत हैं? (A) सज्जन सिंह मामले में सर्वोच्च न्यायालय ने कहा कि प्रस्तावना संविधान निर्माताओं के मस्तिष्क की कुंजी है। (B) बेरुबारी मामले में सर्वोच्च न्यायालय ने कहा कि प्रस्तावना पर गहन विचार-विमर्श की छाप है और इसे सटीकता से बनाया गया। (C) गोलकनाथ मामले में कहा गया कि प्रस्तावना संविधान की आत्मा, शाश्वत और अपरिवर्तनीय है। (D) केशवानंद भारती मामले में कहा गया कि प्रस्तावना संविधान का हिस्सा है और संविधान की व्याख्या उसके महान दृष्टिकोण के प्रकाश में होनी चाहिए।",
+      "question_text_en": "Which statements regarding the Preamble are incorrect? (A) In Sajjan Singh, the Supreme Court said the Preamble was the key to the minds of the framers. (B) In Berubari, it said the Preamble bore the stamp of deep deliberation and precision. (C) In Golak Nath, it was described as the very soul of the Constitution, eternal and unalterable. (D) In Kesavananda Bharati, the Court said the Preamble is part of the Constitution and it should be interpreted in light of its vision.",
+      "original_question_text_en": "Which statements regarding the Preamble are incorrect? (A) In Sajjan Singh, the Supreme Court said the Preamble was the key to the minds of the framers. (B) In Berubari, it said the Preamble bore the stamp of deep deliberation and precision. (C) In Golak Nath, it was described as the very soul of the Constitution, eternal and unalterable. (D) In Kesavananda Bharati, the Court said the Preamble is part of the Constitution and it should be interpreted in light of its vision.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(C) और (D) दोनों गलत हैं"
+        },
+        {
+          "key": "2",
+          "text": "(B) और (C) दोनों गलत हैं"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) और (D) गलत हैं"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B) दोनों गलत हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (C) and (D) are incorrect"
+        },
+        {
+          "key": "2",
+          "text": "Both (B) and (C) are incorrect"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) and (D) are incorrect"
+        },
+        {
+          "key": "4",
+          "text": "Both (A) and (B) are incorrect"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A) और (B) दोनों गलत हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 57",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 57, PDF page 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "‘संविधान निर्माताओं के मस्तिष्क की कुंजी’ वाली टिप्पणी बेरुबारी मामले से जुड़ी है, सज्जन सिंह से नहीं। बेरुबारी मामले में प्रस्तावना को संविधान का भाग नहीं माना गया था; ‘गहन विचार-विमर्श’ और इसकी व्याख्यात्मक महत्ता संबंधी बाद की दृष्टि केशवानंद भारती मामले में विकसित हुई। इसलिए (A) और (B) गलत हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q058",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 58,
+      "question_text_hi": "भारत के संविधान के अनुसार अफीम की खेती, उसके विनिर्माण और निर्यात के लिए विक्रय संबंधी कानून बनाने का अधिकार किसके पास है?",
+      "question_text_en": "Under the Constitution of India, who has the power to make laws regarding cultivation, manufacture and sale for export of opium?",
+      "original_question_text_en": "Under the Constitution of India, who has the power to make laws regarding cultivation, manufacture and sale for export of opium?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राज्य विधायिका"
+        },
+        {
+          "key": "2",
+          "text": "संघीय संसद तथा राज्य विधायिका दोनों"
+        },
+        {
+          "key": "3",
+          "text": "संघीय संसद"
+        },
+        {
+          "key": "4",
+          "text": "स्थानीय स्वशासन की संस्थाएँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "State Legislature"
+        },
+        {
+          "key": "2",
+          "text": "Both Union Parliament and State Legislature"
+        },
+        {
+          "key": "3",
+          "text": "Union Parliament"
+        },
+        {
+          "key": "4",
+          "text": "Institutions of Local Self-Government"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — संघीय संसद",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 58",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 58, PDF page 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "संविधान की सातवीं अनुसूची की संघ सूची की प्रविष्टि 59 में अफीम की खेती, निर्माण और निर्यात के लिए विक्रय का विषय शामिल है। संघ सूची के विषयों पर कानून बनाने का अधिकार संसद को है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q060",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 60,
+      "question_text_hi": "निम्नलिखित में से कौन नीति आयोग का संलग्न कार्यालय है, जो कठोर, डेटा-संचालित, नागरिक-केंद्रित और परिणाम-संचालित कार्यक्रम प्रबंधन तथा नीति निर्माण में सहायता करता है?",
+      "question_text_en": "Which of the following is an attached office of NITI Aayog that supports rigorous, data-driven, citizen-centric and outcome-driven programme management and policy making?",
+      "original_question_text_en": "Which of the following is an attached office of NITI Aayog that supports rigorous, data-driven, citizen-centric and outcome-driven programme management and policy making?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नैटमो (NATMO)"
+        },
+        {
+          "key": "2",
+          "text": "विकास निगरानी एवं मूल्यांकन कार्यालय (DMEO)"
+        },
+        {
+          "key": "3",
+          "text": "रजिस्ट्रार जनरल का कार्यालय"
+        },
+        {
+          "key": "4",
+          "text": "सर्वे ऑफ इंडिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "NATMO"
+        },
+        {
+          "key": "2",
+          "text": "Development Monitoring and Evaluation Office (DMEO)"
+        },
+        {
+          "key": "3",
+          "text": "Office of the Registrar General"
+        },
+        {
+          "key": "4",
+          "text": "Survey of India"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — विकास निगरानी एवं मूल्यांकन कार्यालय (DMEO)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 60",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 60, PDF page 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "DMEO नीति आयोग का संलग्न कार्यालय है। यह सरकारी योजनाओं और कार्यक्रमों की निगरानी तथा मूल्यांकन करता है और परिणाम-आधारित नीति निर्माण में सहायता देता है। इसे 2015 में स्वतंत्र मूल्यांकन कार्यालय और कार्यक्रम मूल्यांकन संगठन के विलय से बनाया गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q061",
+      "concept_id": "catalog.indian_current_affairs_sports_awards",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "खेल, पुरस्कार एवं समसामयिकी",
+      "question_number": 61,
+      "question_text_hi": "IBSF विश्व बिलियर्ड्स (150-up) चैम्पियनशिप 2024 के संबंध में निम्न कथनों पर विचार कीजिए। (A) यह चैम्पियनशिप दोहा में आयोजित हुई। (B) भारत के पंकज आडवाणी ने फाइनल में सिंगापुर के पीटर गिलक्रिस्ट को हराया। (C) भारत के सौरव कोठारी ने चैम्पियनशिप में कांस्य पदक जीता। सही कथन चुनिए।",
+      "question_text_en": "Consider the following statements about the IBSF World Billiards (150-up) Championship 2024. (A) It was held in Doha. (B) India's Pankaj Advani defeated Singapore's Peter Gilchrist in the final. (C) India's Sourav Kothari won a bronze medal. Choose the correct statements.",
+      "original_question_text_en": "Consider the following statements about the IBSF World Billiards (150-up) Championship 2024. (A) It was held in Doha. (B) India's Pankaj Advani defeated Singapore's Peter Gilchrist in the final. (C) India's Sourav Kothari won a bronze medal. Choose the correct statements.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B) तथा (C) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) तथा (C) तीनों सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) तथा (B) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A) तथा (C) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (B) and (C) are correct"
+        },
+        {
+          "key": "2",
+          "text": "All three (A), (B) and (C) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (A) and (C) are correct"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल (A) तथा (C) सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 61",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 61, PDF page 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "चैम्पियनशिप दोहा में आयोजित हुई और सौरव कोठारी ने कांस्य पदक जीता। कथन (B) गलत है: पंकज आडवाणी ने फाइनल में सिंगापुर के पीटर गिलक्रिस्ट को नहीं, इंग्लैंड के रॉबर्ट हॉल को हराया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q062",
+      "concept_id": "catalog.international_relations_international_organizations",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "अंतरराष्ट्रीय संगठन",
+      "question_number": 62,
+      "question_text_hi": "नवंबर 2024 में बोत्सवाना का राष्ट्रपति कौन निर्वाचित हुआ?",
+      "question_text_en": "Who was elected President of Botswana in November 2024?",
+      "original_question_text_en": "Who was elected President of Botswana in November 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "डुमेलांग सेल्सहांडो"
+        },
+        {
+          "key": "2",
+          "text": "टेरेंस रेनोवाने"
+        },
+        {
+          "key": "3",
+          "text": "ड्यूमा बोको"
+        },
+        {
+          "key": "4",
+          "text": "मेफाटो रीटाइल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dumelang Saleshando"
+        },
+        {
+          "key": "2",
+          "text": "Terence Rannowane"
+        },
+        {
+          "key": "3",
+          "text": "Duma Boko"
+        },
+        {
+          "key": "4",
+          "text": "Mephato Reatile"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ड्यूमा बोको",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 62",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 62, PDF page 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "ड्यूमा बोको ने नवंबर 2024 में बोत्सवाना का राष्ट्रपति चुनाव जीता। उनकी जीत से बोत्सवाना में लंबे समय से सत्ता में रही बोत्सवाना डेमोक्रेटिक पार्टी का शासन समाप्त हुआ।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q063",
+      "concept_id": "catalog.indian_current_affairs_sports_awards",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "खेल, पुरस्कार एवं समसामयिकी",
+      "question_number": 63,
+      "question_text_hi": "निम्नलिखित में से कौन बीबीसी यंग स्पोर्ट्स पर्सनैलिटी ऑफ द ईयर-2024 के शीर्ष तीन में शामिल नहीं था?",
+      "question_text_en": "Who among the following was not included in the top three of BBC Young Sports Personality of the Year 2024?",
+      "original_question_text_en": "Who among the following was not included in the top three of BBC Young Sports Personality of the Year 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विलियम एलार्ड"
+        },
+        {
+          "key": "2",
+          "text": "एलेक्स स्कॉट"
+        },
+        {
+          "key": "3",
+          "text": "स्काई ब्राउन"
+        },
+        {
+          "key": "4",
+          "text": "ल्यूक लिटलर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "William Ellard"
+        },
+        {
+          "key": "2",
+          "text": "Alex Scott"
+        },
+        {
+          "key": "3",
+          "text": "Sky Brown"
+        },
+        {
+          "key": "4",
+          "text": "Luke Littler"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — एलेक्स स्कॉट",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 63",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 63, PDF page 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "2024 के शीर्ष तीन में ल्यूक लिटलर, स्काई ब्राउन और विलियम एलार्ड शामिल थे। एलेक्स स्कॉट इस सूची में शामिल नहीं थे। ल्यूक लिटलर को विजेता चुना गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q066",
+      "concept_id": "catalog.indian_science_defence_technology",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "अंतरिक्ष, रक्षा एवं प्रौद्योगिकी",
+      "question_number": 66,
+      "question_text_hi": "नवंबर 2024 में C-DOT ने 5G ग्रामीण कनेक्टिविटी के लिए पॉलीमर-आधारित कम लागत वाले मिलीमीटर-वेव ट्रांसीवर के विकास हेतु किस संस्थान के साथ समझौता किया?",
+      "question_text_en": "In November 2024, with which institution did C-DOT sign an agreement to develop a polymer-based low-cost millimetre-wave transceiver for 5G rural connectivity?",
+      "original_question_text_en": "In November 2024, with which institution did C-DOT sign an agreement to develop a polymer-based low-cost millimetre-wave transceiver for 5G rural connectivity?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आईआईटी रुड़की"
+        },
+        {
+          "key": "2",
+          "text": "आईआईटी जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "आईआईटी गुवाहाटी"
+        },
+        {
+          "key": "4",
+          "text": "आईआईटी दिल्ली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "IIT Roorkee"
+        },
+        {
+          "key": "2",
+          "text": "IIT Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "IIT Guwahati"
+        },
+        {
+          "key": "4",
+          "text": "IIT Delhi"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — आईआईटी रुड़की",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 66",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 66, PDF page 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दूरसंचार विभाग के C-DOT ने नवंबर 2024 में आईआईटी रुड़की के साथ 5G ग्रामीण कनेक्टिविटी के लिए पॉलीमर-आधारित कम लागत वाले मिलीमीटर-वेव ट्रांसीवर के विकास पर सहयोग किया। इसका उद्देश्य ग्रामीण क्षेत्रों में कम लागत पर बेहतर ब्रॉडबैंड संपर्क उपलब्ध कराना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q071",
+      "concept_id": "catalog.indian_current_affairs_sports_awards",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "खेल, पुरस्कार एवं समसामयिकी",
+      "question_number": 71,
+      "question_text_hi": "आईसीसी अंडर-19 महिला टी-20 विश्वकप 2025 के संबंध में निम्न कथनों पर विचार कीजिए। (A) आयोजन सिंगापुर में हुआ और भारत ने अपने सभी मैच जीते। (B) फाइनल में गोंगाडी त्रिशा को प्लेयर ऑफ द मैच चुना गया। (C) वैष्णवी शर्मा प्लेयर ऑफ द टूर्नामेंट चुनी गईं। (D) भारत ने सेमीफाइनल में इंग्लैंड को हराया। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements regarding the ICC Under-19 Women's T20 World Cup 2025. (A) It was held in Singapore and India won all its matches. (B) Gongadi Trisha was Player of the Match in the final. (C) Vaishnavi Sharma was Player of the Tournament. (D) India defeated England in the semifinal. Choose the correct option.",
+      "original_question_text_en": "Consider the following statements regarding the ICC Under-19 Women's T20 World Cup 2025. (A) It was held in Singapore and India won all its matches. (B) Gongadi Trisha was Player of the Match in the final. (C) Vaishnavi Sharma was Player of the Tournament. (D) India defeated England in the semifinal. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B) तथा (D) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A) तथा (C) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A), (B) तथा (C) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "सभी (A), (B), (C) तथा (D) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (B) and (D) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (A) and (C) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (A), (B) and (C) are correct"
+        },
+        {
+          "key": "4",
+          "text": "All (A), (B), (C) and (D) are correct"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल (B) तथा (D) सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 71",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 71, PDF page 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अंडर-19 महिला टी-20 विश्वकप 2025 मलेशिया में आयोजित हुआ, सिंगापुर में नहीं। भारत ने फाइनल में दक्षिण अफ्रीका को हराया; गोंगाडी त्रिशा प्लेयर ऑफ द मैच रहीं और सेमीफाइनल में इंग्लैंड पर जीत मिली। वैष्णवी शर्मा प्लेयर ऑफ द टूर्नामेंट नहीं थीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q072",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 72,
+      "question_text_hi": "भारतीय वायु सेना की पश्चिमी वायु कमान के कमांडरों का दो दिवसीय सम्मेलन 6 एवं 7 दिसंबर 2024 को कहाँ आयोजित किया गया?",
+      "question_text_en": "Where was the two-day Commanders' Conference of the Western Air Command of the Indian Air Force held on 6 and 7 December 2024?",
+      "original_question_text_en": "Where was the two-day Commanders' Conference of the Western Air Command of the Indian Air Force held on 6 and 7 December 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "2",
+          "text": "अंबाला"
+        },
+        {
+          "key": "3",
+          "text": "चंडीगढ़"
+        },
+        {
+          "key": "4",
+          "text": "नई दिल्ली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "2",
+          "text": "Ambala"
+        },
+        {
+          "key": "3",
+          "text": "Chandigarh"
+        },
+        {
+          "key": "4",
+          "text": "New Delhi"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नई दिल्ली",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 72",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 72, PDF page 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "पश्चिमी वायु कमान का कमांडरों का दो दिवसीय सम्मेलन 6–7 दिसंबर 2024 को नई दिल्ली स्थित सुब्रतो पार्क में आयोजित किया गया। सम्मेलन में परिचालन तत्परता और सुरक्षा तैयारियों पर चर्चा हुई।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q073",
+      "concept_id": "catalog.indian_culture_religion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "कला, संस्कृति एवं धर्म",
+      "question_number": 73,
+      "question_text_hi": "अक्टूबर 2024 में प्रधानमंत्री ने बंजारा विरासत संग्रहालय का उद्घाटन किस राज्य में किया?",
+      "question_text_en": "In which state did the Prime Minister inaugurate the Banjara Virasat Museum in October 2024?",
+      "original_question_text_en": "In which state did the Prime Minister inaugurate the Banjara Virasat Museum in October 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गुजरात"
+        },
+        {
+          "key": "2",
+          "text": "महाराष्ट्र"
+        },
+        {
+          "key": "3",
+          "text": "राजस्थान"
+        },
+        {
+          "key": "4",
+          "text": "मध्य प्रदेश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gujarat"
+        },
+        {
+          "key": "2",
+          "text": "Maharashtra"
+        },
+        {
+          "key": "3",
+          "text": "Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "Madhya Pradesh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — महाराष्ट्र",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 73",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 73, PDF page 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बंजारा विरासत संग्रहालय महाराष्ट्र के वाशिम जिले के पोहरादेवी में स्थित है। इसका उद्घाटन अक्टूबर 2024 में किया गया। संग्रहालय बंजारा समुदाय के इतिहास, संस्कृति और परंपराओं को प्रदर्शित करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q074",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 74,
+      "question_text_hi": "नई दिल्ली में 25 नवंबर 2024 को संपन्न ‘GI and Beyond-2024’ शिखर सम्मेलन का आयोजन भारत सरकार के किस मंत्रालय ने किया?",
+      "question_text_en": "Which Ministry of the Government of India organised the 'GI and Beyond-2024' summit held in New Delhi on 25 November 2024?",
+      "original_question_text_en": "Which Ministry of the Government of India organised the 'GI and Beyond-2024' summit held in New Delhi on 25 November 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वित्त मंत्रालय"
+        },
+        {
+          "key": "2",
+          "text": "ग्रामीण विकास मंत्रालय"
+        },
+        {
+          "key": "3",
+          "text": "सहकारिता मंत्रालय"
+        },
+        {
+          "key": "4",
+          "text": "वस्त्र मंत्रालय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ministry of Finance"
+        },
+        {
+          "key": "2",
+          "text": "Ministry of Rural Development"
+        },
+        {
+          "key": "3",
+          "text": "Ministry of Cooperation"
+        },
+        {
+          "key": "4",
+          "text": "Ministry of Textiles"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वस्त्र मंत्रालय",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 74",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 74, PDF page 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "‘GI and Beyond-2024’ सम्मेलन का आयोजन वस्त्र मंत्रालय द्वारा किया गया। सम्मेलन का संबंध भारत के हथकरघा, हस्तशिल्प और अन्य भौगोलिक संकेतक (GI) उत्पादों को प्रोत्साहित करने से था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q075",
+      "concept_id": "catalog.international_relations_international_organizations",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "अंतरराष्ट्रीय संगठन",
+      "question_number": 75,
+      "question_text_hi": "विश्व स्वास्थ्य संगठन द्वारा पहली वैश्विक मुख (ओरल) स्वास्थ्य बैठक कहाँ आयोजित की गई?",
+      "question_text_en": "Where was the first Global Oral Health Meeting organised by the World Health Organization held?",
+      "original_question_text_en": "Where was the first Global Oral Health Meeting organised by the World Health Organization held?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारत"
+        },
+        {
+          "key": "2",
+          "text": "चीन"
+        },
+        {
+          "key": "3",
+          "text": "थाईलैंड"
+        },
+        {
+          "key": "4",
+          "text": "जापान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "India"
+        },
+        {
+          "key": "2",
+          "text": "China"
+        },
+        {
+          "key": "3",
+          "text": "Thailand"
+        },
+        {
+          "key": "4",
+          "text": "Japan"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — थाईलैंड",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 75",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 75, PDF page 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "WHO की पहली वैश्विक ओरल हेल्थ बैठक नवंबर 2024 में बैंकॉक, थाईलैंड में आयोजित हुई। इसमें देशों के प्रतिनिधियों ने मौखिक स्वास्थ्य को प्राथमिक स्वास्थ्य सेवाओं में शामिल करने और सार्वभौमिक स्वास्थ्य कवरेज से जोड़ने पर चर्चा की।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q076",
+      "concept_id": "catalog.indian_culture_religion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "कला, संस्कृति एवं धर्म",
+      "question_number": 76,
+      "question_text_hi": "55वें भारतीय अंतरराष्ट्रीय फिल्म महोत्सव में गोल्डन पीकॉक पुरस्कार किस फिल्म ने जीता?",
+      "question_text_en": "Which film won the Golden Peacock Award at the 55th International Film Festival of India?",
+      "original_question_text_en": "Which film won the Golden Peacock Award at the 55th International Film Festival of India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इनटू द डार्कनेस"
+        },
+        {
+          "key": "2",
+          "text": "एंडलेस बॉर्डर्स"
+        },
+        {
+          "key": "3",
+          "text": "टॉक्सिक"
+        },
+        {
+          "key": "4",
+          "text": "आई हैव इलेक्ट्रिक ड्रीम्स"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Into the Darkness"
+        },
+        {
+          "key": "2",
+          "text": "Endless Borders"
+        },
+        {
+          "key": "3",
+          "text": "Toxic"
+        },
+        {
+          "key": "4",
+          "text": "I Have Electric Dreams"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — टॉक्सिक (Toxic)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 76",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 76, PDF page 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "55वाँ भारतीय अंतरराष्ट्रीय फिल्म महोत्सव 2024 में गोवा में आयोजित हुआ। लिथुआनियाई फिल्म ‘टॉक्सिक’ (Akiplėša) ने सर्वश्रेष्ठ फीचर फिल्म का गोल्डन पीकॉक पुरस्कार जीता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q077",
+      "concept_id": "catalog.indian_culture_religion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "कला, संस्कृति एवं धर्म",
+      "question_number": 77,
+      "question_text_hi": "निम्नलिखित में से कौन-सा पुस्तक–लेखक युग्म सही सुमेलित नहीं है?",
+      "question_text_en": "Which of the following book–author pairs is not correctly matched?",
+      "original_question_text_en": "Which of the following book–author pairs is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Nexus: A Brief History of Information Networks from the Stone Age to AI — युवाल नोआ हरारी"
+        },
+        {
+          "key": "2",
+          "text": "Citizen: My Life After the White House — जॉर्ज डब्ल्यू. बुश"
+        },
+        {
+          "key": "3",
+          "text": "Punishing Putin: Inside the Global Economic War to Bring Down Russia — स्टेफनी बेकर"
+        },
+        {
+          "key": "4",
+          "text": "The Brutish Empire: Four Centuries of Colonial Atrocities — डेस एकिन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nexus: A Brief History of Information Networks from the Stone Age to AI — Yuval Noah Harari"
+        },
+        {
+          "key": "2",
+          "text": "Citizen: My Life After the White House — George W. Bush"
+        },
+        {
+          "key": "3",
+          "text": "Punishing Putin: Inside the Global Economic War to Bring Down Russia — Stephanie Baker"
+        },
+        {
+          "key": "4",
+          "text": "The Brutish Empire: Four Centuries of Colonial Atrocities — Des Ekin"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Citizen: My Life After the White House — जॉर्ज डब्ल्यू. बुश",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 77",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 77, PDF page 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "‘Citizen: My Life After the White House’ के लेखक बिल क्लिंटन हैं, जॉर्ज डब्ल्यू. बुश नहीं। अन्य युग्मों में ‘Nexus’ युवाल नोआ हरारी, ‘Punishing Putin’ स्टेफनी बेकर और ‘The Brutish Empire’ डेस एकिन की पुस्तकें हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q078",
+      "concept_id": "catalog.international_relations_foreign_policy_and_panchsheel",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "भारत के पड़ोसी देशों से संबंध",
+      "question_number": 78,
+      "question_text_hi": "एडोल्फो उर्सो ने द्विपक्षीय सहयोग बढ़ाने हेतु दिसंबर 2024 में भारत की आधिकारिक यात्रा की। वे किस देश के वरिष्ठ मंत्री हैं?",
+      "question_text_en": "Adolfo Urso made an official visit to India in December 2024 to enhance bilateral cooperation. He is a senior minister of which country?",
+      "original_question_text_en": "Adolfo Urso made an official visit to India in December 2024 to enhance bilateral cooperation. He is a senior minister of which country?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इटली"
+        },
+        {
+          "key": "2",
+          "text": "आइसलैंड"
+        },
+        {
+          "key": "3",
+          "text": "जर्मनी"
+        },
+        {
+          "key": "4",
+          "text": "नॉर्वे"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Italy"
+        },
+        {
+          "key": "2",
+          "text": "Iceland"
+        },
+        {
+          "key": "3",
+          "text": "Germany"
+        },
+        {
+          "key": "4",
+          "text": "Norway"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — इटली",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 78",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 78, PDF page 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "एडोल्फो उर्सो इटली के उद्यम एवं ‘मेड इन इटली’ मंत्रालय के मंत्री हैं। उन्होंने दिसंबर 2024 में भारत का दौरा किया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q079",
+      "concept_id": "catalog.indian_current_affairs_sports_awards",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "खेल, पुरस्कार एवं समसामयिकी",
+      "question_number": 79,
+      "question_text_hi": "‘अस्मिता महिला लीग’ के संबंध में निम्न कथनों पर विचार कीजिए। (A) भारतीय खेल प्राधिकरण, राष्ट्रीय खेल महासंघों के सहयोग से खेलो इंडिया अस्मिता महिला लीग आयोजित करता है। (B) वर्ष 2024 में कुल 127 अस्मिता महिला लीग आयोजित की गईं। (C) अस्मिता योगासन लीग (राष्ट्रीय) 2024–25 का आयोजन 5 से 7 जनवरी 2025 तक नई दिल्ली में हुआ। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements regarding the ASMITA Women's League. (A) The Sports Authority of India, in collaboration with National Sports Federations, conducts the Khelo India ASMITA Women's League. (B) A total of 127 ASMITA Women's Leagues were held in 2024. (C) The ASMITA Yogasana League (National) 2024–25 was held in New Delhi from 5 to 7 January 2025. Choose the correct option.",
+      "original_question_text_en": "Consider the following statements regarding the ASMITA Women's League. (A) The Sports Authority of India, in collaboration with National Sports Federations, conducts the Khelo India ASMITA Women's League. (B) A total of 127 ASMITA Women's Leagues were held in 2024. (C) The ASMITA Yogasana League (National) 2024–25 was held in New Delhi from 5 to 7 January 2025. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सभी कथन (A), (B) तथा (C) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (B) तथा (C) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल कथन (A) तथा (C) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल कथन (A) तथा (B) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "All statements (A), (B) and (C) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only statements (B) and (C) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only statements (A) and (C) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Only statements (A) and (B) are correct"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केवल कथन (A) तथा (C) सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 79",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 79, PDF page 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "खेलो इंडिया अस्मिता महिला लीग भारतीय खेल प्राधिकरण द्वारा राष्ट्रीय खेल महासंघों के सहयोग से आयोजित होती है। अस्मिता योगासन लीग (राष्ट्रीय) 2024–25 नई दिल्ली में 5–7 जनवरी 2025 को हुई। वर्ष 2024 में कुल 127 लीग आयोजित होने वाला कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q080",
+      "concept_id": "catalog.indian_current_affairs_sports_awards",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "खेल, पुरस्कार एवं समसामयिकी",
+      "question_number": 80,
+      "question_text_hi": "दिव्यांगजनों के सशक्तिकरण में सम्मिलित संस्थानों के लिए राष्ट्रीय पुरस्कार 2024 की ‘दिव्यांगजनों के लिए सर्वश्रेष्ठ नियोक्ता’ श्रेणी में किसे सम्मानित किया गया?",
+      "question_text_en": "Which organisation received the National Award 2024 in the 'Best Employer for Persons with Disabilities' category?",
+      "original_question_text_en": "Which organisation received the National Award 2024 in the 'Best Employer for Persons with Disabilities' category?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जोमैटो"
+        },
+        {
+          "key": "2",
+          "text": "ओला"
+        },
+        {
+          "key": "3",
+          "text": "पेटीएम"
+        },
+        {
+          "key": "4",
+          "text": "जियो"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Zomato"
+        },
+        {
+          "key": "2",
+          "text": "Ola"
+        },
+        {
+          "key": "3",
+          "text": "Paytm"
+        },
+        {
+          "key": "4",
+          "text": "Jio"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — जोमैटो",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 80",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 80, PDF page 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दिव्यांगजन सशक्तिकरण राष्ट्रीय पुरस्कार 2024 में ‘दिव्यांगजनों के लिए सर्वश्रेष्ठ नियोक्ता’ श्रेणी में जोमैटो को सम्मानित किया गया। यह सम्मान दिव्यांग व्यक्तियों को रोजगार और कार्यस्थल में अवसर देने से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q111",
+      "concept_id": "catalog.indian_economy_labour_market_and_plfs",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "श्रम बाजार एवं PLFS",
+      "question_number": 111,
+      "question_text_hi": "राष्ट्रीय शहरी आजीविका मिशन से संबंधित निम्न कथनों पर विचार कीजिए। (A) स्वर्ण जयंती शहरी रोजगार योजना को दीनदयाल अंत्योदय योजना–राष्ट्रीय शहरी आजीविका मिशन के रूप में पुनर्गठित किया गया। (B) इस मिशन को शहरों के विकास हेतु स्वच्छ और सुस्थिर पर्यावरण देने के उद्देश्य से शुरू किया गया। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements about the National Urban Livelihoods Mission. (A) Swarna Jayanti Shahari Rozgar Yojana was restructured as Deendayal Antyodaya Yojana–National Urban Livelihoods Mission. (B) The mission was launched to provide a clean and sustainable environment for city development. Choose the correct option.",
+      "original_question_text_en": "Consider the following statements about the National Urban Livelihoods Mission. (A) Swarna Jayanti Shahari Rozgar Yojana was restructured as Deendayal Antyodaya Yojana–National Urban Livelihoods Mission. (B) The mission was launched to provide a clean and sustainable environment for city development. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B) दोनों असत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "(A) सत्य है, लेकिन (B) असत्य है"
+        },
+        {
+          "key": "3",
+          "text": "(A) असत्य है और (B) सत्य है"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B) दोनों सत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (A) and (B) are false"
+        },
+        {
+          "key": "2",
+          "text": "(A) is true but (B) is false"
+        },
+        {
+          "key": "3",
+          "text": "(A) is false and (B) is true"
+        },
+        {
+          "key": "4",
+          "text": "Both (A) and (B) are true"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कथन (A) सत्य है, लेकिन कथन (B) असत्य है।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 111",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 111, PDF page 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=29",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "स्वर्ण जयंती शहरी रोजगार योजना को 2013 में दीनदयाल अंत्योदय योजना–राष्ट्रीय शहरी आजीविका मिशन (DAY-NULM) के रूप में पुनर्गठित किया गया। इसका मुख्य उद्देश्य शहरी गरीबों की आजीविका, स्वरोजगार, कौशल और रोजगार के अवसर बढ़ाना है, न कि शहरों में स्वच्छ पर्यावरण उपलब्ध कराना।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q112",
+      "concept_id": "catalog.indian_economy_budget",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "राष्ट्रीय अर्थव्यवस्था, बजट एवं वित्त",
+      "question_number": 112,
+      "question_text_hi": "अमृत 2.0 योजना के तहत एक लाख से अधिक, किन्तु 10 लाख से कम जनसंख्या वाले शहरों में केंद्र सरकार का हिस्सा कितना है?",
+      "question_text_en": "Under the AMRUT 2.0 scheme, what is the Central Government's share for cities with a population above 1 lakh but below 10 lakh?",
+      "original_question_text_en": "Under the AMRUT 2.0 scheme, what is the Central Government's share for cities with a population above 1 lakh but below 10 lakh?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "33.33%"
+        },
+        {
+          "key": "2",
+          "text": "50%"
+        },
+        {
+          "key": "3",
+          "text": "25%"
+        },
+        {
+          "key": "4",
+          "text": "66.67%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "33.33%"
+        },
+        {
+          "key": "2",
+          "text": "50%"
+        },
+        {
+          "key": "3",
+          "text": "25%"
+        },
+        {
+          "key": "4",
+          "text": "66.67%"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 33.33%",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 112",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 112, PDF page 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=29",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अमृत 2.0 के वित्तीय ढाँचे में एक लाख से अधिक तथा दस लाख से कम जनसंख्या वाले शहरों के लिए केंद्र सरकार का हिस्सा कुल परियोजना लागत का एक-तिहाई अर्थात 33.33% है। शेष राशि राज्य सरकार और शहरी स्थानीय निकायों द्वारा वहन की जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q113",
+      "concept_id": "catalog.indian_environment_laws_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+      "question_number": 113,
+      "question_text_hi": "स्वच्छ सर्वेक्षण 2023 के अंतर्गत शहर की स्वच्छता व्यवस्था के लिए निम्नलिखित में से कौन-से प्राथमिक प्राचल हैं? (A) सौंदर्यीकरण (B) अपशिष्ट निस्तारण की पद्धति (C) शौचालयों की व्यवस्था (D) नागरिकों के मध्य स्वच्छता के लिए जागरूकता।",
+      "question_text_en": "Which of the following are primary parameters for a city's cleanliness system under Swachh Survekshan 2023? (A) Beautification (B) Waste disposal method (C) Toilet arrangements (D) Citizen awareness about cleanliness.",
+      "original_question_text_en": "Which of the following are primary parameters for a city's cleanliness system under Swachh Survekshan 2023? (A) Beautification (B) Waste disposal method (C) Toilet arrangements (D) Citizen awareness about cleanliness.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A), (B) तथा (C)"
+        },
+        {
+          "key": "2",
+          "text": "सभी चार (A), (B), (C) तथा (D)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) तथा (B)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (C) तथा (D)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A), (B) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "All four (A), (B), (C) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "Only (C) and (D)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सभी चारों प्राचल सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 113",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 113, PDF page 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=29",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "शहर की स्वच्छता के मूल्यांकन में सार्वजनिक स्थानों का सौंदर्यीकरण, कचरे का वैज्ञानिक निस्तारण, शौचालयों की उपलब्धता और नागरिकों की स्वच्छता संबंधी जागरूकता—चारों पक्ष शामिल किए जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q117",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 117,
+      "question_text_hi": "सूची-I (योजना का नाम) को सूची-II (प्रारम्भ की तिथि) से सुमेलित कीजिए: (A) स्वच्छ भारत मिशन–शहरी (B) हृदय योजना (C) राष्ट्रीय शहरी आजीविका मिशन (D) प्रधानमंत्री आवास योजना–शहरी। (i) 25 जून 2015 (ii) 23 सितंबर 2013 (iii) 21 जनवरी 2015 (iv) 2 अक्टूबर 2014। सही कूट चुनिए।",
+      "question_text_en": "Match List-I (scheme) with List-II (launch date): (A) Swachh Bharat Mission–Urban (B) HRIDAY Scheme (C) National Urban Livelihoods Mission (D) Pradhan Mantri Awas Yojana–Urban. (i) 25 June 2015 (ii) 23 September 2013 (iii) 21 January 2015 (iv) 2 October 2014. Choose the correct code.",
+      "original_question_text_en": "Match List-I (scheme) with List-II (launch date): (A) Swachh Bharat Mission–Urban (B) HRIDAY Scheme (C) National Urban Livelihoods Mission (D) Pradhan Mantri Awas Yojana–Urban. (i) 25 June 2015 (ii) 23 September 2013 (iii) 21 January 2015 (iv) 2 October 2014. Choose the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(i), (B)-(iv), (C)-(iii), (D)-(ii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(i), (B)-(iv), (C)-(iii), (D)-(ii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 30,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 117",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 117, PDF page 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=30",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "स्वच्छ भारत मिशन–शहरी 2 अक्टूबर 2014 को, HRIDAY योजना 21 जनवरी 2015 को, राष्ट्रीय शहरी आजीविका मिशन 23 सितंबर 2013 को और प्रधानमंत्री आवास योजना–शहरी 25 जून 2015 को शुरू हुई। इसलिए सही मिलान विकल्प 1 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q118",
+      "concept_id": "catalog.indian_culture_religion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "कला, संस्कृति एवं धर्म",
+      "question_number": 118,
+      "question_text_hi": "निम्नलिखित थीम क्षेत्रों में से HRIDAY योजना मोटे तौर पर किन पर केंद्रित है? (A) भौतिक अवसंरचना (B) संस्थागत अवसंरचना (C) आर्थिक अवसंरचना (D) सामाजिक अवसंरचना।",
+      "question_text_en": "Which of the following thematic areas does the HRIDAY scheme broadly focus on? (A) Physical infrastructure (B) Institutional infrastructure (C) Economic infrastructure (D) Social infrastructure.",
+      "original_question_text_en": "Which of the following thematic areas does the HRIDAY scheme broadly focus on? (A) Physical infrastructure (B) Institutional infrastructure (C) Economic infrastructure (D) Social infrastructure.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B), (C) और (D)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A), (C) और (D)"
+        },
+        {
+          "key": "3",
+          "text": "सभी चार (A), (B), (C) और (D)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A), (B) और (C)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (B), (C) and (D)"
+        },
+        {
+          "key": "2",
+          "text": "Only (A), (C) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "All four (A), (B), (C) and (D)"
+        },
+        {
+          "key": "4",
+          "text": "Only (A), (B) and (C)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सभी चार थीम क्षेत्र।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 31,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 118",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 118, PDF page 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=31",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "HRIDAY योजना का उद्देश्य विरासत शहरों का समग्र विकास करना था। इसमें भौतिक, संस्थागत, आर्थिक और सामाजिक—चारों प्रकार की अवसंरचना के विकास पर ध्यान दिया गया, ताकि ऐतिहासिक धरोहरों और उनसे जुड़े शहरी जीवन का संरक्षण हो सके।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q120",
+      "concept_id": "catalog.indian_environment_laws_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+      "question_number": 120,
+      "question_text_hi": "स्वच्छ सर्वेक्षण 2024 के नौवें संस्करण के संबंध में निम्नलिखित कथनों पर विचार कीजिए। (A) एक विशेष श्रेणी ‘स्वच्छ लीग’ शुरू की गई। (B) शहरों को अत्यंत लघु, लघु, मध्यम, वृहद तथा मिलियन-प्लस श्रेणियों में वर्गीकृत किया गया। (C) स्वच्छतम शहरों के बीच प्रतिस्पर्धा की नई अवधारणा शुरू की गई। सही कथन चुनिए।",
+      "question_text_en": "Consider the following statements regarding the ninth edition of Swachh Survekshan 2024. (A) A special category called Swachh League was introduced. (B) Cities were classified into Very Small, Small, Medium, Big and Million-Plus categories. (C) A new concept of competition among the cleanest cities was introduced. Choose the correct statements.",
+      "original_question_text_en": "Consider the following statements regarding the ninth edition of Swachh Survekshan 2024. (A) A special category called Swachh League was introduced. (B) Cities were classified into Very Small, Small, Medium, Big and Million-Plus categories. (C) A new concept of competition among the cleanest cities was introduced. Choose the correct statements.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) तथा (C)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B) तथा (C)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) तथा (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) तथा (C) सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "Only (B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "All of (A), (B) and (C)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (B) तथा (C) सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_FULL_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_SOURCE_OCR_AND_INDEPENDENT_QUESTION_PAGE; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 31,
+      "source_label": "SR-29 | Revenue Officer / Executive Officer Comp. Re-Exam 2022 — प्रश्न 120",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022, G.K. & Others, Booklet ORE-25, Question 120, PDF page 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=31",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "स्वच्छ सर्वेक्षण 2024 में शहरों को जनसंख्या के आधार पर पांच श्रेणियों में बाँटा गया और स्वच्छतम शहरों के बीच ‘सुपर स्वच्छ लीग’ जैसी प्रतिस्पर्धा की अवधारणा लाई गई। प्रश्न में उल्लिखित विशेष ‘स्वच्छ लीग’ शुरू किए जाने वाला कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/"
+      ]
+    }
+  ]
+}
