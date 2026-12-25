@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-26 Q1-Q10: ten page-image-matched Hindi previous-paper question candidates from RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24. Each has four substantive Hindi options, original English provenance, RPSC official model-key answer, Hindi explanation draft, exact PDF page and canonical existing topic/subtopic. Review-only; no live DB or Quiz promotion.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Official RPSC model answer key issued 22-10-2024. Final-key supersession has not been independently established. Questions Q1-Q5 are on PDF page 2; Q6-Q10 are on PDF page 3. Fifth printed response bubble 'Question not attempted' is not a content option and is not stored as an answer option.",
+  "source_manifest": {
+    "source_id": "SR-26",
+    "file_name": "26. gk.pdf",
+    "sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+    "pdf_pages": 24,
+    "question_count_on_cover": 100,
+    "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+    "exam_date": "2024-09-08",
+    "booklet_code": "PAS-24",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q001",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_public_awareness_press_literature",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "जनजागृति, प्रेस एवं साहित्यिक चेतना",
+      "question_number": 1,
+      "question_text_hi": "‘राजपूताने मध्य भारत सभा’ का चतुर्थ अधिवेशन कहाँ आयोजित किया गया था?",
+      "question_text_en": "Where was the fourth session of ‘Rajputana Madhya Bharat Sabha’ held?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अमृतसर"
+        },
+        {
+          "key": "2",
+          "text": "दिल्ली"
+        },
+        {
+          "key": "3",
+          "text": "अजमेर"
+        },
+        {
+          "key": "4",
+          "text": "नागपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Amritsar"
+        },
+        {
+          "key": "2",
+          "text": "Delhi"
+        },
+        {
+          "key": "3",
+          "text": "Ajmer"
+        },
+        {
+          "key": "4",
+          "text": "Nagpur"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नागपुर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 1",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 1, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=2",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजपूताना मध्य भारत सभा रियासतों के लोगों के राजनीतिक अधिकारों और समस्याओं को उठाने वाला संगठन था। इसका चौथा अधिवेशन नागपुर में आयोजित हुआ था। इसलिए सही उत्तर नागपुर है; दिल्ली सभा की स्थापना और शुरुआती अधिवेशनों से जुड़ी होने के कारण भ्रमित कर सकता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q002",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "प्रारंभिक मुस्लिम आक्रमण एवं प्रतिरोध",
+      "question_number": 2,
+      "question_text_hi": "जालौर के विरुद्ध अलाउद्दीन खिलजी के अभियान के संबंध में निम्न कथनों पर विचार कीजिए और सही विकल्प चुनिए—\nA. अलाउद्दीन खिलजी ने मलिक कमालुद्दीन गुर्ग के नेतृत्व में एक शक्तिशाली सेना भेजी।\nB. जालौर के दहिया सेजवाल विक्रम को स्वर्ण का लालच देकर सुल्तान की सेना को गुप्त मार्ग से जालौर दुर्ग में प्रवेश कराने के लिए तैयार किया गया।",
+      "question_text_en": "Consider the following statements about Alauddin’s Campaign against Jalore and choose the correct option — A. Alauddin Khalji dispatched a strong force under Malik Kamal-ud-Din Gurg. B. Jalore man Dahiya Sejwal Bikram was offered gold to guide the Sultan’s troops into Jalore Fort through a secret entrance.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और B दोनों सत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल B सत्य है"
+        },
+        {
+          "key": "3",
+          "text": "केवल A सत्य है"
+        },
+        {
+          "key": "4",
+          "text": "A और B दोनों असत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A and B both are true"
+        },
+        {
+          "key": "2",
+          "text": "Only B is true"
+        },
+        {
+          "key": "3",
+          "text": "Only A is true"
+        },
+        {
+          "key": "4",
+          "text": "A and B both are false"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — A और B दोनों सत्य हैं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 2",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 2, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=2",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "जालौर अभियान में अलाउद्दीन खिलजी की सेना का नेतृत्व मलिक कमालुद्दीन गुर्ग ने किया था। जालौर के दहिया सेजवाल विक्रम ने स्वर्ण के लालच में दुर्ग में प्रवेश का गुप्त मार्ग बताने में सहायता की। इसलिए दोनों कथन सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q003",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_temples",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "स्थापत्य एवं विरासत",
+      "canonical_subtopic": "मंदिर",
+      "question_number": 3,
+      "question_text_hi": "निम्नलिखित में से कौन-से युग्म सही सुमेलित हैं?\nA. ज्वाला माता मंदिर — जोबनेर\nB. कैवाय माता मंदिर — किनसरिया\nC. सुंधा माता मंदिर — सांभर\nकूट चुनिए—",
+      "question_text_en": "Which of the following pairs are correctly matched? A. Jwala Mata Temple – Jobner; B. Kaivay Mata Temple – Kinsariya; C. Sundha Mata Temple – Sambhar. Choose the code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B और C"
+        },
+        {
+          "key": "2",
+          "text": "B और C"
+        },
+        {
+          "key": "3",
+          "text": "A और B"
+        },
+        {
+          "key": "4",
+          "text": "A और C"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A, B and C"
+        },
+        {
+          "key": "2",
+          "text": "B and C"
+        },
+        {
+          "key": "3",
+          "text": "A and B"
+        },
+        {
+          "key": "4",
+          "text": "A and C"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — A और B",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 3",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 3, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=2",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "ज्वाला माता मंदिर जोबनेर में तथा कैवाय माता मंदिर किनसरिया में स्थित है। सुंधा माता मंदिर सांभर में नहीं, बल्कि जालौर जिले की सुंधा पहाड़ी पर स्थित है। अतः केवल A और B सही सुमेलित हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q004",
+      "concept_id": "catalog.rajasthan_history_modern_education_education_in_princely_states",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "रियासतों में आधुनिक शिक्षा का प्रसार",
+      "canonical_subtopic": "आधुनिक पश्चिमी शिक्षा",
+      "question_number": 4,
+      "question_text_hi": "निम्नलिखित में से किसने भील शिक्षा के लिए ‘खड़लाई आश्रम’ की स्थापना की थी?",
+      "question_text_en": "Who among the following founded ‘Khadlai Ashram’ for Bhil Education?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शोभालाल गुप्ता"
+        },
+        {
+          "key": "2",
+          "text": "मोतीलाल तेजावत"
+        },
+        {
+          "key": "3",
+          "text": "गोविन्द गिरी"
+        },
+        {
+          "key": "4",
+          "text": "माणिक्य लाल वर्मा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shobha Lal Gupta"
+        },
+        {
+          "key": "2",
+          "text": "Motilal Tejawat"
+        },
+        {
+          "key": "3",
+          "text": "Govind Giri"
+        },
+        {
+          "key": "4",
+          "text": "Manikya Lal Verma"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — माणिक्य लाल वर्मा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 4",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 4, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=2",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "माणिक्य लाल वर्मा ने डूंगरपुर क्षेत्र में भील समुदाय की शिक्षा और सामाजिक जागृति के लिए खड़लाई आश्रम की स्थापना की थी। गोविन्द गिरी भील समाज में कार्य और सम्प सभा के कारण महत्वपूर्ण हैं, लेकिन इस प्रश्न में आश्रम के संस्थापक माणिक्य लाल वर्मा हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q005",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_kishangarh_school",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "किशनगढ़ चित्रशैली",
+      "question_number": 5,
+      "question_text_hi": "चित्रकार नानकराम, रामनाथ और जोशी सवाईराम किस चित्रकला शैली से संबंधित हैं?",
+      "question_text_en": "Painters Nanakram, Ramnath and Joshi Sawairam belong to which style of painting?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अलवर"
+        },
+        {
+          "key": "2",
+          "text": "किशनगढ़"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "नाथद्वारा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Kishangarh"
+        },
+        {
+          "key": "3",
+          "text": "Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Nathdwara"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — किशनगढ़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 5",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 5, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=2",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "नानकराम, रामनाथ और जोशी सवाईराम किशनगढ़ चित्रशैली से जुड़े चित्रकार माने जाते हैं। किशनगढ़ शैली राधा-कृष्ण विषयों, कोमल भाव-भंगिमा और विशिष्ट नायिका-चित्रण के लिए प्रसिद्ध है। राजा सावंत सिंह (नागरीदास) के काल में इस शैली का विशेष उत्कर्ष हुआ।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q006",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_temples",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "स्थापत्य एवं विरासत",
+      "canonical_subtopic": "मंदिर",
+      "question_number": 6,
+      "question_text_hi": "अरथूना के ‘मंडलेश्वर मंदिर’ का निर्माण किस राजवंश द्वारा करवाया गया था?",
+      "question_text_en": "‘Mandleswar temple’ of Arthuna was built by which dynasty?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चौहान"
+        },
+        {
+          "key": "2",
+          "text": "प्रतिहार"
+        },
+        {
+          "key": "3",
+          "text": "गुहिल"
+        },
+        {
+          "key": "4",
+          "text": "परमार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chauhan"
+        },
+        {
+          "key": "2",
+          "text": "Pratihar"
+        },
+        {
+          "key": "3",
+          "text": "Guhil"
+        },
+        {
+          "key": "4",
+          "text": "Parmar"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — परमार",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 6",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 6, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=3",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अरथूना (वर्तमान बाँसवाड़ा क्षेत्र) वागड़ के परमार शासकों का प्रमुख केंद्र था। यहाँ के मंदिर समूह में मंडलेश्वर मंदिर भी परमारकालीन स्थापत्य परंपरा से संबंधित है। इसलिए सही उत्तर परमार वंश है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q007",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_gangaur",
+      "canonical_subject": "Rajasthan Art and Culture",
+      "canonical_topic": "मेले एवं त्योहार",
+      "canonical_subtopic": "गणगौर",
+      "question_number": 7,
+      "question_text_hi": "गणगौर पर्व के दौरान गाए जाने वाले गीत में ‘गिंदोली’ नाम का उल्लेख होता है। गिंदोली कौन थी?",
+      "question_text_en": "The name ‘Gindoli’ is used in the song sung during the Gangaur festival. Who was ‘Gindoli’?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राव सातल की पुत्री"
+        },
+        {
+          "key": "2",
+          "text": "बहादुर शाह की पुत्री"
+        },
+        {
+          "key": "3",
+          "text": "अहमदाबाद के सूबेदार महमूद बेग की पुत्री"
+        },
+        {
+          "key": "4",
+          "text": "मालाणी के शासक मल्लिनाथ की पुत्री"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Daughter of Rao Satal"
+        },
+        {
+          "key": "2",
+          "text": "Daughter of Bahadur Shah"
+        },
+        {
+          "key": "3",
+          "text": "Daughter of Mehmood Baig, Governor of Ahmedabad"
+        },
+        {
+          "key": "4",
+          "text": "Daughter of Mallinath, ruler of Malani"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अहमदाबाद के सूबेदार महमूद बेग की पुत्री",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 7",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 7, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=3",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "गणगौर से जुड़े लोकगीतों में ‘गिंदोली’ का उल्लेख मिलता है। RPSC की मॉडल उत्तरकुंजी में इसे अहमदाबाद के सूबेदार महमूद बेग की पुत्री माना गया है। इसलिए विकल्प 3 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q008",
+      "concept_id": "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "रियासतों की कला, स्थापत्य एवं साहित्य",
+      "canonical_subtopic": "साहित्य एवं पुस्तकालय",
+      "question_number": 8,
+      "question_text_hi": "निम्नलिखित पुस्तकालयों/भंडारों का उनके स्थानों से मिलान कीजिए—\n(A) सरस्वती भंडार\n(B) अनूप संस्कृत पुस्तकालय\n(C) पुस्तक प्रकाश\n(D) शास्त्र भंडार\nसूची-II: (i) जोधपुर, (ii) आमेर, (iii) बीकानेर, (iv) उदयपुर।\nसही कूट चुनिए—",
+      "question_text_en": "Match the following — List-I: (A) Saraswati Bhandar; (B) Anup Sanskrit Library; (C) Pustak Prakash; (D) Shashtra Bhandar. List-II: (i) Jodhpur, (ii) Amer, (iii) Bikaner, (iv) Udaipur. Choose the code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(i), (B)-(ii), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iii), (B)-(iv), (C)-(ii), (D)-(i)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(i), (B)-(ii), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iii), (B)-(iv), (C)-(ii), (D)-(i)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 8",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 8, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=3",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सरस्वती भंडार उदयपुर में, अनूप संस्कृत पुस्तकालय बीकानेर में, पुस्तक प्रकाश जोधपुर में और शास्त्र भंडार आमेर में स्थित है। इस क्रम से सही मिलान (A)-(iv), (B)-(iii), (C)-(i), (D)-(ii) बनता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q009",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_revolt_of_1857_in_rajasthan",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "राजस्थान में 1857 का विद्रोह",
+      "question_number": 9,
+      "question_text_hi": "मेरठ से 1857 के विद्रोह का प्रभाव राजस्थान में निम्नलिखित में से किसके माध्यम से आया?",
+      "question_text_en": "Who among the following was instrumental in bringing the impact of 1857 from Meerut to Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेवाड़ भील कोर"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर लीजन"
+        },
+        {
+          "key": "3",
+          "text": "बंगाल नेटिव इन्फैंट्री"
+        },
+        {
+          "key": "4",
+          "text": "मेरवाड़ा बटालियन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mewar Bheel-Core"
+        },
+        {
+          "key": "2",
+          "text": "Jodhpur Legion"
+        },
+        {
+          "key": "3",
+          "text": "Bengal Native Infantry"
+        },
+        {
+          "key": "4",
+          "text": "Merwara Battalion"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बंगाल नेटिव इन्फैंट्री",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 9",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 9, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=3",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "मेरठ में विद्रोह के बाद नसीराबाद में तैनात बंगाल नेटिव इन्फैंट्री की टुकड़ी ने 1857 में विद्रोह किया, जिससे राजस्थान में विद्रोह की शुरुआत और प्रसार को गति मिली। इसलिए सही उत्तर बंगाल नेटिव इन्फैंट्री है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q010",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements",
+      "canonical_subject": "Rajasthan History",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "प्रजामंडल आंदोलन",
+      "question_number": 10,
+      "question_text_hi": "1938 में मेवाड़ प्रजामंडल की स्थापना के समय इसके उपाध्यक्ष कौन थे?",
+      "question_text_en": "Who was the Vice President of Mewar Prajamandal in 1938 at the time of its establishment?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भूरैलाल बया"
+        },
+        {
+          "key": "2",
+          "text": "रमेश चन्द्र व्यास"
+        },
+        {
+          "key": "3",
+          "text": "माणिक्य लाल वर्मा"
+        },
+        {
+          "key": "4",
+          "text": "बलवंत सिंह मेहता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhurelal Baya"
+        },
+        {
+          "key": "2",
+          "text": "Ramesh Chandra Vyas"
+        },
+        {
+          "key": "3",
+          "text": "Manikya Lal Verma"
+        },
+        {
+          "key": "4",
+          "text": "Balwant Singh Mehta"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भूरैलाल बया",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 3,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 10",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 10, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=3",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "मेवाड़ प्रजामंडल की स्थापना 24 अप्रैल 1938 को हुई थी। संगठन में बलवंत सिंह मेहता अध्यक्ष, भूरैलाल बया उपाध्यक्ष और माणिक्य लाल वर्मा महामंत्री/संगठन के प्रमुख कार्यकर्ताओं में थे। इसलिए उपाध्यक्ष का सही उत्तर भूरैलाल बया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    }
+  ]
+}

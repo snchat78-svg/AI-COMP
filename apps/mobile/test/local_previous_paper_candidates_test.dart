@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2229 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2239 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2229));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2229));
+    expect(items, hasLength(2239));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2239));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -2252,6 +2252,44 @@ void main() {
     final q40 = sr14.singleWhere((item) => item.questionNumber == 40);
     expect(q40.explanationHindi, contains('दसवीं अनुसूची'));
     expect(q40.explanationHindi, contains('सभापति'));
+  });
+
+  test('SR-26 Q1-Q10 are source-page matched Hindi candidates with RPSC model-key answers and separate paper references', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr26 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-26-Q'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      1: 4, 2: 1, 3: 3, 4: 4, 5: 2,
+      6: 4, 7: 3, 8: 1, 9: 3, 10: 1,
+    };
+    expect(sr26, hasLength(10));
+    expect(sr26.map((item) => item.questionNumber).toList(), List<int>.generate(10, (i) => i + 1));
+    expect(sr26.map((item) => item.candidateId).toSet(), hasLength(10));
+    for (final item in sr26) {
+      expect(item.examName, 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)');
+      expect(item.examDate, '2024-09-08');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.answerReviewStatus, 'OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.pdfPage, item.questionNumber <= 5 ? 2 : 3);
+    }
+    expect(sr26.first.answerInHindi, 'विकल्प 4 — नागपुर');
+    expect(sr26[1].answerInHindi, 'विकल्प 1 — A और B दोनों सत्य हैं');
+    expect(sr26[7].answerInHindi, 'विकल्प 1 — (A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)');
   });
 
 }
