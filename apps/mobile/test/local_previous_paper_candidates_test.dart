@@ -1,3 +1,5 @@
+import 'dart:convert';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ai_comp_mobile/data/local_previous_paper_candidates.dart';
 
@@ -2829,6 +2831,59 @@ void main() {
     expect(sr27[7].answerInHindi, 'विकल्प 2 — मार्च, 2024');
     expect(sr27[8].answerInHindi, 'विकल्प 2 — ₹500 करोड़');
     expect(sr27.last.answerInHindi, 'विकल्प 3 — चिदानंद नाइक');
+  });
+
+
+  test('SR-27 Q41-Q50 load nine valid statistics candidates and preserve deleted Q47 separately', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-27-Q') &&
+      item.questionNumber >= 41 && item.questionNumber <= 50).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{41:1,42:1,43:3,44:2,45:1,46:3,48:3,49:3,50:1};
+    expect(sr27, hasLength(9));
+    expect(sr27.map((item)=>item.questionNumber).toList(), <int>[41,42,43,44,45,46,48,49,50]);
+    for(final item in sr27) {
+      expect(item.examName, 'RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject');
+      expect(item.examDate, '2024-08-25');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.indian_statistics_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf'));
+      expect(item.sourceReference, startsWith('SR-27 — RPSC Assistant Statistical Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber == 41 ? 9 : item.questionNumber <= 46 ? 10 : 11;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr27.first.answerInHindi, 'विकल्प 1 — 10.30');
+    expect(sr27[1].answerInHindi, 'विकल्प 1 — S² / (M S_b²)');
+    expect(sr27[2].answerInHindi, 'विकल्प 3 — |Σ − K I| = 0');
+    expect(sr27[3].answerInHindi, 'विकल्प 2 — द्विपद बंटन');
+    expect(sr27[4].answerInHindi, 'विकल्प 1 — हॉटेलिंग T² बंटन');
+    expect(sr27[5].answerInHindi, 'विकल्प 3 — N(1, π/20)');
+    expect(sr27[6].answerInHindi, 'विकल्प 3 — μ₃ = 0');
+    expect(sr27[7].answerInHindi, 'विकल्प 3 — √n (x̄−θ)/σ');
+    expect(sr27.last.answerInHindi, 'विकल्प 1 — परीक्षण की शक्ति ≥ α');
+
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr27_q41_50_candidates.json')) as Map<String,dynamic>;
+    expect(raw['source_question_count'], 10);
+    expect(raw['candidate_count'], 9);
+    final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(excluded, hasLength(1));
+    expect(excluded.single['question_number'], 47);
+    expect(excluded.single['final_answer_key_value'], '*');
+    expect(excluded.single['deletion_status'], 'RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED');
+    expect(excluded.single['options_hi'], hasLength(4));
   });
 
 }
