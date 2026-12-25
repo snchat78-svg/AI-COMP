@@ -2886,4 +2886,57 @@ void main() {
     expect(excluded.single['options_hi'], hasLength(4));
   });
 
+
+  test('SR-27 Q51-Q60 load nine valid statistics candidates and preserve deleted Q54 separately', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-27-Q') &&
+      item.questionNumber >= 51 && item.questionNumber <= 60).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{51:2,52:3,53:3,55:1,56:2,57:4,58:4,59:1,60:4};
+    expect(sr27, hasLength(9));
+    expect(sr27.map((item)=>item.questionNumber).toList(), <int>[51,52,53,55,56,57,58,59,60]);
+    for(final item in sr27) {
+      expect(item.examName, 'RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject');
+      expect(item.examDate, '2024-08-25');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf'));
+      expect(item.sourceReference, startsWith('SR-27 — RPSC Assistant Statistical Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 52 ? 11 : item.questionNumber <= 57 ? 12 : 13;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr27.first.answerInHindi, 'विकल्प 2 — राष्ट्रीय नमूना सर्वेक्षण संगठन (NSSO)');
+    expect(sr27[1].answerInHindi, 'विकल्प 3 — न्यूनतम');
+    expect(sr27[2].answerInHindi, 'विकल्प 3 — 66.67%');
+    expect(sr27[3].answerInHindi, contains('v₂'));
+    expect(sr27[4].answerInHindi, contains('T×Yₙ'));
+    expect(sr27[5].answerInHindi, 'विकल्प 4 — भीतर से सजातीय तथा परस्पर विषमजातीय');
+    expect(sr27[6].answerInHindi, contains('8/3'));
+    expect(sr27[7].answerInHindi, 'विकल्प 1 — Nȳ');
+    expect(sr27.last.answerInHindi, contains('विकल्प 4'));
+
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr27_q51_60_candidates.json')) as Map<String,dynamic>;
+    expect(raw['source_question_count'], 10);
+    expect(raw['candidate_count'], 9);
+    final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(excluded, hasLength(1));
+    expect(excluded.single['question_number'], 54);
+    expect(excluded.single['final_answer_key_value'], '*');
+    expect(excluded.single['deletion_status'], 'RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED');
+    expect(excluded.single['options_hi'], hasLength(4));
+  });
+
 }
