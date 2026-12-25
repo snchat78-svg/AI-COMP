@@ -1,3 +1,21 @@
+## 2026-12-25 — SR-26 Q1–Q100 extraction and candidate intake complete
+
+- Completed SR-26 question appearances Q81–Q100 in two final ten-question assets:
+  - Q81–Q90: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q81_90_candidates.json` (pages 18–20)
+  - Q91–Q100: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q91_100_candidates.json` (pages 20–22)
+- RPSC official MODEL key answers for Q81–Q100 (in order): **1,4,2,1,2,1,4,2,1,2,4,2,2,2,2,1,2,3,3,4**.
+- Q91–Q100 include Hindi stems, four Hindi options, original English stems/options, model-key answer number, Hindi explanation, page location, source SHA, official model-key provenance and exact existing catalogue concept mappings.
+- Registered new assets in `pubspec.yaml` and local offline loader; added dedicated Flutter data tests for Q81–Q90 and Q91–Q100.
+- Reconciled tracker `GK_20_DEC_2026_SR26_QUESTION_TRACKER.csv` through all 100 rows.
+- Full live-main asset preflight: **10 assets, 100 candidates, 100 unique question numbers, 100 unique candidate IDs, no missing numbers 1–100, all four Hindi/English choices and all required answer/explanation/topic fields present, all review guards valid, all assets registered in pubspec and loader.**
+- Current SR-26 candidate bank coverage is **Q1–Q100 (100/100)**. Every candidate remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no live database, migration, seed, learner Previous Exam publication or Quiz promotion.
+- Source-backed independent cross-checks include Q82 (PIB/Ministry of Defence, Jaipur Military Station plastic road), Q88 (WHO/UN Yoga theme), Q90 (Sahitya Akademi Yuva Puraskar list), Q91 (PIB/Ministry of Defence, Manjinder Singh), Q96 (Rajasthan Modified Budget medical-health allocation), Q98 (Raj Bhavan oath notification), Q99 (CDOS/Embassy event references), Q100 (Rajasthan Modified Budget sports insurance). Review flags remain for Q81, Q83, Q85–Q87, Q89 and Q93–Q95/Q97 as noted in the candidate assets; the RPSC document is a MODEL key and final-key reconciliation is not established.
+- Q91–Q100 commits: asset `06d372f`; pubspec `fefbdf2`; loader `54daa1c`; regression test `c4bb8ef`; tracker `126ab46`.
+
+**EXACT NEXT ACTION:** begin **SR-27** (source `docs/sources/27 gk .pdf`) by checking its cover, paper identity, exam date, question count and official/model/final answer key. Then add the first ten page-image-matched Hindi review candidates with topic/subtopic mapping; retain paper-specific IDs. Do not skip to SR-28 until SR-27 is fully processed through its final printed question.
+
+---
+
 ## 2026-12-25 — SR-26 Q81–Q90 added; sequential offline candidate coverage Q1–Q90
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q81_90_candidates.json` with ten source-page-matched question appearances, Hindi and English question/options, Hindi answers and explanations, exact PDF references and existing catalogue mappings.
