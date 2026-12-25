@@ -1,3 +1,16 @@
+## 2026-12-25 — SR-31 Rajasthan GK/GS priority intake (21 candidates)
+
+- Source identity: **RPSC Food Safety Officer (Medical and Health Services Deptt.) Competitive Examination 2022**; exam date **27-06-2023**, GK and Concerned Subject, booklet **OSF-32**, paper code 00, 150 questions, 32 PDF pages. Repository PDF: `https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf`; SHA-256 `117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135`.
+- Official RPSC FINAL key, published **29-07-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf. Added 21 Rajasthan GK/GS candidates: Q1–Q15, Q17–Q21 and Q28. Q16 is marked `*` (deleted) and its full bilingual stem/four choices are preserved under `excluded_questions`.
+- Each candidate includes bilingual stem, four bilingual options, official final-key option, Hindi answer/explanation, canonical offline topic, exact PDF page and provenance. Q14 added an exact offline subtopic for Rajasthan State Environment Policy.
+- Q22–Q27 remain Indian/world GK for priority stage 2. Q29–Q150 remain concerned-subject questions for later processing. A 150-row tracker accounts for every printed question and records official deletion markers at Q16, Q43, Q50, Q72, Q106 and Q130.
+- Registered asset in Flutter pubspec and local loader; added regression coverage; whole bundled review-only bank expected count **2,540** (prior 2,519). All records remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No live DB write or learner-facing Previous Exam/Quiz publication.
+- Integrity boundary: repository OCR was cross-checked against an independently indexed full bilingual booklet transcription and the RPSC final key. PDF screenshot inspection could not be completed because the screenshot endpoint was inaccessible; original page-image visual QA remains pending.
+
+**NEXT:** start SR-32. Verify cover/booklet identity and official answer key; process readable Rajasthan GK/GS first with Hindi answers and explanations. Continue through SR-35 before Indian GK stage 2.
+
+---
+
 ## 2026-12-25 — SR-30 Rajasthan GK/GS priority batch (24 candidates)
 
 - Applied the requested cross-paper order: Rajasthan GK/GS first, followed by Indian GK, Hindi, English, Mathematics, Science. Questions are only included after matching the original page image; uncertain items must be skipped and logged, never guessed.
