@@ -1,3 +1,22 @@
+## User-approved extraction priority and exception policy (2026-12-25)
+
+**Apply this policy to every source paper in the SR-26–SR-35 intake queue.**
+
+1. Rajasthan GK/GS first.
+2. Indian GK second.
+3. Hindi third.
+4. English fourth.
+5. Mathematics fifth.
+6. Science sixth.
+
+Process by category priority while preserving each question's paper identity, original number, source page and answer-key provenance. Before closing a paper, account for every printed question number. Use explicit statuses for valid candidates, official deleted/cancelled questions, and skipped/unreadable items.
+
+When a question cannot be confidently read, understood, or mapped, skip it rather than guessing. Record the paper, question number, PDF page, source locator and reason in the tracker, then continue with the next question. Do not invent a stem, option, answer, explanation or taxonomy mapping. Revisit skipped items only when stronger source evidence becomes available.
+
+Only move to the next paper after all understandable questions in the current paper have been processed and every number has been reconciled. Keep all existing review-only and no-live-database-write safeguards.
+
+---
+
 ## 2026-12-25 — SR-27 candidate intake Q1–Q60
 
 - Q51–Q60 processed against source pages 11–13. RPSC final key values are **2,3,3,*,1,2,4,4,1,4**.
