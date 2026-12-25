@@ -2479,6 +2479,24 @@ void main() {
     expect(sr26.firstWhere((item)=>item.questionNumber==58).answerReviewFlag, contains('INDEPENDENT_REVIEW_REQUIRED'));
     expect(sr26.firstWhere((item)=>item.questionNumber==59).answerInHindi, 'विकल्प 4 — अनुच्छेद 320(3)');
     expect(sr26.last.answerInHindi, 'विकल्प 3 — मुख्य सचिव');
+
+    const expectedMappings = <int, String>{
+      51: 'catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_finance_commission',
+      52: 'catalog.indian_polity_constitution',
+      54: 'catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers',
+      55: 'catalog.indian_polity_constitution',
+      56: 'catalog.indian_polity_constitution',
+      58: 'catalog.rajasthan_polity_and_administration_administration_and_law_district_administration',
+      59: 'catalog.indian_polity_constitutional_bodies',
+      60: 'catalog.rajasthan_polity_and_administration_administration_and_law_district_administration',
+    };
+    for (final item in sr26) {
+      if (expectedMappings.containsKey(item.questionNumber)) {
+        expect(item.conceptId, expectedMappings[item.questionNumber]);
+      }
+    }
+    expect(sr26.firstWhere((item) => item.questionNumber == 58).answerReviewFlag,
+        contains('INDEPENDENT_REVIEW_REQUIRED'));
   });
 
 }
