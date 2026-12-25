@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2454 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2461 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2454));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2454));
+    expect(items, hasLength(2461));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2461));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3262,6 +3262,46 @@ void main() {
     expect(excluded.single['final_answer_key_value'], '*');
     expect(excluded.single['deletion_status'], 'RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED');
     expect(excluded.single['options_hi'], hasLength(4));
+  });
+
+
+  test('SR-29 next Rajasthan GK priority candidates are mapped and final-key matched', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final numbers = <int>{59,64,65,67,68,69,70};
+    final sr29 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-29-Q') &&
+      numbers.contains(item.questionNumber)).toList()
+      ..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{59:2,64:4,65:2,67:4,68:2,69:2,70:1};
+    const expectedPages = <int,int>{59:16,64:18,65:18,67:18,68:19,69:19,70:19};
+    expect(sr29, hasLength(7));
+    expect(sr29.map((item)=>item.questionNumber).toList(), <int>[59,64,65,67,68,69,70]);
+    for(final item in sr29) {
+      expect(item.examName, 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others');
+      expect(item.examDate, '2025-03-23');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(sr29.first.answerInHindi, 'विकल्प 2 — 15 व्यक्ति');
+    expect(sr29[1].answerInHindi, 'विकल्प 4 — तुर्किये');
+    expect(sr29[2].answerInHindi, 'विकल्प 2 — बारां');
+    expect(sr29[3].answerInHindi, 'विकल्प 4 — वीरेन्द्र कुमार सैनी, हनुमानगढ़');
+    expect(sr29[4].answerInHindi, 'विकल्प 2 — 9 केंद्रीय विद्यालय');
+    expect(sr29[5].answerInHindi, contains('राजस्थान–29.98 GW'));
+    expect(sr29.last.answerInHindi, contains('दोनों कथन असत्य'));
   });
 
 }
