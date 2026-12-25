@@ -991,6 +991,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
     );
 
+    final sr30IndianWorldGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr30_indian_world_gk_q10_57_candidates.json',
+      sourceId: 'SR-30',
+      examName: 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf',
+      expectedCount: 29,
+      expectedMaxQuestionNumber: 57,
+      expectedQuestionNumbers: const <int>{10, 16, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 54, 55, 56, 57},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2544,6 +2555,7 @@ class LocalPreviousPaperCandidates {
       ...sr30RajasthanGkThirdRows,
       ...sr30RajasthanGkFourthRows,
       ...sr30RajasthanGkFifthRows,
+      ...sr30IndianWorldGkRows,
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
