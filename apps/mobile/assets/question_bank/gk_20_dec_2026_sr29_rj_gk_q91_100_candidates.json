@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 Q91-Q100: page-image-matched Rajasthan municipal law candidates from ORE-25. Hindi/English stems, four substantive options, final-key answers and Hindi explanations; candidate-only.",
+  "candidate_count": 10,
+  "source_question_count": 10,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Original PDF pages 24-26 manually checked. RPSC final answer key published 22-07-2025. Fifth OMR bubble excluded from the substantive choices.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q091",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 91,
+      "question_text_hi": "राजस्थान नगरपालिका अधिनियम, 2009 के अंतर्गत किसी नगरपालिका में वार्डों की न्यूनतम संख्या कितनी है?",
+      "question_text_en": "Under the Rajasthan Municipalities Act, 2009, what is the minimum number of wards in a municipality?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "11"
+        },
+        {
+          "key": "2",
+          "text": "15"
+        },
+        {
+          "key": "3",
+          "text": "13"
+        },
+        {
+          "key": "4",
+          "text": "10"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "11"
+        },
+        {
+          "key": "2",
+          "text": "15"
+        },
+        {
+          "key": "3",
+          "text": "13"
+        },
+        {
+          "key": "4",
+          "text": "10"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 13 वार्ड",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 24,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 91",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 91, मूल PDF पृष्ठ 24",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=24",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 3 बताती है। इस प्रश्न के लिए नगरपालिका में वार्डों की न्यूनतम संख्या 13 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q092",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 92,
+      "question_text_hi": "सम्पत्ति का विरूपण किस प्रकार का अपराध है?",
+      "question_text_en": "Defacement of property is which type of offence?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजमानतीय"
+        },
+        {
+          "key": "2",
+          "text": "संज्ञेय एवं जमानतीय"
+        },
+        {
+          "key": "3",
+          "text": "अजमानतीय तथा संज्ञेय"
+        },
+        {
+          "key": "4",
+          "text": "असंज्ञेय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Non-bailable"
+        },
+        {
+          "key": "2",
+          "text": "Cognizable and bailable"
+        },
+        {
+          "key": "3",
+          "text": "Non-bailable and cognizable"
+        },
+        {
+          "key": "4",
+          "text": "Non-cognizable"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — संज्ञेय एवं जमानतीय",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 24,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 92",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 92, मूल PDF पृष्ठ 24",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=24",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 देती है: सम्पत्ति का विरूपण संज्ञेय एवं जमानतीय अपराध है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q093",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 93,
+      "question_text_hi": "राजस्थान नगरपालिका अधिनियम, 2009 के अंतर्गत यदि कोई नगरपालिका आवासन परियोजना के लिए भूमि बेचती है, तो आर्थिक रूप से कमजोर वर्ग तथा निम्न आय समूह के व्यक्तियों को रियायती दर पर कम-से-कम कितने प्रतिशत भूखण्ड आवंटित करना अनिवार्य है?",
+      "question_text_en": "If a municipality sells land for a housing project under the Rajasthan Municipalities Act, 2009, what minimum percentage of plots must be allotted at concessional rates to EWS and LIG persons?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10 प्रतिशत"
+        },
+        {
+          "key": "2",
+          "text": "40 प्रतिशत"
+        },
+        {
+          "key": "3",
+          "text": "20 प्रतिशत"
+        },
+        {
+          "key": "4",
+          "text": "30 प्रतिशत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10 percent"
+        },
+        {
+          "key": "2",
+          "text": "40 percent"
+        },
+        {
+          "key": "3",
+          "text": "20 percent"
+        },
+        {
+          "key": "4",
+          "text": "30 percent"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 20 प्रतिशत भूखण्ड",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 93",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 93, मूल PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=25",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "आर्थिक रूप से कमजोर और निम्न आय वर्ग के लिए न्यूनतम 20 प्रतिशत भूखण्ड रियायती दर पर आवंटित किए जाने हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q094",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 94,
+      "question_text_hi": "राजस्थान नगरपालिका (सामग्री का क्रय और अनुबंध) नियम, 1974 के अंतर्गत क्रय अधिकारी प्रदाय की स्वीकृति या अस्वीकृति के बारे में प्रदाय प्राप्त होने के कितने समय के भीतर निर्णय देगा?",
+      "question_text_en": "Under the Rajasthan Municipalities (Purchase of Materials and Contracts) Rules, 1974, within what period of receiving supplies shall the purchasing officer decide on acceptance or rejection?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चार सप्ताह"
+        },
+        {
+          "key": "2",
+          "text": "तीन सप्ताह"
+        },
+        {
+          "key": "3",
+          "text": "दो सप्ताह"
+        },
+        {
+          "key": "4",
+          "text": "एक सप्ताह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Four weeks"
+        },
+        {
+          "key": "2",
+          "text": "Three weeks"
+        },
+        {
+          "key": "3",
+          "text": "Two weeks"
+        },
+        {
+          "key": "4",
+          "text": "One week"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — एक सप्ताह",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 94",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 94, मूल PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=25",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "नियमों के अनुसार प्रदाय की स्वीकृति या अस्वीकृति पर निर्णय एक सप्ताह के भीतर किया जाना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q095",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 95,
+      "question_text_hi": "राजस्थान नगरपालिका अधिनियम, 2009 के अंतर्गत मुख्य नगरपालिका अधिकारी आगामी वित्तीय वर्ष का बजट प्राक्कलन एवं स्थापना अनुसूची किस तारीख से पहले तैयार करेगा?",
+      "question_text_en": "Under the Rajasthan Municipalities Act, 2009, before which date shall the Chief Municipal Officer prepare the budget estimate and establishment schedule for the ensuing financial year?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "15 फरवरी"
+        },
+        {
+          "key": "2",
+          "text": "28 फरवरी"
+        },
+        {
+          "key": "3",
+          "text": "31 जनवरी"
+        },
+        {
+          "key": "4",
+          "text": "15 जनवरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "15 February"
+        },
+        {
+          "key": "2",
+          "text": "28 February"
+        },
+        {
+          "key": "3",
+          "text": "31 January"
+        },
+        {
+          "key": "4",
+          "text": "15 January"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 15 जनवरी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 95",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 95, मूल PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=25",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बजट प्राक्कलन और स्थापना अनुसूची 15 जनवरी से पहले तैयार की जानी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q096",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 96,
+      "question_text_hi": "राजस्थान नगरपालिका अधिनियम, 2009 के अंतर्गत पशु या पक्षी के अभिग्रहण के बाद उसका दावा करने वाला व्यक्ति नगरपालिका द्वारा किए गए व्यय का भुगतान करके उसे कितने समय के भीतर छुड़ा सकता है?",
+      "question_text_en": "After seizure of an animal or bird under the Rajasthan Municipalities Act, 2009, within what period may a claimant get it released by paying the expenses incurred by the municipality?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "14 दिन"
+        },
+        {
+          "key": "2",
+          "text": "30 दिन"
+        },
+        {
+          "key": "3",
+          "text": "7 दिन"
+        },
+        {
+          "key": "4",
+          "text": "10 दिन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "14 days"
+        },
+        {
+          "key": "2",
+          "text": "30 days"
+        },
+        {
+          "key": "3",
+          "text": "7 days"
+        },
+        {
+          "key": "4",
+          "text": "10 days"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 7 दिन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 96",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 96, मूल PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=25",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अभिग्रहण किए गए पशु या पक्षी को नगरपालिका द्वारा किए गए व्यय का भुगतान कर सात दिन के भीतर छुड़ाया जा सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q097",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 97,
+      "question_text_hi": "राजस्थान नगरपालिका (समितियों की शक्तियाँ, कर्तव्य और कृत्य) नियम, 2009 में निरसन और व्यावृत्ति का प्रावधान किस नियम में है?",
+      "question_text_en": "Under which Rule of the Rajasthan Municipalities (Powers, Duty and Functions of Committees) Rules, 2009 are repeal and saving provisions laid down?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नियम 5"
+        },
+        {
+          "key": "2",
+          "text": "नियम 8"
+        },
+        {
+          "key": "3",
+          "text": "नियम 7"
+        },
+        {
+          "key": "4",
+          "text": "नियम 6"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rule 5"
+        },
+        {
+          "key": "2",
+          "text": "Rule 8"
+        },
+        {
+          "key": "3",
+          "text": "Rule 7"
+        },
+        {
+          "key": "4",
+          "text": "Rule 6"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नियम 6",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 97",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 97, मूल PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=26",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 4 बताती है। निरसन और व्यावृत्ति का प्रावधान नियम 6 में है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q098",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 98,
+      "question_text_hi": "राजस्थान नगरपालिका अधिनियम, 2009 के अंतर्गत किसी नगरपालिका के क्षेत्र की घोषणा करने की शक्ति किसमें निहित है?",
+      "question_text_en": "Under the Rajasthan Municipalities Act, 2009, in whom is the power to declare the area of a municipality vested?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जिला कलेक्टर"
+        },
+        {
+          "key": "2",
+          "text": "राज्य सरकार"
+        },
+        {
+          "key": "3",
+          "text": "केंद्र सरकार"
+        },
+        {
+          "key": "4",
+          "text": "जिला परिषद"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "District Collector"
+        },
+        {
+          "key": "2",
+          "text": "State Government"
+        },
+        {
+          "key": "3",
+          "text": "Central Government"
+        },
+        {
+          "key": "4",
+          "text": "Zila Parishad"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राज्य सरकार",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 98",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 98, मूल PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=26",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "नगरपालिका क्षेत्र की घोषणा करने की शक्ति राज्य सरकार में निहित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q099",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 99,
+      "question_text_hi": "राजस्थान नगरपालिका अधिनियम, 2009 के अंतर्गत कोई सदस्य अपनी सदस्यता से त्यागपत्र लिखित सूचना देकर किसे दे सकता है?",
+      "question_text_en": "Under the Rajasthan Municipalities Act, 2009, to whom may a member submit written notice of resignation from membership?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अध्यक्ष"
+        },
+        {
+          "key": "2",
+          "text": "आयुक्त"
+        },
+        {
+          "key": "3",
+          "text": "उपाध्यक्ष"
+        },
+        {
+          "key": "4",
+          "text": "जिला कलेक्टर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chairperson"
+        },
+        {
+          "key": "2",
+          "text": "Commissioner"
+        },
+        {
+          "key": "3",
+          "text": "Vice-Chairperson"
+        },
+        {
+          "key": "4",
+          "text": "District Collector"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अध्यक्ष",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 99",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 99, मूल PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=26",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सदस्यता से त्यागपत्र की लिखित सूचना अध्यक्ष को दी जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q100",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "राजस्थान नगरपालिका अधिनियम, 2009 एवं नगरीय स्वशासन",
+      "question_number": 100,
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और सही कूट चुनिए। सूची-I: (A) प्रथम अनुसूची, (B) द्वितीय अनुसूची, (C) चतुर्थ अनुसूची, (D) षष्ठ अनुसूची। सूची-II: (i) धारा 117, (ii) धारा 133(4), (iii) धारा 108(b), (iv) धारा 130।",
+      "question_text_en": "Match List I with List II and select the correct code. List I: (A) First Schedule, (B) Second Schedule, (C) Fourth Schedule, (D) Sixth Schedule. List II: (i) Section 117, (ii) Section 133(4), (iii) Section 108(b), (iv) Section 130.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(i), (B)-(iii), (C)-(ii), (D)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(ii), (C)-(iii), (D)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(i), (B)-(iii), (C)-(ii), (D)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(ii), (C)-(iii), (D)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रथम अनुसूची–धारा 108(b), द्वितीय–धारा 117, चतुर्थ–धारा 130, षष्ठ–धारा 133(4)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 100",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 100, मूल PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=26",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 देती है। सही मिलान है: प्रथम अनुसूची–धारा 108(b), द्वितीय अनुसूची–धारा 117, चतुर्थ अनुसूची–धारा 130 तथा षष्ठ अनुसूची–धारा 133(4)।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
