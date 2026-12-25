@@ -66,6 +66,11 @@
             {
               "label": "गुर्जर-प्रतिहार वंश",
               "concept_id": "catalog.rajasthan_history_major_dynasties_gurjara_pratihara"
+            },
+            {
+              "label": "शासक एवं राजवंशों का मिलान",
+              "concept_id": "catalog.rajasthan_history_major_dynasties_rulers_and_dynastic_lineages",
+              "description": "राजस्थान के प्रमुख शासकों का उनके राजवंशों से संबंध और वंशावली-आधारित मिलान।"
             }
           ]
         },
