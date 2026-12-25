@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2406 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2425 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2406));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2387));
+    expect(items, hasLength(2425));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2425));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3013,6 +3013,86 @@ void main() {
     expect(sr28[6].answerInHindi, 'विकल्प 3 — टंगस्टन — जामसर');
     expect(sr28[7].answerInHindi, 'विकल्प 1 — भारतीय कृषि बीमा कम्पनी');
     expect(sr28.last.answerInHindi, 'विकल्प 1 — सूचना प्रौद्योगिकी एवं संचार विभाग');
+  });
+
+
+  test('SR-29 Q1-Q10 are page-image matched Rajasthan GK candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr29 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-29-Q') &&
+      item.questionNumber >= 1 && item.questionNumber <= 10).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{1:2,2:3,3:2,4:3,5:3,6:3,7:4,8:1,9:2,10:4};
+    expect(sr29, hasLength(10));
+    expect(sr29.map((item)=>item.questionNumber).toList(), <int>[1,2,3,4,5,6,7,8,9,10]);
+    for(final item in sr29) {
+      expect(item.examName, 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others');
+      expect(item.examDate, '2025-03-23');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-29 — RPSC Revenue Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.pdfPage, item.questionNumber <= 5 ? 2 : 3);
+    }
+    expect(sr29.first.answerInHindi, 'विकल्प 2 — (A) और (B)');
+    expect(sr29[1].answerInHindi, 'विकल्प 3 — बीकानेर किसान आंदोलन');
+    expect(sr29[2].conceptId, 'catalog.rajasthan_history_major_dynasties_rulers_and_dynastic_lineages');
+    expect(sr29[2].answerInHindi, contains('बाउक–प्रतिहार'));
+    expect(sr29[3].answerInHindi, 'विकल्प 3 — जेम्स टॉड');
+    expect(sr29[4].answerInHindi, 'विकल्प 3 — रणथम्भौर');
+    expect(sr29[6].answerInHindi, contains('अलगोजा, सतारा और नड़'));
+    expect(sr29.last.answerInHindi, 'विकल्प 4 — राम मनोहर लोहिया');
+  });
+
+  test('SR-29 Q11-Q19 are page-image matched Rajasthan GK candidates with RPSC final-key answers', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr29 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-29-Q') &&
+      item.questionNumber >= 11 && item.questionNumber <= 19).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{11:1,12:4,13:3,14:1,15:2,16:1,17:2,18:2,19:3};
+    expect(sr29, hasLength(9));
+    expect(sr29.map((item)=>item.questionNumber).toList(), <int>[11,12,13,14,15,16,17,18,19]);
+    for(final item in sr29) {
+      expect(item.examName, 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others');
+      expect(item.examDate, '2025-03-23');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-29 — RPSC Revenue Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.pdfPage, item.questionNumber <= 15 ? 4 : 5);
+    }
+    expect(sr29.first.answerInHindi, 'विकल्प 1 — किशनगढ़');
+    expect(sr29[1].answerInHindi, 'विकल्प 4 — कोटा');
+    expect(sr29[2].answerInHindi, 'विकल्प 3 — केवल (D)');
+    expect(sr29[3].answerInHindi, contains('सही नहीं है'));
+    expect(sr29[4].answerInHindi, 'विकल्प 2 — सुल्तान खाँ');
+    expect(sr29[5].answerInHindi, 'विकल्प 1 — (B) और (C)');
+    expect(sr29[6].answerInHindi, 'विकल्प 2 — (A), (B) और (C) सभी');
+    expect(sr29[7].answerInHindi, 'विकल्प 2 — (A), (B) और (C) सभी');
+    expect(sr29.last.answerInHindi, contains('आहड़'));
   });
 
 }
