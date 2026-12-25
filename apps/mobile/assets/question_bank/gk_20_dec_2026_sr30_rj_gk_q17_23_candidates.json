@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-30 Q17-Q23: source-page-matched Rajasthan GK/GS candidates from Senior Teacher (Secondary Education Department) Competitive Exam 2022, GK Group-B, booklet STB-22. Includes Hindi and English stems, four options, RPSC official final-key answer, Hindi explanation, exact PDF page and canonical topic/subtopic. Review-only.",
+  "candidate_count": 7,
+  "source_question_count": 7,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Original PDF page images inspected. Official RPSC final answer key published 29-02-2024. Q10 and Q16 are general Indian constitutional topics and are deferred to Indian GK priority stage. Q11, Q12 and Q24 have '*' in the official final key and are preserved separately, not converted into answerable MCQs. All valid candidates require independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-30",
+    "file_name": "30. gk.pdf",
+    "sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+    "pdf_pages": 24,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+    "exam_date": "2023-07-30",
+    "booklet_code": "STB-22",
+    "paper_code": "OB",
+    "total_questions": 100,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q017",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_presidents_rule",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राजस्थान में राष्ट्रपति शासन",
+      "question_number": 17,
+      "question_text_hi": "राजस्थान में किन वर्षों में राष्ट्रपति शासन लागू रहा?",
+      "question_text_en": "During which years was President’s Rule in force in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1967, 1977, 1980, 1992"
+        },
+        {
+          "key": "2",
+          "text": "1967, 1978, 1981, 1992"
+        },
+        {
+          "key": "3",
+          "text": "1967, 1977, 1980, 1993"
+        },
+        {
+          "key": "4",
+          "text": "1967, 1979, 1981, 1993"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1967, 1977, 1980, 1992"
+        },
+        {
+          "key": "2",
+          "text": "1967, 1978, 1981, 1992"
+        },
+        {
+          "key": "3",
+          "text": "1967, 1977, 1980, 1993"
+        },
+        {
+          "key": "4",
+          "text": "1967, 1979, 1981, 1993"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 1967, 1977, 1980 और 1992",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 17",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 17, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम कुंजी विकल्प 1 देती है। राजस्थान में राष्ट्रपति शासन लागू होने के वर्ष 1967, 1977, 1980 और 1992 हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q018",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राज्य विधानमंडल",
+      "question_number": 18,
+      "question_text_hi": "राजस्थान विधानसभा के प्रथम आम चुनाव में कांग्रेस के बाद सर्वाधिक सीटें किस राजनीतिक दल ने प्राप्त की थीं?",
+      "question_text_en": "In the first General Elections to the Rajasthan Legislative Assembly, which political party secured the most seats after the Congress?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारतीय जनसंघ"
+        },
+        {
+          "key": "2",
+          "text": "हिन्दू महासभा"
+        },
+        {
+          "key": "3",
+          "text": "भारतीय जनता पार्टी"
+        },
+        {
+          "key": "4",
+          "text": "राम राज्य परिषद"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bharatiya Jana Sangh"
+        },
+        {
+          "key": "2",
+          "text": "Hindu Mahasabha"
+        },
+        {
+          "key": "3",
+          "text": "Bharatiya Janata Party"
+        },
+        {
+          "key": "4",
+          "text": "Ram Rajya Parishad"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राम राज्य परिषद",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 18",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 18, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान विधानसभा के प्रथम आम चुनाव में कांग्रेस के बाद सर्वाधिक सीटें राम राज्य परिषद ने प्राप्त की थीं। इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q019",
+      "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_jan_abhiyog_nivaran_samiti",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राजस्थान के राज्य स्तरीय संस्थान",
+      "canonical_subtopic": "जन-अभियोग निराकरण समिति",
+      "question_number": 19,
+      "question_text_hi": "हाल ही में राज्य स्तरीय जन-अभियोग निराकरण समिति, राजस्थान का सदस्य किस राज्यसभा सांसद को नामित किया गया?",
+      "question_text_en": "Which Rajya Sabha Member was recently nominated as a member of Rajasthan’s State-level Jan Abhiyog Nirakaran Samiti?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रणदीप सुरजेवाला"
+        },
+        {
+          "key": "2",
+          "text": "प्रमोद तिवारी"
+        },
+        {
+          "key": "3",
+          "text": "नीरज डांगी"
+        },
+        {
+          "key": "4",
+          "text": "मुकुल वासनिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Randeep Surjewala"
+        },
+        {
+          "key": "2",
+          "text": "Pramod Tiwari"
+        },
+        {
+          "key": "3",
+          "text": "Neeraj Dangi"
+        },
+        {
+          "key": "4",
+          "text": "Mukul Wasnik"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — नीरज डांगी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 19",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 19, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 3 बताती है। राज्यसभा सांसद नीरज डांगी को राज्य स्तरीय जन-अभियोग निराकरण समिति का सदस्य नामित किया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q020",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_urban_green_lungs",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "शहरी हरित क्षेत्र एवं ग्रीन लंग्स",
+      "question_number": 20,
+      "question_text_hi": "वर्ष 2023 में राजस्थान के मुख्यमंत्री ने राज्य के कितने शहरों में ‘ग्रीन लंग्स’ विकसित करने की घोषणा की?",
+      "question_text_en": "In how many cities of Rajasthan did the Chief Minister announce development of ‘Green Lungs’ in 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "4"
+        },
+        {
+          "key": "2",
+          "text": "13"
+        },
+        {
+          "key": "3",
+          "text": "2"
+        },
+        {
+          "key": "4",
+          "text": "15"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "4"
+        },
+        {
+          "key": "2",
+          "text": "13"
+        },
+        {
+          "key": "3",
+          "text": "2"
+        },
+        {
+          "key": "4",
+          "text": "15"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 13 शहर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 20",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 20, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "वर्ष 2023 में राजस्थान में 13 शहरों के निकट वन-क्षेत्रों को ‘ग्रीन लंग्स’ के रूप में विकसित करने की घोषणा की गई थी। इसका उद्देश्य शहरी निवासियों को हरित खुले स्थान उपलब्ध कराना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q021",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "पंचायती राज",
+      "question_number": 21,
+      "question_text_hi": "पंचायती राज विभाग के अनुसार राजस्थान के प्रत्येक जिले में औसतन कितनी ग्राम पंचायतें हैं?",
+      "question_text_en": "According to the Panchayati Raj Department, how many Gram Panchayats are there on average in each district of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "340"
+        },
+        {
+          "key": "2",
+          "text": "341"
+        },
+        {
+          "key": "3",
+          "text": "342"
+        },
+        {
+          "key": "4",
+          "text": "343"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "340"
+        },
+        {
+          "key": "2",
+          "text": "341"
+        },
+        {
+          "key": "3",
+          "text": "342"
+        },
+        {
+          "key": "4",
+          "text": "343"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 342 ग्राम पंचायतें",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 21",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 21, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "विभागीय आँकड़ों के आधार पर 33 जिलों में 11,283 ग्राम पंचायतों का औसत लगभग 342 ग्राम पंचायत प्रति जिला बनता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q022",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "कृषि एवं पशुपालक कल्याण योजनाएँ",
+      "question_number": 22,
+      "question_text_hi": "मुख्यमंत्री कामधेनु पशु बीमा योजना, 2023 के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following statements is not correct regarding the Mukhyamantri Kamdhenu Pashu Bima Yojana, 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "20 लाख से अधिक पशुपालकों को लाभ मिलने की उम्मीद है।"
+        },
+        {
+          "key": "2",
+          "text": "राज्य बजट 2023–24 में ₹750 करोड़ का प्रावधान किया गया।"
+        },
+        {
+          "key": "3",
+          "text": "प्रत्येक पशु के लिए अधिकतम बीमा राशि ₹40,000 है।"
+        },
+        {
+          "key": "4",
+          "text": "₹8 लाख से अधिक वार्षिक आय वाले पशुपालक को प्रति पशु प्रति वर्ष अधिकतम ₹500 प्रीमियम देना होगा।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "More than 20 lakh cattle rearers are expected to benefit."
+        },
+        {
+          "key": "2",
+          "text": "An allocation of ₹750 crore was made in the State Budget 2023–24."
+        },
+        {
+          "key": "3",
+          "text": "The maximum insurance amount for each animal is ₹40,000."
+        },
+        {
+          "key": "4",
+          "text": "A livestock farmer with annual income above ₹8 lakh must pay a maximum premium of ₹500 per animal per year."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ₹8 लाख से अधिक आय वाले पशुपालक द्वारा प्रति पशु ₹500 वार्षिक प्रीमियम देने वाला कथन",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 22",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 22, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 निर्धारित करती है। योजना के पात्रता एवं प्रीमियम संबंधी नियमों को देखते हुए आय-सीमा से ऊपर ₹500 प्रति पशु वार्षिक प्रीमियम वाला कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q023",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industry_awards_and_recognition",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक पुरस्कार एवं विभागीय सम्मान",
+      "question_number": 23,
+      "question_text_hi": "26 जून 2023 को नई दिल्ली में आयोजित ‘बायर सेलर गौरव सम्मान’ में राजस्थान के उद्योग एवं वाणिज्य विभाग को भारत सरकार द्वारा कौन-सा पुरस्कार दिया गया?",
+      "question_text_en": "Which award was given by the Government of India to the Industries and Commerce Department of Rajasthan at the Buyer-Seller Gaurav Samman held in New Delhi on 26 June 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "JAM Excellence"
+        },
+        {
+          "key": "2",
+          "text": "Industrial Star"
+        },
+        {
+          "key": "3",
+          "text": "Pride of Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "RAJSHREE"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "JAM Excellence"
+        },
+        {
+          "key": "2",
+          "text": "Industrial Star"
+        },
+        {
+          "key": "3",
+          "text": "Pride of Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "RAJSHREE"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — JAM Excellence",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 23",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 23, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "उद्योग एवं वाणिज्य विभाग, राजस्थान को 26 जून 2023 के बायर-सेलर गौरव सम्मान में JAM Excellence पुरस्कार मिला था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    }
+  ]
+}
