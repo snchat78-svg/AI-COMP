@@ -1,3 +1,17 @@
+## 2026-12-25 — SR-26 Q1–Q50 Previous Paper import
+
+- Verified source identity: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan Paper-III, PAS-24, exam 08-09-2024, 100 questions. Official RPSC MODEL key issued 22-10-2024; final key reconciliation not established.
+- Added 50 sequential page-matched Hindi review-only candidate rows, in five ten-question assets Q1–10, Q11–20, Q21–30, Q31–40 and Q41–50. All use unique SR-26 question IDs, four substantive Hindi choices, source English text/options, Hindi answer/explanation, exact paper/page reference, source SHA-256, model-key provenance and existing canonical topic/subtopic.
+- Local Previous Paper aggregate expectation = **2,279**. Data preflight verified 50 rows, 50 distinct IDs, four Hindi and English options each, non-empty Hindi explanations, explicit SR-26 reference on every item, and no unresolved concept IDs.
+- Q11 flagged for an answer-source disagreement; model-key answer retained as review candidate only. Q49 explanation correctly references 30-day compensation payment under Rajasthan Guaranteed Delivery of Public Services Rules 2011 rule 16(1).
+- Machine-readable 100-question tracker: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR26_QUESTION_TRACKER.csv`; Q1–Q50 imported to the local candidate bank; Q51–Q100 still pending.
+- Backend run [#51734418672](https://github.com/snchat78-svg/AI-COMP/actions/runs/51734418672) on the prior Q1–Q40 main SHA: **790 passed, 14 warnings**, API image build passed. Q41–Q50 exact-HEAD Backend [#51734692822](https://github.com/snchat78-svg/AI-COMP/actions/runs/51734692822) and Flutter [#51734692831](https://github.com/snchat78-svg/AI-COMP/actions/runs/51734692831) were in progress at the previous status check; no new APK is claimed. Firebase distributable gate is skipped.
+- All candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No live DB, migration, seed, verified-history, learner Previous Exam or Quiz promotion. Rajasthan one-liner coverage totals unchanged.
+
+**EXACT NEXT ACTION:** continue **SR-26 Q51–Q60**, using original PDF page images and official answer-key alignment. Finish Q51–Q100 before moving to SR-27.
+
+---
+
 ## 2026-12-25 — SR-26 Q1–Q30 import, tracker and handoff
 
 - Source identity verified from cover: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24, 08-09-2024, 100 questions.
