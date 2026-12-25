@@ -1,3 +1,17 @@
+## 2026-12-25 — Stage 2 Indian/World GK: SR-30 completed (29 candidates)
+
+- Paper: **Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)**; exam date 30-07-2023; booklet STB-22; paper code OB; source `docs/sources/30. gk.pdf`; SHA-256 `6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c`.
+- Official RPSC final answer key published 29-02-2024: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf. Question transcription and Hindi/English choices cross-checked against the uploaded OCR text and independent question/explanation page: https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b.
+- Added **29 Indian/World GK candidates**: Q10, Q16, Q29–Q32, Q34–Q48, Q50–Q57. Each record contains Hindi and English stem, four Hindi and English options, official final-key answer option, Hindi explanation, canonical Indian subject/topic mapping, source PDF page and answer-key provenance.
+- Q49 was officially deleted by RPSC and is not in the deferred queue; Q11 and Q12 were already deleted and excluded in the earlier paper pass. No deleted question has been reintroduced.
+- Flutter asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_indian_world_gk_q10_57_candidates.json`; registered in `pubspec.yaml`, wired into `LocalPreviousPaperCandidates`, covered by a regression test and the SR-30 tracker rows updated from deferred to `CANDIDATE_ADDED`. Expected bundled review-only candidate count increased **2,673 → 2,702**.
+- All 29 remain `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`. No live database write or learner-facing publication. Original PDF page-image visual QA and independent proofreading are still pending; regression test has been authored but CI outcome is not yet confirmed.
+- This batch is complete; the next chronological unfinished Indian/World GK queue is **SR-29** (30 questions). Other known deferred batches remain: SR-31 (6), SR-32 (4), SR-33 (12), SR-34 (34), SR-35 (30). Do not repeat the 29 SR-30 items.
+
+**NEXT:** process SR-29 Indian/World GK questions Q43, Q45, Q47, Q51, Q53, Q55–Q63, Q66, Q71–Q80, Q111–Q113, Q117–Q118 and Q120. Verify every exact question and four options against the original paper; use the official 22-07-2025 final-key option. Then continue SR-31 → SR-32 → SR-33 → SR-34 → SR-35. Only after Indian/World GK is complete proceed Hindi → English → Mathematics → Science.
+
+---
+
 ## 2026-12-25 — SR-35 Rajasthan GK/GS priority intake completed (45 candidates)
 
 - Source: `docs/sources/35. gk.pdf`; SHA-256 `c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f`; 24 PDF pages. Verified exam: **Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A)**, held **30-07-2023** (re-exam); booklet `STA-22`, paper code `OA`, 100 questions.
