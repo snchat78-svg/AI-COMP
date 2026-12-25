@@ -1,3 +1,19 @@
+## 2026-12-25 — SR-27 Q21–Q30 added; contiguous candidate coverage Q1–Q30
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q21_30_candidates.json` with ten page-image-matched Hindi question appearances. Q21–Q25 original PDF p.6; Q26–Q30 p.7.
+- RPSC official final key option sequence Q21–Q30: **1,4,4,2,2,1,1,3,2,1**.
+- Topic/subtopic mapping: agro-climatic regions, RIICO agro-food parks, Rajasthan soils, regional highlands/plains, forest cover, environmental effects of mining, Yuva Sambal unemployment allowance, DPAP planning, sugar industry localisation, and metallic minerals.
+- Extended existing offline taxonomy with `catalog.rajasthan_geography_location_and_physical_features_regional_highlands_plains` for the question’s regional terrain pairs (Nagaur Highlands, Nehad, Nali and other regional landforms); this avoids assigning Q24 to an unrelated chapter.
+- Q21 is explicitly flagged: its original stem describes sesame as a Rabi crop although sesame is normally a Kharif crop. The official final-key answer is preserved; do not remove the review flag or silently rewrite the source wording.
+- Registered Q21–Q30 in `pubspec.yaml` and offline `LocalPreviousPaperCandidates`; regression test added for sequence, final-key numbers, 4 Hindi/English options, page location, subject/topic/subtopic IDs, and candidate-only/no-live-write status. Tracker updated through Q30.
+- Commit IDs: taxonomy `fe8df245ab43ebcdc7c6c1923895d19b54c1db92`; asset `d03c21b752d8ed128d7d436b60f8ae36df77d736`; pubspec `8eba2626a0fd7370972cf9ce622267e117da233f`; loader `e5c89b30c684f61991067f778976f90febfff43c`; regression test `f71cedda6996de26021775f39039d5d4a1bab5d2`; tracker `17718f850399feb39ef048bd557b2001083264e3`.
+- All Q21–Q30 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. No live database, migration, seed, or student-facing previous-exam/quiz import has occurred.
+- SR-27 contiguous candidate range: **Q1–Q30 of 150**. SR-26 remains candidate extraction complete Q1–Q100.
+
+**EXACT NEXT ACTION:** SR-27 Q31–Q40 from original paper PDF pages 7–9; continue sequentially, using the 01-04-2025 RPSC final key and page image comparison.
+
+---
+
 ## 2026-12-25 — SR-27 Q11–Q20 added; contiguous candidate coverage Q1–Q20
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q11_20_candidates.json` with ten source-page-matched question appearances: Q11–Q13 original PDF p.4; Q14–Q19 p.5; Q20 p.6.
