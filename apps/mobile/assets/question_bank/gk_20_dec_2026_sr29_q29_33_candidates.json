@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 Q29-Q33: source-page-matched Rajasthan GK/GS Previous Paper candidates from RPSC Revenue Officer Grade-II & Executive Officer Grade-IV Re-Exam 2022, booklet ORE-25. Four substantive Hindi/English options, final-key answers, Hindi explanations, original PDF page references and canonical topic/subtopic mappings. Review-only.",
+  "candidate_count": 5,
+  "source_question_count": 5,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q29-Q33 appear on original PDF p.8. All answers use the RPSC official final answer key published 22-07-2025. Each record remains review-only pending independent proofreading.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q029",
+      "concept_id": "catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "महत्वपूर्ण पर्यटन स्थल",
+      "canonical_subtopic": "जिलावार पर्यटन स्थल",
+      "question_number": 29,
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और सही कूट चुनिए। सूची-I (पर्यटन स्थल): (A) बाला किला, (B) देलवाड़ा मंदिर, (C) स्वर्ण कोठी, (D) चौरासी खम्भों की छतरी। सूची-II (अवस्थिति): (i) माउंट आबू, (ii) टोंक, (iii) बूंदी, (iv) अलवर।",
+      "question_text_en": "Match List I with List II and select the correct code. List I (Tourist Place): (A) Bala Fort, (B) Delwara Temple, (C) Swarn Kothi, (D) Chaurasi-Khambon-ki-Chhatri. List II (Location): (i) Mount Abu, (ii) Tonk, (iii) Bundi, (iv) Alwar.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बाला किला–अलवर, देलवाड़ा मंदिर–माउंट आबू, स्वर्ण कोठी–टोंक, चौरासी खम्भों की छतरी–बूंदी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 29",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 29, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही मिलान है: बाला किला–अलवर, देलवाड़ा मंदिर–माउंट आबू, स्वर्ण कोठी–टोंक और चौरासी खम्भों की छतरी–बूंदी। यह विकल्प 3 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q030",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_major_irrigation_projects",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "प्रमुख सिंचाई परियोजनाएँ",
+      "question_number": 30,
+      "question_text_hi": "निम्नलिखित में से कौन-से स्थान सिद्धमुख परियोजना से सिंचित हैं?",
+      "question_text_en": "Which of the following places receive irrigation from the Siddhamukh Project?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सुमेरपुर एवं एरिनपुरा"
+        },
+        {
+          "key": "2",
+          "text": "धरियावाड़ एवं सलूम्बर"
+        },
+        {
+          "key": "3",
+          "text": "राजगढ़ एवं तारानगर"
+        },
+        {
+          "key": "4",
+          "text": "केकड़ी एवं सरवाड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sumerpur and Arinpura"
+        },
+        {
+          "key": "2",
+          "text": "Dhariyawad and Salumber"
+        },
+        {
+          "key": "3",
+          "text": "Rajgarh and Taranagar"
+        },
+        {
+          "key": "4",
+          "text": "Kekri and Sarwar"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राजगढ़ एवं तारानगर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 30",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 30, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 3 देती है। सिद्धमुख परियोजना से राजगढ़ और तारानगर क्षेत्र सिंचित होते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q031",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
+      "question_number": 31,
+      "question_text_hi": "निम्नलिखित में से अरावली की उस चोटी का चयन कीजिए, जो कमलनाथ से ऊँची तथा अचलगढ़ से नीची है।",
+      "question_text_en": "Select the Aravalli peak that is higher than Kamalnath and lower than Achalgarh.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सिरावास"
+        },
+        {
+          "key": "2",
+          "text": "लीलागढ़"
+        },
+        {
+          "key": "3",
+          "text": "रघुनाथगढ़"
+        },
+        {
+          "key": "4",
+          "text": "सज्जनगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sirawas"
+        },
+        {
+          "key": "2",
+          "text": "Lilagarh"
+        },
+        {
+          "key": "3",
+          "text": "Raghunathgarh"
+        },
+        {
+          "key": "4",
+          "text": "Sajjangarh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — रघुनाथगढ़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 31",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 31, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दिए गए विकल्पों में रघुनाथगढ़ की ऊँचाई कमलनाथ से अधिक और अचलगढ़ से कम है। RPSC की अंतिम कुंजी विकल्प 3 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q032",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "question_number": 32,
+      "question_text_hi": "भारत वन स्थिति रिपोर्ट–2021 के अनुसार, वर्ष 2019–2021 के आकलन में निम्नलिखित में से किन जिलों के समूह के वनावरण में ऋणात्मक परिवर्तन हुआ?",
+      "question_text_en": "As per the India State of Forest Report 2021, which group of districts witnessed a negative change in forest cover in the 2019–2021 assessment?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जालौर तथा अजमेर"
+        },
+        {
+          "key": "2",
+          "text": "करौली तथा जालौर"
+        },
+        {
+          "key": "3",
+          "text": "करौली तथा बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "जालौर तथा नागौर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jalore and Ajmer"
+        },
+        {
+          "key": "2",
+          "text": "Karauli and Jalore"
+        },
+        {
+          "key": "3",
+          "text": "Karauli and Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Jalore and Nagaur"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — करौली तथा जालौर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 32",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 32, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 देती है। प्रश्न में ISFR-2021 के 2019–2021 आकलन में वनावरण में नकारात्मक परिवर्तन वाले जिलों का युग्म पूछा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q033",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 33,
+      "question_text_hi": "2011 में राजस्थान में ग्रामीण एवं नगरीय पुरुष साक्षरता दर क्रमशः कितनी थी?",
+      "question_text_en": "What were the rural and urban male literacy rates of Rajasthan, respectively, in 2011?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "76.2% और 87.9%"
+        },
+        {
+          "key": "2",
+          "text": "87.9% और 77.7%"
+        },
+        {
+          "key": "3",
+          "text": "77.9% और 85.2%"
+        },
+        {
+          "key": "4",
+          "text": "75.1% और 79.7%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "76.2% and 87.9%"
+        },
+        {
+          "key": "2",
+          "text": "87.9% and 77.7%"
+        },
+        {
+          "key": "3",
+          "text": "77.9% and 85.2%"
+        },
+        {
+          "key": "4",
+          "text": "75.1% and 79.7%"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 76.2% और 87.9%",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 33",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 33, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "2011 की जनगणना के अनुसार राजस्थान की पुरुष साक्षरता दर ग्रामीण क्षेत्रों में 76.2% और नगरीय क्षेत्रों में 87.9% थी। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
