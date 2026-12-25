@@ -1,3 +1,16 @@
+## 2026-12-25 — Stage 2 Indian/World GK: SR-32 completed (4 candidates)
+
+- Source: `docs/sources/32. gk.pdf`; SHA-256 `74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01`; 32 PDF pages. Exam: **Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject**, date **16-06-2023**, 150 questions.
+- Official RPSC final answer key published **24-06-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf.
+- Added all **4 deferred Indian/World GK questions: Q27, Q30, Q31, Q32**. Their topics are Saudi Arabia–India undersea grid link proposal, BIS Learning Science via Standards, WHO malaria-free certification of Azerbaijan/Tajikistan, and APEDA's International Food & Drink Exhibition in London.
+- All four have Hindi/English stems, four Hindi/English options, final-key answer, Hindi explanation, existing Indian/international topic mapping and exact PDF page provenance. Supporting source cross-checks: BIS/PIB 22-03-2023 https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1909598&lang=2&reg=48; WHO 29-03-2023 https://www.who.int/news/item/29-03-2023-who-certifies-azerbaijan-and-tajikistan-as-malaria-free; APEDA/PIB 23-03-2023 https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1910067&lang=2&reg=48. India's proposed Saudi Arabia interconnection is described as a proposal, not a completed cable link.
+- Asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr32_indian_world_gk_q27_32_candidates.json`; registered in `pubspec.yaml`, loaded in `LocalPreviousPaperCandidates`, covered by regression test and reflected in 150-question tracker. Expected bundle count **2,738 → 2,742**.
+- Four tracker rows marked candidate review-only. Remaining SR-32 Indian/World GK deferred count: zero. All four remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; original page-image visual QA remains pending and there has been no learner-facing publication.
+ 
+**NEXT:** continue stage 2 with **SR-33** (12 deferred Indian/World GK questions), then SR-34 (34) and SR-35 (30). Do not reprocess SR-32 Q27 or Q30–Q32 or any previously completed Rajasthan GK. After the stage-2 sweep, continue Hindi → English → Mathematics → Science.
+
+---
+
 ## 2026-12-25 — Stage 2 Indian/World GK: SR-31 completed (6 candidates)
 
 - Source: `docs/sources/31. gk.pdf`; SHA-256 `117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135`; 32 pages. Exam: **Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022**, exam date **27-06-2023**, paper code 00, booklet OSF-32, 150 questions.
