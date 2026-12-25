@@ -1415,6 +1415,11 @@
               "label": "अभावग्रस्त गाँव एवं सूखा राहत",
               "concept_id": "catalog.rajasthan_economy_planning_and_development_destitute_villages_and_drought_relief",
               "description": "अभावग्रस्त गाँवों की अधिसूचना, सूखा राहत एवं ग्रामीण संकट सहायता।"
+            },
+            {
+              "label": "DAY-NULM एवं शहरी महिला स्वयं सहायता समूह",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_day_nulm_urban_women_self_help_groups",
+              "description": "राजस्थान में दीनदयाल अंत्योदय योजना–राष्ट्रीय शहरी आजीविका मिशन के अंतर्गत शहरी गरीब महिलाओं के स्वयं सहायता समूह, ऋण-सुविधा और आजीविका सशक्तिकरण।"
             }
           ]
         },
