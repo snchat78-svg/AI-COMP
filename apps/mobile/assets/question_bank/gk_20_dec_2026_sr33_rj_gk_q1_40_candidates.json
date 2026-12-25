@@ -1,0 +1,1402 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-33 Rajasthan GK/GS priority candidates from RPSC Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam 2022, GK/GS & Civil Engineering. Readable Rajasthan-specific Q2,Q13,Q15,Q18-Q21,Q23-Q24,Q26,Q32-Q36,Q39-Q40. Indian/world GK and science/technology deferred; uncertain OCR items skipped.",
+  "candidate_count": 17,
+  "source_question_count": 40,
+  "exam_total_question_count": 120,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Added 17 Rajasthan GK/GS candidates. Q3,Q4,Q31 skipped because OCR does not preserve every option/question field confidently; reasons in tracker. Indian/world GK questions deferred to stage 2; computer/science and technology items deferred to the science stage. Other questions Q41-Q120 are engineering subject, held after the user's requested priority sequence. Original page-image visual QA pending.",
+  "source_manifest": {
+    "source_id": "SR-33",
+    "file_name": "33. gk.pdf",
+    "path": "docs/sources/33. gk.pdf",
+    "sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+    "pdf_pages": 16,
+    "total_questions": 120,
+    "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-05-21",
+    "paper_name": "G.K, G.S. & Civil Engg.",
+    "paper_code": "00",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20"
+  },
+  "excluded_questions": [],
+  "skipped_question_numbers": [
+    3,
+    4,
+    31
+  ],
+  "deferred_priority_stage_2_question_numbers": [
+    1,
+    5,
+    14,
+    16,
+    17,
+    22,
+    25,
+    27,
+    28,
+    29,
+    30,
+    37
+  ],
+  "deferred_science_priority_question_numbers": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    38
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q002",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_folk_art_forms",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "राजस्थान की लोककलाएँ",
+      "question_number": 2,
+      "question_text_hi": "कौन-सा स्थान अपने काले-लाल छापों के लिए प्रसिद्ध है, जिनमें मटिया (मिट्टी) रंग की पृष्ठभूमि पर लाल और काले रंग से फूल, पत्तियाँ, पशु और पक्षी बनाए जाते हैं?",
+      "question_text_en": "Which place is famous for its black-red prints in which flowers, leaves, animals and birds are made in red and black on a matia (earthen-colour) base?",
+      "original_question_text_en": "Which place is famous for its black-red prints in which flowers, leaves, animals and birds are made in red and black on a matia (earthen-colour) base?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सांगानेर"
+        },
+        {
+          "key": "2",
+          "text": "कैथून"
+        },
+        {
+          "key": "3",
+          "text": "बगरू"
+        },
+        {
+          "key": "4",
+          "text": "अकोला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sanganer"
+        },
+        {
+          "key": "2",
+          "text": "Kaithoon"
+        },
+        {
+          "key": "3",
+          "text": "Bagru"
+        },
+        {
+          "key": "4",
+          "text": "Akola"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बगरू",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 2",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 2, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बगरू की छपाई में मिट्टी जैसे मटमैले आधार पर लाल और काले रंग से प्राकृतिक आकृतियाँ छापी जाती हैं। राजस्थान की पाठ्यपुस्तक बगरू को इसी विशिष्ट छपाई के लिए प्रसिद्ध बताती है.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=72"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q013",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_indira_gandhi_canal",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "झीलें, बाँध एवं नहरें",
+      "canonical_subtopic": "इंदिरा गांधी नहर",
+      "question_number": 13,
+      "question_text_hi": "इंदिरा गांधी नहर परियोजना की कुल लंबाई लगभग कितनी है?",
+      "question_text_en": "What is the approximate total length of the Indira Gandhi Canal Project?",
+      "original_question_text_en": "What is the approximate total length of the Indira Gandhi Canal Project?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "50 किमी"
+        },
+        {
+          "key": "2",
+          "text": "350 किमी"
+        },
+        {
+          "key": "3",
+          "text": "650 किमी"
+        },
+        {
+          "key": "4",
+          "text": "850 किमी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "50 km"
+        },
+        {
+          "key": "2",
+          "text": "350 km"
+        },
+        {
+          "key": "3",
+          "text": "650 km"
+        },
+        {
+          "key": "4",
+          "text": "850 km"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — लगभग 650 किलोमीटर",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 13",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 13, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "इंदिरा गांधी नहर परियोजना की कुल लंबाई लगभग 649 किलोमीटर मानी जाती है। दिए गए विकल्पों में इसका निकटतम मान 650 किलोमीटर है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q015",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "प्रमुख फसलें",
+      "question_number": 15,
+      "question_text_hi": "हाल की रिपोर्ट के अनुसार, भारत में बाजरा उत्पादन में राजस्थान का कौन-सा स्थान है?",
+      "question_text_en": "According to a recent report, what is Rajasthan’s rank in pearl-millet production in India?",
+      "original_question_text_en": "According to a recent report, what is Rajasthan’s rank in pearl-millet production in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पहला"
+        },
+        {
+          "key": "2",
+          "text": "दूसरा"
+        },
+        {
+          "key": "3",
+          "text": "तीसरा"
+        },
+        {
+          "key": "4",
+          "text": "सातवाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "First"
+        },
+        {
+          "key": "2",
+          "text": "Second"
+        },
+        {
+          "key": "3",
+          "text": "Third"
+        },
+        {
+          "key": "4",
+          "text": "Seventh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पहला",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 15",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 15, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 1 को सही मानती है। राजस्थान देश का प्रमुख बाजरा उत्पादक राज्य है; इस प्रश्न में पूछी गई रैंक प्रथम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q018",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_handicraft_industry",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "हस्तशिल्प उद्योग",
+      "question_number": 18,
+      "question_text_hi": "राजस्थान में हस्तशिल्प के लिए निर्यात उत्कृष्टता के शहर (Town of Export Excellence) के रूप में किसे नामित किया गया है?",
+      "question_text_en": "Which city in Rajasthan has been designated as a Town of Export Excellence for handicrafts?",
+      "original_question_text_en": "Which city in Rajasthan has been designated as a Town of Export Excellence for handicrafts?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाली"
+        },
+        {
+          "key": "2",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "3",
+          "text": "जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "उदयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pali"
+        },
+        {
+          "key": "2",
+          "text": "Bikaner"
+        },
+        {
+          "key": "3",
+          "text": "Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Udaipur"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जयपुर",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 18",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 18, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जयपुर राजस्थान का प्रमुख हस्तशिल्प उत्पादन एवं निर्यात केंद्र है। RPSC की आधिकारिक अंतिम उत्तर-कुंजी इस प्रश्न का सही विकल्प 3, जयपुर, निर्धारित करती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q019",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_cement_industry",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "सीमेंट उद्योग",
+      "question_number": 19,
+      "question_text_hi": "भारत में सफेद सीमेंट बनाने का पहला कारखाना वर्ष 1984 में कहाँ स्थापित किया गया था?",
+      "question_text_en": "Where was the first factory for manufacturing white cement in India established in 1984?",
+      "original_question_text_en": "Where was the first factory for manufacturing white cement in India established in 1984?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केकड़ी (अजमेर)"
+        },
+        {
+          "key": "2",
+          "text": "ब्यावर (अजमेर)"
+        },
+        {
+          "key": "3",
+          "text": "जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "गोटन (नागौर)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kekri (Ajmer)"
+        },
+        {
+          "key": "2",
+          "text": "Beawar (Ajmer)"
+        },
+        {
+          "key": "3",
+          "text": "Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Gotan (Nagaur)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गोटन (नागौर)",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 19",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 19, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "JK Cement के आधिकारिक विवरण के अनुसार भारत की पहली limestone-based white cement facility वर्ष 1984 में राजस्थान के गोटन में शुरू हुई थी।",
+      "supporting_source_urls": [
+        "https://www.jkcement.com/about-us/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q020",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_chambal_river",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "चंबल नदी",
+      "question_number": 20,
+      "question_text_hi": "राजस्थान में निम्नलिखित में से कौन-सी नदी चंबल नदी की सहायक नदी नहीं है?",
+      "question_text_en": "Which of the following rivers in Rajasthan is not a tributary of the Chambal River?",
+      "original_question_text_en": "Which of the following rivers in Rajasthan is not a tributary of the Chambal River?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कालीसिंध"
+        },
+        {
+          "key": "2",
+          "text": "बनास"
+        },
+        {
+          "key": "3",
+          "text": "पार्वती"
+        },
+        {
+          "key": "4",
+          "text": "लूणी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kalisindh"
+        },
+        {
+          "key": "2",
+          "text": "Banas"
+        },
+        {
+          "key": "3",
+          "text": "Parbati"
+        },
+        {
+          "key": "4",
+          "text": "Luni"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लूणी",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 20",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 20, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कालीसिंध, बनास और पार्वती चंबल नदी तंत्र की सहायक नदियाँ हैं। लूणी पश्चिमी राजस्थान की अलग नदी प्रणाली का भाग है और कच्छ के रण की ओर बहती है।",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/Geography.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q021",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राष्ट्रीय उद्यान एवं अभयारण्य",
+      "question_number": 21,
+      "question_text_hi": "कोटा में स्थित कौन-सा संरक्षित क्षेत्र टाइगर रिजर्व के रूप में प्रसिद्ध है?",
+      "question_text_en": "Which protected area situated in Kota is famous as a tiger reserve?",
+      "original_question_text_en": "Which protected area situated in Kota is famous as a tiger reserve?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नाहरगढ़ जैविक उद्यान"
+        },
+        {
+          "key": "2",
+          "text": "माचिया सफारी पार्क"
+        },
+        {
+          "key": "3",
+          "text": "केवलादेव राष्ट्रीय उद्यान"
+        },
+        {
+          "key": "4",
+          "text": "मुकुंदरा रिजर्व पार्क"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nahargarh Biological Park"
+        },
+        {
+          "key": "2",
+          "text": "Machhiya Safari Park"
+        },
+        {
+          "key": "3",
+          "text": "Keoladeo National Park"
+        },
+        {
+          "key": "4",
+          "text": "Mukundara Reserve Park"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मुकुंदरा हिल्स टाइगर रिजर्व",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 21",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 21, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मुकुंदरा हिल्स टाइगर रिजर्व राजस्थान के कोटा क्षेत्र में स्थित है। यह राज्य का महत्वपूर्ण बाघ संरक्षण क्षेत्र है।",
+      "supporting_source_urls": [
+        "https://forest.rajasthan.gov.in/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q023",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_solar_energy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "सौर ऊर्जा",
+      "question_number": 23,
+      "question_text_hi": "राजस्थान में 1 गीगावाट का सौर ऊर्जा संयंत्र स्थापित करने के लिए हाल ही में किस सार्वजनिक उपक्रम ने राज्य सरकार से संपर्क किया था?",
+      "question_text_en": "Which PSU had recently approached the Rajasthan Government to set up a 1 GW solar plant in Rajasthan?",
+      "original_question_text_en": "Which PSU had recently approached the Rajasthan Government to set up a 1 GW solar plant in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एचपीसीएल"
+        },
+        {
+          "key": "2",
+          "text": "ओएनजीसी"
+        },
+        {
+          "key": "3",
+          "text": "आईओसी"
+        },
+        {
+          "key": "4",
+          "text": "एनटीपीसी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "HPCL"
+        },
+        {
+          "key": "2",
+          "text": "ONGC"
+        },
+        {
+          "key": "3",
+          "text": "IOC"
+        },
+        {
+          "key": "4",
+          "text": "NTPC"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ओएनजीसी (ONGC)",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 23",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 23, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अक्टूबर 2022 की रिपोर्ट के अनुसार ऑयल एंड नेचुरल गैस कॉर्पोरेशन (ONGC) ने राजस्थान में 1 GW सौर संयंत्र के लिए राज्य सरकार से भूमि उपलब्ध कराने के संबंध में संपर्क किया था।",
+      "supporting_source_urls": [
+        "https://economictimes.indiatimes.com/industry/renewables/ongc-plans-1-gw-solar-power-plant-in-rajasthan/articleshow/95189688.cms"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q024",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 24,
+      "question_text_hi": "राजस्थान के निम्नलिखित में से किस जिले में जलोढ़ मिट्टी पाई जाती है?",
+      "question_text_en": "In which of the following districts of Rajasthan is alluvial soil found?",
+      "original_question_text_en": "In which of the following districts of Rajasthan is alluvial soil found?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोटा"
+        },
+        {
+          "key": "2",
+          "text": "बूँदी"
+        },
+        {
+          "key": "3",
+          "text": "बाराँ"
+        },
+        {
+          "key": "4",
+          "text": "दौसा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kota"
+        },
+        {
+          "key": "2",
+          "text": "Bundi"
+        },
+        {
+          "key": "3",
+          "text": "Baran"
+        },
+        {
+          "key": "4",
+          "text": "Dausa"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — दौसा",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 24",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 24, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के पूर्वी मैदानी भागों में जलोढ़ मिट्टी के क्षेत्र मिलते हैं। दिए गए विकल्पों में दौसा इस मिट्टी के लिए उपयुक्त जिला है; आधिकारिक अंतिम कुंजी भी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q026",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_metallic_minerals",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "धात्विक खनिज",
+      "question_number": 26,
+      "question_text_hi": "राजस्थान में निम्नलिखित में से किस जिले में ताँबे का सर्वाधिक भंडार (मिलियन टन में) है?",
+      "question_text_en": "Which district of Rajasthan has the highest copper reserves (in million tonnes) among the following?",
+      "original_question_text_en": "Which district of Rajasthan has the highest copper reserves (in million tonnes) among the following?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अलवर"
+        },
+        {
+          "key": "2",
+          "text": "चित्तौड़गढ़"
+        },
+        {
+          "key": "3",
+          "text": "पाली"
+        },
+        {
+          "key": "4",
+          "text": "झुंझुनूँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Chittorgarh"
+        },
+        {
+          "key": "3",
+          "text": "Pali"
+        },
+        {
+          "key": "4",
+          "text": "Jhunjhunu"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — झुंझुनूँ",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 26",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 26, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान खान एवं भूविज्ञान विभाग के अनुसार झुंझुनूँ जिले में खेतड़ी क्षेत्र सहित ताँबे के अनेक बड़े भंडार स्थित हैं। दिए गए विकल्पों में झुंझुनूँ का भंडार सर्वाधिक है।",
+      "supporting_source_urls": [
+        "https://mines.rajasthan.gov.in/dmgcms/page?menuName=U%2FTcLwXbxWrpRTAziIP1YF2XHCB9gDpO&theme=Default"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q032",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_employment_and_skill_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "रोजगार एवं कौशल विकास",
+      "question_number": 32,
+      "question_text_hi": "शहरी क्षेत्रों के फुटपाथ विक्रेताओं और बेरोजगार युवाओं को ₹50,000 तक ब्याज-मुक्त ऋण देने के लिए राजस्थान में कौन-सी योजना शुरू की गई?",
+      "question_text_en": "Which scheme was launched in Rajasthan to provide interest-free loans up to ₹50,000 to street vendors and unemployed youth in urban areas?",
+      "original_question_text_en": "Which scheme was launched in Rajasthan to provide interest-free loans up to ₹50,000 to street vendors and unemployed youth in urban areas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इंदिरा रसोई योजना"
+        },
+        {
+          "key": "2",
+          "text": "इंदिरा गांधी क्रेडिट कार्ड योजना"
+        },
+        {
+          "key": "3",
+          "text": "इंदिरा गांधी रोजगार गारंटी योजना"
+        },
+        {
+          "key": "4",
+          "text": "इंदिरा गांधी शहरी आजीविका मिशन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Indira Rasoi Yojana"
+        },
+        {
+          "key": "2",
+          "text": "Indira Gandhi Credit Card Yojana"
+        },
+        {
+          "key": "3",
+          "text": "Indira Gandhi Employment Guarantee Scheme"
+        },
+        {
+          "key": "4",
+          "text": "Indira Gandhi Urban Livelihood Mission"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — इंदिरा गांधी क्रेडिट कार्ड योजना",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 32",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 32, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "इस योजना का उद्देश्य शहरी क्षेत्रों के छोटे विक्रेताओं और बेरोजगार युवाओं को स्वरोजगार/आजीविका के लिए ₹50,000 तक का ब्याज-मुक्त ऋण उपलब्ध कराना था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q033",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_state_planning",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "राज्य नियोजन",
+      "question_number": 33,
+      "question_text_hi": "इंदिरा रसोई योजना का उद्देश्य प्रतिदिन लगभग कितने लोगों को लाभान्वित करना है?",
+      "question_text_en": "Indira Rasoi Yojana aims to benefit approximately how many people per day?",
+      "original_question_text_en": "Indira Rasoi Yojana aims to benefit approximately how many people per day?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "50,000"
+        },
+        {
+          "key": "2",
+          "text": "2.4 लाख"
+        },
+        {
+          "key": "3",
+          "text": "2.3 लाख"
+        },
+        {
+          "key": "4",
+          "text": "5 लाख"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "50,000"
+        },
+        {
+          "key": "2",
+          "text": "2.4 lakh"
+        },
+        {
+          "key": "3",
+          "text": "2.3 lakh"
+        },
+        {
+          "key": "4",
+          "text": "5 lakh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — लगभग 2.3 लाख लोग प्रतिदिन",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 33",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 33, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 3 देती है। योजना का लक्ष्य राजस्थान में जरूरतमंद लोगों को कम कीमत पर भोजन उपलब्ध कराना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q034",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "मेले एवं त्योहार",
+      "canonical_subtopic": "अन्य प्रमुख मेले",
+      "question_number": 34,
+      "question_text_hi": "करौली जिले में आयोजित कैलादेवी चैत्र मेले को निम्नलिखित में से किस नाम से भी जाना जाता है?",
+      "question_text_en": "The Kaila Devi Chaitra fair held in Karauli district is also known by which of the following names?",
+      "original_question_text_en": "The Kaila Devi Chaitra fair held in Karauli district is also known by which of the following names?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "करणी माता मेला"
+        },
+        {
+          "key": "2",
+          "text": "लक्की मेला"
+        },
+        {
+          "key": "3",
+          "text": "चैनीचेरी मेला"
+        },
+        {
+          "key": "4",
+          "text": "चंद्रभागा मेला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Karni Mata Mela"
+        },
+        {
+          "key": "2",
+          "text": "Lakkhi Mela"
+        },
+        {
+          "key": "3",
+          "text": "Channi Cheri Mela"
+        },
+        {
+          "key": "4",
+          "text": "Chandra Bhaga Mela"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लक्की मेला",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 34",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 34, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कैलादेवी का चैत्र मेला करौली जिले का बड़ा धार्मिक आयोजन है। इसमें बड़ी संख्या में श्रद्धालु आते हैं, इसलिए इसे लक्की मेला भी कहा जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q035",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_major_irrigation_projects",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "प्रमुख सिंचाई परियोजनाएँ",
+      "question_number": 35,
+      "question_text_hi": "पीपलखूंट हाई लेवल कैनाल राजस्थान के किस जिले में सिंचाई की सुविधा प्रदान करेगी?",
+      "question_text_en": "In which district of Rajasthan will the Pipalkhunt High Level Canal provide irrigation facilities?",
+      "original_question_text_en": "In which district of Rajasthan will the Pipalkhunt High Level Canal provide irrigation facilities?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टोंक"
+        },
+        {
+          "key": "2",
+          "text": "बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "प्रतापगढ़"
+        },
+        {
+          "key": "4",
+          "text": "भीलवाड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tonk"
+        },
+        {
+          "key": "2",
+          "text": "Barmer"
+        },
+        {
+          "key": "3",
+          "text": "Pratapgarh"
+        },
+        {
+          "key": "4",
+          "text": "Bhilwara"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — प्रतापगढ़",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 35",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 35, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "पीपलखूंट क्षेत्र प्रतापगढ़ जिले में स्थित है। इस नहर परियोजना का उद्देश्य क्षेत्र में सिंचाई सुविधा का विस्तार करना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q036",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_road_and_rail_infrastructure",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "सड़क एवं रेल आधारभूत संरचना",
+      "question_number": 36,
+      "question_text_hi": "राजस्थान की पहली वंदे भारत एक्सप्रेस किन स्टेशनों के बीच नियमित रूप से संचालित होती है?",
+      "question_text_en": "Between which stations does Rajasthan’s first Vande Bharat Express operate on its regular service?",
+      "original_question_text_en": "Between which stations does Rajasthan’s first Vande Bharat Express operate on its regular service?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उदयपुर–अहमदाबाद"
+        },
+        {
+          "key": "2",
+          "text": "कोटा–मुंबई CSMT"
+        },
+        {
+          "key": "3",
+          "text": "जयपुर–चंडीगढ़"
+        },
+        {
+          "key": "4",
+          "text": "अजमेर–दिल्ली कैंट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Udaipur–Ahmedabad"
+        },
+        {
+          "key": "2",
+          "text": "Kota–Mumbai CSMT"
+        },
+        {
+          "key": "3",
+          "text": "Jaipur–Chandigarh"
+        },
+        {
+          "key": "4",
+          "text": "Ajmer–Delhi Cantt"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अजमेर–दिल्ली कैंट",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 36",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 36, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रधानमंत्री कार्यालय/PIB के अनुसार उद्घाटन समारोह की ट्रेन जयपुर से दिल्ली कैंट चली थी, जबकि 13 अप्रैल 2023 से नियमित सेवा अजमेर और दिल्ली कैंट के बीच शुरू हुई।",
+      "supporting_source_urls": [
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1915803&lang=2&reg=48"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q039",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्रमुख राजवंश",
+      "canonical_subtopic": "चौहान वंश",
+      "question_number": 39,
+      "question_text_hi": "पुष्कर में आनासागर झील और वराह मंदिर का निर्माण किसने करवाया था?",
+      "question_text_en": "Who built Ana Sagar Lake and the Varaha Temple at Pushkar?",
+      "original_question_text_en": "Who built Ana Sagar Lake and the Varaha Temple at Pushkar?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजयराज"
+        },
+        {
+          "key": "2",
+          "text": "अर्णोराज"
+        },
+        {
+          "key": "3",
+          "text": "विग्रहराज चतुर्थ"
+        },
+        {
+          "key": "4",
+          "text": "पृथ्वीराज तृतीय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ajayaraj"
+        },
+        {
+          "key": "2",
+          "text": "Arnoraj"
+        },
+        {
+          "key": "3",
+          "text": "Vigraharaj IV"
+        },
+        {
+          "key": "4",
+          "text": "Prithviraj III"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अर्णोराज",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 39",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 39, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अजमेर के चौहान शासक अर्णोराज (आनाजी) का संबंध आनासागर झील के निर्माण से है। RPSC की अंतिम उत्तर-कुंजी इस प्रश्न के लिए विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q040",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
+      "question_number": 40,
+      "question_text_hi": "कामड़िया पंथ की स्थापना किसने की थी?",
+      "question_text_en": "Who founded the Kamadiya Panth?",
+      "original_question_text_en": "Who founded the Kamadiya Panth?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तेजाजी"
+        },
+        {
+          "key": "2",
+          "text": "पाबूजी"
+        },
+        {
+          "key": "3",
+          "text": "रामदेवजी"
+        },
+        {
+          "key": "4",
+          "text": "हरभूजी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tejaji"
+        },
+        {
+          "key": "2",
+          "text": "Pabuji"
+        },
+        {
+          "key": "3",
+          "text": "Ramdevji"
+        },
+        {
+          "key": "4",
+          "text": "Harbhuji"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — रामदेवजी",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_REFERENCED_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 40",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 40, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कामड़िया पंथ का संबंध बाबा रामदेवजी की भक्ति-परंपरा से है। कामड़ समुदाय रामदेवजी की आराधना और तेरहताली परंपरा के लिए जाना जाता है।",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    }
+  ]
+}
