@@ -1,3 +1,16 @@
+## 2026-12-25 — Phase 6.56 official PDF text audit; visual gate still blocked
+
+- Starting `main` HEAD: `f40cb5f103f58eb99051231f99492031c9e6c8fd`; open PRs #129/#145/#146 inspected for awareness only.
+- CGWB official PDF page-image attempt for Table 4 (printed p.16 / PDF p.25) failed through both direct open and supported screenshot (page index 24). No mirror or security bypass used.
+- Official-domain PDF text extraction succeeds: Table 4 lines 959–983 list Banganga 8,583, Ghaggar 5,202, Shekhawati 9,751, Sukli 990 and West Banas 1,831 sq km. This corroborates existing Batch 28 text values only; it does not satisfy visual QA or independent review.
+- Batch 18 remains 25/25 NEEDS_REVIEW. No new candidate rows, DB/migration/seed changes, promotions or Quiz/Previous Exam publication.
+- Exact starting-HEAD backend run [#51717113768](https://github.com/snchat78-svg/AI-COMP/actions/runs/51717113768) remained QUEUED with pytest queued; no exact-HEAD Flutter run or artifact was available. No APK readiness claim.
+- Phase status unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED**.
+
+**NEXT ACTION:** retry supported page-image access for the official Batch 18 source pages; do not claim visual QA until the original page images are accessible.
+
+---
+
 ## 2026-12-24 — Batch 28 exact-HEAD CI diagnosis and Flutter retry
 
 - Reconciled current main HEAD `f3b6ca946fc88a37858929f0a74ca67a41547f33`; the previous Batch 28 increment is already present. Open PRs #129, #145 and #146 were inspected for awareness only; no branch or PR lane was created.
