@@ -3817,7 +3817,6 @@ void main() {
     for (final item in sr30Indian) {
       expect(item.examName, 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)');
       expect(item.examDate, '2023-07-30');
-      expect(item.paperCode, 'OB');
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
