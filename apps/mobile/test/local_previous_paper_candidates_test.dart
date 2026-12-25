@@ -2580,4 +2580,48 @@ void main() {
     expect(sr26.last.answerReviewFlag, contains('PRIMARY_AASTHA_CARD_SCHEME_NOTIFICATION_NOT_LOCATED'));
   });
 
+
+  test('SR-26 Q81-Q90 are source-page matched Hindi candidates with RPSC model-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr26 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-26-Q') &&
+      item.questionNumber >= 81 && item.questionNumber <= 90).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{81:1,82:4,83:2,84:1,85:2,86:1,87:4,88:2,89:1,90:2};
+    expect(sr26, hasLength(10));
+    expect(sr26.map((item)=>item.questionNumber).toList(), <int>[81,82,83,84,85,86,87,88,89,90]);
+    for(final item in sr26) {
+      expect(item.examName, 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)');
+      expect(item.examDate, '2024-09-08');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.'));
+      expect(item.sourceReference, startsWith('SR-26 — RPSC Assistant Professor'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 84 ? 18 : item.questionNumber <= 89 ? 19 : 20;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr26.first.answerInHindi, 'विकल्प 1 — पंजाब');
+    expect(sr26[1].answerInHindi, 'विकल्प 4 — जयपुर सैन्य स्टेशन');
+    expect(sr26[3].answerInHindi, 'विकल्प 1 — स्कीट');
+    expect(sr26[4].answerInHindi, 'विकल्प 2 — (A), (B) एवं (C)');
+    expect(sr26[6].answerInHindi, 'विकल्प 4 — 98.39 प्रतिशत');
+    expect(sr26[7].answerInHindi, 'विकल्प 2 — योगा फॉर सेल्फ एंड सोसायटी');
+    expect(sr26.last.answerInHindi, 'विकल्प 2 — सोनाली सुथार');
+    expect(sr26.firstWhere((item)=>item.questionNumber==82).answerReviewFlag, isEmpty);
+    expect(sr26.firstWhere((item)=>item.questionNumber==85).answerReviewFlag, contains('RECALCULATION_PENDING'));
+    expect(sr26.firstWhere((item)=>item.questionNumber==90).conceptId,
+      'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature');
+  });
+
 }
