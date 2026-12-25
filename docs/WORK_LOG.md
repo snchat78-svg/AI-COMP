@@ -1,3 +1,16 @@
+## 2026-12-25 — SR-26 to SR-35 intake: exact-main test correction and CI checkpoint
+
+- Main test-only correction: [commit d1045ed](https://github.com/snchat78-svg/AI-COMP/commit/d1045ed6a17d8f241dfa9909b6ee6c9c621126a6) changed the English-option assertion in `apps/mobile/test/local_previous_paper_candidates_test.dart` to test each string directly (the previous assertion incorrectly read `.text` from a String). No Flutter runtime code or candidate data changed.
+- Backend workflow [#51727163615](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163615) ran on exact main SHA `d1045ed6a17d8f241dfa9909b6ee6c9c621126a6`: **790 passed, 14 warnings in 14.88s**; the API container image build also succeeded. (Earlier completed backend run #51726716569 on SHA 8b96536 logged 790 passed, 14 warnings in 19.12s.)
+- Flutter workflow [#51727163600](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163600) on the same exact SHA: Dart analysis **PASS**; mobile tests were still **IN_PROGRESS** at this checkpoint; release APK build/verification/upload had not started. Real Firebase distributable gate was **SKIPPED**. No APK or signed production build is claimed.
+- SR-26–35 extractor [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554), workflow commit [8b96536](https://github.com/snchat78-svg/AI-COMP/commit/8b96536e87cc68b492a17e67b5b80239975b9994), was still on the render + embedded-text/Hindi-English OCR step. No artifact or page-wise extracted text was available yet; therefore cover identity, question counts and answer-key references are not inferred, and no SR26–35 question has been imported into the app.
+- Source audit [SR26–35 intake](docs/sources/manual-paper-intake/GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md) records all ten PDF paths and Git blob IDs. Those blob IDs are not PDF SHA-256; the extraction manifest is expected to calculate actual byte digests.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED. No production DB write/migration, seed, candidate promotion, quiz change or verified-history/Previous Exam write.
+
+**NEXT ACTION:** inspect the finished SR26–35 page-extraction artifact (all ten PDF covers, question page ranges and SHA-256 manifest), then begin the first sequential, page-matched candidate batch with official answer-key provenance and existing topic/subtopic mapping.
+
+---
+
 ## 2026-12-25 — SR-26 to SR-35 source intake started
 
 - Current main work: confirmed all ten uploaded source PDFs and that no prior extraction/tracker/app candidate set exists for SR-26–SR-35.

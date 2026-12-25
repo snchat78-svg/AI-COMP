@@ -1,3 +1,15 @@
+## 2026-12-25 — SR26–35 extraction and exact-main test checkpoint
+
+- Regression test corrected [d1045ed](https://github.com/snchat78-svg/AI-COMP/commit/d1045ed6a17d8f241dfa9909b6ee6c9c621126a6); this fixes a Dart analyzer error in the test file only.
+- Backend exact-main run [#51727163615](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163615): 790 passed, 14 warnings; API container image build succeeded.
+- Flutter exact-main run [#51727163600](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163600): Dart analysis passed; mobile tests were still running; no APK yet; Firebase release gate skipped.
+- SR26–35 source extraction [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) remained in page render/OCR; no artifact/text/questions available. Keep all ten file identities and per-paper repeated appearances separate; no guessed counts or official exam identity.
+- Phase 6.56 IN_PROGRESS, 6.57 PLANNED/GATED, 6.58 BLOCKED, 2.2 BLOCKED.
+
+**NEXT ACTION:** use the completed page-index and rendered source images to verify all ten paper covers, exam identities, question ranges, source hashes and official answer-key provenance before the first contiguous app candidate batch.
+
+---
+
 ## 2026-12-25 — SR-26 to SR-35 source intake start (Phase 6.56)
 
 - Ten PDFs `docs/sources/26. gk.pdf` through `docs/sources/35. gk.pdf` were confirmed in current main; no extraction assets or question candidates exist for these ten papers yet.

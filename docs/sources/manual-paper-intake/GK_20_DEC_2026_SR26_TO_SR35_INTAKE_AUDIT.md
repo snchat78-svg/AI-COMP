@@ -1,3 +1,14 @@
+## 2026-12-25 — latest exact-main validation checkpoint
+
+- Main test-fix commit: [d1045ed](https://github.com/snchat78-svg/AI-COMP/commit/d1045ed6a17d8f241dfa9909b6ee6c9c621126a6) changes only a Flutter test assertion (String vs option-object).
+- Backend [#51727163615](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163615) on that exact SHA: 790 passed, 14 warnings; API image build passed.
+- Flutter [#51727163600](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163600): Dart analysis passed, mobile tests still in progress, APK build not yet reached; Firebase release gate skipped.
+- Extraction [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) remains on page render/OCR; no manifest, artifact or candidate records yet. Do not infer question counts or call the source an official RPSC paper before cover/key corroboration.
+
+**NEXT ACTION:** inspect all ten completed cover/page renders and SHA-256 manifest, then map first sequential candidate range to the source-backed official key.
+
+---
+
 # GK 20 Dec 2026 — SR-26 to SR-35 intake audit
 
 ## Source inventory

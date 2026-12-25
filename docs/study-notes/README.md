@@ -1,3 +1,12 @@
+## 2026-12-25 — SR26–35 intake checkpoint
+
+- Source list and identity audit: [GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md](../sources/manual-paper-intake/GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md).
+- Extraction workflow [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) is still rendering/OCR-ing all ten PDFs; no question records or app candidates have been generated.
+- Exact-main backend [#51727163615](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163615): 790 passed, 14 warnings and API build success. Exact-main Flutter [#51727163600](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163600): Dart analysis pass; mobile tests in progress; APK not yet built; Firebase distributable gate skipped.
+- Previous Paper intake is separate from Rajasthan one-liner counts. Repeated question appearances are not cross-paper deduplicated.
+
+---
+
 ## 2026-12-25 — GK SR-26 to SR-35 source intake
 
 - Ten original PDFs are present and inventoried in [SR-26 to SR-35 intake audit](../sources/manual-paper-intake/GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md).

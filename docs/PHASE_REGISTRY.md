@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-26 to SR-35 exact-main QA checkpoint
+
+- Latest source/test main SHA: `d1045ed6a17d8f241dfa9909b6ee6c9c621126a6`. Regression fix [d1045ed](https://github.com/snchat78-svg/AI-COMP/commit/d1045ed6a17d8f241dfa9909b6ee6c9c621126a6) corrects an English-option String assertion only.
+- Backend exact-head [#51727163615](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163615): **790 passed, 14 warnings**, API container build PASS.
+- Flutter exact-head [#51727163600](https://github.com/snchat78-svg/AI-COMP/actions/runs/51727163600): Dart analysis PASS; client tests still IN_PROGRESS; release APK build/verification/upload not reached; Firebase distributable gate SKIPPED.
+- SR26–35 page extraction [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) still processing pages/OCR; no artifact or questions imported yet. Audit contains all ten source paths.
+- Phase 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED.
+
+**NEXT:** inspect the completed ten-PDF extraction artifact and official cover/key evidence before adding any question candidate.
+
+---
+
 ## 2026-12-25 — SR-26 to SR-35 intake/extraction started
 
 - Current Phase 6.56 work unit: ten existing source PDFs inventoried; no prior SR26–35 extraction or candidate assets existed.
