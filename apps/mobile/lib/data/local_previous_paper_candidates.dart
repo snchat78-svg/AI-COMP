@@ -1013,6 +1013,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22',
     );
 
+    final sr31IndianWorldGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr31_indian_world_gk_q22_27_candidates.json',
+      sourceId: 'SR-31',
+      examName: 'Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf',
+      expectedCount: 6,
+      expectedMaxQuestionNumber: 27,
+      expectedQuestionNumbers: const <int>{22, 23, 24, 25, 26, 27},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-07-29',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2568,6 +2579,7 @@ class LocalPreviousPaperCandidates {
       ...sr30RajasthanGkFifthRows,
       ...sr30IndianWorldGkRows,
       ...sr29IndianWorldGkRows,
+      ...sr31IndianWorldGkRows,
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
