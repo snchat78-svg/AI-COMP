@@ -1,3 +1,13 @@
+## 2026-12-25 — Phase 6.56 Rajasthan evidence-gate recheck
+
+- At starting main SHA `f40cb5f103f58eb99051231f99492031c9e6c8fd`, retried official CGWB Table 4 PDF page image (PDF p.25). Direct open and supported screenshot failed; official-domain text extraction succeeded and corroborated the five already-recorded Batch 28 area values at Table 4, printed p.16 / PDF text lines 959–983.
+- Text extraction is not visual QA. Batch 18's 25 candidates remain NEEDS_REVIEW; reviewer approval and visual gate are still outstanding. No additional data was added, no phase gate waived, and no hierarchy or live learner content changed.
+- Exact-HEAD backend run [#51717113768](https://github.com/snchat78-svg/AI-COMP/actions/runs/51717113768) was queued; no Flutter run/artifact was available for this SHA. Phases remain 6.56 IN_PROGRESS, 6.57 PLANNED/GATED, 6.58 BLOCKED, Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** retry official Batch 18 page-image access through supported means; continue Rajasthan-only, source-backed non-duplicative work if the image gate remains inaccessible.
+
+---
+
 ## 2026-12-24 — Batch 28 exact-HEAD CI diagnosis and Flutter retry
 
 - Reconciled current main HEAD `f3b6ca946fc88a37858929f0a74ca67a41547f33`; the previous Batch 28 increment is already present. Open PRs #129, #145 and #146 were inspected for awareness only; no branch or PR lane was created.
