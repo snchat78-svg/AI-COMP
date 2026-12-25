@@ -228,6 +228,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr26_q51_60_candidates.json';
   static const String _sr26GkSeventhAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr26_q61_70_candidates.json';
+  static const String _sr26GkEighthAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr26_q71_80_candidates.json';
   static const String _sr1GkAssetPath =
       'assets/question_bank/sr1_gk_q1_100_candidates.json';
   static const String _sr3GkAssetPath =
@@ -613,6 +615,17 @@ class LocalPreviousPaperCandidates {
       expectedCount: 10,
       expectedMaxQuestionNumber: 70,
       expectedQuestionNumbers: const <int>{61, 62, 63, 64, 65, 66, 67, 68, 69, 70},
+      answerKeyStatus: 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22',
+    );
+
+    final sr26GkEighthRows = await _readSeriesGkAsset(
+      _sr26GkEighthAssetPath,
+      sourceId: 'SR-26',
+      examName: 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 80,
+      expectedQuestionNumbers: const <int>{71, 72, 73, 74, 75, 76, 77, 78, 79, 80},
       answerKeyStatus: 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22',
     );
 
@@ -2141,6 +2154,7 @@ class LocalPreviousPaperCandidates {
       ...sr26GkFifthRows,
       ...sr26GkSixthRows,
       ...sr26GkSeventhRows,
+      ...sr26GkEighthRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
