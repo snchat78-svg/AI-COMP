@@ -2745,4 +2745,47 @@ void main() {
     expect(sr27.last.answerInHindi, 'विकल्प 1 — जैसलमेर');
   });
 
+
+  test('SR-27 Q21-Q30 are source-page matched Hindi candidates with RPSC final-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-27-Q') &&
+      item.questionNumber >= 21 && item.questionNumber <= 30).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{21:1,22:4,23:4,24:2,25:2,26:1,27:1,28:3,29:2,30:1};
+    expect(sr27, hasLength(10));
+    expect(sr27.map((item)=>item.questionNumber).toList(), <int>[21,22,23,24,25,26,27,28,29,30]);
+    for(final item in sr27) {
+      expect(item.examName, 'RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject');
+      expect(item.examDate, '2024-08-25');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf'));
+      expect(item.sourceReference, startsWith('SR-27 — RPSC Assistant Statistical Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.pdfPage, item.questionNumber <= 25 ? 6 : 7);
+    }
+    expect(sr27.first.answerInHindi, 'विकल्प 1 — II-B');
+    expect(sr27.first.answerReviewFlag, contains('CROP_SEASON_CONFLICT'));
+    expect(sr27[1].answerInHindi, 'विकल्प 4 — किशनगढ़, अजमेर');
+    expect(sr27[2].answerInHindi, 'विकल्प 4 — काली मृदा');
+    expect(sr27[3].conceptId, 'catalog.rajasthan_geography_location_and_physical_features_regional_highlands_plains');
+    expect(sr27[4].answerInHindi, 'विकल्प 2 — लगभग 16,655 वर्ग किमी');
+    expect(sr27[5].answerInHindi, 'विकल्प 1 — A, B, C और D सभी');
+    expect(sr27[6].answerInHindi, 'विकल्प 1 — पुरुष ₹4,000 और महिला ₹4,500 प्रतिमाह');
+    expect(sr27[7].answerInHindi, 'विकल्प 3 — 50 : 50');
+    expect(sr27[8].answerInHindi, 'विकल्प 2 — A, B, C और D सभी');
+    expect(sr27.last.answerInHindi, 'विकल्प 1 — कोटा');
+  });
+
 }
