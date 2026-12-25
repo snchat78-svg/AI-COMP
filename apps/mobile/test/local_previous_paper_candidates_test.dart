@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2494 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2495 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2494));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2494));
+    expect(items, hasLength(2495));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2495));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3431,6 +3431,26 @@ void main() {
     expect(rows.first.answerInHindi, 'विकल्प 1 — 1 शहर');
     expect(rows[1].answerInHindi, 'विकल्प 2 — ₹1.5 लाख प्रति आवास');
     expect(rows.last.answerInHindi, 'विकल्प 4 — वर्ष 2025–2026 तक');
+  });
+
+
+  test('SR-29 Q119 DAY-NULM candidate is mapped to Rajasthan urban livelihoods', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId == 'GK20DEC26-SR-29-Q119').toList();
+    expect(rows, hasLength(1));
+    final item = rows.single;
+    expect(item.questionNumber, 119);
+    expect(item.pdfPage, 31);
+    expect(item.modelKeyOptionNumber, 3);
+    expect(item.conceptId, 'catalog.rajasthan_economy_planning_and_development_day_nulm_urban_women_self_help_groups');
+    expect(item.optionsHindi, hasLength(4));
+    expect(item.optionsEnglish, hasLength(4));
+    expect(item.answerInHindi, contains('स्वयं सहायता समूह'));
+    expect(item.explanationHindi, contains('ऋण-सुविधा'));
+    expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+    expect(item.reviewStatus, 'NEEDS_REVIEW');
+    expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+    expect(item.liveDatabaseWrite, isFalse);
   });
 
 }
