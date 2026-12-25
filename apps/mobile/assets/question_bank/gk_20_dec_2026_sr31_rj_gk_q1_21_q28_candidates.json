@@ -1,0 +1,1753 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-31 Rajasthan GK/GS priority candidates for RPSC Food Safety Officer Exam 2022 OSF-32. Q1-Q15, Q17-Q21, Q28; Hindi answers/explanations. Q16 officially deleted and stored separately. Review-only.",
+  "candidate_count": 21,
+  "source_question_count": 22,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q22-Q27 deferred to Indian/world GK stage 2. Q29-Q150 deferred concerned subject. OCR was cross-checked against an independent full booklet transcription and the RPSC final key. Original page-image visual QA pending; do not promote before proofreading.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 16,
+      "pdf_page": 5,
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 16, PDF पृष्ठ 5",
+      "question_text_hi": "बड़ाबाग (जैसलमेर) तथा देवगढ़ (चित्तौड़गढ़) में है—",
+      "question_text_en": "Barabag (Jaisalmer) and Deogarh (Chittorgarh) have—",
+      "options_hi": [
+        "पवन ऊर्जा परियोजना",
+        "बायोगैस ऊर्जा परियोजना",
+        "सौर ऊर्जा परियोजना",
+        "पवन तथा सौर ऊर्जा परियोजना"
+      ],
+      "options_en": [
+        "Wind power project",
+        "Biogas power project",
+        "Solar power project",
+        "Wind and Solar power project"
+      ],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC final answer key marks Q16 '*'; the original bilingual stem and four choices are preserved for audit only."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q001",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_garasia",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "गरासिया जनजाति",
+      "question_number": 1,
+      "question_text_hi": "बालर नृत्य, मांडल नृत्य, लूर नृत्य और कूद नृत्य किस जनजाति के नृत्य हैं?",
+      "question_text_en": "Balar dance, Mandal dance, Lur dance and Kud dance are the dances of which tribe?",
+      "original_question_text_en": "Balar dance, Mandal dance, Lur dance and Kud dance are the dances of which tribe?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भील जनजाति"
+        },
+        {
+          "key": "2",
+          "text": "गरासिया जनजाति"
+        },
+        {
+          "key": "3",
+          "text": "सहरिया जनजाति"
+        },
+        {
+          "key": "4",
+          "text": "कंजर जनजाति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhil tribe"
+        },
+        {
+          "key": "2",
+          "text": "Garasiya tribe"
+        },
+        {
+          "key": "3",
+          "text": "Sahariya tribe"
+        },
+        {
+          "key": "4",
+          "text": "Kanjar tribe"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — गरासिया जनजाति",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 1",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 1, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बालर, मांडल, लूर और कूद नृत्य राजस्थान की गरासिया जनजाति से संबंधित पारंपरिक लोकनृत्य हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q002",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 2,
+      "question_text_hi": "सूची-I की पुस्तकों को सूची-II के लेखकों से सुमेलित कीजिए: (a) हम्मीरायण, (b) रणमल रौ छन्द, (c) अचलदास खींची री वचनिका, (d) राव जैतसी रो छन्द।",
+      "question_text_en": "Match books with authors: Hammirayan, Ranmal Rau Chhand, Achal Das Khinchi Ri Vachanika and Rao Jaitsi Rau Chhand.",
+      "original_question_text_en": "Match books with authors: Hammirayan, Ranmal Rau Chhand, Achal Das Khinchi Ri Vachanika and Rao Jaitsi Rau Chhand.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 2",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 2, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "हम्मीरायण—पद्मनाभ; रणमल रौ छन्द—श्रीधर व्यास; अचलदास खींची री वचनिका—चारण शिवदास; राव जैतसी रो छन्द—बीठू सूजा।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q003",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_dialects",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "राजस्थानी बोलियाँ",
+      "question_number": 3,
+      "question_text_hi": "डूंगरपुर-बाँसवाड़ा क्षेत्र में बोली जाने वाली बोली कहलाती है—",
+      "question_text_en": "The dialect spoken in the Dungarpur-Banswara region is called—",
+      "original_question_text_en": "The dialect spoken in the Dungarpur-Banswara region is called—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मारवाड़ी"
+        },
+        {
+          "key": "2",
+          "text": "मालवी"
+        },
+        {
+          "key": "3",
+          "text": "मेवाती"
+        },
+        {
+          "key": "4",
+          "text": "वागड़ी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Marwari"
+        },
+        {
+          "key": "2",
+          "text": "Malvi"
+        },
+        {
+          "key": "3",
+          "text": "Mewati"
+        },
+        {
+          "key": "4",
+          "text": "Vagadi"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वागड़ी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 3",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 3, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "वागड़ी बोली दक्षिणी राजस्थान के वागड़ क्षेत्र, विशेषकर डूंगरपुर और बाँसवाड़ा में बोली जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q004",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
+      "question_number": 4,
+      "question_text_hi": "निम्नलिखित में से अरावली का कौन-सा शिखर सेर से नीचा, किन्तु अचलगढ़ से ऊँचा है?",
+      "question_text_en": "Which Aravalli peak is lower than Ser but higher than Achalgarh?",
+      "original_question_text_en": "Which Aravalli peak is lower than Ser but higher than Achalgarh?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सायरा"
+        },
+        {
+          "key": "2",
+          "text": "रघुनाथगढ़"
+        },
+        {
+          "key": "3",
+          "text": "जरगा"
+        },
+        {
+          "key": "4",
+          "text": "खो"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sayra"
+        },
+        {
+          "key": "2",
+          "text": "Raghunathgarh"
+        },
+        {
+          "key": "3",
+          "text": "Jarga"
+        },
+        {
+          "key": "4",
+          "text": "Kho"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जरगा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 4",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 4, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दिए गए विकल्पों में जरगा शिखर सेर से नीचा और अचलगढ़ से ऊँचा है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q005",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
+      "question_number": 5,
+      "question_text_hi": "कौन-सा पर्वत जालौर पर्वतीय क्षेत्र में नहीं है?",
+      "question_text_en": "Which mountain is not located in the Jalore mountain area?",
+      "original_question_text_en": "Which mountain is not located in the Jalore mountain area?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रोजा भाकर"
+        },
+        {
+          "key": "2",
+          "text": "झालोरा पहाड़"
+        },
+        {
+          "key": "3",
+          "text": "इसराना भाकर"
+        },
+        {
+          "key": "4",
+          "text": "गोगुन्दा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Roja Bhakar"
+        },
+        {
+          "key": "2",
+          "text": "Jhalora Pahad"
+        },
+        {
+          "key": "3",
+          "text": "Israna Bhakar"
+        },
+        {
+          "key": "4",
+          "text": "Gogunda"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गोगुन्दा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 5",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 5, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "रोजा भाकर, झालोरा पहाड़ और इसराना भाकर जालौर पर्वतीय क्षेत्र से संबंधित हैं। गोगुन्दा उदयपुर के निकट मेवाड़ क्षेत्र में है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q006",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_sabarmati_river",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "साबरमती नदी",
+      "question_number": 6,
+      "question_text_hi": "वाकल तथा सेई धाराओं के मिलने से बनने वाली नदी कौन-सी है?",
+      "question_text_en": "The combined channel of Wakal and Sei is known as which river?",
+      "original_question_text_en": "The combined channel of Wakal and Sei is known as which river?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "माही नदी"
+        },
+        {
+          "key": "2",
+          "text": "साबरमती नदी"
+        },
+        {
+          "key": "3",
+          "text": "पार्वती नदी"
+        },
+        {
+          "key": "4",
+          "text": "बनास नदी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "River Mahi"
+        },
+        {
+          "key": "2",
+          "text": "River Sabarmati"
+        },
+        {
+          "key": "3",
+          "text": "River Parwati"
+        },
+        {
+          "key": "4",
+          "text": "River Banas"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — साबरमती नदी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 6",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 6, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "वाकल और सेई दक्षिणी राजस्थान की धाराएँ हैं; इनके संयुक्त प्रवाह को साबरमती नदी कहा जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q007",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_major_lakes",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "झीलें, बाँध एवं नहरें",
+      "canonical_subtopic": "अन्य प्रमुख झीलें",
+      "question_number": 7,
+      "question_text_hi": "सूची-I की झीलों को सूची-II के जिलों से सुमेलित कीजिए: (a) नवलखा, (b) तालछापर, (c) तालाबशाही, (d) पचपदरा।",
+      "question_text_en": "Match the lakes with their districts: Navlakha, Talchhapar, Talabshahi and Pachpadra.",
+      "original_question_text_en": "Match the lakes with their districts: Navlakha, Talchhapar, Talabshahi and Pachpadra.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+        },
+        {
+          "key": "2",
+          "text": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नवलखा–बूँदी, तालछापर–चूरू, तालाबशाही–धौलपुर, पचपदरा–बाड़मेर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 7",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 7, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही जिला-मिलान: नवलखा—बूँदी, तालछापर—चूरू, तालाबशाही—धौलपुर और पचपदरा—बाड़मेर।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q008",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rainfall",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "वर्षा",
+      "question_number": 8,
+      "question_text_hi": "निम्नलिखित में से कौन-सा जिला न्यूनतम औसत वार्षिक वर्षा प्राप्त करता है?",
+      "question_text_en": "Which district receives the lowest annual average rainfall?",
+      "original_question_text_en": "Which district receives the lowest annual average rainfall?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "2",
+          "text": "दौसा"
+        },
+        {
+          "key": "3",
+          "text": "नागौर"
+        },
+        {
+          "key": "4",
+          "text": "चित्तौड़गढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Udaipur"
+        },
+        {
+          "key": "2",
+          "text": "Dausa"
+        },
+        {
+          "key": "3",
+          "text": "Nagaur"
+        },
+        {
+          "key": "4",
+          "text": "Chittorgarh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — नागौर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 8",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 8, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दिए गए जिलों में नागौर पश्चिमी राजस्थान के अपेक्षाकृत शुष्क भाग में है; इन विकल्पों में इसकी औसत वर्षा सबसे कम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q009",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 9,
+      "question_text_hi": "उदयपुर तथा कोटा जिलों में अधिकांशतः कौन-सी मृदा पाई जाती है?",
+      "question_text_en": "Which type of soil is largely found in Udaipur and Kota districts?",
+      "original_question_text_en": "Which type of soil is largely found in Udaipur and Kota districts?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कैल्सी ब्राउन मृदा"
+        },
+        {
+          "key": "2",
+          "text": "नवीन भूरी मृदा"
+        },
+        {
+          "key": "3",
+          "text": "पर्वतीय मृदा"
+        },
+        {
+          "key": "4",
+          "text": "लाल दुमट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Calci brown soil"
+        },
+        {
+          "key": "2",
+          "text": "Brown soil of recent origin"
+        },
+        {
+          "key": "3",
+          "text": "Hilly soil"
+        },
+        {
+          "key": "4",
+          "text": "Red loam"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पर्वतीय मृदा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 9",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 9, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रश्न में दिए वर्गीकरण के अनुसार उदयपुर और कोटा जिलों में पर्वतीय मृदा प्रमुख है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q010",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "question_number": 10,
+      "question_text_hi": "वन विभाग की प्रशासनिक रिपोर्ट 2022–23 के अनुसार, 2021 के आकलन में किन जिलों का वनावरण उनके भौगोलिक क्षेत्र के 10% से अधिक था?",
+      "question_text_en": "As per the Forest Department Administrative Report 2022–23, which districts had forest cover above 10% of geographical area in the 2021 assessment?",
+      "original_question_text_en": "As per the Forest Department Administrative Report 2022–23, which districts had forest cover above 10% of geographical area in the 2021 assessment?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सीकर, जालौर और झालावाड़"
+        },
+        {
+          "key": "2",
+          "text": "राजसमन्द, करौली और धौलपुर"
+        },
+        {
+          "key": "3",
+          "text": "बाँसवाड़ा, भरतपुर और दौसा"
+        },
+        {
+          "key": "4",
+          "text": "पाली, भीलवाड़ा और अजमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sikar, Jalore and Jhalawar"
+        },
+        {
+          "key": "2",
+          "text": "Rajsamand, Karauli and Dholpur"
+        },
+        {
+          "key": "3",
+          "text": "Banswara, Bharatpur and Dausa"
+        },
+        {
+          "key": "4",
+          "text": "Pali, Bhilwara and Ajmer"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राजसमन्द, करौली और धौलपुर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 10",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 10, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम कुंजी में विकल्प 2 सही है। प्रश्न वन विभाग की 2022–23 रिपोर्ट और 2021 आकलन पर आधारित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q011",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 11,
+      "question_text_hi": "जनगणना 2011 के अनुसार राजस्थान में महिला साक्षरता प्रतिशत के आधार पर सर्वाधिक और न्यूनतम स्थान वाले जिलों का सही युग्म कौन-सा है?",
+      "question_text_en": "According to Census 2011, which districts ranked first and last in female literacy in Rajasthan?",
+      "original_question_text_en": "According to Census 2011, which districts ranked first and last in female literacy in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयपुर–अलवर"
+        },
+        {
+          "key": "2",
+          "text": "कोटा–जालौर"
+        },
+        {
+          "key": "3",
+          "text": "कोटा–जैसलमेर"
+        },
+        {
+          "key": "4",
+          "text": "जयपुर–सिरोही"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaipur–Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Kota–Jalore"
+        },
+        {
+          "key": "3",
+          "text": "Kota–Jaisalmer"
+        },
+        {
+          "key": "4",
+          "text": "Jaipur–Sirohi"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कोटा–जालौर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 11",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 11, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "यह प्रश्न 2011 की जिला-वार महिला साक्षरता दर पर आधारित है; दिए गए युग्म में कोटा उच्चतम और जालौर न्यूनतम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q012",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_drought",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "सूखा",
+      "question_number": 12,
+      "question_text_hi": "वर्ष 2002–2003 में राजस्थान के कुल कितने जिलों को अकाल-प्रभावित घोषित किया गया था?",
+      "question_text_en": "In 2002–2003, how many districts of Rajasthan were declared drought-affected?",
+      "original_question_text_en": "In 2002–2003, how many districts of Rajasthan were declared drought-affected?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "20"
+        },
+        {
+          "key": "2",
+          "text": "15"
+        },
+        {
+          "key": "3",
+          "text": "32"
+        },
+        {
+          "key": "4",
+          "text": "18"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "20"
+        },
+        {
+          "key": "2",
+          "text": "15"
+        },
+        {
+          "key": "3",
+          "text": "32"
+        },
+        {
+          "key": "4",
+          "text": "18"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 32 जिले",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 12",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 12, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "2002–2003 के ऐतिहासिक अकाल के दौरान राजस्थान के 32 जिले अकाल-प्रभावित घोषित किए गए थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q013",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "question_number": 13,
+      "question_text_hi": "वन विभाग की प्रशासनिक रिपोर्ट 2022 के अनुसार, 2019–2021 के बीच वनावरण के प्रतिशत में सर्वाधिक क्षरण किन जिलों में हुआ?",
+      "question_text_en": "According to the Forest Department Administrative Report 2022, which districts recorded maximum percentage degradation in forest cover during 2019–2021?",
+      "original_question_text_en": "According to the Forest Department Administrative Report 2022, which districts recorded maximum percentage degradation in forest cover during 2019–2021?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सिरोही तथा जालौर"
+        },
+        {
+          "key": "2",
+          "text": "करौली तथा भरतपुर"
+        },
+        {
+          "key": "3",
+          "text": "सिरोही तथा भरतपुर"
+        },
+        {
+          "key": "4",
+          "text": "जालौर तथा करौली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sirohi and Jalore"
+        },
+        {
+          "key": "2",
+          "text": "Karauli and Bharatpur"
+        },
+        {
+          "key": "3",
+          "text": "Sirohi and Bharatpur"
+        },
+        {
+          "key": "4",
+          "text": "Jalore and Karauli"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जालौर तथा करौली",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 13",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 13, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम कुंजी में विकल्प 4 सही है; यह 2019–2021 के वनावरण प्रतिशत क्षरण की तुलना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q014",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rajasthan_state_environment_policy",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राजस्थान राज्य पर्यावरण नीति",
+      "question_number": 14,
+      "question_text_hi": "‘राजस्थान स्टेट इनवायरनमेंट पॉलिसी’ सर्वप्रथम किस वर्ष लागू की गई थी?",
+      "question_text_en": "In which year was the Rajasthan State Environment Policy first implemented?",
+      "original_question_text_en": "In which year was the Rajasthan State Environment Policy first implemented?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2011"
+        },
+        {
+          "key": "2",
+          "text": "2016"
+        },
+        {
+          "key": "3",
+          "text": "2010"
+        },
+        {
+          "key": "4",
+          "text": "2014"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2011"
+        },
+        {
+          "key": "2",
+          "text": "2016"
+        },
+        {
+          "key": "3",
+          "text": "2010"
+        },
+        {
+          "key": "4",
+          "text": "2014"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — वर्ष 2010",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 14",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 14, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=4",
+      "canonical_mapping_status": "NEW_EXACT_OFFLINE_CONCEPT_ADDED",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम कुंजी के अनुसार सही विकल्प 3 है; नीति पहली बार वर्ष 2010 में लागू हुई।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q015",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_metallic_minerals",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "धात्विक खनिज",
+      "question_number": 15,
+      "question_text_hi": "भुखिया–जगपुरा–देलवाड़ा पट्टा किस खनिज के भंडार के लिए जाना जाता है?",
+      "question_text_en": "Bhukhia–Jagpura–Delwara belt is known for reserves of which mineral?",
+      "original_question_text_en": "Bhukhia–Jagpura–Delwara belt is known for reserves of which mineral?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टंगस्टन"
+        },
+        {
+          "key": "2",
+          "text": "सोना"
+        },
+        {
+          "key": "3",
+          "text": "क्वार्ट्ज"
+        },
+        {
+          "key": "4",
+          "text": "मैंगनीज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tungsten"
+        },
+        {
+          "key": "2",
+          "text": "Gold"
+        },
+        {
+          "key": "3",
+          "text": "Quartz"
+        },
+        {
+          "key": "4",
+          "text": "Manganese"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सोना",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 15",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 15, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भुखिया–जगपुरा–देलवाड़ा पट्टा बाँसवाड़ा क्षेत्र का स्वर्ण-खनिज क्षेत्र है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q017",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_textile_industry",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "वस्त्र उद्योग",
+      "question_number": 17,
+      "question_text_hi": "मेवाड़ टेक्सटाइल मिल कहाँ अवस्थित है?",
+      "question_text_en": "Where is Mewar Textile Mills located?",
+      "original_question_text_en": "Where is Mewar Textile Mills located?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ब्यावर"
+        },
+        {
+          "key": "2",
+          "text": "भीलवाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "बाँसवाड़ा"
+        },
+        {
+          "key": "4",
+          "text": "पाली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Beawar"
+        },
+        {
+          "key": "2",
+          "text": "Bhilwara"
+        },
+        {
+          "key": "3",
+          "text": "Banswara"
+        },
+        {
+          "key": "4",
+          "text": "Pali"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भीलवाड़ा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 17",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 17, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मेवाड़ टेक्सटाइल मिल भीलवाड़ा में स्थित है; भीलवाड़ा राजस्थान का प्रमुख वस्त्र उद्योग केंद्र है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q018",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_agro_based_industries",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "कृषि-आधारित उद्योग",
+      "question_number": 18,
+      "question_text_hi": "RIICO के कृषि-खाद्य पार्कों का एक केंद्र कौन-सा है?",
+      "question_text_en": "Which of the following is one of the centres of RIICO’s Agro Food Parks?",
+      "original_question_text_en": "Which of the following is one of the centres of RIICO’s Agro Food Parks?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "RIICO, भरतपुर"
+        },
+        {
+          "key": "2",
+          "text": "उद्योग विहार, जैसलमेर"
+        },
+        {
+          "key": "3",
+          "text": "MIA, कोटा"
+        },
+        {
+          "key": "4",
+          "text": "बोरानाडा, जोधपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "RIICO, Bharatpur"
+        },
+        {
+          "key": "2",
+          "text": "Udyog Vihar, Jaisalmer"
+        },
+        {
+          "key": "3",
+          "text": "MIA, Kota"
+        },
+        {
+          "key": "4",
+          "text": "Boranada, Jodhpur"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बोरानाडा, जोधपुर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 18",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 18, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बोरानाडा, जोधपुर RIICO के कृषि-खाद्य पार्कों का एक केंद्र है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q019",
+      "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्रमुख व्यक्तित्व",
+      "canonical_subtopic": "राजस्थान के प्रमुख व्यक्तित्व",
+      "question_number": 19,
+      "question_text_hi": "राजस्थान की मूल निवासी वह कौन-सी महिला विंग कमांडर हैं, जो भारतीय वायु सेना का वीरता पुरस्कार प्राप्त करने वाली पहली महिला अधिकारी बनीं?",
+      "question_text_en": "Who was the Rajasthan-born woman Wing Commander who became the first woman IAF officer to receive a gallantry award?",
+      "original_question_text_en": "Who was the Rajasthan-born woman Wing Commander who became the first woman IAF officer to receive a gallantry award?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दीपा मिश्रा"
+        },
+        {
+          "key": "2",
+          "text": "दीपिका मिश्रा"
+        },
+        {
+          "key": "3",
+          "text": "देविका मिश्रा"
+        },
+        {
+          "key": "4",
+          "text": "दिव्या मिश्रा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Deepa Mishra"
+        },
+        {
+          "key": "2",
+          "text": "Deepika Mishra"
+        },
+        {
+          "key": "3",
+          "text": "Devika Mishra"
+        },
+        {
+          "key": "4",
+          "text": "Divya Mishra"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — दीपिका मिश्रा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 19",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 19, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दीपिका मिश्रा भारतीय वायु सेना की हेलीकॉप्टर पायलट/विंग कमांडर हैं; उन्हें साहसिक बचाव कार्यों के लिए वीरता सम्मान मिला।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q020",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_conservation_reserves",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "संरक्षण आरक्षित क्षेत्र",
+      "question_number": 20,
+      "question_text_hi": "राजस्थान वन विभाग द्वारा हाल ही में घोषित तीन नए वन्यजीव संरक्षण आरक्षित क्षेत्र कौन-से हैं?",
+      "question_text_en": "Which are the three new Wildlife Conservation Reserves declared by Rajasthan Forest Department?",
+      "original_question_text_en": "Which are the three new Wildlife Conservation Reserves declared by Rajasthan Forest Department?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सोरसन (बारां), जोड़बीर (बीकानेर) और हमीरगढ़ (भीलवाड़ा)"
+        },
+        {
+          "key": "2",
+          "text": "सोरसन (बारां), खींचन (जोधपुर) और हमीरगढ़ (भीलवाड़ा)"
+        },
+        {
+          "key": "3",
+          "text": "गजनेर (बीकानेर), खींचन (जोधपुर) और हमीरगढ़ (भीलवाड़ा)"
+        },
+        {
+          "key": "4",
+          "text": "शेरगढ़ (बारां), खींचन (जोधपुर) और हमीरगढ़ (भीलवाड़ा)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sorsan (Baran), Jorbeed (Bikaner) and Hamirgarh (Bhilwara)"
+        },
+        {
+          "key": "2",
+          "text": "Sorsan (Baran), Khichan (Jodhpur) and Hamirgarh (Bhilwara)"
+        },
+        {
+          "key": "3",
+          "text": "Gajner (Bikaner), Khichan (Jodhpur) and Hamirgarh (Bhilwara)"
+        },
+        {
+          "key": "4",
+          "text": "Shergarh (Baran), Khichan (Jodhpur) and Hamirgarh (Bhilwara)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सोरसन, खींचन और हमीरगढ़",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 20",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 20, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही समूह है सोरसन (बारां), खींचन (जोधपुर) और हमीरगढ़ (भीलवाड़ा)।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q021",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_agriculture_patterns",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "कृषि के प्रतिरूप",
+      "question_number": 21,
+      "question_text_hi": "13 और 14 मार्च, 2023 को राजस्थान मिलेट्स कॉन्क्लेव का आयोजन किस स्थान पर किया गया था?",
+      "question_text_en": "On 13 and 14 March 2023, where was the Rajasthan Millets Conclave held?",
+      "original_question_text_en": "On 13 and 14 March 2023, where was the Rajasthan Millets Conclave held?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "श्रीगंगानगर"
+        },
+        {
+          "key": "2",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "जयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sri Ganganagar"
+        },
+        {
+          "key": "2",
+          "text": "Udaipur"
+        },
+        {
+          "key": "3",
+          "text": "Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Jaipur"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जयपुर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 21",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 21, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान मिलेट्स कॉन्क्लेव 13–14 मार्च 2023 को जयपुर में आयोजित हुआ था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q028",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "सामाजिक सुरक्षा एवं बाल कल्याण",
+      "question_number": 28,
+      "question_text_hi": "एकल नारी सम्मान पेंशन में 75 वर्ष से अधिक आयु की पात्र महिला को प्रतिमाह कितनी राशि दी जाती है?",
+      "question_text_en": "How much is paid monthly to an eligible woman above 75 years under Ekal Nari Samman Pension?",
+      "original_question_text_en": "How much is paid monthly to an eligible woman above 75 years under Ekal Nari Samman Pension?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "₹750"
+        },
+        {
+          "key": "2",
+          "text": "₹1,000"
+        },
+        {
+          "key": "3",
+          "text": "₹1,200"
+        },
+        {
+          "key": "4",
+          "text": "₹1,500"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "₹750"
+        },
+        {
+          "key": "2",
+          "text": "₹1,000"
+        },
+        {
+          "key": "3",
+          "text": "₹1,200"
+        },
+        {
+          "key": "4",
+          "text": "₹1,500"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ₹1,500 प्रतिमाह",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_OCR_CROSSCHECKED_AGAINST_INDEPENDENT_FULL_BOOKLET_TEXT; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "REPOSITORY_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_INDEPENDENT_BOOKLET_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 28",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 28, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "75 वर्ष या उससे अधिक आयु की पात्र विधवा, तलाकशुदा या परित्यक्ता महिला को ₹1,500 प्रतिमाह दिए जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}
