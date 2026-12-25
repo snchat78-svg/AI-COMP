@@ -3735,7 +3735,7 @@ void main() {
     expect(excluded.single['question_number'], 34);
     expect(excluded.single['final_answer_key_value'], '*');
     expect(raw['deferred_educational_psychology_question_numbers'], <int>[58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78]);
-    expect((raw['deferred_priority_stage_2_question_numbers'] as List), hasLength(29));
+    expect((raw['deferred_priority_stage_2_question_numbers'] as List), hasLength(34));
   });
 
 }
