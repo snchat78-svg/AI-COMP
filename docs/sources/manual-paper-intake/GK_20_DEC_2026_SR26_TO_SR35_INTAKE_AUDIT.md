@@ -1,3 +1,18 @@
+## 2026-12-25 — extraction completed; SR-26 candidate import now Q1–Q70
+
+- Correction to the older status at the top of this file: the ten-source extraction workflow **#51726716554** completed successfully. Artifact `gk-20-dec-sr-26-to-35-page-extraction` (artifact ID `17825334742`, downloaded size approximately 71 MiB; ZIP SHA-256 `d2bb5738943877ea9e89fcf61847b34d9f8081e6a0058b7857ef4e827adcc1ab`) contains source page images, page index, OCR text and manifest for all ten PDFs.
+- The manifest marks **SR-26 through SR-35: EXTRACTED (10/10)**. It records original PDF page counts: SR-26 24; SR-27 32; SR-28 32; SR-29 32; SR-30 24; SR-31 32; SR-32 32; SR-33 16; SR-34 24; SR-35 24. Original PDF byte SHA-256 values are recorded in `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR26_TO_SR35/manifest.json`.
+- Page-wise extracted text is persisted as `sr-26-all-pages.txt` through `sr-35-all-pages.txt` alongside `page-index.csv`. Rendered page images are in the workflow artifact under each `sr-NN/page-images/` folder.
+- SR-26 identity verified from cover and official answer key: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24, exam 08-09-2024, 100 questions. Model key issued 22-10-2024; final-key reconciliation is not established.
+- Current SR-26 local offline candidate assets cover **Q1–Q70** in seven sequential ten-question files. Q61–Q70 newly added with Hindi and English question/options, model-key answers, explanations, PDF page references and mappings to existing subject/topic/subtopic concept IDs. The tracker has been corrected through Q70.
+- New Q61–Q70 source pages: questions 61–65 on PDF page 14; 66–69 on page 15; 70 on page 16. Model key options: 61=2, 62=4, 63=1, 64=3, 65=4, 66=2, 67=3, 68=2, 69=3, 70=3.
+- Q63 requires separate primary-document review on its project-financing identity; preserve the official model-key option as a review candidate, not a verified final answer.
+- All candidates remain `NEEDS_REVIEW` and `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`; no live database write or promotion has taken place.
+
+**NEXT:** SR-26 Q71–Q80; then Q81–Q90 and Q91–Q100. Only after all 100 SR-26 question appearances are processed should SR-27 be started. Keep paper-local IDs so repeated questions in other papers remain separate appearances.
+
+---
+
 ## 2026-12-25 — latest exact-main validation checkpoint
 
 - Main test-fix commit: [d1045ed](https://github.com/snchat78-svg/AI-COMP/commit/d1045ed6a17d8f241dfa9909b6ee6c9c621126a6) changes only a Flutter test assertion (String vs option-object).
