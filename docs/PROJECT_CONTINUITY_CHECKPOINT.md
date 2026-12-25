@@ -1,3 +1,18 @@
+## 2026-12-25 — SR-26 Q81–Q90 added; sequential offline candidate coverage Q1–Q90
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q81_90_candidates.json` with ten source-page-matched question appearances, Hindi and English question/options, Hindi answers and explanations, exact PDF references and existing catalogue mappings.
+- Original pages: Q81–Q84 p.18; Q85–Q89 p.19; Q90 p.20. RPSC 22-10-2024 model-key option sequence: **81=1, 82=4, 83=2, 84=1, 85=2, 86=1, 87=4, 88=2, 89=1, 90=2**.
+- Question-to-topic mapping: sports and youth, environmental policy/plastic reuse, state planning, Olympic skeet/current affairs, election statistics, wrestling, home voting, yoga day, kabaddi, and Rajasthani literature. Existing concept IDs are used; no new empty topics added.
+- Asset registered in `pubspec.yaml` and offline `LocalPreviousPaperCandidates` loader; regression coverage added for exact count/order, key, page, Hindi/English option count, topic ID and review-only flags.
+- Tracker updated through Q90. PIB confirms Jaipur Military Station (Q82); WHO/UN source confirms Yoga for Self and Society (Q88); Sahitya Akademi release confirms Sonali Suthar (Q90). Primary-record flags remain for the basketball final, state recognition, constituency turnout comparison, wrestling venue, home-voting total and kabaddi score.
+- All Q81–Q90 remain `NEEDS_REVIEW` and candidate-only, with `live_database_write=false`. No live DB write, migration, seed or learner Previous Exam/Quiz promotion.
+- Commits: candidate asset `ffcdd82`; pubspec `672e132`; loader `2d13829`; test `42bbf30`; tracker commit is recorded separately below. Exact-HEAD CI is pending verification.
+- Current SR-26 contiguous candidate coverage: **Q1–Q90 (90/100)**.
+
+**EXACT NEXT ACTION:** complete **SR-26 Q91–Q100** from original PDF pages 20–22, then audit all 100 questions and start SR-27 only after finishing the full SR-26 paper.
+
+---
+
 ## 2026-12-25 — SR-26 Q71–Q80 added; contiguous intake now Q1–Q80
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q71_80_candidates.json` with 10 page-image-matched Hindi question appearances, each with four Hindi/English options, RPSC model-key answer, Hindi explanation, source PDF/page reference, SHA-256 provenance and an existing canonical topic/subtopic concept.
