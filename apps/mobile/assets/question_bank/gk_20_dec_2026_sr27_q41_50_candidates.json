@@ -1,0 +1,763 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-27 Q41-Q50 source-intake batch. Nine answerable questions are stored as review candidates. Q47 is preserved separately as a deleted question because the RPSC official final key marks it '*'.",
+  "candidate_count": 9,
+  "source_question_count": 10,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q41 original PDF p.9; Q42-Q46 p.10; Q47-Q50 p.11. Final-key values: Q41=1, Q42=1, Q43=3, Q44=2, Q45=1, Q46=3, Q47=*, Q48=3, Q49=3, Q50=1. Q47 excluded from app-valid MCQ bank as RPSC marked deleted; its full stem/options retained in excluded_questions.",
+  "source_manifest": {
+    "source_id": "SR-27",
+    "file_name": "27 gk .pdf",
+    "sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+    "exam_date": "2024-08-25",
+    "booklet_code": "OSA-24",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 47,
+      "pdf_page": 11,
+      "source_id": "SR-27",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 47, मूल PDF पृष्ठ 11",
+      "question_text_hi": "माना कि X तथा Y शून्य माध्य के साथ संयुक्त सामान्य वितरित यादृच्छिक चर इस प्रकार हैं कि σₓ²=4, σᵧ²=17/9 तथा E(X,Y)=2 है। यदि Z=2X−3Y हो, तो Z का प्रायिकता घनत्व फलन क्या होगा?",
+      "question_text_en": "Suppose X and Y are zero-mean jointly normally distributed random variables such that σₓ²=4, σᵧ²=17/9 and E(X,Y)=2. If Z=2X−3Y, then what is the probability density function of Z?",
+      "options_hi": [
+        "(1) 1/√(6π) e^(−x²/9)",
+        "(2) 1/√(8π) e^(−x²/8)",
+        "(3) 1/√(18π) e^(−x²/18)",
+        "(4) 1/√(12π) e^(−x²/12)"
+      ],
+      "options_en": [
+        "(1) 1/√(6π) e^(−x²/9)",
+        "(2) 1/√(8π) e^(−x²/8)",
+        "(3) 1/√(18π) e^(−x²/18)",
+        "(4) 1/√(12π) e^(−x²/12)"
+      ],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "The official RPSC final answer key published 01-04-2025 marks question 47 with '*', without a valid answer option. The original question and four printed options are preserved here for audit, but it must not be presented as an answerable MCQ."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q041",
+      "concept_id": "catalog.indian_statistics_anova_and_experimental_design",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "विचरण विश्लेषण एवं प्रयोग अभिकल्प",
+      "question_number": 41,
+      "question_text_hi": "निम्नलिखित ANOVA तालिका में एक लैटिन वर्ग अभिकल्पना के कॉलमों के वर्गों का योग ज्ञात कीजिए— (कॉलम: स्वतंत्रता कोटि=5; पंक्तियाँ: वर्गों का योग=4.20; उपचार: वर्गों के योग का माध्य=2.43; त्रुटि: वर्गों के योग का माध्य=0.65; कुल वर्गों का योग=39.65)।",
+      "question_text_en": "From the following ANOVA table of a Latin square design, find the sum of squares due to columns: Columns df=5; Rows SS=4.20; Treatments MS=2.43; Errors MS=0.65; Total SS=39.65.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10.30"
+        },
+        {
+          "key": "2",
+          "text": "12.15"
+        },
+        {
+          "key": "3",
+          "text": "8.20"
+        },
+        {
+          "key": "4",
+          "text": "5.95"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10.30"
+        },
+        {
+          "key": "2",
+          "text": "12.15"
+        },
+        {
+          "key": "3",
+          "text": "8.20"
+        },
+        {
+          "key": "4",
+          "text": "5.95"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 10.30",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 41",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 41, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "लैटिन वर्ग में कॉलम df=5 होने से क्रम 6 है। पंक्ति df और उपचार df भी 5 होंगे तथा त्रुटि df=(6−1)(6−2)=20। उपचार SS=2.43×5=12.15 और त्रुटि SS=0.65×20=13.00। अतः कॉलम SS=39.65−4.20−12.15−13.00=10.30।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q042",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रतिचयन एवं प्रतिचयन ढाँचा",
+      "question_number": 42,
+      "question_text_hi": "यदि M आकार के N गुच्छों वाली गुच्छ प्रतिचयन विधि से n प्रतिदर्श का आकार है, तो इसकी दक्षता सरल यादृच्छिक प्रतिचयन बिना प्रतिस्थापन विधि, जहाँ प्रतिदर्श का आकार nM है, के सापेक्ष क्या होगी? यहाँ S² तथा S_b² जनसंख्या में क्रमशः इकाई विचरण और गुच्छ माध्य के बीच विचरण को दर्शाते हैं।",
+      "question_text_en": "If a cluster sampling with N clusters, each of size M, and the size of the sample is n clusters, then its efficiency with respect to Simple Random Sampling Without Replacement with sample size nM is given by which expression?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "S² / (M S_b²)"
+        },
+        {
+          "key": "2",
+          "text": "S² − S_b²"
+        },
+        {
+          "key": "3",
+          "text": "M S² − S_b²"
+        },
+        {
+          "key": "4",
+          "text": "S_b² / (M S²)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "S² / (M S_b²)"
+        },
+        {
+          "key": "2",
+          "text": "S² − S_b²"
+        },
+        {
+          "key": "3",
+          "text": "M S² − S_b²"
+        },
+        {
+          "key": "4",
+          "text": "S_b² / (M S²)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — S² / (M S_b²)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 42",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 42, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "यह प्रश्न समान आकार के गुच्छों के लिए cluster sampling की दक्षता की तुलना बिना प्रतिस्थापन सरल यादृच्छिक प्रतिचयन से करता है। RPSC की अंतिम उत्तरकुंजी में दिए गए विकल्पों में सूत्र विकल्प 1 है। प्रतीकों की परिभाषा मूल प्रश्न की notation के अनुसार ही रखी गई है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q043",
+      "concept_id": "catalog.indian_statistics_multivariate_analysis",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "बहुचर विश्लेषण एवं बहुचर वितरण",
+      "question_number": 43,
+      "question_text_hi": "मान लीजिए X₁, X₂, …, Xₙ, N(μ, Σ) प्रसामान्य बंटन से N>p प्रेक्षण हैं, जहाँ Σ एक p×p मैट्रिक्स है जिसके p भिन्न अभिलाक्षणिक मूल λ₁, λ₂, …, λₚ तथा संगत सदिश β⁽¹⁾, β⁽²⁾, …, β⁽ᵖ⁾ हैं। अधिकतम संभाव्यता आकलन से प्राप्त K₁>K₂>…>Kₚ मूल किस समीकरण से प्राप्त होते हैं?",
+      "question_text_en": "Let X₁, X₂, …, Xₙ be (N>p) observations from Normal Distribution N(μ, Σ), where Σ is a p×p matrix with p distinct characteristic roots λ₁,…,λₚ and corresponding vectors β⁽¹⁾,…,β⁽ᵖ⁾. The roots K₁>K₂>…>Kₚ are obtained from which equation?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "|ΣΣ′ − K I| = 0"
+        },
+        {
+          "key": "2",
+          "text": "|Σ̂ − K I| = 0"
+        },
+        {
+          "key": "3",
+          "text": "|Σ − K I| = 0"
+        },
+        {
+          "key": "4",
+          "text": "|Σ − K I′| = 0"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "|ΣΣ′ − K I| = 0"
+        },
+        {
+          "key": "2",
+          "text": "|Σ̂ − K I| = 0"
+        },
+        {
+          "key": "3",
+          "text": "|Σ − K I| = 0"
+        },
+        {
+          "key": "4",
+          "text": "|Σ − K I′| = 0"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — |Σ − K I| = 0",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 43",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 43, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "किसी वर्ग मैट्रिक्स के अभिलाक्षणिक मूल उसकी characteristic equation से प्राप्त होते हैं। यदि मैट्रिक्स Σ है, तो characteristic equation det(Σ−KI)=0 होती है; इसलिए विकल्प 3 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q044",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रायिकता वितरण एवं यादृच्छिक चर",
+      "question_number": 44,
+      "question_text_hi": "यदि X₁ तथा X₂ क्रमशः λ₁ तथा λ₂ प्राचल वाले दो स्वतंत्र पॉइसन चर हों, तो (X₁+X₂) का मान पहले से ज्ञात/घटित हो जाने पर X₁ का सप्रतिबंध वितरण क्या होगा?",
+      "question_text_en": "Let X₁ and X₂ be two independent Poisson variates with parameters λ₁ and λ₂ respectively. What will be the conditional distribution of X₁ when (X₁+X₂) has already been observed?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ज्यामितीय बंटन"
+        },
+        {
+          "key": "2",
+          "text": "द्विपद बंटन"
+        },
+        {
+          "key": "3",
+          "text": "पॉइसन बंटन"
+        },
+        {
+          "key": "4",
+          "text": "ऋणोत्तर द्विपद बंटन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Geometric distribution"
+        },
+        {
+          "key": "2",
+          "text": "Binomial distribution"
+        },
+        {
+          "key": "3",
+          "text": "Poisson distribution"
+        },
+        {
+          "key": "4",
+          "text": "Negative binomial distribution"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — द्विपद बंटन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 44",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 44, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दो स्वतंत्र पॉइसन चरों X₁ और X₂ के योग को n मानकर स्थिर कर देने पर X₁ का सप्रतिबंध वितरण द्विपद होता है: Binomial(n, λ₁/(λ₁+λ₂))। इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q045",
+      "concept_id": "catalog.indian_statistics_multivariate_analysis",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "बहुचर विश्लेषण एवं बहुचर वितरण",
+      "question_number": 45,
+      "question_text_hi": "दो समग्र माध्य सदिशों की तुलना करने के लिए कौन-सा बहुचर बंटन प्रयुक्त होगा, जबकि दोनों का समान प्रसरण-सहप्रसरण मैट्रिक्स Σ हो?",
+      "question_text_en": "Which multivariate distribution is used for comparing the mean vectors of two populations when the common variance-covariance matrix Σ is the same?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हॉटेलिंग T² बंटन"
+        },
+        {
+          "key": "2",
+          "text": "विशार्ट बंटन"
+        },
+        {
+          "key": "3",
+          "text": "महालनॉबिस D²"
+        },
+        {
+          "key": "4",
+          "text": "बहुचर प्रसामान्य बंटन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hotelling T² Distribution"
+        },
+        {
+          "key": "2",
+          "text": "Wishart Distribution"
+        },
+        {
+          "key": "3",
+          "text": "Mahalanobis D²"
+        },
+        {
+          "key": "4",
+          "text": "Multivariate Normal Distribution"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — हॉटेलिंग T² बंटन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 45",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 45, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "Hotelling T² परीक्षण दो या अधिक बहुचर माध्य सदिशों की तुलना के लिए प्रयुक्त होता है, विशेषकर जब समष्टियों का साझा covariance matrix माना गया हो। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q046",
+      "concept_id": "catalog.indian_statistics_sampling_distributions_and_order_statistics",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रतिचयन वितरण एवं क्रम सांख्यिकी",
+      "question_number": 46,
+      "question_text_hi": "यदि X एक सामान्य बंटित यादृच्छिक चर है, जिसका μ=1 तथा σ²=2 है, तो n=20 के लिए प्रतिदर्श माध्यिका का आसन्न (asymptotic) बंटन क्या होगा?",
+      "question_text_en": "If X is a normally distributed random variable with μ=1 and σ²=2, then what is the asymptotic distribution of the sample median for n=20?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "N(1, 1/10)"
+        },
+        {
+          "key": "2",
+          "text": "N(1, π/10)"
+        },
+        {
+          "key": "3",
+          "text": "N(1, π/20)"
+        },
+        {
+          "key": "4",
+          "text": "N(1, π/2)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "N(1, 1/10)"
+        },
+        {
+          "key": "2",
+          "text": "N(1, π/10)"
+        },
+        {
+          "key": "3",
+          "text": "N(1, π/20)"
+        },
+        {
+          "key": "4",
+          "text": "N(1, π/2)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — N(1, π/20)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 46",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 46, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सामान्य वितरण के लिए प्रतिदर्श माध्यिका का आसन्न विचरण πσ²/(2n) होता है। यहाँ σ²=2 और n=20 रखने पर विचरण π×2/(2×20)=π/20 तथा माध्य 1 मिलता है। इसलिए आसन्न बंटन N(1,π/20) है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q048",
+      "concept_id": "catalog.indian_statistics_moments_skewness_dispersion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "सांख्यिकीय माध्य, विषमता एवं प्रसरण",
+      "question_number": 48,
+      "question_text_hi": "सममित बंटन के लिए निम्नलिखित में से कौन-सा कथन सही है?",
+      "question_text_en": "For a symmetric distribution, which of the following is true?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "μ₂ > 0"
+        },
+        {
+          "key": "2",
+          "text": "μ₃ > 0"
+        },
+        {
+          "key": "3",
+          "text": "μ₃ = 0"
+        },
+        {
+          "key": "4",
+          "text": "μ₂ = 0"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "μ₂ > 0"
+        },
+        {
+          "key": "2",
+          "text": "μ₃ > 0"
+        },
+        {
+          "key": "3",
+          "text": "μ₃ = 0"
+        },
+        {
+          "key": "4",
+          "text": "μ₂ = 0"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — μ₃ = 0",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 48",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 48, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सममित वितरण में माध्य के सापेक्ष तीसरा केंद्रीय आघूर्ण μ₃ शून्य होता है, क्योंकि माध्य से दोनों ओर समान दूरी के विचलनों के घन परस्पर निरस्त हो जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q049",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रतिचयन एवं प्रतिचयन ढाँचा",
+      "question_number": 49,
+      "question_text_hi": "मान लीजिए X₁, X₂, …, Xₙ एक यादृच्छिक प्रतिदर्श है जो N(θ, σ²) से लिया गया है, जहाँ σ² ज्ञात है। θ के विश्वास-अंतराल के निर्माण के लिए निम्नलिखित में से कौन-सा मूल/पिवट व्यंजक प्रयुक्त किया जाता है?",
+      "question_text_en": "Let X₁, X₂, …, Xₙ be a random sample from N(θ, σ²), where σ² is known. Which of the following is used as a pivot expression to obtain a confidence interval for θ?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "√(n−1) (x̄−θ)/σ"
+        },
+        {
+          "key": "2",
+          "text": "√(n−1) (x̄−θ)/s"
+        },
+        {
+          "key": "3",
+          "text": "√n (x̄−θ)/σ"
+        },
+        {
+          "key": "4",
+          "text": "√n (x̄−θ)/s"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "√(n−1) (x̄−θ)/σ"
+        },
+        {
+          "key": "2",
+          "text": "√(n−1) (x̄−θ)/s"
+        },
+        {
+          "key": "3",
+          "text": "√n (x̄−θ)/σ"
+        },
+        {
+          "key": "4",
+          "text": "√n (x̄−θ)/s"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — √n (x̄−θ)/σ",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 49",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 49, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जब जनसंख्या विचरण σ² ज्ञात हो और नमूना सामान्य वितरण से हो, तब प्रतिदर्श माध्य का मानकीकृत पिवट Z=√n(x̄−θ)/σ मानक सामान्य वितरण का अनुसरण करता है। इसलिए विकल्प 3 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q050",
+      "concept_id": "catalog.indian_statistics_hypothesis_testing",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "परिकल्पना परीक्षण",
+      "question_number": 50,
+      "question_text_hi": "एक शून्य परिकल्पना को वैकल्पिक परिकल्पना के विरुद्ध परीक्षण में परीक्षण को अनभिनत (unbiased) कब कहा जाएगा?",
+      "question_text_en": "A test of a null hypothesis against an alternative hypothesis is said to be unbiased if:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परीक्षण की शक्ति ≥ α"
+        },
+        {
+          "key": "2",
+          "text": "यदि सांख्यिकी के क्रांतिक क्षेत्र में गिरने की प्रायिकता α हो (जहाँ α प्रथम प्रकार की त्रुटि का आकार है)"
+        },
+        {
+          "key": "3",
+          "text": "परीक्षण की शक्ति < α"
+        },
+        {
+          "key": "4",
+          "text": "परीक्षण की शक्ति = α"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Power of test ≥ α"
+        },
+        {
+          "key": "2",
+          "text": "If probability that statistic falls in the critical region is α (α is the size of Type I error)"
+        },
+        {
+          "key": "3",
+          "text": "Power of test < α"
+        },
+        {
+          "key": "4",
+          "text": "Power of test = α"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — परीक्षण की शक्ति ≥ α",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 50",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 50, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अनभिनत परीक्षण के लिए शक्ति फलन वैकल्पिक परिकल्पना के अंतर्गत कम-से-कम परीक्षण के आकार α के बराबर होना चाहिए। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    }
+  ]
+}
