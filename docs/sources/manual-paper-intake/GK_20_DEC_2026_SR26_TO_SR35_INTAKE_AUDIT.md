@@ -232,3 +232,18 @@ undefined
 - All candidates review-only; no live DB, learner Previous Exam/Quiz publish, seed or migration.
 
 **NEXT:** identify SR-29 from its cover; inspect all relevant question pages; extract Rajasthan GK/GS and Indian GK first through SR-35. Then Hindi, English, Mathematics and Science, then return to remaining Statistics/subject sections in source order.
+
+
+## 2026-12-25 — SR-29 Rajasthan GK/GS priority stage through Q119
+
+- Source: `docs/sources/29. gk.pdf`; RPSC Revenue Officer Grade-II & Executive Officer Grade-IV Competitive Re-Exam 2022, Local Self Government Department, exam date 23-03-2025, ORE-25, 120 questions, 32 pages, SHA-256 `b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f`.
+- Answer source: RPSC Official FINAL key published 22-07-2025, `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf`.
+- Processed 89 Rajasthan GK/GS candidate items: Q1–42, Q44, Q46, Q48–50, Q52, Q59, Q64–65, Q67–70, Q81–110, Q114–116 and Q119. Every record carries four substantive Hindi/English choices, final-key option number, Hindi explanation, original page, source hash and canonical topic/subtopic. All remain review-only.
+- Q81–Q110 are municipality act/local self-government content from original PDF pages 22–28. New taxonomy ID: `catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009`. Added Q114–Q116 state-specific urban schemes and Q119 Rajasthan's DAY-NULM implementation context.
+- Q54 is deleted by the RPSC final key (*); preserved with complete stem and four choices in the excluded audit record, not loaded as a valid MCQ.
+- Deferred to Indian GK/national-stage sweep: Q43,45,47,51,53,55–58,60–63,66,71–80,111–113,117,118,120. These are tracked as deferred, not silently dropped.
+- Tracker `GK_20_DEC_2026_SR29_QUESTION_TRACKER.csv` now has 120 question-number rows: 89 candidate-added, 1 excluded-deleted, 30 deferred. No unreadable question was skipped in this batch.
+- Offline Flutter candidate bank total expected: 2,495. Assets registered in pubspec and loader; tests cover all four new SR-29 batches and global unique count. All records still `NEEDS_REVIEW`/candidate-only/`live_database_write=false`.
+- Relevant integration commits: pubspec `5aa55946312b13781ee588e8429333be27f6f81a`; offline loader `a949dd5b50968c6affb16f5e4f37a4d132f0abc3`; test/count `047f17ad89e5ee60420e36dd072585a9c3822d71`; tracker `ccdf1acb2b7f28cbeda3d9693a2fa0d5dff508fe`.
+
+**NEXT:** perform SR-30 cover verification and page-image extraction, Rajasthan GK/GS first. Continue global Rajasthan-first sweep through SR-35 before processing the SR-29 deferred Indian GK questions.
