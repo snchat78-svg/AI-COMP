@@ -1,3 +1,14 @@
+## 2026-12-25 — User-approved global extraction priority and skip policy
+
+- **Priority order across the SR-26–SR-35 source-paper intake:** (1) Rajasthan GK/GS, (2) Indian GK, (3) Hindi, (4) English, (5) Mathematics, (6) Science. Within each category, retain paper/source identity and original question numbering.
+- Complete the highest-priority categories first, then proceed through the remaining categories in the stated order. Do not leave clearly readable, relevant questions unprocessed when closing a source paper.
+- If a question stem/options cannot be confidently read, understood, or mapped, **skip it rather than guess**. Record paper ID, original question number, PDF page, and a concise reason in the tracker/audit. Preserve a source locator so it can be revisited; continue with the next question immediately.
+- Never invent options, answer keys, explanations, or topic/subtopic IDs. Use the official answer key applicable to that exact paper (MODEL vs FINAL must remain distinct); retain ambiguity/review flags where appropriate.
+- Before moving to the next paper, reconcile all question numbers in the current paper: valid candidates, official deletions/cancellations, and skipped/unreadable items must all be accounted for. Then run asset/loader/test checks, update trackers and continuity checkpoint, and only then advance to the next paper.
+- Candidate-only / review gates remain in force: no student-facing Previous Exam/Quiz publication and no live DB write unless a separate approved verification/promotion workflow explicitly authorizes it.
+
+---
+
 ## 2026-12-25 — SR-27 Q61–Q70 source-retrieval blocker (no fabricated intake)
 
 - Resumed from the exact Q51–Q60 checkpoint. Confirmed that SR-27 Q1–Q60 are accounted for (58 valid candidates + deleted Q47 and Q54). No work was repeated.
