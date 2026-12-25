@@ -2788,4 +2788,47 @@ void main() {
     expect(sr27.last.answerInHindi, 'विकल्प 1 — कोटा');
   });
 
+
+  test('SR-27 Q31-Q40 are source-page matched Hindi candidates with RPSC final-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-27-Q') &&
+      item.questionNumber >= 31 && item.questionNumber <= 40).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{31:3,32:3,33:4,34:3,35:1,36:3,37:4,38:2,39:2,40:3};
+    expect(sr27, hasLength(10));
+    expect(sr27.map((item)=>item.questionNumber).toList(), <int>[31,32,33,34,35,36,37,38,39,40]);
+    for(final item in sr27) {
+      expect(item.examName, 'RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject');
+      expect(item.examDate, '2024-08-25');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf'));
+      expect(item.sourceReference, startsWith('SR-27 — RPSC Assistant Statistical Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber == 31 ? 7 : item.questionNumber <= 36 ? 8 : 9;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr27.first.answerInHindi, 'विकल्प 3 — कृष एवं भूमि (AI Krish और AI Bhoomi)');
+    expect(sr27[1].answerInHindi, 'विकल्प 3 — केवल कथन (i) सत्य है');
+    expect(sr27[2].answerInHindi, 'विकल्प 4 — प्रोफेसर कैलाश चन्द सोडाणी');
+    expect(sr27[3].answerInHindi, 'विकल्प 3 — आलोक शुक्ला');
+    expect(sr27[4].answerInHindi, 'विकल्प 1 — तृतीय स्थान');
+    expect(sr27[5].answerInHindi, 'विकल्प 3 — जोगाराम पटेल');
+    expect(sr27[6].answerInHindi, 'विकल्प 4 — चौथे स्थान पर');
+    expect(sr27[7].answerInHindi, 'विकल्प 2 — मार्च, 2024');
+    expect(sr27[8].answerInHindi, 'विकल्प 2 — ₹500 करोड़');
+    expect(sr27.last.answerInHindi, 'विकल्प 3 — चिदानंद नाइक');
+  });
+
 }
