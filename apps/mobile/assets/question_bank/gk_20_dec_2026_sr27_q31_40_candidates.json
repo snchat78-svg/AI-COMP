@@ -1,0 +1,826 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-27 Q31-Q40: ten page-image-matched Hindi Previous Paper candidate appearances from RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject, booklet OSA-24. Official final-key answers published 01-04-2025; Hindi/English stems and four options, Hindi explanations, source pages and existing topic/subtopic mappings; review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q31 original PDF p.7; Q32-Q36 p.8; Q37-Q40 p.9. Official RPSC final-key options: 31=3, 32=3, 33=4, 34=3, 35=1, 36=3, 37=4, 38=2, 39=2, 40=3. All candidates remain review-only pending final question/explanation proofreading; no live database write.",
+  "source_manifest": {
+    "source_id": "SR-27",
+    "file_name": "27 gk .pdf",
+    "sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+    "exam_date": "2024-08-25",
+    "booklet_code": "OSA-24",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q031",
+      "concept_id": "catalog.indian_science_information_technology_and_digital_productivity",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "सूचना प्रौद्योगिकी एवं उत्पादकता सॉफ्टवेयर",
+      "question_number": 31,
+      "question_text_hi": "मई, 2024 में दूरदर्शन किसान चैनल द्वारा लॉन्च किए गए ए.आई. (आर्टिफिशियल इंटेलिजेंस) एंकरों के नाम निम्नलिखित में से कौन-से हैं?",
+      "question_text_en": "Which are the names of the AI (Artificial Intelligence) anchors launched by Doordarshan Kisan Channel in May 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रानी एवं कृषि"
+        },
+        {
+          "key": "2",
+          "text": "भूमिका एवं राजा"
+        },
+        {
+          "key": "3",
+          "text": "कृष एवं भूमि"
+        },
+        {
+          "key": "4",
+          "text": "फार्मर एवं नंदिनी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rani and Krishi"
+        },
+        {
+          "key": "2",
+          "text": "Bhoomika and Raja"
+        },
+        {
+          "key": "3",
+          "text": "Krish and Bhoomi"
+        },
+        {
+          "key": "4",
+          "text": "Farmer and Nandini"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कृष एवं भूमि (AI Krish और AI Bhoomi)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 31",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 31, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सूचना एवं प्रसारण तथा कृषि मंत्रालय की 24 मई 2024 की PIB विज्ञप्ति के अनुसार DD Kisan ने 26 मई 2024 को दो AI एंकर—AI Krish और AI Bhoomi—लॉन्च करने की घोषणा की थी। इसलिए विकल्प 3 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2021431&lang=2&noshow=1&reg=48"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q032",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_public_finance_basics",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "लोक वित्त की मूल बातें",
+      "question_number": 32,
+      "question_text_hi": "राजस्थान के वित्त विभाग द्वारा शुरू की गई एमनेस्टी स्कीम 2024 के बारे में निम्नलिखित कथनों पर विचार कीजिए— (i) यह बकाया कर मांगों और विवादित राशियों का समाधान करती है। (ii) इसका उद्देश्य लघु उद्यमियों को अनुदान प्रदान करना है। निम्नलिखित में से सही विकल्प का चयन कीजिए—",
+      "question_text_en": "Consider the following statements about Amnesty Scheme 2024 introduced by the Finance Department of Rajasthan: (i) It addresses outstanding tax demands and disputed amounts. (ii) It aims to provide subsidies to small entrepreneurs. Select the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन (ii) सत्य है"
+        },
+        {
+          "key": "2",
+          "text": "दोनों कथन (i) एवं (ii) सत्य हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल कथन (i) सत्य है"
+        },
+        {
+          "key": "4",
+          "text": "दोनों कथन (i) एवं (ii) असत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement (ii) is true"
+        },
+        {
+          "key": "2",
+          "text": "Both statements (i) and (ii) are true"
+        },
+        {
+          "key": "3",
+          "text": "Only statement (i) is true"
+        },
+        {
+          "key": "4",
+          "text": "Both statements (i) and (ii) are false"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केवल कथन (i) सत्य है",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 32",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 32, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान वित्त विभाग की 8 फरवरी 2024 की राजपत्र अधिसूचना में एमनेस्टी स्कीम 2024 को कर में छूट तथा बकाया मांगों और विवादित राशियों के निपटारे के लिए घोषित किया गया था। छोटे उद्यमियों को सब्सिडी देना इस अधिसूचना का उद्देश्य नहीं है। अतः केवल कथन (i) सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2024-2025%20%28Vote%20on%20Account%29/2024.pdf#page=32"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q033",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "शिक्षा एवं छात्रवृत्ति कार्यक्रम",
+      "question_number": 33,
+      "question_text_hi": "राजस्थान कॉलेज एजुकेशन सोसायटी (राज-सेस) के अंतर्गत संचालित 303 महाविद्यालयों की समीक्षा हेतु गठित उच्च स्तरीय समिति का संयोजक निम्नलिखित में से किसे नियुक्त किया गया है?",
+      "question_text_en": "Who has been appointed as the Convenor of the High Level Committee constituted to review 303 colleges operating under Rajasthan College Education Society (Raj-CES)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रोफेसर शोभा राम शर्मा"
+        },
+        {
+          "key": "2",
+          "text": "प्रोफेसर मनोज दीक्षित"
+        },
+        {
+          "key": "3",
+          "text": "प्रोफेसर बी.एल. चौधरी"
+        },
+        {
+          "key": "4",
+          "text": "प्रोफेसर कैलाश चन्द सोडाणी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Professor Shobha Ram Sharma"
+        },
+        {
+          "key": "2",
+          "text": "Professor Manoj Dixit"
+        },
+        {
+          "key": "3",
+          "text": "Professor B.L. Choudhary"
+        },
+        {
+          "key": "4",
+          "text": "Professor Kailash Chand Sodani"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — प्रोफेसर कैलाश चन्द सोडाणी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 33",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 33, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की 1 अप्रैल 2025 को प्रकाशित आधिकारिक अंतिम उत्तरकुंजी में प्रश्न 33 का उत्तर विकल्प 4 है—प्रोफेसर कैलाश चन्द सोडाणी। यह समिति राज-सेस के अंतर्गत संचालित 303 महाविद्यालयों की समीक्षा के लिए गठित की गई थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q034",
+      "concept_id": "catalog.indian_environment_biodiversity",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "वन, जैव-विविधता एवं संरक्षण",
+      "question_number": 34,
+      "question_text_hi": "निम्नांकित में से भारत से ‘गोल्डमैन एनवायरनमेंटल प्राइज–2024’ का विजेता कौन है?",
+      "question_text_en": "Who among the following is the winner of the Goldman Environmental Prize 2024 from India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "महेश मेहता"
+        },
+        {
+          "key": "2",
+          "text": "राजेन्द्र सिंह"
+        },
+        {
+          "key": "3",
+          "text": "आलोक शुक्ला"
+        },
+        {
+          "key": "4",
+          "text": "मेधा पाटकर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mahesh Mehta"
+        },
+        {
+          "key": "2",
+          "text": "Rajendra Singh"
+        },
+        {
+          "key": "3",
+          "text": "Alok Shukla"
+        },
+        {
+          "key": "4",
+          "text": "Medha Patkar"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — आलोक शुक्ला",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 34",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 34, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "गोल्डमैन एनवायरनमेंटल प्राइज की आधिकारिक 2024 विजेता सूची में भारत/एशिया श्रेणी के विजेता आलोक शुक्ला हैं। उन्होंने छत्तीसगढ़ के हसदेव अरण्य क्षेत्र के जैव-विविधता-समृद्ध वनों की रक्षा के लिए सामुदायिक अभियान का नेतृत्व किया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://www.goldmanprize.org/press_releases/2024-press-release/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q035",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 35,
+      "question_text_hi": "मई, 2024 में ए.टी.डी. (एसोसिएशन फॉर टैलेंट डेवलपमेंट) बेस्ट अवार्ड्स, यू.एस.ए. में एन.टी.पी.सी. ने वैश्विक स्तर पर कौन-सा स्थान हासिल किया?",
+      "question_text_en": "Which rank did NTPC secure globally at the ATD (Association for Talent Development) BEST Awards, USA in May 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तृतीय"
+        },
+        {
+          "key": "2",
+          "text": "चतुर्थ"
+        },
+        {
+          "key": "3",
+          "text": "द्वितीय"
+        },
+        {
+          "key": "4",
+          "text": "प्रथम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Third"
+        },
+        {
+          "key": "2",
+          "text": "Fourth"
+        },
+        {
+          "key": "3",
+          "text": "Second"
+        },
+        {
+          "key": "4",
+          "text": "First"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — तृतीय स्थान",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 35",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 35, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "NTPC की 21 मई 2024 की आधिकारिक विज्ञप्ति और PIB के 22 मई 2024 के विवरण के अनुसार NTPC ने ATD BEST Award 2024 में वैश्विक स्तर पर तीसरा स्थान प्राप्त किया था। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://ntpc.co.in/media/press-releases/ntpc-secures-3rd-rank-atd-best-award-2024",
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2021284&lang=2&reg=48"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q036",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_district_administration",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "प्रशासन एवं कानून",
+      "canonical_subtopic": "जिला प्रशासन",
+      "question_number": 36,
+      "question_text_hi": "राजस्व विभाग, राजस्थान की अधिसूचना द्वारा नवगठित 17 जिलों एवं तीन संभागों की प्रशासनिक आवश्यकता की समीक्षा हेतु गठित मंत्रिमंडलीय उपसमिति का निम्नांकित में से कौन सदस्य नहीं है?",
+      "question_text_en": "Who among the following is not a member of the Cabinet Sub-Committee constituted by notification of the Revenue Department, Rajasthan, to review the administrative requirements of the newly formed 17 districts and three divisions?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सुरेश सिंह रावत"
+        },
+        {
+          "key": "2",
+          "text": "हेमन्त मीणा"
+        },
+        {
+          "key": "3",
+          "text": "जोगाराम पटेल"
+        },
+        {
+          "key": "4",
+          "text": "राज्यवर्धन सिंह राठौड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Suresh Singh Rawat"
+        },
+        {
+          "key": "2",
+          "text": "Hemant Meena"
+        },
+        {
+          "key": "3",
+          "text": "Jogaram Patel"
+        },
+        {
+          "key": "4",
+          "text": "Rajyavardhan Singh Rathore"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जोगाराम पटेल",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 36",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 36, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तरकुंजी में विकल्प 3 सही है। इस समीक्षा उपसमिति में सुरेश सिंह रावत, हेमन्त मीणा और राज्यवर्धन सिंह राठौड़ जैसे मंत्री शामिल थे; जोगाराम पटेल इस समिति के सदस्य नहीं थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://curioussparoows.com/exam-prep/pyq/rajasthan-geography/g1-3/2/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q037",
+      "concept_id": "catalog.indian_science_defence_technology",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "अंतरिक्ष, रक्षा एवं प्रौद्योगिकी",
+      "question_number": 37,
+      "question_text_hi": "‘वैश्विक सैन्य खर्च पर एस.आई.पी.आर.आई. (सिपरी) रिपोर्ट 2024’ के अनुसार, 2023 में भारत किस स्थान पर था?",
+      "question_text_en": "According to the SIPRI Report 2024 on Global Military Spending, at which place was India in 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाँचवें"
+        },
+        {
+          "key": "2",
+          "text": "तीसरे"
+        },
+        {
+          "key": "3",
+          "text": "छठे"
+        },
+        {
+          "key": "4",
+          "text": "चौथे"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fifth"
+        },
+        {
+          "key": "2",
+          "text": "Third"
+        },
+        {
+          "key": "3",
+          "text": "Sixth"
+        },
+        {
+          "key": "4",
+          "text": "Fourth"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — चौथे स्थान पर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 37",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 37, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "SIPRI की अप्रैल 2024 की रिपोर्ट के अनुसार 2023 में भारत विश्व का चौथा सबसे बड़ा सैन्य व्यय करने वाला देश था। भारत का सैन्य व्यय लगभग 83.6 अरब अमेरिकी डॉलर दर्ज किया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://www.sipri.org/media/press-release/2024/global-military-spending-surges-amid-war-rising-tensions-and-insecurity"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q038",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "झीलें, बाँध एवं नहरें",
+      "canonical_subtopic": "भूजल संरक्षण एवं जल जीवन मिशन",
+      "question_number": 38,
+      "question_text_hi": "बेहतर जल प्रबंधन के लिए राजस्थान में राज्य जल संसाधन सूचना प्रणाली (State Water Resources Information System) डैशबोर्ड किस माह में प्रारंभ किया गया था?",
+      "question_text_en": "In which month was the State Water Resources Information System Dashboard launched in Rajasthan for better water management?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मई, 2024"
+        },
+        {
+          "key": "2",
+          "text": "मार्च, 2024"
+        },
+        {
+          "key": "3",
+          "text": "फरवरी, 2024"
+        },
+        {
+          "key": "4",
+          "text": "अप्रैल, 2024"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "May, 2024"
+        },
+        {
+          "key": "2",
+          "text": "March, 2024"
+        },
+        {
+          "key": "3",
+          "text": "February, 2024"
+        },
+        {
+          "key": "4",
+          "text": "April, 2024"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मार्च, 2024",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 38",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 38, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान राज्य जल संसाधन सूचना प्रणाली डैशबोर्ड का उद्घाटन मार्च 2024 के मध्य में किया गया था। इसका उद्देश्य बाँधों, जलाशयों, नहरों, वर्षा और भूजल की जानकारी के माध्यम से जल उपलब्धता का आकलन तथा बेहतर जल प्रबंधन करना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-water-resources-dashboard-launch-state-water-management/articleshow/108536136.cms",
+        "https://nwic.in/rajasthan-WRIS/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q039",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_panch_gaurav_program",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "पंच गौरव कार्यक्रम एवं जिला नियोजन",
+      "question_number": 39,
+      "question_text_hi": "राजस्थान के परिवर्तित बजट 2024–25 के अनुसार, ‘डॉ. श्यामा प्रसाद मुखर्जी जिला उत्थान योजना’ हेतु कितनी धनराशि का प्रावधान किया गया है?",
+      "question_text_en": "According to the Modified Budget 2024–25 of Rajasthan, what amount has been provided for the 'Dr. Shyama Prasad Mukherjee Jila Utthan Yojana'?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "₹100 करोड़"
+        },
+        {
+          "key": "2",
+          "text": "₹500 करोड़"
+        },
+        {
+          "key": "3",
+          "text": "₹700 करोड़"
+        },
+        {
+          "key": "4",
+          "text": "₹300 करोड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "₹100 crore"
+        },
+        {
+          "key": "2",
+          "text": "₹500 crore"
+        },
+        {
+          "key": "3",
+          "text": "₹700 crore"
+        },
+        {
+          "key": "4",
+          "text": "₹300 crore"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ₹500 करोड़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 39",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 39, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के परिवर्तित बजट 2024–25 में प्रत्येक जिले की प्राथमिक समस्याओं के समाधान और आवश्यक विकास कार्यों के लिए डॉ. श्यामा प्रसाद मुखर्जी जिला उत्थान योजना हेतु ₹500 करोड़ का प्रावधान घोषित किया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://indianexpress.com/article/india/rajasthan-budget-puts-focus-back-on-electricity-roads-water-9445307/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q040",
+      "concept_id": "catalog.indian_culture_religion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "कला, संस्कृति एवं धर्म",
+      "question_number": 40,
+      "question_text_hi": "निम्नलिखित में से कौन फिल्म ‘सनफ्लावर्स वर द फर्स्ट वन्स टू नो’ के निर्देशक हैं, जिसने 77वें कान्स फिल्म महोत्सव में ‘ला सिनेफ पुरस्कार’ जीता?",
+      "question_text_en": "Who among the following is the director of the film 'Sunflowers Were the First Ones to Know', which won the La Cinef Award at the 77th Cannes Film Festival?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संतोष सिवन"
+        },
+        {
+          "key": "2",
+          "text": "मैसम अली"
+        },
+        {
+          "key": "3",
+          "text": "चिदानंद नाइक"
+        },
+        {
+          "key": "4",
+          "text": "पायल कपाड़िया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Santosh Sivan"
+        },
+        {
+          "key": "2",
+          "text": "Maisam Ali"
+        },
+        {
+          "key": "3",
+          "text": "Chidananda Naik"
+        },
+        {
+          "key": "4",
+          "text": "Payal Kapadia"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — चिदानंद नाइक",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 40",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 40, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "फिल्म ‘Sunflowers Were the First Ones to Know’ का निर्देशन चिदानंद एस. नाइक ने किया था। फिल्म ने 77वें कान्स फिल्म महोत्सव के La Cinef खंड में प्रथम पुरस्कार जीता; फिल्म महोत्सव की आधिकारिक वेबसाइट पर निर्देशक का नाम दर्ज है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://www.festival-cannes.com/en/f/sunflowers-were-the-first-ones-to-know/",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2021475&lang=2&reg=48"
+      ]
+    }
+  ]
+}
