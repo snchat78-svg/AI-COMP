@@ -51,6 +51,7 @@ flutter:
     - assets/question_bank/gk_20_dec_2026_sr26_q91_100_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr27_q1_10_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr27_q11_20_candidates.json
+    - assets/question_bank/gk_20_dec_2026_sr27_q21_30_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr3_q1_40_candidates.json
     - assets/question_bank/gk_20_dec_2026_sr4_q1_40_candidates.json
     - assets/question_bank/sr1_gk_q1_100_candidates.json
