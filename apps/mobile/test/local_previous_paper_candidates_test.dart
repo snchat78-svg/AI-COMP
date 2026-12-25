@@ -2624,4 +2624,44 @@ void main() {
       'catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature');
   });
 
+
+  test('SR-26 Q91-Q100 are source-page matched Hindi candidates with RPSC model-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr26 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-26-Q') &&
+      item.questionNumber >= 91 && item.questionNumber <= 100).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{91:4,92:2,93:2,94:2,95:2,96:1,97:2,98:3,99:3,100:4};
+    expect(sr26, hasLength(10));
+    expect(sr26.map((item)=>item.questionNumber).toList(), <int>[91,92,93,94,95,96,97,98,99,100]);
+    for(final item in sr26) {
+      expect(item.examName, 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)');
+      expect(item.examDate, '2024-09-08');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.'));
+      expect(item.sourceReference, startsWith('SR-26 — RPSC Assistant Professor'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 94 ? 20 : item.questionNumber <= 98 ? 21 : 22;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr26.first.answerInHindi, 'विकल्प 4 — लेफ्टिनेंट जनरल मनजिंदर सिंह');
+    expect(sr26[1].answerInHindi, 'विकल्प 2 — बीकानेर एवं उदयपुर');
+    expect(sr26[5].answerInHindi, 'विकल्प 1 — 8.26%');
+    expect(sr26[7].answerInHindi, 'विकल्प 3 — अशोक कुमार पारख');
+    expect(sr26[8].answerInHindi, 'विकल्प 3 — (A) एवं (C)');
+    expect(sr26.last.answerInHindi, 'विकल्प 4 — 25 लाख रुपये');
+    expect(sr26.firstWhere((item)=>item.questionNumber==98).answerReviewFlag, isEmpty);
+  });
+
 }
