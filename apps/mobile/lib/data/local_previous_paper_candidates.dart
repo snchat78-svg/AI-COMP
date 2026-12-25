@@ -723,6 +723,28 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01',
     );
 
+    final sr28GkFirstRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr28_q1_10_candidates.json',
+      sourceId: 'SR-28',
+      examName: 'RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 10,
+      expectedQuestionNumbers: const <int>{1, 2, 3, 4, 5, 6, 7, 8, 9, 10},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02',
+    );
+
+    final sr28GkSecondRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr28_q11_19_candidates.json',
+      sourceId: 'SR-28',
+      examName: 'RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf',
+      expectedCount: 9,
+      expectedMaxQuestionNumber: 19,
+      expectedQuestionNumbers: const <int>{11, 12, 13, 14, 15, 16, 17, 18, 19},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2257,6 +2279,8 @@ class LocalPreviousPaperCandidates {
       ...sr27GkFourthRows,
       ...sr27GkFifthRows,
       ...sr27GkSixthRows,
+      ...sr28GkFirstRows,
+      ...sr28GkSecondRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
