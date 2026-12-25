@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-27 candidate intake Q1–Q40
+
+- The third and fourth ten-question batches are now committed; Q31–Q40 are matched to original source pages p.7–9 and use the RPSC final key published 01-04-2025.
+- Official final-key options Q31–Q40: **3,3,4,3,1,3,4,2,2,3**.
+- Topic mapping covers AI technology, tax settlement/public finance, higher education, environmental conservation, NTPC talent development, district administration, defence expenditure, water resources, district development planning and cinema/culture.
+- Official/non-RPSC source checks confirm AI Krish and AI Bhoomi (PIB), Rajasthan Amnesty Scheme notification, Alok Shukla (Goldman Prize), NTPC award (NTPC/PIB), 2023 military-spending rank (SIPRI), WRIS March 2024 launch coverage, ₹500 crore district scheme provision and Chidananda Naik’s Cannes award. RPSC official final key is used for Q33 and Q36 answer numbers.
+- Q31–Q40 asset is registered in pubspec and offline candidate loader; a regression test and tracker rows were added.
+- All 40 SR-27 question appearances remain review-only and not visible as published student Previous Exam questions.
+- Current SR-27 contiguous candidate coverage: Q1–Q40 (40/150). Next Q41–Q50.
+
+---
+
 ## 2026-12-25 — SR-27 candidate intake Q1–Q30
 
 - Added SR-27 Q21–Q30 as a third ten-question offline candidate batch; original source pages Q21–Q25=p.6 and Q26–Q30=p.7.
