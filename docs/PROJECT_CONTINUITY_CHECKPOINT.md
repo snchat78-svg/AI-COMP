@@ -1,3 +1,19 @@
+## 2026-12-25 — SR-27 Q41–Q50 processed; deleted Q47 preserved separately
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q41_50_candidates.json`. The batch covers the ten printed question numbers: **9 valid MCQ candidates** and **1 excluded/deleted question**. Q41 is original PDF p.9; Q42–Q46 p.10; Q47–Q50 p.11.
+- Official RPSC final key values: Q41=1, Q42=1, Q43=3, Q44=2, Q45=1, Q46=3, **Q47=*** (deleted), Q48=3, Q49=3, Q50=1.
+- Q47 is not converted into an answerable MCQ. Its complete Hindi/English stem, all four printed options, page and source details are preserved in the asset's `excluded_questions` record, with reason `RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED`. The tracker includes Q47 as `EXCLUDED_DELETED` and no learner candidate ID.
+- Mapped the valid items to Statistics and Quantitative Analysis: ANOVA/experimental design; sampling; multivariate analysis; probability distributions; sampling distributions; moments/skewness; hypothesis testing.
+- Added four focused Statistics subtopics to the existing offline catalogue (not generic empty topics): ANOVA/experimental design; probability distributions and random variables; multivariate analysis; sampling distributions and order statistics.
+- New asset registered in `pubspec.yaml` and offline loader with expected candidate count 9 and explicit Q47 exclusion. Regression test validates Q41–Q50 accounting, nine candidate sequence, all source/answer/topic fields and the deleted Q47 record. The whole-bank test count has been updated to **2,378**.
+- Commits: taxonomy `ceb66f4bc3bb150faaaea090d79b5cbfb14350b2`; candidate asset `70ebfbb61c645867eab90eb044c17eef8a45292f`; pubspec `b260c5b3bfdf78bcaa3e940ce37231d470dc0090`; loader `f709c66035b20e7c7a4eb68d72761df5f609198d`; tests/global count `0d02f0564869c5a157c9bf296273f741657925ec`; tracker `57f542def5e9cd226bfeebfda300be7fbf213dcc`.
+- Q41–Q50 valid records remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. Q47 is excluded from the valid candidate/quiz bank because RPSC deleted it. No live database or student-visible Previous Exam import.
+- SR-27 contiguous coverage: question numbers Q1–Q50 have all been accounted for; 49 valid MCQ candidates and 1 officially deleted record (out of 150). SR-26 candidate extraction remains Q1–Q100 complete.
+
+**EXACT NEXT ACTION:** process SR-27 Q51–Q60 from original PDF p.11–13, with final-key verification and question-topic mapping.
+
+---
+
 ## 2026-12-25 — SR-27 Q31–Q40 added; contiguous candidate coverage Q1–Q40
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q31_40_candidates.json` with ten source-image-matched questions. Q31 is on original PDF p.7; Q32–Q36 p.8; Q37–Q40 p.9.
