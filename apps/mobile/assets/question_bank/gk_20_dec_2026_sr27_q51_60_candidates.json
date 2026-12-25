@@ -1,0 +1,763 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-27 Q51-Q60: nine answerable page-image-matched Hindi candidate appearances and one officially deleted question preserved separately.",
+  "candidate_count": 9,
+  "source_question_count": 10,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q51-Q52 original PDF p.11; Q53-Q57 p.12; Q58-Q60 p.13. Official final-key options: 51=2,52=3,53=3,54=*,55=1,56=2,57=4,58=4,59=1,60=4. Q54 is excluded because RPSC final key marks it '*'. All valid entries remain review-only; no DB or learner quiz writes.",
+  "source_manifest": {
+    "source_id": "SR-27",
+    "file_name": "27 gk .pdf",
+    "sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+    "exam_date": "2024-08-25",
+    "booklet_code": "OSA-24",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 54,
+      "pdf_page": 12,
+      "source_id": "SR-27",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 54, मूल PDF पृष्ठ 12",
+      "question_text_hi": "दो से अधिक स्वतंत्र समग्र प्रसरण-सहप्रसरण मैट्रिक्सों के मध्य की समानता के परीक्षण के लिए निम्न में से कौनसा बंटन प्रयुक्त होगा?",
+      "question_text_en": "Which distribution is used to test equality among more than two independent population's variance-covariance matrices?",
+      "options_hi": [
+        "(1) हॉटेलिंग T² बंटन",
+        "(2) बहुचर प्रसामान्य बंटन",
+        "(3) बहुचर Δ आधार",
+        "(4) विशार्ट बंटन"
+      ],
+      "options_en": [
+        "(1) Hotelling T² Distribution",
+        "(2) Multivariate Normal Distribution",
+        "(3) Multivariate Δ Criterion",
+        "(4) Wishart Distribution"
+      ],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "The official RPSC final answer key published 01-04-2025 marks question 54 with '*', without a valid answer option. The original question and four printed options are preserved here for audit, but it must not be presented as an answerable MCQ."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q051",
+      "concept_id": "catalog.indian_statistics_official_statistical_system",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "भारत की आधिकारिक सांख्यिकीय व्यवस्था",
+      "question_number": 51,
+      "question_text_hi": "केंद्र में बहुउद्देशीय सामाजिक-आर्थिक सर्वेक्षणों का आयोजन करना मुख्य रूप से किसका कार्य है?",
+      "question_text_en": "At the Centre, multipurpose socio-economic surveys are mainly conducted by which organisation?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रीय सूचना विज्ञान केंद्र (NIC)"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रीय नमूना सर्वेक्षण संगठन (NSSO)"
+        },
+        {
+          "key": "3",
+          "text": "भारतीय सांख्यिकी संस्थान (ISI)"
+        },
+        {
+          "key": "4",
+          "text": "केंद्रीय सांख्यिकी संगठन (CSO)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "National Informatics Centre"
+        },
+        {
+          "key": "2",
+          "text": "National Sample Survey Organisation (NSSO)"
+        },
+        {
+          "key": "3",
+          "text": "Indian Statistical Institute"
+        },
+        {
+          "key": "4",
+          "text": "Central Statistical Organisation (CSO)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राष्ट्रीय नमूना सर्वेक्षण संगठन (NSSO)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 51",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 51, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राष्ट्रीय नमूना सर्वेक्षण संगठन (NSSO) देश में उपभोग, रोजगार, सामाजिक-आर्थिक स्थितियों और अन्य विषयों पर बहुउद्देशीय नमूना सर्वेक्षण करता है। राष्ट्रीय सूचना विज्ञान केंद्र मुख्यतः ई-गवर्नेंस/सूचना प्रौद्योगिकी सेवाएँ देता है। इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q052",
+      "concept_id": "catalog.indian_statistics_moments_skewness_dispersion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "सांख्यिकीय माध्य, विषमता एवं प्रसरण",
+      "question_number": 52,
+      "question_text_hi": "माध्यिका के सापेक्ष निरपेक्ष विचलनों का योग होता है—",
+      "question_text_en": "The sum of absolute deviations about the median is—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनंत"
+        },
+        {
+          "key": "2",
+          "text": "शून्य"
+        },
+        {
+          "key": "3",
+          "text": "न्यूनतम"
+        },
+        {
+          "key": "4",
+          "text": "अधिकतम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Infinite"
+        },
+        {
+          "key": "2",
+          "text": "Zero"
+        },
+        {
+          "key": "3",
+          "text": "Least"
+        },
+        {
+          "key": "4",
+          "text": "Greatest"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — न्यूनतम",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 52",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 52, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "किसी प्रेक्षण-समूह के निरपेक्ष विचलनों का योग जिस केंद्रीय मान से न्यूनतम होता है, वह माध्यिका है। माध्य वर्ग विचलनों के योग को न्यूनतम करता है, जबकि माध्यिका निरपेक्ष विचलनों के योग को न्यूनतम करती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q053",
+      "concept_id": "catalog.indian_statistics_official_statistical_system",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "भारत की आधिकारिक सांख्यिकीय व्यवस्था",
+      "question_number": 53,
+      "question_text_hi": "अप्रैल 1985 में उपभोक्ता मूल्य सूचकांक 125 था। भोजन का सूचकांक 120 तथा अन्य वस्तुओं का सूचकांक 135 था। भोजन पर व्यय के लिए कुल भार का प्रतिशत है—",
+      "question_text_en": "The consumer price index for April 1985 was 125. The food index was 120 and 135 for other items. The percentage of total weight given to food is—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "68%"
+        },
+        {
+          "key": "2",
+          "text": "63.5%"
+        },
+        {
+          "key": "3",
+          "text": "66.67%"
+        },
+        {
+          "key": "4",
+          "text": "67.25%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "68%"
+        },
+        {
+          "key": "2",
+          "text": "63.5%"
+        },
+        {
+          "key": "3",
+          "text": "66.67%"
+        },
+        {
+          "key": "4",
+          "text": "67.25%"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 66.67%",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 53",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 53, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारित सूचकांक के अनुसार 125 = 120w + 135(1−w)। हल करने पर 125 = 135−15w, अतः 15w=10 और w=10/15=2/3। इसलिए भोजन का भार 66.67 प्रतिशत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q055",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रायिकता वितरण एवं यादृच्छिक चर",
+      "question_number": 55,
+      "question_text_hi": "F(v₁, v₂) बंटन का बहुलक है—",
+      "question_text_en": "The mode of F(v₁, v₂) distribution is—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(v₂/(v₂+2)) × ((v₁−2)/v₁), जहाँ v₁>2"
+        },
+        {
+          "key": "2",
+          "text": "((v₂+1)/(v₂+2)) × ((v₁−2)/v₁), जहाँ v₁>2"
+        },
+        {
+          "key": "3",
+          "text": "(v₂/v₁) × ((v₁+1)/(v₂−1)), जहाँ v₁>1"
+        },
+        {
+          "key": "4",
+          "text": "(v₂/(v₂+2)) × ((v₁−2)/(v₁+1)), जहाँ v₁>2"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(v₂/(v₂+2)) × ((v₁−2)/v₁), v₁>2"
+        },
+        {
+          "key": "2",
+          "text": "((v₂+1)/(v₂+2)) × ((v₁−2)/v₁), v₁>2"
+        },
+        {
+          "key": "3",
+          "text": "(v₂/v₁) × ((v₁+1)/(v₂−1)), v₁>1"
+        },
+        {
+          "key": "4",
+          "text": "(v₂/(v₂+2)) × ((v₁−2)/(v₁+1)), v₁>2"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (v₂/(v₂+2)) × ((v₁−2)/v₁)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 55",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 55, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "F-वितरण के लिए, v₁>2 होने पर बहुलक का सूत्र ((v₁−2)/v₁) × (v₂/(v₂+2)) है। यह विकल्प 1 से मेल खाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q056",
+      "concept_id": "catalog.indian_economy_agriculture",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "कृषि, फसल एवं ग्रामीण योजनाएँ",
+      "question_number": 56,
+      "question_text_hi": "यदि Y एकांक क्षेत्रफल में चयनित फसलों के कुल उत्पादन को, Yₙ राष्ट्रीय स्तर पर उन्हीं संबंधित फसलों के कुल उत्पादन को, T एकांक क्षेत्रफल के कुल फसली क्षेत्रफल को तथा Tₙ राष्ट्रीय स्तर के कुल फसली क्षेत्रफल को निरूपित करता है, तो राष्ट्रीय कृषि उत्पादकता सूचकांक (PI) होगा—",
+      "question_text_en": "If Y denotes total production of selected crops in a unit area, Yₙ denotes total production of the same related crops at the national level, T denotes total cropped area of the unit, and Tₙ denotes total cropped area at the national scale, then the National Agricultural Productivity Index (PI) is given by—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "PI = (Y×Yₙ) ÷ (T×Tₙ)"
+        },
+        {
+          "key": "2",
+          "text": "PI = (T×Yₙ) ÷ (Y×Tₙ)"
+        },
+        {
+          "key": "3",
+          "text": "PI = (Y×Tₙ) ÷ (Yₙ×T)"
+        },
+        {
+          "key": "4",
+          "text": "PI = (T×Tₙ) ÷ (Y×Yₙ)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "PI = YYₙ ÷ TTₙ"
+        },
+        {
+          "key": "2",
+          "text": "PI = TYₙ ÷ YTₙ"
+        },
+        {
+          "key": "3",
+          "text": "PI = YTₙ ÷ YₙT"
+        },
+        {
+          "key": "4",
+          "text": "PI = TTₙ ÷ YYₙ"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — PI = (T×Yₙ) ÷ (Y×Tₙ)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 56",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 56, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रश्न में स्थानीय इकाई और राष्ट्रीय स्तर पर चयनित फसलों के उत्पादन तथा कुल फसली क्षेत्रफल का अनुपात दिया गया है। RPSC की अंतिम उत्तरकुंजी में विकल्प 2 निर्धारित है। प्रतीकों को मूल प्रश्न के अनुसार रखा गया है; यह उत्तर उसी प्रकाशित सूत्र-विकल्प से मेल खाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q057",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रतिचयन एवं प्रतिचयन ढाँचा",
+      "question_number": 57,
+      "question_text_hi": "स्तरित यादृच्छिक प्रतिचयन विधि का उपयोग तब उपयुक्त होता है जबकि स्तर—",
+      "question_text_en": "Stratified random sampling is recommended to use when strata are—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परस्पर विषमजातीय हों"
+        },
+        {
+          "key": "2",
+          "text": "भीतर से तथा परस्पर सजातीय हों"
+        },
+        {
+          "key": "3",
+          "text": "भीतर से सजातीय हों"
+        },
+        {
+          "key": "4",
+          "text": "भीतर से सजातीय तथा परस्पर विषमजातीय हों"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Heterogeneous between them"
+        },
+        {
+          "key": "2",
+          "text": "Within as well as between homogeneous"
+        },
+        {
+          "key": "3",
+          "text": "Within homogeneous"
+        },
+        {
+          "key": "4",
+          "text": "Within homogeneous and between them heterogeneous"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — भीतर से सजातीय तथा परस्पर विषमजातीय",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 57",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 57, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "स्तरित प्रतिचयन में प्रत्येक स्तर के भीतर इकाइयाँ यथासंभव सजातीय रखी जाती हैं, जबकि अलग-अलग स्तर एक-दूसरे से विषमजातीय होते हैं। इससे प्रत्येक स्तर का प्रतिनिधित्व मिलता है और प्रतिचयन त्रुटि घट सकती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q058",
+      "concept_id": "catalog.indian_statistics_correlation_and_variance",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "सहसंबंध एवं विचरण",
+      "question_number": 58,
+      "question_text_hi": "X तथा Y के बीच सहसंबंध गुणांक 0.6 है। उनका सहप्रसरण 4.8 है। X का प्रसरण 9 है, तब Y का मानक विचलन होगा—",
+      "question_text_en": "The coefficient of correlation between X and Y is 0.6. Their covariance is 4.8. The variance of X is 9; then the standard deviation of Y is—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "0.6 ÷ (9×4.8)"
+        },
+        {
+          "key": "2",
+          "text": "0.6 ÷ (3×4.8)"
+        },
+        {
+          "key": "3",
+          "text": "4.8 ÷ (9×0.6)"
+        },
+        {
+          "key": "4",
+          "text": "4.8 ÷ (3×0.6)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "0.6 ÷ (9×4.8)"
+        },
+        {
+          "key": "2",
+          "text": "0.6 ÷ (3×4.8)"
+        },
+        {
+          "key": "3",
+          "text": "4.8 ÷ (9×0.6)"
+        },
+        {
+          "key": "4",
+          "text": "4.8 ÷ (3×0.6)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 4.8 ÷ (3×0.6) = 8/3 ≈ 2.67",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 58",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 58, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सहसंबंध r = Cov(X,Y)/(σₓσᵧ)। X का प्रसरण 9 है, इसलिए σₓ=3। अतः σᵧ=4.8/(0.6×3)=8/3≈2.67। इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q059",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रतिचयन एवं प्रतिचयन ढाँचा",
+      "question_number": 59,
+      "question_text_hi": "आकार N की एक समष्टि और आकार n के प्रतिदर्श के लिए, बिना प्रतिस्थापन सरल यादृच्छिक प्रतिचयन विधि के अंतर्गत समष्टि कुल T=(Σᵢ₌₁ᴺ yᵢ) का अनभिनत आकलक है— जहाँ ȳ प्रतिदर्श माध्य को दर्शाता है।",
+      "question_text_en": "For a population of size N and a sample of size n, under Simple Random Sampling Without Replacement, the unbiased estimator of population total T=(Σᵢ₌₁ᴺ yᵢ) is— where ȳ denotes the sample mean.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Nȳ"
+        },
+        {
+          "key": "2",
+          "text": "nȳ"
+        },
+        {
+          "key": "3",
+          "text": "(Σᵢ₌₁ⁿ yᵢ)/(N−n)"
+        },
+        {
+          "key": "4",
+          "text": "(N/n)ȳ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nȳ"
+        },
+        {
+          "key": "2",
+          "text": "nȳ"
+        },
+        {
+          "key": "3",
+          "text": "(Σᵢ₌₁ⁿ yᵢ)/(N−n)"
+        },
+        {
+          "key": "4",
+          "text": "(N/n)ȳ"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — Nȳ",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 59",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 59, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सरल यादृच्छिक प्रतिचयन में समष्टि कुल का मानक अनभिनत आकलक N गुणा प्रतिदर्श माध्य होता है: T̂=Nȳ। अतः विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q060",
+      "concept_id": "catalog.indian_statistics_hypothesis_testing",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "परिकल्पना परीक्षण",
+      "question_number": 60,
+      "question_text_hi": "एक शून्य परिकल्पना को परिभाषित किया जाता है—",
+      "question_text_en": "A null hypothesis is defined as—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परीक्षण के हेतु परिकल्पना"
+        },
+        {
+          "key": "2",
+          "text": "परिकल्पना परीक्षण जिसे संभावित स्वीकार करना है"
+        },
+        {
+          "key": "3",
+          "text": "एक ऋणात्मक परिकल्पना"
+        },
+        {
+          "key": "4",
+          "text": "एक ऐसी परिकल्पना जो परीक्षण के अधीन होती है और संभावित अस्वीकार के लिए प्रस्तुत की जाती है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hypothesis under test"
+        },
+        {
+          "key": "2",
+          "text": "Hypothesis tested for possible acceptance"
+        },
+        {
+          "key": "3",
+          "text": "A negative hypothesis"
+        },
+        {
+          "key": "4",
+          "text": "A negative hypothesis under test for possible rejection"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — परीक्षण के अधीन ऐसी परिकल्पना जिसे अस्वीकार किया जा सकता है",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 60",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 60, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "शून्य परिकल्पना (H₀) वह कथन है जिसे सांख्यिकीय परीक्षण में परखा जाता है। उपलब्ध नमूना-साक्ष्य पर्याप्त होने पर इसे अस्वीकार किया जा सकता है। प्रश्न की भाषा विकल्प 4 में ‘negative hypothesis’ कहती है; अधिक सटीक सांख्यिकीय अर्थ परीक्षणाधीन परिकल्पना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    }
+  ]
+}
