@@ -1,3 +1,17 @@
+## 2026-12-25 — SR-27 Q11–Q20 added; contiguous candidate coverage Q1–Q20
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q11_20_candidates.json` with ten source-page-matched question appearances: Q11–Q13 original PDF p.4; Q14–Q19 p.5; Q20 p.6.
+- Official RPSC final answer key, published 01-04-2025, option sequence for Q11–Q20: **2,2,2,3,4,4,2,1,3,1**.
+- Topic mappings: Rangmahal archaeology, Shekhawati mural painting, Rajasthani historical texts, Bijolia movement, Ajmer museum archaeology, Census 2011 population facts, solar energy, Luni river, and urban sex-ratio statistics.
+- New asset registered in `pubspec.yaml` and local offline loader; separate regression test asserts source/exam/date, exact question sequence, four Hindi/English options, answer key numbers, topic IDs, page mappings and review-only/no-write flags. SR-27 tracker now contains Q1–Q20.
+- Q11–Q20 remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no learner Previous Exam or Quiz write.
+- Q11–Q20 commits: asset `d01887e`; pubspec `f879d07`; loader `e2bd3a8`; test `0498d66`; tracker `2754c9c9736e0c07417e975c0c0232abd8a5b43b`.
+- SR-27 contiguous candidate coverage: **Q1–Q20 of 150**; SR-26 remains Q1–Q100 candidate-complete.
+
+**EXACT NEXT ACTION:** SR-27 Q21–Q30, original source PDF pages 6–8, final-key published 01-04-2025. Maintain the same paper-local IDs and topic/subtopic mapping process.
+
+---
+
 ## 2026-12-25 — SR-27 identified; Q1–Q10 imported as review candidates
 
 - SR-27 source is `docs/sources/27 gk .pdf`: RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, G.K. & Concerned Subject; exam date **25-08-2024**; booklet OSA-24; 32 pages; 150 questions; source SHA-256 `2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf`.
