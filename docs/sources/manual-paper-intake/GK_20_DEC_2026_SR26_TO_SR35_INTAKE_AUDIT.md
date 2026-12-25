@@ -218,3 +218,17 @@ undefined
 **NEXT EXACT ACTION:** continue with **SR-26 Q51–Q60** from the original source PDF; keep every paper appearance separate and proceed through Q100 before switching to SR-27.
 
 ---
+
+
+## 2026-12-25 — SR-28 Rajasthan GK Q1–Q19 priority batch
+
+- Source identity: RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others; exam date 25-02-2024; booklet SOS-32; 32 PDF pages; 150 questions; source file `docs/sources/28. gk.pdf`; SHA-256 `2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143`.
+- Inspected the original page images for pages 1–5. Q1–Q19 contain Rajasthan GK/GS; Q20 begins the Statistics section.
+- Official RPSC FINAL answer key published 02-09-2024: `https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf`. Final-key choices Q1–Q19: **2,1,1,2,2,3,4,3,3,4,4,2,2,2,2,2,3,1,1**. No deleted marker occurs in Q1–Q19.
+- Added 19 candidate appearances across `apps/mobile/assets/question_bank/gk_20_dec_2026_sr28_q1_10_candidates.json` and `...sr28_q11_19_candidates.json`. Page map: Q1–Q5 p.2; Q6–Q9 p.3; Q10–Q17 p.4; Q18–Q19 p.5. Every record has four Hindi and English answer options, Hindi answer/explanation, answer-key status, source PDF hash/page, paper/booklet identity and existing canonical concept mapping.
+- Subject/topic mapping coverage: Rajasthan Geography (Mahi basin, drainage, rainfall, soils, Aravalli peaks, vegetation, crops, conservation reserve, Thar/desertification, Census, livestock); Rajasthan Economy (irrigation, power, wind, mineral mining, exporter/industry initiatives, agricultural scheme); Rajasthan Art & Culture (Musi Maharani Chhatri).
+- Assets registered in pubspec/loader; regression tests added. Whole offline candidate count now expected **2,406** (2,387 + 19). Exact integration commits listed in the continuity checkpoint.
+- New 150-question tracker: `GK_20_DEC_2026_SR28_QUESTION_TRACKER.csv`; rows Q1–Q19 = candidate-added review-only; Q20–Q150 = deferred until global Rajasthan/Indian GK sweep is complete. Official-key deleted questions remain labelled for later source audit.
+- All candidates review-only; no live DB, learner Previous Exam/Quiz publish, seed or migration.
+
+**NEXT:** identify SR-29 from its cover; inspect all relevant question pages; extract Rajasthan GK/GS and Indian GK first through SR-35. Then Hindi, English, Mathematics and Science, then return to remaining Statistics/subject sections in source order.
