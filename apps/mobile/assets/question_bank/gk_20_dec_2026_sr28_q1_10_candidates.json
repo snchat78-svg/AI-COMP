@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-28 Q1-Q10: Rajasthan GK/GS priority batch from RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023. Transcribed against the original PDF page images; four substantive Hindi and English options, official final-key answer, Hindi explanation and canonical topic/subtopic mapping. Review-only.",
+  "candidate_count": 10,
+  "source_question_count": 10,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Cover: Statistical Officer (Statistics Dept.) Competitive Examination 2023; exam date 25-02-2024; booklet SOS-32; 32 pages; 150 questions. Rajasthan GK/GS questions Q1-Q19 occupy original PDF pages 2-5; Statistics begins at Q20. All final-key matches use the RPSC key published 02-09-2024. Candidates need independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q001",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_middle_mahi_basin",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "मध्य माही बेसिन — वागड़, छप्पन एवं कांठल",
+      "question_number": 1,
+      "question_text_hi": "‘छप्पन का मैदान’ निम्नलिखित बेसिनों में से किसमें स्थित है?",
+      "question_text_en": "The “Chhappan Plain” is situated in which of the following basins?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चंबल बेसिन"
+        },
+        {
+          "key": "2",
+          "text": "माही बेसिन"
+        },
+        {
+          "key": "3",
+          "text": "लूणी बेसिन"
+        },
+        {
+          "key": "4",
+          "text": "बनास बेसिन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chambal Basin"
+        },
+        {
+          "key": "2",
+          "text": "Mahi Basin"
+        },
+        {
+          "key": "3",
+          "text": "Luni Basin"
+        },
+        {
+          "key": "4",
+          "text": "Banas Basin"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — माही बेसिन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 1",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 1, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "छप्पन का मैदान दक्षिण राजस्थान के वागड़ क्षेत्र में माही नदी तंत्र से जुड़ा भौगोलिक भाग है। RPSC की अंतिम उत्तर-कुंजी में विकल्प 2 दिया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q002",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_number": 2,
+      "question_text_hi": "निम्न में से कौन-सी नदियाँ कच्छ के रण में गिरती हैं?",
+      "question_text_en": "Which of the following rivers drain into the Rann of Kutch?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पश्चिमी बनास और लूणी"
+        },
+        {
+          "key": "2",
+          "text": "माही और पश्चिमी बनास"
+        },
+        {
+          "key": "3",
+          "text": "साबरमती और लूणी"
+        },
+        {
+          "key": "4",
+          "text": "माही और लूणी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "West Banas and Luni"
+        },
+        {
+          "key": "2",
+          "text": "Mahi and West Banas"
+        },
+        {
+          "key": "3",
+          "text": "Sabarmati and Luni"
+        },
+        {
+          "key": "4",
+          "text": "Mahi and Luni"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पश्चिमी बनास और लूणी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 2",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 2, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 1 सही है। पश्चिमी बनास और लूणी का अपवाह कच्छ के रण की ओर जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q003",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rainfall",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "वर्षा",
+      "question_number": 3,
+      "question_text_hi": "दक्षिण-पश्चिम मानसून निम्नलिखित में से किस क्षेत्र में सबसे पहले आता है?",
+      "question_text_en": "South-West Monsoon arrives first in which among the following areas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सवाई माधोपुर तथा करौली में"
+        },
+        {
+          "key": "2",
+          "text": "नागौर तथा जोधपुर में"
+        },
+        {
+          "key": "3",
+          "text": "पाली तथा चूरू में"
+        },
+        {
+          "key": "4",
+          "text": "गंगानगर तथा हनुमानगढ़ में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sawai Madhopur and Karauli"
+        },
+        {
+          "key": "2",
+          "text": "Nagaur and Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "Pali and Churu"
+        },
+        {
+          "key": "4",
+          "text": "Ganganagar and Hanumangarh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सवाई माधोपुर तथा करौली",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 3",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 3, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान में दक्षिण-पश्चिम मानसून का प्रवेश पूर्वी/दक्षिण-पूर्वी भाग से होता है। दिए गए विकल्पों में सवाई माधोपुर–करौली क्षेत्र पहले आता है; आधिकारिक कुंजी विकल्प 1 बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q004",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 4,
+      "question_text_hi": "एरिडी (शुष्क) मृदा समूह मुख्यतः राजस्थान के किस प्रदेश में पाया जाता है?",
+      "question_text_en": "Aridi soil group is primarily found in which region of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दक्षिणी राजस्थान"
+        },
+        {
+          "key": "2",
+          "text": "पश्चिमी राजस्थान"
+        },
+        {
+          "key": "3",
+          "text": "उत्तर-पूर्वी राजस्थान"
+        },
+        {
+          "key": "4",
+          "text": "दक्षिण-पूर्वी राजस्थान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Southern Rajasthan"
+        },
+        {
+          "key": "2",
+          "text": "Western Rajasthan"
+        },
+        {
+          "key": "3",
+          "text": "North-Eastern Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "South-Eastern Rajasthan"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — पश्चिमी राजस्थान",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 4",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 4, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कम वर्षा, अधिक वाष्पीकरण और शुष्क जलवायु के कारण एरिडी मृदा समूह मुख्यतः पश्चिमी राजस्थान में मिलता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q005",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
+      "question_number": 5,
+      "question_text_hi": "राजस्थान की निम्नलिखित पर्वत चोटियों को ऊँचाई के अनुसार घटते क्रम में व्यवस्थित कीजिए: (A) खो, (B) बाबाई, (C) तारागढ़, (D) ऋषिकेश। सही कूट चुनिए।",
+      "question_text_en": "Arrange the following mountain peaks of Rajasthan in descending order of their heights: (A) Kho, (B) Babai, (C) Taragarh, (D) Rishikesh. Select the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "D, C, A, B"
+        },
+        {
+          "key": "2",
+          "text": "D, A, C, B"
+        },
+        {
+          "key": "3",
+          "text": "A, B, D, C"
+        },
+        {
+          "key": "4",
+          "text": "B, C, D, A"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "D, C, A, B"
+        },
+        {
+          "key": "2",
+          "text": "D, A, C, B"
+        },
+        {
+          "key": "3",
+          "text": "A, B, D, C"
+        },
+        {
+          "key": "4",
+          "text": "B, C, D, A"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — D, A, C, B — ऋषिकेश, खो, तारागढ़, बाबाई",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 5",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 5, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "ऊँचाई के घटते क्रम में सही क्रम D–A–C–B है। प्रश्न के चारों क्रमों में यह विकल्प 2 है, जिसे RPSC की अंतिम उत्तर-कुंजी भी सही मानती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q006",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "question_number": 6,
+      "question_text_hi": "निम्न में से किस क्षेत्र में उपोष्ण-कटिबंधीय सदाबहार वन पाए जाते हैं?",
+      "question_text_en": "In which among the following areas are sub-tropical evergreen forests found?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केलवाड़ा"
+        },
+        {
+          "key": "2",
+          "text": "कोलायत"
+        },
+        {
+          "key": "3",
+          "text": "आबू"
+        },
+        {
+          "key": "4",
+          "text": "सूरतगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kelwada"
+        },
+        {
+          "key": "2",
+          "text": "Kolayat"
+        },
+        {
+          "key": "3",
+          "text": "Abu"
+        },
+        {
+          "key": "4",
+          "text": "Suratgarh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — आबू",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 6",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 6, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "माउंट आबू क्षेत्र की अपेक्षाकृत अधिक वर्षा और आर्द्र-शीतल परिस्थितियाँ उपोष्ण-कटिबंधीय सदाबहार वनस्पति के अनुकूल हैं। सही विकल्प 3 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q007",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "प्रमुख फसलें",
+      "question_number": 7,
+      "question_text_hi": "मक्का मुख्यतः राजस्थान के किस भाग में उत्पादित किया जाता है?",
+      "question_text_en": "Maize is mainly produced in which part of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उत्तर-पश्चिमी राजस्थान"
+        },
+        {
+          "key": "2",
+          "text": "उत्तर-पूर्वी राजस्थान"
+        },
+        {
+          "key": "3",
+          "text": "मध्यवर्ती राजस्थान"
+        },
+        {
+          "key": "4",
+          "text": "दक्षिणी राजस्थान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "North-western Rajasthan"
+        },
+        {
+          "key": "2",
+          "text": "North-eastern Rajasthan"
+        },
+        {
+          "key": "3",
+          "text": "Central Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "Southern Rajasthan"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — दक्षिणी राजस्थान",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 7",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 7, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के दक्षिणी आदिवासी एवं अधिक वर्षा वाले जिलों में मक्का प्रमुख खरीफ फसल है। RPSC की अंतिम कुंजी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q008",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_conservation_reserves",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "संरक्षण आरक्षित क्षेत्र",
+      "question_number": 8,
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और सही कूट चुनिए। सूची-I (संरक्षित क्षेत्र): A. सुंधा माता, B. रोटू, C. बीड़–झुंझुनूँ, D. बीसलपुर। सूची-II (मुख्य वन्यजीव): I. भालू, II. कृष्णमृग, III. चिंकारा, IV. खरगोश।",
+      "question_text_en": "Match List I with List II and select the correct code. List I (Conservation Reserves): A. Sundha Mata, B. Rotu, C. Bir–Jhunjhunu, D. Bisalpur. List II (Main wildlife): I. Bear, II. Blackbuck, III. Chinkara, IV. Hare.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-I, B-II, C-IV, D-III"
+        },
+        {
+          "key": "2",
+          "text": "A-II, B-IV, C-I, D-III"
+        },
+        {
+          "key": "3",
+          "text": "A-I, B-III, C-IV, D-II"
+        },
+        {
+          "key": "4",
+          "text": "A-IV, B-II, C-III, D-I"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A-I, B-II, C-IV, D-III"
+        },
+        {
+          "key": "2",
+          "text": "A-II, B-IV, C-I, D-III"
+        },
+        {
+          "key": "3",
+          "text": "A-I, B-III, C-IV, D-II"
+        },
+        {
+          "key": "4",
+          "text": "A-IV, B-II, C-III, D-I"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — A-I, B-III, C-IV, D-II",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 8",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 8, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही मिलान है: सुंधा माता–भालू, रोटू–चिंकारा, बीड़–झुंझुनूँ–खरगोश और बीसलपुर–कृष्णमृग। यह विकल्प 3 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q009",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_thar_desert",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "थार मरुस्थल",
+      "question_number": 9,
+      "question_text_hi": "निम्नलिखित में से कौन-से कारक राजस्थान में मरुस्थलीकरण से संबंधित हैं? A. नहरी सिंचाई, B. अति पशुचारण, C. मृदा अपरदन, D. पवन-ऊर्जा परियोजनाएँ, E. वनों की कटाई।",
+      "question_text_en": "Which of the following factors are related to desertification in Rajasthan? A. Canal irrigation, B. Overgrazing, C. Soil erosion, D. Wind energy projects, E. Deforestation.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B, C और D"
+        },
+        {
+          "key": "2",
+          "text": "A, B, C और E"
+        },
+        {
+          "key": "3",
+          "text": "B, C और E"
+        },
+        {
+          "key": "4",
+          "text": "B, D और E"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A, B, C and D"
+        },
+        {
+          "key": "2",
+          "text": "A, B, C and E"
+        },
+        {
+          "key": "3",
+          "text": "B, C and E"
+        },
+        {
+          "key": "4",
+          "text": "B, D and E"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — B, C और E — अति पशुचारण, मृदा अपरदन और वनों की कटाई",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 9",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 9, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अति पशुचारण वनस्पति आवरण घटाता है, मृदा अपरदन उपजाऊ ऊपरी परत हटाता है और वनों की कटाई भूमि को असुरक्षित बनाती है। आधिकारिक कुंजी विकल्प 3 (B, C और E) देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q010",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_major_irrigation_projects",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "प्रमुख सिंचाई परियोजनाएँ",
+      "question_number": 10,
+      "question_text_hi": "सावन-भादो सिंचाई परियोजना किस जिले से संबंधित है?",
+      "question_text_en": "Sawan-Bhado irrigation project is related to which district?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बारां जिले से"
+        },
+        {
+          "key": "2",
+          "text": "उदयपुर जिले से"
+        },
+        {
+          "key": "3",
+          "text": "अजमेर जिले से"
+        },
+        {
+          "key": "4",
+          "text": "कोटा जिले से"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Baran district"
+        },
+        {
+          "key": "2",
+          "text": "Udaipur district"
+        },
+        {
+          "key": "3",
+          "text": "Ajmer district"
+        },
+        {
+          "key": "4",
+          "text": "Kota district"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कोटा जिला",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 10",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 10, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 4 सही है; सावन-भादो सिंचाई परियोजना कोटा जिले से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    }
+  ]
+}
