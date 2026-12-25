@@ -1,3 +1,19 @@
+## 2026-12-25 — SR-27 Q51–Q60 processed; deleted Q54 excluded
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q51_60_candidates.json` with **9 valid candidates** from 10 printed source question numbers. Q51–Q52 match original PDF p.11; Q53–Q57 p.12; Q58–Q60 p.13.
+- Official RPSC final key: Q51=2, Q52=3, Q53=3, **Q54=*** (deleted), Q55=1, Q56=2, Q57=4, Q58=4, Q59=1, Q60=4.
+- Q54 full Hindi/English stem and four original options are preserved in the batch file's `excluded_questions` with deletion status; it is not loaded as an MCQ candidate and has no candidate ID. The tracker row is `EXCLUDED_DELETED`.
+- Valid questions map to Statistics/Quantitative Analysis: official statistical system; median/absolute deviations; CPI weighting; F-distribution; agricultural productivity index; stratified sampling; correlation; SRSWOR total estimator; hypothesis testing.
+- New asset registered in `pubspec.yaml` and offline `LocalPreviousPaperCandidates` loader. Loader expects nine records and explicitly excludes Q54 from question-number set. Regression test checks nine candidates, sequence without Q54, key numbers, four options, source pages, topic IDs, review-only gate, and excluded Q54 text/options/star.
+- Updated whole-bank test total from 2,378 to **2,387**.
+- Commits: asset `f61d96ead1e30ebd0f2ef2c03246f7521dfc2a39`; pubspec `032960e210f8e18bb314880b593331956690d44e`; loader `5d718336e67b75a4e642ee0f34000322c98a2c0f`; regression test `7b51c08ee4125690c9f388a5ae9e37425748f5b5`; tracker `7fccc172405c24747731ea65c783844a3edb85d4`; global count test `90b3b8c7abfd54b8aa75413e3d63f6adfcc83e11`.
+- All Q51–Q60 valid candidates remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. Q54 is officially deleted. No live database, migration, seed, student-facing Previous Exam or Quiz write.
+- SR-27 question numbers Q1–Q60 are now accounted for: **58 valid candidates + 2 deleted questions (Q47, Q54)**. SR-26 remains Q1–Q100 candidate-complete.
+
+**EXACT NEXT ACTION:** SR-27 Q61–Q70 from source PDF pages 13–15, using the RPSC final key published 01-04-2025.
+
+---
+
 ## 2026-12-25 — SR-27 Q41–Q50 processed; deleted Q47 preserved separately
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q41_50_candidates.json`. The batch covers the ten printed question numbers: **9 valid MCQ candidates** and **1 excluded/deleted question**. Q41 is original PDF p.9; Q42–Q46 p.10; Q47–Q50 p.11.
