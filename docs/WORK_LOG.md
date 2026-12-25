@@ -1,3 +1,18 @@
+## 2026-12-25 — SR-29 Rajasthan GK/GS extraction through Q119
+
+- Added 89 source-page-matched Rajasthan GK/GS review candidates across SR-29: Q1–Q42, Q44, Q46, Q48–Q50, Q52, Q59, Q64–Q65, Q67–Q70, Q81–Q110, Q114–Q116 and Q119.
+- Official RPSC FINAL key dated 22-07-2025 was used for the exact Revenue Officer Gr-II / Executive Officer Gr-IV Re-Exam 2022 paper (ORE-25, exam date 23-03-2025, 120 questions, source SHA-256 `b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f`).
+- The 40 consecutive municipality/local-self-government questions Q81–Q110 were entered with four Hindi/English options, Hindi explanations, official-key answers and a specific canonical Rajasthan Municipality Act subtopic.
+- Rajasthan-specific urban items Q114–Q116 and Q119 were added separately. General all-India urban mission and Swachh Survekshan questions were deferred to Indian GK priority stage.
+- Q54 remains excluded because the official final key marks it '*'; original stem/options preserved in the candidate asset audit.
+- Created 120-row tracker: 89 candidates + 1 deleted + 30 deferred; no unexplained number gaps or unreadable skips.
+- Registered five new assets (Q81–90, Q91–100, Q101–110, Q114–116, Q119) in pubspec and the local offline candidate loader; four regression tests added for these batches; total candidate-bank expectation now 2,495.
+- Everything remains candidate-only and `live_database_write=false`; no live DB, learner Previous Exam/Quiz publish, seed or migration.
+
+**Next:** continue SR-30 cover/identity and page-image inspection; extract all Rajasthan GK/GS first, then keep going through SR-35 before Indian GK stage 2. See continuity checkpoint and SR-29 tracker for the exact number accounting.
+ 
+---
+
 ## 2026-12-25 — SR-28 Q1–Q19 Rajasthan GK/GS candidate intake
 
 - Added 19 source-image-matched Hindi/English four-option Previous Paper candidates from RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023, booklet SOS-32, exam date 25-02-2024.
