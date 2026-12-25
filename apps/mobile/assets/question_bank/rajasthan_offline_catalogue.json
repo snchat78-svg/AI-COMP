@@ -1238,6 +1238,11 @@
             {
               "label": "कृषि एवं पशुपालक कल्याण योजनाएँ",
               "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes"
+            },
+            {
+              "label": "पशुपालन पुरस्कार एवं उपलब्धियाँ",
+              "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_livestock_awards_and_achievements",
+              "description": "पशुपालन क्षेत्र के पुरस्कार, तकनीशियन उपलब्धियाँ और राज्य के पशुधन कार्यक्रम।"
             }
           ]
         },
@@ -1324,6 +1329,11 @@
             {
               "label": "नगरीय विकास एवं आवासन",
               "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing"
+            },
+            {
+              "label": "अक्षय ऊर्जा क्षमता एवं राज्य लक्ष्य",
+              "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_renewable_energy_capacity",
+              "description": "राजस्थान की अक्षय ऊर्जा उत्पादन/स्थापित क्षमता, राज्य लक्ष्य और राष्ट्रीय तुलना।"
             }
           ]
         },
@@ -1390,6 +1400,11 @@
             {
               "label": "आदिम जनजाति एवं अल्पसंख्यक विकास",
               "concept_id": "catalog.rajasthan_economy_planning_and_development_tribal_and_minority_development"
+            },
+            {
+              "label": "अभावग्रस्त गाँव एवं सूखा राहत",
+              "concept_id": "catalog.rajasthan_economy_planning_and_development_destitute_villages_and_drought_relief",
+              "description": "अभावग्रस्त गाँवों की अधिसूचना, सूखा राहत एवं ग्रामीण संकट सहायता।"
             }
           ]
         },
@@ -1413,6 +1428,11 @@
             {
               "label": "बंजारा समुदाय एवं पारंपरिक व्यापार",
               "concept_id": "catalog.rajasthan_economy_trade_and_commerce_banjara_traditional_trade"
+            },
+            {
+              "label": "राइजिंग राजस्थान निवेश शिखर सम्मेलन",
+              "concept_id": "catalog.rajasthan_economy_trade_and_commerce_rising_rajasthan_investment_summit",
+              "description": "राइजिंग राजस्थान वैश्विक निवेश शिखर सम्मेलन, साझेदार देश एवं निवेश घोषणाएँ।"
             }
           ]
         }
