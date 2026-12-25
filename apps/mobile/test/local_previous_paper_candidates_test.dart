@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2425 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2434 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2425));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2425));
+    expect(items, hasLength(2434));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2434));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3093,6 +3093,47 @@ void main() {
     expect(sr29[6].answerInHindi, 'विकल्प 2 — (A), (B) और (C) सभी');
     expect(sr29[7].answerInHindi, 'विकल्प 2 — (A), (B) और (C) सभी');
     expect(sr29.last.answerInHindi, contains('आहड़'));
+  });
+
+
+  test('SR-29 Q20-Q28 are page-image matched Rajasthan GK candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr29 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-29-Q') &&
+      item.questionNumber >= 20 && item.questionNumber <= 28).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{20:4,21:4,22:2,23:2,24:4,25:2,26:2,27:1,28:2};
+    expect(sr29, hasLength(9));
+    expect(sr29.map((item)=>item.questionNumber).toList(), <int>[20,21,22,23,24,25,26,27,28]);
+    for(final item in sr29) {
+      expect(item.examName, 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others');
+      expect(item.examDate, '2025-03-23');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-29 — RPSC Revenue Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.pdfPage, item.questionNumber <= 24 ? 6 : 7);
+    }
+    expect(sr29.first.answerInHindi, 'विकल्प 4 — भपंग');
+    expect(sr29[1].answerInHindi, 'विकल्प 4 — जयपुर, सीकर तथा झुंझुनूँ');
+    expect(sr29[2].answerInHindi, 'विकल्प 2 — ढूँढाड़');
+    expect(sr29[3].answerInHindi, 'विकल्प 2 — (A) और (C)');
+    expect(sr29[4].answerInHindi, 'विकल्प 4 — कपास');
+    expect(sr29[5].answerInHindi, 'विकल्प 2 — बालूपुरा');
+    expect(sr29[6].answerInHindi, contains('बाँध बारेठा–भरतपुर'));
+    expect(sr29[7].answerInHindi, 'विकल्प 1 — जैसलमेर तथा आकल');
+    expect(sr29.last.answerInHindi, 'विकल्प 2 — जोगसरिया');
   });
 
 }
