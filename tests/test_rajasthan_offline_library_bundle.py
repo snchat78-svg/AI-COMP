@@ -51,7 +51,7 @@ def test_offline_bundle_keeps_five_rajasthan_subjects_plus_india_gs_and_psycholo
         for group in subject["topic_groups"]
         for subtopic in group["subtopics"]
     ]
-    assert len(concepts) == 350
+    assert len(concepts) == 354
     assert len(concepts) == len(set(concepts))
     assert sum(len(group["subtopics"]) for subject in catalogue["subjects"][5:] for group in subject["topic_groups"]) == 56
 
