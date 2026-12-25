@@ -988,6 +988,11 @@
             {
               "label": "राजस्थानी लिपि एवं लेखन परंपरा",
               "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_script_and_writing_forms"
+            },
+            {
+              "label": "डामोर जनजाति",
+              "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_damor",
+              "description": "राजस्थान की डामोर जनजाति, उनका प्रमुख निवास क्षेत्र एवं सामाजिक-सांस्कृतिक परिचय।"
             }
           ]
         },
