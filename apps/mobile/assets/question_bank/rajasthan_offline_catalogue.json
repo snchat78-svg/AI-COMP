@@ -1545,6 +1545,19 @@
             {
               "label": "अंतरराष्ट्रीय संगठन",
               "concept_id": "catalog.international_relations_international_organizations"
+            },
+            {
+              "label": "भारत–अफ्रीका संबंध",
+              "concept_id": "catalog.international_relations_india_africa_bilateral_relations"
+            }
+          ]
+        },
+        {
+          "topic_name": "सुशासन एवं डिजिटल सेवाएँ",
+          "subtopics": [
+            {
+              "label": "आधार एवं डिजिटल पहचान",
+              "concept_id": "catalog.indian_polity_digital_identity_egovernance"
             }
           ]
         }
