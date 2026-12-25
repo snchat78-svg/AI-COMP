@@ -53,7 +53,17 @@ def test_offline_bundle_keeps_five_rajasthan_subjects_plus_india_gs_and_psycholo
     ]
     assert len(concepts) == 357
     assert len(concepts) == len(set(concepts))
-    assert sum(len(group["subtopics"]) for subject in catalogue["subjects"][5:] for group in subject["topic_groups"]) == 56
+    supplementary_subtopic_counts = {
+        subject["subject_label"]: sum(len(group["subtopics"]) for group in subject["topic_groups"])
+        for subject in catalogue["subjects"][5:]
+    }
+    assert supplementary_subtopic_counts == {
+        "भारत सामान्य अध्ययन": 42,
+        "शैक्षिक मनोविज्ञान": 12,
+        "हिन्दी भाषा": 7,
+        "अंग्रेज़ी भाषा": 6,
+        "जनसंपर्क एवं पत्रकारिता": 5,
+    }
 
 
 def test_all_offline_candidates_are_hindi_source_attributed_and_review_pending():
