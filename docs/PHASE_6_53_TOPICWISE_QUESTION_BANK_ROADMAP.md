@@ -1,3 +1,18 @@
+## 2026-12-25 — SR-26 Q1–Q30 import, tracker and handoff
+
+- Source identity verified from cover: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24, 08-09-2024, 100 questions.
+- Original PDF: `docs/sources/26. gk.pdf`, SHA-256 `b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e`, 24 pages. Official RPSC MODEL key issued 22-10-2024; final-key supersession not independently reconciled.
+- Added **30** sequential source-page-matched Hindi question appearances in three assets Q1–10, Q11–20 and Q21–30. Every row has four substantive Hindi options, original English text/options, Hindi answer/explanation, exact PDF page, source SHA, official model-key option/provenance, separate SR-26 ID/reference and existing concept mapping.
+- Q11 has an explicit secondary-source disagreement warning; model-key option 4 is retained as a candidate only and independent review remains pending. Candidate IDs are unique across the 30 records; all concept IDs resolve to the existing catalogue.
+- Local Previous Paper loader now expects **2,259** total candidate rows. New 100-row tracker: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR26_QUESTION_TRACKER.csv`. Status: Q1–Q30 imported; Q31–Q33 located on PDF p.7 but not yet transcribed; Q34–Q100 pending. Q31–Q40 is the next exact work unit.
+- Backend runs #51732349099 (Q1–10), #51732733361 (Q11–20), and #51732992888 (Q21–30) passed **790 tests, 14 warnings** each and API image build. Flutter Dart analysis passed on the relevant source heads; mobile tests for the three incremental Flutter runs were still in progress at last read. Firebase distributable gate skipped; no release APK is claimed.
+- All 30 stay `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No live DB write, migration, seed, verified-history, Previous Exam publication or Quiz promotion. Rajasthan one-liner coverage remains untouched.
+- Audit: [GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md](sources/manual-paper-intake/GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md).
+
+**EXACT NEXT ACTION:** continue **SR-26 Q31–Q40**, starting with the already located page-7 questions Q31–Q33; then continue sequentially through Q100. Preserve any repeated appearance under its SR-specific paper ID.
+
+---
+
 ## 2026-12-25 — SR26–35 extraction and exact-main test checkpoint
 
 - Regression test corrected [d1045ed](https://github.com/snchat78-svg/AI-COMP/commit/d1045ed6a17d8f241dfa9909b6ee6c9c621126a6); this fixes a Dart analyzer error in the test file only.
