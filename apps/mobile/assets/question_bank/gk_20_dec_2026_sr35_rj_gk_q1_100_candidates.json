@@ -1,0 +1,3733 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-35 Rajasthan GK/GS priority candidates for RPSC Senior Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, Paper-I, GK Group-A. Includes all readable Rajasthan-specific question items: Q1-Q7, Q10-Q14, Q16-Q28 and Q79-Q93, Q95-Q99.",
+  "candidate_count": 45,
+  "source_question_count": 100,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 6,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Added 45 Rajasthan GK/GS candidate questions. Officially deleted Q15,Q29,Q60,Q78,Q94,Q100 are excluded. Indian Constitution/Polity Q8-Q9 and World/Indian GK Q30-Q57 are deferred to priority stage 2. Educational Psychology Q58-Q77 is kept separate for later; Q60 and Q78 are deleted. Original PDF page-image visual QA remains pending before publication.",
+  "source_manifest": {
+    "source_id": "SR-35",
+    "file_name": "35. gk.pdf",
+    "path": "docs/sources/35. gk.pdf",
+    "sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+    "pdf_pages": 24,
+    "total_questions": 100,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-07-30",
+    "paper_name": "GK (Group - A)",
+    "booklet_code": "STA-22",
+    "paper_code": "OA",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 15,
+      "pdf_page": 5,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key dated 29-02-2024 marks this question with '*'; excluded from answerable MCQ candidate bank."
+    },
+    {
+      "question_number": 29,
+      "pdf_page": 8,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key dated 29-02-2024 marks this question with '*'; excluded from answerable MCQ candidate bank."
+    },
+    {
+      "question_number": 60,
+      "pdf_page": 16,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key dated 29-02-2024 marks this question with '*'; excluded from answerable MCQ candidate bank."
+    },
+    {
+      "question_number": 78,
+      "pdf_page": 19,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key dated 29-02-2024 marks this question with '*'; excluded from answerable MCQ candidate bank."
+    },
+    {
+      "question_number": 94,
+      "pdf_page": 22,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key dated 29-02-2024 marks this question with '*'; excluded from answerable MCQ candidate bank."
+    },
+    {
+      "question_number": 100,
+      "pdf_page": 23,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key dated 29-02-2024 marks this question with '*'; excluded from answerable MCQ candidate bank."
+    }
+  ],
+  "deferred_priority_stage_2_question_numbers": [
+    8,
+    9,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "deferred_educational_psychology_question_numbers": [
+    58,
+    59,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q001",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_nathdwara_school",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "नाथद्वारा चित्रशैली",
+      "question_number": 1,
+      "question_text_hi": "नाथद्वारा चित्रशैली का जीवंत उदाहरण पिछवाई किस पर चित्रित की जाती है?",
+      "question_text_en": "On what is a Pichwai, a living example of the Nathdwara painting school, painted?",
+      "original_question_text_en": "On what is a Pichwai, a living example of the Nathdwara painting school, painted?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चमड़ा"
+        },
+        {
+          "key": "2",
+          "text": "कागज"
+        },
+        {
+          "key": "3",
+          "text": "कपड़ा"
+        },
+        {
+          "key": "4",
+          "text": "लकड़ी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Leather"
+        },
+        {
+          "key": "2",
+          "text": "Paper"
+        },
+        {
+          "key": "3",
+          "text": "Cloth"
+        },
+        {
+          "key": "4",
+          "text": "Wood"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कपड़ा",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 1",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 1, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "पिछवाई बड़े कपड़े पर बनाई जाने वाली चित्रकला है, जिसे नाथद्वारा मंदिर में श्रीनाथजी की प्रतिमा के पीछे लगाया जाता है। इसमें कृष्णलीलाओं और उत्सवों का चित्रण होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q002",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_garasia",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "गरासिया जनजाति",
+      "question_number": 2,
+      "question_text_hi": "मोर बंधिया, पहरावना और तणना — ये तीन प्रकार के विवाह किस जनजाति में प्रचलित हैं?",
+      "question_text_en": "Mor Bandhiya, Paharawana and Tanana are three forms of marriage prevalent among which tribe?",
+      "original_question_text_en": "Mor Bandhiya, Paharawana and Tanana are three forms of marriage prevalent among which tribe?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भील"
+        },
+        {
+          "key": "2",
+          "text": "सहरिया"
+        },
+        {
+          "key": "3",
+          "text": "गरासिया"
+        },
+        {
+          "key": "4",
+          "text": "मीणा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhil"
+        },
+        {
+          "key": "2",
+          "text": "Sahariya"
+        },
+        {
+          "key": "3",
+          "text": "Garasiya"
+        },
+        {
+          "key": "4",
+          "text": "Meena"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — गरासिया",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 2",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 2, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मोर बंधिया, पहरावना और तणना गरासिया जनजाति में प्रचलित विवाह के रूप हैं। गरासिया समुदाय मुख्यतः सिरोही, उदयपुर और पाली के क्षेत्रों में पाया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q003",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "मेले एवं त्योहार",
+      "canonical_subtopic": "अन्य प्रमुख मेले एवं त्योहार",
+      "question_number": 3,
+      "question_text_hi": "अक्षय तृतीया का त्योहार कब मनाया जाता है?",
+      "question_text_en": "When is the festival of Akshaya Tritiya celebrated?",
+      "original_question_text_en": "When is the festival of Akshaya Tritiya celebrated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वैशाख शुक्ल तृतीया"
+        },
+        {
+          "key": "2",
+          "text": "ज्येष्ठ शुक्ल तृतीया"
+        },
+        {
+          "key": "3",
+          "text": "वैशाख कृष्ण तृतीया"
+        },
+        {
+          "key": "4",
+          "text": "आषाढ़ शुक्ल तृतीया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Vaishakh Shukla Tritiya"
+        },
+        {
+          "key": "2",
+          "text": "Jyeshtha Shukla Tritiya"
+        },
+        {
+          "key": "3",
+          "text": "Vaishakh Krishna Tritiya"
+        },
+        {
+          "key": "4",
+          "text": "Ashadha Shukla Tritiya"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — वैशाख शुक्ल तृतीया",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 3",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 3, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अक्षय तृतीया वैशाख मास के शुक्ल पक्ष की तृतीया को मनाई जाती है। राजस्थान में इसे आखा तीज भी कहा जाता है और यह शुभ कार्यों तथा विवाहों के लिए प्रसिद्ध पर्व है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q004",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_songs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "लोक नृत्य एवं संगीत",
+      "canonical_subtopic": "राजस्थान के लोकगीत",
+      "question_number": 4,
+      "question_text_hi": "‘चार बैत’ शैली का लोकगायन राजस्थान के किस शहर में प्रचलित रहा है?",
+      "question_text_en": "The Char Bait style of folk singing has been prevalent in which city of Rajasthan?",
+      "original_question_text_en": "The Char Bait style of folk singing has been prevalent in which city of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टोंक"
+        },
+        {
+          "key": "2",
+          "text": "जयपुर"
+        },
+        {
+          "key": "3",
+          "text": "अलवर"
+        },
+        {
+          "key": "4",
+          "text": "बीकानेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tonk"
+        },
+        {
+          "key": "2",
+          "text": "Jaipur"
+        },
+        {
+          "key": "3",
+          "text": "Alwar"
+        },
+        {
+          "key": "4",
+          "text": "Bikaner"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — टोंक",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 4",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 4, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "चार बैत पश्तो मूल की लोकगायन शैली है, जो टोंक के नवाबों के समय प्रचलित हुई। इसमें समूह में दफ की ताल पर गायन किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q005",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_khyat_and_baat",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "ख्यात एवं बात साहित्य",
+      "question_number": 5,
+      "question_text_hi": "कान्हड़देव और अलाउद्दीन खिलजी के पारस्परिक संबंधों की जानकारी किस रचना से मिलती है?",
+      "question_text_en": "Which composition gives information about relations between Kanhad Deo and Ala-ud-din Khilji?",
+      "original_question_text_en": "Which composition gives information about relations between Kanhad Deo and Ala-ud-din Khilji?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सूरजन चरित्र"
+        },
+        {
+          "key": "2",
+          "text": "वीरमदेव सोनगरा री बात"
+        },
+        {
+          "key": "3",
+          "text": "पद्मावत"
+        },
+        {
+          "key": "4",
+          "text": "एकलिंग महात्म्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Surjan Charitra"
+        },
+        {
+          "key": "2",
+          "text": "Viramdev Sonagara Ri Baat"
+        },
+        {
+          "key": "3",
+          "text": "Padmavat"
+        },
+        {
+          "key": "4",
+          "text": "Ekling Mahatmya"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — वीरमदेव सोनगरा री बात",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 5",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 5, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "यह राजस्थानी ‘बात’ जालौर के कान्हड़देव के पुत्र वीरमदेव और अलाउद्दीन खिलजी के संबंधों का वर्णन करती है। इसमें सुल्तान की पुत्री फिरोजा की कथा भी आती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q006",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 6,
+      "question_text_hi": "‘बीसलदेव रासो’ के रचयिता कौन हैं?",
+      "question_text_en": "Who was the author of Beesaldeo Raso?",
+      "original_question_text_en": "Who was the author of Beesaldeo Raso?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चंदबरदाई"
+        },
+        {
+          "key": "2",
+          "text": "महेश दास"
+        },
+        {
+          "key": "3",
+          "text": "सूर्यमल्ल मिश्रण"
+        },
+        {
+          "key": "4",
+          "text": "नरपति नाल्ह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chand Bardai"
+        },
+        {
+          "key": "2",
+          "text": "Mahesh Das"
+        },
+        {
+          "key": "3",
+          "text": "Suryamall Mishran"
+        },
+        {
+          "key": "4",
+          "text": "Narpati Nalha"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नरपति नाल्ह",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 6",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 6, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "‘बीसलदेव रासो’ चौहान शासक विग्रहराज चतुर्थ (बीसलदेव) और राजमती की प्रेमकथा पर आधारित रचना है। इसके रचयिता नरपति नाल्ह माने जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q007",
+      "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_bhakti_and_nirgun_saints",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "धर्म एवं दर्शन",
+      "canonical_subtopic": "भक्ति आंदोलन एवं निर्गुण संत",
+      "question_number": 7,
+      "question_text_hi": "दादू पंथ की मुख्य पीठ कहाँ स्थित है?",
+      "question_text_en": "Where is the main seat of the Dadu Panth situated?",
+      "original_question_text_en": "Where is the main seat of the Dadu Panth situated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नरैना"
+        },
+        {
+          "key": "2",
+          "text": "गोगामेड़ी"
+        },
+        {
+          "key": "3",
+          "text": "सांभर"
+        },
+        {
+          "key": "4",
+          "text": "डीडवाना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Naraina"
+        },
+        {
+          "key": "2",
+          "text": "Gogamedi"
+        },
+        {
+          "key": "3",
+          "text": "Sambhar"
+        },
+        {
+          "key": "4",
+          "text": "Didwana"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नरैना",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 7",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 7, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दादू पंथ की मुख्य गद्दी जयपुर जिले के नरैना में है। संत दादूदयाल ने अपने जीवन के अंतिम वर्ष यहीं बिताए थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q010",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 10,
+      "question_text_hi": "निम्नलिखित में से कौन-से ग्रंथ मण्डन द्वारा रचित हैं? (i) राजवल्लभ (ii) रूपावतार (iii) देवमूर्ति प्रकरण (iv) वास्तुसार",
+      "question_text_en": "Which of the following books were written by Mandan: (i) Rajvallabh (ii) Rupavatar (iii) Devmurti Prakarana (iv) Vastusar?",
+      "original_question_text_en": "Which of the following books were written by Mandan: (i) Rajvallabh (ii) Rupavatar (iii) Devmurti Prakarana (iv) Vastusar?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i), (ii), (iii) और (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii) और (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(ii) और (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(iii) और (iv)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i), (ii), (iii) and (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii) and (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(ii) and (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(iii) and (iv)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (i), (ii), (iii) और (iv)",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 10",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 10, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "महाराणा कुम्भा के प्रमुख सूत्रधार/वास्तुकार मण्डन ने राजवल्लभ, रूपावतार, देवमूर्ति प्रकरण और वास्तुसार सहित स्थापत्य एवं मूर्तिकला से संबंधित ग्रंथ लिखे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q011",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "मुख्यमंत्री एवं मंत्रिपरिषद",
+      "question_number": 11,
+      "question_text_hi": "राजस्थान के मुख्यमंत्री के रूप में श्री अशोक गहलोत ने अपना पहला कार्यकाल किस तिथि को प्रारम्भ किया?",
+      "question_text_en": "On which date did Ashok Gehlot assume office as Chief Minister of Rajasthan for the first time?",
+      "original_question_text_en": "On which date did Ashok Gehlot assume office as Chief Minister of Rajasthan for the first time?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1 दिसंबर 1998"
+        },
+        {
+          "key": "2",
+          "text": "2 दिसंबर 1998"
+        },
+        {
+          "key": "3",
+          "text": "3 दिसंबर 1998"
+        },
+        {
+          "key": "4",
+          "text": "12 दिसंबर 1998"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1 December 1998"
+        },
+        {
+          "key": "2",
+          "text": "2 December 1998"
+        },
+        {
+          "key": "3",
+          "text": "3 December 1998"
+        },
+        {
+          "key": "4",
+          "text": "12 December 1998"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 1 दिसंबर 1998",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 11",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 11, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अशोक गहलोत ने 1 दिसंबर 1998 को पहली बार राजस्थान के मुख्यमंत्री पद की शपथ ली थी। इसके बाद वे 2008 और 2018 में भी मुख्यमंत्री बने।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q012",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राज्य विधानमंडल",
+      "question_number": 12,
+      "question_text_hi": "राजस्थान की 15वीं विधानसभा में अनुसूचित जाति एवं अनुसूचित जनजाति के लिए आरक्षित सीटों से कितनी महिला सदस्य निर्वाचित हुईं?",
+      "question_text_en": "In the 15th Rajasthan Assembly, how many women were elected from seats reserved for Scheduled Castes and Scheduled Tribes?",
+      "original_question_text_en": "In the 15th Rajasthan Assembly, how many women were elected from seats reserved for Scheduled Castes and Scheduled Tribes?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "SC से 7 और ST से 4"
+        },
+        {
+          "key": "2",
+          "text": "SC से 9 और ST से 2"
+        },
+        {
+          "key": "3",
+          "text": "SC से 6 और ST से 5"
+        },
+        {
+          "key": "4",
+          "text": "SC से 8 और ST से 3"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "7 from SC and 4 from ST"
+        },
+        {
+          "key": "2",
+          "text": "9 from SC and 2 from ST"
+        },
+        {
+          "key": "3",
+          "text": "6 from SC and 5 from ST"
+        },
+        {
+          "key": "4",
+          "text": "8 from SC and 3 from ST"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — SC से 8 और ST से 3",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 12",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 12, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "15वीं राजस्थान विधानसभा के निर्वाचन में अनुसूचित जाति के आरक्षित क्षेत्रों से 8 और अनुसूचित जनजाति के आरक्षित क्षेत्रों से 3 महिला सदस्य निर्वाचित हुई थीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q013",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राज्य मानवाधिकार आयोग",
+      "question_number": 13,
+      "question_text_hi": "राजस्थान राज्य मानवाधिकार आयोग के अध्यक्ष पद पर सबसे कम अवधि तक कौन रहे?",
+      "question_text_en": "Who held the position of Chairperson of the Rajasthan State Human Rights Commission for the shortest tenure?",
+      "original_question_text_en": "Who held the position of Chairperson of the Rajasthan State Human Rights Commission for the shortest tenure?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "न्यायमूर्ति एस. सगीर अहमद"
+        },
+        {
+          "key": "2",
+          "text": "न्यायमूर्ति कांता भटनागर"
+        },
+        {
+          "key": "3",
+          "text": "न्यायमूर्ति प्रकाश टाटिया"
+        },
+        {
+          "key": "4",
+          "text": "न्यायमूर्ति अमरसिंह गोदारा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Justice S. Sageer Ahmad"
+        },
+        {
+          "key": "2",
+          "text": "Justice Kanta Bhatnagar"
+        },
+        {
+          "key": "3",
+          "text": "Justice Prakash Tatia"
+        },
+        {
+          "key": "4",
+          "text": "Justice Amar Singh Godara"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — न्यायमूर्ति कांता भटनागर",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 13",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 13, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "न्यायमूर्ति कांता भटनागर राजस्थान राज्य मानवाधिकार आयोग की पहली अध्यक्ष थीं। उनका कार्यकाल दिए गए विकल्पों में सबसे कम रहा।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q014",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "मुख्यमंत्री एवं मंत्रिपरिषद",
+      "question_number": 14,
+      "question_text_hi": "निम्न में से किसका राजस्थान के मुख्यमंत्री के रूप में कार्यकाल सबसे कम रहा?",
+      "question_text_en": "Who among the following served the shortest period as Chief Minister of Rajasthan?",
+      "original_question_text_en": "Who among the following served the shortest period as Chief Minister of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टीकाराम पालीवाल"
+        },
+        {
+          "key": "2",
+          "text": "बरकतुल्लाह खान"
+        },
+        {
+          "key": "3",
+          "text": "हीरालाल देवपुरा"
+        },
+        {
+          "key": "4",
+          "text": "जगन्नाथ पहाड़िया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tikaram Paliwal"
+        },
+        {
+          "key": "2",
+          "text": "Barkatullah Khan"
+        },
+        {
+          "key": "3",
+          "text": "Hira Lal Devpura"
+        },
+        {
+          "key": "4",
+          "text": "Jagannath Pahadia"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — हीरालाल देवपुरा",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 14",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 14, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "हीरालाल देवपुरा 23 फरवरी से 10 मार्च 1985 तक लगभग 16 दिन मुख्यमंत्री रहे। यह राजस्थान के मुख्यमंत्रियों में सबसे छोटा कार्यकाल था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q016",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_zila_parishad",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "जिला परिषद",
+      "question_number": 16,
+      "question_text_hi": "राजस्थान पंचायती राज अधिनियम, 1994 की धारा 14 के अनुसार 4 लाख जनसंख्या वाली जिला परिषद में कितने सदस्य निर्वाचित होंगे?",
+      "question_text_en": "Under Section 14 of the Rajasthan Panchayati Raj Act, 1994, how many members are elected to a Zila Parishad with a population of 4 lakh?",
+      "original_question_text_en": "Under Section 14 of the Rajasthan Panchayati Raj Act, 1994, how many members are elected to a Zila Parishad with a population of 4 lakh?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "22"
+        },
+        {
+          "key": "2",
+          "text": "13"
+        },
+        {
+          "key": "3",
+          "text": "25"
+        },
+        {
+          "key": "4",
+          "text": "17"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "22"
+        },
+        {
+          "key": "2",
+          "text": "13"
+        },
+        {
+          "key": "3",
+          "text": "25"
+        },
+        {
+          "key": "4",
+          "text": "17"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 17 सदस्य",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 16",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 16, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान पंचायती राज अधिनियम की धारा 14 के अनुसार 4 लाख तक की जनसंख्या वाली जिला परिषद में 17 निर्वाचित सदस्य होते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q017",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "पंचायती राज",
+      "question_number": 17,
+      "question_text_hi": "निम्नलिखित में से किस वर्ष राजस्थान पंचायती राज अधिनियम में संशोधन नहीं किया गया था?",
+      "question_text_en": "In which of the following years was the Rajasthan Panchayati Raj Act not amended?",
+      "original_question_text_en": "In which of the following years was the Rajasthan Panchayati Raj Act not amended?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1999"
+        },
+        {
+          "key": "2",
+          "text": "2000"
+        },
+        {
+          "key": "3",
+          "text": "2002"
+        },
+        {
+          "key": "4",
+          "text": "2004"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1999"
+        },
+        {
+          "key": "2",
+          "text": "2000"
+        },
+        {
+          "key": "3",
+          "text": "2002"
+        },
+        {
+          "key": "4",
+          "text": "2004"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 2002",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 17",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 17, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दी गई अवधि में राजस्थान पंचायती राज अधिनियम में 1999, 2000 और 2004 में संशोधन हुए थे, जबकि 2002 में संशोधन नहीं हुआ था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q018",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "शिक्षा एवं छात्रवृत्ति कार्यक्रम",
+      "question_number": 18,
+      "question_text_hi": "सामाजिक सरोकारों के मुद्दों की समझ बढ़ाने के लिए UNFPA ने किस विश्वविद्यालय के साथ समझौता ज्ञापन किया?",
+      "question_text_en": "With which university did UNFPA sign an MoU to enhance understanding of issues of social concern?",
+      "original_question_text_en": "With which university did UNFPA sign an MoU to enhance understanding of issues of social concern?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हरिदेव जोशी पत्रकारिता और जनसंचार विश्वविद्यालय"
+        },
+        {
+          "key": "2",
+          "text": "राजस्थान विश्वविद्यालय"
+        },
+        {
+          "key": "3",
+          "text": "जयनारायण व्यास विश्वविद्यालय"
+        },
+        {
+          "key": "4",
+          "text": "मोहनलाल सुखाड़िया विश्वविद्यालय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Haridev Joshi University of Journalism and Mass Communication"
+        },
+        {
+          "key": "2",
+          "text": "University of Rajasthan"
+        },
+        {
+          "key": "3",
+          "text": "Jai Narain Vyas University"
+        },
+        {
+          "key": "4",
+          "text": "Mohanlal Sukhadia University"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — हरिदेव जोशी पत्रकारिता और जनसंचार विश्वविद्यालय",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 18",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 18, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "UNFPA ने जयपुर स्थित हरिदेव जोशी पत्रकारिता और जनसंचार विश्वविद्यालय के साथ लैंगिकता एवं जनसंख्या जैसे सामाजिक मुद्दों पर मीडिया शिक्षा के माध्यम से समझ बढ़ाने के लिए समझौता किया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q019",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_rpsc",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राजस्थान लोक सेवा आयोग",
+      "question_number": 19,
+      "question_text_hi": "राजस्थान लोक सेवा आयोग के अध्यक्षों को कालानुक्रम में व्यवस्थित कीजिए: A. डॉ. बी.एल. रावत, B. डॉ. दीनदयाल, C. रामसिंह चौहान, D. डॉ. एस.एस. टाक। सही कूट चुनिए।",
+      "question_text_en": "Arrange these RPSC Chairpersons chronologically: A. Dr. B.L. Rawat, B. Dr. Deen Dayal, C. Ram Singh Chauhan, D. Dr. S.S. Tak. Choose the correct code.",
+      "original_question_text_en": "Arrange these RPSC Chairpersons chronologically: A. Dr. B.L. Rawat, B. Dr. Deen Dayal, C. Ram Singh Chauhan, D. Dr. S.S. Tak. Choose the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "BDCA"
+        },
+        {
+          "key": "2",
+          "text": "ACBD"
+        },
+        {
+          "key": "3",
+          "text": "CADB"
+        },
+        {
+          "key": "4",
+          "text": "DBAC"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "BDCA"
+        },
+        {
+          "key": "2",
+          "text": "ACBD"
+        },
+        {
+          "key": "3",
+          "text": "CADB"
+        },
+        {
+          "key": "4",
+          "text": "DBAC"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ACBD",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 19",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 19, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम कुंजी विकल्प 2 देती है। सही क्रम A-C-B-D है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q020",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "शिक्षा एवं छात्रवृत्ति कार्यक्रम",
+      "question_number": 20,
+      "question_text_hi": "राजस्थान के सरकारी विद्यालयों में माध्यमिक परीक्षा उत्तीर्ण विद्यार्थियों को करियर के अनुसार विषय-समूह चुनने में सहायता देने के लिए कौन-सा कार्यक्रम शुरू किया गया?",
+      "question_text_en": "Which programme was launched to help secondary-exam pass-outs in Rajasthan government schools choose subject streams according to career goals?",
+      "original_question_text_en": "Which programme was launched to help secondary-exam pass-outs in Rajasthan government schools choose subject streams according to career goals?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "डायल फ्यूचर"
+        },
+        {
+          "key": "2",
+          "text": "स्माइल कार्यक्रम"
+        },
+        {
+          "key": "3",
+          "text": "योर नेक्स्ट स्टेप"
+        },
+        {
+          "key": "4",
+          "text": "स्मार्ट शाला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dial Future"
+        },
+        {
+          "key": "2",
+          "text": "Smile Programme"
+        },
+        {
+          "key": "3",
+          "text": "Your Next Step"
+        },
+        {
+          "key": "4",
+          "text": "Smart Shala"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — डायल फ्यूचर",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 20",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 20, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "डायल फ्यूचर कार्यक्रम के अंतर्गत स्कूल शिक्षा विभाग ने माध्यमिक परीक्षा उत्तीर्ण विद्यार्थियों के लिए करियर परामर्श आयोजित किया, ताकि वे आगे की पढ़ाई का उपयुक्त विषय-समूह चुन सकें।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q021",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_groundwater_conservation_and_jal_jeevan",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "झीलें, बाँध एवं नहरें",
+      "canonical_subtopic": "भूजल संरक्षण एवं जल जीवन मिशन",
+      "question_number": 21,
+      "question_text_hi": "जून 2023 में जल जीवन मिशन के नल कनेक्शन की संख्या के आधार पर राजस्थान देश में किस स्थान पर था?",
+      "question_text_en": "What was Rajasthan's rank in the Jal Jeevan Mission tap-connection count in June 2023?",
+      "original_question_text_en": "What was Rajasthan's rank in the Jal Jeevan Mission tap-connection count in June 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10वाँ"
+        },
+        {
+          "key": "2",
+          "text": "12वाँ"
+        },
+        {
+          "key": "3",
+          "text": "14वाँ"
+        },
+        {
+          "key": "4",
+          "text": "16वाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10th"
+        },
+        {
+          "key": "2",
+          "text": "12th"
+        },
+        {
+          "key": "3",
+          "text": "14th"
+        },
+        {
+          "key": "4",
+          "text": "16th"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 12वाँ",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 21",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 21, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जून 2023 में राजस्थान में जल जीवन मिशन के नल कनेक्शनों की संख्या 42.14 लाख से अधिक बताई गई थी और राज्य देश में 12वें स्थान पर पहुँच गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q022",
+      "concept_id": "catalog.rajasthan_economy_tourism_and_services_tourism_economy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "पर्यटन एवं सेवाएँ",
+      "canonical_subtopic": "पर्यटन अर्थव्यवस्था",
+      "question_number": 22,
+      "question_text_hi": "राजस्थान सरकार ने धार्मिक पर्यटन को बढ़ावा देने के लिए ₹13.48 करोड़ की राशि किन जिलों के धार्मिक स्थलों के लिए स्वीकृत की?",
+      "question_text_en": "For which districts' religious places did Rajasthan sanction ₹13.48 crore to promote religious tourism?",
+      "original_question_text_en": "For which districts' religious places did Rajasthan sanction ₹13.48 crore to promote religious tourism?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नागौर, जैसलमेर और अलवर"
+        },
+        {
+          "key": "2",
+          "text": "नागौर, अजमेर और बीकानेर"
+        },
+        {
+          "key": "3",
+          "text": "झालावाड़, राजसमंद और उदयपुर"
+        },
+        {
+          "key": "4",
+          "text": "सिरोही, भीलवाड़ा और डूंगरपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nagaur, Jaisalmer and Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Nagaur, Ajmer and Bikaner"
+        },
+        {
+          "key": "3",
+          "text": "Jhalawar, Rajsamand and Udaipur"
+        },
+        {
+          "key": "4",
+          "text": "Sirohi, Bhilwara and Dungarpur"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नागौर, जैसलमेर और अलवर",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 22",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 22, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जून 2023 में धार्मिक स्थलों के विकास के लिए नागौर, जैसलमेर और अलवर जिलों में ₹13.48 करोड़ के कार्य स्वीकृत किए गए थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q023",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "सामाजिक सुरक्षा एवं बाल कल्याण",
+      "question_number": 23,
+      "question_text_hi": "प्रधानमंत्री मातृ वंदना योजना को ‘गोद भराई’ समारोह के रूप में मनाने की पहल राजस्थान के किस जिले में की गई?",
+      "question_text_en": "In which Rajasthan district was the initiative to celebrate Pradhan Mantri Matru Vandana Yojana as a God Bharai ceremony undertaken?",
+      "original_question_text_en": "In which Rajasthan district was the initiative to celebrate Pradhan Mantri Matru Vandana Yojana as a God Bharai ceremony undertaken?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयपुर"
+        },
+        {
+          "key": "2",
+          "text": "दौसा"
+        },
+        {
+          "key": "3",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "4",
+          "text": "अजमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaipur"
+        },
+        {
+          "key": "2",
+          "text": "Dausa"
+        },
+        {
+          "key": "3",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "4",
+          "text": "Ajmer"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — दौसा",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 23",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 23, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दौसा जिले में प्रधानमंत्री मातृ वंदना योजना के लाभ को पारंपरिक ‘गोद भराई’ समारोह के रूप में गर्भवती महिलाओं तक पहुँचाने की पहल की गई थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q024",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 24,
+      "question_text_hi": "राजीव गांधी ग्रामीण एवं शहरी ओलम्पिक खेल 2023 में क्रमशः कितने-कितने खेल शामिल किए गए थे?",
+      "question_text_en": "How many sports were included respectively in the Rajiv Gandhi Rural and Urban Olympic Games 2023?",
+      "original_question_text_en": "How many sports were included respectively in the Rajiv Gandhi Rural and Urban Olympic Games 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "4–5"
+        },
+        {
+          "key": "2",
+          "text": "5–7"
+        },
+        {
+          "key": "3",
+          "text": "6–6"
+        },
+        {
+          "key": "4",
+          "text": "7–7"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "4–5"
+        },
+        {
+          "key": "2",
+          "text": "5–7"
+        },
+        {
+          "key": "3",
+          "text": "6–6"
+        },
+        {
+          "key": "4",
+          "text": "7–7"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 7–7",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 24",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 24, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजीव गांधी ग्रामीण ओलम्पिक और शहरी ओलम्पिक, दोनों में 7–7 खेल शामिल किए गए थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q025",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 25,
+      "question_text_hi": "राजस्थान राज्य क्रीड़ा परिषद द्वारा 63वाँ केन्द्रीय आवासीय खेल प्रशिक्षण शिविर कहाँ आयोजित किया गया?",
+      "question_text_en": "Where was the 63rd Central Residential Sports Training Camp of the Rajasthan Sports Council organised?",
+      "original_question_text_en": "Where was the 63rd Central Residential Sports Training Camp of the Rajasthan Sports Council organised?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "माउंट आबू"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "सीकर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mount Abu"
+        },
+        {
+          "key": "2",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Sikar"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — माउंट आबू",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 25",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 25, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान राज्य क्रीड़ा परिषद का 63वाँ केन्द्रीय आवासीय खेल प्रशिक्षण शिविर 2023 में सिरोही जिले के माउंट आबू में आयोजित किया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q026",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 26,
+      "question_text_hi": "दिल्ली में आयोजित 11वीं इंडियन ओपन शूटिंग चैंपियनशिप की 10 मीटर एयर पिस्टल डेफ महिला स्पर्धा में राजस्थान की अनुया प्रसाद ने कौन-सा पदक जीता?",
+      "question_text_en": "Which medal did Rajasthan's Anuya Prasad win in the 10 m Air Pistol Deaf Women category at the 11th Indian Open Championship in Delhi?",
+      "original_question_text_en": "Which medal did Rajasthan's Anuya Prasad win in the 10 m Air Pistol Deaf Women category at the 11th Indian Open Championship in Delhi?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्वर्ण पदक"
+        },
+        {
+          "key": "2",
+          "text": "रजत पदक"
+        },
+        {
+          "key": "3",
+          "text": "कांस्य पदक"
+        },
+        {
+          "key": "4",
+          "text": "कोई पदक नहीं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gold Medal"
+        },
+        {
+          "key": "2",
+          "text": "Silver Medal"
+        },
+        {
+          "key": "3",
+          "text": "Bronze Medal"
+        },
+        {
+          "key": "4",
+          "text": "No Medal"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — स्वर्ण पदक",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 26",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 26, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान की अनुया प्रसाद ने 11वीं इंडियन ओपन शूटिंग चैंपियनशिप की 10 मीटर एयर पिस्टल डेफ महिला स्पर्धा में स्वर्ण पदक जीता था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q027",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 27,
+      "question_text_hi": "66वें राष्ट्रीय स्कूल खेलों में राजस्थान के प्रणय चोरडिया और युक्ति हर्ष ने किस खेल में व्यक्तिगत स्वर्ण पदक जीते?",
+      "question_text_en": "In which game did Rajasthan's Pranay Chordia and Yukti Harsh win individual gold medals at the 66th National School Games?",
+      "original_question_text_en": "In which game did Rajasthan's Pranay Chordia and Yukti Harsh win individual gold medals at the 66th National School Games?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बैडमिंटन"
+        },
+        {
+          "key": "2",
+          "text": "शतरंज"
+        },
+        {
+          "key": "3",
+          "text": "शूटिंग"
+        },
+        {
+          "key": "4",
+          "text": "तैराकी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Badminton"
+        },
+        {
+          "key": "2",
+          "text": "Chess"
+        },
+        {
+          "key": "3",
+          "text": "Shooting"
+        },
+        {
+          "key": "4",
+          "text": "Swimming"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — शतरंज",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 27",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 27, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रणय चोरडिया और युक्ति हर्ष ने 66वें राष्ट्रीय स्कूल खेलों में शतरंज की व्यक्तिगत स्पर्धाओं में स्वर्ण पदक जीते थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q028",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_employment_and_skill_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "रोजगार एवं कौशल विकास",
+      "question_number": 28,
+      "question_text_hi": "असंगठित क्षेत्र के पंजीकृत सक्रिय श्रमिकों और स्ट्रीट वेंडरों को वित्तीय राहत देने के लिए राजस्थान सरकार ने कौन-सी योजना शुरू की?",
+      "question_text_en": "Which scheme was launched to provide financial relief to registered active workers and street vendors in the unorganised sector?",
+      "original_question_text_en": "Which scheme was launched to provide financial relief to registered active workers and street vendors in the unorganised sector?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मुख्यमंत्री चिरंजीवी दुर्घटना बीमा योजना"
+        },
+        {
+          "key": "2",
+          "text": "मुख्यमंत्री निःशुल्क स्वास्थ्य योजना"
+        },
+        {
+          "key": "3",
+          "text": "मुख्यमंत्री चिरंजीवी श्रमिक संबल योजना"
+        },
+        {
+          "key": "4",
+          "text": "मुख्यमंत्री चिरंजीवी बीमा योजना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chief Minister Chiranjeevi Accident Insurance Scheme"
+        },
+        {
+          "key": "2",
+          "text": "Chief Minister Free Health Scheme"
+        },
+        {
+          "key": "3",
+          "text": "Chiranjeevi Shramik Sambal Scheme"
+        },
+        {
+          "key": "4",
+          "text": "Chief Minister Chiranjeevi Insurance Scheme"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — मुख्यमंत्री चिरंजीवी श्रमिक संबल योजना",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 28",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 28, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "14 जून 2023 को मुख्यमंत्री चिरंजीवी श्रमिक संबल योजना-2023 को स्वीकृति दी गई थी। इसका उद्देश्य अस्पताल में भर्ती होने पर असंगठित क्षेत्र के पंजीकृत सक्रिय श्रमिकों और चिन्हित स्ट्रीट वेंडरों को आर्थिक सहायता देना था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q079",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rainfall",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "वर्षा",
+      "question_number": 79,
+      "question_text_hi": "दक्षिण-पश्चिम मानसून से औसत वर्षा की मात्रा के आधार पर राजस्थान के जिलों का सही आरोही क्रम कौन-सा है?",
+      "question_text_en": "Which group of Rajasthan districts is correctly arranged in ascending order of average southwest monsoon rainfall?",
+      "original_question_text_en": "Which group of Rajasthan districts is correctly arranged in ascending order of average southwest monsoon rainfall?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयपुर, हनुमानगढ़, बूंदी, बाँसवाड़ा"
+        },
+        {
+          "key": "2",
+          "text": "हनुमानगढ़, जयपुर, बूंदी, बाँसवाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "बूंदी, हनुमानगढ़, जयपुर, बाँसवाड़ा"
+        },
+        {
+          "key": "4",
+          "text": "बाँसवाड़ा, बूंदी, जयपुर, हनुमानगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaipur, Hanumangarh, Bundi, Banswara"
+        },
+        {
+          "key": "2",
+          "text": "Hanumangarh, Jaipur, Bundi, Banswara"
+        },
+        {
+          "key": "3",
+          "text": "Bundi, Hanumangarh, Jaipur, Banswara"
+        },
+        {
+          "key": "4",
+          "text": "Banswara, Bundi, Jaipur, Hanumangarh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — हनुमानगढ़, जयपुर, बूंदी, बाँसवाड़ा",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 79",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 79, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान में मानसूनी वर्षा सामान्यतः शुष्क उत्तर-पश्चिम से दक्षिण-पूर्व की ओर बढ़ती है। इन विकल्पों में हनुमानगढ़ में सबसे कम, फिर जयपुर, बूंदी और बाँसवाड़ा में क्रमशः अधिक वर्षा होती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q080",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_number": 80,
+      "question_text_hi": "निम्नलिखित में से किन नदियों का उद्गम मध्य प्रदेश में है? A. कालीसिंध B. बेड़च C. पार्वती D. बाणगंगा",
+      "question_text_en": "Which rivers originate in Madhya Pradesh? A. Kalisindh B. Berach C. Parwati D. Banganga",
+      "original_question_text_en": "Which rivers originate in Madhya Pradesh? A. Kalisindh B. Berach C. Parwati D. Banganga",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और C सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "A और B सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "C और D सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "B और D सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A and C are correct"
+        },
+        {
+          "key": "2",
+          "text": "A and B are correct"
+        },
+        {
+          "key": "3",
+          "text": "C and D are correct"
+        },
+        {
+          "key": "4",
+          "text": "B and D are correct"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — A और C सही हैं",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 80",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 80, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कालीसिंध का उद्गम देवास जिले के निकट और पार्वती का उद्गम सीहोर जिले में मध्य प्रदेश में है। बेड़च का उद्गम उदयपुर क्षेत्र में और बाणगंगा का उद्गम बैराठ पहाड़ियों में है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q081",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "question_number": 81,
+      "question_text_hi": "राजस्थान में सर्वाधिक वर्षा वाले क्षेत्रों में निम्नलिखित में से किस प्रकार के वन पाए जाते हैं?",
+      "question_text_en": "Which type of forest is found in the areas receiving the maximum rainfall in Rajasthan?",
+      "original_question_text_en": "Which type of forest is found in the areas receiving the maximum rainfall in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मिश्रित पर्णपाती वन"
+        },
+        {
+          "key": "2",
+          "text": "उष्णकटिबंधीय काँटेदार वन"
+        },
+        {
+          "key": "3",
+          "text": "शुष्क सागवान वन"
+        },
+        {
+          "key": "4",
+          "text": "खैर वन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mixed Deciduous Forest"
+        },
+        {
+          "key": "2",
+          "text": "Tropical Thorn Forest"
+        },
+        {
+          "key": "3",
+          "text": "Dry Teak Forest"
+        },
+        {
+          "key": "4",
+          "text": "Khair Forest"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — शुष्क सागवान वन",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 81",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 81, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान के सर्वाधिक वर्षा वाले दक्षिणी और दक्षिण-पूर्वी क्षेत्रों — जैसे बाँसवाड़ा, डूंगरपुर, उदयपुर और चित्तौड़गढ़ — में शुष्क सागवान वन पाए जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q082",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "प्रमुख फसलें",
+      "question_number": 82,
+      "question_text_hi": "आर्थिक समीक्षा 2022–23 के अनुसार वर्ष 2021–22 में मूँगफली उत्पादन में राजस्थान का देश में कौन-सा स्थान था?",
+      "question_text_en": "According to the Economic Survey 2022–23, what was Rajasthan's rank in groundnut production in 2021–22?",
+      "original_question_text_en": "According to the Economic Survey 2022–23, what was Rajasthan's rank in groundnut production in 2021–22?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रथम"
+        },
+        {
+          "key": "2",
+          "text": "द्वितीय"
+        },
+        {
+          "key": "3",
+          "text": "तृतीय"
+        },
+        {
+          "key": "4",
+          "text": "चतुर्थ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "First"
+        },
+        {
+          "key": "2",
+          "text": "Second"
+        },
+        {
+          "key": "3",
+          "text": "Third"
+        },
+        {
+          "key": "4",
+          "text": "Fourth"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — द्वितीय",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 82",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 82, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "आर्थिक समीक्षा 2022–23 के अनुसार 2021–22 में मूँगफली उत्पादन में गुजरात के बाद राजस्थान देश में दूसरे स्थान पर था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q083",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_middle_mahi_basin",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "मध्य माही बेसिन — वागड़, छप्पन एवं कांठल",
+      "question_number": 83,
+      "question_text_hi": "राजस्थान में ‘वागड़’ नामक ऊबड़-खाबड़ एवं अपरदित स्थलाकृति का निर्माण किस नदी के प्रभाव से हुआ है?",
+      "question_text_en": "The undulating and dissected topography called Vagad in Rajasthan has been formed by the action of which river?",
+      "original_question_text_en": "The undulating and dissected topography called Vagad in Rajasthan has been formed by the action of which river?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बनास"
+        },
+        {
+          "key": "2",
+          "text": "लूणी"
+        },
+        {
+          "key": "3",
+          "text": "चंबल"
+        },
+        {
+          "key": "4",
+          "text": "माही"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Banas"
+        },
+        {
+          "key": "2",
+          "text": "Luni"
+        },
+        {
+          "key": "3",
+          "text": "Chambal"
+        },
+        {
+          "key": "4",
+          "text": "Mahi"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — माही",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 83",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 83, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "डूंगरपुर और बाँसवाड़ा का वागड़ क्षेत्र माही नदी और उसकी सहायक नदियों के अपरदन से कटा-फटा एवं ऊबड़-खाबड़ पठारी स्वरूप प्राप्त करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q084",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_urban_centres",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "शहरी केंद्र",
+      "question_number": 84,
+      "question_text_hi": "जनगणना 2011 के अनुसार 2001–2011 के दौरान राजस्थान में शहरी जनसंख्या की सर्वाधिक दशकीय वृद्धि दर किस जिले में थी?",
+      "question_text_en": "According to Census 2011, which district of Rajasthan had the highest urban decadal growth rate between 2001 and 2011?",
+      "original_question_text_en": "According to Census 2011, which district of Rajasthan had the highest urban decadal growth rate between 2001 and 2011?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "2",
+          "text": "अलवर"
+        },
+        {
+          "key": "3",
+          "text": "जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "कोटा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaisalmer"
+        },
+        {
+          "key": "2",
+          "text": "Alwar"
+        },
+        {
+          "key": "3",
+          "text": "Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Kota"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अलवर",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 84",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 84, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जनगणना 2011 के अनुसार 2001–2011 के दौरान शहरी जनसंख्या की सर्वाधिक दशकीय वृद्धि दर अलवर जिले में थी। भिवाड़ी और नीमराना जैसे औद्योगिक नगरों ने इसमें योगदान दिया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q085",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक क्षेत्र",
+      "question_number": 85,
+      "question_text_hi": "निम्नलिखित में से कौन-सा उद्योग–स्थान युग्म सही सुमेलित नहीं है?",
+      "question_text_en": "Which of the following industry–location pairs is not correctly matched?",
+      "original_question_text_en": "Which of the following industry–location pairs is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हाई टेक ग्लास — धौलपुर"
+        },
+        {
+          "key": "2",
+          "text": "सफेद सीमेंट — निम्बाहेड़ा"
+        },
+        {
+          "key": "3",
+          "text": "टायर-ट्यूब — अलवर"
+        },
+        {
+          "key": "4",
+          "text": "पॉलिमर्स — शाहपुरा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "High Tech Glass — Dholpur"
+        },
+        {
+          "key": "2",
+          "text": "White Cement — Nimbaheda"
+        },
+        {
+          "key": "3",
+          "text": "Tyre-Tube — Alwar"
+        },
+        {
+          "key": "4",
+          "text": "Polymers — Shahpura"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सफेद सीमेंट — निम्बाहेड़ा",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 85",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 85, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "निम्बाहेड़ा (चित्तौड़गढ़) सामान्य ग्रे पोर्टलैंड सीमेंट के लिए प्रसिद्ध है। राजस्थान में सफेद सीमेंट का उत्पादन गोटन (नागौर) और खारिया खंगार (जोधपुर) में होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q086",
+      "concept_id": "catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "महत्वपूर्ण पर्यटन स्थल",
+      "canonical_subtopic": "जिलावार पर्यटन स्थल",
+      "question_number": 86,
+      "question_text_hi": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "question_text_en": "Which of the following pairs is incorrect?",
+      "original_question_text_en": "Which of the following pairs is incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सलीम सिंह की हवेली — जैसलमेर"
+        },
+        {
+          "key": "2",
+          "text": "जसवंत थड़ा — जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "अर्थूणा मंदिर — डूंगरपुर"
+        },
+        {
+          "key": "4",
+          "text": "त्रिपुरा सुंदरी मंदिर — बाँसवाड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Salim Singh Ji Ki Haveli — Jaisalmer"
+        },
+        {
+          "key": "2",
+          "text": "Jaswant Thada — Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "Arthuna Temple — Dungarpur"
+        },
+        {
+          "key": "4",
+          "text": "Tripura Sundari Temple — Banswara"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अर्थूणा मंदिर — डूंगरपुर",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 86",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 86, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अर्थूणा के मंदिर बाँसवाड़ा जिले में हैं, डूंगरपुर में नहीं। अन्य युग्म सही हैं: सलीम सिंह की हवेली जैसलमेर, जसवंत थड़ा जोधपुर और त्रिपुरा सुंदरी मंदिर बाँसवाड़ा में स्थित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q087",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 87,
+      "question_text_hi": "जनगणना 2011 के अनुसार किन जिलों में कुल जनसंख्या के अनुपात में अनुसूचित जनजाति की जनसंख्या 60 प्रतिशत से अधिक थी?",
+      "question_text_en": "According to Census 2011, in which districts did Scheduled Tribes constitute more than 60 percent of the total population?",
+      "original_question_text_en": "According to Census 2011, in which districts did Scheduled Tribes constitute more than 60 percent of the total population?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बाँसवाड़ा, डूंगरपुर और उदयपुर"
+        },
+        {
+          "key": "2",
+          "text": "बाँसवाड़ा, डूंगरपुर और प्रतापगढ़"
+        },
+        {
+          "key": "3",
+          "text": "डूंगरपुर, उदयपुर और प्रतापगढ़"
+        },
+        {
+          "key": "4",
+          "text": "डूंगरपुर, उदयपुर और दौसा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Banswara, Dungarpur and Udaipur"
+        },
+        {
+          "key": "2",
+          "text": "Banswara, Dungarpur and Pratapgarh"
+        },
+        {
+          "key": "3",
+          "text": "Dungarpur, Udaipur and Pratapgarh"
+        },
+        {
+          "key": "4",
+          "text": "Dungarpur, Udaipur and Dausa"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बाँसवाड़ा, डूंगरपुर और प्रतापगढ़",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 87",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 87, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जनगणना 2011 में बाँसवाड़ा, डूंगरपुर और प्रतापगढ़ में अनुसूचित जनजाति की जनसंख्या का अनुपात 60 प्रतिशत से अधिक था। उदयपुर का अनुपात 60 प्रतिशत से कम था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q088",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "पशुपालन",
+      "question_number": 88,
+      "question_text_hi": "खेरी और लोही किस पशु की नस्लें हैं?",
+      "question_text_en": "Kheri and Lohi are breeds of which animals, respectively?",
+      "original_question_text_en": "Kheri and Lohi are breeds of which animals, respectively?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भेड़ और ऊँट"
+        },
+        {
+          "key": "2",
+          "text": "ऊँट और भेड़"
+        },
+        {
+          "key": "3",
+          "text": "बकरी और भेड़"
+        },
+        {
+          "key": "4",
+          "text": "भेड़ और बकरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sheep and camel"
+        },
+        {
+          "key": "2",
+          "text": "Camel and sheep"
+        },
+        {
+          "key": "3",
+          "text": "Goats and sheep"
+        },
+        {
+          "key": "4",
+          "text": "Sheep and goats"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — भेड़ और बकरी",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 88",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 88, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=21",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "खेरी राजस्थान की भेड़ की नस्ल है, जबकि लोही बकरी की नस्ल है। इसलिए सही क्रम भेड़ और बकरी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q089",
+      "concept_id": "catalog.rajasthan_history_historical_sources_inscriptions",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत",
+      "canonical_subtopic": "अभिलेख",
+      "question_number": 89,
+      "question_text_hi": "किस अभिलेख में प्रतिहारों की उत्पत्ति सौमित्र (लक्ष्मण) से होना बताया गया है?",
+      "question_text_en": "Which inscription describes the origin of the Pratiharas from Saumitra (Lakshman)?",
+      "original_question_text_en": "Which inscription describes the origin of the Pratiharas from Saumitra (Lakshman)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ग्वालियर अभिलेख"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर अभिलेख"
+        },
+        {
+          "key": "3",
+          "text": "उज्जैन अभिलेख"
+        },
+        {
+          "key": "4",
+          "text": "कन्नौज अभिलेख"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gwalior Inscription"
+        },
+        {
+          "key": "2",
+          "text": "Jodhpur Inscription"
+        },
+        {
+          "key": "3",
+          "text": "Ujjain Inscription"
+        },
+        {
+          "key": "4",
+          "text": "Kannauj Inscription"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ग्वालियर अभिलेख",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 89",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 89, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मिहिर भोज के ग्वालियर प्रशस्ति अभिलेख में प्रतिहारों की उत्पत्ति सौमित्र अर्थात् लक्ष्मण से बताई गई है, जिन्हें राम का द्वारपाल (प्रतिहार) कहा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q090",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्रमुख राजवंश",
+      "canonical_subtopic": "चौहान वंश",
+      "question_number": 90,
+      "question_text_hi": "‘ललित-विग्रहराज’ के रचयिता सोमदेव किस चौहान शासक के दरबारी कवि थे?",
+      "question_text_en": "Somdev, author of Lalit-Vigraha Raj, was the court poet of which Chauhan ruler?",
+      "original_question_text_en": "Somdev, author of Lalit-Vigraha Raj, was the court poet of which Chauhan ruler?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पृथ्वीराज प्रथम"
+        },
+        {
+          "key": "2",
+          "text": "अर्णोराज"
+        },
+        {
+          "key": "3",
+          "text": "जग्गदेव"
+        },
+        {
+          "key": "4",
+          "text": "विग्रहराज चतुर्थ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Prithviraj I"
+        },
+        {
+          "key": "2",
+          "text": "Arnoraj"
+        },
+        {
+          "key": "3",
+          "text": "Jaggadev"
+        },
+        {
+          "key": "4",
+          "text": "Vigraharaj IV"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — विग्रहराज चतुर्थ",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 90",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 90, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "संस्कृत नाटक ‘ललित-विग्रहराज’ सोमदेव ने शाकम्भरी-अजमेर के चौहान शासक विग्रहराज चतुर्थ (बीसलदेव) के सम्मान में लिखा था। सोमदेव उनके दरबारी कवि थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q091",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_early_muslim_invasions_and_resistance",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "प्रारंभिक मुस्लिम आक्रमण एवं प्रतिरोध",
+      "question_number": 91,
+      "question_text_hi": "रणथम्भौर दुर्ग की घेराबंदी के दौरान अलाउद्दीन खिलजी का कौन-सा सेनानायक मारा गया था?",
+      "question_text_en": "Which military commander of Ala-ud-din Khilji was killed during the siege of Ranthambhor Fort?",
+      "original_question_text_en": "Which military commander of Ala-ud-din Khilji was killed during the siege of Ranthambhor Fort?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उलूग खान"
+        },
+        {
+          "key": "2",
+          "text": "जलाल खान"
+        },
+        {
+          "key": "3",
+          "text": "नुसरत खान"
+        },
+        {
+          "key": "4",
+          "text": "मुहम्मद खान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ulugh Khan"
+        },
+        {
+          "key": "2",
+          "text": "Jalal Khan"
+        },
+        {
+          "key": "3",
+          "text": "Nusrat Khan"
+        },
+        {
+          "key": "4",
+          "text": "Muhammed Khan"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — नुसरत खान",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 91",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 91, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "रणथम्भौर अभियान के दौरान सुल्तान के सेनापति नुसरत खान की मृत्यु हुई थी। उलूग खान इस अभियान में उसके साथ था, लेकिन वह मारा नहीं गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q092",
+      "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_haldighati",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "युद्ध एवं संधियाँ",
+      "canonical_subtopic": "हल्दीघाटी का युद्ध",
+      "question_number": 92,
+      "question_text_hi": "हल्दीघाटी के युद्ध को ‘गोगुन्दा का युद्ध’ किस इतिहासकार ने कहा है?",
+      "question_text_en": "Which historian called the Battle of Haldighati the Battle of Gogunda?",
+      "original_question_text_en": "Which historian called the Battle of Haldighati the Battle of Gogunda?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अब्दुल कादिर बदायूँनी"
+        },
+        {
+          "key": "2",
+          "text": "कर्नल जेम्स टॉड"
+        },
+        {
+          "key": "3",
+          "text": "अबुल फज़ल"
+        },
+        {
+          "key": "4",
+          "text": "निजामुद्दीन अहमद"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Abdul Qadir Badaoni"
+        },
+        {
+          "key": "2",
+          "text": "Colonel James Tod"
+        },
+        {
+          "key": "3",
+          "text": "Abul Fazl"
+        },
+        {
+          "key": "4",
+          "text": "Nizamuddin Ahmad"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अब्दुल कादिर बदायूँनी",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 92",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 92, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अब्दुल कादिर बदायूँनी ने अपनी रचना ‘मुन्तखब-उत-तवारीख’ में हल्दीघाटी के युद्ध को गोगुन्दा का युद्ध कहा।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q093",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_revolt_of_1857_in_rajasthan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "राजस्थान में 1857 का विद्रोह",
+      "question_number": 93,
+      "question_text_hi": "1857 के विद्रोह के समय मेवाड़ का पॉलिटिकल एजेंट कौन था?",
+      "question_text_en": "Who was the Political Agent of Mewar during the Revolt of 1857?",
+      "original_question_text_en": "Who was the Political Agent of Mewar during the Revolt of 1857?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेजर शावर्स"
+        },
+        {
+          "key": "2",
+          "text": "कर्नल ईडन"
+        },
+        {
+          "key": "3",
+          "text": "कर्नल मैलिसन"
+        },
+        {
+          "key": "4",
+          "text": "मेजर मैकमेसन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Major Showers"
+        },
+        {
+          "key": "2",
+          "text": "Colonel Eden"
+        },
+        {
+          "key": "3",
+          "text": "Colonel Mallison"
+        },
+        {
+          "key": "4",
+          "text": "Major Meckmason"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मेजर शावर्स (Showers)",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 93",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 93, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=22",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "1857 के विद्रोह के दौरान मेजर शावर्स मेवाड़ के ब्रिटिश पॉलिटिकल एजेंट थे। कर्नल ईडन जयपुर के पॉलिटिकल एजेंट थे, जबकि मैकमेसन जोधपुर क्षेत्र से संबंधित थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q095",
+      "concept_id": "catalog.rajasthan_history_social_reform_arya_samaj_and_reform",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "रियासतों में सामाजिक सुधार",
+      "canonical_subtopic": "आर्य समाज एवं सुधार सभाएँ",
+      "question_number": 95,
+      "question_text_hi": "चाँदकरण शारदा और हरबिलास शारदा राजस्थान की किस संस्था से संबंधित थे?",
+      "question_text_en": "With which institution of Rajasthan were Chandkaran Sharda and Harbilas Sharda associated?",
+      "original_question_text_en": "With which institution of Rajasthan were Chandkaran Sharda and Harbilas Sharda associated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सम्प सभा"
+        },
+        {
+          "key": "2",
+          "text": "आर्य समाज"
+        },
+        {
+          "key": "3",
+          "text": "इंडियन एसोसिएशन"
+        },
+        {
+          "key": "4",
+          "text": "महाजन सभा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Samp Sabha"
+        },
+        {
+          "key": "2",
+          "text": "Arya Samaj"
+        },
+        {
+          "key": "3",
+          "text": "Indian Association"
+        },
+        {
+          "key": "4",
+          "text": "Mahajan Sabha"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — आर्य समाज",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 95",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 95, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=23",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अजमेर के चाँदकरण शारदा और हरबिलास शारदा आर्य समाज के प्रमुख कार्यकर्ता थे। हरबिलास शारदा का नाम बाल विवाह निरोधक अधिनियम, 1929 (शारदा एक्ट) से भी जुड़ा है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q096",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_govind_guru_mangarh",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "गोविंद गुरु एवं मानगढ़ आंदोलन",
+      "question_number": 96,
+      "question_text_hi": "1911 और 1912 में गोविंद गुरु की गतिविधियों का केन्द्र कौन-सा स्थान था?",
+      "question_text_en": "Which place was the centre of Govind Guru's activities in 1911 and 1912?",
+      "original_question_text_en": "Which place was the centre of Govind Guru's activities in 1911 and 1912?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इडर"
+        },
+        {
+          "key": "2",
+          "text": "सुंथ"
+        },
+        {
+          "key": "3",
+          "text": "बेडसा"
+        },
+        {
+          "key": "4",
+          "text": "खेड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Idar"
+        },
+        {
+          "key": "2",
+          "text": "Sunth"
+        },
+        {
+          "key": "3",
+          "text": "Bedasa"
+        },
+        {
+          "key": "4",
+          "text": "Kheda"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बेडसा",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 96",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 96, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=23",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम कुंजी के अनुसार 1911–12 में गोविंद गुरु की गतिविधियों का केन्द्र बेडसा था। इसके बाद मानगढ़ में उनके अनुयायियों का बड़ा जमावड़ा हुआ।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q097",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_matsya_union",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "मत्स्य संघ",
+      "question_number": 97,
+      "question_text_hi": "मत्स्य संघ का वृहद राजस्थान में विलय कब हुआ?",
+      "question_text_en": "When was Matsya Sangh merged into Greater Rajasthan?",
+      "original_question_text_en": "When was Matsya Sangh merged into Greater Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "15 मई 1949"
+        },
+        {
+          "key": "2",
+          "text": "18 मार्च 1948"
+        },
+        {
+          "key": "3",
+          "text": "18 अप्रैल 1948"
+        },
+        {
+          "key": "4",
+          "text": "30 मार्च 1949"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "15 May 1949"
+        },
+        {
+          "key": "2",
+          "text": "18 March 1948"
+        },
+        {
+          "key": "3",
+          "text": "18 April 1948"
+        },
+        {
+          "key": "4",
+          "text": "30 March 1949"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 15 मई 1949",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 97",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 97, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=23",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मत्स्य संघ का वृहद राजस्थान में विलय 15 मई 1949 को हुआ था। मत्स्य संघ का गठन 18 मार्च 1948 को हुआ था; 30 मार्च 1949 को वृहद राजस्थान बना था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q098",
+      "concept_id": "catalog.rajasthan_history_historical_sources_forts_and_historical_monuments",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत",
+      "canonical_subtopic": "दुर्ग एवं ऐतिहासिक स्मारक",
+      "question_number": 98,
+      "question_text_hi": "निम्नलिखित में से किस दुर्ग को कोशवर्धन दुर्ग के नाम से भी जाना जाता है?",
+      "question_text_en": "Which of the following forts is also known as Koshvardhan Fort?",
+      "original_question_text_en": "Which of the following forts is also known as Koshvardhan Fort?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अलवर का बाला दुर्ग"
+        },
+        {
+          "key": "2",
+          "text": "शेरगढ़ दुर्ग"
+        },
+        {
+          "key": "3",
+          "text": "तावणगढ़ दुर्ग"
+        },
+        {
+          "key": "4",
+          "text": "सिवाणा दुर्ग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bala Fort of Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Shergarh Fort"
+        },
+        {
+          "key": "3",
+          "text": "Tawangarh Fort"
+        },
+        {
+          "key": "4",
+          "text": "Siwana Fort"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — शेरगढ़ दुर्ग",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 98",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 98, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=23",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बाराँ जिले में परवन नदी के किनारे स्थित शेरगढ़ दुर्ग को पहले कोशवर्धन कहा जाता था। शेरशाह सूरी के बाद इसका नाम शेरगढ़ पड़ा।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q099",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
+      "question_number": 99,
+      "question_text_hi": "लोकदेवता हरभूजी का मुख्य मंदिर कहाँ स्थित है?",
+      "question_text_en": "Where is the main temple of folk deity Harbhuji situated?",
+      "original_question_text_en": "Where is the main temple of folk deity Harbhuji situated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साबला"
+        },
+        {
+          "key": "2",
+          "text": "समेलिया"
+        },
+        {
+          "key": "3",
+          "text": "कोलू"
+        },
+        {
+          "key": "4",
+          "text": "बेंगटी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sabla"
+        },
+        {
+          "key": "2",
+          "text": "Samaliya"
+        },
+        {
+          "key": "3",
+          "text": "Kolu"
+        },
+        {
+          "key": "4",
+          "text": "Bengati"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बेंगटी",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_INDEPENDENT_QUESTION_EXPLANATIONS; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_SOURCE_TRANSCRIPTION_RECONCILED_WITH_INDEPENDENT_QUESTION_REFERENCE_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-35 | Senior Teacher Grade-II Paper-I GK Group-A — प्रश्न 99",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Group-A, प्रश्न 99, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=23",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "लोकदेवता हरभूजी का मुख्य मंदिर जोधपुर क्षेत्र के फलोदी के निकट बेंगटी में स्थित है। राजस्थान के पंच पीरों में हरभूजी का भी स्थान है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022"
+      ]
+    }
+  ]
+}
