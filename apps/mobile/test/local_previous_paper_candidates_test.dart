@@ -10,7 +10,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2732));
+    expect(items, hasLength(2738));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -3901,6 +3901,50 @@ void main() {
     expect(excluded, hasLength(1));
     expect(excluded.single['question_number'], 54);
     expect(excluded.single['final_answer_key_value'], '*');
+  });
+
+
+  test('SR-31 Indian and World GK Q22-Q27 loads six final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr31Indian = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-31-Q') &&
+      (item.conceptId.startsWith('catalog.indian_') ||
+       item.conceptId.startsWith('catalog.international_'))).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[22,23,24,25,26,27];
+    const expectedKeys = <int,int>{22:1,23:3,24:4,25:3,26:1,27:2};
+    const expectedPages = <int,int>{22:6,23:6,24:7,25:7,26:7,27:7};
+    expect(sr31Indian, hasLength(6));
+    expect(sr31Indian.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in sr31Indian) {
+      expect(item.examName, 'Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022');
+      expect(item.examDate, '2023-06-27');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-07-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-31 — Food Safety Officer'));
+    }
+    final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr31_indian_world_gk_q22_27_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 6);
+    expect(raw['source_question_count'], 6);
+    expect(raw['exam_total_question_count'], 150);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['deferred_question_numbers'], <int>[22,23,24,25,26,27]);
   });
 
 
