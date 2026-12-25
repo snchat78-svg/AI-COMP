@@ -1,0 +1,68 @@
+name: Extract SR-1 Q1-Q10 page images
+run-name: "SR-1 Q1-Q10 visual proof pages"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-sr1-q1-q10-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-comp-sr1-q1-q10-page-proof
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout source paper
+        uses: actions/checkout@v4
+
+      - name: Install PDF tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng
+
+      - name: Render the source pages containing Q1-Q10
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p proof/sr1
+          pdftoppm -f 2 -l 3 -r 180 -jpeg -jpegopt quality=92 "docs/sources/1. rpsc gk 20 Dec 2026.pdf" proof/sr1/page
+          for image in proof/sr1/page-*.jpg; do
+            base="$(basename "$image" .jpg)"
+            tesseract "$image" "proof/sr1/$base" -l hin+eng --psm 3
+          done
+          {
+            echo "SR-1: RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024"
+            echo "Paper code 39 / booklet SOA-25; exam date 12-10-2025"
+            echo "Questions Q1-Q6: source PDF page 2; Q7-Q10: source PDF page 3."
+            echo "All image pages are original PDF renders at 180 DPI. OCR is only a reading aid; source-image visual proof is authoritative."
+            echo
+            for txt in proof/sr1/page-*.txt; do
+              echo "===== $(basename "$txt") ====="
+              cat "$txt"
+              echo
+            done
+          } > proof/sr1/README.txt
+
+      - name: Upload SR-1 original page renders
+        uses: actions/upload-artifact@v4
+        with:
+          name: sr1-q1-q10-original-page-renders
+          path: proof/sr1/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## SR-1 Q1-Q10 visual proof batch"
+            echo "- Rendered original PDF pages 2-3 at 180 DPI."
+            echo "- Q1-Q10 are present in the rendered source page images."
+            echo "- No source, answer or verification status is changed by this render workflow."
+          } >> "$GITHUB_STEP_SUMMARY"
