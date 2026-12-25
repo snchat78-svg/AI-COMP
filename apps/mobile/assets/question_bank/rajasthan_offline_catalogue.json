@@ -1334,6 +1334,16 @@
               "label": "अक्षय ऊर्जा क्षमता एवं राज्य लक्ष्य",
               "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_renewable_energy_capacity",
               "description": "राजस्थान की अक्षय ऊर्जा उत्पादन/स्थापित क्षमता, राज्य लक्ष्य और राष्ट्रीय तुलना।"
+            },
+            {
+              "label": "राजस्थान शहरी आवास एवं PMAY-U",
+              "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_rajasthan_urban_housing_pmay_u",
+              "description": "राजस्थान में प्रधानमंत्री आवास योजना-शहरी, लाभार्थी आधारित निर्माण और शहरी आवास सहायता।"
+            },
+            {
+              "label": "राजस्थान शहरी जलापूर्ति एवं AMRUT 2.0",
+              "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_amrut_2_0_water_supply",
+              "description": "राजस्थान के नगरीय निकायों में AMRUT 2.0 के तहत जलापूर्ति लक्ष्य एवं पेयजल अवसंरचना।"
             }
           ]
         },
