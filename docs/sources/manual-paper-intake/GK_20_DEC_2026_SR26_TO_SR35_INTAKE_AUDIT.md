@@ -51,3 +51,20 @@ The exact repository source file SHA-256, PDF page count, embedded-text/OCR page
 
 **NEXT ACTION:** validate the extraction manifest and inspect all ten PDF covers; then begin the first contiguous candidate batch only after establishing official answer-key references and existing canonical topic mapping.
 undefined
+## 2026-12-25 — SR-26 Q1–Q30 candidate intake completed
+
+- Verified cover: **RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)**, date 08-09-2024, booklet PAS-24, 100 printed questions.
+- Original source: `docs/sources/26. gk.pdf`, PDF pages 24, SHA-256 `b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e`.
+- RPSC official MODEL answer key (issued 22-10-2024): [official PDF](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf). This has not been independently reconciled against any later final key.
+- Added 30 consecutive local Previous Paper candidate appearances, Q1–Q30, across three assets: `gk_20_dec_2026_sr26_q1_10_candidates.json`, `...sr26_q11_20_candidates.json`, `...sr26_q21_30_candidates.json`. The loader, pubspec and Flutter tests include all three batches; expected local candidate aggregate is 2,259.
+- Every item has four substantive Hindi options, Hindi answer/explanation, original English stem/options, existing canonical topic/subtopic, exact original PDF page, unique SR-26 question ID, exam/paper/booklet reference, source SHA-256 and RPSC model-key provenance. The fifth OMR bubble “Question not attempted” is not treated as an answer option.
+- Page locators: Q1–5 PDF p.2; Q6–10 p.3; Q11–16 p.4; Q17–22 p.5; Q23–27 p.6; Q28–30 p.7. Q31–33 were located on p.7 but not yet transcribed; Q34–100 remain sequentially pending.
+- RPSC model-key option sequence Q1–Q30: **4, 1, 3, 4, 2, 4, 3, 1, 3, 1, 4, 2, 4, 4, 2, 1, 4, 4, 4, 2, 4, 2, 2, 2, 1, 4, 1, 1, 3, 2**.
+- Q11 is review-flagged: the RPSC model key selects option 4 (Kapil Muni — Kartik Amavasya), but government tourism / RBSE references place the Kolayat Kapil Muni fair on Kartik Purnima and Diggi Kalyanji on Shravan Amavasya; one secondary practice source disagrees with the RPSC option. The RPSC model-key answer is kept as the candidate key with independent review explicitly pending.
+- Machine-readable no-omission ledger for all 100 questions: [GK_20_DEC_2026_SR26_QUESTION_TRACKER.csv](GK_20_DEC_2026_SR26_QUESTION_TRACKER.csv). It records Q1–Q30 imported, Q31–Q33 page-located but not transcribed, and Q34–Q100 not yet transcribed.
+- Backend run [#51732349099](https://github.com/snchat78-svg/AI-COMP/actions/runs/51732349099) (Q1–10) and [#51732733361](https://github.com/snchat78-svg/AI-COMP/actions/runs/51732733361) (Q11–20): **790 passed, 14 warnings** each; API image build passed. Q21–30 backend [#51732992888](https://github.com/snchat78-svg/AI-COMP/actions/runs/51732992888) also succeeded. Flutter Dart analysis passed on the three source heads checked; mobile tests were still running at this checkpoint. Firebase distributable gate was skipped; no fresh APK or signed production APK is claimed.
+- All 30 remain `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`. No live database write, migration, seed, verified-history, learner Previous Exam or Quiz promotion occurred. These are Previous Paper appearances, not the separate Rajasthan one-liner coverage totals.
+
+**NEXT EXACT ACTION:** continue with **SR-26 Q31–Q40** from the source-page sequence (Q31–33 already located on PDF p.7), then proceed through Q100 without skipping numbers.
+
+---
