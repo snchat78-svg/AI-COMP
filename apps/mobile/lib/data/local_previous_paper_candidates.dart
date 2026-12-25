@@ -1035,6 +1035,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-24',
     );
 
+    final sr33IndianWorldGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr33_indian_world_gk_q1_37_candidates.json',
+      sourceId: 'SR-33',
+      examName: 'Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf',
+      expectedCount: 12,
+      expectedMaxQuestionNumber: 37,
+      expectedQuestionNumbers: const <int>{1, 5, 14, 16, 17, 22, 25, 27, 28, 29, 30, 37},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-20',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2592,6 +2603,7 @@ class LocalPreviousPaperCandidates {
       ...sr29IndianWorldGkRows,
       ...sr31IndianWorldGkRows,
       ...sr32IndianWorldGkRows,
+      ...sr33IndianWorldGkRows,
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
