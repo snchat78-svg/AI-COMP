@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2448 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2454 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2448));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2448));
+    expect(items, hasLength(2454));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2454));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3213,6 +3213,55 @@ void main() {
     expect(sr29[6].answerInHindi, 'विकल्प 1 — धौलपुर, अलवर, झुंझुनूँ');
     expect(sr29[7].answerInHindi, 'विकल्प 1 — केवल (c) सही है');
     expect(sr29.last.answerInHindi, 'विकल्प 4 — 158');
+  });
+
+
+  test('SR-29 Rajasthan GK priority batch keeps Indian GK deferred and deleted Q54 excluded', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr29 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-29-Q') &&
+      <int>{44,46,48,49,50,52}.contains(item.questionNumber)).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{44:1,46:2,48:2,49:4,50:4,52:1};
+    expect(sr29, hasLength(6));
+    expect(sr29.map((item)=>item.questionNumber).toList(), <int>[44,46,48,49,50,52]);
+    final expectedPages = <int,int>{44:11,46:12,48:12,49:13,50:13,52:14};
+    for(final item in sr29) {
+      expect(item.examName, 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others');
+      expect(item.examDate, '2025-03-23');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(sr29.first.answerInHindi, contains('पाँच वर्ष'));
+    expect(sr29[1].answerInHindi, 'विकल्प 2 — इंद्रनाथ मोदी');
+    expect(sr29[2].answerInHindi, contains('दो वर्ष'));
+    expect(sr29[3].answerInHindi, 'विकल्प 4 — राजस्थान विधानसभा सचिवालय के अधिकारी एवं कर्मचारी');
+    expect(sr29[4].answerInHindi, contains('वैश्विक प्रतिस्पर्धी'));
+    expect(sr29.last.answerInHindi, 'विकल्प 1 — 350 अरब डॉलर');
+
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr29_rj_gk_q44_52_candidates.json')) as Map<String,dynamic>;
+    final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(raw['source_question_count'], 7);
+    expect(raw['candidate_count'], 6);
+    expect(excluded, hasLength(1));
+    expect(excluded.single['question_number'], 54);
+    expect(excluded.single['final_answer_key_value'], '*');
+    expect(excluded.single['deletion_status'], 'RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED');
+    expect(excluded.single['options_hi'], hasLength(4));
   });
 
 }
