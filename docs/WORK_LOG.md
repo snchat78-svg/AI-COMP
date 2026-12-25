@@ -1,3 +1,18 @@
+## 2026-12-25 — SR-35 Rajasthan GK/GS priority intake completed (45 candidates)
+
+- Source: `docs/sources/35. gk.pdf`; SHA-256 `c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f`; 24 PDF pages. Verified exam: **Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A)**, held **30-07-2023** (re-exam); booklet `STA-22`, paper code `OA`, 100 questions.
+- RPSC official FINAL answer key published **29-02-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf. Used final-key options, not provisional answers.
+- Added **45 Rajasthan GK/GS candidates**: Q1–Q7, Q10–Q14, Q16–Q28, Q79–Q93 and Q95–Q99. Questions cover Rajasthan art/culture, history, polity/administration, geography, economy, sports, schemes and current affairs. All have Hindi stems, English stems, four Hindi/English options, final-key option number, Hindi answer/explanation, PDF-page provenance and catalogue concept mapping.
+- Six official deletions excluded: Q15, Q29, Q60, Q78, Q94, Q100 (final key marks `*`). Indian Constitution/Polity Q8–Q9 and Indian/world GK Q30–Q57 (30 questions) deferred to priority stage 2. Educational Psychology Q58–Q59 and Q61–Q77 (19 questions) remains separate for later processing. All 100 numbers appear in the paper tracker `GK_20_DEC_2026_SR35_QUESTION_TRACKER.csv`.
+- The initial OCR had some damaged lines/numbering; cross-checked the question order against an independent paper transcription/reference and mapped it to the RPSC official final key. No question was guessed. Original PDF page-image visual proofing remains pending.
+- Flutter asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr35_rj_gk_q1_100_candidates.json`; registered in `pubspec.yaml`, wired to `LocalPreviousPaperCandidates`, and covered by an SR-35 regression test. Expected bundled candidate count increased **2,628 → 2,673**. Every record remains `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no learner-facing Previous Exam/Quiz or live database write occurred.
+- This completes the Rajasthan GK/GS first-pass sweep through **SR-26 to SR-35**. It does **not** complete the full papers: the later-priority Indian/world GK, Hindi, English, Mathematics, Science, and separated Educational Psychology portions still require their ordered processing.
+- External cross-check references: RPSC official final key above; independent question transcription and explanations: https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022.
+ 
+**NEXT:** begin **priority stage 2 — Indian/World GK** across SR-26 to SR-35, starting from the existing deferred-question tracker rows. Do not reprocess any Rajasthan GK candidate already recorded. Continue exact question-number tracking, use official final-key answers, add Hindi explanations, and keep repeated occurrences in separate papers as separate paper records. After that proceed in the agreed order: Hindi → English → Mathematics → Science. Keep review-only/no-live-write guard until independent proofing is complete.
+
+---
+
 ## 2026-12-25 — SR-34 Rajasthan GK/GS priority intake completed (42 candidates)
 
 - Source: `docs/sources/34. gk.pdf`; SHA-256 `29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0`; 24 PDF pages. Exam: **Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022**, Paper-I, GK and Others, held **30-04-2023**, 100 numbered questions.
