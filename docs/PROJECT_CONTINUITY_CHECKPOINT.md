@@ -1,3 +1,17 @@
+## 2026-12-25 — SR-27 Q61–Q70 source-retrieval blocker (no fabricated intake)
+
+- Resumed from the exact Q51–Q60 checkpoint. Confirmed that SR-27 Q1–Q60 are accounted for (58 valid candidates + deleted Q47 and Q54). No work was repeated.
+- Confirmed source identity from the existing project checkpoint: `docs/sources/27 gk .pdf`, RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, booklet OSA-24, 150 questions, exam date 25-08-2024; source SHA-256 `2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf`.
+- Verified final-key answers for Q61–Q70 from the RPSC official FINAL key (published 01-04-2025): **3, 2, 3, 2, 3, 2, 4, 1, 4, 1**. Official PDF: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf`.
+- Identified the official question-paper endpoint from RPSC's published-paper link: `https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/51F8532A-10C1-490C-BEF6-AC502C425F25.pdf`. NDLI independently indexes the same RPSC paper as a 32-page bilingual open-access resource: `https://www.ndl.iitkgp.ac.in/cd_document/rpsc/rpsc/51f8532a_10c1_490c_bef6_ac502c425f25`.
+- Retrieval blocker: the repository-stored PDF is a binary file and the available GitHub fetch endpoint only returns UTF-8 text; the RPSC direct PDF endpoint and NDLI's embedded viewer were not readable in this session; the candidate Library search returned unrelated PDFs. Therefore the actual Q61–Q70 stems/options/pages could not be matched to source images. **No candidate asset, tracker rows, question count, or app data was changed.** No text was guessed or fabricated.
+- Prior exact-head CI for commit `90b3b8c7abfd54b8aa75413e3d63f6adfcc83e11` was checked again: Flutter mobile run `51744352936` and tests run `51744352905` were still queued when checked; neither is marked successful here.
+- Current accurate coverage remains SR-27 Q1–Q60: 58 valid candidates + 2 deleted questions. SR-26 remains Q1–Q100 candidate-complete. All SR-27 candidates remain review-only and `live_database_write=false`.
+
+**EXACT NEXT ACTION:** retrieve the already-identified source PDF `docs/sources/27 gk .pdf` as readable page images/text for original pages 13–15 (or use a materialized copy with the same SHA-256), then transcribe Q61–Q70, compare all four options to the official final key above, map existing Statistics/Quantitative Analysis concepts, add Hindi answers/explanations, and update the candidate asset, loader, tests and tracker. Continue Q71–Q80 only after Q61–Q70 are committed and verified.
+
+---
+
 ## 2026-12-25 — SR-27 Q51–Q60 processed; deleted Q54 excluded
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q51_60_candidates.json` with **9 valid candidates** from 10 printed source question numbers. Q51–Q52 match original PDF p.11; Q53–Q57 p.12; Q58–Q60 p.13.
