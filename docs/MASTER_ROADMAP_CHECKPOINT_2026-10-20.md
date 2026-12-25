@@ -6,6 +6,14 @@
 
 ## Executive status
 
+### Latest manual Previous Paper content checkpoint — 25 December 2026
+
+The manual Previous Paper content lane (Phase 6.56) has added 80 review-only app candidates from SR-3 Q1-Q40 and SR-4 Q1-Q40. The two app assets are registered in Flutter's asset bundle and loaded through the existing Previous Exam topic/subtopic route. The aggregate offline candidate-loader expectation is 2,130. All 80 rows are source-located and have Hindi question/options, answer, explanation draft and canonical concept mapping, but per-paper PDF-image proofread and independent review remain pending. They are NOT VERIFIED, not promoted into the final learner bank/Quiz, and no live DB write was made.
+
+The SR-1 to SR-4 structured intake inventory contains 550 records; 80 are now in the app. SR-1 has 100 OCR-only items with unsegmented options and model-key-only status; SR-2 has 150 unsegmented OCR items and unresolved final-key option-order reconciliation; SR-3 has 110 subject questions still awaiting Hindi explanations/taxonomy review; SR-4 has 110 subject source records awaiting review, but Q139 is deleted and must be excluded from active import. No SR-5 PDF exists in the current main source tree. Detailed audit: docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_TO_SR5_IMPORT_AUDIT.md.
+
+Exact next content slice: SR-1 Q1-Q10, including page-image option segmentation, model-key check, Hindi explanations and canonical mapping. Phase 6.56 remains IN_PROGRESS; Phase 6.57 remains gated. Do not treat this manual-source batch as resolving the separate Phase 2.2 official-source connectivity blocker.
+
 AI-COMP has a substantial backend and Flutter-client foundation, and the recent source-research work is merged. It is **not yet proven end-to-end as a complete exam-intelligence platform**. The current critical path is to restore and verify allowed connectivity to official exam sources, persist real paper candidates, process them, run official answer-key reconciliation, and confirm the learner's verified question pool is populated.
 
 Do not repeat the already implemented registry, downloader, OCR, verification, test-session, or adaptive-learning foundations. Extend them only where the current evidence shows a gap.
