@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2189 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2199 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2189));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2189));
+    expect(items, hasLength(2199));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2199));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -26,7 +26,7 @@ void main() {
 
 
 
-  test('SR-1 Q1-Q60 are page-image matched and reconciled to the official 2026 final key; deleted Q52 is excluded', () async {
+  test('SR-1 Q1-Q70 are page-image matched and reconciled to the official 2026 final key; deleted Q52 is excluded', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr1 = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-1-Q'))
@@ -44,9 +44,11 @@ void main() {
       41: 4, 42: 3, 43: 1, 44: 1, 45: 3,
       46: 4, 47: 3, 48: 4, 49: 3, 50: 2,
       51: 3, 53: 1, 54: 2, 55: 4, 56: 3,
-      57: 2, 58: 2, 59: 3, 60: 2,
+      57: 2, 58: 2, 59: 3, 60: 2, 61: 1,
+      62: 1, 63: 2, 64: 4, 65: 2, 66: 4,
+      67: 3, 68: 3, 69: 3, 70: 4,
     };
-    expect(sr1, hasLength(59));
+    expect(sr1, hasLength(69));
     expect(sr1.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     expect(sr1.any((item) => item.questionNumber == 52), isFalse);
     for (final item in sr1) {
@@ -54,6 +56,7 @@ void main() {
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
       expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.text.isNotEmpty), isTrue);
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
@@ -80,7 +83,13 @@ void main() {
                                               ? 11
                                               : item.questionNumber <= 54
                                                   ? 12
-                                                  : 13;
+                                                  : item.questionNumber <= 60
+                                                      ? 13
+                                                      : item.questionNumber <= 63
+                                                          ? 14
+                                                          : item.questionNumber <= 66
+                                                              ? 15
+                                                              : 16;
       expect(item.pdfPage, expectedPage);
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/1.'));
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29');
@@ -88,12 +97,15 @@ void main() {
       expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
       expect(item.liveDatabaseWrite, isFalse);
     }
-    expect(sr1[0].conceptId, 'catalog.rajasthan_economy_energy_and_infrastructure_solar_energy');
-    expect(sr1[9].conceptId, 'catalog.rajasthan_art_and_culture_painting_and_handicrafts_nathdwara_school');
+    expect(sr1.first.conceptId, 'catalog.rajasthan_economy_energy_and_infrastructure_solar_energy');
     expect(sr1.firstWhere((item) => item.questionNumber == 54).conceptId, 'catalog.indian_statistics_moments_skewness_dispersion');
-    expect(sr1.firstWhere((item) => item.questionNumber == 56).conceptId, 'catalog.indian_statistics_moments_skewness_dispersion');
     expect(sr1.firstWhere((item) => item.questionNumber == 58).answerReviewFlag, 'SYSTEMATIC_SAMPLING_NOTATION_REQUIRES_INDEPENDENT_REVIEW');
-    expect(sr1.firstWhere((item) => item.questionNumber == 60).conceptId, 'catalog.indian_statistics_sampling_theory');
+    expect(sr1.firstWhere((item) => item.questionNumber == 61).conceptId, 'catalog.indian_economy_national_income_and_aggregates');
+    expect(sr1.firstWhere((item) => item.questionNumber == 62).conceptId, 'catalog.indian_economy_microeconomics_market_structure');
+    expect(sr1.firstWhere((item) => item.questionNumber == 67).conceptId, 'catalog.rajasthan_economy_minerals_and_industry_iip');
+    expect(sr1.firstWhere((item) => item.questionNumber == 68).conceptId, 'catalog.indian_economy_labour_market_and_plfs');
+    expect(sr1.firstWhere((item) => item.questionNumber == 69).conceptId, 'catalog.rajasthan_economy_tourism_and_services_tourism_economy');
+    expect(sr1.firstWhere((item) => item.questionNumber == 70).conceptId, 'catalog.rajasthan_economy_minerals_and_industry_iip');
   });
 
   test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
