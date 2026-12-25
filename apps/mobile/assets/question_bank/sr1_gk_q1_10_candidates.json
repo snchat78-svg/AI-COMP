@@ -481,15 +481,14 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": "2001–2011 की जनगणना अवधि में राजस्थान की ग्रामीण जनसंख्या की दशकीय वृद्धि लगभग 19.05%, नगरीय वृद्धि लगभग 29.26% तथा कुल वृद्धि लगभग 21.31% थी। इन्हें प्रश्न के विकल्प में क्रमशः 19%, 29% और 21.3% के रूप में दिया गया है।",
+      "explanation_hi": "राजस्थान सरकार के जनगणना सारांश में 2001–2011 की दशकीय वृद्धि ग्रामीण क्षेत्र के लिए 19.0%, नगरीय क्षेत्र के लिए 29.0% और कुल जनसंख्या के लिए 21.3% दी गई है। प्रश्न में पूछा गया क्रम ग्रामीण–नगरीय–कुल है, इसलिए विकल्प 2 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
       "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
       "fact_source_references": [
-        "https://mohua.gov.in/upload/uploadfiles/files/6Annual_Reprot_English_2011-12.pdf#page=65",
-        "https://saar.rajasthan.gov.in/PDF/Statistical%20Abstract%202015%20Volume-I.pdf#page=47"
+        "https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/DepartmentMaster/166/2023/May/30409/1668920d6a6-497a-4b6c-9524-2e21a29006e8.pdf#page=1"
       ]
     },
     {
