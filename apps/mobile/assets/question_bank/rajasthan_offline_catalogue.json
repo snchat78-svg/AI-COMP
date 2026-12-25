@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-17",
-  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है. Chapter 4 (RBSE Class X Rajasthan Ko Jano Part 2, printed pp.29–37) adds five offline History topic groups and 28 canonical concepts. Chapter 7: नौ नए subtopics; राजस्थान में राजनीतिक संघर्ष, जन आंदोलन और प्रजामंडल प्रश्नों के लिए। सभी drafts NEEDS_REVIEW. Chapter 9 adds seven subtopics under the existing Rajasthan economy groups for historical land/revenue systems, agro-based, glass/chemical, wool/engineering, cottage industries and export commodities; all new Chapter 9 questions remain NEEDS_REVIEW. Chapter 10 'प्रगतिशील राजस्थान' questions are mapped to the existing subject/topic groups; no parent topic group added. Added an offline subtopic for regional highlands and plains used by questions on Nagaur Highlands, Nali Plains and related physiographic regions.",
+  "description": "राजस्थान के पाँच विषयों का offline concept catalogue; RBSE Class IX/Class X पूरक पुस्तक-सामग्री से विकसित अतिरिक्त topic groups और concepts सहित. यह offline-only catalogue है; किसी नए online topic को server/API में प्रकाशित करने के लिए database phase approval और controlled seed migration आवश्यक है. Chapter 4 (RBSE Class X Rajasthan Ko Jano Part 2, printed pp.29–37) adds five offline History topic groups and 28 canonical concepts. Chapter 7: नौ नए subtopics; राजस्थान में राजनीतिक संघर्ष, जन आंदोलन और प्रजामंडल प्रश्नों के लिए। सभी drafts NEEDS_REVIEW. Chapter 9 adds seven subtopics under the existing Rajasthan economy groups for historical land/revenue systems, agro-based, glass/chemical, wool/engineering, cottage industries and export commodities; all new Chapter 9 questions remain NEEDS_REVIEW. Chapter 10 'प्रगतिशील राजस्थान' questions are mapped to the existing subject/topic groups; no parent topic group added. Added an offline subtopic for regional highlands and plains used by questions on Nagaur Highlands, Nali Plains and related physiographic regions. Added non-empty Statistics subtopics for ANOVA/experimental design, probability distributions, multivariate methods, and sampling distributions to classify SR-27 concerned-subject questions.",
   "subjects": [
     {
       "subject_id": "राजस्थान इतिहास",
@@ -1623,6 +1623,22 @@
             {
               "label": "सांख्यिकीय माध्य, विषमता एवं प्रसरण",
               "concept_id": "catalog.indian_statistics_moments_skewness_dispersion"
+            },
+            {
+              "label": "विचरण विश्लेषण एवं प्रयोग अभिकल्प",
+              "concept_id": "catalog.indian_statistics_anova_and_experimental_design"
+            },
+            {
+              "label": "प्रायिकता वितरण एवं यादृच्छिक चर",
+              "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables"
+            },
+            {
+              "label": "बहुचर विश्लेषण एवं बहुचर वितरण",
+              "concept_id": "catalog.indian_statistics_multivariate_analysis"
+            },
+            {
+              "label": "प्रतिचयन वितरण एवं क्रम सांख्यिकी",
+              "concept_id": "catalog.indian_statistics_sampling_distributions_and_order_statistics"
             }
           ]
         },
