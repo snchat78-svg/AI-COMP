@@ -215,7 +215,7 @@ class LocalPreviousPaperCandidates {
   static const String _sr25GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr25_q1_150_candidates.json';
   static const String _sr1GkAssetPath =
-      'assets/question_bank/sr1_gk_q1_20_candidates.json';
+      'assets/question_bank/sr1_gk_q1_30_candidates.json';
   static const String _sr3GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr3_q1_40_candidates.json';
   static const String _sr4GkAssetPath =
@@ -1977,8 +1977,8 @@ class LocalPreviousPaperCandidates {
       sourceId: 'SR-1',
       examName: 'RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/1.',
-      expectedCount: 20,
-      expectedMaxQuestionNumber: 20,
+      expectedCount: 30,
+      expectedMaxQuestionNumber: 30,
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29',
     );
 
