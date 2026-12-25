@@ -1,3 +1,20 @@
+## 2026-12-25 — SR-33 Rajasthan GK/GS priority intake (17 candidates)
+
+- Source: `docs/sources/33. gk.pdf`; SHA-256 `b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7`; 16 PDF pages.
+- Verified exam identity from RPSC: **Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022**, subject **G.K, G.S. & Civil Engg.**, exam date **21-05-2023**, 120 questions. RPSC official final answer key published **20-06-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf.
+- Added **17 Rajasthan GK/GS candidates** from Q1–Q40: Q2, Q13, Q15, Q18–Q21, Q23–Q24, Q26, Q32–Q36, Q39–Q40. All have Hindi/English stems, four Hindi/English options, official final-key option, Hindi answer/explanation, PDF page and existing topic/subtopic mapping.
+- Q3, Q4 and Q31 skipped because OCR did not preserve all the choices/details sufficiently to transcribe without guessing. They are recorded with question numbers, known pages and reasons in the tracker.
+- Stage-2 Indian/world GK deferred: Q1, Q5, Q14, Q16, Q17, Q22, Q25, Q27–Q30 and Q37 (12 questions). Science/technology deferred to later Science priority: Q6–Q12 and Q38 (8 questions).
+- Official final key marks Q49 and Q62 with `*`; both are excluded. Q41–Q120 otherwise form the Civil Engineering subject section and are deferred until the user's requested subject-priority sequence is complete.
+- Complete 120-question tracker: `GK_20_DEC_2026_SR33_QUESTION_TRACKER.csv`: 17 candidate-only; 2 official deletions; 12 Indian/world GK deferred; 8 science/technology deferred; 3 OCR skips; 78 remaining Civil Engineering questions deferred.
+- Flutter asset `apps/mobile/assets/question_bank/gk_20_dec_2026_sr33_rj_gk_q1_40_candidates.json` registered in pubspec, wired into `LocalPreviousPaperCandidates`, and covered by an SR-33-specific regression test. Expected bundled review-only candidate count increased **2,569 → 2,586**. Across SR-26–SR-33, recorded candidate count is **357** (previous 340 + SR-33 17).
+- All 17 records remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no live database write and no learner-facing Previous Exam/Quiz publication occurred. Original PDF page-image visual QA remains pending for these OCR-derived candidates.
+- Commits: asset `fc65a19`; pubspec `c1e498c`; offline loader `2648a6d`; regression test/global count `090dbb7`; tracker `a917678`.
+
+**NEXT:** continue with **SR-34**. Verify exam identity and official final key, process Rajasthan GK/GS first, skip unreadable items with precise reasons, and leave Indian/world GK for the later stage. Resume from SR-34; no need to repeat SR-32 or SR-33.
+
+---
+
 ## 2026-12-25 — SR-32 Rajasthan GK/GS priority intake (29 candidates)
 
 - Source: `docs/sources/32.gk.pdf`; SHA-256 `74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01`. RPSC final key identifies **Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject**, exam date **16-06-2023**, 150 numbered questions, 32 PDF pages. Cover OCR reads booklet `PTAS2` and paper code `0`; both are explicitly labelled OCR-only pending visual verification.
