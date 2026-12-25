@@ -205,3 +205,5 @@ jobs:
             echo "- All extracted text remains a transcription candidate until checked against page images."
             echo "- No verified Previous Exam, final answer or quiz status is created by this workflow."
           } >> "$GITHUB_STEP_SUMMARY"
+
+# Manual source extraction checkpoint: page-image proofing workflow enabled.
