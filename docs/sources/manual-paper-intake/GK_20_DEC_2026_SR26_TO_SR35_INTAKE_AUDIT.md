@@ -1,3 +1,14 @@
+## 2026-12-25 — SR-27 candidate intake Q1–Q50
+
+- Q41–Q50 processed against source PDF pages 9–11. The RPSC final key marks Q47 with `*` (deleted). All four printed choices and Hindi/English question text for Q47 are preserved in `excluded_questions` but it is excluded from the answerable MCQ candidates and learner quiz bank. Tracker row Q47 is flagged `EXCLUDED_DELETED`.
+- Valid candidate counts to date: Q1–Q46 (46); Q47 excluded (1); Q48–Q50 (3): **49 valid candidate items plus one deleted record** across first 50 source question numbers.
+- Q41–Q50 final key sequence: **1,1,3,2,1,3,*,3,3,1**.
+- Added dedicated taxonomy entries under Statistics and Quantitative Analysis for ANOVA/experimental design, probability distributions, multivariate analysis and sampling distributions.
+- Batch asset is registered in pubspec and loader with Q47 explicitly excluded from expected candidate sequence. Regression tests were added and the complete candidate count test updated to 2,378.
+- Current SR-27 coverage: Q1–Q50 of 150 accounted for (49 valid candidates; Q47 officially deleted). Next Q51–Q60.
+
+---
+
 ## 2026-12-25 — SR-27 candidate intake Q1–Q40
 
 - The third and fourth ten-question batches are now committed; Q31–Q40 are matched to original source pages p.7–9 and use the RPSC final key published 01-04-2025.
