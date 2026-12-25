@@ -68,3 +68,23 @@ undefined
 **NEXT EXACT ACTION:** continue with **SR-26 Q31–Q40** from the source-page sequence (Q31–33 already located on PDF p.7), then proceed through Q100 without skipping numbers.
 
 ---
+
+## 2026-12-25 — SR-26 Q1–Q50 import complete
+
+- **50/100** question appearances extracted from original page images and added to the Flutter Previous Paper local candidate loader in five sequential 10-question assets: Q1–10, Q11–20, Q21–30, Q31–40 and Q41–50.
+- Cover-verified exam: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24, date 08-09-2024, 100 printed questions. Official RPSC MODEL key issued 22-10-2024; later final-key reconciliation has not been independently established.
+- Original source PDF: `docs/sources/26. gk.pdf`, 24 pages, SHA-256 `b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e`.
+- All 50 candidate IDs are unique (`GK20DEC26-SR-26-Q001`–`Q050`). Each item includes four substantive Hindi options, original English question/options, Hindi answer/explanation, exact page and paper reference, source SHA-256, RPSC model-key answer, and existing canonical concept. No concept IDs are missing.
+- Page map: Q1–5 p.2; Q6–10 p.3; Q11–16 p.4; Q17–22 p.5; Q23–27 p.6; Q28–33 p.7; Q34–37 p.8; Q38–42 p.9; Q43–46 p.10; Q47–50 p.11.
+- Q11 remains independently review-flagged because a secondary practice source conflicts with the official RPSC model key. Model-key option 4 remains in the candidate, not verified.
+- Q49 explains that Rajasthan Guaranteed Delivery of Public Services Rules, 2011 rule 16(1) requires compensation payment within **30 days**, not 60 days.
+- Local Previous Paper loader aggregate expected count after these records: **2,279**. The 100-question tracker below records Q1–Q50 imported, Q51–Q100 pending.
+- Backend on prior exact main Q1–Q40 commit [#51734418672](https://github.com/snchat78-svg/AI-COMP/actions/runs/51734418672) passed 790 tests, 14 warnings and API container build. Backend [#51734692822](https://github.com/snchat78-svg/AI-COMP/actions/runs/51734692822) and Flutter [#51734692831](https://github.com/snchat78-svg/AI-COMP/actions/runs/51734692831) for Q41–Q50 were still in progress when logged. No new APK is claimed; the Firebase distributable gate is not satisfied.
+- All 50 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. No live database, migration, verified-history, learner Previous Exam or Quiz promotion has happened. Rajasthan one-liner coverage data is separate and unchanged.
+
+### Machine-readable tracker
+[GK_20_DEC_2026_SR26_QUESTION_TRACKER.csv](GK_20_DEC_2026_SR26_QUESTION_TRACKER.csv) now contains 100 question-number rows: Q1–Q50 imported; Q51–Q100 not yet transcribed/imported.
+
+**NEXT EXACT ACTION:** continue with **SR-26 Q51–Q60** from the original source PDF; keep every paper appearance separate and proceed through Q100 before switching to SR-27.
+
+---
