@@ -1277,6 +1277,10 @@
             {
               "label": "औद्योगिक नीतियाँ, MSME एवं क्लस्टर",
               "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters"
+            },
+            {
+              "label": "औद्योगिक उत्पादन सूचकांक एवं क्षेत्रीय वृद्धि",
+              "concept_id": "catalog.rajasthan_economy_minerals_and_industry_iip"
             }
           ]
         },
@@ -1481,6 +1485,14 @@
             {
               "label": "मूल्य सूचकांक एवं क्रय शक्ति",
               "concept_id": "catalog.indian_economy_statistics_index_numbers"
+            },
+            {
+              "label": "राष्ट्रीय आय एवं समष्टि आर्थिक लेखांकन",
+              "concept_id": "catalog.indian_economy_national_income_and_aggregates"
+            },
+            {
+              "label": "श्रम बाजार एवं PLFS",
+              "concept_id": "catalog.indian_economy_labour_market_and_plfs"
             }
           ]
         },
@@ -1595,6 +1607,15 @@
             {
               "label": "सांख्यिकीय माध्य, विषमता एवं प्रसरण",
               "concept_id": "catalog.indian_statistics_moments_skewness_dispersion"
+            }
+          ]
+        },
+        {
+          "topic_name": "सूक्ष्म अर्थशास्त्र एवं बाजार संरचना",
+          "subtopics": [
+            {
+              "label": "एकाधिकार एवं बाजार दक्षता",
+              "concept_id": "catalog.indian_economy_microeconomics_market_structure"
             }
           ]
         }
