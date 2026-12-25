@@ -1,0 +1,816 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-26 Q81-Q90: ten page-image-matched Hindi Previous Paper candidate appearances from RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24. Four substantive Hindi options, English provenance, RPSC official model-key answers, Hindi explanations, exact source pages and existing topic/subtopic mappings; review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q81-Q84 original PDF p.18; Q85-Q89 p.19; Q90 p.20. All matched to original page images. RPSC official model answer key dated 22-10-2024. Later final-key reconciliation is not established. Event-specific primary-record review flags remain on Q81, Q83, Q85-Q87 and Q89.",
+  "source_manifest": {
+    "source_id": "SR-26",
+    "file_name": "26. gk.pdf",
+    "sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+    "pdf_pages": 24,
+    "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+    "exam_date": "2024-09-08",
+    "booklet_code": "PAS-24",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q081",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 81,
+      "question_text_hi": "इंदौर में आयोजित 74वीं पुरुष जूनियर राष्ट्रीय बास्केटबॉल चैंपियनशिप के फाइनल में राजस्थान की टीम ने किस टीम को हराया?",
+      "question_text_en": "Which team did Rajasthan defeat in the final of the 74th Men's Junior National Basketball Championship held at Indore?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पंजाब"
+        },
+        {
+          "key": "2",
+          "text": "चंडीगढ़"
+        },
+        {
+          "key": "3",
+          "text": "कर्नाटक"
+        },
+        {
+          "key": "4",
+          "text": "मध्य प्रदेश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Punjab"
+        },
+        {
+          "key": "2",
+          "text": "Chandigarh"
+        },
+        {
+          "key": "3",
+          "text": "Karnataka"
+        },
+        {
+          "key": "4",
+          "text": "Madhya Pradesh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पंजाब",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_1; CHAMPIONSHIP_MATCH_REPORT_NOT_INDEPENDENTLY_RECONCILED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 81",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 81, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; EVENT_RESULT_PRIMARY_REPORT_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में प्रश्न 81 का उत्तर विकल्प 1 (पंजाब) दिया गया है। इस प्रश्न में प्रतियोगिता के फाइनल में राजस्थान द्वारा हराई गई टीम पूछी गई है। प्रतियोगिता की मूल आधिकारिक मैच रिपोर्ट से स्वतंत्र पुनःपुष्टि बाकी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q082",
+      "concept_id": "catalog.indian_environment_laws_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+      "question_number": 82,
+      "question_text_hi": "हाल ही में, भारत के किस सैन्य स्टेशन ने प्लास्टिक कचरे का उपयोग करके सड़क बनाई और ऐसा करने वाला देश का दूसरा सैन्य स्टेशन बना?",
+      "question_text_en": "Recently, which Military Station of India constructed a road using plastic waste and became the second Military Station in the country to do so?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जोधपुर सैन्य स्टेशन"
+        },
+        {
+          "key": "2",
+          "text": "बीकानेर सैन्य स्टेशन"
+        },
+        {
+          "key": "3",
+          "text": "उदयपुर सैन्य स्टेशन"
+        },
+        {
+          "key": "4",
+          "text": "जयपुर सैन्य स्टेशन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jodhpur Military Station"
+        },
+        {
+          "key": "2",
+          "text": "Bikaner Military Station"
+        },
+        {
+          "key": "3",
+          "text": "Udaipur Military Station"
+        },
+        {
+          "key": "4",
+          "text": "Jaipur Military Station"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जयपुर सैन्य स्टेशन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 82",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 82, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "रक्षा मंत्रालय की 26 जून 2024 की PIB विज्ञप्ति स्पष्ट करती है कि जयपुर सैन्य स्टेशन प्लास्टिक-कचरे से सड़क बनाने वाला देश का दूसरा सैन्य स्टेशन था। सड़क निर्माण को भारतीय सेना की हरित एवं टिकाऊ सैन्य स्टेशन नीति से जोड़ा गया था।",
+      "supporting_source_urls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2028790&lang=2&reg=48"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q083",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_state_planning",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "राज्य नियोजन",
+      "question_number": 83,
+      "question_text_hi": "‘विकसित भारत संकल्प यात्रा’ में ‘मेरी कहानी–मेरी जुबानी’ के अंतर्गत राजस्थान में प्रथम स्थान प्राप्त करने वाले अधिकारी का नाम क्या है?",
+      "question_text_en": "Who was the officer who secured first position in Rajasthan in 'Meri Kahani–Meri Zubani' during the Viksit Bharat Sankalp Yatra?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अंकित सिंह"
+        },
+        {
+          "key": "2",
+          "text": "लोक बंधु"
+        },
+        {
+          "key": "3",
+          "text": "कमर उल जमान चौधरी"
+        },
+        {
+          "key": "4",
+          "text": "नमित मेहता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ankit Singh"
+        },
+        {
+          "key": "2",
+          "text": "Lok Bandhu"
+        },
+        {
+          "key": "3",
+          "text": "Qamar ul Zaman Choudhary"
+        },
+        {
+          "key": "4",
+          "text": "Namit Mehta"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लोक बंधु",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_2; STATE_RECOGNITION_RECORD_NOT_INDEPENDENTLY_RECONCILED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 83",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 83, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; RECOGNITION_RECORD_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में प्रश्न 83 के लिए विकल्प 2 (लोक बंधु) दिया गया है। यह विकसित भारत संकल्प यात्रा के दौरान ‘मेरी कहानी–मेरी जुबानी’ पहल में राजस्थान की उपलब्धि से संबंधित प्रश्न है। संबंधित आधिकारिक राज्य/जिला प्रशस्ति रिकॉर्ड का स्वतंत्र मिलान अभी शेष है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q084",
+      "concept_id": "catalog.indian_current_affairs_sports_awards",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "खेल, पुरस्कार एवं समसामयिकी",
+      "question_number": 84,
+      "question_text_hi": "अनंतजीत सिंह नरूका तथा महेश्वरी चौहान ने पेरिस ओलंपिक 2024 के लिए किस स्पर्धा में योग्यता हासिल की?",
+      "question_text_en": "For which event did Anantjeet Singh Naruka and Maheshwari Chauhan qualify for the Paris Olympics 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्कीट"
+        },
+        {
+          "key": "2",
+          "text": "एयर पिस्टल"
+        },
+        {
+          "key": "3",
+          "text": "रैपिड फायर पिस्टल"
+        },
+        {
+          "key": "4",
+          "text": "ट्रैप"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Skeet"
+        },
+        {
+          "key": "2",
+          "text": "Air Pistol"
+        },
+        {
+          "key": "3",
+          "text": "Rapid Fire Pistol"
+        },
+        {
+          "key": "4",
+          "text": "Trap"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — स्कीट",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 84",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 84, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अनंतजीत सिंह नरूका पुरुष स्कीट और महेश्वरी चौहान महिला स्कीट निशानेबाजी से जुड़ी थीं। दोनों ने पेरिस 2024 के लिए स्कीट स्पर्धा में भारत का प्रतिनिधित्व किया; इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://olympics.com/en/athletes/anantjeet-singh-naruka",
+        "https://olympics.com/en/athletes/maheshwari-chauhan"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q085",
+      "concept_id": "catalog.indian_polity_constitutional_bodies",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संवैधानिक संस्थाएँ एवं निर्वाचन",
+      "question_number": 85,
+      "question_text_hi": "राजस्थान में लोकसभा आम चुनाव 2024 में, वर्ष 2019 के लोकसभा आम चुनाव की तुलना में किन लोकसभा निर्वाचन क्षेत्रों में मतदान प्रतिशत में वृद्धि दर्ज हुई? (A) बाड़मेर (B) कोटा (C) बाँसवाड़ा (D) अजमेर। सही कूट चुनिए—",
+      "question_text_en": "In Rajasthan, in which Lok Sabha constituencies did voter turnout increase in the 2024 General Election compared with the 2019 General Election? (A) Barmer (B) Kota (C) Banswara (D) Ajmer. Choose the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A), (C) एवं (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) एवं (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) एवं (D)"
+        },
+        {
+          "key": "4",
+          "text": "(B), (C) एवं (D)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A), (C) and (D)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A), (B) and (D)"
+        },
+        {
+          "key": "4",
+          "text": "(B), (C) and (D)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A), (B) एवं (C)",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_2; CONSTITUENCY_TURNOUT_COMPARISON_RECALCULATION_PENDING; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 85",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 85, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; ECI_DATA_RECALCULATION_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी के अनुसार बाड़मेर, कोटा और बाँसवाड़ा (A, B, C) में 2019 की तुलना में मतदान प्रतिशत बढ़ा था। विकल्प 2 इन्हीं तीन निर्वाचन क्षेत्रों का सही समूह देता है। निर्वाचन आयोग के दोनों वर्षों के निर्वाचन क्षेत्रवार मतदान आँकड़ों से स्वतंत्र पुनर्गणना अंतिम समीक्षा में की जानी है।",
+      "supporting_source_urls": [
+        "https://results.eci.gov.in/PcResultGenJune2024/index.htm",
+        "https://eci.gov.in/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q086",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 86,
+      "question_text_hi": "राष्ट्रीय कुश्ती चैंपियनशिप 2024 निम्नलिखित में से किस स्टेडियम में आयोजित की गई थी?",
+      "question_text_en": "In which of the following stadiums was the National Wrestling Championship 2024 held?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रेलवे स्टेडियम, जयपुर"
+        },
+        {
+          "key": "2",
+          "text": "एस.एम.एस. स्टेडियम, जयपुर"
+        },
+        {
+          "key": "3",
+          "text": "राजस्थान विश्वविद्यालय खेल परिसर, जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "मानसरोवर स्टेडियम, जयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Railway Stadium, Jaipur"
+        },
+        {
+          "key": "2",
+          "text": "SMS Stadium, Jaipur"
+        },
+        {
+          "key": "3",
+          "text": "Rajasthan University Sports Complex, Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Mansarovar Stadium, Jaipur"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — रेलवे स्टेडियम, जयपुर",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_1; EVENT_VENUE_PRIMARY_ANNOUNCEMENT_NOT_RECONCILED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 86",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 86, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; VENUE_ANNOUNCEMENT_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में प्रश्न 86 का उत्तर विकल्प 1 (रेलवे स्टेडियम, जयपुर) है। प्रतियोगिता के आयोजन स्थल का आयोजनकर्ता/संघ की आधिकारिक सूचना से स्वतंत्र मिलान अभी शेष है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q087",
+      "concept_id": "catalog.indian_polity_constitutional_bodies",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संवैधानिक संस्थाएँ एवं निर्वाचन",
+      "question_number": 87,
+      "question_text_hi": "लोकसभा आम चुनाव 2024 में राजस्थान में ‘होम वोटिंग’ के तहत कुल कितना प्रतिशत मतदान हुआ?",
+      "question_text_en": "What was the total percentage of voting under 'Home Voting' in Rajasthan during the 2024 Lok Sabha General Elections?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "97.42 प्रतिशत"
+        },
+        {
+          "key": "2",
+          "text": "94.78 प्रतिशत"
+        },
+        {
+          "key": "3",
+          "text": "91.45 प्रतिशत"
+        },
+        {
+          "key": "4",
+          "text": "98.39 प्रतिशत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "97.42 percent"
+        },
+        {
+          "key": "2",
+          "text": "94.78 percent"
+        },
+        {
+          "key": "3",
+          "text": "91.45 percent"
+        },
+        {
+          "key": "4",
+          "text": "98.39 percent"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 98.39 प्रतिशत",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_4; ECI_STATE_HOME_VOTING_RELEASE_NOT_INDEPENDENTLY_RECONCILED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 87",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 87, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; ECI_HOME_VOTING_RELEASE_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी के अनुसार राजस्थान के लोकसभा आम चुनाव 2024 में होम वोटिंग के अंतर्गत कुल मतदान प्रतिशत 98.39 था। इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q088",
+      "concept_id": "catalog.indian_current_affairs_sports_awards",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "खेल, पुरस्कार एवं समसामयिकी",
+      "question_number": 88,
+      "question_text_hi": "अंतरराष्ट्रीय योग दिवस 2024 का विषय (थीम) क्या था, जिसे राजस्थान में भी आयोजित किया गया?",
+      "question_text_en": "What was the theme of International Day of Yoga 2024, which was also celebrated in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "योगा फॉर वसुधैव कुटुम्बकम्"
+        },
+        {
+          "key": "2",
+          "text": "योगा फॉर सेल्फ एंड सोसायटी"
+        },
+        {
+          "key": "3",
+          "text": "योगा फॉर ह्यूमैनिटी"
+        },
+        {
+          "key": "4",
+          "text": "योगा फॉर वेलनेस"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Yoga for Vasudhaiva Kutumbakam"
+        },
+        {
+          "key": "2",
+          "text": "Yoga for Self and Society"
+        },
+        {
+          "key": "3",
+          "text": "Yoga for Humanity"
+        },
+        {
+          "key": "4",
+          "text": "Yoga for Wellness"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — योगा फॉर सेल्फ एंड सोसायटी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 88",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 88, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "WHO India, संयुक्त राष्ट्र और भारत सरकार के आयुष मंत्रालय के 2024 के आधिकारिक विवरण में अंतरराष्ट्रीय योग दिवस 2024 की थीम ‘Yoga for Self and Society’ दी गई है। इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://www.who.int/india/news-room/events/detail/2024/06/21/default-calendar/international-day-of-yoga-2024",
+        "https://india.un.org/en/272074-international-day-yoga"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q089",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 89,
+      "question_text_hi": "33वीं सब-जूनियर गर्ल्स कबड्डी चैंपियनशिप के फाइनल में हरियाणा (चैंपियन) और राजस्थान (उपविजेता) के बीच अंतिम स्कोर क्या था?",
+      "question_text_en": "What was the final score in the final match between Haryana (Champion) and Rajasthan (runner-up) in the 33rd Sub-Junior Girls Kabaddi Championship?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "35–33"
+        },
+        {
+          "key": "2",
+          "text": "30–28"
+        },
+        {
+          "key": "3",
+          "text": "20–18"
+        },
+        {
+          "key": "4",
+          "text": "25–20"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "35–33"
+        },
+        {
+          "key": "2",
+          "text": "30–28"
+        },
+        {
+          "key": "3",
+          "text": "20–18"
+        },
+        {
+          "key": "4",
+          "text": "25–20"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 35–33",
+      "answer_review_flag": "OFFICIAL_MODEL_KEY_OPTION_1; CHAMPIONSHIP_SCORECARD_NOT_INDEPENDENTLY_RECONCILED; REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 89",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 89, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SCORECARD_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में फाइनल का स्कोर 35–33 (हरियाणा के पक्ष में) दिया गया है। प्रतियोगिता की मूल स्कोरशीट से स्वतंत्र पुनःपुष्टि अभी बाकी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q090",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_literature",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "राजस्थानी साहित्य",
+      "question_number": 90,
+      "question_text_hi": "काव्य कृति ‘सुध सोधूं जग आंगणे’ के लिए साहित्य अकादमी युवा पुरस्कार 2024 हेतु किसे चयनित किया गया?",
+      "question_text_en": "Who was selected for the Sahitya Akademi Yuva Puraskar 2024 for the poetry work 'Sudh Sodhun Jag Angane'?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गीता प्रदीप रूपाणी"
+        },
+        {
+          "key": "2",
+          "text": "सोनाली सुथार"
+        },
+        {
+          "key": "3",
+          "text": "कुलदीप सिंह चारण"
+        },
+        {
+          "key": "4",
+          "text": "प्रह्लाद सिंह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Geeta Pradeep Rupani"
+        },
+        {
+          "key": "2",
+          "text": "Sonali Suthar"
+        },
+        {
+          "key": "3",
+          "text": "Kuldeep Singh Charan"
+        },
+        {
+          "key": "4",
+          "text": "Prahlad Singh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सोनाली सुथार",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 90",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 90, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=20",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "साहित्य अकादमी की आधिकारिक 2024 युवा पुरस्कार सूची में राजस्थानी भाषा की काव्य कृति ‘Sudh Sodhun Jag Angane’ के लेखक/पुरस्कार विजेता के रूप में सोनाली सुथार का नाम दर्ज है। इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://sahitya-akademi.gov.in/pdf/Pressrelease_YP-2024.pdf#page=4"
+      ]
+    }
+  ]
+}
