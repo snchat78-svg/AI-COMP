@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 Q34-Q42: page-image-matched Rajasthan GK/GS Previous Paper candidates from RPSC Revenue Officer Grade-II & Executive Officer Grade-IV Re-Exam 2022, ORE-25. Includes four substantive Hindi/English options, official RPSC final key, Hindi explanations, source hash/page and exact topic/subtopic mappings. Review-only.",
+  "candidate_count": 9,
+  "source_question_count": 9,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q34-Q38 original PDF p.9; Q39-Q42 original PDF p.10. All nine are Rajasthan GK/GS and use the official final answer key published 22-07-2025. All candidates remain review-only.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q034",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_damor",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "डामोर जनजाति",
+      "question_number": 34,
+      "question_text_hi": "‘डामोर’ जनजाति मुख्यतः कहाँ निवास करती है?",
+      "question_text_en": "The Damor tribe mostly inhabits which of the following areas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पिण्डवाड़ा तहसील"
+        },
+        {
+          "key": "2",
+          "text": "किशनगंज तहसील"
+        },
+        {
+          "key": "3",
+          "text": "शाहबाद पंचायत समिति"
+        },
+        {
+          "key": "4",
+          "text": "सीमलवाड़ा पंचायत समिति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pindwara Tehsil"
+        },
+        {
+          "key": "2",
+          "text": "Kishanganj Tehsil"
+        },
+        {
+          "key": "3",
+          "text": "Shahabad Panchayat Samiti"
+        },
+        {
+          "key": "4",
+          "text": "Simalwara Panchayat Samiti"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — सीमलवाड़ा पंचायत समिति",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 34",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 34, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "डामोर जनजाति का प्रमुख निवास क्षेत्र डूंगरपुर जिले की सीमलवाड़ा पंचायत समिति है। इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q035",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक क्षेत्र",
+      "question_number": 35,
+      "question_text_hi": "निम्नलिखित में से कौन-सा उद्योग–स्थान युग्म सही सुमेलित नहीं है?",
+      "question_text_en": "Which one of the following industry-location pairs is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्टेट वूलन मिल्स — बीकानेर"
+        },
+        {
+          "key": "2",
+          "text": "सल्फ्यूरिक एसिड प्लांट — अलवर"
+        },
+        {
+          "key": "3",
+          "text": "सीमेंट — लाखेरी"
+        },
+        {
+          "key": "4",
+          "text": "काँच — भीलवाड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "State Woollen Mills — Bikaner"
+        },
+        {
+          "key": "2",
+          "text": "Sulphuric Acid Plant — Alwar"
+        },
+        {
+          "key": "3",
+          "text": "Cement — Lakheri"
+        },
+        {
+          "key": "4",
+          "text": "Glass — Bhilwara"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — काँच — भीलवाड़ा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 35",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 35, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 को गलत सुमेलित युग्म बताती है। भीलवाड़ा वस्त्र उद्योग के लिए प्रसिद्ध है; प्रश्न में काँच उद्योग को भीलवाड़ा से जोड़ना सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q036",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_south_eastern_plateau",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "दक्षिण-पूर्वी पठार",
+      "question_number": 36,
+      "question_text_hi": "निम्नांकित में से कौन-सा राजस्थान के दक्षिण-पूर्वी पठार प्रदेश का भाग नहीं है?",
+      "question_text_en": "Which one of the following is not a part of the south-eastern plateau region of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अर्ध-चन्द्राकार पर्वत श्रेणियाँ"
+        },
+        {
+          "key": "2",
+          "text": "देवगढ़ का पीडमाण्ट मैदान"
+        },
+        {
+          "key": "3",
+          "text": "शाहाबाद का उच्च स्थल"
+        },
+        {
+          "key": "4",
+          "text": "डग–गंगधार के उच्च क्षेत्र"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Semi-circular mountain ranges"
+        },
+        {
+          "key": "2",
+          "text": "Piedmont Plain of Deogarh"
+        },
+        {
+          "key": "3",
+          "text": "Shahabad Highlands"
+        },
+        {
+          "key": "4",
+          "text": "Dag-Gangdhar Highlands"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — देवगढ़ का पीडमाण्ट मैदान",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 36",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 36, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। देवगढ़ का पीडमाण्ट मैदान दक्षिण-पूर्वी पठार प्रदेश का हिस्सा नहीं माना गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q037",
+      "concept_id": "catalog.rajasthan_art_and_culture_scientific_traditions_hydraulic_engineering_and_water",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "वैज्ञानिक परंपराएँ",
+      "canonical_subtopic": "जल अभियांत्रिकी एवं जल संरक्षण",
+      "question_number": 37,
+      "question_text_hi": "निम्नलिखित में से कौन-सी राजस्थान में पारंपरिक जल संरक्षण तकनीक नहीं है?",
+      "question_text_en": "Which of the following is not a traditional water-conservation method in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "झालरा"
+        },
+        {
+          "key": "2",
+          "text": "पैंडा"
+        },
+        {
+          "key": "3",
+          "text": "टोबा"
+        },
+        {
+          "key": "4",
+          "text": "नाड़ी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jhalra"
+        },
+        {
+          "key": "2",
+          "text": "Painda"
+        },
+        {
+          "key": "3",
+          "text": "Toba"
+        },
+        {
+          "key": "4",
+          "text": "Nadi"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — पैंडा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 37",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 37, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 देती है। झालरा, टोबा और नाड़ी राजस्थान की पारंपरिक जल-संरक्षण संरचनाएँ हैं; इस प्रश्न में पैंडा अपवाद है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q038",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_metallic_minerals",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "धात्विक खनिज",
+      "question_number": 38,
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और सही कूट चुनिए। सूची-I (खनिज): (A) लौह अयस्क, (B) मैंगनीज, (C) टंगस्टन, (D) बेरिलियम। सूची-II (खनन क्षेत्र): (i) रेवत पहाड़ियाँ, (ii) काली पहाड़ी, (iii) सागवाड़ा, (iv) काला खूँटा।",
+      "question_text_en": "Match List I with List II and select the correct code. List I (Minerals): (A) Iron Ore, (B) Manganese, (C) Tungsten, (D) Beryllium. List II (Mining Centres): (i) Rewat Hills, (ii) Kali Pahari, (iii) Sagwada, (iv) Kala Khunta.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(ii), (C)-(iii), (D)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(ii), (C)-(iii), (D)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लौह अयस्क–काली पहाड़ी, मैंगनीज–काला खूँटा, टंगस्टन–रेवत पहाड़ियाँ, बेरिलियम–सागवाड़ा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 38",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 38, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही मिलान है: लौह अयस्क–काली पहाड़ी, मैंगनीज–काला खूँटा, टंगस्टन–रेवत पहाड़ियाँ और बेरिलियम–सागवाड़ा। यह विकल्प 4 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q039",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_mahi_river",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "माही नदी",
+      "question_number": 39,
+      "question_text_hi": "राजस्थान की एक नदी के संदर्भ में निम्नलिखित तथ्यों को पढ़िए: (A) यह ऋषभदेव के निकट बीछामेड़ा से उद्गमित होती है। (B) गोमती तथा सारनी इसकी सहायक नदियाँ हैं। नदी की पहचान कीजिए।",
+      "question_text_en": "Read the following facts about a river of Rajasthan: (A) It originates from Bichhameda near Rishabhdev. (B) Gomati and Sarani are its tributaries. Identify the river.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सोम"
+        },
+        {
+          "key": "2",
+          "text": "साबरमती"
+        },
+        {
+          "key": "3",
+          "text": "जाखम"
+        },
+        {
+          "key": "4",
+          "text": "पश्चिमी बनास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Som"
+        },
+        {
+          "key": "2",
+          "text": "Sabarmati"
+        },
+        {
+          "key": "3",
+          "text": "Jakham"
+        },
+        {
+          "key": "4",
+          "text": "Western Banas"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सोम नदी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 39",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 39, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बीछामेड़ा, ऋषभदेव के निकट सोम नदी का उद्गम क्षेत्र है। गोमती और सारनी इसकी सहायक नदियाँ हैं। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q040",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rainfall",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "वर्षा",
+      "question_number": 40,
+      "question_text_hi": "दक्षिण-पश्चिम मानसून के मौसम में प्राप्त औसत वर्षा की मात्रा के अनुसार राजस्थान के निम्नलिखित जिलों में से कौन-सा सही ढंग से अवरोही क्रम में व्यवस्थित है?",
+      "question_text_en": "Which of the following groups of Rajasthan districts is correctly arranged in descending order of average rainfall received during the south-west monsoon season?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धौलपुर, अलवर, झुंझुनूँ"
+        },
+        {
+          "key": "2",
+          "text": "धौलपुर, झुंझुनूँ, अलवर"
+        },
+        {
+          "key": "3",
+          "text": "कोटा, झालावाड़, उदयपुर"
+        },
+        {
+          "key": "4",
+          "text": "अलवर, धौलपुर, झुंझुनूँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dholpur, Alwar, Jhunjhunu"
+        },
+        {
+          "key": "2",
+          "text": "Dholpur, Jhunjhunu, Alwar"
+        },
+        {
+          "key": "3",
+          "text": "Kota, Jhalawar, Udaipur"
+        },
+        {
+          "key": "4",
+          "text": "Alwar, Dholpur, Jhunjhunu"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — धौलपुर, अलवर, झुंझुनूँ",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 40",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 40, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 देती है। दिए गए तीन जिलों का दक्षिण-पश्चिम मानसून की औसत वर्षा के अनुसार सही अवरोही क्रम धौलपुर, अलवर और झुंझुनूँ है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q041",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_rti_and_citizen_services",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "प्रशासन एवं कानून",
+      "canonical_subtopic": "सूचना का अधिकार एवं नागरिक सेवाएँ",
+      "question_number": 41,
+      "question_text_hi": "राजस्थान लोक सेवाओं के प्रदान की गारंटी अधिनियम के संबंध में निम्न कथनों पर विचार कीजिए: (a) यह अधिनियम वर्ष 2011 का 50वाँ अधिनियम था। (b) इसे राज्यपाल की स्वीकृति 30 सितंबर 2011 को मिली। (c) इसे राज्य विधान सभा द्वारा भारत के गणतंत्र के 62वें वर्ष में पारित किया गया। सही कूट चुनिए।",
+      "question_text_en": "Consider the following statements regarding the Rajasthan Guaranteed Delivery of Public Services Act: (a) The Act was No. 50 of the year 2011. (b) The Act received the Governor's assent on 30 September 2011. (c) The Act was enacted by the State Assembly in the 62nd year of the Republic of India. Select the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (c) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (a) सही है"
+        },
+        {
+          "key": "3",
+          "text": "केवल (b) और (c) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (b) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (c) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (a) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (b) is correct"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल (c) सही है",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 41",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 41, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 देती है। इस प्रश्न के अनुसार अधिनियम के क्रमांक और राज्यपाल की स्वीकृति-तिथि वाले कथन सही नहीं हैं; गणतंत्र के 62वें वर्ष में पारित होने वाला कथन सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q042",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_rpsc",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राजस्थान लोक सेवा आयोग",
+      "question_number": 42,
+      "question_text_hi": "सूचना प्रौद्योगिकी नवाचार के रूप में, RPSC द्वारा 2011 और सितंबर 2017 के बीच कितनी ऑनलाइन परीक्षाएँ आयोजित की गई थीं?",
+      "question_text_en": "As a mark of Information Technology innovation, how many online examinations were held by RPSC between 2011 and September 2017?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "154"
+        },
+        {
+          "key": "2",
+          "text": "150"
+        },
+        {
+          "key": "3",
+          "text": "145"
+        },
+        {
+          "key": "4",
+          "text": "158"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "154"
+        },
+        {
+          "key": "2",
+          "text": "150"
+        },
+        {
+          "key": "3",
+          "text": "145"
+        },
+        {
+          "key": "4",
+          "text": "158"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 158",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 42",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 42, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी में विकल्प 4 अर्थात 158 ऑनलाइन परीक्षाएँ सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
