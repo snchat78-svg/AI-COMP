@@ -1024,6 +1024,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-07-29',
     );
 
+    final sr32IndianWorldGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr32_indian_world_gk_q27_32_candidates.json',
+      sourceId: 'SR-32',
+      examName: 'Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf',
+      expectedCount: 4,
+      expectedMaxQuestionNumber: 32,
+      expectedQuestionNumbers: const <int>{27, 30, 31, 32},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-24',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2580,6 +2591,7 @@ class LocalPreviousPaperCandidates {
       ...sr30IndianWorldGkRows,
       ...sr29IndianWorldGkRows,
       ...sr31IndianWorldGkRows,
+      ...sr32IndianWorldGkRows,
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
