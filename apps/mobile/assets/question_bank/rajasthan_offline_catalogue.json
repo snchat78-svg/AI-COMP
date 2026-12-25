@@ -693,6 +693,16 @@
             {
               "label": "राजस्थान उच्च न्यायालय",
               "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court"
+            },
+            {
+              "label": "मुख्य सचिव एवं राज्य प्रशासनिक नेतृत्व",
+              "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_secretary",
+              "description": "राजस्थान के मुख्य सचिव, उनकी नियुक्ति, प्रशासनिक भूमिका और राज्य शासन में स्थान।"
+            },
+            {
+              "label": "राजस्थान में राष्ट्रपति शासन",
+              "concept_id": "catalog.rajasthan_polity_and_administration_state_government_presidents_rule",
+              "description": "राजस्थान में राष्ट्रपति शासन लागू होने की अवधियाँ, संवैधानिक आधार एवं राज्य प्रशासन पर प्रभाव।"
             }
           ]
         },
@@ -785,6 +795,11 @@
             {
               "label": "महिला एवं बाल आयोग",
               "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_state_commissions_for_women_and_children"
+            },
+            {
+              "label": "जन-अभियोग निराकरण समिति",
+              "concept_id": "catalog.rajasthan_polity_and_administration_rajasthan_state_institutions_jan_abhiyog_nivaran_samiti",
+              "description": "राजस्थान की राज्य स्तरीय जन-अभियोग निराकरण समिति, उसकी संरचना और नामित सदस्य।"
             }
           ]
         }
@@ -828,6 +843,11 @@
             {
               "label": "घुड़ला त्योहार",
               "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_ghudla_festival"
+            },
+            {
+              "label": "तिलवाड़ा मेला एवं मल्लिनाथजी",
+              "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_tilwara_mallinath_fair",
+              "description": "बाड़मेर के तिलवाड़ा में आयोजित मल्लिनाथजी का प्रसिद्ध पशु मेला एवं उससे जुड़ी लोक-आस्था।"
             }
           ]
         },
@@ -1300,6 +1320,11 @@
             {
               "label": "औद्योगिक उत्पादन सूचकांक एवं क्षेत्रीय वृद्धि",
               "concept_id": "catalog.rajasthan_economy_minerals_and_industry_iip"
+            },
+            {
+              "label": "औद्योगिक पुरस्कार एवं विभागीय सम्मान",
+              "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industry_awards_and_recognition",
+              "description": "राजस्थान के उद्योग एवं वाणिज्य विभाग को प्राप्त राष्ट्रीय/केंद्रीय औद्योगिक पुरस्कार और सम्मान।"
             }
           ]
         },
@@ -1344,6 +1369,11 @@
               "label": "राजस्थान शहरी जलापूर्ति एवं AMRUT 2.0",
               "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_amrut_2_0_water_supply",
               "description": "राजस्थान के नगरीय निकायों में AMRUT 2.0 के तहत जलापूर्ति लक्ष्य एवं पेयजल अवसंरचना।"
+            },
+            {
+              "label": "शहरी हरित क्षेत्र एवं ग्रीन लंग्स",
+              "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_urban_green_lungs",
+              "description": "राजस्थान के शहरों में ग्रीन लंग्स, शहरी हरित क्षेत्र एवं नगर पर्यावरण उन्नयन पहल।"
             }
           ]
         },
