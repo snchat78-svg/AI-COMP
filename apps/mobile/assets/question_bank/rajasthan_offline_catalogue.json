@@ -1583,6 +1583,14 @@
             {
               "label": "परिकल्पना परीक्षण",
               "concept_id": "catalog.indian_statistics_hypothesis_testing"
+            },
+            {
+              "label": "काल श्रेणी विश्लेषण",
+              "concept_id": "catalog.indian_statistics_time_series_analysis"
+            },
+            {
+              "label": "भारत की आधिकारिक सांख्यिकीय व्यवस्था",
+              "concept_id": "catalog.indian_statistics_official_statistical_system"
             }
           ]
         }
