@@ -2664,4 +2664,43 @@ void main() {
     expect(sr26.firstWhere((item)=>item.questionNumber==98).answerReviewFlag, isEmpty);
   });
 
+
+  test('SR-27 Q1-Q10 are source-page matched Hindi candidates with RPSC final-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-27-Q')).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{1:1,2:1,3:2,4:3,5:4,6:1,7:4,8:4,9:3,10:2};
+    expect(sr27, hasLength(10));
+    expect(sr27.map((item)=>item.questionNumber).toList(), <int>[1,2,3,4,5,6,7,8,9,10]);
+    for(final item in sr27) {
+      expect(item.examName, 'RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject');
+      expect(item.examDate, '2024-08-25');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf'));
+      expect(item.sourceReference, startsWith('SR-27 — RPSC Assistant Statistical Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.pdfPage, item.questionNumber <= 5 ? 2 : 3);
+    }
+    expect(sr27.first.answerInHindi, 'विकल्प 1 — मिर्जा राजा जय सिंह');
+    expect(sr27[1].answerInHindi, 'विकल्प 1 — (ii), (iii) और (iv)');
+    expect(sr27[2].answerInHindi, 'विकल्प 2 — बांकिया');
+    expect(sr27[3].conceptId, 'catalog.rajasthan_art_and_culture_painting_and_handicrafts_nathdwara_school');
+    expect(sr27[5].answerInHindi, 'विकल्प 1 — जमनालाल बजाज');
+    expect(sr27[6].answerInHindi, 'विकल्प 4 — संत चरणदास');
+    expect(sr27[8].answerInHindi, 'विकल्प 3 — (i), (ii) और (iv)');
+    expect(sr27.last.answerInHindi, 'विकल्प 2 — बंशीधर शर्मा');
+  });
+
 }
