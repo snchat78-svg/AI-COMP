@@ -10,7 +10,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2738));
+    expect(items, hasLength(2742));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -3945,6 +3945,50 @@ void main() {
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
     expect(raw['deferred_question_numbers'], <int>[22,23,24,25,26,27]);
+  });
+
+
+  test('SR-32 Indian and World GK Q27-Q32 loads four final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr32Indian = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-32-Q') &&
+      (item.conceptId.startsWith('catalog.indian_') ||
+       item.conceptId.startsWith('catalog.international_'))).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[27,30,31,32];
+    const expectedKeys = <int,int>{27:2,30:1,31:2,32:2};
+    const expectedPages = <int,int>{27:7,30:7,31:8,32:8};
+    expect(sr32Indian, hasLength(4));
+    expect(sr32Indian.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in sr32Indian) {
+      expect(item.examName, 'Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject');
+      expect(item.examDate, '2023-06-16');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-06-24');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-32 — Assistant Town Planner'));
+    }
+    final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr32_indian_world_gk_q27_32_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 4);
+    expect(raw['source_question_count'], 4);
+    expect(raw['exam_total_question_count'], 150);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['deferred_question_numbers'], expectedNumbers);
   });
 
 
