@@ -10,7 +10,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2540));
+    expect(items, hasLength(2569));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -3579,7 +3579,56 @@ void main() {
     expect(deleted.single['final_answer_key_value'], '*');
     expect((deleted.single['options_hi'] as List), hasLength(4));
     expect(batch['review_status'], 'NEEDS_REVIEW');
+
     expect(batch['live_database_write'], false);
+  });
+
+  test('SR-32 Rajasthan GK Q1-Q40 loads 29 final-key candidates; deleted and skipped questions stay out', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr32 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-32-Q')).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[1,2,3,4,5,6,7,8,9,11,12,13,15,16,17,18,19,20,21,26,28,29,33,34,36,37,38,39,40];
+    const expectedKeys = <int,int>{
+      1:3,2:1,3:3,4:2,5:3,6:1,7:4,8:4,9:2,11:1,12:3,13:2,15:1,
+      16:3,17:2,18:2,19:4,20:3,21:2,26:3,28:2,29:1,33:3,34:4,
+      36:3,37:2,38:1,39:4,40:2
+    };
+    const expectedPages = <int,int>{
+      1:2,2:2,3:2,4:2,5:2,6:2,7:3,8:3,9:3,11:3,12:3,13:4,
+      15:4,16:4,17:4,18:5,19:5,20:5,21:5,26:6,28:7,29:7,
+      33:8,34:8,36:9,37:9,38:9,39:9,40:9
+    };
+    expect(sr32, hasLength(29));
+    expect(sr32.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in sr32) {
+      expect(item.examName, 'Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject');
+      expect(item.examDate, '2023-06-16');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, false);
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+    }
+    expect(sr32.any((item) => item.questionNumber == 14 || item.questionNumber == 10 || item.questionNumber == 22 || item.questionNumber == 23 || item.questionNumber == 24 || item.questionNumber == 25 || item.questionNumber == 27 || item.questionNumber == 30 || item.questionNumber == 31 || item.questionNumber == 32 || item.questionNumber == 35), isFalse);
+    final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr32_rj_gk_q1_40_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 29);
+    expect(raw['source_question_count'], 40);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(excluded, hasLength(1));
+    expect(excluded.single['question_number'], 14);
+    expect(excluded.single['final_answer_key_value'], '*');
+    expect(raw['deferred_priority_stage_2_question_numbers'], <int>[27,30,31,32]);
+    expect(raw['skipped_question_numbers'], <int>[10,22,23,24,25,35]);
   });
 
 }
