@@ -1,3 +1,15 @@
+## 2026-12-25 — Phase 6.56 Rajasthan source-image gate recheck
+
+- Starting main HEAD for this evidence pass: `f40cb5f103f58eb99051231f99492031c9e6c8fd`. Open PRs #129, #145 and #146 were reviewed for awareness only; no branch or PR was created.
+- Re-attempted supported access to the official CGWB *Ground Water Year Book Rajasthan 2021–22*, Table 4, printed p.16 / PDF p.25. Direct PDF open and the page-image screenshot for zero-based page 24 both failed with “URL is not accessible via this tool”. No mirror, local rendering or TLS/certificate bypass was used.
+- Official-domain indexed PDF text was accessible and confirms the existing Batch 28 table values: Banganga 8,583; Ghaggar 5,202; Shekhawati 9,751; Sukli 990; West Banas 1,831 sq km (Table 4, PDF text lines 959–983). This is text corroboration only, not page-image QA, independent review or a new question batch.
+- Batch 18 remains 25/25 `NEEDS_REVIEW`; no visual QA or reviewer approval is claimed. No question data, hierarchy, live DB, migration, seed, syllabus, PYQ/VERIFIED, Quiz or learner Previous Exam state changed.
+- Exact starting-HEAD CI: backend run [#51717113768](https://github.com/snchat78-svg/AI-COMP/actions/runs/51717113768) was queued (pytest job queued); no Flutter run for this SHA was returned for push, pull_request, workflow_dispatch or schedule. The run had no artifacts; no exact-HEAD APK is verified. Phase states remain 6.56 IN_PROGRESS, 6.57 PLANNED/GATED, 6.58 BLOCKED, Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** retry supported page-image access for the official Batch 18 source pages; keep all candidates review-only until the original page images and independent review gates pass.
+
+---
+
 ## 2026-12-25 — SR-1 Q1-Q100 app import complete (99 active; Q52 officially deleted)
 
 - Completed the source-page image pass for SR-1 questions Q1-Q100 across original PDF pages 2-22; all Hindi stems and four substantive options matched. The printed fifth 'Question not attempted' marker was excluded.
