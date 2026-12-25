@@ -1,0 +1,3126 @@
+
+
+===== SR-34 | PDF PAGE 1 | tesseract-hin+eng | 5552 chars =====
+पुस्तिका में पृष्ठों की संख्या
+
+Number of Pages in Booklet :
+
+प्रश्न-पुस्तिका Mees a
+Question Booklet No. & Barcode
+
+पुस्तिका में प्रश्नों की संख्या
+
+No. of Questions in Booklet :
+Paper Code : 00
+
+Sub: GK. & Others
+समय : 02:00 घण्टे
+
+Time : 02:00 Hours
+
+00
+
+4
+4 (TEP-32)
+
+Paper-I
+
+इस प्रश्न-पुस्तिका को तब तक न खोलें
+जब तक कहा न जाए।
+Do not open this Question Booklet
+until you are asked to do so.
+
+अधिकतम अंक : 200
+Maximum Marks : 200
+
+मुद्रण त्रुटि नहीं है।
+के 5 मिनट पश्चात्‌ ऐसे किसी दावे/आपत्ति पर कोई विचार नहीं किया जायेगा ।
+
+should ensure that :
+
+tioned above
+re is any discrepancy/defect,
+
+of examination.
+
+द्रन- पुस्तिका के पेपर की सोल। पॉलियोन बैग को खोलने पर प्रशन-पत्र हल करने A परीक्षार्थी यह सुनिश्चित कर ले कि )
++ अ्रशन-पुस्तिका संख्या तथा ओ.एम.आर. उत्तर-पत्रक पर अंकित बारकोड संख्या समान है। |
+*...प्रइन-पुस्तिका एवं ओ.एम.आर. उत्तर-पत्रक के सभी पृष्ठ व सभी प्रश्न सही मुद्रित | समस्त प्रश्न, जैसा कि ऊपर ain है, उपलब्ध हैं तथा कोई भी पृष्ठ कम नहीं है/
+
+किसी भी प्रकार की विसंगति या दोषपूर्ण होने पर परीक्षार्थी वीक्षक से दूसरा प्रश्न-पत्र प्राप्त कर लें । यह सुनिश्चित करने की जिम्मेदारी अभ्यर्थी की होगी | परीक्षा प्रारम्भ होने
+
+On opening the paper seal/polythene bag of the Question Booklet before attempting the question paper the candidate
+
++ Question Booklet Number and Barcode Number of OMR Answer Sheet are same.
+
++ All pages & Questions of Question Booklet and OMR Answer Sheet are properly printed. All questions as
+jable and no page is missing/misprinted.
+
+ndidate must obtain another Question Booklet from Invigilator. Candidate himself
+
+shall be responsible for ensuring this. No claim/objection in this regard will be entertained after five minutes of start
+
+परीक्षाथियों के लिए निर्देश
+
+INSTRUCTIONS FOR CANDIDATES
+
+सभी प्रश्नों के उत्तर दीजिए |
+
+सभी प्रश्नों के अंक समान हैं ।
+
+प्रत्येक प्रश्न का मात्र एक ही उत्तर दीजिए |
+
+एक से अधिक उत्तर देने की दा में प्रश्न के उत्तर को गलत माना जाएगा ।
+
+OMR उत्तर-पत्रक इस प्रश्न-पुस्तिका के अन्दर रखा है | जब आपको प्रश्त-
+
+पुस्तिका खोलने को कहा जाए, तो उत्तर-पत्रक निकाल कर ध्यान से केवल
+
+नीले बॉल पॉइंट पेन से विवरण भरें ।
+
+6. कृपया अपना रोल नम्बर ओ,एम.आर. उत्तर-पत्रक पर सावधानीपूर्वक सही
+भर्रें । गलत रोल नम्बर भरने पर परीक्षार्थी स्वयं उत्तरदायी होगा |
+
+7. प्रत्येक गलत उत्तर के लिए प्रश्न अंक का 3 भाग काटा जायेगा | गलत
+उत्तर से तात्पर्य अशुद्ध उत्तर अथवा किसी भी प्रश्न के एक से अधिक उत्तर से है ।
+
+8. प्रत्येक प्रश्न के चार वैकल्पिक उत्तर दिये गये हैं, जिन्हें क्रमश: 2, 2, 3, 4
+अंकित किया गया है । अभ्यर्थी को सही उत्तर निर्दिष्ट करते हुए उनमें से केवल
+एक गोले अथवा बबल को उत्तरं-पत्रक पर नीले बॉल पॉइंट पेन से गहरा
+करता है |
+
+9. यदि किसी प्रश्न में किसी प्रकार की कोई मुद्रण या तथ्यात्मक प्रकार की त्रुटि हो
+तो प्रश्न के हिन्दी तथा अंग्रेजी रूपान्तरों में से अंग्रेजी रूपान्तर मान्य होगा ।
+
+l0. मोबाइल फोन अथवा इलेक्ट्रोनिक यंत्र का परीक्षा हॉल में प्रयोग पूर्णतया
+वर्जित है । यदि किसी अभ्यर्थी के पास ऐसी कोई वर्जित सामग्री मिलती है
+तो उसके विरुद्ध आयोग द्वारा नियमानुसार कार्यवाही की जायेगी |
+
+चेताबनी : अगर कोई अभ्यर्थी नकल करते पकड़ा जाता है या उसके पास से कोई
+
+अनधिकृत सामग्री पाई जाती है, तो उस अभ्यर्थी के विरुद्ध पुलिस में प्राथमिकी दर्ज कराते हुए
+
+राजस्थान सार्वजनिक परीक्षा (अनुचित साधनों की रोकथाम) अधिनियम,
+
+2022 तथा अन्य प्रभावी कानून एवं आयोग के नियमों-प्रावधानों के तहत
+
+कार्यवाही की जाएगी | साथ ही आयोग ऐसे अभ्यर्थी को भविष्य में होने वाली आयोग की
+
+समस्त परीक्षाओं से विवर्जित कर सकता है ।
+
+SRP Pe
+
+FEET)
+
+Answer all questions.
+
+All questions carry equal marks.
+
+Only one answer is to be given for each question.
+
+If more than one answers are marked, it would be treated as
+
+‘wrong answer.
+
+5. The OMR Answer Sheet is inside this Question Booklet.
+When you are directed to open the Question Booklet, take
+out the Answer Sheet and fill in the particulars carefully with
+Blue Ball Point Pen only.
+
+6. Please correctly fill your Roll Number in O.M.R. Answer
+Sheet, Candidates will themself be responsible for filling wrong
+Roll No.
+
+7. /3 part of the mark(s) of each question will be deducted
+for each wrong answer. A wrong answer means an incorrect
+answer or more than one answers for any question,
+
+8. Each question has four alternative responses marked serially
+as , 2, 3, 4. You have to darken only one circle or bubble
+indicating the correct answer on the Answer Sheet using Blue
+Ball Point Pen.
+
+9. If there is any sort of ambiguity/ mistake either of printing
+or factual nature then out of Hindi and English Version of the
+question, the English Version will be treated as standard,
+
+0.Mobile Phone or any other electronic gadget in the
+examination hall is strictly prohibited. A candidate found
+with any of such objectionable material with him/her will be
+strictly dealt as per rules.
+
+Warning : If a candidate is found copying or if any unauthorized
+
+material is found in his/her possession, F.I.R. would be lodged
+
+against him/her in the Police Station and he/she would liable to be
+prosecuted under Rajasthan Public Examination (Prevention
+of Unfair Means) Act, 2022 & any other law applicable and
+
+Commission’s Rules-Regulations. Commission may also
+
+[debar him/her permanently from all future examinations.
+
+परीक्षार्थी को सौंपेंगे । परीक्षार्थी कार्बन प्रति को अपने साथ ले जायेंगे ।
+
+उत्तर-पत्रक में दो प्रतियाँ हैं - मूल प्रति और कार्बन प्रति, परीक्षा समाप्ति पर परीक्षा कक्ष छोड़ने से पूर्व परीक्षार्थी उत्तर-पत्रक की दोनों प्रतियाँ वीक्षक को सौंपंगे, परीक्षार्थी
+स्वयं कार्बन प्रति अलग नहीं करें | वीक्षक उत्तर-पत्रक की मूल प्रति को अपने पास जमा कर, कार्बन प्रति को मूल प्रति से कट लाइन से मोड़ कर सावधानीपूर्वक अलग कर|
+
+00-0० | iii
+
+5034724
+
+===== SR-34 | PDF PAGE 2 | tesseract-hin+eng | 1800 chars =====
+L
+
+5.
+
+6.
+
+00
+
+निम्न॑ में से मत्स्य संघ का उप-राजग्रमुख किसे
+नियुक्त किया गयां था ?
+
+QQ) उदयभान सिंह (2) शोभाराम ,
+
+(8) तेजसिंह (4) -मंगलसिंह
+
+निम्न में से रामस्नेही सम्प्रदाय की सिंहथल शाखा
+
+के संस्थापक कौन थे ?
+(7) दरियावजी (5) रामचरणजी
+(3) हरिरामदासजी (4) रामदास जी
+
+927 की चाँदखेरी नामक घटना किस किसान
+आंदोलन से सम्बन्धित है ?
+
+Q) बेगूं किसान आंदोलन
+
+(2) दूधवाखारा किसान आंदोलन
+
+(8) शेखावाटी किसान आंदोलन
+(4) मारवाड़ किसान आंदोलन
+निम्न में से कौन आज़ाद मोर्चा का नेता नहीं था ?
+
+Q) बाबा हरिश्चन्द्र
+
+(2) दाऊदयाल आचार्य ES
+
+(3) रामकरण जोशी Be
+
+(4) गुलाबचन्द कासलीवाल
+
+देलबाड़ा का आदिनाथ का अपूर्व मंदिर किसके
+द्वारा बनवाया गया ?
+
+@ विमलशाह (9) ब्रह्मगुप्त
+
+(3) विक्रमसिंह
+
+(4) “चंदन राज
+
+Prat नामक आभूषण पहना जाता है --
+@ गला (2) हाथ
+@® aa (4) नाक
+
+नृत्य, जिसमें किसी are यंत्र का प्रयोग नहीं किया
+जाता -
+
+(0). घूमर
+(8) गवरी
+
+(2) वालर
+(4) गैर
+
+2.
+
+3.
+
+4.
+
+5.
+
+9)
+
+Who among the following was
+appointed the Deputy Rajpramukh
+of Matsya Sangh ?
+
+“() Udai Bhan Singh
+
+(2) Shobha Ram 5
+(8) Tej Singh
+(4) Mangal Singh.
+
+Who among the following’ was the
+founder of the Singhthal branch of
+the Ramsnehi Sect ?
+
+(0) Dariyav Ji
+
+(2) Ramcharan Ji
+
+(3) Hari Ramdas Ji,
+
+(4) Ramdas Ji .
+
+Chandkheri incident of 92 is
+related to which Peasant
+Movement ?
+
+(i) Begun Peasant Movement
+
+(2) Dudhwakhara Peasant
+Movement
+
+Shekhawati Peasant
+Movement
+
+(4) Marwar Peasant Movement
+Who among the following was not
+the Leader of Azad Morcha ?
+
+(7) Baba Harishchandra
+
+(2) Daudayal Aacharya
+
+(8) Ramkaran Joshi
+
+(4) Gulabchand Kasliwal
+
+Who built Apoorva Mandir of
+Adinath at Delwara ?
+
+(2) Vimal Shah
+
+(2) Brahm Gupta
+
+(8) Vikram Singh
+
+(4) Chandan Raj
+
+Nibori is an ornament worn in —
+@ = Neck (@) Hand
+(3) Teeth (4) Nose
+
+Thé dance in which no musical
+instrument is used —
+
+(६) Ghoomar (2) Valar
+
+(8) Gavari © (4) Gair
+
+===== SR-34 | PDF PAGE 3 | tesseract-hin+eng | 2046 chars =====
+8.
+
+9
+
+0.
+
+निम्न में से किसने “ईश्वर विलास महाकाव्य'
+लिखाथा ?
+
+Q) शिवानन्द गोस्वामी
+
+(2) WHR Hee 3 |
+(8) कृष्ण भट्ट
+(4) मधुसुंदन ओझा
+
+राज्यपाल के संबैधानिक प्राबंधानों के संदर्भ में |
+निम्नलिखित कथनों पर बिचार कीजिए :
+I अनुच्छेद 53 के अनुसार, प्रत्येक राज्य
+के लिए एंक राज्यपाल होगा । ।
+परन्तु अनुच्छेद 53 की कोई बात एक ही |
+व्यक्ति को “दो या अधिक राज्यों के लिए !
+राज्यपाल नियुक्त किए जाने से निवारित |
+नहीं करेगी | . ॥
+अनुच्छेद 56(2) के अनुसार राज्यपाल,
+राष्ट्रपति को संबोधित अपने हस्ताक्षर
+सहित लेख द्वारा अपना पद त्याग सकेगा |
+निम्नलिखित विकल्पों में से सही उत्तर चुनिए :
+
+(0) केवल सत्य है।
+
+(2) Twn दोनों सत्य हैं ।
+
+(8) केवल गा सत्य है।
+
+(७) ॥, ग तथा! सभी सत्य हैं।
+
+प्रा
+
+गा.
+
+भारतीय संविधान के निम्नलिखित में से कौन से
+अनुच्छेद में यह उल्लेख है कि - “किसी राज्य की
+मंत्रि-परिषद में मुख्यमंत्री सहित मंत्रियों की कुल
+संख्या उस राज्य की विधान सभा के सदस्यों की |
+कुल संख्या के sae प्रतिशत से अधिक नहीं |
+होगी” ? |
+()
+ही बल,
+(8)
+(4
+
+65()
+
+65(2 क)
+64(5) I,
+64(2 क) li
+
+8.
+
+9.
+
+Who among: the following ‘wrote
+‘Ishwarvilas Mahakavya’ ?
+
+(0). Shivanand Goswami
+
+(2) Ratnakar Bhatta
+
+(3) Krishan Bhatta
+
+(4) Madhusudan Ojha
+
+With reference to the
+Constitutional provisions of the
+Governor, consider the following
+statements : x
+
+I. According to Article 53 there
+shall be a Governor for each
+State.
+
+Provided that nothing in the
+Article 53 shall prevent the
+appointment of the same
+person as Governor for two or
+more States,
+
+According to Article. 56(2)
+the Governor may, by writing
+under his hand addressed to
+the. President, resign his
+office. -
+
+Choose the correct answer among
+the following options:
+
+() Only Tis true.
+
+(2) Iand III both are true.
+
+(8) Only पा is true.
+
+(4) I, Wand पा all are true.
+Which among the following Article
+
+IL.
+
+Tl.
+
+of the Indian Constitution
+mentions that,“The total number of
+Ministers, including the Chief
+
+Minister in the Council of Ministers
+in a State shall not exceed fifteen
+per cent of the total number of
+members of the Legislative Assembly
+of that State ? .
+(0). 65(4)
+(3) 64(5)
+
+(9) 65(A)
+(4) 64(A)
+00
+
+===== SR-34 | PDF PAGE 4 | tesseract-hin+eng | 1971 chars =====
+Ea निम्नलिखित कथनों पर विचार कीजिए: .
+
+पुनःस्थांपित या प्रस्तावित किया जाएगा |
+I. wy किसी कर के घटाने या उत्सादन के |
+लिए उपबन्ध करने वाले किसी संशोधन के
+अस्ताव के लिए इस खण्ड के अधीन
+राज्यपाल की सिफारिश की अपेक्षा नहीं है ।
+: निम्नलिखित विकल्पों में से edi sac चुनिए :
+6) ॥तथा[॥ दोनों सत्य हैं ।
+. 9) Tear दोनों असत्य हैं |
+(38) Lae, किन्तु पर असत्य है ।
+(५) Taree’, किन्तु गा सत्य है।
+22. राजस्थान में राज्य प्रशासन के संदर्भ में
+निम्नलिखित कथनों पर विचार कीज़िए :
+Lo राजस्थान में शासन सचिवालय की स्थापना
+सन्‌ 949 8 की गई |
+I. राज्य में प्रशासन तंत्र की स्थापना हेतु
+राजस्थान, एडमिनिस्ट्रेशन Hse, 949
+प्रख्यापिंत-किया गया |
+निम्नलिखित में से कौन सा विकल्प सही है ?
+
+I. अनुच्छेद i990) के उपखंड (क) से
+उपखंड (a) में बिनिर्दिष्ट किसी विषय के
+लिए उपबंध करने वाला विधेयक या
+संशोधन, राज्यपाल की सिफारिश से ही
+
+@) केवल कथन? सत्य है।
+(2) केंबल कथन 7 सत्य है।
+(8) कथन एवं पा दोनों संत्य हैं ।
+(4) कथन ae II दोनों असत्य हैं।
+
+व. Consider the following statements A
+
+2.
+
+“I. State
+
+I. A Bill or amendment making
+provision for any of the matters
+specified in sub-clauses (a) to (f)
+of clause (0) of Article 99 shall
+not be introduced or moved
+except on the recommendation
+of the Governor,
+
+. Provided that no
+recommendation shall be
+required under this clause for
+the moving of an amendment
+making provision for the
+reduction or abolition of any
+tax.”
+
+Choose the correct answer among
+
+the following options :
+
+(7) Tand II both are true.
+
+(2) TandI both are false.
+
+(8) .Lis true, but II is false.
+
+(4) Lis false, but II is true.
+
+Consider the following statements
+in reference of State Administration
+in Rajasthan :
+
+Secretariat was
+established in Rajasthan in
+4949. है
+
+वा. To establish administration
+Mechanism in the State, the
+Rajasthan Administration
+‘Ordinance, 949 was
+promulgated.
+
+Which of the following option is
+
+correct ?
+
+(2) Only Statement I is true.
+
+(2) Only Statement II is true. -
+(8) Statement I and II both are
+true. 2
+Statement I and JI both are
+
+false..
+
+(4)
+
+===== SR-34 | PDF PAGE 5 | tesseract-hin+eng | 2477 chars =====
+38. राजस्थान लोक सेवा. आयोग के संदर्भ में
+
+"4,
+
+5.
+
+36.
+
+गा,
+
+निम्नलिखित कथनों पर विचार कीजिए
+
+I संघ लोक सेवा आयोग के पूर्व सदस्य श्री
+wat. त्रिपाठी की नियुक्ति, 952 7
+अध्यक्ष के रूप में की गई |
+
+आयोग के कार्यों को नियमित करने के
+उद्देश्य से राष्ट्रपति द्वारा राजस्थान लोक
+सेवा आयोग (सेवा की शर्तें) नियम, 954
+एवं राजस्थान लोक सेवा आयोग (कार्यों
+की सीमा) नियम; 95 पारित किए गये |
+निम्नलिखित में से कौन सा विकल्प सही है ?
+Q RAW पा दोनों असत्य हैं ।
+
+(2) केवल कथन] सत्य है।
+
+(3) "केवल क्रथन पा सत्य है।
+
+(4) कथन [ एवं पा दोनों सत्य हैं |
+
+“मानवाधिकार संरक्षण अधिनियम, 993 की
+निम्नलिखित में से कौन सी धारा राज्य आयोग के
+अध्यक्ष एवं सदस्यों की नियुक्ति से संबंधित है ?
+() 20 @) 2 -
+
+(3) 22 @ 28
+
+राजस्थान के निम्नलिखित पूर्व मुख्य सचिवों पर
+विचार करें :
+
++8. श्री कृष्ण पुरी
+
+8. श्री के.एन. सुब्रमण्यम BS |
+0. श्रीबी.जी. राब Be
+D, श्री भगतसिंह मेहता
+
+निम्नलिखित में से कौन सा fre उनके
+कार्यकाल का सही कालानुक्रम है ?
+
+60 ABDC (2) 9, 6, 0,
+(3) C,A,B,D (4) 9,8, 2, 0
+
+भारतीय संविधान के निम्नलिखित में से किस
+अनुच्छेद में 'प्राम सभा' की परिभाषा का उल्लेख
+किया गया है ?
+
+नह ISS अनुच्छेद - 248(ख)
+
+(2) अनुच्छेद -243(क)
+
+(8) अनुच्छेद - 243)
+
+(4) अनुच्छेद - 248(च)
+
+3.
+
+44.
+
+5.
+
+6.
+
+Consider the following statements
+in reference of Rajasthan Public
+
+‘ Service Commission
+
+I. Shri S.C. Tripathi, formerly a
+member of the Union Public
+Service Commission was
+appointed as Chairman in 952.
+Tn order to regulate the working
+of the commission, the President
+issued the Rajasthan Public
+Service Commission (Conditions
+of Service) Regulation, 952 and
+the Rajasthan Public ‘Service
+Commission (Limitation of
+Functions) Regulation, 95. .
+Which of the following option, is
+correct ?
+(0). Statement I and II both are
+false. . .
+(2) Only statement I is true.
+(8) Only statement II is true:
+(4) . Statement I and II both are
+true.
+
+Which of the following Section of
+the Protection of Human Rights
+Act, 993 is elated to the
+appointment of Chairperson .and
+Members of State Commission ?
+
+(0) 20 (2) 22
+
+(3) 22 (4) 28
+
+Consider the following former
+Chief Secretaries of Rajasthan :
+
+A. Shree Krishan Puri
+
+B. Shree K.N. Subramaniyam
+
+C. Shree B.G. Rao
+
+D. Shree Bhagat Singh Mehta
+Which one of the following option
+is correct chronological order of
+their tenure ?
+
+() A,B,D,C (2) B,A,D,C
+
+@ GABD,@ DBAC
+
+In which of the following Article of
+the Indian Constitution, the
+definition of ‘Gram Sabha’ is
+mentioned ? :
+0). Article — 243(b)
+
+(2) Article — 243(a)
+
+(8) Article ~ 243(¢)
+
+(4) Article - 24300
+
+il.
+
+===== SR-34 | PDF PAGE 6 | tesseract-hin+eng | 2209 chars =====
+a3 7
+
+8.
+
+9.,
+
+20.
+
+2i.
+
++ 00
+
+निम्नलिखित में से कौन राजस्थान की ise
+विधान सभा के प्रोटेम स्पीकर थे ?
+
+(0) श्री मुलाब चंद कटारिया
+
+(9) श्री प्रद्युमन सिंह
+
+(8) / श्री परसराम मोरदिया ,
+
+(4) श्री राजेन्द्र पारीक
+
+राज्य के विधानमण्डल के किसी सदन का
+अधिवेशन गठित करने के लिए गणपूर्ति का
+
+प्रावधान भारतीय, संविधान के निम्नलिखित में से
+
+'किस अनुच्छेद में किया गया है ? .«
+(0) अनुच्छेद ।890)
+
+(2) अनुच्छेद 89(2) ”
+
+(8) अनुच्छेद 89(3)
+
+(4) अनुच्छेद 85(0)
+
+बिज़नेस रिफॉर्म एक्शन- प्लान-2020' के तहत
+
+केन्द्रीय वित्त मंत्री द्वारा जून 2022 को जारी राज़्यों
+और केन्द्रशासित प्रदेशों की रैंकिंग में राजस्थान को
+किस श्रेणी में रखा गया है ?
+
+Q) ward  !
+
+(2) एचीवर्स
+
+(3) टॉप एचीवर्स
+
+(4) इसमर्जिंग बिज़नेस इकोसिस्टम्स
+
+मई 2022 में आयोजित डेफ ओलम्पिक में
+राजस्थान के किस खिलाड़ी ने i0 मीटर एयर
+पिस्टल स्पर्धा में कांस्य ves जीता ?
+
+(0) अभिनवशर्मा (2) गौरांशी शर्मा
+
+(3) * वेदिका शर्मा. (4) गीतिका शर्मा
+
+निम्नांकित में से किस दिनांक को रणखार संरक्षण
+आरक्षित क्षेत्र को राजस्थान सरकार द्वारा
+अधिसूचित किया गया ?
+
+(0) 24 जुलाई, 2022.
+
+(2) 25 अप्रैल, 2022
+
+(3) 25 अक्टूबर, 2022
+
+(4) 22 मार्च, 2023
+
+|
+
+व7
+
+78,
+
+49.
+
+20.
+
+24,
+
+Who among the following was the
+Protem Speaker of 5t: Assembly
+of Rajasthan ?
+
+(0). Shree Gulabchand Kataria
+
+(2) Shree Pradhyumn Singh
+
+(8) Shree Paras Ram Mordiya
+
+(4) Shri Rajendra Pareek
+
+In which of the following Article of
+
+Indian Constitution, provision of
+
+the quorum to, constitute a meeting
+
+of a House of the Legislature of a
+
+State.is mentioned ?
+
+(0) Article 89(2)
+
+(2) Article 89(2)
+
+(3) Artiéle 89(3)
+
+(4) Article 856)
+
+In which category, Rajasthan has
+
+been placed in the ranking of States
+
+and Union Territories released by
+
+Union Finance Minister on’ June
+
+2022 under the ‘Business Reform
+
+Action Plan-2020° ?
+
+(7). Aspires
+
+(2) Achievers *
+
+(8) Top Achievers
+
+(4) Emerging Business
+Ecosystems
+
+Which player from Rajasthan won
+
+bronze medal in 0 m air pistol
+
+event in Deaf Olympics. held in
+
+May 2022?
+
+(i) Abhinav Sharma,
+
+(2) Gauranshi Sharma
+
+(3) Vedika Sharma
+
+(4) Geetika Sharma
+
+On which of the following date
+Rankhar conservation reserve has
+been notified by the government of
+Rajasthan ?
+
+(0) 224 July, 2022
+
+(2) 25th. April, 2022
+
+(3) 25% October, 2022
+
+(4) 224 March, 2022
+
+===== SR-34 | PDF PAGE 7 | tesseract-hin+eng | 2254 chars =====
+EE
+
+28.
+
+24.
+
+25.
+
+26.
+
+27.
+
+निम्नांकित में से कौन अक्टूबर 2022 में घोषित
+“राजस्थान रत्न पुरस्कार' का ग्राप्तकर्ता नहीं है ?
+(7) शीन काफ निज़ाम
+
+(2) के.सी. मालू
+
+(3) डॉ. अरविन्द मायाराम
+
+(4) अनिल अग्रवाल
+
+राजस्थान इंटरनेशनल एक्स्पो-2028 का मार्च माह | 28.
+
+में आयोजन कहाँ किया गया ?
+(3) उदयपुर (2) जोधपुर
+(3) Wa , (4) कोटा
+
+“राजस्थान मोक्ष कलश योजना” के अन्तर्गत एक | 94.
+
+मोक्ष कलश के साथ अधिकतम कितने व्यक्तियों
+
+को निःशुल्क यात्रा की अनुमति दी जाती है ?
+(0) 04 (2) 08
+(3) 02
+
+राजस्थान राज्य के वर्ष 2022-28 के बजट में
+“राजीव गांधी नॉलेज सर्विस एण्ड इनोवेशन हब' के
+निर्माण हेतु चयनित शहर कौन सा है ? ,
+
+(0) अजमेर (2) भरतपुर
+
+(8). कोटा (4) उदयपुर
+
+राजस्थान के मुख्य सूचना आयुक्त कौन हैं ?
+
+(दिनांक 4-02-2028 की स्थिति में) 26
+
+Q सुरेश चौधरी
+(2) आशुतोष शर्मा
+(8) देवेन्द्र भूषण गुप्ता
+(4) लक्ष्मण सिंह गठौड़
+
+|
+|
+राजस्थान राज्य में दिव्यांगजनों के लिए उच्च |
+शिक्षण एवं शोध हेतु स्थापित किये जाने बाले |
+विश्वविद्यालय का नांम क्या है ? |
+|
+
+|
+
+|
+
+|
+
+|
+
+(0) Fema  सुखाड़िया fear
+विश्वविद्यालय
+
+(2) बाबा aire दिव्यांग विश्वविद्यालय
+
+(3) लाल बहादुर are दिव्यांग विश्वविद्यालय
+
+(4) सजीव गांधी दिव्यांग विश्वविद्यालय
+
+7
+
+(4) 05 |
+
+22. Who among the following is not the
+
+recipient of the ‘Rajasthan Ratna
+Award’ announced in October 2022 ?
+(l) Sheen Kaaf Nizam
+
+(2) KC. Malu
+
+(3) Dr. Arvind Mayaram
+
+(4) Anil Agrawal
+
+Rajasthan International Expo-2023
+was organised in the month of
+March at ~
+
+(l) Udaipur (2) - Jodhpur
+(8) Jaipur (4) Kota
+
+Maximum how many persons are
+allowed with one Moksh Kalash for
+free travel in the “Rajasthan
+Moksh Kalash. Yojana” ?
+
+0) 04 @) 03
+
+(3) 02 - (५) 05
+
+Which city has been chosen for the
+establishment of “Rajiv Gandhi
+Knowledge Service and Innovation
+Hub” in the budget of 2022-23 of
+Rajasthan ?
+
+() Ajmer (2) Bharatpur
+
+(3) Kota st 8 Udaipur
+» Who is th ief Information
+
+Commissioner of Rajasthan ? (as
+on l4th Feb., 2023)
+
+(7) Suresh Chaudhary
+
+(2) Ashutosh Sharma
+
+(8) Devendra Bhushan Gupta
+
+(4) Laxman Singh Rathore
+
+What is the name of the University
+
+being established in Rajasthan for
+
+Higher Education and research for
+
+the specially-abled persons ?
+
+(7) Mohanlal Sukhadia Divyang
+
+University
+
+(2) Baba Amte Divyang University
+
+(8) Lal Bahadur Shastri Divyang
+* University
+
+(4) Rajiv Gandhi Divyang University
+
+00
+
+===== SR-34 | PDF PAGE 8 | tesseract-hin+eng | 2274 chars =====
+28,
+
+29.
+
+30.
+
+‘BL
+
+82,
+
+00
+
+हाल ही में, af 2009 की चतुर्थ राष्ट्रीय लोक
+
+अदालत. का संपूर्ण राजस्थान में. प्रारंभ किया गया |
+.इस बार कितनी लोक अदालत बैंचों का गठन
+किया गया है ?
+
+ay 340 (2) 390
+
+(8) 430 @ 480
+
+विश्व के निम्नलिखित महासागरों को क्षेत्रफल की
+दृष्टि से सही अवरोही क्रम में व्यवस्थित कीजिए :
+A. abies 8. पग्रशान्त
+
+C. इण्डियन 9. अटलांटिक
+
+0) A-B-C-D
+
+(9) B-A-D-C
+
+(3) D-C-A-B
+
+() B-D-CLA
+
+वर्ल्ड पॉपुलेशन प्रोस्पेक्ट-202% के अनुसार,
+निम्नलिखित में से कौन सा कुल जनसंख्या के
+'हिसाब से सही आरोही क्रम में व्यवस्थित है ?
+
+(0) बांग्लादेश, पाकिस्तान, ब्राजील, इंडोनेशिया
+(9) बांग्लादेश, ब्राजील, इंडोनेशिया, पाकिस्तान
+(9) बांग्लादेश, पाकिस्तान, इंडोनेशिया, ब्राजील
+(4) बांग्लादेश, ब्राजील, पाकिस्तान, इंडोनेशिया
+
+दक्षिणी गोलार्द्ध में पछुवा vest की दिशा क्या
+रहतीहै? |
+
+Q) त्तर-पश्चिम से दक्षिण-पूर्व
+
+(2) उत्तर-पूर्ष से दक्षिण-पश्चिम
+
+(3) दक्षिण-पूर्व से उत्तर-पश्चिम
+
+(4) दक्षिण-पश्चिम्र से,छत्तर-पूर्व
+
+9002 में किसके द्वारा “वैश्वीकरण के सामाजिक
+
+* आयाम” आयोगे गठित किया गया ?
+
+0)
+(2)
+(8)
+4
+
+Fara व्यापार संगठन (WTO)
+अन्तर्राष्ट्रीय श्रम संगठन (ILO)
+विश्व स्वास्थ्य संगठन (WHO)
+अन्तर्राष्ट्रीय मौद्रिक कोष (MF)
+
+28. Recently, Fourth National Lok
+Adalat for the year 2022 across
+Rajasthan was inaugurated. How
+many Lok Adalat benches. have
+been constituted this time? ‘
+
+(0) 340 (2) 390 (8) 430 (4) 480
+
+29. Arrange the following Oceans of
+the world, according to their area
+in descending order :
+
+A. Arctie B.  Pacifie
+C. Indian D. Atlantic
+(2) A-B-C-D
+
+(2) B-A-D-C
+
+(3) D-C-A-B
+
+(4) B-D-C+A
+
+30. Which among the following is
+
+correctly arranged in ascending
+
+order of their total population as
+
+per World Population Prospects-
+
+2022 ?
+
+(). Bangladesh, Pakistan, Brazil,
+Indonesia .
+
+(2) Bangladesh, Brazil,
+Indonesia, Pakistan
+
+(3) Bangladesh,
+Indonesia, Brazil
+
+(4) Bangladesh, Brazil, Pakistan,
+
+Indonesia
+
+What is the direction of the
+Westerly winds in the southern
+hemisphere ?
+
+(+) ‘North-West to South-East
+
+(2) North-East to South-West
+
+(8). South-East to North-West
+
+(4) South-West to North-East
+
+In 2002 the commission of “Social
+
+Dimensions of Globalisation” was
+
+formed by -
+
+@) World Trade
+(WTO)
+
+(2) International
+Organisation (ILO)
+
+(3)
+
+(4
+
+Pakistan,
+
+8l.
+
+32.
+
+Organisation
+Labour
+
+World. Health Organisation
+(WHO)
+International Monetary Fund
+aMF)
+
+===== SR-34 | PDF PAGE 9 | tesseract-hin+eng | 2252 chars =====
+i
+33. इमिशन गैप रिपोर्ट 2022 के अनुसार, 2020 में | 33. As per Emission Gap Report 2022,
+
+34,
+
+35.
+
+36.
+
+37.
+
+38.
+
+निम्नलिखित में से कौन सा हरित गृह गैस का |
+सबसे बड़ा योगदानकर्ता है ? |
+q@ चीन q
+(8) संयुक्त राज्य अमेरिका
+(83) भारत
+(4) $4.27
+afer को तालिका- से सुमेलित करते |
+हुए पर्वतों के शिखरों की ऊँचाई (मीटर में) का
+सही कूट चयनित कीजिए :
+
+तालिका-ा afer!
+
+(शिखर) (ऊँचाईमीटर में) '
+As नन्दा देवी @ 6570
+B. “ंगोत्री (9) 6945
+0. बद्रीनाथ (ii) 787
+D. केदारनाथ (iv) 738. He
+Fe:
+A B Cc 79
+
+00 @ 00 GE 60)
+५2 Gi) @ 6४) ® ;
+(3) Gv) G@) @ Gi
+4) 09) @ Gy) Gi)
+निम्नलिखित कथरनों में से कौन सा कथन एल नीनों
+से सम्बन्धित नहीं है ?
+qQ बह भाणाब गानसुत को ग्रभावित करती है ||
+(2) यह एक संकरी सम जलधारा है।
+(3) यह चक्रवाती मौसम को जन्म देती है |
+(4) यह कभी-कभी द. अमेरिका के पेरू के तट
+के पास चलती है। व
+
+निम्न में से कौन सी नदी का उद्गम भारत में नहीं है ?
+(3) a (2) सतलुज
+(3) चिनाब (4) wat
+
+“भारत बन स्थिति Retd-2027 के अनुसार भारत
+के किस राज्य में इसके भौगोलिक क्षेत्रफल का
+सर्वाधिक प्रतिशत वन आवरण है ?
+
+(Q) अरुणाचल प्रदेश (2) , मिजोरम
+
+(3) सिक्किम (4) मणिपुर
+
+“झरिया कोयला खान' भारत के किस राज्य में
+स्थित है ?
+
+(0) बिहार
+(3) ओडिशा
+
+(2) पश्चिम-बंगाल
+
+(4) झारखंड...
+
+84.
+
+प्छ०
+
+85.
+
+36.
+
+37.
+
+38.
+
+which among the following is the
+largest contributor of Green House
+Gases in 2020?
+
+@) China (2) USA
+(3) India (4) EU-27
+Match the List - I with List - II
+
+‘and select the correct code
+
+showing the height of peak in
+metres :
+List -T
+(Peak)
+Nanda Devi
+Gangotri
+Badrinath
+Kedarnath
+Codes :
+A B
+५ @ Gd
+@ Gi) @ 00 Gi)
+3) Gv) (9 @ Git)
+4 0) @ Gy) Gi)
+Which of the following statements
+is not related to El Nino ?
+(). It affects Indian Monsoon.
+(2) It is a narrow warm ocean
+current.
+(8) It causes cyclones.
+(4) It is sometimes seen in
+S. America near coast of Peru. -
+
+Which of the following river is not
+having origin in India ?
+
+() Jhelam (9) Sutlj ,
+(3) Chenab (4) Ravi
+
+As per India State of Forest Report
+— 2027, which State of India has
+
+List - II
+(eight in Metres)
+@  65i0
+Gi) 6945
+(ii) 787
+Gv) 7788
+
+c D
+
+Gi) Gv)
+Gv) Gi)
+
+* the highest percentage of -forest
+
+cover to its Geographical area ?
+() Arunachal Pradesh
+(2) Mizoram
+
+(3) Sikkim
+
+(4) Manipur
+
+hariya Coal Mine’, is located in
+which State of India ?
+
+(+) Bihar (2) West-Bengal
+(8) Odisha (4) Jharkhand
+
+00
+
+===== SR-34 | PDF PAGE 10 | tesseract-hin+eng | 2186 chars =====
+89.
+
+40.
+
+. 4.
+
+42,
+
+00
+
+“कृषिगत वस्तुओं के न्यूनतम समर्थन मूल्यों
+
+(MSPs) के निर्धारण हेतु कृषिगत लागतों एवं |
+
+कीमतों हेतु आयोग (0५07) कतिपय कारकों पर
+
+विचार करता है | निम्न में से कौन सा उन कारकों
+
+में सम्मिलित नंहीं है ?
+
+Q उत्पादन लागत
+
+(2). घरेलू एवं अन्तर्राष्ट्रीय कीमतें
+
+(3) पिछले तीन वर्षों के न्यूनतम समर्थन मूल्यों
+का औसत
+
+(& माँग-पूर्ति की दशाएँ
+
+“निम्नलिखित कथनों पर विचार कीजिए :
+
+(A) नवीन आर्थिक नीति (992) में निजीकरण
+का मुख्य मार्ग 'विनिवेश' रहा है।
+
+(8) विनिवेश का मुख्य ध्येयं वित्तीय अनुशांसन
+बढ़ाना और आधुनिकीकरण में सहायता
+देना थां |
+
+(3). (8) और (5) दोनों सही हैं।
+
+(2) (A) और (8) दोनों गलत हैं ।
+
+(3) केवल (8) सही है। —
+
+(4) केवल (8) सही है।
+
+निम्न में से कौन सा उद्योग “आठ मूल (कोर)
+उद्योगों के सूचकांक' (आई.सी.आई-) में
+सम्मिलित नहीं है ?
+
+(7) खाद
+
+(9) कोयला
+
+(3) dire
+
+(4) होटल एवं परिवहन
+
+निम्न में से कौन सी वस्तु का भारत द्वारा निर्यात
+fara निर्यातों के हिस्से के wr में वर्ष. 208 में
+सर्वाधिक रहा ?
+
+(0) बुना हुआ सूती कपड़ा
+
+(9) मसाले «» I}
+
+(3) चावल
+
+y
+
+(4) मोती, बहुमूल्य एबं अर्द्धमूल्यवान पत्थर «
+
+to
+
+39;
+
+40.
+
+4l,
+
+42,
+
+4)
+
+‘Commission for Agricultural, Costs
+and. Prices’ (CACP), while
+recommending Minimum Support
+Prices (MSPs) of agricultural crops,
+considers a few factors. Which of the
+
+following is not among.those factors ?
+(0). Cost of Production
+
+(2) Domestic and International
+: Prices
+
+(8) Average of previous three years’
+
+minimum support prices
+
+(4) Demand-supply conditions
+Consider the following statements :
+(A) Disinvestment, has been the
+main route of Privatization in
+the New ‘Economic Policy
+(99%)
+
+The main objective of
+disinvestment was to increase
+financial discipline and help
+in modernization,
+
+Choose the correct option +
+
+(0) Both (A) and (8) are correct.
+
+(2) Both (A) and (8) are incorrect,
+
+(8) Only (A) is correct.
+
+(4) Only (8) is correct.
+
+Which of the following industry is
+not included in. the ‘Index of Eight
+
+(8)
+
+Core Industries’ (ICI ?
+
+(.) Fertilizers
+
+(2) Coal
+
+(8) Cement
+
+(4) Hotel and Transportation
+
+Which of the following commodity,
+exported by India, registered
+highest share in world exports in
+year 208?
+(+). Woven cotton fabrics
+(2) Spices
+(8) Rice
+
+Pearls, precious and semi-
+«precious stones
+
+“oO
+
+===== SR-34 | PDF PAGE 11 | tesseract-hin+eng | 2617 chars =====
+E =
+
+44,
+
+45.
+
+(2)
+
+46.
+
+भारत के सेवा क्षेत्र के बारे में निम्म|कित कथनों पर
+
+विचार करे, सही विकल्प चुनें
+
+A. भारत af 2020 में दस सर्वाधिक dar
+निर्यातक देशों में सम्मिलित है ।
+
+B. af 2020-27 में सेबा क्षेत्र भारत में आने
+वाले विदेशी प्रत्यक्ष विनियोग का सर्वाधिक
+प्राप्तकर्ता है।
+
+0. कोविड के कारण, सेवा क्षेत्र का भारत के
+सकल- मूल्य संवर्धन (GVA) में हिस्सा वर्ष
+9020-%&/ में 60 प्रतिशत से नीचे गिर गया |
+
+Q सभी सही हैं ।
+
+(2) 8 और 8 सही हैं।
+
+(3) ४ और 0 सही हैं।
+
+(4) 8 और 0 सही हैं।
+
+निम्नलिखित में से किस अधिनियम द्वारा पहली
+
+बार गवर्नर जनरल को अध्यादेश (आर्डिनिन्स) जारी
+
+करने की असाधारण शक्ति प्रदान की गई ?
+
+(३) भारतीय परिषद अधिनियम, i967
+
+(2) भारतीय परिषद्‌ अधिनियम, i892
+
+(3) भारतीय परिषद्‌ अधिनियम,,909
+
+(४) भारत शासन अधिनियम, 99
+
+निम्नलिखित में से कौन सा भारतीय शासन
+अधिनियम, 979 के संबंध में न्रुटिपूर्ण कथन है ?
+(7) पहली बार एक द्विसदनात्मक विधानमंडल |
+की स्थापना की गई। |
+इंग्लैण्ड में भारत के लिए एक हाई कमिश्नर |
+की नियुक्ति का प्रावधान किया गया | :
+केन्द्रीय विधानमंडल में गैर-सरकारी |
+निर्बाचितं सदस्यों का बहुमत कर दिया गया |
+गवर्नर जनरलं को विधानमण्डल के प्रति
+उत्तरदायी बनाया गया |
+
+भारतीय wea _ अधिनियम, 935 की
+निम्नलिखित में से कौन सी धारा के अंतर्गत गवर्नर |
+
+(8)
+
+(4)
+
+जनरल आपात की उद्घोंषणा कर सक़ता था १? |
+(0) धास 4 (2) धायाग02 |; |
+(3) घारा/96.. (4 धारा204 |
+
+a4
+
+43. Considering
+
+the _ following
+I statements about the service sector
+of India, choose the correct option.
+A. India is among top ten services
+exporter countries in 2020.
+‘Services sector is the largest
+recipient of FDI inflows in
+India in 2020-2I. 2
+Due to COVID, services sector’:
+share in India’s GVA declined
+below 50 percent in 2020-2.
+(.. All are correct. ,
+
+(2) Aand Bare correct.
+
+ty (8) AandC are correct.
+
+\!
+
+(4) Band C are correct.
+
+|
+
+a4. By which of the following Acts, for
+the first time, the Governor
+
+General was given extraordinary
+
+power to issue ordinances ?
+
+() Indian Councils Act, 864
+
+(2) Indian Councils Act, 892
+
+(8) Indian Councils Act, 909
+
+(4) Government of India Act, 99°
+
+(45. Which of the following is an
+
+incorrect statement regarding the
+Government of India Act, 99 ?
+(7). ‘For the first time a bicameral
+Legislature was established.
+(2) Provision was made for the
+‘appointment. of a High
+Commissioner for India in
+England. c है
+Non-Official elected members
+became the majority in the
+Central Legislature.
+The Governor General. was
+made responsible to the
+Legislature.
+
+Under which of thé following
+Sections of the Government of
+India Act, 935 the Governor
+General could issue a Proclamation
+of Emergency ?
+
+(0) Section 4l (2) Section 02
+» (8) Section i26 (4) Section .204
+
+00
+
+(8).
+
+4
+
+46.
+
+===== SR-34 | PDF PAGE 12 | tesseract-hin+eng | 2602 chars =====
+47. कांग्रेस के किस अधिवेशन में कार्य समिति को
+
+सविन्नय अवज्ञा आंदोलन आरम्भ करने के लिए |
+
+प्राधिकृत किया गया ?
+(7). नागपुर (2) मद्रास
+(3) लाहौर (4) लखनऊ
+48. 4-5 अगस्त, 947 की मध्य रात्रि को
+संविधान सभा द्वारा सत्ता ग्रहण करने के प्रस्ताव की
+
+स्वीकृति के बाद संविधान सभा को राष्ट्रीय झंडा |
+
+किसने भेंट किया था ?
+(7) सरोजिनी नायडू
+(2) सुचेता कृपलानी.
+(3) राजकुमारी अमृत कौर
+(4) हंसा मेहता
+
+49. निम्नलिखित में से सर्वोच्च न्यायालय ने किस बाद में
+
+कहा कि "राष्ट्रीय ध्वज को लहराने का अधिकार'
+
+अनुच्छेद 9()() के अधीन मूल अधिकार है 7
+
+(3) इन्द्रा साहनी बनाम भारत संघ (2000)
+
+(2) भारत संघ बनाम नवीन जिंदल (2004)
+
+(3) मिनर्वा fice बनाम भारत संघ (980)
+
+” (4) -वामन राव-बनाम भारत संघ (982)
+
+50. राज्य की नीति के निदेशक oat के संबंध में
+निम्नलिखित कथनों पर बिचार कीजिए :
+
+lL अनुच्छेद 38 के अनुसार, राज्य लोक
+कल्याण की अभिवृद्धि के लिए सामाजिक
+व्यवस्थाबनाएगा।
+
+a IL अनुच्छेद 39 के, के अनुसार राज्य, देश के
+an 'पर्यावरण के संरक्षण एवं संवर्धन का और बन
+] तथा:वन्य जीवों की रक्षा करने का प्रयास करेगा |
+
+पा, अनुच्छेद 57(कं) करें अनुसार, राज्य.
+
+अंतर्राष्ट्रीय शांति और सुरक्षा की अभिवृद्धि
+'का प्रयास करेगा ।
+निम्नलिखित में से सही उत्तर का चयन कीजिए :
+
+GQ) केवल ] सत्य है |
+
+(2) केवल गाए सत्य है।
+
+(3) ॥वथा पा दोनों सत्य हैं।
+
+(4 तथा गा दोनों सत्य हैं ।
+
+00
+
+|
+
+व
+
+47.
+
+48.
+
+.| 49,
+
+| 50.
+
+At which S session was the
+working committee authorised to
+
+launch a program of Civil
+Disobedience ?
+
+(7) Nagpur (2) Madras
+(8) Lahore (4) Lucknow
+
+Who presented the national flag-to
+the Constituent Assembly on the’
+midnight of 4-5 August, 947 after
+the Constituent Assembly accepted
+the proposal to assume power ?
+
+(+) Sarojini Naidu
+
+(2) Sucheta Kripalani
+
+(3) Rajkumari Amrit Kaur
+
+(4) Hansa Mehta a
+
+In which of the following case the
+
+Supreme Court held that the ‘Right
+
+to Fly the National Flag’ is a
+
+Fundamental Right under Article
+
+9()(a) ?
+
+(+) Indra Sawhney Vs. Union of
+India (2000)
+
+(2) Union of India Vs.
+Jindal (2004)
+
+(9)
+
+(4)
+
+Naveen
+
+Minerva Mills Vs. Union of
+India (980)
+Vaman Rao Vs.
+India (987)
+
+Consider the following’ statements
+
+regarding Directive Principles of
+
+State Policy :
+
+I. According to Article 38, State
+to sectire a social order for the
+promotion of welfare of the
+
+people.
+
+According to Article 895, the
+State shall endeavour to
+protect and ‘improve the
+environment and to safeguard
+the forests and wild life of the
+country.
+
+According to Article 5i(a), the
+State shall endeavour to
+promote international peace
+and security. ~
+
+Union of
+
+I.
+
+- Select the correct answer among
+
+the following
+
+(0) Only Lis true.
+
+@ Only IITistrue. ~~
+3) Iand II both are true.
+
+(4 and HI both are true..
+
+a
+
+===== SR-34 | PDF PAGE 13 | tesseract-hin+eng | 2336 chars =====
+हु बट
+॥
+'54. निम्नलिखित में से किस अनुच्छेद में यह उल्लेख | 87. Ih as of te following Avice of
+“जब लोव e Indian Constitution, it has
+किया गया है कि, “जब लोक सभा wai नहीं।है been mentioned that “for the
+तब राज्य की संचित निधि में से व्यय के लिए, President to authorise when the
+संसद की मंजूरी लंबित रहने तक ऐसे व्यय को House of the People मत not 2
+क्षमता होगी” ?' session expenditure m. ie
+पु प्राधिकृत करने की राष्ट्रपति को होगी” ? Consolidated Fund of the State
+() Base 356()—) pending the sanction of. such
+(2) अनुच्छेद 85607) (ख) ’ expenditure by Parliament” ?
+(0) Article 356 ()(a)
+(9) अनुच्छेद 357) (2) Article 356 (0)
+36060) (७) | (3) Article 357 (१०
+(9. अनुच्छेद 3600)08) ; (4) Article 360 0१0)
+52. निम्नलिखित 'कथनों पर विचार कीजिए : ‘ 52. Consider the following statements :
+I. According to Article 74(2), the
+s अनुच्छेद 7402) के SRR, इस wera question whether any, and if
+किसी eel में जाँच नहीं की जाएगी so what, advice was tendered
+कि क्या मंत्रियों ने राष्ट्रपति को कोई सलाह by Ministers to the President
+दी, और यदि दी तो क्या दी । suet Re be inquired into in
+“TL अनुच्छेद 75(2) के अनुसार, मंत्री, It, According to Article 7502),
+राष्ट्रपति के प्रसादपयंत अपने पद धारण The Ministers shall hold office
+करेंगे। during ths pleasure of the
+मंत्रिमण्डल i resident.
+गा. अनुच्छेद 75(8) के अनुसार, मंत्रिमण्डल गा, According to Article 75(3),
+लोक सभा के प्रति सामूहिक रूप से Cabinet shall be collectively
+उत्तरदायी होगी। responsible te the House of
+उत्तरदा the People.
+निम्नलिखित में से सही उत्तर का चयन कीजिए : रहकर the correct answer among
+॥ the following :
+(0). केवल पा सत्य है। a Q) Only ITis true.
+(2) lamritetaaé! (2) Land II both are true.
+(8) IL and III both are true.
+@) Wen I eae | G@) I, Tand गा शा are true.
+4 Liwiiatadé । : ह
+हा | 53. By which of the following
+58. निम्नलिखित में से किस संविधान संशोधन Constitutional pe peer
+अधिनियम द्वारा “सहकारी समितियों” की स्थापना | Societies” was inserted as
+'को मूल अधिकार के रूप में अन्तःस्थापित किया Fundamental Right ?
+गया ? | (0). 88% Constitutional
+हवें संविधान संशोधन Amendment Act
+Q) 88वें संविधान संशोधन अधिनियम द्वारा (2) 89% Constitutional
+(2) sod संविधान संशोधन अंधिनियम द्वारा कि ७ Gu oe
+(3) 97a संविधान संशोधन अधिनियम द्वारा Amendment Act
+संविधान संशोधन द्वारा (4) 98% Constitutional
+(4) 98वें संविधान संशोधन अधिनियम द्वारा जाल Aut
+a 43 00
+me लननूनून्ललइलूतत%७७७७७७७७७७क
+
+===== SR-34 | PDF PAGE 14 | tesseract-hin+eng | 1779 chars =====
+54.
+
+85.
+
+"दल परिवर्तन के आधार पर fede के बारे में
+
++
+
+प्रश्नों का विनिश्चय का प्रावधान भारतीय संविधान
+की दसंबी अनुसूची के निम्नलिखित में से किस
+पैरा में उल्लेखित है ?
+
+Q) पैरा
+(9) पैरा4
+(8) पैरा5
+(4) पैरा 6
+
+निम्नलिखित में से कौन सा मूल कर्त्तव्य भारतीय
+संविधान में अक्षेरशः उल्लेखित नहीं है ?
+
+Q) हमारी सामासिक संस्कृति की मौरवशांली
+परम्परा का महत्त्व समझें और उसका
+परिरक्षण करें |
+
+(9) सार्वजनिक सम्पत्ति को सुरक्षित रखें और
+हिंसा से दूर रहें ।
+
+(3) विधि द्वारा स्थापित नियमों की पालना
+करना |
+
+(4) देश की रक्षा करें और आह्वान किए जाने पर
+राष्ट्र की सेवा करें।
+
+“पंचशील” के संबंध में निम्नलिखित में से कौन | 58
+
+सा कथन सही नहीं है ? |
+
+(0) प्रादेशिक अखण्डता और 'प्रभुंवा के प्रति
+पारस्परिक सम्मान की भावना |
+
+(2) किसी पर आक्रमण न-करना |
+
+(8) दोनों राष्ट्रों द्वार सामूंहिक सुरक्षा की |
+अवधारणा को स्वीकार करना |
+
+(५) एक-दूसरे के आंतरिक मामलों में हस्तक्षेप
+नकला। |
+
+4
+
+In which of the . following
+paragraph of the Tenth Schedule of
+the Indian Constitution, the
+provision of decision on questions
+as to disqualification on ground of
+defection is mentioned ?°
+(0) | Paragraph 2
+
+(2) Paragraph 4
+
+(8) Paragraph 5
+
+(4) Paragraph 6 Ea
+Which of the
+Fundamental Duties is not
+mentioned in the Indian
+Constitution exactly ?
+
+() To value and preserve the
+
+rich heritage of our Composite *
+
+culture. .
+
+(2) To safeguard public property
+and to abjure violence.
+
+(8) To abide by the
+established by law.
+
+(4) To defend the country and
+render national service when
+called upon to do so.
+
+rules
+
+Which of the following statement:is
+not correct regarding the
+“Panchsheel” ?
+
+(7) Mutual respect for each
+
+* others’ territorial integrity
+and sovereignty.
+
+(2) Mutual non-aggression.
+
+(8) Acceptance of the concept of
+collective security by both
+nations.
+
+(4) Mutual non-interference.
+
+following:
+
+===== SR-34 | PDF PAGE 15 | tesseract-hin+eng | 1815 chars =====
+57.
+
+58.
+
+Aa} fa Siti और दिए गए कूट में से
+"सही उत्तर का चयन कीजिए : |
+सूची- ae:
+(विषय) (अध्याय)
+
+A. सुरक्षा परिषद्‌ @'sem-0 |
+
+B. सदस्यता (i) अध्याय-5
+0. Rant का (9) अध्याय-8, |
+
+i
+DA
+
+संयुक्त राष्ट्र संघ के चार्टर के अनुच्छेद में वर्णित || 87.
+
+उद्देश्यों के संबंध में निम्मलिखित कथनों पर विचार
+कीजिए :
+Lo aenisfa शान्ति व सुरक्षा बनाये रखना । |
+
+TL. नागरिकों के समान अधिकार और आत्म- |
+निर्णय के सिद्धांत के लिए आदर की भावना |
+के आधार पर विभिन्‍न राष्ट्रों के बीच
+मित्रतांपूर्ण भावना को मजबूत करना |
+
+TL इसके सभी सदस्य सार्वभौम एवं समान हैं ।
+निम्नलिखित में से सही विकल्प का चयन कीजिए :
+(0) केवल सत्य है।
+
+(2) Twn दोनों सत्य हैं ।
+
+(3) lanl etiaaé |
+
+(4) ३, पर तथा पा सभी सत्य हैं।
+
+यूएनओ के चार्टर के संबंध में ger का | 58.
+
+शांतिपूर्ण निपटारा
+
+9. आर्थिक. और (iv) अध्याय-2 |
+सामाजिक परिषद्‌ ॥
+
+कूटः ।
+A 8 COD i
+
+0) @ 6९ @) @
+
+® di) (0 @ @
+
+@ 6९ @ @ (#) i
+
+® 0) 60 @ Gi
+
+las
+
+B.
+C. Pacific
+
+6
+
+With reference to the objectives
+
+mentioned in Article of the
+
+charter of the United Nations,
+consider the following statements :
+
+I To maintain international
+peace and security.
+
+Il. To develop friendly relations
+among nations based on
+respect for the principle of
+equal rights and
+self-determination of peoples.
+
+गा, Its all members are sovereign
+and equal.
+
+Select the correct answer among
+
+the following :
+
+(Only Tis true.
+
+(2) Tand II both are true,
+
+(8) Iand III both are true.
+
+(4) I, Il and III all are true. *
+
+Match List — I with List - II with
+respect to the charter of UNO
+and select the correct answer by
+using the codes given below :,
+
+List -I List - II
+(Subject) (Chapter)
+A. The Security (i) Chapter-0
+Council
+. Membership (ii) Chapter-6
+Gii) Chapter-6
+
+Settlement of
+Disputes
+D. The
+Economic’
+* and Social
+Council
+Codes :
+A B C D
+0) @ 69) Gi) @
+७) Gi) 6० @ @
+@ 00 @ @ Gi)
+® @ (60 (0) 6४)
+
+Gv) Chapter-2
+
+===== SR-34 | PDF PAGE 16 | tesseract-hin+eng | 2460 chars =====
+59. शिक्षा मनोविज्ञान, मनोविज्ञान के किस पक्ष से | 59.
+
+60.
+
+63.
+
+62,
+
+63.
+
+64.
+
+* को एक निश्चित समय के पश्चात्‌ पुनर्बलन प्रदान |
+
+00
+
+संबंधित एक शाखा है ?
+
+(0) सैद्धांतिक.(शुद्ध) मनोविज्ञान
+
+-(9) आधारभूत IR,
+
+(8) उपचारात्मक (चिकित्सात्मक) मनोविज्ञान
+(4) व्यवहारात्मक मनोविज्ञान
+
+“शैक्षिक मनोविज्ञान किसी व्यक्ति के जन्म से
+लेकर .बृद्धावस्था,तक॑ के सीखने के अनुभवों का
+वर्णन और व्याख्या करता i” यह परिभाषा
+किसके द्वारा दी गई,?
+
+Q) स्कीनर (9) क्रोंएण्डक्रो
+
+(3) ta (4) wee / +|
+
+fred के अनुसार, मौजूदा संज्ञानात्मक संरचना में
+नवीन सूचना को सम्मिलित करना कहलाता है -
+
+(3) =r (9) आत्मसात्केरण
+(3) wR (4) संतुलनीकरण
+“विकास अनुद्दैर््य दिशा (ic सेःपैर की ओर) का
+
+अनुसरण करता है ।” बिकास का यह सिद्धांत
+क्या कहलाता है?
+
+(0) मस्तकाधोमुंखी (सिफैलों-कॉडलं).
+
+(9) केन्द्र से परिधि (प्रॉक्सीमॉडिस्टल)
+
+(8) वर्तुलांकार (स्पॉइरल)
+
+(4) Yee (लीनियर)
+
+'कोहलबर्ग के सिद्धान्त के अनुसार, “व्यक्तिगत
+आवश्यकताएँ एबं दूसरों के नियम सही और गलत
+का निर्धारण करते हैं”, यह नैतिक विकास के किस
+स्तर का प्रतिनिधित्व करते हैं ?
+
+Q पूर्ब-परम्परागत |
+(2) परम्परागत
+
+(3) - WaT,
+(4) औपचारिक परम्परागत
+
+॥
+स्कीनर के संक्रिया अनुकूलन सिद्धान्त के |
+अन्तर्गत, किस पुनर्बलन अनुसूची में अधिगमकर्ता |
+
+|
+
+किया जाता है ?
+® FW “
+(3) परिवर्तनशील
+
+(2) निश्चित अंतगल
+
+76
+
+60.
+
+63.
+
+62.
+
+63.
+
+64,
+
+(4) निश्चित अनुपात |
+
+* theory
+
+Psychology is a
+
+Educational
+
+branch, related with. which aspect
+of Psychology ?
+
+(7) Pure Psychology
+
+(2) Basie Psychology
+(8) Clinical Psychology
+(4) Applied Psychology
+
+“fiducational Psychology describes
+and explains the learning
+
+-experiences of an individual from
+
+birth through old age’ This
+definition was given by whom ?
+
+() Skinner
+
+(9) Crow-and Crow
+
+(8) Peel
+
+(4) Crowder
+
+According to Piaget, the
+incorporation of new information
+into existing cognitive structure is
+known as—
+
+(7) Schema
+
+(2) Assimilation
+
+(8) Accommodation
+
+(4) Equilibration
+
+Development follows, the
+longitudinal direction (from head
+to toe). What is this principle of -
+develo ment called ?
+
+(9) Cephalo — Caudal
+
+(2) Proximodistal
+
+(8) Spiral
+
+(4) Linear
+
+According to Kohlberg’s theory,
+
+“personal needs and oth ers’ rules
+determine right and -wrong”,
+represent which level of moral
+development ?
+
+l) Pre-conventional
+
+2) Conventional
+
+(3) Post-conventional
+(4) Formal conventional
+
+Under operational conditioning
+of Skinner in which
+reinforcement _ schedule, _ the
+reinforcement given to the learner
+after a fixed time ?
+
+(7) Continuous
+
+(2) Fixed interval
+
+(3) Variable
+
+(4) Fixed Ratio,
+
+===== SR-34 | PDF PAGE 17 | tesseract-hin+eng | 2011 chars =====
+65.
+
+66.
+
+67.
+
+68,
+
+69,
+
+निम्नलिखित में से कौन सा कथन अधिगम हेतु
+
+सही नहीं है ?
+
+(0) अधिगम उद्देश्यपूर्ण एवं लक्ष्य निर्देशित होता
+है।
+
+(9) अधिगम समायोजन में सहायक है। ।
+
+(8) अधिगम अस्थानान्तरणीय है। |
+
+(4) अधिगम में अनुभवों का पुनर्गठन शामिल है |
+
+निम्नलिखित में से कौन सा क्रियाप्रसूत अनुकूलन
+में प्रयुक्त तंत्र है ?
+
+(7) स्कैफफोल्डिंग (2) रूपण' (शेपिंग)
+(3) धारण (4) set
+निम्नलिखित में से कौन सी व्यक्तित्व आंकलन की
+प्रक्षेपी विधियाँ हैं ?
+
+(४). वाक्य पूर्ति :
+(9). समाजमिति |
+© शब्द साहचर्य
+
+(9) क्रम निर्धारण मापनी
+
+सही कूट का चयन कीजिए :
+
+कूटः |
+
+(0) @FO @ ७), (० एवं (0)
+(9) ७) (0) एवं (0 (५ (०) एवं (0)
+
+जब एक व्यक्ति द्वारा अपने कार्य या व्यवहार को
+किसी afer का सहारा लेकर उचित सिद्ध करने
+का प्रयास किया जाता है, तो यह रक्षात्मक युक्ति |
+क्या कहलाती है ? |
+() तर्क््संगतीकरण (9) प्रतिक्रिया निर्माण
+(8) प्रतिगमन (4) उदात्तीकरण
+
+ऑलपोर्ट के अनुसार, व्यक्तित्व गत्यात्मक संगठन
+है-
+
+() सामाजिक तंत्र का ,
+
+(9) Aides तंत्र का
+
+(3) मनोवैज्ञानिक तंत्र का |
+4) दैहिक तंत्र का \ |
+
+7
+
+|
+|
+|
+|
+
+65:
+
+66.
+
+67.
+
+68.
+
+69,
+
+49
+
+Which one
+
+statement is
+
+learning ?
+
+(0) Learning is purposive and
+goal directed. के
+
+(2) Learning helps in adjustment.
+
+(8) Learning is non-transferable,
+
+(4) Learning involves
+reconstruction of experiences.
+
+of the following
+not correct for
+
+Which of the following is a
+mechanism used in operant
+conditioning ?
+
+(7) Scaffolding (2) Shaping
+(8) Retention (4) Incubation
+
+Which’ of the following are
+projective methods of personality ?
+(a) Sentence Completion
+
+(b) Sociometry
+
+(©) Word Association
+
+(d) RatingScale —~
+
+Select the correct code :
+
+Codes:
+
+@ @and@
+
+(2) (a), (० and @)
+
+(3) (७), (0) and (०)
+
+(4) (0) and @)
+
+When a person tries to justify his
+work or behaviour by resorting to
+some strategy, then what is this
+defence mechanism called ?
+
+(7) Rationalization
+
+(2) Reaction formation
+
+(8) Regression
+
+(4) Sublimation
+
+According to Allport, personality is
+the dynamic organization of —
+(7) Social System
+(2) Psycho-physical System
+(8) Psychological System
+(4) Physical System
+00
+
+===== SR-34 | PDF PAGE 18 | tesseract-hin+eng | 1847 chars =====
+70. निम्नलिखित में से कौन सा गिलफोर्ड द्वारा
+
+प्र
+
+72.
+
+ग्रतिपादित बुद्धि के 'त्रिआयामी fra’ की
+
+'विमाओं और उसके तत्त्वों का सही मिलान नहीं है ?
+'विमाएँ wa
+
+(0) विषयवस्तु प्रतीक
+
+(2) संक्रिया मूल्यांकन
+
+(3) उत्पाद अर्थगत
+
+(4) संक्रिया संज्ञान
+
+निम्नलिखित में से कौन सा एक सामूहिक शाब्दिक
+
+बुद्धि परीक्षण का-उदाहरण है ?
+
+. (0) आर्मी बीटा परीक्षण
+
+(9) रेवेन्स प्रोग्रेसिव मैट्रिसेस परीक्षण
+(3) आर्मी अल्फा परीक्षण
+(4) वेश्लर बैलेब्यू बुद्धि परीक्षण
+
+निम्नलिखित 'में से कौन at बाकर मेहदी
+सर्जनात्मकता परीक्षण का एक उप-परीक्षण नहीं
+है?
+
+QQ), परिणाम परीक्षण
+
+Ere (2) अप्रचलित उपयोग परीक्षण
+
+73.
+
+“4,
+
+* अभिमप्नेर्कों की विशेषता नहीं है ? ,
+
+. (0) अन्तर्जात ' “(छ”/सार्वभौमिक
+(3) जन्मजात (4) अर्जित
+निम्नलिखित में से कौन सा तत्त्व अभिग्रेरणा चक्र' | 74.
+से संबंधित नहीं है ? .
+() | अन्तर्नोद (2) आवश्यकता
+(3) संबेग (४) प्रोत्साहन
+
+00.
+
+(83) पूछना और अनुमान लंगाना प्रीक्षण
+(4) नवीन संबंध परीक्षण
+
+निम्नलिखित में से क़ौन सी एक प्राथमिक
+
+70.
+
+TL.
+
+72.
+
+73.
+
+‘Which of: the following is not a
+correct. matching of — the
+dimensions and its elements of
+the ‘Tridimensional Theory’ of
+
+intelligence, propounded: by
+Guilford,?
+Dimensions Elements
+
+(2) Content Symbol
+
+(2) Operation Evaluation
+
+(8) ‘Product Semantic ,
+
+(4) Operation Cognition
+
+Which of the following is an
+
+example of group verbal
+
+intelligence test ?
+
+(2) Army beta test
+
+(2) Raven’s progressive matrices
+test
+
+(8) Army alpha test
+
+(4) Wechsler Bellevue
+intelligence test
+
+Which of the following is not a sub-
+test of Bager Mehdi’s Creativity
+Test ?
+
+(7) Consequence Test
+
+(2) Unusual Uses Test.
+
+(8) Ask and Guess Test
+
+(4) New Relationship Test
+
+Which of the following is not a
+characteristics of primary motive ?
+() Innate (2) - Universal
+(8) Inborn (4) Acquired
+
+Which of the following component
+is not related with the ‘Motivation
+Cycle’?
+
+(2) Drive
+(8) Emotion
+
+(2) Need
++ (4) Incentive
+
+===== SR-34 | PDF PAGE 19 | tesseract-hin+eng | 1950 chars =====
+75. “एक बालक की गणित विषय में. उपलब्धि उच्च | 75. ‘A child has high level of
+
+स्तर की, खेलों teh ster स्तर की तथा achievement in Matheniatics,
+
+सर्जनात्मकता निम्न स्तर की है। | average level of interest in sports
+| and low level of creativity’.
+
+यह एक उदाहरण है- | This is an example of —
+
+(Q) अपेक्षित बैयक्तिक भिन्‍नताओं का (3). Expected Individual
+
+(2) अन्तर्बैयक्तिक भिन्‍नताओं का पि Differences
+
+(2) Inter Individual Differences
+(8) Intra Individual Differences *
+i (4) Common Individual
+X Differences
+76, “वर्ग त्वरण' किस प्रकार के विशिष्ट आवश्यकता .
+बाले बालकों के शैक्षिक विकंस हेंतु.एक उपाय है. हे 76. ‘Grade Accleration’ is a measure
+
+(3) अन्तःबैयक्तिक भिन्‍नताओं का i
+(७) सामान्यवैयक्तिकभिनताओंका
+
+for educational development of
+() प्रतिभाशाली hi दर : है
+. which type of children with special
+(2) धीमी गति से सीखने वाले | needs ? °
+(3) अपचारी ॥ (0). Gifted
+(4) अधिगम असमर्थ (निर्योग्य) i @) Slow learner
+(8) Delinquent EE
+77. कौन सा कथन 'अभिवृत्ति' के संबंध में सही नहीं है | ही “Learning disabled =
+(0) अभिवृत्ति किसी व्यक्ति, वस्तु अथवा 77. Which statement is not correct
+घटना के प्रति: अनुक्रिया की मानसिक regarding ‘Attitude’ ? मय
+तत्परता है। ॥| (.) Attitude is a mental readiness
+(9) अभिवृत्तियों में अभिग्रेरणात्मक विशेषता to respond towards any
+पाई जाती है। q person, object or event.
+} (2) Attitudes have motivational
+(3) अभिवृत्ति अंतर्जात होती है l hd characteristic.
+(4) अभिवृत्ति में संज्ञांनात्मक, wearers a (8) Attitude is innate.
+व्यवहारात्मक घटक होते हैं | | | (4 - Attitude . has cognitive,
+
+4 affective and behavioural
+78. डिफ्रेंशियल wigs te (डी.ए.टी.) में components.
+
+निम्नलिखित में से किसके अतिरिक्त हि 78. The ~ Differential Aptitude Test
+
+उप-मापनियाँ सम्मिलित हैं 2 j @AT) includes all the sub-scales
+
+Q) आंकिक क्षमता i except which one of the following ?
+(2) arabada ' (9). Numerical ability दि हु
+
+(8) Picture construction
+
+(4) Language usage
+
+a
+(8) चित्र निर्माण I | (2) Abstract reasoning
+(4) भाषा उपयोग | -
+
+00
+
+===== SR-34 | PDF PAGE 20 | tesseract-hin+eng | 1896 chars =====
+79.
+
+0)
+
+gl.
+
+00
+
+afer (भौतिक आकृति) को तालिका-]त्‌
+(स्थान) से सुमेलित कीजिए तथा नीचें दिए गए
+कूट में से सही उत्तर चयनित कीजिए :
+
+तालिका-. तालिकाना *
+(भौतिक आकृति) (स्थान)
+A. जयगढ़ (6) sare झील के
+
+: हे पूर्वी भाग
+
+8. त्रिकूट पहाड़ी Gi) सीकर
+0. लसाडियाका (07) जयपुर
+
+पंठार
+0. रघुनाथगढ़
+कूटः
+A B ९ D
+@ Gi) @ Gy)
+2 (0४) @ @ GH
+3) Gi) @) @ 09
+4 G 00) (0४) (0)
+
+(iv) जैसलमेर
+
+. राजस्थान में जनवरी में . न्यूनतम तापमान
+
+निम्नलिखित में से किस जिले में अंकित किया
+
+mre’? *
+
+(0) जैसलमेर जिले में (2) पाली जिले में
+(3) गंगानगर जिले में (4) भीलवाड़ा जिले में
+
+तालिका-] में दिये गये राजस्थान की नदियों के साथ
+तालिका-ा में वर्णित (उनके उद्गम स्थल) को
+सुमेलित करते हुए सही कूट को चयनित कीजिए :
+तालिका- alee -
+(नवियाँ) (उद्गम स्थल)
+AR 0) खमनोर की पहाड़ियाँ
+Bowe (9 जानापाब की पहाड़ियाँ
+0. चम्बल (97) मेहन्दझील
+
+D. बनास Gv) शिवालिक की पहाड़ियाँ
+A BCD
+
+@ G) Gi) Gy)
+
+@) (४ @ Gi)
+
+6) Gy) @ Gi)
+
+@) (४) (9) 0)
+
+(0)
+(2)
+(3)
+4
+
+79.
+
+(Physiographic
+
+A.
+
+vy
+
+80.
+
+84.
+
+B. Mahi
+
+(Rivers)
+A. GHaggar (i)
+
+Match  List-I © @hysiographic
+features) with List-II (Places) and
+select the correct answer from the
+codes given below :
+List । List - If
+(Places)
+features)
+Jaigarh ” i) East of Jaisamand
+. Lake
+
+(ii) Sikar
+
+Gi) Jaipur
+
+Trikut Hill
+Plateau of
+Lasadia .
+Raghunath Garh (iv) Jaisalmer
+Codes:
+
+A 8 0 D
+(0 @ & @ (४)
+(2) 060 @ @ G
+(3) Gi) 6० (6) 07)
+(4. (9) 690) (9) @
+
+In Rajasthan, lowest temperature
+in January is recorded in which of
+the following district ?
+
+(॥) . Jaisalmer district
+
+(2) ” Pali district
+
+(8) Ganganagar district
+
+(4) Bhilwara district ~
+
+Match the List —I of the rivers of
+Rajasthan with the List - I
+(Places of Origin) and choose the
+correct code from the codes given
+below :
+List -I List - II
+(Place of Origin)
+Hills of
+Khamnor
+
+- (i) Hills of Janapao
+
+C. Chambal (ii) Mehand Lake
+
+D. Banas
+
+Gy). Hills of Shivalik
+Codes :
+
+; A B 0 D
+@Q (४ @ GG) ऐश
+(2) Gv) @ @ Gi
+५७) G@) @ @ Gd)
+4) Gy) Gi) @ 0)
+
+===== SR-34 | PDF PAGE 21 | tesseract-hin+eng | 1846 chars =====
+EE
+
+83.
+
+84,
+
+85.
+
+86.
+
+87.
+
+निम्नलिखित जिलों में से किन जिलों में शुष्क
+सागबान वन पाये जाते हैं ?
+
+QQ) पाली एवं जालौर ज़िले
+
+(2) सीकर खबं झुन्झुनूं जिले
+
+(8) चुरूएवं बीकानेर.जिले
+
+(4) डूँगरपुर एवं बाँसवाड़ा जिले
+
+राजस्थान के कौन से जिलों के युग्म में 'बालरा'
+कृषि की जाती है ?
+
+Q) SRR बाँसवाड़ा
+
+(2) गंगानगर एवं हनुमानगढ़ ,
+(8) कोटा एवं बारां :
+
+(4) चुरू एवं सीकर
+
+निम्नलिखित में से कौन सी एक गोवंश नस्ल नहीं है ?
+(0) गिर (2) जमनापुरी
+(8) मेवाती (4) थारपारकर
+
+जनगणना 20 के अनुसार, राजस्थान में कौन से
+जिलों का युग्म, महिला साक्षरता दर में प्रथम एबं
+द्वितीय स्थान रखता है ?
+
+स्थान-ा स्थानना
+(7) कोटा - जयपुर
+(8) जयपुर - FAR
+(3) कोटा... - अजमेर
+(4) कोटा. _- अलवर ॥
+202 की जनगणना के अनुसार, ग्रामीण राजस्थान
+में बच्चों (0-6 वर्ष आयु वर्ग) का लिंगानुपात है -
+(0). 882 (29) 874
+(8) 892 (4) 908
+राजस्थान में सूती ae उद्योग की सर्वप्रथम इकाई
+'किस जगह प्रारम्भ की गई ?
+() जयपुर (2) कोटा
+(8) ब्यावर (4) अलवर |
+
+a
+
+| 86.
+
+82. In which of the following’ districts
+
+Dry Teak forests are‘found ?
+
+@) Pali and Jalore districts
+
+(2) Sikar and Jhunjhunu districts
+
+(8) Churu and Bikaner districts
+
+(4) Dungarpur and Banswara
+districts
+
+In which pair of districts of
+Rajasthan ‘Walra’ agriculture is
+practised ? हूं *
+
+(9) Dungarpur and Banswara
+
+(2) Ganganagar & Hanumangarh
+(8) Kota and Baran
+
+(4 ~~ Churu_and Sikar
+
+Which one of the following is not a
+cattle breed ?
+@) Gir
+
+(3) Mewati (4) Tharparker’
+
+Which pair of districts. given below
+is ranked first and second in
+female literacy rate, as per census
+
+20]7 in Rajasthan ?
+
+Rank-I  Rank-TII"
+(7) Kota -  daipur
+(2) Jaipur — “Alwar
+(8) Kota — Ajmer
+(4) Kota -. Alwar
+
+As per census.20, child sex ratio
+(0-6 years age) in rural Rajasthan
+is—
+
+(I) 882
+(3) 892
+
+(Q) 874
+(4. 903
+
+At which place first otto textile
+mill of Rajasthan was started ?
+
+(i) Jaipur (2) Kota
+(3) Beawar (4) Alwar
+
+00
+
+(2) *Jamnapuri, .
+
+===== SR-34 | PDF PAGE 22 | tesseract-hin+eng | 1849 chars =====
+88.
+
+89.
+
+90.
+
+OL.
+
+92.
+
+98,
+
+94.
+
+@ बिहार
+
+केवलादेव राष्ट्रीय उद्यान, भरतपुर को किस वर्ष में
+यूनेस्को ने विश्व प्राकृतिक धरोहर घोषित किया ?
+06)  2980 (9) ३98 *
+
+(3) 982 (@  985
+प्रागैतिहासिंक we, जहाँ से भारी मात्रा में ताम्र
+उपकंरण प्राप्त हुए हैं
+
+Q) ae (2) कालीबंगा
+
+“(3) “गणेश्वर (4) तिलबाड़ा
+
+निम्न में से कौन सा पुरावशेष' कालीबंगा से
+सम्बन्धितनहींहै ? -
+
+(0) दुर्गककरण  . (9): शैल चित्र.
+
+(3) अनिवेदी (4) FHS
+
+निम्नलिखित युरातत्त्वविदों में से किसने बैराठ का
+उत्खऩन किया ?
+
+(7) aie, मिश्र
+
+(2) के.एन. पुरी
+
+(8) , डी.आर. साहनी
+
+4 ws. सांकलिया
+
+गुर्जर प्रतिहार शासक मथन देव कहाँ शासन करता
+था?
+
+() Fer
+(8) जालौर
+
+(9) राजोरगढ़
+(4) मेड़ता
+
+88.
+
+89.
+
+90.
+
+9i.
+
+92.
+
+निम्नांकित में से राणा सांगा के समय मालवा का | 98.
+
+शासक कौन था ?
+
+Gy महमूद ख़िलजी I
+
+७) महमूदखिलजीता
+
+(3) . feet “77
+
+(4) मुजफ्फर
+
+आमेर के. राजा मान सिंह 587 से 594 तंक
+'किस प्रांत के सूबेदार थे ?
+
+(0) काबुल - (9) बंगाल
+
+(4) मालवा
+
+a2
+
+} 94,
+
+In which year, Keoladeo National
+Park, Bharatpur was declared as
+World Heritage Site by. UNESCO ?
+(0) 3980 (2) 798॥
+(3) 7982 (4) 985
+
+The Prehistoric site from where
+
+the copper tools have been found in”
+
+huge quantity :
+
+(0) :Bairath (2) Kalibangan
+(8) Ganeshwar (4) Tilwara
+Which . of the following
+archaeological remains .is not
+related to Kalibangan ?
+
+() Fortification.
+
+(2) Rock Painting ~
+
+(8) Fire Altars
+
+(4) Pottery
+
+Who among the - following
+archaeologists excavated Bairath ?
+(0) - V-N. Mishra
+
+(2) KN. Puri-
+
+(3) ‘D.R. Sahani
+
+(4) HD. Sankalia
+
+Where did Gurjar Pratihara ruler
+Mathan Dev Rule? *
+
+(@ Mandore *
+(8) dalore *
+
+(2) -Rajorgarh
+(4) Merta’
+
+Who among the following was the
+ruler of Malwa during the time of
+Rana Sanga.?
+
+(0) Mahmud Khiljil *
+
+(9) Mahmud Khiljill .
+
+(3) Medini Rai
+
+(4) Muzaffar
+
+Raja Man Singh of Amer was the
+subedar of which province from
+587 to 594 ?
+(५) Kabul
+(8) Bihar
+
+(2) Bengal
+‘® Malwa
+a
+
+===== SR-34 | PDF PAGE 23 | tesseract-hin+eng | 1929 chars =====
+95.
+
+96.
+
+97.
+
+98.
+
+99.
+
+00.
+
+हल्दीघाटी के युद्ध को “गोगुन्दा का युद्ध' किसने | 95.
+कहा है ? |]
+(7) अबुल फज़ल
+
+(2) कर्नल जैम्स टॉड ॥|
+
+(3) निजामुद्दीन अहमद
+
+(4) अब्दुल कादिर बदायूंनी ।
+
+: 96.
+निम्नलिखित चौहान शासकों को कालक्रमानुसार
+व्यवस्थित कीजिए तथा सही कूट का चयन
+कीजिए :
+
+6) are @) gt |
+(9) RAEI 69) पृथ्बीराज-ा
+Re:
+Q @, G), Gi, Gv)
+@) Gv), Gi), (0), @ |
+@) Gv), @, Gi), ii)
+(4) (9), Gi), 6४), @ | 97.
+857 की क्रान्ति के समय कोटा का पोलिटिकल।
+एजेण्ट कौन धा ?
+(0) मॉरिसन (2) मेजर बर्टन |
+(3) विलियम ईडन (4) मैक मेसन ॥ 98
+१887,की क्रांति के समय निम्नांकित में से कौन
+टोंक का नवाब था ?
+GQ) सिराजुदुदौला (2) मीर आलम
+(3) wieder (4) जहानखाँ
+Reese का प्रथय चांसतर कौन था १. | 99.
+(7) राब उम्मेद सिंह दि
+(2) महाराजा गंगा सिंह |
+(3) महाराजा फतेह सिंह ।
+(4) महाराजा सुमेर सिंह
+\200.
+निम्नांकित में से बिजौलिया आंदोलन के समय |,
+'बिजौलिया,का ठिकानेदार कौन था ? |
+: (3) भोपालसिंह (2) रावकृष्णसिंह |
+(3) तखतसिंह (4) अमरसिंह I!
+
+॥
+
+23
+
+4
+
+Who coined the term ‘battle of
+Gogunda’ for the battle of
+Haldighati ?
+
+(7) Abul Fazal
+
+(2) Col. James Tod
+
+(8) Nizamuddin Ahmed
+
+(4) Abdul Qadir Badayuni
+Arrange the following Chauhan
+rulers in chronological order and
+choose the correct code :
+
+@ = Chamundaraj
+
+Gi) Durlabhraj— III
+
+(7) Vigraharaj - IIT
+
+Gv) Prithviraj~I
+
+Codes :
+
+@ @, 00) Gi, Gv)
+
+६2) Gv), Gil), Gd, @
+
+3) Gv), @, Gi), Gi)
+
+@ 09, Gi), 0२, @
+
+Who was the political agent of
+Kota during the revolt of 857 ?
+
+() Morrison
+
+(2) Major Burton
+
+(3) William Eden
+
+(4) MacMason
+
+Who among the. following was the
+Nawab of Tonk at the time of the
+revolt of 857 ?
+
+() Sirajuddula
+
+(2) Mir Alam
+
+(8) Vaziruddaula
+
+(4) Jahankhan
+
+Who was the first chancellor of
+‘Narendra Mandal’?
+
+(+) Rao Ummed Singh
+
+(2) Maharaja Ganga Singh
+
+(8) Maharaja Fateh Singh
+
+(4) Maharaja Sumer Singh
+
+Who among the following was the
+Thikanedar of Bijolia during the
+Bijolia Movement ?
+
+(4) Bhopal Singh
+
+(2) Rao Krishna Singh
+
+(8) Takhat Singh
+
+__(4) Amar Singh
+
+00
+
+===== SR-34 | PDF PAGE 24 | tesseract-hin+eng | 38 chars =====
+00
+
+Pome 7 SPACE FOR ROUGH WORK
+
+32 24
