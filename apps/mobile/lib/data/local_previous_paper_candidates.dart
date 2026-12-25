@@ -214,6 +214,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr24_q1_150_candidates.json';
   static const String _sr25GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr25_q1_150_candidates.json';
+  static const String _sr1GkAssetPath =
+      'assets/question_bank/sr1_gk_q1_10_candidates.json';
   static const String _sr3GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr3_q1_40_candidates.json';
   static const String _sr4GkAssetPath =
@@ -1970,6 +1972,16 @@ class LocalPreviousPaperCandidates {
       throw const FormatException('SR-10 GK Q81-Q100 must be Education Psychology, unique Hindi four-option and review-only candidates.');
     }
 
+    final sr1GkRows = await _readSeriesGkAsset(
+      _sr1GkAssetPath,
+      sourceId: 'SR-1',
+      examName: 'RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/1.',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 10,
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29',
+    );
+
     final sr3GkRows = await _readSeriesGkAsset(
       _sr3GkAssetPath,
       sourceId: 'SR-3',
@@ -1987,6 +1999,7 @@ class LocalPreviousPaperCandidates {
 
     final allRows = <LocalPreviousPaperCandidate>[
       ...rows,
+      ...sr1GkRows,
       ...sr3GkRows,
       ...sr4GkRows,
       ...sr9Rows,
