@@ -901,6 +901,10 @@
             {
               "label": "बीकानेर चित्रशैली",
               "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_bikaner_school"
+            },
+            {
+              "label": "नाथद्वारा चित्रशैली",
+              "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_nathdwara_school"
             }
           ]
         },
@@ -1030,6 +1034,10 @@
               "label": "डोळी भूमि एवं धार्मिक अनुदान",
               "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_doli_land",
               "description": "मंदिरों एवं धार्मिक संस्थाओं के निर्वाह हेतु कर-मुक्त डोळी भूमि।"
+            },
+            {
+              "label": "जसनाथी संप्रदाय",
+              "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_jasnathi_sampraday"
             }
           ]
         },
