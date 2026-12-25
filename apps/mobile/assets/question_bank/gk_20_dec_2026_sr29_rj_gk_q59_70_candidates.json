@@ -1,0 +1,580 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 additional Rajasthan-priority GK/GS candidates Q59, Q64, Q65 and Q67-Q70. Extracted from original PDF images and matched to RPSC official final answer key. Questions from Indian/other GK categories between these numbers remain deferred to the next priority stage. Review-only.",
+  "candidate_count": 7,
+  "source_question_count": 7,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Rajasthan GK/GS: Q59 (cooperatives), Q64 (Rising Rajasthan partner countries), Q65 (destitute village declaration), Q67 (Rajasthan Gopal Ratna recipient), Q68 (Kendriya Vidyalayas in Rajasthan), Q69 (renewable capacity with Rajasthan), Q70 (Rajasthan weightlifting at National Games). The Indian GK/Constitution questions in between are deferred; see SR-29 tracker.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q059",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_cooperatives",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "सहकारिता",
+      "question_number": 59,
+      "question_text_hi": "राजस्थान सहकारी सोसाइटी अधिनियम, 2001 के अनुसार, एक सोसाइटी पंजीकृत कराने के लिए न्यूनतम कितने व्यक्तियों की आवश्यकता होती है?",
+      "question_text_en": "According to the Rajasthan Co-operative Societies Act, 2001, a minimum of how many persons are required for registering a society?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "05"
+        },
+        {
+          "key": "2",
+          "text": "15"
+        },
+        {
+          "key": "3",
+          "text": "20"
+        },
+        {
+          "key": "4",
+          "text": "10"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "05"
+        },
+        {
+          "key": "2",
+          "text": "15"
+        },
+        {
+          "key": "3",
+          "text": "20"
+        },
+        {
+          "key": "4",
+          "text": "10"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 15 व्यक्ति",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 59",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 59, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 देती है। अधिनियम के तहत सोसाइटी के पंजीकरण के लिए न्यूनतम 15 व्यक्तियों की आवश्यकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q064",
+      "concept_id": "catalog.rajasthan_economy_trade_and_commerce_rising_rajasthan_investment_summit",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "व्यापार एवं वाणिज्य",
+      "canonical_subtopic": "राइजिंग राजस्थान निवेश शिखर सम्मेलन",
+      "question_number": 64,
+      "question_text_hi": "निम्न में से कौन-सा देश राइजिंग राजस्थान ग्लोबल इन्वेस्टमेंट समिट–2024 का साझेदार देश नहीं था?",
+      "question_text_en": "Which one of the following countries was not a partner country in the Rising Rajasthan Global Investment Summit-2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मोरक्को"
+        },
+        {
+          "key": "2",
+          "text": "कोस्टा रिका"
+        },
+        {
+          "key": "3",
+          "text": "जापान"
+        },
+        {
+          "key": "4",
+          "text": "तुर्किये"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Morocco"
+        },
+        {
+          "key": "2",
+          "text": "Costa Rica"
+        },
+        {
+          "key": "3",
+          "text": "Japan"
+        },
+        {
+          "key": "4",
+          "text": "Turkiye"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — तुर्किये",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 64",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 64, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 4 बताती है। तुर्किये इस समिट का साझेदार देश नहीं था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q065",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_destitute_villages_and_drought_relief",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "अभावग्रस्त गाँव एवं सूखा राहत",
+      "question_number": 65,
+      "question_text_hi": "जनवरी 2025 में राजस्थान सरकार द्वारा घोषित अभावग्रस्त गाँवों की संख्या निम्न में से किस जिले में न्यूनतम थी?",
+      "question_text_en": "In which of the following districts was the number of destitute villages declared by the Government of Rajasthan in January 2025 the minimum?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "2",
+          "text": "बारां"
+        },
+        {
+          "key": "3",
+          "text": "धौलपुर"
+        },
+        {
+          "key": "4",
+          "text": "नागौर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bikaner"
+        },
+        {
+          "key": "2",
+          "text": "Baran"
+        },
+        {
+          "key": "3",
+          "text": "Dholpur"
+        },
+        {
+          "key": "4",
+          "text": "Nagaur"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बारां",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 65",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 65, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 देती है। प्रश्न जनवरी 2025 की राजस्थान सरकार की अभावग्रस्त गाँवों की घोषणा में सबसे कम संख्या वाले जिले के बारे में है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q067",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_livestock_awards_and_achievements",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "पशुपालन पुरस्कार एवं उपलब्धियाँ",
+      "question_number": 67,
+      "question_text_hi": "वर्ष 2024 के राष्ट्रीय गोपाल रत्न पुरस्कार 26 नवंबर 2024 को दिए गए। ‘सर्वश्रेष्ठ कृत्रिम गर्भाधान तकनीशियन’ श्रेणी में द्वितीय पुरस्कार प्राप्त करने वाले व्यक्ति कौन हैं?",
+      "question_text_en": "The National Gopal Ratna Awards for 2024 were given on 26 November 2024. Who received the second prize in the “Best Artificial Insemination Technician” category?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजेन्द्र कुमार, प्रतापपुरा"
+        },
+        {
+          "key": "2",
+          "text": "अभिनव सिंह, नसीराबाद"
+        },
+        {
+          "key": "3",
+          "text": "अब्दुल रहीम, भीलवाड़ा"
+        },
+        {
+          "key": "4",
+          "text": "वीरेन्द्र कुमार सैनी, हनुमानगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rajendra Kumar, Pratappura"
+        },
+        {
+          "key": "2",
+          "text": "Abhinav Singh, Nasirabad"
+        },
+        {
+          "key": "3",
+          "text": "Abdul Rahim, Bhilwara"
+        },
+        {
+          "key": "4",
+          "text": "Virendra Kumar Saini, Hanumangarh"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वीरेन्द्र कुमार सैनी, हनुमानगढ़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 67",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 67, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 4 बताती है। राष्ट्रीय गोपाल रत्न पुरस्कार 2024 की इस श्रेणी में द्वितीय पुरस्कार हनुमानगढ़ के वीरेन्द्र कुमार सैनी को दिया गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q068",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "शिक्षा एवं छात्रवृत्ति कार्यक्रम",
+      "question_number": 68,
+      "question_text_hi": "भारत सरकार की 6 दिसंबर 2024 की कैबिनेट के निर्णय के अनुसार राजस्थान में कितने नए केंद्रीय विद्यालय खोले जाएंगे?",
+      "question_text_en": "As per the decision of the Government of India Cabinet dated 6 December 2024, how many new Kendriya Vidyalayas will be opened in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "15"
+        },
+        {
+          "key": "2",
+          "text": "9"
+        },
+        {
+          "key": "3",
+          "text": "12"
+        },
+        {
+          "key": "4",
+          "text": "6"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "15"
+        },
+        {
+          "key": "2",
+          "text": "9"
+        },
+        {
+          "key": "3",
+          "text": "12"
+        },
+        {
+          "key": "4",
+          "text": "6"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 9 केंद्रीय विद्यालय",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 68",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 68, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 अर्थात 9 नए केंद्रीय विद्यालय बताती है। यह संख्या राजस्थान में खोले जाने वाले नए केंद्रीय विद्यालयों की है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q069",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_renewable_energy_capacity",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "अक्षय ऊर्जा क्षमता एवं राज्य लक्ष्य",
+      "question_number": 69,
+      "question_text_hi": "10 अक्टूबर 2024 तक राज्यों की अक्षय ऊर्जा क्षमता के लिए कॉलम-I एवं कॉलम-II को सुमेलित कीजिए। कॉलम-I: (A) राजस्थान, (B) तमिलनाडु, (C) कर्नाटक। कॉलम-II: (i) 22.37 GW, (ii) 23.70 GW, (iii) 29.98 GW।",
+      "question_text_en": "Match Column I and Column II for renewable energy capacity of states as on 10 October 2024. Column I: (A) Rajasthan, (B) Tamil Nadu, (C) Karnataka. Column II: (i) 22.37 GW, (ii) 23.70 GW, (iii) 29.98 GW.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(ii), (C)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(ii), (B)-(iii), (C)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(i), (B)-(ii), (C)-(iii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(iii), (B)-(ii), (C)-(i)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(ii), (B)-(iii), (C)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(i), (B)-(ii), (C)-(iii)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राजस्थान–29.98 GW, तमिलनाडु–23.70 GW, कर्नाटक–22.37 GW",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 69",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 69, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही मिलान है: राजस्थान–29.98 GW, तमिलनाडु–23.70 GW और कर्नाटक–22.37 GW। RPSC की अंतिम उत्तर-कुंजी विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q070",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 70,
+      "question_text_hi": "38वें राष्ट्रीय खेल 2025 में भारोत्तोलन स्पर्धा की 109 किलोग्राम श्रेणी के संदर्भ में निम्न कथनों पर विचार कीजिए: (A) राजस्थान के हरचरण सिंह ने कुल 387 किग्रा वजन उठाकर स्वर्ण पदक प्राप्त किया। (B) हरियाणा के मनीष ने कुल 347 किग्रा वजन उठाकर रजत पदक प्राप्त किया।",
+      "question_text_en": "Consider the following statements regarding the 109 kg category of weightlifting at the 38th National Games, 2025: (A) Harcharan Singh of Rajasthan lifted a total of 387 kg and won the gold medal. (B) Manish of Haryana lifted a total of 347 kg and won the silver medal.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B) दोनों कथन असत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (A) सत्य है"
+        },
+        {
+          "key": "3",
+          "text": "केवल कथन (B) सत्य है"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B) दोनों कथन सत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both statements (A) and (B) are false"
+        },
+        {
+          "key": "2",
+          "text": "Only statement (A) is true"
+        },
+        {
+          "key": "3",
+          "text": "Only statement (B) is true"
+        },
+        {
+          "key": "4",
+          "text": "Both statements (A) and (B) are true"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A) और (B) दोनों कथन असत्य हैं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 70",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 70, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 1 देती है। इस प्रश्न के लिए हरचरण सिंह और मनीष के कुल वजन/पदक संबंधी दोनों कथन असत्य माने गए हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
