@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 Q11-Q19: source-page-matched Rajasthan GK/GS Previous Paper candidates from RPSC Revenue Officer Grade-II & Executive Officer Grade-IV Re-Exam 2022, booklet ORE-25. Hindi and English stems, four substantive options, RPSC final-key answers, Hindi explanations, original PDF pages and canonical topic/subtopic mappings. Review-only.",
+  "candidate_count": 9,
+  "source_question_count": 9,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q11-Q15 original PDF p.4; Q16-Q19 original PDF p.5. All candidate records matched to the RPSC official final answer key published 22-07-2025. They remain review-only pending independent proofreading.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q011",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_kishangarh_school",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "किशनगढ़ चित्रशैली",
+      "question_number": 11,
+      "question_text_hi": "लाडली दास निम्न में से किस चित्रकला शैली का चित्रकार था?",
+      "question_text_en": "Ladli Das was a painter of which of the following painting styles?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "किशनगढ़"
+        },
+        {
+          "key": "2",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "3",
+          "text": "बूंदी"
+        },
+        {
+          "key": "4",
+          "text": "अलवर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kishangarh"
+        },
+        {
+          "key": "2",
+          "text": "Jaisalmer"
+        },
+        {
+          "key": "3",
+          "text": "Bundi"
+        },
+        {
+          "key": "4",
+          "text": "Alwar"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — किशनगढ़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 11",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 11, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 1 देती है। लाडली दास को किशनगढ़ चित्रशैली से जोड़ा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q012",
+      "concept_id": "catalog.rajasthan_art_and_culture_tourism_and_important_places_district_wise_tourist_places",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "महत्वपूर्ण पर्यटन स्थल",
+      "canonical_subtopic": "जिलावार पर्यटन स्थल",
+      "question_number": 12,
+      "question_text_hi": "‘अभेड़ा महल’ कहाँ स्थित है?",
+      "question_text_en": "Where is Abheda Mahal located?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "डूंगरपुर"
+        },
+        {
+          "key": "2",
+          "text": "बूंदी"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "कोटा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dungarpur"
+        },
+        {
+          "key": "2",
+          "text": "Bundi"
+        },
+        {
+          "key": "3",
+          "text": "Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Kota"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कोटा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 12",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 12, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अभेड़ा महल कोटा में स्थित है। इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q013",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_traditional_dress_and_ornaments",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "पारंपरिक वेशभूषा एवं आभूषण",
+      "question_number": 13,
+      "question_text_hi": "निम्नलिखित में से कौन-सा पुरुषों का वस्त्र नहीं है? (A) जामा, (B) चोगा, (C) अंगरखी, (D) लप्पा।",
+      "question_text_en": "Which of the following is not menswear? (A) Jama, (B) Choga, (C) Angrakhi, (D) Lappa.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (D)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (D)"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A)"
+        },
+        {
+          "key": "2",
+          "text": "(A) and (D)"
+        },
+        {
+          "key": "3",
+          "text": "Only (D)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (B)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केवल (D) — लप्पा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 13",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 13, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जामा, चोगा और अंगरखी पुरुषों की पारंपरिक वेशभूषा में आते हैं। लप्पा पुरुषों का वस्त्र नहीं है। सही उत्तर विकल्प 3 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q014",
+      "concept_id": "catalog.rajasthan_history_historical_sources_coins",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत",
+      "canonical_subtopic": "सिक्के",
+      "question_number": 14,
+      "question_text_hi": "निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following statements is not correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मालव संवत् का प्रारम्भ 78 ई. से हुआ था।"
+        },
+        {
+          "key": "2",
+          "text": "मालवों ने वैदिक यज्ञ परंपरा को समर्थन देना जारी रखा था।"
+        },
+        {
+          "key": "3",
+          "text": "मालव सिक्कों पर सूर्य एवं बोधि वृक्ष अंकित हैं।"
+        },
+        {
+          "key": "4",
+          "text": "मालव सिक्कों पर सेनापतियों के नाम अंकित हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Malav Samvat began from 78 A.D."
+        },
+        {
+          "key": "2",
+          "text": "The Malavas continued to support the Vedic Yajna tradition."
+        },
+        {
+          "key": "3",
+          "text": "The Sun and Bodhi tree are engraved on Malav coins."
+        },
+        {
+          "key": "4",
+          "text": "The names of the commanders are inscribed on Malav coins."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मालव संवत् का प्रारम्भ 78 ई. से हुआ था — यह कथन सही नहीं है",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 14",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 14, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 को असत्य कथन बताती है। मालव संवत् को 78 ईस्वी से जोड़ना सही नहीं है; शेष कथन इस प्रश्न के संदर्भ में स्वीकार किए गए हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q015",
+      "concept_id": "catalog.rajasthan_history_battles_and_treaties_battle_of_dewair",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "युद्ध एवं संधियाँ",
+      "canonical_subtopic": "दिवेर का युद्ध",
+      "question_number": 15,
+      "question_text_hi": "निम्नलिखित में से किस मुगल सेनानायक को दिवेर के युद्ध में महाराणा प्रताप ने परास्त किया था?",
+      "question_text_en": "Which Mughal commander was defeated by Maharana Pratap in the Battle of Diver?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शाहबाज खान"
+        },
+        {
+          "key": "2",
+          "text": "सुल्तान खाँ"
+        },
+        {
+          "key": "3",
+          "text": "रहीम"
+        },
+        {
+          "key": "4",
+          "text": "जलाल खाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shahbaz Khan"
+        },
+        {
+          "key": "2",
+          "text": "Sultan Khan"
+        },
+        {
+          "key": "3",
+          "text": "Rahim"
+        },
+        {
+          "key": "4",
+          "text": "Jalal Khan"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सुल्तान खाँ",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 15",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 15, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 देती है। दिवेर के युद्ध से जुड़ा यह प्रश्न महाराणा प्रताप के मुगल सेनानायक पर विजय के प्रसंग पर आधारित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q016",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_public_awareness_press_literature",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "जनजागृति, प्रेस एवं साहित्यिक चेतना",
+      "question_number": 16,
+      "question_text_hi": "निम्नलिखित में से कौन-से समाचार पत्र–संपादक युग्म सही सुमेलित हैं? (A) त्याग भूमि—हीरालाल शास्त्री, (B) अखण्ड भारत—जय नारायण व्यास, (C) आर्य मार्तण्ड—राम सहाय शर्मा।",
+      "question_text_en": "Which of the following newspaper-editor pairs are correctly matched? (A) Tyag Bhumi—Hiralal Shastri, (B) Akhand Bharat—Jai Narayan Vyas, (C) Arya Martand—Ram Sahay Sharma.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(B) और (C)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(B) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "Only (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (B)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (B) और (C)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 16",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 16, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 1 सही है। इस प्रश्न के अनुसार अखण्ड भारत–जय नारायण व्यास और आर्य मार्तण्ड–राम सहाय शर्मा सही युग्म हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q017",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_land_classification_and_revenue",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "भूमि वर्गीकरण एवं ऐतिहासिक लगान व्यवस्था",
+      "question_number": 17,
+      "question_text_hi": "मध्यकालीन राजस्थान की भूमि एवं राजस्व व्यवस्था के संबंध में निम्न कथनों पर विचार कीजिए: (A) उपजाऊ भूमि ‘माल’ और पहाड़ी भूमि ‘मगरा’ कहलाती थी। (B) सर्दियों की फसल ‘सियालू’ और गर्मियों की फसल ‘उनाल’ कहलाती थी। (C) उपज पर कर ‘लाटा एवं कूंता’ प्रणाली से निर्धारित होता था।",
+      "question_text_en": "Consider the following statements regarding the land and revenue system of medieval Rajasthan: (A) Fertile land was known as Maal and hilly land as Magra. (B) Winter crops were called Siyalu and summer crops Unal. (C) Produce tax was determined through the Lata and Kunta systems.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (C)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (C)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A), (B) और (C) सभी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 17",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 17, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "तीनों कथन मध्यकालीन राजस्थान की भूमि और राजस्व व्यवस्था से संबंधित सही पदों का वर्णन करते हैं। माल/मगरा भूमि, सियालू/उनाल फसल और लाटा/कूंता लगान निर्धारण की पारंपरिक शब्दावली है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q018",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 18,
+      "question_text_hi": "निम्नलिखित ग्रंथ–लेखक युग्मों में से कौन-से सही सुमेलित हैं? (A) राजरूपक—कवि वीरभान, (B) सूरज प्रकाश—करणीदान, (C) रामरंजाट—सूर्यमल्ल मिश्रण।",
+      "question_text_en": "Which of the following text-author pairs are correctly matched? (A) Raj Rupak—Kavi Veerbhan, (B) Suraj Prakash—Karnidan, (C) Ramranjat—Suryamall Mishran.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "Only (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A) and (B)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A), (B) और (C) सभी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 18",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 18, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 देती है। प्रश्न में दिए तीनों ग्रंथ–लेखक युग्म इस प्रश्न के लिए सही माने गए हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q019",
+      "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्राचीन सभ्यता स्थल",
+      "canonical_subtopic": "आहड़-बनास संस्कृति",
+      "question_number": 19,
+      "question_text_hi": "राजस्थान के आहड़ पुरातात्विक स्थलों के विषय में निम्न में से कौन-सा कथन असत्य है?",
+      "question_text_en": "Which of the following statements is not correct about the Ahar archaeological sites of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यहाँ से चावल तथा जंगली जानवरों एवं मवेशियों के साक्ष्य प्राप्त हुए हैं।"
+        },
+        {
+          "key": "2",
+          "text": "ताम्र उपकरण—कुल्हाड़ी, अंगूठी और चूड़ियाँ आदि—यहाँ पाए गए।"
+        },
+        {
+          "key": "3",
+          "text": "आहड़ अपने कांस्य के प्रचुर भंडार के लिए प्रसिद्ध है।"
+        },
+        {
+          "key": "4",
+          "text": "आहड़ सभ्यता बनास एवं उसकी सहायक नदियों के किनारे स्थित थी।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Evidence of rice, wild animals and cattle was found here."
+        },
+        {
+          "key": "2",
+          "text": "Copper artefacts including axes, rings and bangles were found here."
+        },
+        {
+          "key": "3",
+          "text": "Ahar is famous for its abundant resources of bronze."
+        },
+        {
+          "key": "4",
+          "text": "Ahar civilisation was located on the banks of the Banas and its tributaries."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — आहड़ अपने कांस्य के प्रचुर भंडार के लिए प्रसिद्ध है — यह कथन असत्य है",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 19",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 19, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "आहड़-बनास संस्कृति ताम्रपाषाण कालीन है और ताम्र उपकरणों के लिए प्रसिद्ध है; इसे कांस्य के प्रचुर भंडार वाला स्थल बताना सही नहीं है। इसलिए विकल्प 3 असत्य है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
