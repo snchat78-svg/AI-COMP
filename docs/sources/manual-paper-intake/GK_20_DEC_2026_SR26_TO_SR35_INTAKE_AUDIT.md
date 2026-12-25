@@ -1,3 +1,16 @@
+## 2026-12-25 — SR-27 candidate intake Q1–Q60
+
+- Q51–Q60 processed against source pages 11–13. RPSC final key values are **2,3,3,*,1,2,4,4,1,4**.
+- Q54 is marked `*` in the RPSC final key. Preserve its original bilingual question and four choices in `excluded_questions`, mark the tracker `EXCLUDED_DELETED`, and never expose it as an answerable MCQ.
+- Q51–Q53 and Q55–Q60 are nine Hindi MCQ candidates, four options each, Hindi answer and explanation, official final key provenance, source PDF page, and exact subject/topic/subtopic concepts.
+- The ninth batch adds Statistics concepts: NSSO/official statistical system, central absolute deviation, CPI weight calculation, F-distribution mode, crop productivity index, stratified sampling, correlation, SRSWOR estimator and null hypothesis. Existing Statistics taxonomy includes the new ANOVA, probability distribution, multivariate and sampling-distribution subtopics added for SR27 Q41–50.
+- Registered in pubspec and offline loader with expected candidate count 9 and explicit Q54 excluded set; tests assert correct count, valid sequence, final key numbers and excluded record. Global candidate count test increased to 2,387. Tracker updated through Q60.
+- Total question-number accounting for SR27 Q1–Q60: **58 valid candidates; Q47 and Q54 officially deleted**.
+- All valid items are still review-only, candidate-only, no live writes.
+- Next Q61–Q70 from source pages 13–15.
+
+---
+
 ## 2026-12-25 — SR-27 candidate intake Q1–Q50
 
 - Q41–Q50 processed against source PDF pages 9–11. The RPSC final key marks Q47 with `*` (deleted). All four printed choices and Hindi/English question text for Q47 are preserved in `excluded_questions` but it is excluded from the answerable MCQ candidates and learner quiz bank. Tracker row Q47 is flagged `EXCLUDED_DELETED`.
