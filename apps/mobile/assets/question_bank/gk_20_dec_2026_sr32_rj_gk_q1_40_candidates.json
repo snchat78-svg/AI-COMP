@@ -1,0 +1,2378 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-32 Rajasthan GK/GS priority candidates for RPSC Assistant Town Planner (Town Planning Deptt.) Competitive Exam 2022. Readable Q1-Q40 Rajasthan GK items except deleted Q14 and OCR skips; Indian/world GK Q27,Q30-Q32 deferred.",
+  "candidate_count": 29,
+  "source_question_count": 40,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Added 29 Rajasthan GK/GS candidates only. Officially deleted Q14 is excluded. Q27,Q30-Q32 are Indian/world GK deferred to priority stage 2. Q10,Q22-Q25,Q35 are skipped because OCR transcription/options are incomplete or unreliable; see tracker. Original page-image visual QA is pending for all pages; do not promote until independent proofreading.",
+  "source_manifest": {
+    "source_id": "SR-32",
+    "file_name": "32.gk.pdf",
+    "path": "docs/sources/32.gk.pdf",
+    "sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+    "exam_date": "2023-06-16",
+    "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 14,
+      "pdf_page": 4,
+      "question_text_hi": "तापमान एवं वर्षा के आधार पर राजस्थान को कितने प्रमुख जलवायु प्रदेशों में बाँटा जा सकता है?",
+      "question_text_en": "On the basis of temperature and rainfall, into how many major climatic regions can Rajasthan be divided?",
+      "options_hi": [],
+      "options_en": [],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final key marks Q14 with '*'. OCR does not securely preserve all four options; no answerable MCQ created."
+    }
+  ],
+  "deferred_priority_stage_2_question_numbers": [
+    27,
+    30,
+    31,
+    32
+  ],
+  "skipped_question_numbers": [
+    10,
+    22,
+    23,
+    24,
+    25,
+    35
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q001",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "वृहद राजस्थान का गठन",
+      "question_number": 1,
+      "question_text_hi": "30 मार्च 1949 को ‘वृहद राजस्थान’ का उद्घाटन किसने किया था?",
+      "question_text_en": "Who inaugurated “Greater Rajasthan” on 30 March 1949?",
+      "original_question_text_en": "Who inaugurated “Greater Rajasthan” on 30 March 1949?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पंडित जवाहरलाल नेहरू"
+        },
+        {
+          "key": "2",
+          "text": "डॉ. सर्वपल्ली राधाकृष्णन"
+        },
+        {
+          "key": "3",
+          "text": "सरदार वल्लभभाई पटेल"
+        },
+        {
+          "key": "4",
+          "text": "मोहनलाल सुखाड़िया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pandit Jawaharlal Nehru"
+        },
+        {
+          "key": "2",
+          "text": "Dr. Sarvepalli Radhakrishnan"
+        },
+        {
+          "key": "3",
+          "text": "Sardar Vallabhbhai Patel"
+        },
+        {
+          "key": "4",
+          "text": "Mohan Lal Sukhadia"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सरदार वल्लभभाई पटेल",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 1",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 1, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "30 मार्च 1949 को वृहद राजस्थान के गठन के अवसर पर सरदार वल्लभभाई पटेल ने इसका उद्घाटन किया था। राजस्थान के एकीकरण के इतिहास में यह महत्वपूर्ण चरण था.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q002",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_alwar_meo_movement",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "अलवर एवं मेव किसान आंदोलन",
+      "question_number": 2,
+      "question_text_hi": "राजस्थान में किस स्थान पर हुआ नरसंहार महात्मा गांधी द्वारा जलियाँवाला बाग हत्याकांड से भी अधिक भीषण बताया गया था?",
+      "question_text_en": "At which place in Rajasthan did a massacre occur that Mahatma Gandhi described as even more gruesome than the Jallianwala Bagh massacre?",
+      "original_question_text_en": "At which place in Rajasthan did a massacre occur that Mahatma Gandhi described as even more gruesome than the Jallianwala Bagh massacre?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नीमूचाणा"
+        },
+        {
+          "key": "2",
+          "text": "मेवाड़"
+        },
+        {
+          "key": "3",
+          "text": "जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "उदयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Neemuchana"
+        },
+        {
+          "key": "2",
+          "text": "Mewar"
+        },
+        {
+          "key": "3",
+          "text": "Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Udaipur"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नीमूचाणा",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 2",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 2, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अलवर रियासत के नीमूचाणा में किसानों पर गोलीबारी और दमन की घटना हुई थी। इसे राजस्थान के किसान आंदोलनों के इतिहास में नीमूचाणा किसान हत्याकांड के नाम से जाना जाता है.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q003",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_revolt_1857_cantonments",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "राजस्थान की सैनिक छावनियाँ एवं अधिकारी",
+      "question_number": 3,
+      "question_text_hi": "1857 के विद्रोह के प्रारम्भ के समय राजस्थान में ब्रिटिश सैनिकों की कितनी छावनियाँ थीं?",
+      "question_text_en": "How many cantonments of British soldiers were there in Rajasthan at the beginning of the Revolt of 1857?",
+      "original_question_text_en": "How many cantonments of British soldiers were there in Rajasthan at the beginning of the Revolt of 1857?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दो"
+        },
+        {
+          "key": "2",
+          "text": "चार"
+        },
+        {
+          "key": "3",
+          "text": "छह"
+        },
+        {
+          "key": "4",
+          "text": "आठ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Two"
+        },
+        {
+          "key": "2",
+          "text": "Four"
+        },
+        {
+          "key": "3",
+          "text": "Six"
+        },
+        {
+          "key": "4",
+          "text": "Eight"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — छह",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 3",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 3, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "1857 के विद्रोह के समय राजस्थान क्षेत्र में ब्रिटिश सेना की छह प्रमुख छावनियाँ मानी गई हैं। यह प्रश्न राजस्थान में 1857 के विद्रोह की सैन्य पृष्ठभूमि से संबंधित है.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q004",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_hill_forts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "स्थापत्य एवं विरासत",
+      "canonical_subtopic": "पर्वतीय दुर्ग",
+      "question_number": 4,
+      "question_text_hi": "तारागढ़ का किला किस प्रकार के दुर्ग का श्रेष्ठ उदाहरण है?",
+      "question_text_en": "Taragarh Fort is an excellent example of which type of fort?",
+      "original_question_text_en": "Taragarh Fort is an excellent example of which type of fort?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "औदुक दुर्ग"
+        },
+        {
+          "key": "2",
+          "text": "गिरि दुर्ग"
+        },
+        {
+          "key": "3",
+          "text": "जल दुर्ग"
+        },
+        {
+          "key": "4",
+          "text": "धान्वन दुर्ग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Auduk Durg"
+        },
+        {
+          "key": "2",
+          "text": "Giri Durg (Hill Fort)"
+        },
+        {
+          "key": "3",
+          "text": "Jal Durg (Water Fort)"
+        },
+        {
+          "key": "4",
+          "text": "Dhanvan Durg (Desert Fort)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — गिरि दुर्ग",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 4",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 4, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बूंदी का तारागढ़ किला पहाड़ी की ऊँचाई पर स्थित है। प्राकृतिक ऊँचाई और ढाल इसकी सुरक्षा का आधार हैं, इसलिए इसे गिरि दुर्ग कहा जाता है.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q005",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_other_painting_styles",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "अन्य राजस्थानी चित्रशैलियाँ",
+      "question_number": 5,
+      "question_text_hi": "सूरजन, अहमद अली, रामलाल, श्रीकिसन और साधूराम किस चित्रशैली के प्रमुख चित्रकार थे?",
+      "question_text_en": "Surjan, Ahmad Ali, Ramlal, Shri Kisan and Sadhuram were prominent painters of which painting style?",
+      "original_question_text_en": "Surjan, Ahmad Ali, Ramlal, Shri Kisan and Sadhuram were prominent painters of which painting style?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नाथद्वारा"
+        },
+        {
+          "key": "2",
+          "text": "अजमेर"
+        },
+        {
+          "key": "3",
+          "text": "बूंदी"
+        },
+        {
+          "key": "4",
+          "text": "अलवर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nathdwara"
+        },
+        {
+          "key": "2",
+          "text": "Ajmer"
+        },
+        {
+          "key": "3",
+          "text": "Bundi"
+        },
+        {
+          "key": "4",
+          "text": "Alwar"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बूंदी चित्रशैली",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 5",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 5, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रश्न में दिए गए चित्रकारों का संबंध बूंदी चित्रशैली से बताया गया है। बूंदी शैली राजस्थानी लघुचित्र परंपरा की प्रमुख क्षेत्रीय शैली है.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q006",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_songs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "लोक नृत्य एवं संगीत",
+      "canonical_subtopic": "राजस्थान के लोकगीत",
+      "question_number": 6,
+      "question_text_hi": "मेवाड़ में दीपावली से लगभग 15 दिन पहले लड़के-लड़कियाँ घर-घर जाकर गीत गाते हैं। लड़कियों द्वारा गाए जाने वाले गीत क्या कहलाते हैं?",
+      "question_text_en": "In Mewar, about 15 days before Deepawali, boys and girls go from house to house singing. What are the songs sung by girls called?",
+      "original_question_text_en": "In Mewar, about 15 days before Deepawali, boys and girls go from house to house singing. What are the songs sung by girls called?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "घड़ाल्यो"
+        },
+        {
+          "key": "2",
+          "text": "लोवड़ी"
+        },
+        {
+          "key": "3",
+          "text": "हरणी"
+        },
+        {
+          "key": "4",
+          "text": "रात्रि जागरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ghadalyo"
+        },
+        {
+          "key": "2",
+          "text": "Lovadi"
+        },
+        {
+          "key": "3",
+          "text": "Harni"
+        },
+        {
+          "key": "4",
+          "text": "Ratri Jagran"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — घड़ाल्यो",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 6",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 6, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान बोर्ड की पाठ्यपुस्तक के अनुसार मेवाड़ की इस परंपरा में लड़कों के गीत लोवड़ी या हरनी कहलाते हैं, जबकि लड़कियों के गीत घड़ाल्यो कहलाते हैं.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf#page=117"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q007",
+      "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_jasnathi_sampraday",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "धर्म एवं दर्शन",
+      "canonical_subtopic": "जसनाथी संप्रदाय",
+      "question_number": 7,
+      "question_text_hi": "जसनाथी संप्रदाय का कौन-सा नृत्य बीकानेर के कतरियासर गाँव में उत्पन्न हुआ?",
+      "question_text_en": "Which dance of the Jasnathi sect originated in Katariyasar village of Bikaner?",
+      "original_question_text_en": "Which dance of the Jasnathi sect originated in Katariyasar village of Bikaner?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "घूड़ला"
+        },
+        {
+          "key": "2",
+          "text": "बम"
+        },
+        {
+          "key": "3",
+          "text": "चंग"
+        },
+        {
+          "key": "4",
+          "text": "अग्नि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ghudla"
+        },
+        {
+          "key": "2",
+          "text": "Bum"
+        },
+        {
+          "key": "3",
+          "text": "Chang"
+        },
+        {
+          "key": "4",
+          "text": "Agni"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अग्नि नृत्य",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 7",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 7, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अग्नि नृत्य जसनाथी सिद्धों की विशिष्ट परंपरा है। कतरियासर, बीकानेर इस अग्नि नृत्य और जसनाथी परंपरा का प्रमुख केंद्र है.",
+      "supporting_source_urls": [
+        "https://www.shrijasnathasan.org/about-us/agni-nritya-fire-dance/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q008",
+      "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_bhakti_and_nirgun_saints",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "धर्म एवं दर्शन",
+      "canonical_subtopic": "भक्ति आंदोलन एवं निर्गुण संत",
+      "question_number": 8,
+      "question_text_hi": "‘मंत्र राजप्रकाश’ नामक पुस्तक सहित आध्यात्मिक विचारों के ग्रंथ किस संत के विचारों से संबंधित बताए गए हैं?",
+      "question_text_en": "The spiritual thoughts of which saint are compiled in books, one of which is titled “Mantra Rajprakash”?",
+      "original_question_text_en": "The spiritual thoughts of which saint are compiled in books, one of which is titled “Mantra Rajprakash”?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दादूदयाल"
+        },
+        {
+          "key": "2",
+          "text": "लालदास"
+        },
+        {
+          "key": "3",
+          "text": "पीपा"
+        },
+        {
+          "key": "4",
+          "text": "हरिदास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dadudayal"
+        },
+        {
+          "key": "2",
+          "text": "Laldas"
+        },
+        {
+          "key": "3",
+          "text": "Pipa"
+        },
+        {
+          "key": "4",
+          "text": "Haridas"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — हरिदास",
+      "answer_review_flag": "SAINT_TEXT_AUTHORSHIP_INDEPENDENT_REFERENCE_RECHECK",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING; SAINT_TEXT_AUTHORSHIP_INDEPENDENT_REFERENCE_RECHECK",
+      "pdf_page": 3,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 8",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 8, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "इस प्रश्न में ‘मंत्र राजप्रकाश’ के संदर्भ से संत हरिदास का उल्लेख है। आधिकारिक अंतिम उत्तर-कुंजी विकल्प 4 को सही मानती है; ग्रंथ-संदर्भ का स्वतंत्र पृष्ठ-स्तरीय सत्यापन अभी लंबित है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q009",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_rajasthani_dialects",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "राजस्थानी बोलियाँ",
+      "question_number": 9,
+      "question_text_hi": "आधुनिक राजस्थान में उदयपुर, चित्तौड़गढ़, राजसमंद और भीलवाड़ा का क्षेत्र किस बोली का क्षेत्र है?",
+      "question_text_en": "In modern Rajasthan, the region of Udaipur, Chittorgarh, Rajsamand and Bhilwara is the area of which dialect?",
+      "original_question_text_en": "In modern Rajasthan, the region of Udaipur, Chittorgarh, Rajsamand and Bhilwara is the area of which dialect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मारवाड़ी"
+        },
+        {
+          "key": "2",
+          "text": "मेवाड़ी"
+        },
+        {
+          "key": "3",
+          "text": "मेवाती"
+        },
+        {
+          "key": "4",
+          "text": "मालवी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Marwari"
+        },
+        {
+          "key": "2",
+          "text": "Mewari"
+        },
+        {
+          "key": "3",
+          "text": "Mewati"
+        },
+        {
+          "key": "4",
+          "text": "Malvi"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मेवाड़ी",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 9",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 9, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मेवाड़ी बोली का प्रमुख क्षेत्र मेवाड़ है, जिसमें उदयपुर, चित्तौड़गढ़, राजसमंद और भीलवाड़ा के क्षेत्र शामिल हैं.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q011",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
+      "question_number": 11,
+      "question_text_hi": "अजमेर और जयपुर के बीच फैली मध्य अरावली की प्रमुख चोटी कौन-सी है?",
+      "question_text_en": "Which is the main peak of the Central Aravalli range extending between Ajmer and Jaipur?",
+      "original_question_text_en": "Which is the main peak of the Central Aravalli range extending between Ajmer and Jaipur?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तारागढ़"
+        },
+        {
+          "key": "2",
+          "text": "रघुनाथगढ़"
+        },
+        {
+          "key": "3",
+          "text": "दिलवाड़ा"
+        },
+        {
+          "key": "4",
+          "text": "अचलगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Taragarh"
+        },
+        {
+          "key": "2",
+          "text": "Raghunathgarh"
+        },
+        {
+          "key": "3",
+          "text": "Dilwara"
+        },
+        {
+          "key": "4",
+          "text": "Achalgarh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — तारागढ़",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 11",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 11, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रश्न मध्य अरावली के अजमेर–जयपुर विस्तार की प्रमुख चोटी पूछता है। आधिकारिक अंतिम कुंजी के अनुसार सही विकल्प तारागढ़ है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q012",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_middle_mahi_basin",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "मध्य माही बेसिन — वागड़, छप्पन एवं कांठल",
+      "question_number": 12,
+      "question_text_hi": "माही नदी के किनारे अनेक द्वीपों की उपस्थिति के कारण किसे ‘सौ द्वीपों का शहर’ कहा जाता है?",
+      "question_text_en": "Which city is also called the “City of Hundred Islands” because of the numerous islands alongside the Mahi River?",
+      "original_question_text_en": "Which city is also called the “City of Hundred Islands” because of the numerous islands alongside the Mahi River?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयसमंद"
+        },
+        {
+          "key": "2",
+          "text": "धारीवाड़"
+        },
+        {
+          "key": "3",
+          "text": "बाँसवाड़ा"
+        },
+        {
+          "key": "4",
+          "text": "उदयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaisamand"
+        },
+        {
+          "key": "2",
+          "text": "Dhariyawad"
+        },
+        {
+          "key": "3",
+          "text": "Banswara"
+        },
+        {
+          "key": "4",
+          "text": "Udaipur"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बाँसवाड़ा",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 12",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 12, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "माही नदी और उसकी सहायक धाराओं के क्षेत्र में अनेक द्वीपों के कारण बाँसवाड़ा को ‘सौ द्वीपों का शहर’ कहा जाता है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q013",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_luni_river",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "लूणी नदी",
+      "question_number": 13,
+      "question_text_hi": "राजस्थान में बहने वाली जवाई नदी किस नदी की सहायक नदी है?",
+      "question_text_en": "Jawai, a river flowing in Rajasthan, is a tributary of which river?",
+      "original_question_text_en": "Jawai, a river flowing in Rajasthan, is a tributary of which river?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "माही"
+        },
+        {
+          "key": "2",
+          "text": "लूणी"
+        },
+        {
+          "key": "3",
+          "text": "बनास"
+        },
+        {
+          "key": "4",
+          "text": "चंबल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mahi"
+        },
+        {
+          "key": "2",
+          "text": "Luni"
+        },
+        {
+          "key": "3",
+          "text": "Banas"
+        },
+        {
+          "key": "4",
+          "text": "Chambal"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लूणी",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 13",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 13, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जवाई पश्चिमी राजस्थान की नदी है और लूणी नदी तंत्र से जुड़ी इसकी प्रमुख सहायक नदी है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q015",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "question_number": 15,
+      "question_text_hi": "केवल माउंट आबू क्षेत्र में किस प्रकार के वन पाए जाते हैं?",
+      "question_text_en": "Which type of forest is found only in the Mount Abu area?",
+      "original_question_text_en": "Which type of forest is found only in the Mount Abu area?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उपोष्णकटिबंधीय पर्वतीय वन"
+        },
+        {
+          "key": "2",
+          "text": "उष्णकटिबंधीय शुष्क पर्णपाती वन"
+        },
+        {
+          "key": "3",
+          "text": "उष्णकटिबंधीय काँटेदार वन"
+        },
+        {
+          "key": "4",
+          "text": "अल्पाइन वन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sub-Tropical Mountain Forest"
+        },
+        {
+          "key": "2",
+          "text": "Tropical Dry Deciduous Forest"
+        },
+        {
+          "key": "3",
+          "text": "Tropical Thorn Forest"
+        },
+        {
+          "key": "4",
+          "text": "Alpine Forest"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — उपोष्णकटिबंधीय पर्वतीय वन",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 15",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 15, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "माउंट आबू की अपेक्षाकृत अधिक ऊँचाई और आर्द्र परिस्थितियों के कारण यहाँ उपोष्णकटिबंधीय पर्वतीय वनस्पति मिलती है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q016",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 16,
+      "question_text_hi": "राजस्थान के निम्नलिखित में से किस जिले में काली मिट्टी प्रमुख रूप से पाई जाती है?",
+      "question_text_en": "In which of the following districts of Rajasthan is black soil predominantly found?",
+      "original_question_text_en": "In which of the following districts of Rajasthan is black soil predominantly found?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चूरू"
+        },
+        {
+          "key": "2",
+          "text": "सिरोही"
+        },
+        {
+          "key": "3",
+          "text": "बाराँ"
+        },
+        {
+          "key": "4",
+          "text": "दौसा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Churu"
+        },
+        {
+          "key": "2",
+          "text": "Sirohi"
+        },
+        {
+          "key": "3",
+          "text": "Baran"
+        },
+        {
+          "key": "4",
+          "text": "Dausa"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बाराँ",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 16",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 16, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "बाराँ दक्षिण-पूर्वी राजस्थान के हाड़ौती पठार क्षेत्र में स्थित है, जहाँ काली मिट्टी के क्षेत्र मिलते हैं.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q017",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rajasthan_state_environment_policy",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राजस्थान राज्य पर्यावरण नीति",
+      "question_number": 17,
+      "question_text_hi": "राजस्थान राज्य प्रदूषण नियंत्रण मंडल की कौन-सी पहल जयपुर, जोधपुर और उदयपुर के वायु गुणवत्ता सूचकांक (AQI) की वास्तविक समय की जानकारी देती है?",
+      "question_text_en": "Which initiative of the Rajasthan State Pollution Control Board provides real-time Air Quality Index (AQI) information for Jaipur, Jodhpur and Udaipur?",
+      "original_question_text_en": "Which initiative of the Rajasthan State Pollution Control Board provides real-time Air Quality Index (AQI) information for Jaipur, Jodhpur and Udaipur?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजपर्यावरण"
+        },
+        {
+          "key": "2",
+          "text": "राजवायु"
+        },
+        {
+          "key": "3",
+          "text": "राजदृष्टि"
+        },
+        {
+          "key": "4",
+          "text": "राजसृष्टि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "RajParyavarana"
+        },
+        {
+          "key": "2",
+          "text": "RajVayu"
+        },
+        {
+          "key": "3",
+          "text": "RajDrishti"
+        },
+        {
+          "key": "4",
+          "text": "RajSrishti"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राजवायु (RajVayu)",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 17",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 17, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजवायु मोबाइल ऐप सतत वायु गुणवत्ता निगरानी केंद्रों से प्राप्त आँकड़ों के आधार पर जयपुर, जोधपुर और उदयपुर की AQI जानकारी देता है.",
+      "supporting_source_urls": [
+        "https://rajvayu.soft112.com/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q018",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rajasthan_state_environment_policy",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राजस्थान राज्य पर्यावरण नीति",
+      "question_number": 18,
+      "question_text_hi": "राजस्थान सरकार ने उपजाऊ भूमि के मरुस्थलीकरण को रोकने और उलटने के उद्देश्य से मिट्टी संरक्षण के लिए किस संस्था के साथ समझौता ज्ञापन किया?",
+      "question_text_en": "With which organisation did the Rajasthan Government sign an MoU to save soil by halting and reversing desertification of fertile land?",
+      "original_question_text_en": "With which organisation did the Rajasthan Government sign an MoU to save soil by halting and reversing desertification of fertile land?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पतंजलि रिसर्च फाउंडेशन"
+        },
+        {
+          "key": "2",
+          "text": "ईशा फाउंडेशन"
+        },
+        {
+          "key": "3",
+          "text": "श्री लाइफ ग्लोबल फाउंडेशन"
+        },
+        {
+          "key": "4",
+          "text": "रिलायंस फाउंडेशन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Patanjali Research Foundation"
+        },
+        {
+          "key": "2",
+          "text": "Isha Foundation"
+        },
+        {
+          "key": "3",
+          "text": "Sri Life Global Foundation"
+        },
+        {
+          "key": "4",
+          "text": "Reliance Foundation"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ईशा फाउंडेशन",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 18",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 18, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जून 2022 में राजस्थान सरकार ने ‘Save Soil’ पहल के अंतर्गत उपजाऊ भूमि के मरुस्थलीकरण को रोकने के लिए ईशा फाउंडेशन के साथ समझौता किया था.",
+      "supporting_source_urls": [
+        "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-govt-isha-foundation-ink-agreement-to-save-soil/articleshow/91995710.cms"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q019",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_agro_based_industries",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "कृषि-आधारित उद्योग",
+      "question_number": 19,
+      "question_text_hi": "राजस्थान राज्य गंगानगर शुगर मिल्स लिमिटेड को प्रारम्भ में वर्ष 1945 में निजी क्षेत्र में किस नाम से स्थापित किया गया था?",
+      "question_text_en": "Rajasthan State Ganganagar Sugar Mills Ltd. was initially incorporated in the private sector in 1945 as which company?",
+      "original_question_text_en": "Rajasthan State Ganganagar Sugar Mills Ltd. was initially incorporated in the private sector in 1945 as which company?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेवाड़ शुगर मिल्स लिमिटेड, चित्तौड़गढ़"
+        },
+        {
+          "key": "2",
+          "text": "महाराजा श्री उम्मेद मिल्स लिमिटेड, पाली"
+        },
+        {
+          "key": "3",
+          "text": "केशोरायपाटन सहकारी चीनी कारखाना, बूंदी"
+        },
+        {
+          "key": "4",
+          "text": "बीकानेर इंडस्ट्रियल कॉरपोरेशन लिमिटेड, बीकानेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mewar Sugar Mills Ltd., Chittorgarh"
+        },
+        {
+          "key": "2",
+          "text": "Maharaja Shree Umaid Mills Ltd., Pali"
+        },
+        {
+          "key": "3",
+          "text": "Keshoraipatan Sahkari Sugar Factory, Bundi"
+        },
+        {
+          "key": "4",
+          "text": "The Bikaner Industrial Corporation Ltd., Bikaner"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बीकानेर इंडस्ट्रियल कॉरपोरेशन लिमिटेड, बीकानेर",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 19",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 19, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान सरकार के आधिकारिक विवरण के अनुसार कंपनी 1945 में ‘The Bikaner Industrial Corporation Ltd., Bikaner’ के नाम से निजी क्षेत्र में स्थापित हुई थी.",
+      "supporting_source_urls": [
+        "https://excise.rajasthan.gov.in/RSGSMWEB/Website/RSGSM-at-a-Glance.aspx",
+        "https://iemsuat.rajasthan.gov.in/About/RSGSM/RSGSM"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q020",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक क्षेत्र",
+      "question_number": 20,
+      "question_text_hi": "राजस्थान में स्थापित RIICO पार्कों में से क्षेत्रफल की दृष्टि से सबसे छोटा कौन-सा है?",
+      "question_text_en": "Which of the RIICO parks established in Rajasthan is the smallest in area?",
+      "original_question_text_en": "Which of the RIICO parks established in Rajasthan is the smallest in area?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोटा के पास रणपुर"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर के पास बोरानाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "उद्योग विहार, श्रीगंगानगर"
+        },
+        {
+          "key": "4",
+          "text": "MIA (मत्स्य औद्योगिक क्षेत्र), अलवर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ranpur near Kota"
+        },
+        {
+          "key": "2",
+          "text": "Boranada near Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "Udyog Vihar, Sri Ganganagar"
+        },
+        {
+          "key": "4",
+          "text": "MIA (Matsya Industrial Area), Alwar"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — उद्योग विहार, श्रीगंगानगर",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 20",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 20, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "उद्योग विहार, श्रीगंगानगर का क्षेत्रफल 81.14 एकड़ दर्ज है, जो प्रश्न में दिए गए चार RIICO पार्कों में सबसे कम है.",
+      "supporting_source_urls": [
+        "https://www.mofpi.gov.in/sites/default/files/Note_RAJASTHAN_FPI.pdf_0.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q021",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_employment_and_skill_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "रोजगार एवं कौशल विकास",
+      "question_number": 21,
+      "question_text_hi": "PLFS रिपोर्ट 2020-21 के अनुसार ग्रामीण और शहरी क्षेत्रों को मिलाकर राजस्थान की बेरोजगारी दर (UR) कितनी थी?",
+      "question_text_en": "According to the PLFS 2020-21 report, what was Rajasthan’s unemployment rate (UR) for rural plus urban areas?",
+      "original_question_text_en": "According to the PLFS 2020-21 report, what was Rajasthan’s unemployment rate (UR) for rural plus urban areas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "6.2%"
+        },
+        {
+          "key": "2",
+          "text": "4.8%"
+        },
+        {
+          "key": "3",
+          "text": "9.1%"
+        },
+        {
+          "key": "4",
+          "text": "2.4%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "6.2%"
+        },
+        {
+          "key": "2",
+          "text": "4.8%"
+        },
+        {
+          "key": "3",
+          "text": "9.1%"
+        },
+        {
+          "key": "4",
+          "text": "2.4%"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 4.8%",
+      "answer_review_flag": "PLFS_2020_21_AGE_GROUP_AND_USUAL_STATUS_SCOPE_RECHECK",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING; PLFS_2020_21_AGE_GROUP_AND_USUAL_STATUS_SCOPE_RECHECK",
+      "pdf_page": 5,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 21",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 21, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम कुंजी विकल्प 2 देती है। प्रश्न में प्रयुक्त आयु-समूह और सामान्य स्थिति (PS+SS) के मापन का स्वतंत्र PLFS तालिका से मिलान बाकी है; इसलिए इस आँकड़े को गुणवत्ता-जाँच के लिए चिह्नित रखा गया है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+        "https://www.mospi.gov.in/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q026",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_state_planning",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "राज्य नियोजन",
+      "question_number": 26,
+      "question_text_hi": "G20 सतत वित्त कार्य समूह (SFWG) की दूसरी आधिकारिक बैठक राजस्थान के किस जिले में आयोजित की गई थी?",
+      "question_text_en": "In which district of Rajasthan was the second official G20 Sustainable Finance Working Group (SFWG) meeting held?",
+      "original_question_text_en": "In which district of Rajasthan was the second official G20 Sustainable Finance Working Group (SFWG) meeting held?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "2",
+          "text": "जयपुर"
+        },
+        {
+          "key": "3",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "4",
+          "text": "कुंभलगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "2",
+          "text": "Jaipur"
+        },
+        {
+          "key": "3",
+          "text": "Udaipur"
+        },
+        {
+          "key": "4",
+          "text": "Kumbhalgarh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — उदयपुर",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 26",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 26, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत की G20 अध्यक्षता के दौरान दूसरी Sustainable Finance Working Group बैठक 21–23 मार्च 2023 को उदयपुर में आयोजित हुई थी.",
+      "supporting_source_urls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1908887&lang=2&reg=48"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q028",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_road_and_rail_infrastructure",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "सड़क एवं रेल आधारभूत संरचना",
+      "question_number": 28,
+      "question_text_hi": "दिल्ली-मुंबई एक्सप्रेसवे का 247 किलोमीटर का राजस्थान खंड निम्नलिखित में से किस स्थान पर है?",
+      "question_text_en": "The 247-kilometre Rajasthan section of the Delhi–Mumbai Expressway is located along which of the following routes?",
+      "original_question_text_en": "The 247-kilometre Rajasthan section of the Delhi–Mumbai Expressway is located along which of the following routes?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दिल्ली–सीकर–जयपुर"
+        },
+        {
+          "key": "2",
+          "text": "दिल्ली–दौसा–लालसोट"
+        },
+        {
+          "key": "3",
+          "text": "दिल्ली–अलवर–विराटनगर"
+        },
+        {
+          "key": "4",
+          "text": "दिल्ली–सीकर–अजमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Delhi–Sikar–Jaipur"
+        },
+        {
+          "key": "2",
+          "text": "Delhi–Dausa–Lalsot"
+        },
+        {
+          "key": "3",
+          "text": "Delhi–Alwar–Viratnagar"
+        },
+        {
+          "key": "4",
+          "text": "Delhi–Sikar–Ajmer"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — दिल्ली–दौसा–लालसोट",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 28",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 28, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान में दिल्ली-मुंबई एक्सप्रेसवे का प्रमुख खंड दौसा और लालसोट क्षेत्र से होकर गुजरता है। प्रश्न की आधिकारिक कुंजी विकल्प 2 को सही बताती है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q029",
+      "concept_id": "catalog.rajasthan_history_important_personalities_rajasthan_important_personalities",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्रमुख व्यक्तित्व",
+      "canonical_subtopic": "राजस्थान के प्रमुख व्यक्तित्व",
+      "question_number": 29,
+      "question_text_hi": "फेमिना मिस इंडिया 2023 का ताज किस राजस्थान-सम्बद्ध प्रतिभागी ने जीता था?",
+      "question_text_en": "Which Rajasthan-associated contestant was crowned Femina Miss India 2023?",
+      "original_question_text_en": "Which Rajasthan-associated contestant was crowned Femina Miss India 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नंदिनी गुप्ता"
+        },
+        {
+          "key": "2",
+          "text": "श्रेया पूंजा"
+        },
+        {
+          "key": "3",
+          "text": "मानसा वाराणसी"
+        },
+        {
+          "key": "4",
+          "text": "रुबल शेखावत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nandini Gupta"
+        },
+        {
+          "key": "2",
+          "text": "Shreya Poonja"
+        },
+        {
+          "key": "3",
+          "text": "Manasa Varanasi"
+        },
+        {
+          "key": "4",
+          "text": "Rubal Shekhawat"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नंदिनी गुप्ता",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 29",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 29, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "नंदिनी गुप्ता राजस्थान के कोटा की रहने वाली हैं और उन्होंने फेमिना मिस इंडिया 2023 का खिताब जीता था.",
+      "supporting_source_urls": [
+        "https://www.femina.in/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q033",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_health_services_and_arogya",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "स्वास्थ्य सेवाएँ एवं आरोग्य योजना",
+      "question_number": 33,
+      "question_text_hi": "राजस्थान बजट 2023-24 की घोषणा के अनुसार चिरंजीवी बीमा योजना के तहत प्रति परिवार वार्षिक स्वास्थ्य बीमा कवर कितने लाख रुपये किया गया?",
+      "question_text_en": "As per Rajasthan’s 2023–24 Budget announcement, to how many lakh rupees was the annual health insurance cover per family under the Chiranjeevi scheme increased?",
+      "original_question_text_en": "As per Rajasthan’s 2023–24 Budget announcement, to how many lakh rupees was the annual health insurance cover per family under the Chiranjeevi scheme increased?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "₹5,00,000"
+        },
+        {
+          "key": "2",
+          "text": "₹20,00,000"
+        },
+        {
+          "key": "3",
+          "text": "₹25,00,000"
+        },
+        {
+          "key": "4",
+          "text": "₹50,00,000"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "₹5,00,000"
+        },
+        {
+          "key": "2",
+          "text": "₹20,00,000"
+        },
+        {
+          "key": "3",
+          "text": "₹25,00,000"
+        },
+        {
+          "key": "4",
+          "text": "₹50,00,000"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ₹25,00,000 (25 लाख रुपये)",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 33",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 33, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान बजट 2023-24 में मुख्यमंत्री चिरंजीवी स्वास्थ्य बीमा योजना का वार्षिक कवर प्रति परिवार 25 लाख रुपये करने की घोषणा की गई थी.",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2023-2024/BudgetSpeech2023-24English.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q034",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_tribal_and_minority_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "आदिम जनजाति एवं अल्पसंख्यक विकास",
+      "question_number": 34,
+      "question_text_hi": "डॉ. भीमराव अम्बेडकर दलित आदिवासी उद्यमी प्रोत्साहन योजना भविष्य में नई अधिसूचना जारी न होने की स्थिति में किस वर्ष तक प्रभावी है?",
+      "question_text_en": "Until which year is the Dr. Bhimrao Ambedkar Dalit Adivasi Udyami Protsahan Yojana effective, unless a further notification is issued?",
+      "original_question_text_en": "Until which year is the Dr. Bhimrao Ambedkar Dalit Adivasi Udyami Protsahan Yojana effective, unless a further notification is issued?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2024"
+        },
+        {
+          "key": "2",
+          "text": "2025"
+        },
+        {
+          "key": "3",
+          "text": "2026"
+        },
+        {
+          "key": "4",
+          "text": "2027"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2024"
+        },
+        {
+          "key": "2",
+          "text": "2025"
+        },
+        {
+          "key": "3",
+          "text": "2026"
+        },
+        {
+          "key": "4",
+          "text": "2027"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 2027",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 34",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 34, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान सरकार की योजना अधिसूचना में परिचालन अवधि 11 मार्च 2027 तक निर्धारित है; इसलिए विकल्प 2027 सही है.",
+      "supporting_source_urls": [
+        "https://environment.rajasthan.gov.in/content/dam/industries/CI/pdf/Programmes%26Schemes/Dr_BhimRao_Ambedkar_Scheme.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q036",
+      "concept_id": "catalog.rajasthan_history_historical_regions_historical_regional_names",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक प्रदेश एवं क्षेत्रीय नाम",
+      "canonical_subtopic": "ऐतिहासिक भौगोलिक प्रदेश",
+      "question_number": 36,
+      "question_text_hi": "जॉर्ज थॉमस ने ‘राजस्थान’ क्षेत्र के लिए सर्वप्रथम निम्नलिखित में से किस शब्द का प्रयोग किया था?",
+      "question_text_en": "Which of the following terms was first used for the Rajasthan region by George Thomas?",
+      "original_question_text_en": "Which of the following terms was first used for the Rajasthan region by George Thomas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मत्स्य प्रदेश"
+        },
+        {
+          "key": "2",
+          "text": "राजस्थान"
+        },
+        {
+          "key": "3",
+          "text": "राजपूताना"
+        },
+        {
+          "key": "4",
+          "text": "मरुभूमि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Matsya Pradesh"
+        },
+        {
+          "key": "2",
+          "text": "Rajasthan"
+        },
+        {
+          "key": "3",
+          "text": "Rajputana"
+        },
+        {
+          "key": "4",
+          "text": "Marubhumi"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राजपूताना",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 36",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 36, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान बोर्ड की इतिहास-पाठ्यपुस्तक के अनुसार जॉर्ज थॉमस ने 1800 ई. में इस क्षेत्र के लिए ‘राजपूताना’ शब्द का प्रयोग किया था.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q037",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_mewar",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "मेवाड़",
+      "question_number": 37,
+      "question_text_hi": "‘मेवाड़ का मुक्तिदाता’ किसे कहा जाता है?",
+      "question_text_en": "Who is known as the “Liberator of Mewar”?",
+      "original_question_text_en": "Who is known as the “Liberator of Mewar”?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रतन सिंह रावल"
+        },
+        {
+          "key": "2",
+          "text": "राणा हम्मीर"
+        },
+        {
+          "key": "3",
+          "text": "राणा कुम्भा"
+        },
+        {
+          "key": "4",
+          "text": "जैत्र सिंह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ratan Singh Rawal"
+        },
+        {
+          "key": "2",
+          "text": "Rana Hammir"
+        },
+        {
+          "key": "3",
+          "text": "Rana Kumbha"
+        },
+        {
+          "key": "4",
+          "text": "Jaitra Singh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राणा हम्मीर",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 37",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 37, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राणा हम्मीर ने मेवाड़ में गुहिल सत्ता को पुनर्स्थापित कर चित्तौड़ पर अधिकार स्थापित किया। इसी कारण उन्हें मेवाड़ का मुक्तिदाता कहा जाता है.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q038",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 38,
+      "question_text_hi": "‘राव जैतसी रा छंद’ में राव लूणकरण को ‘कलियुग का कर्ण’ किसने कहा है?",
+      "question_text_en": "Who described Rao Lunakarna as the “Karna of Kaliyug” in the work “Rao Jaitsi Ro Chhand”?",
+      "original_question_text_en": "Who described Rao Lunakarna as the “Karna of Kaliyug” in the work “Rao Jaitsi Ro Chhand”?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीठू सूजा"
+        },
+        {
+          "key": "2",
+          "text": "वीरभान सुजामल"
+        },
+        {
+          "key": "3",
+          "text": "सूरदास"
+        },
+        {
+          "key": "4",
+          "text": "कर्णीदास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bithu Suja"
+        },
+        {
+          "key": "2",
+          "text": "Virbhan Sujamal"
+        },
+        {
+          "key": "3",
+          "text": "Surdas"
+        },
+        {
+          "key": "4",
+          "text": "Karnidas"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — बीठू सूजा",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 38",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 38, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "‘राव जैतसी रा छंद’ के रचयिता बीठू सूजा हैं। इसी काव्य-परंपरा में राव लूणकरण की दानशीलता की तुलना कर्ण से की गई है.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q039",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "प्रजामंडल आंदोलन",
+      "question_number": 39,
+      "question_text_hi": "1939 में कोटा राज्य प्रजामंडल की स्थापना मंगरोल में किसकी अध्यक्षता में की गई थी?",
+      "question_text_en": "Under whose chairmanship was the Kota Rajya Praja Mandal established at Mangrol in 1939?",
+      "original_question_text_en": "Under whose chairmanship was the Kota Rajya Praja Mandal established at Mangrol in 1939?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अभिन्न हरि"
+        },
+        {
+          "key": "2",
+          "text": "मिठ्ठालाल व्यास"
+        },
+        {
+          "key": "3",
+          "text": "माणिक्यलाल वर्मा"
+        },
+        {
+          "key": "4",
+          "text": "नयनूराम शर्मा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Abhinn Hari"
+        },
+        {
+          "key": "2",
+          "text": "Mithalal Vyas"
+        },
+        {
+          "key": "3",
+          "text": "Manikya Lal Verma"
+        },
+        {
+          "key": "4",
+          "text": "Nayanuram Sharma"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नयनूराम शर्मा",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 39",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 39, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कोटा राज्य प्रजामंडल की स्थापना 1939 में मंगरोल में नयनूराम शर्मा की अध्यक्षता में हुई थी। यह रियासती जनजागरण और प्रजामंडल आंदोलन का महत्वपूर्ण पड़ाव था.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q040",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_alwar_meo_movement",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "अलवर एवं मेव किसान आंदोलन",
+      "question_number": 40,
+      "question_text_hi": "‘अलवर मेव किसान आंदोलन’ का नेतृत्व किसने किया था?",
+      "question_text_en": "Who led the Alwar Meo Peasant Movement?",
+      "original_question_text_en": "Who led the Alwar Meo Peasant Movement?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सेठ जमनालाल बजाज"
+        },
+        {
+          "key": "2",
+          "text": "चौधरी यासीन खान"
+        },
+        {
+          "key": "3",
+          "text": "भोजी लाम्बरदार"
+        },
+        {
+          "key": "4",
+          "text": "विजय सिंह पथिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Seth Jamanalal Bajaj"
+        },
+        {
+          "key": "2",
+          "text": "Chaudhary Yasin Khan"
+        },
+        {
+          "key": "3",
+          "text": "Bhoji Lambardar"
+        },
+        {
+          "key": "4",
+          "text": "Vijay Singh Pathik"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — चौधरी यासीन खान",
+      "answer_review_flag": "",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS-2 (cover OCR; original-page visual confirmation pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_CROSSCHECKED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_TRUSTED_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_RECONCILED_WITH_OFFICIAL_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 40",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, प्रश्न 40, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अलवर मेव किसान आंदोलन का नेतृत्व चौधरी यासीन खान ने किया था। यह आंदोलन अलवर रियासत में मेव किसानों के अधिकारों और आर्थिक-सामाजिक शोषण के विरुद्ध था.",
+      "supporting_source_urls": [
+        "https://rajeduboard.rajasthan.gov.in/books-2019/books-2022/cls10/HistorynCulture.pdf"
+      ]
+    }
+  ]
+}
