@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2130 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2140 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2130));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2130));
+    expect(items, hasLength(2140));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2140));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -25,6 +25,40 @@ void main() {
   });
 
 
+
+  test('SR-1 Q1-Q10 are page-image matched and reconciled to the official 2026 final key', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr1 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-1-Q'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      1: 1, 2: 4, 3: 2, 4: 3, 5: 4,
+      6: 2, 7: 3, 8: 3, 9: 1, 10: 2,
+    };
+    expect(sr1, hasLength(10));
+    expect(sr1.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr1) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, item.questionNumber <= 6 ? 2 : 3);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/1.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(sr1.first.conceptId, 'catalog.rajasthan_economy_energy_and_infrastructure_solar_energy');
+    expect(sr1[2].conceptId, 'catalog.rajasthan_geography_location_and_physical_features_middle_mahi_basin');
+    expect(sr1[3].conceptId, 'catalog.rajasthan_geography_climate_and_environment_conservation_reserves');
+    expect(sr1[6].conceptId, 'catalog.rajasthan_economy_minerals_and_industry_mining_economy');
+  });
 
   test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
