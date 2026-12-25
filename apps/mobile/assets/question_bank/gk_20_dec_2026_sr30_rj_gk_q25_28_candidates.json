@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-30 Q25-Q28: source-page-matched Rajasthan GK/GS candidates from Senior Teacher (Secondary Education Department) Competitive Exam 2022, GK Group-B, booklet STB-22. Includes Hindi and English stems, four options, RPSC official final-key answer, Hindi explanation, exact PDF page and canonical topic/subtopic. Review-only.",
+  "candidate_count": 4,
+  "source_question_count": 5,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Original PDF page images inspected. Official RPSC final answer key published 29-02-2024. Q10 and Q16 are general Indian constitutional topics and are deferred to Indian GK priority stage. Q11, Q12 and Q24 have '*' in the official final key and are preserved separately, not converted into answerable MCQs. All valid candidates require independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-30",
+    "file_name": "30. gk.pdf",
+    "sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+    "pdf_pages": 24,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+    "exam_date": "2023-07-30",
+    "booklet_code": "STB-22",
+    "paper_code": "OB",
+    "total_questions": 100,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 24,
+      "pdf_page": 6,
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 24, मूल PDF पृष्ठ 6",
+      "question_text_hi": "मुख्यमंत्री चिरंजीवी स्वास्थ्य बीमा योजना के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following statements is not correct regarding the Mukhyamantri Chiranjeevi Swasthya Bima Yojana?",
+      "options_hi": [
+        "इसकी शुरुआत 1 मई 2021 को हुई।",
+        "प्रत्येक परिवार को ₹25 लाख का स्वास्थ्य बीमा दिया जाता है।",
+        "1 मई 2022 से पहले बीमित राशि ₹5 लाख थी।",
+        "योजना के अंतर्गत 1998 पैकेज उपलब्ध थे।"
+      ],
+      "options_en": [
+        "It was launched on 1 May 2021.",
+        "Health insurance of ₹25 lakh is provided to each family.",
+        "Before 1 May 2022, the sum insured was ₹5 lakh.",
+        "There were 1998 packages available under the scheme."
+      ],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key published 29-02-2024 marks Q24 with '*'; preserved for audit only."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q025",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 25,
+      "question_text_hi": "ओडिशा में आयोजित 13वीं हॉकी इंडिया जूनियर महिला हॉकी प्रतियोगिता में भाग लेने वाली राजस्थान महिला हॉकी टीम की कप्तान कौन थीं?",
+      "question_text_en": "Who was the Captain of Rajasthan’s Women Hockey Team which took part in the 13th Hockey India Junior Woman Hockey Competition held in Odisha?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हितेश कंवर"
+        },
+        {
+          "key": "2",
+          "text": "खुशी नागदा"
+        },
+        {
+          "key": "3",
+          "text": "खुशी सेन"
+        },
+        {
+          "key": "4",
+          "text": "खुशबू"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hitesh Kanwar"
+        },
+        {
+          "key": "2",
+          "text": "Khushi Nagda"
+        },
+        {
+          "key": "3",
+          "text": "Khushi Sen"
+        },
+        {
+          "key": "4",
+          "text": "Khushbu"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — खुशी नागदा",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 25",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 25, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 देती है। प्रतियोगिता में राजस्थान महिला टीम की कप्तान खुशी नागदा थीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q026",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 26,
+      "question_text_hi": "जून 2023 में जर्मनी में आयोजित आयरनमैन वर्ल्ड चैंपियनशिप को राजस्थान की किस महिला खिलाड़ी ने 13 घंटे 47 मिनट में पूरा किया?",
+      "question_text_en": "Which woman player from Rajasthan completed the Ironman World Championship held in Germany in June 2023 in 13 hours and 47 minutes?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शिवानी सारडा"
+        },
+        {
+          "key": "2",
+          "text": "शिवांगी सारडा"
+        },
+        {
+          "key": "3",
+          "text": "सविता सारस्वत"
+        },
+        {
+          "key": "4",
+          "text": "सोनिया शेखावत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shivani Sarda"
+        },
+        {
+          "key": "2",
+          "text": "Shivangi Sarda"
+        },
+        {
+          "key": "3",
+          "text": "Savita Saraswat"
+        },
+        {
+          "key": "4",
+          "text": "Sonia Shekhawat"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — शिवांगी सारडा",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 26",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 26, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 देती है। आयरनमैन वर्ल्ड चैंपियनशिप में राजस्थान की शिवांगी सारडा ने यह स्पर्धा 13 घंटे 47 मिनट में पूरी की।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q027",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 27,
+      "question_text_hi": "ताइक्वांडो प्रीमियर लीग 2023 में राजस्थान रिबेल्स टीम किस टीम को हराकर पहली चैंपियन बनी?",
+      "question_text_en": "Recently, Rajasthan Rebels became the first champions of the Taekwondo Premier League after defeating which team?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दिल्ली वॉरियर्स"
+        },
+        {
+          "key": "2",
+          "text": "पंजाब रॉयल्स"
+        },
+        {
+          "key": "3",
+          "text": "गुजरात थंडर्स"
+        },
+        {
+          "key": "4",
+          "text": "हरियाणा हंटर्स"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Delhi Warriors"
+        },
+        {
+          "key": "2",
+          "text": "Punjab Royals"
+        },
+        {
+          "key": "3",
+          "text": "Gujarat Thunders"
+        },
+        {
+          "key": "4",
+          "text": "Haryana Hunters"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — दिल्ली वॉरियर्स",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 27",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 27, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान रिबेल्स ने ताइक्वांडो प्रीमियर लीग 2023 के फाइनल में दिल्ली वॉरियर्स को हराकर पहला खिताब जीता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q028",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "सामाजिक सुरक्षा एवं बाल कल्याण",
+      "question_number": 28,
+      "question_text_hi": "2023 में राजस्थान सरकार द्वारा आयोजित महंगाई राहत कैंप में निम्न में से कौन-सी योजना सम्मिलित नहीं थी?",
+      "question_text_en": "Which scheme was not included in the Mehngai Rahat Camp organized by the Rajasthan Government in 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मुख्यमंत्री गैस सिलेंडर गारंटी कार्ड योजना"
+        },
+        {
+          "key": "2",
+          "text": "मुख्यमंत्री निःशुल्क अन्नपूर्णा फूड पैकेट योजना"
+        },
+        {
+          "key": "3",
+          "text": "मुख्यमंत्री युवा संबल योजना"
+        },
+        {
+          "key": "4",
+          "text": "मुख्यमंत्री कामधेनु बीमा योजना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mukhyamantri Gas Cylinder Guarantee Card Scheme"
+        },
+        {
+          "key": "2",
+          "text": "Mukhyamantri Free Annapurna Food Packet Scheme"
+        },
+        {
+          "key": "3",
+          "text": "Mukhyamantri Yuva Sambal Yojana"
+        },
+        {
+          "key": "4",
+          "text": "Mukhyamantri Kamdhenu Insurance Scheme"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — मुख्यमंत्री युवा संबल योजना",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 28",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 28, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "महंगाई राहत कैंप में गैस सिलेंडर, अन्नपूर्णा फूड पैकेट और कामधेनु बीमा जैसी योजनाएँ शामिल थीं। युवा संबल योजना इस कैंप की सूची में शामिल नहीं थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    }
+  ]
+}
