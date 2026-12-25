@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2150 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2160 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2150));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2150));
+    expect(items, hasLength(2160));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2160));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -26,7 +26,7 @@ void main() {
 
 
 
-  test('SR-1 Q1-Q20 are page-image matched and reconciled to the official 2026 final key', () async {
+  test('SR-1 Q1-Q30 are page-image matched and reconciled to the official 2026 final key', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr1 = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-1-Q'))
@@ -37,8 +37,10 @@ void main() {
       6: 2, 7: 3, 8: 3, 9: 1, 10: 2,
       11: 1, 12: 4, 13: 3, 14: 4, 15: 3,
       16: 4, 17: 2, 18: 4, 19: 2, 20: 1,
+      21: 3, 22: 3, 23: 3, 24: 4, 25: 1,
+      26: 2, 27: 3, 28: 1, 29: 2, 30: 1,
     };
-    expect(sr1, hasLength(20));
+    expect(sr1, hasLength(30));
     expect(sr1.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in sr1) {
       expect(item.questionTextHindi, isNotEmpty);
@@ -55,7 +57,13 @@ void main() {
               ? 3
               : item.questionNumber <= 16
                   ? 4
-                  : 5;
+                  : item.questionNumber <= 21
+                      ? 5
+                      : item.questionNumber <= 24
+                          ? 6
+                          : item.questionNumber <= 27
+                              ? 7
+                              : 8;
       expect(item.pdfPage, expectedPage);
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/1.'));
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29');
@@ -69,6 +77,10 @@ void main() {
     expect(sr1[6].conceptId, 'catalog.rajasthan_economy_minerals_and_industry_mining_economy');
     expect(sr1[10].conceptId, 'catalog.rajasthan_art_and_culture_religion_and_philosophy_jasnathi_sampraday');
     expect(sr1[19].conceptId, 'catalog.rajasthan_art_and_culture_painting_and_handicrafts_nathdwara_school');
+    expect(sr1[20].conceptId, 'catalog.indian_science_biology_health');
+    expect(sr1[21].conceptId, 'catalog.international_relations_india_africa_bilateral_relations');
+    expect(sr1[22].conceptId, 'catalog.indian_polity_judiciary');
+    expect(sr1[29].conceptId, 'catalog.indian_polity_digital_identity_egovernance');
   });
 
   test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
