@@ -1,3 +1,32 @@
+## 2026-12-25 — SR-30 Rajasthan GK/GS priority batch (24 candidates)
+
+- Applied the requested cross-paper order: Rajasthan GK/GS first, followed by Indian GK, Hindi, English, Mathematics, Science. Questions are only included after matching the original page image; uncertain items must be skipped and logged, never guessed.
+- Cover identity: **RPSC Senior Teacher (Secondary Education Department) Competitive Examination 2022 — General Knowledge (Paper-I, Group B)**; handwritten exam date **30-07-2023**; booklet STB-22; paper code OB; 100 questions; 24 PDF pages. Source: docs/sources/30. gk.pdf; SHA-256 6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c.
+- Answer source: RPSC Official FINAL answer key, published **29-02-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf. This is the Group-B key; do not use Group-A or another booklet's key.
+- Added **24** Rajasthan GK/GS candidates from original page images:
+  - Q1–Q9 (pages 2–3): Tilwara/Mallinath fair, Jambhoji/Samrathal, Maru-Gurjar temple, Nihal Chand/Kishangarh, Gangaur, Sirohi merger, Gavari/Bhil, Ahirwati/Mewat, Rajpramukh abolition.
+  - Q13–Q15 (page 4): RPSC constitution/history, Rajasthan Human Rights Commission, Chief Secretary after 2018 election.
+  - Q17–Q23 (pages 5–6): President's Rule in Rajasthan, First Assembly election, Jan-Abhiyog committee, Green Lungs, Gram Panchayats, Kamdhenu Pashu Bima, JAM Excellence award.
+  - Q25–Q28 (page 7): Rajasthan women hockey, Shivangi Sarda/Ironman, Rajasthan Rebels/Taekwondo, Mehngai Rahat Camp schemes.
+  - Q33 (page 8): Rajasthan badminton player Jungjeet Kajala.
+- One classification refinement: Q10 (Governor's ordinance approval) is a general constitutional rule, so it is deferred to Indian GK stage 2; Q16 (11th Schedule) is also Indian GK. No Indian GK was added ahead of the Rajasthan pass.
+- Officially deleted Rajasthan GK question numbers: Q11, Q12 and Q24 (final-key value '*'). Their complete bilingual stems and four options are preserved in their relevant asset excluded_questions records and they are not learner MCQs.
+- New review-only candidate assets:
+  - Q1–Q9 + deleted Q11–Q12: gk_20_dec_2026_sr30_rj_gk_q1_9_candidates.json — commit c836aab179e7cb7a4e55a2452e3f0b2af6634fdb.
+  - Q13–Q15: gk_20_dec_2026_sr30_rj_gk_q13_15_candidates.json — commit b0b08f10f57ea7d87d405e26fc39b46ab42745fa.
+  - Q17–Q23: gk_20_dec_2026_sr30_rj_gk_q17_23_candidates.json — commit d077e3e008b56b4fbcf623bf1af084458cb26fa2.
+  - Q25–Q28 + deleted Q24: gk_20_dec_2026_sr30_rj_gk_q25_28_candidates.json — commit 968f8edd7e0bc9e13f5d70c5f3999829766f9233.
+  - Q33: gk_20_dec_2026_sr30_rj_gk_q33_candidates.json — commit 85c7b6cbbfb5f06db723cef7adff5294efcda2f5.
+- Added exact topic concepts for Tilwara fair, Chief Secretary, President's Rule, Jan-Abhiyog committee, Green Lungs and industrial awards. All 24 candidate concept IDs were checked against the offline catalogue and are present; no missing concepts or duplicate IDs detected.
+- Registered all five assets in pubspec and LocalPreviousPaperCandidates, added one regression test covering all 24 expected question numbers, key answers, page references, source provenance, four options, Hindi explanations and deleted-question audit. Whole offline candidate bank expected count increased from **2,495 to 2,519**.
+- SR-30 100-row tracker created: docs/sources/manual-paper-intake/GK_20_DEC_2026_SR30_QUESTION_TRACKER.csv. It records 24 Rajasthan candidates; deleted Q11/Q12/Q24; Q10/Q16 and world/Indian questions Q29–58 deferred to priority stage 2 (Q49 is separately marked with official '*'); remaining non-GK paper section is pending later classification; Q94 and Q100 also retain deleted markers for later audit. Every printed number 1–100 has a status.
+- Relevant integration commits: taxonomy update (see repository history); pubspec 214d8525a4953aec4199bcd4db22e20acc80abb5; local loader 8cc7ab02b3545ec5b618e579b0bf4a56a9e9eac0; regression tests/global count 8cb8bc4c8a4386a7d5abdaafc83027be02766dbb; tracker bc9220baf17ad4ace09422c460aed5f828c632d6.
+- All 24 candidates remain NEEDS_REVIEW, candidate-only, live_database_write=false. No live database write, learner-facing Previous Exam/Quiz publication, seed or migration occurred.
+
+**EXACT NEXT ACTION:** continue the global Rajasthan GK/GS pass from SR-31 (not SR-30 Indian GK). Verify its cover, paper/booklet identity, official final/model answer key and original page images; extract all readable Rajasthan GK/GS first. Continue through SR-35 before the Indian GK pass, then Hindi, English, Mathematics and Science. Keep unclear questions and all official deleted markers separately auditable. Do not move to a lower-priority category until higher-priority Rajasthan GK/GS coverage across SR-26–SR-35 is complete.
+
+---
+
 ## 2026-12-25 — SR-29 Rajasthan GK/GS priority extraction through Q119
 
 - Applied the global user-approved category order: Rajasthan GK/GS → Indian GK → Hindi → English → Mathematics → Science. The current SR-29 paper remains open until every Rajasthan GK/GS question across its 120 numbered questions has been extracted/marked before moving to Indian GK.
