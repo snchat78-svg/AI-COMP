@@ -1,3 +1,16 @@
+## 2026-12-25 — SR-26 Q81–Q90 candidate batch added
+
+- Added Q81–Q90 as ten page-matched candidate records in the offline question bank. Pages: Q81–Q84 original PDF p.18; Q85–Q89 p.19; Q90 p.20.
+- RPSC official model key options: 81=1 Punjab, 82=4 Jaipur Military Station, 83=2 Lok Bandhu, 84=1 Skeet, 85=2 A/B/C constituencies, 86=1 Railway Stadium Jaipur, 87=4 98.39%, 88=2 Yoga for Self and Society, 89=1 35–33, 90=2 Sonali Suthar.
+- The new file has Hindi questions/options/answers/explanations, original English provenance/options, page references, source digest and existing catalogue mappings. It is registered in `pubspec.yaml` and the offline loader; tests and tracker are updated.
+- Independent source checks support Q82 (Ministry of Defence/PIB, 26 June 2024), Q88 (WHO/UN), and Q90 (Sahitya Akademi 2024 Yuva Puraskar list). Event records still require review for Q81, Q83, Q85–Q87 and Q89.
+- Q81–Q90 are still `NEEDS_REVIEW` and candidate-only; no live database or student quiz/Previous Exam write.
+- Current SR-26 contiguous question appearances in local offline candidate files: Q1–Q90 (90 of 100).
+
+**NEXT:** finish Q91–Q100, then independently audit the complete 100-question SR-26 paper before moving to SR-27.
+
+---
+
 ## 2026-12-25 — SR-26 Q71–Q80 imported into local candidate bank
 
 - Added the seventh and eighth ten-question SR-26 candidate batches, bringing the sequential offline candidate range to **Q1–Q80 (80/100)**. The new Q71–Q80 file is registered in pubspec and the Flutter candidate loader, and a data regression test checks exact order, model-key option numbers, four options, Hindi explanations, page provenance and review-only status.
