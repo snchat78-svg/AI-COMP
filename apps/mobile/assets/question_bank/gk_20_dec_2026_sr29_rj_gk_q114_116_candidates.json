@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 Q114-Q116: Rajasthan-specific urban-development candidates from HRIDAY, PMAY-U 2.0 and AMRUT 2.0. Hindi/English stems, four options, RPSC final-key answers, source pages and Rajasthan topic/subtopic mappings. Review-only.",
+  "candidate_count": 3,
+  "source_question_count": 3,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Original PDF pages 29-30 manually checked. Q111-Q113 and Q117-Q120 are India-wide urban mission/Swachh Survekshan knowledge and are deferred to priority stage 2; only Rajasthan-specific Q114-Q116 added in this stage.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q114",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_urban_development_and_housing",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "नगरीय विकास एवं आवासन",
+      "question_number": 114,
+      "question_text_hi": "राजस्थान में हृदय (HRIDAY) योजना के अंतर्गत विकास के लिए कितने शहरों की पहचान की गई थी?",
+      "question_text_en": "How many cities were identified for development under the HRIDAY Scheme in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1"
+        },
+        {
+          "key": "2",
+          "text": "4"
+        },
+        {
+          "key": "3",
+          "text": "12"
+        },
+        {
+          "key": "4",
+          "text": "13"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1"
+        },
+        {
+          "key": "2",
+          "text": "4"
+        },
+        {
+          "key": "3",
+          "text": "12"
+        },
+        {
+          "key": "4",
+          "text": "13"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 1 शहर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 114",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 114, मूल PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=29",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 1 देती है। राजस्थान में HRIDAY योजना के अंतर्गत एक शहर की पहचान की गई थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q115",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_rajasthan_urban_housing_pmay_u",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "राजस्थान शहरी आवास एवं PMAY-U",
+      "question_number": 115,
+      "question_text_hi": "प्रधानमंत्री आवास योजना–शहरी 2.0 के अंतर्गत राजस्थान में लाभार्थी आधारित निर्माण (BLC) श्रेणी में केंद्र सरकार द्वारा प्रति आवास कितनी सहायता दी जाती है?",
+      "question_text_en": "Under Pradhan Mantri Awas Yojana-Urban 2.0 in Rajasthan, what assistance is provided by the Central Government per house under the Beneficiary Led Construction (BLC) category?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "₹1.0 लाख"
+        },
+        {
+          "key": "2",
+          "text": "₹1.5 लाख"
+        },
+        {
+          "key": "3",
+          "text": "₹2.5 लाख"
+        },
+        {
+          "key": "4",
+          "text": "₹2.25 लाख"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "₹1.0 lakh"
+        },
+        {
+          "key": "2",
+          "text": "₹1.5 lakh"
+        },
+        {
+          "key": "3",
+          "text": "₹2.5 lakh"
+        },
+        {
+          "key": "4",
+          "text": "₹2.25 lakh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ₹1.5 लाख प्रति आवास",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 30,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 115",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 115, मूल PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=30",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। इस प्रश्न में राजस्थान में PMAY-U 2.0 की BLC श्रेणी के लिए केंद्र सरकार की सहायता ₹1.5 लाख प्रति आवास है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q116",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_amrut_2_0_water_supply",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "राजस्थान शहरी जलापूर्ति एवं AMRUT 2.0",
+      "question_number": 116,
+      "question_text_hi": "राजस्थान में अमृत 2.0 योजना के अंतर्गत सभी शहरी निकायों में जलापूर्ति योजनाओं के माध्यम से सभी घरों को पेयजल उपलब्ध कराने का लक्ष्य किस वर्ष तक है?",
+      "question_text_en": "What is the target year under AMRUT 2.0 in Rajasthan to provide drinking water to all houses in all urban bodies through water-supply schemes?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2027–2028 तक"
+        },
+        {
+          "key": "2",
+          "text": "2026–2027 तक"
+        },
+        {
+          "key": "3",
+          "text": "2028–2029 तक"
+        },
+        {
+          "key": "4",
+          "text": "2025–2026 तक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "By 2027–2028"
+        },
+        {
+          "key": "2",
+          "text": "By 2026–2027"
+        },
+        {
+          "key": "3",
+          "text": "By 2028–2029"
+        },
+        {
+          "key": "4",
+          "text": "By 2025–2026"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वर्ष 2025–2026 तक",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 30,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 116",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 116, मूल PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=30",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 4 देती है। प्रश्न के अनुसार राजस्थान के शहरी निकायों में सभी घरों को पेयजल उपलब्ध कराने का लक्ष्य 2025–2026 तक रखा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
