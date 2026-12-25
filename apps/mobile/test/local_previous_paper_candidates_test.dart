@@ -7,10 +7,10 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2387 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2406 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2387));
+    expect(items, hasLength(2406));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2387));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -2937,6 +2937,82 @@ void main() {
     expect(excluded.single['final_answer_key_value'], '*');
     expect(excluded.single['deletion_status'], 'RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED');
     expect(excluded.single['options_hi'], hasLength(4));
+  });
+
+
+  test('SR-28 Q1-Q10 are source-page matched Rajasthan GK candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr28 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-28-Q') &&
+      item.questionNumber >= 1 && item.questionNumber <= 10).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{1:2,2:1,3:1,4:2,5:2,6:3,7:4,8:3,9:3,10:4};
+    expect(sr28, hasLength(10));
+    expect(sr28.map((item)=>item.questionNumber).toList(), <int>[1,2,3,4,5,6,7,8,9,10]);
+    for(final item in sr28) {
+      expect(item.examName, 'RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others');
+      expect(item.examDate, '2024-02-25');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-28 — RPSC Statistical Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 5 ? 2 : item.questionNumber <= 9 ? 3 : 4;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr28.first.answerInHindi, 'विकल्प 2 — माही बेसिन');
+    expect(sr28[1].answerInHindi, 'विकल्प 1 — पश्चिमी बनास और लूणी');
+    expect(sr28[4].answerInHindi, contains('D, A, C, B'));
+    expect(sr28[7].answerInHindi, contains('A-I, B-III, C-IV, D-II'));
+    expect(sr28.last.answerInHindi, 'विकल्प 4 — कोटा जिला');
+  });
+
+  test('SR-28 Q11-Q19 are page-image matched Rajasthan GK candidates with official final-key answers', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr28 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-28-Q') &&
+      item.questionNumber >= 11 && item.questionNumber <= 19).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{11:4,12:2,13:2,14:2,15:2,16:2,17:3,18:1,19:1};
+    expect(sr28, hasLength(9));
+    expect(sr28.map((item)=>item.questionNumber).toList(), <int>[11,12,13,14,15,16,17,18,19]);
+    for(final item in sr28) {
+      expect(item.examName, 'RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others');
+      expect(item.examDate, '2024-02-25');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-28 — RPSC Statistical Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.pdfPage, item.questionNumber <= 17 ? 4 : 5);
+    }
+    expect(sr28.first.answerInHindi, 'विकल्प 4 — अंता');
+    expect(sr28[1].answerInHindi, 'विकल्प 2 — अमर सागर परियोजना');
+    expect(sr28[3].answerInHindi, 'विकल्प 2 — अलवर');
+    expect(sr28[5].answerInHindi, 'विकल्प 2 — 2021');
+    expect(sr28[6].answerInHindi, 'विकल्प 3 — टंगस्टन — जामसर');
+    expect(sr28[7].answerInHindi, 'विकल्प 1 — भारतीय कृषि बीमा कम्पनी');
+    expect(sr28.last.answerInHindi, 'विकल्प 1 — सूचना प्रौद्योगिकी एवं संचार विभाग');
   });
 
 }
