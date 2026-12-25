@@ -10,7 +10,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2586));
+    expect(items, hasLength(2628));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -3678,6 +3678,64 @@ void main() {
     expect(raw['skipped_question_numbers'], <int>[3,4,31]);
     expect(raw['deferred_priority_stage_2_question_numbers'], <int>[1,5,14,16,17,22,25,27,28,29,30,37]);
     expect(raw['deferred_science_priority_question_numbers'], <int>[6,7,8,9,10,11,12,38]);
+  });
+
+  test('SR-34 Rajasthan GK Q1-Q100 loads 42 final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr34 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-34-Q')).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[1,2,3,4,5,6,7,8,12,13,15,17,19,20,21,22,23,24,25,26,27,28,79,80,82,83,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,100];
+    const expectedKeys = <int,int>{
+      1:3,2:3,3:1,4:2,5:1,6:1,7:2,8:3,12:3,13:1,15:3,17:1,
+      19:1,20:3,21:2,22:3,23:2,24:3,25:3,26:3,27:2,28:4,
+      79:3,80:3,82:4,83:1,84:2,85:1,86:3,87:3,88:4,89:3,
+      90:2,91:3,92:2,93:2,94:3,95:4,97:2,98:3,99:2,100:2
+    };
+    const expectedPages = <int,int>{
+      1:2,2:2,3:2,4:2,5:2,6:2,7:2,8:3,12:4,13:5,15:5,17:6,
+      19:6,20:6,21:6,22:7,23:7,24:7,25:7,26:7,27:7,28:8,
+      79:20,80:20,82:21,83:21,84:21,85:21,86:21,87:21,
+      88:22,89:22,90:22,91:22,92:22,93:22,94:22,95:23,
+      97:23,98:23,99:23,100:23
+    };
+    expect(sr34, hasLength(42));
+    expect(sr34.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in sr34) {
+      expect(item.examName, 'Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022');
+      expect(item.examDate, '2023-04-30');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-34 — Senior Physical Education Teacher'));
+    }
+    final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr34_rj_gk_q1_100_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 42);
+    expect(raw['source_question_count'], 100);
+    expect(raw['exam_total_question_count'], 100);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['skipped_question_numbers'], <int>[81,96]);
+    final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(excluded, hasLength(1));
+    expect(excluded.single['question_number'], 34);
+    expect(excluded.single['final_answer_key_value'], '*');
+    expect(raw['deferred_educational_psychology_question_numbers'], <int>[58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78]);
+    expect((raw['deferred_priority_stage_2_question_numbers'] as List), hasLength(29));
   });
 
 }
