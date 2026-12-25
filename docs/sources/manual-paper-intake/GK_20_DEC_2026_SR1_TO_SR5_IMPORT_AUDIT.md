@@ -1,62 +1,61 @@
 # SR-1 to SR-5 Previous Paper import audit
 
-**Updated:** 2026-12-25  
+**Updated:** 25 December 2026  
 **Repository:** snchat78-svg/AI-COMP, main  
-**Lane:** Phase 6.56 manual Previous Paper content, review-only
+**Lane:** Phase 6.56 manual Previous Paper content; all imported rows are review-only
 
-## Source inventory
+## Paper/source inventory
 
-The main-branch source inventory has PDFs for SR-1 through SR-4:
-
-| Source | Paper | PDF pages | Structured source records | Current app import |
+| Source | Paper identity | Source questions | Active after official deleted question | App candidates currently added |
 |---|---|---:|---:|---:|
-| SR-1 | RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024 | 24 | 100 | 0 |
-| SR-2 | RPSC Veterinary Officer (Animal Husbandry Department) Examination 2025 | 24 | 150 | 0 |
-| SR-3 | RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Lecturer Shalakya Tantra | 53 | 150 | 40 (Q1-Q40 GK) |
-| SR-4 | RPSC Lecturer (Ayush Department) CBRT Examination 2025 — Lecturer Swasthvritta | 55 | 150 source records | 40 (Q1-Q40 GK) |
-| SR-5 | No source PDF in current docs/sources tree | — | 0 | 0 |
+| SR-1 | RPSC Assistant Statistical Officer (Economics & Statistics), Exam 2024; Paper 39 / SOA-25 | 100 | 99 (Q52 deleted) | **99 / 99 active** |
+| SR-2 | RPSC Veterinary Officer (Animal Husbandry), Exam 2025; Paper 06 / OAV-26 | 150 | 150 pending final-key option reconciliation | 0 |
+| SR-3 | RPSC Lecturer (Ayush), Shalakya Tantra, 2025 | 150 | 150 | 40 (Q1-Q40 GK) |
+| SR-4 | RPSC Lecturer (Ayush), Swasthvritta, 2025 | 150 source records | 149 (Q139 deleted) | 40 (Q1-Q40 GK) |
+| SR-5 | Source PDF absent from current main source tree | — | unknown | 0 |
 
-Source record counts and source hashes are in GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json. The inventory marks SR-5 as missing. Source PDFs for SR-1–SR-4 are present in docs/sources/. There is no file named for SR-5 in the current main tree.
+Source PDF files currently present for SR-1–SR-4 are in docs/sources/. No SR-5 PDF or SR-5 candidate inventory was found in the current main tree. The structured SR-1–SR-4 inventory and hashes are in GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json.
 
-## Work completed in this batch
+## SR-1 completion — Q1-Q100 processed
 
-- Added 40 SR-3 GK candidates and 40 SR-4 GK candidates, for **80 distinct paper appearances**.
-- Each paper keeps its own candidate IDs (GK20DEC26-SR-3-Q001..Q040 and GK20DEC26-SR-4-Q001..Q040), source PDF URL/page locator, exam/paper name, and answer-key provenance. Identical common GK questions are intentionally not deduplicated across papers.
-- Reused the curated common GK Hindi stem/options, answer, Hindi explanation draft and canonical mapping already in the mobile asset for SR-11, after checking all 40 answer-option numbers per SR against the SR-3/SR-4 structured intake rows. SR-3 source status is RPSC_FINAL_ANSWER_KEY; SR-4 is RPSC_FINAL_ANSWER_KEY_WITH_Q139_DELETED.
-- Added the two JSON assets to Flutter pubspec.yaml, loaded them through LocalPreviousPaperCandidates, and added loader tests. App aggregate candidate count is expected to be **2,130**.
+- Added **99 active app candidates from 100 paper question numbers**. Question 52 was expressly deleted by the RPSC official final answer key dated 29-06-2026 and is not included in the active app asset.
+- App asset: apps/mobile/assets/question_bank/sr1_gk_q1_100_candidates.json. All entries have unique SR-1/Q-number candidate IDs, Hindi and English question text, four Hindi and four English choices, final-key option number, Hindi answer, Hindi explanation draft, canonical subject/topic/subtopic, paper name, source PDF page and official answer-key link.
+- All original PDF page images covering question content were visually checked, p.2–p.22. Page map: Q1–6 p.2; Q7–11 p.3; Q12–16 p.4; Q17–21 p.5; Q22–24 p.6; Q25–27 p.7; Q28–32 p.8; Q33–37 p.9; Q38–42 p.10; Q43–48 p.11; Q49–54 p.12; Q55–60 p.13; Q61–63 p.14; Q64–66 p.15; Q67–71 p.16; Q72–75 p.17; Q76–78 p.18; Q79–82 p.19; Q83–88 p.20; Q89–94 p.21; Q95–100 p.22.
+- The fifth printed 'Question not attempted' bubble was not treated as a substantive choice. Four actual options are saved for every active candidate.
+- Official final-key answer sequence is recorded per active row. Q58 remains flagged because the systematic-sampling notation in the printed question requires independent subject-matter reconciliation; the official final-key option is preserved, but its explanation is explicitly provisional.
+- Loader uses expectedCount 99, maximum question number 100 and excludedQuestionNumbers {52}. The Flutter data test checks consecutive active question IDs (with Q52 omitted), official key sequence, PDF page locators, four Hindi/English options, answer/explanation presence and review-only status.
+- Two supplementary offline taxonomy concepts were added: Jasnathi sect / Nathdwara painting style; other precise subtopics include middle Mahi basin, conservation reserves and Indian statistics. The complete offline catalogue has **357 concepts**.
 
-## Remaining work and source-quality gates
+## SR-2 — pending option segmentation and final-key reconciliation
 
-### SR-1 — 100 records
+- 150 OCR candidate rows exist, but choices are preserved as mixed OCR blocks rather than four parsed Hindi/English options.
+- RPSC final key exists, but the intake records only provisional model-key option numbers; final answer option order has not yet been reconciled against the booklet's printed option order. Do not import provisional option positions as final answers.
+- Next: visually proof original PDF pages in question order, segment and translate each four-option group, then match the semantic answer text to the RPSC final key even if option order has changed. Add Hindi explanations and topic mapping only after the correct answer is established. Begin Q1-Q10 and extend sequentially without gaps.
 
-All rows are OCR candidates. Four options are not segmented into options_hi/English options; page-by-page visual segmentation and corrected Hindi transcription are required. The structured source says the answer source is model-key-only and the final key has not been located. Hindi explanations and canonical topic mappings are pending.
+## SR-3 — Q1-Q40 added; Q41-Q150 pending
 
-### SR-2 — 150 records
+- 40 common GK question appearances are in the app. Q41-Q150 (110 concerned-subject questions) remain to be imported with technical Hindi explanations and canonical taxonomy review. Do not repeat Q1-Q40.
 
-All rows preserve OCR blocks but do not yet have four parsed options. The final key exists, but the source intake says the model-key option sequence has not been reconciled to the final-key option order. Do not use the provisional answer as final. Hindi explanations, page-image review and canonical topic mappings are pending.
+## SR-4 — Q1-Q40 added; Q41-Q150 pending
 
-### SR-3 — Q41-Q150 (110 records)
+- 40 common GK question appearances are in the app. Q41-Q150 contain 110 source records; Q139 is deleted by the RPSC final key, so 109 active technical-subject questions remain. Do not import deleted Q139 or repeat Q1-Q40.
 
-Questions/options and RPSC final-key answer positions are in the structured source. Hindi explanations and canonical topic/subtopic review are pending. Start with Q41-Q50, validate each technical Shalakya Tantra answer/explanation against authoritative subject references, and preserve original source page references. Q1-Q40 are already in the app and must not be repeated.
+## SR-5 — source blocked
 
-### SR-4 — Q41-Q150 (110 source records)
+No SR-5 PDF is present in the current main source tree. Do not infer its paper identity or make up question/answer data. Add it only after the actual source PDF is uploaded.
 
-Questions/options and final-key metadata are in the structured source. Hindi explanations and canonical topic/subtopic review are pending. Q139 is marked deleted in the final key and must remain excluded from the active app question bank; import the remaining active questions only. Q1-Q40 are already in the app and must not be repeated.
+## App totals and quality status
 
-### SR-5 — source blocked
+- New manual series candidates in app: SR-1 99 + SR-3 40 + SR-4 40 = **179** distinct paper appearances. SR-2 and SR-5 have zero app candidates so far.
+- Aggregate offline Previous Paper candidate loader expectation: **2,229** (the pre-existing 2,050 candidates plus 80 SR-3/SR-4 GK appearances and 99 active SR-1 records).
+- All newly imported candidates remain NEEDS_REVIEW and CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM; live_database_write=false. No VERIFIED promotion, learner Previous Exam approval, Quiz admission, live database write or schema migration occurred.
+- Latest exact-main runs triggered after the SR-1 completion: backend/tests #51716841397 and Flutter client #51716841336. Both were queued at the last status check; no pass or APK success is claimed.
 
-No SR-5 PDF or source candidate file exists in the current main-branch source tree. Do not infer or generate SR-5 questions. Resume only after the actual SR-5 paper PDF is added.
+## Exact next work
 
-## Safety/quality state
+1. Continue with SR-2 Q1-Q10: visually inspect the source page images, segment four printed options, translate into Hindi, and map the final-key answer by answer content rather than reusing the provisional letter/option index. Keep pending status wherever the answer cannot be matched unambiguously.
+2. Continue SR-2 in strict question order through Q150 and update the candidate asset, loader, tests and per-question tracker.
+3. Then continue SR-3 Q41-Q150 and SR-4 Q41-Q150 (excluding deleted Q139), each with technical explanations and canonical subject/topic/subtopic.
+4. SR-5 is blocked until its actual PDF appears in docs/sources.
 
-All 80 imported records remain NEEDS_REVIEW and CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM; all have live_database_write=false. Source-image proofread and independent fact/explanation review remain pending. They are not marked VERIFIED, not promoted to the final learner Previous Exam bank and not admitted to Quiz.
-
-## Exact next step
-
-1. Start SR-1 Q1-Q10 from the existing PDF; visually segment each complete question and four options, check against RPSC model key, add Hindi answer/explanation and canonical mapping.
-2. Continue SR-1 in question-number order with no gaps.
-3. Process SR-2 only after final-key option-order reconciliation.
-4. Complete SR-3 Q41-Q150, then SR-4 Q41-Q150 excluding deleted Q139.
-5. Add SR-5 only after its source file is present.
-
-**Do not redo SR-3/SR-4 Q1-Q40. Do not claim all SR-1–SR-5 papers complete.**
+**Do not redo SR-1 Q1-Q100, SR-3 Q1-Q40 or SR-4 Q1-Q40. Do not claim the full SR-1–SR-5 series is complete.**
