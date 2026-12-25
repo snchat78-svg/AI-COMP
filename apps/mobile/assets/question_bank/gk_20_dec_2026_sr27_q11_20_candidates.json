@@ -1,0 +1,814 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-27 Q11-Q20: ten page-image-matched Hindi Previous Paper candidate appearances from RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject, OSA-24. Official final-key answers published 01-04-2025; four Hindi/English options, explanations, source page and existing topic/subtopic mappings; review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q11-Q13 original PDF page 4; Q14-Q19 page 5; Q20 page 6. Official RPSC final-key options: 11=2, 12=2, 13=2, 14=3, 15=4, 16=4, 17=2, 18=1, 19=3, 20=1. No separate live database write or learner Previous Exam publishing.",
+  "source_manifest": {
+    "source_id": "SR-27",
+    "file_name": "27 gk .pdf",
+    "sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+    "exam_date": "2024-08-25",
+    "booklet_code": "OSA-24",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q011",
+      "concept_id": "catalog.rajasthan_history_historical_sources_archaeological_excavations",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत",
+      "canonical_subtopic": "पुरातात्विक उत्खनन एवं अवशेष",
+      "question_number": 11,
+      "question_text_hi": "निम्नलिखित में से कौनसे कथन सत्य हैं? (i) रंगमहल का उत्खनन वी.एन. मिश्रा एवं राजस्थान राज्य पुरातत्व विभाग ने संयुक्त रूप से 1959 ई. में किया था। (ii) उत्तरी राजस्थान में रंगमहल प्राक्-हड़प्पा युगीन पुरास्थल है। (iii) रंगमहल का उत्खनन स्वीडन के पुरातत्ववेत्ता हन्ना रयड ने 1952–53 ई. में किया था। (iv) रंगमहल संस्कृति कुषाण कालीन है। सही उत्तर चुनिए—",
+      "question_text_en": "Which of the following statements are true? (i) Rangmahal was excavated jointly by V.N. Mishra and Rajasthan State Archaeology Department in 1959 AD. (ii) Rangmahal is a Pre-Harappan archaeological site in Northern Rajasthan. (iii) Rangmahal was excavated by Swedish archaeologist Hanna Rydh in 1952–53 AD. (iv) Rangmahal culture is of Kushan period. Select the correct answer.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(ii) और (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(iii) और (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i) और (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(i) और (ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(ii) and (iii)"
+        },
+        {
+          "key": "2",
+          "text": "(iii) and (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i) and (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(i) and (ii)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (iii) और (iv)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 11",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 11, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तरकुंजी में विकल्प 2 सही है। स्वीडिश पुरातत्ववेत्ता हन्ना रयड द्वारा रंगमहल का उत्खनन 1952–53 में किया गया था और रंगमहल संस्कृति कुषाण काल से संबंधित मानी जाती है; इसे प्राक्-हड़प्पा स्थल बताने वाला कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q012",
+      "concept_id": "catalog.rajasthan_art_and_culture_painting_and_handicrafts_other_painting_styles",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "अन्य राजस्थानी चित्रशैलियाँ",
+      "question_number": 12,
+      "question_text_hi": "शेखावाटी में ‘कृष्ण की आठ गोपियाँ एक हाथी के रूप में चित्रित’ भित्तिचित्र कहाँ मिलता है?",
+      "question_text_en": "Where is the painting 'Krishna with eight Gopis depicted as an elephant' found in Shekhawati?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कनोड़िया हवेली, मुकुंदगढ़"
+        },
+        {
+          "key": "2",
+          "text": "गोयनका हवेली, फतेहपुर"
+        },
+        {
+          "key": "3",
+          "text": "रुइया हवेली, रामगढ़"
+        },
+        {
+          "key": "4",
+          "text": "पोद्दार हवेली, नवलगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kanodia Haveli, Mukundgarh"
+        },
+        {
+          "key": "2",
+          "text": "Goenka Haveli, Fatehpur"
+        },
+        {
+          "key": "3",
+          "text": "Ruia Haveli, Ramgarh"
+        },
+        {
+          "key": "4",
+          "text": "Poddar Haveli, Nawalgarh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — गोयनका हवेली, फतेहपुर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 12",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 12, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "यह शेखावाटी की हवेली-भित्तिचित्र परंपरा का विशिष्ट चित्र है। RPSC की अंतिम उत्तरकुंजी में इसका स्थान गोयनका हवेली, फतेहपुर (विकल्प 2) दिया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q013",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 13,
+      "question_text_hi": "निम्नलिखित को सुमेलित कीजिए एवं नीचे दिए गए कूट में से सही उत्तर का चयन कीजिए— (लेखक) (A) जयानकभट्ट (B) नयचन्द्र (C) राजशेखर (D) चन्द्रशेखर। (ग्रंथ) (i) प्रबंधकोश (ii) हम्मीरमहाकाव्य (iii) पृथ्वीराजविजय (iv) सुर्जनचरित।",
+      "question_text_en": "Match the following authors and books: (A) Jayanakabhatta (B) Nayachandra (C) Rajasekhara (D) Chandrashekhara. (i) Prabandhakosha (ii) Hammiramahakavya (iii) Prithvirajavijaya (iv) Surjancharit.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-(ii), B-(iv), C-(iii), D-(i)"
+        },
+        {
+          "key": "2",
+          "text": "A-(iii), B-(ii), C-(i), D-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "A-(i), B-(iii), C-(ii), D-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "A-(iv), B-(i), C-(iii), D-(ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A-(ii), B-(iv), C-(iii), D-(i)"
+        },
+        {
+          "key": "2",
+          "text": "A-(iii), B-(ii), C-(i), D-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "A-(i), B-(iii), C-(ii), D-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "A-(iv), B-(i), C-(iii), D-(ii)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — A-(iii), B-(ii), C-(i), D-(iv)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 13",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 13, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तरकुंजी विकल्प 2 देती है: जयानकभट्ट—पृथ्वीराजविजय; नयचन्द्र—हम्मीरमहाकाव्य; राजशेखर—प्रबंधकोश; चन्द्रशेखर—सुर्जनचरित।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q014",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bijolia_movement",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "बिजौलिया किसान आंदोलन",
+      "question_number": 14,
+      "question_text_hi": "बिजोलिया आंदोलन के विषय में कौनसे कथन सत्य हैं? (i) 1903 ई. में राव कृष्ण सिंह ने बिजोलिया क्षेत्र में चंवरी कर लगाया। (ii) पृथ्वी सिंह ने मेवाड़ द्वारा नए जागीरदार से ‘तलवार बंधाई’ के रूप में ली गई रकम का भार जनता पर डाल दिया। (iii) विरोध स्वरूप किसानों ने संपूर्ण जागीर में हल नहीं चलाया। (iv) पृथ्वी सिंह ने गलती समझकर किसानों को कुछ रियायतें देने की घोषणा की। सही उत्तर चुनिए—",
+      "question_text_en": "Which statements are true about the Bijolia Movement? (i) In 1903, Rao Krishna Singh imposed Chanwari tax in the Bijolia area. (ii) Prithvi Singh put the burden of the amount taken by Mewar as 'Talwar Bandhai' from the new Jagirdar on the subjects. (iii) In protest, the farmers did not plough in the entire Jagir. (iv) Prithvi Singh understood the mistake and announced some concessions to farmers. Select the correct answer.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(ii), (iii) और (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii) और (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii) और (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(i) और (ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(ii), (iii) and (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (iii) and (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii) and (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(i) and (ii)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (i), (ii) और (iii)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 14",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 14, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तरकुंजी में कथन (i), (ii) और (iii) सही हैं। बिजोलिया क्षेत्र में चंवरी कर, तलवार बंधाई की राशि का भार और विरोध में किसानों द्वारा हल न चलाना आंदोलन के प्रमुख प्रसंग हैं; कथन (iv) को सही नहीं माना गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q015",
+      "concept_id": "catalog.rajasthan_history_historical_sources_archaeological_excavations",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत",
+      "canonical_subtopic": "पुरातात्विक उत्खनन एवं अवशेष",
+      "question_number": 15,
+      "question_text_hi": "अजमेर संग्रहालय में प्रदर्शित लिंगोद्भव मूर्ति कहाँ से प्राप्त हुई है?",
+      "question_text_en": "From where was the Lingodbhav idol displayed in Ajmer Museum obtained?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ओसियां"
+        },
+        {
+          "key": "2",
+          "text": "बूचकलां"
+        },
+        {
+          "key": "3",
+          "text": "आभानेरी"
+        },
+        {
+          "key": "4",
+          "text": "हर्षनाथ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Osiyan"
+        },
+        {
+          "key": "2",
+          "text": "Buchkala"
+        },
+        {
+          "key": "3",
+          "text": "Abhaneri"
+        },
+        {
+          "key": "4",
+          "text": "Harshnath"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — हर्षनाथ",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 15",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 15, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तरकुंजी के अनुसार अजमेर संग्रहालय में प्रदर्शित लिंगोद्भव मूर्ति हर्षनाथ से प्राप्त हुई थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q016",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 16,
+      "question_text_hi": "जनगणना 2011 के अनुसार, राजस्थान में 5 लाख से अधिक जनसंख्या वाले शहर/नगरीय संकुल कितने थे?",
+      "question_text_en": "As per Census 2011, how many cities/urban agglomerations in Rajasthan had a population of more than 5 lakh?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "6"
+        },
+        {
+          "key": "2",
+          "text": "4"
+        },
+        {
+          "key": "3",
+          "text": "3"
+        },
+        {
+          "key": "4",
+          "text": "5"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "6"
+        },
+        {
+          "key": "2",
+          "text": "4"
+        },
+        {
+          "key": "3",
+          "text": "3"
+        },
+        {
+          "key": "4",
+          "text": "5"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 5",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 16",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 16, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जनगणना 2011 के आधार पर 5 लाख से अधिक जनसंख्या वाले शहर/नगरीय संकुलों की संख्या पाँच थी। RPSC अंतिम उत्तरकुंजी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q017",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 17,
+      "question_text_hi": "2011 की जनगणना के अनुसार राजस्थान में 15–24 वर्ष के आयु वर्ग के युवाओं की साक्षरता दर क्या थी?",
+      "question_text_en": "According to Census 2011, what was the literacy rate of youth in Rajasthan in the age group of 15–24 years?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "96.54%"
+        },
+        {
+          "key": "2",
+          "text": "81.73%"
+        },
+        {
+          "key": "3",
+          "text": "79.46%"
+        },
+        {
+          "key": "4",
+          "text": "88.89%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "96.54%"
+        },
+        {
+          "key": "2",
+          "text": "81.73%"
+        },
+        {
+          "key": "3",
+          "text": "79.46%"
+        },
+        {
+          "key": "4",
+          "text": "88.89%"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 81.73%",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 17",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 17, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तरकुंजी के अनुसार राजस्थान में 15–24 वर्ष के युवाओं की साक्षरता दर 81.73 प्रतिशत थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q018",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_solar_energy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "सौर ऊर्जा",
+      "question_number": 18,
+      "question_text_hi": "निम्नलिखित में से कौनसा सौर ऊर्जा संयंत्र–जिला सही सुमेलित नहीं है?",
+      "question_text_en": "Which of the following Solar Power Plant–District pairs is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धूनी — सीकर"
+        },
+        {
+          "key": "2",
+          "text": "अगोरिया — बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "गोरीर — झुंझुनूं"
+        },
+        {
+          "key": "4",
+          "text": "मोकला — जैसलमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dhuni — Sikar"
+        },
+        {
+          "key": "2",
+          "text": "Agoriya — Barmer"
+        },
+        {
+          "key": "3",
+          "text": "Gorir — Jhunjhunu"
+        },
+        {
+          "key": "4",
+          "text": "Mokala — Jaisalmer"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — धूनी — सीकर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 18",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 18, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तरकुंजी में विकल्प 1 को असुमेलित जोड़ी माना गया है। अन्य तीन दिए गए सौर ऊर्जा संयंत्र अपने संबंधित जिलों से मेल खाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q019",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_luni_river",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "लूणी नदी",
+      "question_number": 19,
+      "question_text_hi": "लूणी नदी के विषय में निम्नलिखित में से कौनसा कथन असत्य है?",
+      "question_text_en": "Which of the following statements about the Luni River is false?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उद्गम से बालोतरा कस्बे तक इसका पानी मीठा है।"
+        },
+        {
+          "key": "2",
+          "text": "लूणी नदी बेसिन की पूर्वी सीमा ‘काला भूरा डूंगर’ है।"
+        },
+        {
+          "key": "3",
+          "text": "यह राजस्थान के कुल अपवाह क्षेत्र के 5.6 प्रतिशत भाग पर प्रवाहित होती है।"
+        },
+        {
+          "key": "4",
+          "text": "यह नदी कच्छ के रण तक प्रवाहित होती है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Its water is sweet from its origin to Balotra town."
+        },
+        {
+          "key": "2",
+          "text": "The eastern boundary of the Luni River basin is 'Kala Bhura Dungar'."
+        },
+        {
+          "key": "3",
+          "text": "It flows over 5.6 percent of the total drainage area of Rajasthan."
+        },
+        {
+          "key": "4",
+          "text": "This river flows up to the Rann of Kutch."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राजस्थान के कुल अपवाह क्षेत्र का 5.6 प्रतिशत",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 19",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 19, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तरकुंजी विकल्प 3 को असत्य कथन बताती है। लूणी नदी का उद्गम, बालोतरा तक मीठा पानी, बेसिन की पूर्वी सीमा और कच्छ के रण तक प्रवाह अन्य कथनों में वर्णित हैं; 5.6 प्रतिशत वाला अपवाह क्षेत्र संबंधी कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q020",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 20,
+      "question_text_hi": "जनगणना 2011 के अनुसार, राजस्थान में नगरीय क्षेत्र में 800 से कम लिंगानुपात रखने वाला जिला कौनसा है?",
+      "question_text_en": "As per Census 2011, which district of Rajasthan had a sex ratio of less than 800 in urban areas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "2",
+          "text": "गंगानगर"
+        },
+        {
+          "key": "3",
+          "text": "बाड़मेर"
+        },
+        {
+          "key": "4",
+          "text": "अलवर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaisalmer"
+        },
+        {
+          "key": "2",
+          "text": "Ganganagar"
+        },
+        {
+          "key": "3",
+          "text": "Barmer"
+        },
+        {
+          "key": "4",
+          "text": "Alwar"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — जैसलमेर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-27 | RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — G.K. & Concerned Subject — प्रश्न 20",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 20, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=6",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जनगणना 2011 के नगरीय क्षेत्र के लिंगानुपात संबंधी आँकड़ों में 800 से कम लिंगानुपात वाला जिला जैसलमेर था। RPSC की अंतिम उत्तरकुंजी विकल्प 1 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf"
+      ]
+    }
+  ]
+}
