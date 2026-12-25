@@ -214,6 +214,10 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr24_q1_150_candidates.json';
   static const String _sr25GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr25_q1_150_candidates.json';
+  static const String _sr3GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr3_q1_40_candidates.json';
+  static const String _sr4GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr4_q1_40_candidates.json';
   static const String _sr13GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr13_q1_100_candidates.json';
   static const String _sr14GkAssetPath =
@@ -1966,8 +1970,25 @@ class LocalPreviousPaperCandidates {
       throw const FormatException('SR-10 GK Q81-Q100 must be Education Psychology, unique Hindi four-option and review-only candidates.');
     }
 
+    final sr3GkRows = await _readSeriesGkAsset(
+      _sr3GkAssetPath,
+      sourceId: 'SR-3',
+      examName: 'RPSC Lecturer (Ayush Department) CBRT Examination 2025',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/3.',
+      answerKeyStatus: 'RPSC_FINAL_ANSWER_KEY',
+    );
+    final sr4GkRows = await _readSeriesGkAsset(
+      _sr4GkAssetPath,
+      sourceId: 'SR-4',
+      examName: 'RPSC Lecturer (Ayush Department) CBRT Examination 2025',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/4.',
+      answerKeyStatus: 'RPSC_FINAL_ANSWER_KEY_WITH_Q139_DELETED',
+    );
+
     final allRows = <LocalPreviousPaperCandidate>[
       ...rows,
+      ...sr3GkRows,
+      ...sr4GkRows,
       ...sr9Rows,
       ...sr9ChemistryRows,
       ...sr9ChemistryNextRows,
