@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-26 to SR-35 intake/extraction started
+
+- Current Phase 6.56 work unit: ten existing source PDFs inventoried; no prior SR26–35 extraction or candidate assets existed.
+- Regression test repaired at [88efa38](https://github.com/snchat78-svg/AI-COMP/commit/88efa388872c0a0350b09b018c1dbd643c4e7ea8): exact supplementary subject subtopic counts are India GS 42, Educational Psychology 12, Hindi 7, English 6, PR/Journalism 5 (72 total, rather than stale 56).
+- Page extraction workflow [commit 8b96536](https://github.com/snchat78-svg/AI-COMP/commit/8b96536e87cc68b492a17e67b5b80239975b9994); run [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) status `in_progress`. Backend run [#51726716569](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716569) status `in_progress`, both on exact SHA `8b96536e87cc68b492a17e67b5b80239975b9994`.
+- No SR26–35 candidate rows yet; source identity/key/page review still pending. Existing 6.56 remains **IN_PROGRESS**; 6.57 **PLANNED/GATED**; 6.58 **BLOCKED**; Phase 2.2 **BLOCKED**.
+- No phase gate waived; no live database or Quiz changes.
+
+**NEXT:** validate completed SR26–35 extraction artifact and identify papers/answer-key sources before question candidate authoring.
+
+---
+
 ## 2026-12-25 — Phase 6.56 official PDF text audit; visual gate still blocked
 
 - Starting `main` HEAD: `f40cb5f103f58eb99051231f99492031c9e6c8fd`; open PRs #129/#145/#146 inspected for awareness only.

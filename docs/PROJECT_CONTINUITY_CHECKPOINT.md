@@ -1,3 +1,17 @@
+## 2026-12-25 — SR-26 to SR-35 source intake started (Phase 6.56)
+
+- Starting source inventory was reconciled against live `main`; ten original PDFs exist under `docs/sources/` (SR-26 through SR-35). No prior SR26–35 page extraction, tracker, or app candidate asset was present.
+- Added regression correction [commit 88efa38](https://github.com/snchat78-svg/AI-COMP/commit/88efa388872c0a0350b09b018c1dbd643c4e7ea8): the supplementary subject catalogue has 72 subtopics (India GS 42, Educational Psychology 12, Hindi 7, English 6, Public Relations/Journalism 5); the backend test had a stale total of 56.
+- Added [SR-26–35 extraction workflow commit 8b96536](https://github.com/snchat78-svg/AI-COMP/commit/8b96536e87cc68b492a17e67b5b80239975b9994). Workflow run [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) is extracting/rendering every page, hashing each PDF, persisting page-indexed Hindi/English text and retaining rendered-page artifact. At checkpoint time: **IN_PROGRESS**. Backend run [#51726716569](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716569) on the same SHA: **IN_PROGRESS**.
+- New intake audit: [GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md](docs/sources/manual-paper-intake/GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md). Ten repository paths/sizes/blob IDs are recorded there. Cover identities, page counts, printed question counts, answer-key URLs and subject distribution remain pending source-page extraction/review; no values are invented.
+- No SR26–35 questions have been added to the app bank yet. Do not count raw pages/OCR blocks as imported questions. No paper-specific question appearances are merged across papers. Future records must have separate SR/question IDs, four content options, Hindi answer/explanation, exact page locator and canonical topic/subtopic, and stay `NEEDS_REVIEW`.
+- Existing Rajasthan coverage Markdown/CSV is intentionally unchanged: these are Previous Paper appearances, not the separate Rajasthan one-liner/study-note coverage totals. No database, migration, seed, verified-history, Quiz or production changes.
+- Exact-HEAD APK: no Flutter-specific code/assets changed in this intake/extraction increment, so no new Flutter APK is claimed. Newest listed APK remains from an older SHA and is not evidence for this main HEAD.
+
+**EXACT NEXT ACTION:** once workflow #51726716554 finishes, validate ten PDF hashes/page counts and inspect the cover + question pages from its rendered artifact; record each paper's identity, question range and official answer-key provenance before creating the first paper-specific Hindi candidates.
+
+---
+
 ## 2026-12-25 — Phase 6.56 Rajasthan source-image gate recheck
 
 - Starting main HEAD for this evidence pass: `f40cb5f103f58eb99051231f99492031c9e6c8fd`. Open PRs #129, #145 and #146 were reviewed for awareness only; no branch or PR was created.

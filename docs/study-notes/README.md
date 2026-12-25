@@ -1,3 +1,11 @@
+## 2026-12-25 — GK SR-26 to SR-35 source intake
+
+- Ten original PDFs are present and inventoried in [SR-26 to SR-35 intake audit](../sources/manual-paper-intake/GK_20_DEC_2026_SR26_TO_SR35_INTAKE_AUDIT.md).
+- Page-wise extraction workflow [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) is `in_progress`; backend regression run [#51726716569](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716569) is `in_progress`.
+- This work is Previous Paper ingestion, separate from Rajasthan one-liner study-note coverage. Do not add question appearances to the Rajasthan coverage totals. Repeat appearances must preserve per-paper references; all drafts remain NEEDS_REVIEW.
+
+---
+
 ## 2026-12-24 — Rajasthan Geography Batch 28
 
 Subject totals: History 599, Geography 240, Polity & Administration 217, Art & Culture 412, Economy 158.

@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-26 to SR-35 source intake start (Phase 6.56)
+
+- Ten PDFs `docs/sources/26. gk.pdf` through `docs/sources/35. gk.pdf` were confirmed in current main; no extraction assets or question candidates exist for these ten papers yet.
+- Backend regression assertion corrected for actual supplementary subject hierarchy: India GS 42, Education Psychology 12, Hindi 7, English 6 and PR/Journalism 5 subtopics (72 total).
+- New page extraction workflow commit [8b96536](https://github.com/snchat78-svg/AI-COMP/commit/8b96536e87cc68b492a17e67b5b80239975b9994); run [#51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554) `in_progress`; exact-HEAD backend tests [#51726716569](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716569) `in_progress`.
+- This intake is a distinct Previous Paper appearance stream; do not add it to the separate Rajasthan one-liner coverage counts. Retain duplicate question appearances under separate SR references.
+- All generated candidates will stay NEEDS_REVIEW; no new concept/parent topic, final-key match, app learner publication or review gate is assumed.
+
+**NEXT ACTION:** finish source extraction/page inventory, inspect covers and keys, then add the first contiguous question batch with four options, Hindi answer/explanation and canonical topic mapping.
+
+---
+
 ## 2026-12-25 — Phase 6.56 Rajasthan evidence-gate recheck
 
 - At starting main SHA `f40cb5f103f58eb99051231f99492031c9e6c8fd`, retried official CGWB Table 4 PDF page image (PDF p.25). Direct open and supported screenshot failed; official-domain text extraction succeeded and corroborated the five already-recorded Batch 28 area values at Table 4, printed p.16 / PDF text lines 959–983.

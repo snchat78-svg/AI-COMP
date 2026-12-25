@@ -1,3 +1,16 @@
+## 2026-12-25 — SR-26 to SR-35 source intake started
+
+- Current main work: confirmed all ten uploaded source PDFs and that no prior extraction/tracker/app candidate set exists for SR-26–SR-35.
+- Updated stale backend regression test in [88efa38](https://github.com/snchat78-svg/AI-COMP/commit/88efa388872c0a0350b09b018c1dbd643c4e7ea8): supplementary subtopic counts are 42 India GS + 12 Educational Psychology + 7 Hindi + 6 English + 5 PR/Journalism = 72.
+- Added existing-method batch extractor in [8b96536](https://github.com/snchat78-svg/AI-COMP/commit/8b96536e87cc68b492a17e67b5b80239975b9994). It renders every PDF page, extracts embedded text or Hindi-English OCR, computes per-source SHA-256, writes a page index and page-wise text, uploads rendered source images and safely rebases its text inventory onto main.
+- Extraction [run #51726716554](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716554): `in_progress`; backend tests [run #51726716569](https://github.com/snchat78-svg/AI-COMP/actions/runs/51726716569): `in_progress`; exact run SHA `8b96536e87cc68b492a17e67b5b80239975b9994`.
+- No question candidates have yet been imported; page/cover identity, printed question totals, official answer-key provenance and subject/topic distribution must be established from extraction/source pages. No question number or answer is fabricated. No DB/Quiz/VERIFIED promotion.
+- No Flutter source/assets changed in this unit; no fresh APK was built or claimed.
+
+**NEXT ACTION:** verify extraction job output and inspect the ten covers/source pages, then start source-matched SR26 question candidates in numeric order.
+
+---
+
 ## 2026-12-25 — Phase 6.56 CGWB source text corroboration; screenshot gate blocked
 
 - Starting main HEAD: `f40cb5f103f58eb99051231f99492031c9e6c8fd`.
