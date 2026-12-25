@@ -1,3 +1,19 @@
+## 2026-12-25 — SR-32 Rajasthan GK/GS priority intake (29 candidates)
+
+- Source: `docs/sources/32.gk.pdf`; SHA-256 `74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01`. RPSC final key identifies **Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject**, exam date **16-06-2023**, 150 numbered questions, 32 PDF pages. Cover OCR reads booklet `PTAS2` and paper code `0`; both are explicitly labelled OCR-only pending visual verification.
+- RPSC Official FINAL answer key published **24-06-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf.
+- Added **29 Rajasthan GK/GS candidates** from the GK section Q1–Q40: Q1–Q9, Q11–Q13, Q15–Q21, Q26, Q28–Q29, Q33–Q34 and Q36–Q40. Each has Hindi and English stem, four Hindi/English choices, final-key option, Hindi answer/explanation, exact original PDF page, existing catalogue concept mapping and answer-key/source provenance.
+- Q14 is marked `*` in the final key and is excluded. Indian/world GK Q27, Q30–Q32 is deferred to priority stage 2. OCR-unreadable/incomplete questions Q10, Q22–Q25 and Q35 are skipped with question number/page and reason in the 150-row tracker. Do not guess or promote them without stronger source evidence.
+- Tracker `GK_20_DEC_2026_SR32_QUESTION_TRACKER.csv` reconciles all 150 numbers: 29 review candidates, 8 official deletions (Q14, Q43, Q44, Q76, Q85, Q87, Q96, Q138), 4 stage-2 Indian/world GK deferrals (Q27, Q30–Q32), 6 OCR skips (Q10, Q22–Q25, Q35), and 103 remaining concerned-subject questions deferred.
+- Flutter asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr32_rj_gk_q1_40_candidates.json`; registered in `pubspec.yaml`, wired to `LocalPreviousPaperCandidates`, and covered by an SR-32-specific regression test. Expected bundled review-only bank count increased **2,540 → 2,569**. Across SR-26–SR-32, recorded candidate count is **340** (prior 311 + SR-32 29).
+- All 29 remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; there was no live database write and no learner-facing Previous Exam/Quiz publication. Q21 has a PLFS age-group/metric-scope recheck flag; Q8's quoted text attribution needs independent reference recheck.
+- Integrity boundary: source text in the repository is Tesseract Hindi+English OCR. Original PDF page-image visual QA could not be completed in this environment; every candidate remains flagged for page-image proofing before publication. Do not say the 29 are fully visually proofread. Regression tests were authored but CI success has not yet been verified.
+- Commits: candidate asset `f7cf89e` then cover-OCR metadata correction `1de787a`; pubspec `022105a`; offline loader `b788db8`; regression test/global count `bfa74c0`; 150-question tracker `a7e7739`.
+
+**NEXT:** continue with **SR-33**. Verify its exam identity and official key; add all readable Rajasthan GK/GS first, page by page, with Hindi explanations. Keep Indian/world GK deferred until the Rajasthan-first sweep is complete through SR-35. Revisit SR-32 skipped OCR items only if readable original page images become accessible. Preserve candidate-only and no-live-write guards.
+ 
+---
+
 ## 2026-12-25 — SR-31 Rajasthan GK/GS priority intake (21 candidates)
 
 - Source identity: **RPSC Food Safety Officer (Medical and Health Services Deptt.) Competitive Examination 2022**; exam date **27-06-2023**, GK and Concerned Subject, booklet **OSF-32**, paper code 00, 150 questions, 32 PDF pages. Repository PDF: `https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf`; SHA-256 `117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135`.
