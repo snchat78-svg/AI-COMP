@@ -1,3 +1,18 @@
+## 2026-12-25 — Stage 2 Indian/World GK: SR-29 completed (30 candidates)
+
+- Source: `docs/sources/29. gk.pdf`; SHA-256 `b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f`; 32 PDF pages. Exam: **RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others**, exam date **23-03-2025**, paper code 01, booklet ORE-25, 120 questions.
+- Official RPSC final answer key published **22-07-2025**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf. Independent full paper transcription with answers/explanations: https://pyqsaarthi.com/paper/rpsc-eo-ro-g-k-and-others-2022/.
+- Added **30 Indian/World GK priority candidates**: Q43, Q45, Q47, Q51, Q53, Q55–Q58, Q60–Q63, Q66, Q71–Q80, Q111–Q113, Q117, Q118 and Q120. This exact set matches the SR-29 stage-2 tracker queue.
+- Candidate records contain Hindi and English question stems, four Hindi and English options, final RPSC answer-key option number, Hindi answer/explanation, exact PDF page and existing Indian topic/subtopic mapping. Source text reconciled with the independent transcription; original PDF page-image QA remains pending.
+- Q54 was officially deleted by RPSC and was not part of the deferred batch; it remains excluded and was not reintroduced.
+- Flutter asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr29_indian_world_gk_q43_120_candidates.json`. Registered in `pubspec.yaml`, loaded by `LocalPreviousPaperCandidates`, and covered by an SR-29 regression test. Expected bundled review-only count increased **2,702 → 2,732**.
+- Tracker `GK_20_DEC_2026_SR29_QUESTION_TRACKER.csv` updated 30 rows to `CANDIDATE_ADDED`; 120 paper questions remain tracked, and no stage-2 deferred entries remain in SR-29.
+- All 30 remain `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`; no live database or learner-facing publication. CI status is not yet claimed.
+ 
+**NEXT:** continue stage 2 with **SR-31**, using its six deferred Indian/World GK question numbers from its tracker. Then SR-32, SR-33, SR-34 and SR-35. Do not repeat any prior Rajasthan GK or SR-30/SR-29 Indian/World GK candidates. After stage 2 is complete continue Hindi → English → Mathematics → Science.
+
+---
+
 ## 2026-12-25 — Stage 2 Indian/World GK: SR-30 completed (29 candidates)
 
 - Paper: **Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)**; exam date 30-07-2023; booklet STB-22; paper code OB; source `docs/sources/30. gk.pdf`; SHA-256 `6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c`.
