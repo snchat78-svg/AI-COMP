@@ -62,7 +62,7 @@ void main() {
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
       expect(item.optionsEnglish, hasLength(4));
-      expect(item.optionsEnglish.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
