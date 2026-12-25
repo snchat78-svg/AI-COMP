@@ -1,3 +1,15 @@
+## 2026-12-25 — Phase 6.56 CGWB source text corroboration; screenshot gate blocked
+
+- Starting main HEAD: `f40cb5f103f58eb99051231f99492031c9e6c8fd`.
+- Official CGWB PDF direct open and page-image screenshot (PDF p.25, zero-based index 24) failed as inaccessible. Official-domain indexed PDF text opened; Table 4 lines 959–983 confirm the five existing Batch 28 values (Banganga 8,583; Ghaggar 5,202; Shekhawati 9,751; Sukli 990; West Banas 1,831 sq km).
+- This was an evidence audit only: no new candidate/data or code changes. It does not constitute visual QA or independent review. Batch 18 remains 25/25 NEEDS_REVIEW; no DB/migration/promotion.
+- Backend exact-starting-HEAD run [#51717113768](https://github.com/snchat78-svg/AI-COMP/actions/runs/51717113768) queued; no exact-HEAD Flutter run or artifact available. No APK claim.
+- Phase status unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED.
+
+**NEXT ACTION:** retry supported page-image access for the official Batch 18 source pages.
+
+---
+
 ## 2026-12-25 — SR-1 Q1-Q100 app import complete (99 active; Q52 officially deleted)
 
 - Completed the source-page image pass for SR-1 questions Q1-Q100 across original PDF pages 2-22; all Hindi stems and four substantive options matched. The printed fifth 'Question not attempted' marker was excluded.
