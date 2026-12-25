@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2269 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2279 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2269));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2269));
+    expect(items, hasLength(2279));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2279));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -2407,6 +2407,42 @@ void main() {
     }
     expect(sr26.first.answerInHindi, 'विकल्प 1 — जोधपुर');
     expect(sr26.last.answerInHindi, 'विकल्प 1 — भरतपुर');
+  });
+
+  test('SR-26 Q41-Q50 are page-matched Hindi candidates with RPSC model-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr26 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-26-Q') &&
+      item.questionNumber >= 41 && item.questionNumber <= 50).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{41:2,42:4,43:3,44:2,45:2,46:4,47:1,48:1,49:2,50:1};
+    expect(sr26, hasLength(10));
+    expect(sr26.map((item)=>item.questionNumber).toList(), <int>[41,42,43,44,45,46,47,48,49,50]);
+    for(final item in sr26) {
+      expect(item.examName, 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)');
+      expect(item.examDate, '2024-09-08');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.'));
+      expect(item.sourceReference, startsWith('SR-26 — RPSC Assistant Professor'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 42 ? 9 : item.questionNumber <= 46 ? 10 : 11;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr26.first.answerInHindi, 'विकल्प 2 — केवल (i) और (iii) सही हैं');
+    expect(sr26.firstWhere((item) => item.questionNumber == 43).answerInHindi, 'विकल्प 3 — (i) और (ii) दोनों सही हैं');
+    expect(sr26.firstWhere((item) => item.questionNumber == 49).explanationHindi, contains('30 दिनों'));
+    expect(sr26.last.answerInHindi, 'विकल्प 1 — राष्ट्रपति एवं प्रधानमंत्री');
   });
 
 }

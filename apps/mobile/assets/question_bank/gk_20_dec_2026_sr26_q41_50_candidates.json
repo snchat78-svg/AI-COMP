@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-26 Q41-Q50: ten page-image-matched Hindi Previous Paper candidates from RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24. Four substantive Hindi options, original English provenance, official RPSC model key, Hindi explanations, exact source pages and existing topic mapping; review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q41-Q42 PDF p.9; Q43-Q46 p.10; Q47-Q50 p.11. Visually checked against source pages. RPSC model key dated 22-10-2024; independent and final-key review remain pending.",
+  "source_manifest": {
+    "source_id": "SR-26",
+    "file_name": "26. gk.pdf",
+    "sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+    "pdf_pages": 24,
+    "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+    "exam_date": "2024-09-08",
+    "booklet_code": "PAS-24",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q041",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_rti_and_citizen_services",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "प्रशासन एवं कानून",
+      "canonical_subtopic": "सूचना का अधिकार एवं नागरिक सेवाएँ",
+      "question_number": 41,
+      "question_text_hi": "नागरिक अधिकार पत्र (Citizen’s Charter) के संबंध में निम्नलिखित कथनों पर विचार कीजिए— (i) यह सेवाओं के मानकों के संबंध में नागरिकों के प्रति संगठन की प्रतिबद्धता है। (ii) यह न्यायालय में न्यायनिर्णेय (justiciable) है। (iii) इसमें प्रतिबद्धता पूरी करने के लिए संगठन की नागरिकों से अपेक्षाएँ भी शामिल होती हैं। सही कूट चुनिए—",
+      "question_text_en": "Consider the following statements regarding Citizen’s Charter: (i) It is a commitment towards citizens in respect of standards of services. (ii) It is justiciable in a Court of Law. (iii) It includes expectations of the organization from citizens for fulfilling its commitment.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (i) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (i) और (iii) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (ii) और (iii) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल (i) और (ii) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (i) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (i) and (iii) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (ii) and (iii) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (i) and (ii) are correct"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (i) और (iii) सही हैं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 9,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 41",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 41, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=9",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "भारत सरकार के Citizen’s Charter पोर्टल के अनुसार अधिकार पत्र संगठन की सेवाओं के मानकों, गुणवत्ता और समय-सीमा के प्रति प्रतिबद्धता बताता है तथा नागरिकों से अपेक्षाएँ भी शामिल करता है। परंतु यह स्वयं न्यायालय में लागू कराया जा सकने वाला कानून नहीं है; इसे non-justiciable बताया गया है। इसलिए (i) और (iii) सही हैं, (ii) गलत है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q042",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राज्य विधानमंडल",
+      "question_number": 42,
+      "question_text_hi": "राजस्थान विधानसभा के अध्यक्ष को पद की शपथ कौन दिलाता है?",
+      "question_text_en": "Who administers the oath of office to the Speaker of Rajasthan State Assembly?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजस्थान के राज्यपाल"
+        },
+        {
+          "key": "2",
+          "text": "राजस्थान उच्च न्यायालय के मुख्य न्यायाधीश"
+        },
+        {
+          "key": "3",
+          "text": "राजस्थान विधानसभा के निवर्तमान अध्यक्ष"
+        },
+        {
+          "key": "4",
+          "text": "कोई नहीं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Governor of Rajasthan"
+        },
+        {
+          "key": "2",
+          "text": "Chief Justice, Rajasthan High Court"
+        },
+        {
+          "key": "3",
+          "text": "Outgoing Speaker of Rajasthan Legislative Assembly"
+        },
+        {
+          "key": "4",
+          "text": "Nobody"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कोई नहीं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 9,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 42",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 42, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=9",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "संविधान के अनुच्छेद 188 के अनुसार विधानसभा का प्रत्येक सदस्य सदन में स्थान ग्रहण करने से पहले राज्यपाल या उनके द्वारा नियुक्त व्यक्ति के समक्ष सदस्यता की शपथ लेता है। अध्यक्ष भी पहले विधायक के रूप में यही शपथ लेता है। अध्यक्ष निर्वाचित होने पर अलग से ‘अध्यक्ष पद की शपथ’ दिलाने का प्रावधान नहीं है; इसलिए प्रश्न का उत्तर ‘कोई नहीं’ है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q043",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_state_legislature",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राज्य विधानमंडल",
+      "question_number": 43,
+      "question_text_hi": "संविधान के अनुच्छेद 191(1) के अंतर्गत राज्य विधानसभा के सदस्यों की निरर्हता के संबंध में विचार कीजिए— (i) ऐसे प्रश्नों पर राज्यपाल का विनिश्चय अंतिम होगा। (ii) ऐसे किसी प्रश्न पर निर्णय करने से पहले राज्यपाल निर्वाचन आयोग की राय लेगा और उसी राय के अनुसार कार्य करेगा। सही कूट चुनिए—",
+      "question_text_en": "Consider the following statements regarding disqualification of a member of the State Assembly under Article 191(1): (i) The Governor’s decision on such questions is final. (ii) Before deciding, the Governor shall obtain the opinion of the Election Commission and act according to such opinion.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (ii) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (i) सही है"
+        },
+        {
+          "key": "3",
+          "text": "(i) और (ii) दोनों सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "न तो (i), न ही (ii) सही है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (ii) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (i) is correct"
+        },
+        {
+          "key": "3",
+          "text": "Both (i) and (ii) are correct"
+        },
+        {
+          "key": "4",
+          "text": "Neither (i) nor (ii) is correct"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (i) और (ii) दोनों सही हैं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 10,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 43",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 43, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=10",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इस विषय की प्रक्रिया संविधान के अनुच्छेद 192 में दी गई है। अनुच्छेद 192(1) के अनुसार सदस्य की निरर्हता का प्रश्न राज्यपाल के निर्णय के लिए भेजा जाता है और निर्णय अंतिम होता है। अनुच्छेद 192(2) के अनुसार निर्णय देने से पहले राज्यपाल निर्वाचन आयोग की राय प्राप्त करेगा और उसी के अनुसार कार्य करेगा। अतः दोनों कथन सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q044",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राज्यपाल",
+      "question_number": 44,
+      "question_text_hi": "वसुंधरा राजे के पहले मुख्यमंत्री कार्यकाल (08.12.2003 से 13.12.2008) के दौरान राजस्थान के कितने राज्यपाल पदासीन रहे?",
+      "question_text_en": "How many persons held the office of Governor of Rajasthan during the first term of Chief Minister Vasundhara Raje (08.12.2003 to 13.12.2008)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तीन"
+        },
+        {
+          "key": "2",
+          "text": "छह"
+        },
+        {
+          "key": "3",
+          "text": "चार"
+        },
+        {
+          "key": "4",
+          "text": "पाँच"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Three"
+        },
+        {
+          "key": "2",
+          "text": "Six"
+        },
+        {
+          "key": "3",
+          "text": "Four"
+        },
+        {
+          "key": "4",
+          "text": "Five"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — छह",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 10,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 44",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 44, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=10",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इस अवधि में नियमित तथा कार्यवाहक/अतिरिक्त प्रभार वाले राज्यपालों को मिलाकर छह व्यक्ति पद पर रहे—कैलाशपति मिश्र (कार्यवाहक), मदन लाल खुराना, टी.वी. राजेश्वर (कार्यवाहक), प्रतिभा पाटिल, ए.आर. किदवई (कार्यवाहक) और शैलेन्द्र कुमार सिंह। इसलिए सही उत्तर छह है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q045",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_minister_and_council_of_ministers",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "मुख्यमंत्री एवं मंत्रिपरिषद",
+      "question_number": 45,
+      "question_text_hi": "राजस्थान की मंत्रिपरिषद की न्यूनतम सदस्य-संख्या कितनी है?",
+      "question_text_en": "The minimum strength of Rajasthan’s Council of Ministers is —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "15"
+        },
+        {
+          "key": "2",
+          "text": "12"
+        },
+        {
+          "key": "3",
+          "text": "30"
+        },
+        {
+          "key": "4",
+          "text": "17"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "15"
+        },
+        {
+          "key": "2",
+          "text": "12"
+        },
+        {
+          "key": "3",
+          "text": "30"
+        },
+        {
+          "key": "4",
+          "text": "17"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 12",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 10,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 45",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 45, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=10",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "संविधान के अनुच्छेद 164(1A) के प्रावधान के अनुसार किसी राज्य की मंत्रिपरिषद में मुख्यमंत्री सहित मंत्रियों की संख्या विधानसभा की कुल सदस्य-संख्या के 15 प्रतिशत से अधिक नहीं होगी, लेकिन कुल संख्या 12 से कम भी नहीं होगी। इसलिए न्यूनतम सदस्य-संख्या 12 है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q046",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राज्य निर्वाचन आयोग",
+      "question_number": 46,
+      "question_text_hi": "राजस्थान राज्य निर्वाचन आयोग के संबंध में निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "question_text_en": "Which of the following statements regarding the State Election Commission, Rajasthan is incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजस्थान राज्य निर्वाचन आयोग का गठन जुलाई 1994 में किया गया।"
+        },
+        {
+          "key": "2",
+          "text": "राज्य निर्वाचन आयोग एक सदस्यीय आयोग है, जिसकी अध्यक्षता राज्य निर्वाचन आयुक्त द्वारा की जाती है।"
+        },
+        {
+          "key": "3",
+          "text": "राज्य निर्वाचन आयोग पंचायती राज संस्थाओं के चुनाव कराने के लिए उत्तरदायी है।"
+        },
+        {
+          "key": "4",
+          "text": "राज्य निर्वाचन आयोग द्वारा पंचायती राज संस्थाओं के 11वें आम चुनाव सितंबर–अक्टूबर 2020 में 25 जिलों के लिए संपन्न कराए गए।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The State Election Commission, Rajasthan was constituted in July 1994."
+        },
+        {
+          "key": "2",
+          "text": "The State Election Commission is a single-member commission headed by the State Election Commissioner."
+        },
+        {
+          "key": "3",
+          "text": "The State Election Commission is responsible for holding elections for Panchayati Raj institutions."
+        },
+        {
+          "key": "4",
+          "text": "The 11th General Election for Panchayati Raj institutions was conducted by the State Election Commission in September–October 2020 for 25 districts."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 25 जिलों वाला कथन असत्य है",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 10,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 46",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 46, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=10",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजस्थान राज्य निर्वाचन आयोग जुलाई 1994 में गठित हुआ, यह एक सदस्यीय आयोग है और पंचायती राज संस्थाओं तथा नगरीय निकायों के चुनाव कराता है। 2020 के 11वें आम पंचायत चुनाव के संबंध में विकल्प में 25 जिले लिखे हैं, जबकि चुनावी स्रोतों में 21 जिलों का उल्लेख है। इसलिए विकल्प 4 में दिया गया 25 जिलों का आँकड़ा गलत है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q047",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_rpsc",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राजस्थान लोक सेवा आयोग",
+      "question_number": 47,
+      "question_text_hi": "राजस्थान राज्य एवं अधीनस्थ सेवाओं के चयन हेतु प्रारंभिक परीक्षा (Preliminary Examination) किस वर्ष से शुरू की गई?",
+      "question_text_en": "From which year was the preliminary examination for selection to Rajasthan State and Subordinate Services introduced?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1984"
+        },
+        {
+          "key": "2",
+          "text": "1982"
+        },
+        {
+          "key": "3",
+          "text": "1988"
+        },
+        {
+          "key": "4",
+          "text": "1986"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1984"
+        },
+        {
+          "key": "2",
+          "text": "1982"
+        },
+        {
+          "key": "3",
+          "text": "1988"
+        },
+        {
+          "key": "4",
+          "text": "1986"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 1984",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 11,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 47",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 47, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=11",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजस्थान राज्य एवं अधीनस्थ सेवाओं की संयुक्त प्रतियोगी भर्ती में प्रारंभिक परीक्षा को स्क्रीनिंग चरण के रूप में 1984 से लागू किया गया। इसका उद्देश्य मुख्य परीक्षा के लिए अभ्यर्थियों की संख्या छाँटना है। RPSC मॉडल उत्तरकुंजी में भी 1984 विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q048",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राजस्थान उच्च न्यायालय",
+      "question_number": 48,
+      "question_text_hi": "1956 में भारत के मुख्य न्यायाधीश एस.आर. दास की सिफारिश पर राजस्थान उच्च न्यायालय के न्यायाधीशों के नए नियुक्ति वारंट जारी किए जाने के समय राजस्थान उच्च न्यायालय के मुख्य न्यायाधीश कौन थे?",
+      "question_text_en": "Who was the Chief Justice of Rajasthan High Court when fresh warrants of appointment for judges of Rajasthan were issued on the recommendation of Chief Justice of India S.R. Das in 1956?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कैलाश वांचू"
+        },
+        {
+          "key": "2",
+          "text": "इन्द्रनाथ मोदी"
+        },
+        {
+          "key": "3",
+          "text": "डी.एस. दवे"
+        },
+        {
+          "key": "4",
+          "text": "के.के. शर्मा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kailash Wanchoo"
+        },
+        {
+          "key": "2",
+          "text": "Indra Nath Modi"
+        },
+        {
+          "key": "3",
+          "text": "D.S. Dave"
+        },
+        {
+          "key": "4",
+          "text": "K.K. Sharma"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कैलाश वांचू",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 11,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 48",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 48, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=11",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजस्थान उच्च न्यायालय की वार्षिक रिपोर्ट के ऐतिहासिक विवरण के अनुसार 1 नवम्बर 1956 को पुनर्गठित राजस्थान उच्च न्यायालय के न्यायाधीशों के नए वारंट जारी हुए। उस समय मुख्य न्यायाधीश न्यायमूर्ति कैलाश वांचू थे। इसलिए विकल्प 1 सही है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q049",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_rti_and_citizen_services",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "प्रशासन एवं कानून",
+      "canonical_subtopic": "सूचना का अधिकार एवं नागरिक सेवाएँ",
+      "question_number": 49,
+      "question_text_hi": "राजस्थान लोक सेवाओं के प्रदान की गारंटी अधिनियम, 2011 के नियमों के संबंध में कथनों पर विचार कीजिए— (i) नियम 14 नवम्बर 2011 से प्रवृत्त हुए। (ii) प्रथम या द्वितीय अपील के साथ कोई फीस देय नहीं है। (iii) मुआवज़े का भुगतान करने के आदेश के मामले में द्वितीय अपीलीय प्राधिकारी 60 दिनों के भीतर भुगतान का आदेश देगा। सही कूट चुनिए—",
+      "question_text_en": "With regard to the Rules of the Rajasthan Guaranteed Delivery of Public Services Act, 2011, identify the correct statements: (i) The Rules came into force from 14 November 2011. (ii) There is exemption of fee for first or second appeal. (iii) In case of order of payment of compensation, the second appellate authority shall order payment within 60 days.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (i) और (iii) सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "केवल (i) और (ii) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) सही है"
+        },
+        {
+          "key": "4",
+          "text": "केवल (ii) और (iii) सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (i) and (iii) are correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (i) and (ii) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (i) is correct"
+        },
+        {
+          "key": "4",
+          "text": "Only (ii) and (iii) are correct"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (i) और (ii) सही हैं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 11,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 49",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 49, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=11",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजस्थान गारंटीड डिलीवरी ऑफ पब्लिक सर्विसेज रूल्स, 2011 की अधिसूचना में नियमों को 14 नवम्बर 2011 से लागू बताया गया है। नियम 8 के अनुसार प्रथम/द्वितीय अपील तथा पुनरीक्षण आवेदन पर फीस नहीं है। लेकिन नियम 16(1) में मुआवज़े का भुगतान 30 दिनों के भीतर करने का आदेश है, 60 दिनों में नहीं। इसलिए (i) और (ii) सही हैं, (iii) गलत है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q050",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_information_commission",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राज्य सूचना आयोग",
+      "question_number": 50,
+      "question_text_hi": "राजस्थान राज्य सूचना आयोग के गठन में निम्नलिखित में से किसकी भूमिका नहीं होती है?",
+      "question_text_en": "Which of the following has no role in the constitution of Rajasthan State Information Commission?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रपति एवं प्रधानमंत्री"
+        },
+        {
+          "key": "2",
+          "text": "मुख्यमंत्री द्वारा मनोनीत एक कैबिनेट मंत्री"
+        },
+        {
+          "key": "3",
+          "text": "विधानसभा में विपक्ष का नेता"
+        },
+        {
+          "key": "4",
+          "text": "राज्यपाल एवं मुख्यमंत्री"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "President and Prime Minister"
+        },
+        {
+          "key": "2",
+          "text": "One Cabinet Minister nominated by the Chief Minister"
+        },
+        {
+          "key": "3",
+          "text": "Leader of Opposition in the State Assembly"
+        },
+        {
+          "key": "4",
+          "text": "Governor and Chief Minister"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — राष्ट्रपति एवं प्रधानमंत्री",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 11,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 50",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 50, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=11",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सूचना का अधिकार अधिनियम, 2005 की धारा 15 के अनुसार राज्य सूचना आयुक्तों की नियुक्ति राज्यपाल करते हैं। नियुक्ति की सिफारिश करने वाली समिति में मुख्यमंत्री (अध्यक्ष), विधानसभा में विपक्ष का नेता और मुख्यमंत्री द्वारा नामित एक कैबिनेट मंत्री होते हैं। राष्ट्रपति और प्रधानमंत्री इस राज्य-स्तरीय नियुक्ति प्रक्रिया का हिस्सा नहीं हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    }
+  ]
+}
