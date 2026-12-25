@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-26 Q71–Q80 imported into local candidate bank
+
+- Added the seventh and eighth ten-question SR-26 candidate batches, bringing the sequential offline candidate range to **Q1–Q80 (80/100)**. The new Q71–Q80 file is registered in pubspec and the Flutter candidate loader, and a data regression test checks exact order, model-key option numbers, four options, Hindi explanations, page provenance and review-only status.
+- Q71–Q74 are on original PDF page 16; Q75–Q79 on page 17; Q80 on page 18. RPSC official model key options are Q71=2, Q72=3, Q73=1, Q74=1, Q75=1, Q76=4, Q77=1, Q78=2, Q79=4, Q80=3.
+- Existing taxonomy mappings include disability employment, RIICO industrial park, rural food/welfare scheme, agro-processing policy, livestock, national sustainable agriculture, export commodities, investment promotion, solar energy and social welfare.
+- Q80 is retained with a primary Aastha Card scheme-notification lookup flag; do not promote until that source review is complete.
+- Tracker updated through Q80. All entries remain `NEEDS_REVIEW` and candidate-only; no production database or learner-visible Previous Exam/Quiz write.
+
+**NEXT:** SR-26 Q81–Q90, then Q91–Q100. Do not jump to SR-27 before SR-26 is fully covered.
+
+---
+
 ## 2026-12-25 — extraction completed; SR-26 candidate import now Q1–Q70
 
 - Correction to the older status at the top of this file: the ten-source extraction workflow **#51726716554** completed successfully. Artifact `gk-20-dec-sr-26-to-35-page-extraction` (artifact ID `17825334742`, downloaded size approximately 71 MiB; ZIP SHA-256 `d2bb5738943877ea9e89fcf61847b34d9f8081e6a0058b7857ef4e827adcc1ab`) contains source page images, page index, OCR text and manifest for all ten PDFs.
