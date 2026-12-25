@@ -1,3 +1,20 @@
+## 2026-12-25 — SR-34 Rajasthan GK/GS priority intake completed (42 candidates)
+
+- Source: `docs/sources/34. gk.pdf`; SHA-256 `29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0`; 24 PDF pages. Exam: **Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022**, Paper-I, GK and Others, held **30-04-2023**, 100 numbered questions.
+- RPSC official FINAL answer key: https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf. Published **24-01-2025**. Its answer-key page explicitly marks Q34 with `*` (deleted). Do not create a candidate for Q34.
+- Added **42 Rajasthan GK/GS candidates**: Q1–Q8, Q12–Q13, Q15, Q17, Q19–Q28, Q79–Q80, Q82–Q95, Q97–Q100. This intentionally collects Rajasthan GK from both the opening GK section and the last Rajasthan-specific segment Q79–Q100 before processing Indian GK or the intervening Educational Psychology section.
+- Candidate data includes the Hindi question, four options, answer aligned to the official final-key option, Hindi answer/explanation, PDF page, source provenance, answer key reference and catalogue topic/subtopic mapping. Question Q3's year was restored as **1921** from independent question-source corroboration because the uploaded-source OCR dropped the leading digits.
+- Q34 excluded as officially deleted; Q81 and Q96 skipped because the OCR does not reliably preserve the full matching/chronology options. No guessed reconstructions. Full 100-question tracker: `GK_20_DEC_2026_SR34_QUESTION_TRACKER.csv`.
+- Remaining order for SR-34: 34 Indian/world GK questions (Q9–Q11, Q14, Q16, Q18, Q29–Q33, Q35–Q57) are deferred to priority stage 2; Educational Psychology Q58–Q78 (21 questions) remains separated from requested subject priority. Q81/Q96 need a clear page image to revisit.
+- New catalogue topic added for **निर्यात प्रोत्साहन एवं व्यापार मेले**: `catalog.rajasthan_economy_trade_and_commerce_export_promotion_and_trade_expos`, used for SR-34 Q23. Asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr34_rj_gk_q1_100_candidates.json`.
+- Asset registered in `pubspec.yaml`, loaded by `LocalPreviousPaperCandidates`, and covered by an SR-34 regression test. Expected bundled review-only candidate count increased **2,586 → 2,628**. Cumulative review candidate records for SR-26 through SR-34: **399** (311 through SR-30 + SR-31's 21 + SR-32's 29 + SR-33's 17 + SR-34's 42; the previously verified 340 through SR-32 plus 17 + 42 = 399).
+- All 42 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no live database write and no learner-facing Previous Exam/Quiz publication. The original page-image visual QA for OCR-derived candidates is still pending. Regression tests have been written; no CI success is claimed until verified from GitHub Actions.
+- Commits: taxonomy `95f3e87`; candidate asset `93f88b8`; pubspec `f4c7d86`; offline loader `2bacfca`; regression test/count `2c516e3`; candidate metadata correction `640814b`; 100-question tracker `09c3521`.
+
+**NEXT:** continue with **SR-35**. Verify its exam identity and official final answer key; extract all readable Rajasthan GK/GS first, preserving exact paper question numbers and final-key answers. Skip unreadable items with question number/page/reason. Keep Indian/world GK deferred until the Rajasthan-first sweep SR-26–SR-35 is done. Do not repeat SR-32, SR-33 or SR-34 completed candidate work.
+
+---
+
 ## 2026-12-25 — SR-33 Rajasthan GK/GS priority intake (17 candidates)
 
 - Source: `docs/sources/33. gk.pdf`; SHA-256 `b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7`; 16 PDF pages.
