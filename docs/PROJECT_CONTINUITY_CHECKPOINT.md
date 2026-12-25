@@ -1,3 +1,17 @@
+## 2026-12-25 — SR-26 Q71–Q80 added; contiguous intake now Q1–Q80
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q71_80_candidates.json` with 10 page-image-matched Hindi question appearances, each with four Hindi/English options, RPSC model-key answer, Hindi explanation, source PDF/page reference, SHA-256 provenance and an existing canonical topic/subtopic concept.
+- Original PDF mapping: Q71–Q74 page 16; Q75–Q79 page 17; Q80 page 18. RPSC model-key options: **71=2, 72=3, 73=1, 74=1, 75=1, 76=4, 77=1, 78=2, 79=4, 80=3**.
+- Registered the new asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`; added regression test covering count, sequence, keys, page mappings and the review-only gate.
+- Tracker rows Q71–Q80 are now updated. Q80 retains a primary Aastha Card scheme-notification review flag; model-key answer is preserved as a candidate, not called verified.
+- All Q71–Q80 remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No live database, migration, seed, learner Previous Exam or Quiz write.
+- Main commits for this unit: asset `4bb3b21`; pubspec `5d0dab1`; loader `a0f66a8`; regression test `345b708`. Exact-HEAD CI has not yet been confirmed.
+- SR-26 current sequential local candidate coverage: **Q1–Q80 (80 of 100)**. Earlier checkpoint sections are historical; this entry supersedes their next-action references.
+
+**EXACT NEXT ACTION:** extract and add **SR-26 Q81–Q90** from original page images (page 18 onward), then Q91–Q100. Begin SR-27 only when all 100 SR-26 questions have been processed and audited.
+
+---
+
 ## 2026-12-25 — SR-26 Q61–Q70 imported as offline review candidates
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q61_70_candidates.json` with 10 unique question appearances, Q61–Q70, transcribed against original PDF page images: Q61–Q65 page 14; Q66–Q69 page 15; Q70 page 16.
