@@ -1,3 +1,17 @@
+## 2026-12-25 — Stage 2 Indian/World GK: SR-33 completed (12 candidates)
+
+- Source: `docs/sources/33. gk.pdf`; SHA-256 `b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7`; 16 pages. Exam: **Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022**, GK/GS & Civil Engineering, date **21-05-2023**, 120 questions.
+- Official RPSC final answer key published **20-06-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf. Independent question-paper text/page reference: https://quizcurrent.com/question-papers/region/rajasthan-government-jobs/engineer/pdf/2712.
+- Added all **12 deferred Indian/World GK questions**: Q1, Q5, Q14, Q16, Q17, Q22, Q25, Q27–Q30 and Q37. Correct key options respectively: 3,2,1,3,3,4,2,3,4,3,3,2.
+- Question topics include Manipur's Instrument of Accession, Rowlatt Satyagraha, Fourth Five-Year Plan, Union Budget 2023–24 priorities, ECLGS, Grand Canyon formation, Andes, PMAY-U credit-linked subsidy tenure, AMRUT, HRIDAY, NULM individual SEP loan and the India-built Buzi Bridge in Mozambique.
+- Candidates contain Hindi/English stems, four Hindi/English options, RPSC final-key answer, Hindi explanation, PDF page, existing Indian/international taxonomy mapping, and source provenance. Q30's NULM individual SEP limit uses the scheme's ₹2 lakh maximum, confirmed against a bank's official NULM scheme page; page OCR options were degraded but English/Hindi wording and official final key agree.
+- Asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr33_indian_world_gk_q1_37_candidates.json`, registered in `pubspec.yaml`, loader and regression test. Expected review-only candidate bank count **2,742 → 2,754**.
+- SR-33 tracker: 12 rows marked `CANDIDATE_REVIEW_ONLY`; no remaining Indian/World GK stage-2 deferred entries. All 12 remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. Original page-image visual QA and proofreading pending; no learner-facing publication.
+ 
+**NEXT:** continue with **SR-34** Indian/World GK (34 deferred questions), then SR-35 (30 questions). Do not repeat Rajasthan GK or completed SR-29/SR-30/SR-31/SR-32/SR-33 candidate records. After stage 2, continue Hindi → English → Mathematics → Science.
+
+---
+
 ## 2026-12-25 — Stage 2 Indian/World GK: SR-32 completed (4 candidates)
 
 - Source: `docs/sources/32. gk.pdf`; SHA-256 `74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01`; 32 PDF pages. Exam: **Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject**, date **16-06-2023**, 150 questions.
