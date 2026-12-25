@@ -969,6 +969,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-20',
     );
 
+    final sr34RajasthanGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr34_rj_gk_q1_100_candidates.json',
+      sourceId: 'SR-34',
+      examName: 'Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf',
+      expectedCount: 42,
+      expectedMaxQuestionNumber: 100,
+      expectedQuestionNumbers: const <int>{1, 2, 3, 4, 5, 6, 7, 8, 12, 13, 15, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 79, 80, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 97, 98, 99, 100},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2525,6 +2536,7 @@ class LocalPreviousPaperCandidates {
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
+      ...sr34RajasthanGkRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
