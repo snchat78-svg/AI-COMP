@@ -980,6 +980,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24',
     );
 
+    final sr35RajasthanGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr35_rj_gk_q1_100_candidates.json',
+      sourceId: 'SR-35',
+      examName: 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf',
+      expectedCount: 45,
+      expectedMaxQuestionNumber: 100,
+      expectedQuestionNumbers: const <int>{1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 95, 96, 97, 98, 99},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2537,6 +2548,7 @@ class LocalPreviousPaperCandidates {
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
       ...sr34RajasthanGkRows,
+      ...sr35RajasthanGkRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
