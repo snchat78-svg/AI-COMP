@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-32 Indian and World GK priority-stage candidates from RPSC Assistant Town Planner (Town Planning Department) Competitive Exam 2022. Includes all four deferred Indian/World GK questions Q27 and Q30-Q32.",
+  "candidate_count": 4,
+  "source_question_count": 4,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Added all four deferred Indian/World GK questions Q27, Q30, Q31 and Q32 from the SR-32 tracker. Rajasthan GK Q1-Q40 was already processed. These rows remain candidates only until independent proofreading and original page-image visual QA are complete.",
+  "source_manifest": {
+    "source_id": "SR-32",
+    "file_name": "32. gk.pdf",
+    "path": "docs/sources/32.gk.pdf",
+    "sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+    "exam_date": "2023-06-16",
+    "paper_name": "GK & Concerned Subject",
+    "paper_code": "00",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24"
+  },
+  "deferred_question_numbers": [
+    27,
+    30,
+    31,
+    32
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q027",
+      "concept_id": "catalog.international_relations_foreign_policy_and_panchsheel",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "भारत के पड़ोसी देशों से संबंध",
+      "question_number": 27,
+      "question_text_hi": "भारत अपने पावरग्रिड को समुद्र के नीचे केबल के माध्यम से निम्नलिखित में से किस देश के साथ जोड़ने पर विचार कर रहा है?",
+      "question_text_en": "India is considering connecting its PowerGrid through undersea cables with which of the following countries?",
+      "original_question_text_en": "India is considering connecting its PowerGrid through undersea cables with which of the following countries?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चीन"
+        },
+        {
+          "key": "2",
+          "text": "सऊदी अरब"
+        },
+        {
+          "key": "3",
+          "text": "ऑस्ट्रेलिया"
+        },
+        {
+          "key": "4",
+          "text": "थाईलैंड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "China"
+        },
+        {
+          "key": "2",
+          "text": "Saudi Arabia"
+        },
+        {
+          "key": "3",
+          "text": "Australia"
+        },
+        {
+          "key": "4",
+          "text": "Thailand"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सऊदी अरब",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS2 (cover OCR; original-page visual verification pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_RECONCILED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_OFFICIAL_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_MATCHED_TO_SOURCE_PAGES_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 27",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, Question 27, PDF page 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत और सऊदी अरब के बीच बिजली ग्रिड को समुद्र के नीचे केबल से जोड़ने की संभावना पर विचार किया गया। प्रस्तावित संपर्क का उद्देश्य दोनों देशों के विद्युत तंत्रों को जोड़ना है। ध्यान दें कि प्रश्न में यह योजना विचाराधीन थी; इसे पूर्ण हो चुकी परियोजना न समझें।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+        "https://www.cea.nic.in/api/dashboardReports/view-pdf/en/fb23c2c1-d124-443b-a331-287ea3da854a"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q030",
+      "concept_id": "catalog.indian_science_physical_chemical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "भौतिक एवं रासायनिक विज्ञान",
+      "question_number": 30,
+      "question_text_hi": "हाल ही में निम्नलिखित में से किस एजेंसी ने “Learning Science via Standards” के अंतर्गत पाठ योजनाओं की पहली श्रृंखला शुरू की है?",
+      "question_text_en": "Which of the following agencies recently launched the first series of lesson plans under “Learning Science via Standards”?",
+      "original_question_text_en": "Which of the following agencies recently launched the first series of lesson plans under “Learning Science via Standards”?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारतीय मानक ब्यूरो (BIS)"
+        },
+        {
+          "key": "2",
+          "text": "भारतीय आयुर्विज्ञान अनुसंधान परिषद (ICMR)"
+        },
+        {
+          "key": "3",
+          "text": "भारतीय कृषि अनुसंधान परिषद (ICAR)"
+        },
+        {
+          "key": "4",
+          "text": "वैज्ञानिक एवं औद्योगिक अनुसंधान परिषद (CSIR)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bureau of Indian Standards (BIS)"
+        },
+        {
+          "key": "2",
+          "text": "Indian Council of Medical Research (ICMR)"
+        },
+        {
+          "key": "3",
+          "text": "Indian Council of Agricultural Research (ICAR)"
+        },
+        {
+          "key": "4",
+          "text": "Council of Scientific and Industrial Research (CSIR)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भारतीय मानक ब्यूरो (BIS)",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS2 (cover OCR; original-page visual verification pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_RECONCILED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_OFFICIAL_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_MATCHED_TO_SOURCE_PAGES_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 30",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, Question 30, PDF page 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=7",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारतीय मानक ब्यूरो (BIS) ने मार्च 2023 में “Learning Science via Standards” पहल के अंतर्गत पहली 10 पाठ योजनाएँ जारी कीं। इनका उद्देश्य रोजमर्रा के उत्पादों के निर्माण, कार्यप्रणाली और गुणवत्ता परीक्षण में विज्ञान के सिद्धांतों का व्यावहारिक उपयोग समझाना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+        "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1909598&lang=2&reg=48",
+        "https://www.bis.gov.in/wp-content/uploads/2023/03/Press_Release_22032023.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q031",
+      "concept_id": "catalog.international_relations_international_organizations",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "अंतरराष्ट्रीय संगठन",
+      "question_number": 31,
+      "question_text_hi": "मार्च 2023 में WHO द्वारा निम्नलिखित में से किन देशों को मलेरिया-मुक्त घोषित किया गया था?",
+      "question_text_en": "Which of the following countries were declared malaria-free by the WHO in March 2023?",
+      "original_question_text_en": "Which of the following countries were declared malaria-free by the WHO in March 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नेपाल और भूटान"
+        },
+        {
+          "key": "2",
+          "text": "अज़रबैजान और ताजिकिस्तान"
+        },
+        {
+          "key": "3",
+          "text": "ब्राज़ील और अर्जेंटीना"
+        },
+        {
+          "key": "4",
+          "text": "ओमान और सऊदी अरब"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nepal and Bhutan"
+        },
+        {
+          "key": "2",
+          "text": "Azerbaijan and Tajikistan"
+        },
+        {
+          "key": "3",
+          "text": "Brazil and Argentina"
+        },
+        {
+          "key": "4",
+          "text": "Oman and Saudi Arabia"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अज़रबैजान और ताजिकिस्तान",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS2 (cover OCR; original-page visual verification pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_RECONCILED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_OFFICIAL_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_MATCHED_TO_SOURCE_PAGES_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 31",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, Question 31, PDF page 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "विश्व स्वास्थ्य संगठन ने 29 मार्च 2023 को अज़रबैजान और ताजिकिस्तान को मलेरिया-मुक्त प्रमाणित किया। यह प्रमाणन दर्शाता है कि संबंधित देशों में स्थानीय मलेरिया संक्रमण का संचरण समाप्त हो चुका है और पुनः फैलाव रोकने की व्यवस्था मौजूद है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+        "https://www.who.int/news/item/29-03-2023-who-certifies-azerbaijan-and-tajikistan-as-malaria-free"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-32-Q032",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 32,
+      "question_text_hi": "हाल ही में APEDA (कृषि एवं प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण) ने निम्नलिखित में से किस स्थान पर आयोजित अंतरराष्ट्रीय खाद्य एवं पेय प्रदर्शनी में भाग लिया?",
+      "question_text_en": "Recently, APEDA (Agricultural and Processed Food Products Export Development Authority) participated in the International Food and Drink Exhibition held at which of the following places?",
+      "original_question_text_en": "Recently, APEDA (Agricultural and Processed Food Products Export Development Authority) participated in the International Food and Drink Exhibition held at which of the following places?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नई दिल्ली"
+        },
+        {
+          "key": "2",
+          "text": "लंदन"
+        },
+        {
+          "key": "3",
+          "text": "न्यूयॉर्क"
+        },
+        {
+          "key": "4",
+          "text": "टोक्यो"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "New Delhi"
+        },
+        {
+          "key": "2",
+          "text": "London"
+        },
+        {
+          "key": "3",
+          "text": "New York"
+        },
+        {
+          "key": "4",
+          "text": "Tokyo"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लंदन",
+      "exam_name": "Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-16",
+      "paper_name": "GK & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "PTAS2 (cover OCR; original-page visual verification pending)",
+      "language": "Hindi",
+      "source_sha256": "74c82057159d57ce07a20162595239d99c948d0fed23e273ce5bca189d517e01",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_HINDI_ENGLISH_TESSERACT_OCR_RECONCILED_WITH_RPSC_OFFICIAL_FINAL_ANSWER_KEY_AND_OFFICIAL_SUPPORTING_SOURCES; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "HINDI_ENGLISH_OCR_MATCHED_TO_SOURCE_PAGES_AND_RPSC_FINAL_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-32 | Assistant Town Planner Exam 2022 — प्रश्न 32",
+      "source_reference": "SR-32 — Assistant Town Planner (Town Planning Department) Comp. Exam - 2022, GK & Concerned Subject, Question 32, PDF page 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "APEDA ने मार्च 2023 में लंदन में आयोजित International Food & Drink Exhibition (IFE) में भारतीय निर्यातकों के साथ भाग लिया। प्रदर्शनी में भारतीय खाद्य उत्पादों और बाजरा-आधारित उत्पादों को अंतरराष्ट्रीय खरीदारों के सामने प्रदर्शित किया गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/7A3EDE39-1D21-407E-A5E3-908B17F00455.pdf",
+        "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1910067&lang=2&reg=48",
+        "https://apeda.gov.in/TradeFairs2022-23-Archive"
+      ]
+    }
+  ]
+}
