@@ -1,3 +1,17 @@
+## 2026-12-25 — Stage 2 Indian/World GK: SR-31 completed (6 candidates)
+
+- Source: `docs/sources/31. gk.pdf`; SHA-256 `117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135`; 32 pages. Exam: **Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022**, exam date **27-06-2023**, paper code 00, booklet OSF-32, 150 questions.
+- Official RPSC final answer key published **29-07-2024**: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf. Independent question transcription/options/answers: https://www.studyfry.com/rpsc-food-safety-officer-exam-paper-27-june-2023/3.
+- Added the **six deferred Indian/World GK questions Q22–Q27**. Topics: Baljeet Kaur and 8000m climbing; One World TB Summit; IMPRINT India Scheme; Ajay Banga/World Bank; Asia-Pacific malaria conclave; 76th World Health Assembly theme. Q21 Rajasthan Millets Conclave remains in the earlier Rajasthan GK batch and was not duplicated.
+- Each candidate has Hindi and English stem, four Hindi and English options, official final-key option, Hindi explanation, canonical topic mapping and PDF-page provenance. Original PDF page-image visual QA remains pending.
+- Flutter asset `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_indian_world_gk_q22_27_candidates.json` registered in `pubspec.yaml`, wired in `LocalPreviousPaperCandidates` and covered by an SR-31 regression test. Expected review-only candidate count increased **2,732 → 2,738**.
+- SR-31 150-question tracker updated: 6 rows to `CANDIDATE_ADDED`; no Indian/World GK stage-2 deferred rows remain.
+- All 6 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no live write or learner-facing publication.
+
+**NEXT:** process SR-32 Indian/World GK Q27 and Q30–Q32; then SR-33, SR-34 and SR-35 deferred questions. Do not repeat the completed Rajasthan GK or SR-29/SR-30/SR-31 Indian/World GK work. After stage 2, continue Hindi → English → Mathematics → Science.
+
+---
+
 ## 2026-12-25 — Stage 2 Indian/World GK: SR-29 completed (30 candidates)
 
 - Source: `docs/sources/29. gk.pdf`; SHA-256 `b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f`; 32 PDF pages. Exam: **RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others**, exam date **23-03-2025**, paper code 01, booklet ORE-25, 120 questions.
