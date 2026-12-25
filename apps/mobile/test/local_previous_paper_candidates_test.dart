@@ -2541,4 +2541,43 @@ void main() {
       contains('catalog.rajasthan_economy_planning_and_development_health_services_and_arogya'));
   });
 
+
+  test('SR-26 Q71-Q80 are source-page matched Hindi candidates with RPSC model-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr26 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-26-Q') &&
+      item.questionNumber >= 71 && item.questionNumber <= 80).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{71:2,72:3,73:1,74:1,75:1,76:4,77:1,78:2,79:4,80:3};
+    expect(sr26, hasLength(10));
+    expect(sr26.map((item)=>item.questionNumber).toList(), <int>[71,72,73,74,75,76,77,78,79,80]);
+    for(final item in sr26) {
+      expect(item.examName, 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)');
+      expect(item.examDate, '2024-09-08');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.'));
+      expect(item.sourceReference, startsWith('SR-26 — RPSC Assistant Professor'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 74 ? 16 : item.questionNumber <= 79 ? 17 : 18;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr26.first.answerInHindi, 'विकल्प 2 — ₹2 लाख');
+    expect(sr26[1].answerInHindi, 'विकल्प 3 — जोधपुर');
+    expect(sr26[2].answerInHindi, 'विकल्प 1 — राजीविका के माध्यम से महिला स्वयं सहायता समूहों द्वारा');
+    expect(sr26[4].answerInHindi, 'विकल्प 1 — पशुधन');
+    expect(sr26[8].answerInHindi, 'विकल्प 4 — 60 प्रतिशत');
+    expect(sr26.last.answerReviewFlag, contains('PRIMARY_AASTHA_CARD_SCHEME_NOTIFICATION_NOT_LOCATED'));
+  });
+
 }
