@@ -1535,6 +1535,10 @@
             {
               "label": "औषधीय वनस्पतियाँ एवं वनस्पति विज्ञान",
               "concept_id": "catalog.indian_science_medicinal_plants"
+            },
+            {
+              "label": "सूचना प्रौद्योगिकी एवं उत्पादकता सॉफ्टवेयर",
+              "concept_id": "catalog.indian_science_information_technology_and_digital_productivity"
             }
           ]
         },
