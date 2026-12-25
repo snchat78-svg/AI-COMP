@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2495 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2519 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2495));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2495));
+    expect(items, hasLength(2519));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2519));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3451,6 +3451,83 @@ void main() {
     expect(item.reviewStatus, 'NEEDS_REVIEW');
     expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
     expect(item.liveDatabaseWrite, isFalse);
+  });
+
+
+  test('SR-30 Rajasthan GK candidates cover the selected priority sequence and preserve deleted questions', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-30-Q')).toList()
+      ..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[1,2,3,4,5,6,7,8,9,13,14,15,17,18,19,20,21,22,23,25,26,27,28,33];
+    const expectedKeys = <int,int>{
+      1:2,2:4,3:1,4:1,5:4,6:2,7:2,8:4,9:3,
+      13:4,14:4,15:4,17:1,18:4,19:3,20:2,21:3,22:4,23:1,
+      25:2,26:2,27:1,28:3,33:2
+    };
+    const expectedPages = <int,int>{
+      1:2,2:2,3:2,4:2,5:2,6:2,7:3,8:3,9:3,
+      13:4,14:4,15:4,17:5,18:5,19:5,20:5,21:5,22:6,23:6,
+      25:7,26:7,27:7,28:7,33:8
+    };
+    expect(rows, hasLength(24));
+    expect(rows.map((x)=>x.questionNumber).toList(), expectedNumbers);
+    for(final item in rows) {
+      expect(item.examName, 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)');
+      expect(item.examDate, '2023-07-30');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-30 — Sr. Teacher'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(rows.first.answerInHindi, 'विकल्प 2 — मल्लीनाथजी');
+    expect(rows[1].answerInHindi, 'विकल्प 4 — जाम्भोजी');
+    expect(rows[2].answerInHindi, contains('समाधीश्वर मंदिर'));
+    expect(rows[3].answerInHindi, 'विकल्प 1 — किशनगढ़ स्कूल');
+    expect(rows[4].answerInHindi, 'विकल्प 4 — गणगौर');
+    expect(rows[5].answerInHindi, 'विकल्प 2 — 1 नवम्बर, 1956');
+    expect(rows[6].answerInHindi, 'विकल्प 2 — भील');
+    expect(rows[7].answerInHindi, 'विकल्प 4 — मेवात');
+    expect(rows[8].answerInHindi, 'विकल्प 3 — सातवाँ संविधान संशोधन अधिनियम');
+    expect(rows[9].answerInHindi, contains('सभी सही हैं'));
+    expect(rows[10].answerInHindi, contains('स्वायत्त निकाय नहीं है'));
+    expect(rows[11].answerInHindi, 'विकल्प 4 — देवेन्द्र भूषण गुप्ता');
+    expect(rows[12].answerInHindi, contains('1967, 1977, 1980 और 1992'));
+    expect(rows[13].answerInHindi, 'विकल्प 4 — राम राज्य परिषद');
+    expect(rows[14].answerInHindi, 'विकल्प 3 — नीरज डांगी');
+    expect(rows[15].answerInHindi, 'विकल्प 2 — 13 शहर');
+    expect(rows[16].answerInHindi, 'विकल्प 3 — 342 ग्राम पंचायतें');
+    expect(rows[17].answerInHindi, contains('प्रति पशु प्रति वर्ष'));
+    expect(rows[18].answerInHindi, 'विकल्प 1 — JAM Excellence');
+    expect(rows[19].answerInHindi, 'विकल्प 2 — खुशी नागदा');
+    expect(rows[20].answerInHindi, 'विकल्प 2 — शिवांगी सारडा');
+    expect(rows[21].answerInHindi, 'विकल्प 1 — दिल्ली वॉरियर्स');
+    expect(rows[22].answerInHindi, 'विकल्प 3 — मुख्यमंत्री युवा संबल योजना');
+    expect(rows.last.answerInHindi, 'विकल्प 2 — जंगजीत काजला');
+
+    final q1to9 = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q1_9_candidates.json')) as Map<String,dynamic>;
+    final q25to28 = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q25_28_candidates.json')) as Map<String,dynamic>;
+    final deletedFirst = (q1to9['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    final deletedQ24 = (q25to28['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(deletedFirst.map((x)=>x['question_number']).toList(), <int>[11,12]);
+    expect(deletedFirst.every((x)=>x['final_answer_key_value']=='*'), isTrue);
+    expect(deletedFirst.every((x)=>(x['options_hi'] as List).length==4), isTrue);
+    expect(deletedQ24, hasLength(1));
+    expect(deletedQ24.single['question_number'], 24);
+    expect(deletedQ24.single['final_answer_key_value'], '*');
+    expect((deletedQ24.single['options_hi'] as List), hasLength(4));
   });
 
 }
