@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2249 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2259 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2249));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2249));
+    expect(items, hasLength(2259));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2259));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -2333,6 +2333,46 @@ void main() {
     expect(sr26.firstWhere((item) => item.questionNumber == 12).answerInHindi, 'विकल्प 2 — पुरुषों का ऊपरी वस्त्र');
     expect(sr26.firstWhere((item) => item.questionNumber == 15).answerInHindi, 'विकल्प 2 — सीताराम भट्ट पर्वणीकर');
     expect(sr26.firstWhere((item) => item.questionNumber == 20).answerInHindi, 'विकल्प 2 — दयालदास');
+  });
+
+  test('SR-26 Q21-Q30 are source-page matched Hindi candidates with RPSC model-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr26 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-26-Q') &&
+            item.questionNumber >= 21 &&
+            item.questionNumber <= 30)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      21: 4, 22: 2, 23: 2, 24: 2, 25: 1,
+      26: 4, 27: 1, 28: 1, 29: 3, 30: 2,
+    };
+    expect(sr26, hasLength(10));
+    expect(sr26.map((item) => item.questionNumber).toList(), <int>[21,22,23,24,25,26,27,28,29,30]);
+    for (final item in sr26) {
+      expect(item.examName, 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)');
+      expect(item.examDate, '2024-09-08');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 22 ? 5 : item.questionNumber <= 27 ? 6 : 7;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr26.first.answerInHindi, 'विकल्प 4 — 1225 मीटर');
+    expect(sr26[1].answerInHindi, 'विकल्प 2 — 2023');
+    expect(sr26.last.answerInHindi, 'विकल्प 2 — भालू');
   });
 
 }

@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-26 Q21-Q30: ten page-image-matched Hindi previous-paper candidates from RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24. Four substantive Hindi options, original English source text/options, RPSC official model-key answer, Hindi explanation, exact PDF page, source SHA-256 and existing canonical topics; review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Official RPSC model answer key issued 22-10-2024. Q21-Q22 are on PDF page 5; Q23-Q27 on page 6; Q28-Q30 on page 7. Cover bubble 'Question not attempted' is not stored as a content option.",
+  "source_manifest": {
+    "source_id": "SR-26",
+    "file_name": "26. gk.pdf",
+    "sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+    "pdf_pages": 24,
+    "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+    "exam_date": "2024-09-08",
+    "booklet_code": "PAS-24",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q021",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_south_eastern_plateau",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "दक्षिण-पूर्वी पठार",
+      "question_number": 21,
+      "question_text_hi": "भोराट पठार की औसत ऊँचाई कितनी है?",
+      "question_text_en": "Bhorat Plateau has an average height of —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1337 मीटर"
+        },
+        {
+          "key": "2",
+          "text": "1172 मीटर"
+        },
+        {
+          "key": "3",
+          "text": "1014 मीटर"
+        },
+        {
+          "key": "4",
+          "text": "1225 मीटर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1337 meter"
+        },
+        {
+          "key": "2",
+          "text": "1172 meter"
+        },
+        {
+          "key": "3",
+          "text": "1014 meter"
+        },
+        {
+          "key": "4",
+          "text": "1225 meter"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1225 मीटर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 5,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 21",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 21, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=5",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "भोराट पठार दक्षिणी राजस्थान के उच्च भूभाग में स्थित है। भारतीय वनस्पति सर्वेक्षण की ‘Flora of Rajasthan’ सामग्री के अनुसार पूर्वी सिरोही, अधिकांश उदयपुर और सम्पूर्ण डूंगरपुर का भाग भोराट पठार में आता है तथा इसकी औसत ऊँचाई लगभग 1225 मीटर है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q022",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_power_projects",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "विद्युत परियोजनाएँ",
+      "question_number": 22,
+      "question_text_hi": "राजस्थान हरित हाइड्रोजन नीति किस वर्ष से प्रभावी हुई?",
+      "question_text_en": "Rajasthan Green Hydrogen Policy came into effect in —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2024"
+        },
+        {
+          "key": "2",
+          "text": "2023"
+        },
+        {
+          "key": "3",
+          "text": "2022"
+        },
+        {
+          "key": "4",
+          "text": "2021"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2024"
+        },
+        {
+          "key": "2",
+          "text": "2023"
+        },
+        {
+          "key": "3",
+          "text": "2022"
+        },
+        {
+          "key": "4",
+          "text": "2021"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 2023",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 5,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 22",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 22, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=5",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजस्थान ऊर्जा विभाग ने ‘Rajasthan Green Hydrogen Policy, 2023’ की अधिसूचना 29 सितम्बर 2023 को जारी की थी। नीति के प्रावधानों के अनुसार यह अधिसूचना की तारीख से प्रभावी हुई; इसलिए सही वर्ष 2023 है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q023",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 23,
+      "question_text_hi": "‘भारत — मरुस्थलीकरण और भूमि क्षरण एटलस’ के अनुसार राजस्थान में 2003–05 से 2011–13 के बीच किस प्रकार के मरुस्थलीकरण/भूमि क्षरण में सर्वाधिक नकारात्मक परिवर्तन देखा गया?",
+      "question_text_en": "As per the ‘Desertification and Land Degradation Atlas of India’, which type of desertification/land degradation witnessed the maximum negative change between 2003–05 and 2011–13 in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अधिवास के द्वारा मरुस्थलीकरण/भूमि क्षरण"
+        },
+        {
+          "key": "2",
+          "text": "वायु अपरदन के द्वारा मरुस्थलीकरण/भूमि क्षरण"
+        },
+        {
+          "key": "3",
+          "text": "वनस्पति क्षरण के द्वारा मरुस्थलीकरण/भूमि क्षरण"
+        },
+        {
+          "key": "4",
+          "text": "जल अपरदन के द्वारा मरुस्थलीकरण/भूमि क्षरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Desertification/land degradation by settlement"
+        },
+        {
+          "key": "2",
+          "text": "Desertification/land degradation by wind erosion"
+        },
+        {
+          "key": "3",
+          "text": "Desertification/land degradation by vegetation degradation"
+        },
+        {
+          "key": "4",
+          "text": "Desertification/land degradation by water erosion"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — वायु अपरदन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 6,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 23",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 23, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=6",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की मॉडल उत्तरकुंजी में विकल्प 2 — वायु अपरदन — सही है। राजस्थान के शुष्क एवं अर्द्ध-शुष्क क्षेत्रों में तेज हवाएँ खुली, सूखी और कम वनस्पति वाली मिट्टी की ऊपरी परत को उड़ा देती हैं। इससे भूमि की उर्वरता एवं उत्पादक क्षमता प्रभावित होती है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q024",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 24,
+      "question_text_hi": "जनगणना 2011 के अनुसार राजस्थान के निम्नलिखित जिलों में से सर्वाधिक शिशु (0–6 वर्ष) लिंगानुपात किस जिले में था?",
+      "question_text_en": "According to Census 2011, the highest child (0–6 years) sex ratio in Rajasthan is found in which of the following districts?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बारां"
+        },
+        {
+          "key": "2",
+          "text": "बाँसवाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "कोटा"
+        },
+        {
+          "key": "4",
+          "text": "जयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Baran"
+        },
+        {
+          "key": "2",
+          "text": "Banswara"
+        },
+        {
+          "key": "3",
+          "text": "Kota"
+        },
+        {
+          "key": "4",
+          "text": "Jaipur"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बाँसवाड़ा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 6,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 24",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 24, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=6",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "जनगणना 2011 के जिला आँकड़ों में बाँसवाड़ा का 0–6 वर्ष आयु वर्ग का बाल लिंगानुपात 934 बालिकाएँ प्रति 1000 बालक था। यह दिए गए जिलों में सबसे अधिक है। प्रश्न में जनगणना वर्ष 2011 का संदर्भ है; इसे वर्तमान जिला आँकड़ा न समझें।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q025",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_number": 25,
+      "question_text_hi": "निम्नलिखित में से किस नदी को ‘वराह’ या ‘लासवाड़ी’ के नाम से भी जाना जाता है?",
+      "question_text_en": "Which of the following rivers is also known as ‘Varah’ or ‘Lasvari’?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रूपारेल"
+        },
+        {
+          "key": "2",
+          "text": "कांतली"
+        },
+        {
+          "key": "3",
+          "text": "साबरमती"
+        },
+        {
+          "key": "4",
+          "text": "सोम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ruparel"
+        },
+        {
+          "key": "2",
+          "text": "Kantali"
+        },
+        {
+          "key": "3",
+          "text": "Sabarmati"
+        },
+        {
+          "key": "4",
+          "text": "Som"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — रूपारेल",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 6,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 25",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 25, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=6",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "रूपारेल नदी को वराह या लासवाड़ी नदी के नाम से भी जाना जाता है। इसका उद्गम अलवर क्षेत्र की उदयनाथ पहाड़ियों से माना जाता है और यह आगे भरतपुर क्षेत्र की ओर बहती है। अतः सही विकल्प रूपारेल है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q026",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_major_lakes",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "झीलें, बाँध एवं नहरें",
+      "canonical_subtopic": "अन्य प्रमुख झीलें",
+      "question_number": 26,
+      "question_text_hi": "सरदार समंद झील तथा जैत सागर झील क्रमशः कहाँ स्थित हैं?",
+      "question_text_en": "Sardar Samand Lake and Jait Sagar Lake are located respectively in —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजसमंद तथा अलवर"
+        },
+        {
+          "key": "2",
+          "text": "पाली तथा नागौर"
+        },
+        {
+          "key": "3",
+          "text": "अलवर तथा अजमेर"
+        },
+        {
+          "key": "4",
+          "text": "पाली तथा बूंदी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rajsamand and Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Pali and Nagaur"
+        },
+        {
+          "key": "3",
+          "text": "Alwar and Ajmer"
+        },
+        {
+          "key": "4",
+          "text": "Pali and Bundi"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — पाली तथा बूंदी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 6,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 26",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 26, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=6",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सरदार समंद झील पाली जिले में स्थित है, जबकि जैत सागर झील बूंदी नगर के निकट स्थित है। प्रश्न में ‘क्रमशः’ का अर्थ पहले नाम के सामने पहला जिला और दूसरे नाम के सामने दूसरा जिला है; इसलिए सही युग्म पाली तथा बूंदी है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q027",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 27,
+      "question_text_hi": "सिरोही, पाली, भीलवाड़ा तथा उदयपुर जिलों में मुख्यतः किस प्रकार की मिट्टी पाई जाती है?",
+      "question_text_en": "Which type of soil is largely found in Sirohi, Pali, Bhilwara and Udaipur districts?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इन्सेप्टिसोल्स"
+        },
+        {
+          "key": "2",
+          "text": "वर्टिसोल्स"
+        },
+        {
+          "key": "3",
+          "text": "अल्फिसोल्स"
+        },
+        {
+          "key": "4",
+          "text": "एंटिसोल्स"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Inceptisols"
+        },
+        {
+          "key": "2",
+          "text": "Vertisols"
+        },
+        {
+          "key": "3",
+          "text": "Alfisols"
+        },
+        {
+          "key": "4",
+          "text": "Entisols"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — इन्सेप्टिसोल्स",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 6,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 27",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 27, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=6",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इन्सेप्टिसोल्स अपेक्षाकृत कम विकसित मृदा-क्रम है। राजस्थान में अरावली की तलहटी वाले सिरोही, पाली, भीलवाड़ा और उदयपुर के कई भागों में यह मृदा मिलती है। इसलिए सही विकल्प इन्सेप्टिसोल्स है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q028",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "question_number": 28,
+      "question_text_hi": "वन विभाग, राजस्थान की प्रशासनिक रिपोर्ट 2023–24 के अनुसार, कुल भौगोलिक क्षेत्रफल की तुलना में वनावरण प्रतिशत की दृष्टि से दूसरा स्थान किस जिले का था?",
+      "question_text_en": "As per the Administrative Report 2023–24 of the Forest Department of Rajasthan, which district had the second-largest forest cover percentage relative to its geographical area?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रतापगढ़"
+        },
+        {
+          "key": "2",
+          "text": "बारां"
+        },
+        {
+          "key": "3",
+          "text": "सिरोही"
+        },
+        {
+          "key": "4",
+          "text": "अलवर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pratapgarh"
+        },
+        {
+          "key": "2",
+          "text": "Baran"
+        },
+        {
+          "key": "3",
+          "text": "Sirohi"
+        },
+        {
+          "key": "4",
+          "text": "Alwar"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — प्रतापगढ़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 7,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 28",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 28, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=7",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "वन विभाग की प्रशासनिक रिपोर्ट 2023–24 के संदर्भ में RPSC मॉडल उत्तरकुंजी विकल्प 1 — प्रतापगढ़ — को सही बताती है। प्रश्न जिले के कुल भौगोलिक क्षेत्रफल के अनुपात में वनावरण प्रतिशत के क्रम से संबंधित है, न कि कुल वन क्षेत्र के वर्ग किलोमीटर से।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q029",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "प्रमुख फसलें",
+      "question_number": 29,
+      "question_text_hi": "निम्नलिखित में से कौन-सी खरीफ फसल तथा उसके प्रमुख उत्पादक जिले सही सुमेलित हैं?",
+      "question_text_en": "Which of the following Kharif crop and its major producing districts are correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गेहूँ — गंगानगर, हनुमानगढ़ तथा बारां"
+        },
+        {
+          "key": "2",
+          "text": "मक्का — सीकर, जालौर तथा धौलपुर"
+        },
+        {
+          "key": "3",
+          "text": "बाजरा — अलवर, बाड़मेर तथा जयपुर"
+        },
+        {
+          "key": "4",
+          "text": "कपास — धौलपुर, जालौर तथा प्रतापगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Wheat — Ganganagar, Hanumangarh and Baran"
+        },
+        {
+          "key": "2",
+          "text": "Maize — Sikar, Jalore and Dholpur"
+        },
+        {
+          "key": "3",
+          "text": "Bajra — Alwar, Barmer and Jaipur"
+        },
+        {
+          "key": "4",
+          "text": "Cotton — Dholpur, Jalore and Pratapgarh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बाजरा — अलवर, बाड़मेर तथा जयपुर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 7,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 29",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 29, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=7",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "बाजरा राजस्थान की प्रमुख खरीफ फसल है, जो कम वर्षा और शुष्क/अर्द्ध-शुष्क परिस्थितियों में भी उगाई जाती है। दिए गए विकल्पों में अलवर, बाड़मेर और जयपुर को बाजरे के प्रमुख उत्पादक जिलों के रूप में सही जोड़ा गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q030",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राष्ट्रीय उद्यान एवं अभयारण्य",
+      "question_number": 30,
+      "question_text_hi": "राजस्थान वन विभाग द्वारा वन्यजीवों के प्रति आम जनता में जागरूकता के लिए जालौर जिले का शुभंकर किसे निर्धारित किया गया है?",
+      "question_text_en": "Which of the following is the mascot of Jalore district designated by the Forest Department of Rajasthan for wildlife awareness among the general public?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नेवला"
+        },
+        {
+          "key": "2",
+          "text": "भालू"
+        },
+        {
+          "key": "3",
+          "text": "गोडावण"
+        },
+        {
+          "key": "4",
+          "text": "खरगोश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mongoose"
+        },
+        {
+          "key": "2",
+          "text": "Bear"
+        },
+        {
+          "key": "3",
+          "text": "Great Indian Bustard"
+        },
+        {
+          "key": "4",
+          "text": "Rabbit"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भालू",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 7,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 30",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 30, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=7",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजस्थान वन विभाग ने जिलावार वन्यजीव शुभंकरों के माध्यम से वन्यजीव संरक्षण के प्रति जागरूकता बढ़ाने की पहल की। जालौर जिले के लिए निर्धारित शुभंकर भालू है। कुछ स्रोत इसे स्लॉथ बेयर के रूप में अधिक विशिष्ट करते हैं; प्रश्न में सामान्य नाम ‘भालू’ दिया गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    }
+  ]
+}
