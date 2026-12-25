@@ -236,6 +236,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr26_q91_100_candidates.json';
   static const String _sr32RajasthanGkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr32_rj_gk_q1_40_candidates.json';
+  static const String _sr33RajasthanGkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr33_rj_gk_q1_40_candidates.json';
   static const String _sr1GkAssetPath =
       'assets/question_bank/sr1_gk_q1_100_candidates.json';
   static const String _sr3GkAssetPath =
@@ -954,6 +956,17 @@ class LocalPreviousPaperCandidates {
       expectedMaxQuestionNumber: 40,
       expectedQuestionNumbers: const <int>{1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 26, 28, 29, 33, 34, 36, 37, 38, 39, 40},
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-24',
+    );
+
+    final sr33RajasthanGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr33_rj_gk_q1_40_candidates.json',
+      sourceId: 'SR-33',
+      examName: 'Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf',
+      expectedCount: 17,
+      expectedMaxQuestionNumber: 40,
+      expectedQuestionNumbers: const <int>{2, 13, 15, 18, 19, 20, 21, 23, 24, 26, 32, 33, 34, 35, 36, 39, 40},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-20',
     );
 
     final sr8SubjectDecoded =
@@ -2511,6 +2524,7 @@ class LocalPreviousPaperCandidates {
       ...sr30RajasthanGkFifthRows,
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
+      ...sr33RajasthanGkRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
