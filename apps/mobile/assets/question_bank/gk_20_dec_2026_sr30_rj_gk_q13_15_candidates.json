@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-30 Q13-Q15: source-page-matched Rajasthan GK/GS candidates from Senior Teacher (Secondary Education Department) Competitive Exam 2022, GK Group-B, booklet STB-22. Includes Hindi and English stems, four options, RPSC official final-key answer, Hindi explanation, exact PDF page and canonical topic/subtopic. Review-only.",
+  "candidate_count": 3,
+  "source_question_count": 3,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Original PDF page images inspected. Official RPSC final answer key published 29-02-2024. Q10 and Q16 are general Indian constitutional topics and are deferred to Indian GK priority stage. Q11, Q12 and Q24 have '*' in the official final key and are preserved separately, not converted into answerable MCQs. All valid candidates require independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-30",
+    "file_name": "30. gk.pdf",
+    "sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+    "pdf_pages": 24,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+    "exam_date": "2023-07-30",
+    "booklet_code": "STB-22",
+    "paper_code": "OB",
+    "total_questions": 100,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q013",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_rpsc",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राजस्थान लोक सेवा आयोग",
+      "question_number": 13,
+      "question_text_hi": "राजस्थान लोक सेवा आयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए: (A) आयोग की स्थापना 20 अगस्त 1949 को एक राजकीय अध्यादेश द्वारा हुई। (B) आयोग का गठन 22 दिसंबर 1949 को हुआ। (C) जयपुर, जोधपुर और बीकानेर के तीन सेवा आयोग 16 अगस्त 1949 को समाप्त किए गए।",
+      "question_text_en": "Consider the following statements about the Rajasthan Public Service Commission: (A) The Commission was established by a Royal Ordinance on 20 August 1949. (B) The Commission was constituted on 22 December 1949. (C) The three service commissions of Jaipur, Jodhpur and Bikaner were abolished on 16 August 1949.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B) और (C) सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) और (B) सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) और (C) सभी सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A) is correct"
+        },
+        {
+          "key": "2",
+          "text": "Only (B) and (C) are correct"
+        },
+        {
+          "key": "3",
+          "text": "Only (A) and (B) are correct"
+        },
+        {
+          "key": "4",
+          "text": "All (A), (B) and (C) are correct"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A), (B) और (C) सभी सही हैं",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 13",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 13, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम कुंजी विकल्प 4 देती है। आयोग की स्थापना, औपचारिक गठन और पूर्ववर्ती रियासती सेवा आयोगों के समापन से जुड़े तीनों कथन इस प्रश्न के अनुसार सही हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q014",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_human_rights_commission",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राज्य मानवाधिकार आयोग",
+      "question_number": 14,
+      "question_text_hi": "राजस्थान मानवाधिकार आयोग के संबंध में निम्नलिखित में से गलत कथन का चयन कीजिए।",
+      "question_text_en": "Choose the incorrect statement regarding the Rajasthan Human Rights Commission.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आयोग मार्च 2000 से स्थापित है।"
+        },
+        {
+          "key": "2",
+          "text": "वर्तमान में इसमें एक अध्यक्ष और दो सदस्य का प्रावधान है।"
+        },
+        {
+          "key": "3",
+          "text": "आयोग की स्थापना 18 जनवरी 1999 की अधिसूचना द्वारा हुई।"
+        },
+        {
+          "key": "4",
+          "text": "आयोग एक स्वायत्त निकाय नहीं है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The Commission has been established since March 2000."
+        },
+        {
+          "key": "2",
+          "text": "At present, there is a provision for a Chairperson and two members."
+        },
+        {
+          "key": "3",
+          "text": "The Commission was established by a notification dated 18 January 1999."
+        },
+        {
+          "key": "4",
+          "text": "The Commission is not an autonomous body."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — आयोग एक स्वायत्त निकाय नहीं है — यह गलत कथन है",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 14",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 14, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राज्य मानवाधिकार आयोग वैधानिक और स्वायत्त निकाय है। इसलिए उसे स्वायत्त निकाय न मानने वाला विकल्प 4 गलत कथन है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q015",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_chief_secretary",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "मुख्य सचिव एवं राज्य प्रशासनिक नेतृत्व",
+      "question_number": 15,
+      "question_text_hi": "वर्ष 2018 के विधानसभा चुनाव परिणाम घोषित होने के बाद राजस्थान का मुख्य सचिव कौन बना?",
+      "question_text_en": "Who became the Chief Secretary of Rajasthan after the 2018 Assembly election results were declared?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजीव स्वरूप"
+        },
+        {
+          "key": "2",
+          "text": "निरंजन आर्य"
+        },
+        {
+          "key": "3",
+          "text": "उषा शर्मा"
+        },
+        {
+          "key": "4",
+          "text": "देवेन्द्र भूषण गुप्ता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rajeev Swaroop"
+        },
+        {
+          "key": "2",
+          "text": "Niranjan Arya"
+        },
+        {
+          "key": "3",
+          "text": "Usha Sharma"
+        },
+        {
+          "key": "4",
+          "text": "Devendra Bhushan Gupta"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — देवेन्द्र भूषण गुप्ता",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 15",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 15, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "2018 के विधानसभा चुनाव परिणामों के बाद देवेन्द्र भूषण गुप्ता राजस्थान के मुख्य सचिव बने। RPSC की अंतिम कुंजी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    }
+  ]
+}
