@@ -10,7 +10,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2628));
+    expect(items, hasLength(2673));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -3737,5 +3737,62 @@ void main() {
     expect(raw['deferred_educational_psychology_question_numbers'], <int>[58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78]);
     expect((raw['deferred_priority_stage_2_question_numbers'] as List), hasLength(34));
   });
+
+  test('SR-35 Rajasthan GK Q1-Q100 loads 45 official-final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr35 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-35-Q')).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[1,2,3,4,5,6,7,10,11,12,13,14,16,17,18,19,20,21,22,23,24,25,26,27,28,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,95,96,97,98,99];
+    const expectedKeys = <int,int>{
+      1:3,2:3,3:1,4:1,5:2,6:4,7:1,10:1,11:1,12:4,13:2,14:3,
+      16:4,17:3,18:1,19:2,20:1,21:2,22:1,23:2,24:4,25:1,
+      26:1,27:2,28:3,79:2,80:1,81:3,82:2,83:4,84:2,85:2,
+      86:3,87:2,88:4,89:1,90:4,91:3,92:1,93:1,95:2,96:3,
+      97:1,98:2,99:4
+    };
+    const expectedPages = <int,int>{
+      1:2,2:2,3:2,4:2,5:2,6:2,7:2,10:3,11:4,12:4,13:4,14:4,
+      16:5,17:5,18:5,19:5,20:6,21:6,22:6,23:6,24:7,25:7,26:7,
+      27:7,28:7,79:20,80:20,81:20,82:21,83:21,84:21,85:21,86:21,
+      87:21,88:21,89:22,90:22,91:22,92:22,93:22,95:23,96:23,
+      97:23,98:23,99:23
+    };
+    expect(sr35, hasLength(45));
+    expect(sr35.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in sr35) {
+      expect(item.examName, 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022');
+      expect(item.examDate, '2023-07-30');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-35 — Senior Teacher Grade-II'));
+    }
+    final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr35_rj_gk_q1_100_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 45);
+    expect(raw['source_question_count'], 100);
+    expect(raw['exam_total_question_count'], 100);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['deferred_priority_stage_2_question_numbers'], <int>[8,9,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57]);
+    expect(raw['deferred_educational_psychology_question_numbers'], <int>[58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77]);
+    final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(excluded.map((x) => x['question_number']).toList(), <int>[15,29,60,78,94,100]);
+  });
+
 
 }
