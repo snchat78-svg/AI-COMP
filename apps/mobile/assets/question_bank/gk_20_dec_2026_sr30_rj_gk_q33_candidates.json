@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-30 Q33: source-page-matched Rajasthan GK/GS candidates from Senior Teacher (Secondary Education Department) Competitive Exam 2022, GK Group-B, booklet STB-22. Includes Hindi and English stems, four options, RPSC official final-key answer, Hindi explanation, exact PDF page and canonical topic/subtopic. Review-only.",
+  "candidate_count": 1,
+  "source_question_count": 1,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Original PDF page images inspected. Official RPSC final answer key published 29-02-2024. Q10 and Q16 are general Indian constitutional topics and are deferred to Indian GK priority stage. Q11, Q12 and Q24 have '*' in the official final key and are preserved separately, not converted into answerable MCQs. All valid candidates require independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-30",
+    "file_name": "30. gk.pdf",
+    "sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+    "pdf_pages": 24,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+    "exam_date": "2023-07-30",
+    "booklet_code": "STB-22",
+    "paper_code": "OB",
+    "total_questions": 100,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q033",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_sports_and_youth_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "खेल एवं युवा विकास",
+      "question_number": 33,
+      "question_text_hi": "राजस्थान की किस महिला खिलाड़ी ने उत्तराखंड की एंजेल पुनिरा के साथ लखनऊ में आयोजित ऑल इंडिया सब-जूनियर रैंकिंग बैडमिंटन टूर्नामेंट में अंडर-15 मिक्स्ड डबल्स का खिताब जीता?",
+      "question_text_en": "Which woman player of Rajasthan won the Under-15 Mixed Doubles title along with Angel Punira of Uttarakhand in the All India Sub-Junior Ranking Badminton Tournament held in Lucknow?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जगजीत कालरा"
+        },
+        {
+          "key": "2",
+          "text": "जंगजीत काजला"
+        },
+        {
+          "key": "3",
+          "text": "ज्योति कुमारी"
+        },
+        {
+          "key": "4",
+          "text": "जया सिंह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jagjeet Kalara"
+        },
+        {
+          "key": "2",
+          "text": "Jungjeet Kajala"
+        },
+        {
+          "key": "3",
+          "text": "Jyoti Kumari"
+        },
+        {
+          "key": "4",
+          "text": "Jaya Singh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जंगजीत काजला",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-30 | Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B) — प्रश्न 33",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 33, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 देती है। उत्तराखंड की एंजेल पुनिरा के साथ राजस्थान की जंगजीत काजला ने अंडर-15 मिक्स्ड डबल्स का खिताब जीता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    }
+  ]
+}
