@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2050 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2130 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2050));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2050));
+    expect(items, hasLength(2130));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2130));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -25,6 +25,61 @@ void main() {
   });
 
 
+
+  test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr3 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-3-Q'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    final sr4 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-4-Q'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+
+    expect(sr3, hasLength(40));
+    expect(sr4, hasLength(40));
+    expect(
+      sr3.map((item) => item.questionNumber).toSet(),
+      Set<int>.from(List<int>.generate(40, (index) => index + 1)),
+    );
+    expect(
+      sr4.map((item) => item.questionNumber).toSet(),
+      Set<int>.from(List<int>.generate(40, (index) => index + 1)),
+    );
+    expect((sr3.map((item) => item.candidateId).toSet()..addAll(sr4.map((item) => item.candidateId))).length, 80);
+
+    for (final item in sr3) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, inInclusiveRange(1, 4));
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, greaterThan(0));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/3.'));
+      expect(item.answerKeyStatus, 'RPSC_FINAL_ANSWER_KEY');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    for (final item in sr4) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, inInclusiveRange(1, 4));
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, greaterThan(0));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/4.'));
+      expect(item.answerKeyStatus, 'RPSC_FINAL_ANSWER_KEY_WITH_Q139_DELETED');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
 
   test('SR-21 Q1-Q20 are source-image matched Hindi review candidates with RPSC model-key answers', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
