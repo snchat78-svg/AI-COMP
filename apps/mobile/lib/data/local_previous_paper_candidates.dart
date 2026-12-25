@@ -1002,6 +1002,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
     );
 
+    final sr29IndianWorldGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr29_indian_world_gk_q43_120_candidates.json',
+      sourceId: 'SR-29',
+      examName: 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf',
+      expectedCount: 30,
+      expectedMaxQuestionNumber: 120,
+      expectedQuestionNumbers: const <int>{43, 45, 47, 51, 53, 55, 56, 57, 58, 60, 61, 62, 63, 66, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 111, 112, 113, 117, 118, 120},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2556,6 +2567,7 @@ class LocalPreviousPaperCandidates {
       ...sr30RajasthanGkFourthRows,
       ...sr30RajasthanGkFifthRows,
       ...sr30IndianWorldGkRows,
+      ...sr29IndianWorldGkRows,
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
