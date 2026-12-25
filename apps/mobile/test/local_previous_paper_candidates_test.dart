@@ -10,7 +10,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2673));
+    expect(items, hasLength(2702));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -3792,6 +3792,59 @@ void main() {
     expect(raw['deferred_educational_psychology_question_numbers'], <int>[58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77]);
     final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
     expect(excluded.map((x) => x['question_number']).toList(), <int>[15,29,60,78,94,100]);
+  });
+
+
+  test('SR-30 Indian and World GK Q10-Q57 loads 29 final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr30Indian = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-30-Q') &&
+      item.conceptId.startsWith('catalog.indian_')).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[10,16,29,30,31,32,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,50,51,52,53,54,55,56,57];
+    const expectedKeys = <int,int>{
+      10:2,16:2,29:4,30:1,31:2,32:2,34:4,35:4,36:2,37:3,
+      38:3,39:2,40:3,41:1,42:1,43:1,44:3,45:1,46:1,47:2,
+      48:3,50:3,51:4,52:4,53:3,54:4,55:2,56:3,57:3
+    };
+    const expectedPages = <int,int>{
+      10:3,16:4,29:8,30:8,31:8,32:8,34:9,35:9,36:9,37:9,
+      38:9,39:10,40:10,41:10,42:10,43:10,44:11,45:11,46:11,
+      47:11,48:11,50:12,51:12,52:12,53:12,54:13,55:13,56:13,57:13
+    };
+    expect(sr30Indian, hasLength(29));
+    expect(sr30Indian.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in sr30Indian) {
+      expect(item.examName, 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)');
+      expect(item.examDate, '2023-07-30');
+      expect(item.paperCode, 'OB');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.indian_'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-30 — Sr. Teacher'));
+    }
+    final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr30_indian_world_gk_q10_57_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 29);
+    expect(raw['source_question_count'], 29);
+    expect(raw['exam_total_question_count'], 100);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['deferred_question_numbers'], expectedNumbers);
+    expect(raw['deferred_question_numbers'].contains(49), isFalse);
   });
 
 
