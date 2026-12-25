@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2180 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2189 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2180));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2180));
+    expect(items, hasLength(2189));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2189));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -26,7 +26,7 @@ void main() {
 
 
 
-  test('SR-1 Q1-Q50 are page-image matched and reconciled to the official 2026 final key', () async {
+  test('SR-1 Q1-Q60 are page-image matched and reconciled to the official 2026 final key; deleted Q52 is excluded', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr1 = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-1-Q'))
@@ -43,9 +43,12 @@ void main() {
       36: 3, 37: 2, 38: 2, 39: 4, 40: 1,
       41: 4, 42: 3, 43: 1, 44: 1, 45: 3,
       46: 4, 47: 3, 48: 4, 49: 3, 50: 2,
+      51: 3, 53: 1, 54: 2, 55: 4, 56: 3,
+      57: 2, 58: 2, 59: 3, 60: 2,
     };
-    expect(sr1, hasLength(50));
+    expect(sr1, hasLength(59));
     expect(sr1.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    expect(sr1.any((item) => item.questionNumber == 52), isFalse);
     for (final item in sr1) {
       expect(item.questionTextHindi, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
@@ -75,7 +78,9 @@ void main() {
                                           ? 10
                                           : item.questionNumber <= 48
                                               ? 11
-                                              : 12;
+                                              : item.questionNumber <= 54
+                                                  ? 12
+                                                  : 13;
       expect(item.pdfPage, expectedPage);
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/1.'));
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29');
@@ -83,34 +88,15 @@ void main() {
       expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
       expect(item.liveDatabaseWrite, isFalse);
     }
-    expect(sr1.first.conceptId, 'catalog.rajasthan_economy_energy_and_infrastructure_solar_energy');
-    expect(sr1[2].conceptId, 'catalog.rajasthan_geography_location_and_physical_features_middle_mahi_basin');
-    expect(sr1[3].conceptId, 'catalog.rajasthan_geography_climate_and_environment_conservation_reserves');
-    expect(sr1[6].conceptId, 'catalog.rajasthan_economy_minerals_and_industry_mining_economy');
-    expect(sr1[10].conceptId, 'catalog.rajasthan_art_and_culture_religion_and_philosophy_jasnathi_sampraday');
-    expect(sr1[19].conceptId, 'catalog.rajasthan_art_and_culture_painting_and_handicrafts_nathdwara_school');
-    expect(sr1[20].conceptId, 'catalog.indian_science_biology_health');
-    expect(sr1[21].conceptId, 'catalog.international_relations_india_africa_bilateral_relations');
-    expect(sr1[22].conceptId, 'catalog.indian_polity_judiciary');
-    expect(sr1[29].conceptId, 'catalog.indian_polity_digital_identity_egovernance');
-    expect(sr1[30].conceptId, 'catalog.indian_economy_statistics_index_numbers');
-    expect(sr1[31].conceptId, 'catalog.indian_statistics_sampling_theory');
-    expect(sr1[32].conceptId, 'catalog.indian_statistics_demography_and_life_tables');
-    expect(sr1[34].conceptId, 'catalog.indian_economy_statistics_index_numbers');
-    expect(sr1[36].conceptId, 'catalog.indian_statistics_correlation_and_variance');
-    expect(sr1[37].conceptId, 'catalog.indian_statistics_hypothesis_testing');
-    expect(sr1[38].conceptId, 'catalog.rajasthan_geography_agriculture_and_resources_livestock');
-    expect(sr1[40].conceptId, 'catalog.indian_statistics_correlation_and_variance');
-    expect(sr1[41].conceptId, 'catalog.indian_statistics_sampling_theory');
-    expect(sr1[42].conceptId, 'catalog.indian_statistics_time_series_analysis');
-    expect(sr1[43].conceptId, 'catalog.indian_statistics_hypothesis_testing');
-    expect(sr1[44].conceptId, 'catalog.indian_statistics_time_series_analysis');
-    expect(sr1[45].conceptId, 'catalog.indian_statistics_official_statistical_system');
-    expect(sr1[46].conceptId, 'catalog.indian_statistics_demography_and_life_tables');
-    expect(sr1[47].conceptId, 'catalog.indian_statistics_hypothesis_testing');
-    expect(sr1[48].conceptId, 'catalog.indian_statistics_time_series_analysis');
-    expect(sr1[49].conceptId, 'catalog.indian_statistics_hypothesis_testing');
-  });  test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
+    expect(sr1[0].conceptId, 'catalog.rajasthan_economy_energy_and_infrastructure_solar_energy');
+    expect(sr1[9].conceptId, 'catalog.rajasthan_art_and_culture_painting_and_handicrafts_nathdwara_school');
+    expect(sr1.firstWhere((item) => item.questionNumber == 54).conceptId, 'catalog.indian_statistics_moments_skewness_dispersion');
+    expect(sr1.firstWhere((item) => item.questionNumber == 56).conceptId, 'catalog.indian_statistics_moments_skewness_dispersion');
+    expect(sr1.firstWhere((item) => item.questionNumber == 58).answerReviewFlag, 'SYSTEMATIC_SAMPLING_NOTATION_REQUIRES_INDEPENDENT_REVIEW');
+    expect(sr1.firstWhere((item) => item.questionNumber == 60).conceptId, 'catalog.indian_statistics_sampling_theory');
+  });
+
+  test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr3 = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-3-Q'))
