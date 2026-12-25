@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-1 Q1-Q100 app import complete (99 active; Q52 officially deleted)
+
+- Completed the source-page image pass for SR-1 questions Q1-Q100 across original PDF pages 2-22; all Hindi stems and four substantive options matched. The printed fifth 'Question not attempted' marker was excluded.
+- Official RPSC final answer key dated 29-06-2026 was applied. Q52 is explicitly deleted in the final key and is excluded from the active app bank; 99 active paper appearances were imported.
+- Consolidated asset: apps/mobile/assets/question_bank/sr1_gk_q1_100_candidates.json. Each of 99 records has a unique SR/Q ID, Hindi and English stems/options, answer-option number, Hindi answer/explanation draft, canonical subject/topic/subtopic, source page link, final-key provenance and NEEDS_REVIEW/candidate-only/no-live-write guards.
+- Q58 retains an explicit SYSTEMATIC_SAMPLING_NOTATION_REQUIRES_INDEPENDENT_REVIEW flag: keep official final-key option 2, but do not mark its formula explanation verified until specialist review.
+- Wired the consolidated Q1-Q100 asset into LocalPreviousPaperCandidates and pubspec.yaml; loader guard expects 99 active records through Q100 and explicitly excludes Q52. Added/updated regression test for all option-key positions, no-gap active question set, page locators, four choices, answers/explanations and candidate-only status.
+- Added offline concept catalog node catalog.indian_science_information_technology_and_digital_productivity; catalogue is now 357 concepts. Aggregate app Previous Paper loader expected count is 2,229.
+- Latest exact-main CI runs after this change: backend/tests #51716841397 and Flutter client #51716841336. They were queued at the last status read; no CI pass or APK success is claimed.
+- Full visual/answer record: docs/sources/manual-paper-intake/GK_20_DEC_2026_SR1_Q1_TO_Q100_VISUAL_QA_LOG.md. SR-1 to SR-5 remaining-work audit updated in GK_20_DEC_2026_SR1_TO_SR5_IMPORT_AUDIT.md.
+
+**Exact next action:** process SR-2 Q1-Q10 from original PDF page images. Segment each question into four Hindi/English choices and match the answer content to the RPSC final key, because the source index only contains provisional model-key option numbers and final-key option sequence has not yet been reconciled. Do not reuse option positions without comparison. Then continue SR-2 sequentially. SR-3 Q41-Q150 and SR-4 Q41-Q150 (excluding deleted Q139) follow. SR-5 still has no source PDF.
 ## 2026-12-25 — SR-1 to SR-5 intake: SR-3/SR-4 GK Q1-Q40 added to app
 
 - Added **80 paper-specific review candidates** to the Flutter Previous Paper loader: SR-3 Q1-Q40 (40) and SR-4 Q1-Q40 (40). These are the common General Knowledge block; repeated appearances remain separate with unique SR-specific IDs and each paper's own PDF-page/source URL.
