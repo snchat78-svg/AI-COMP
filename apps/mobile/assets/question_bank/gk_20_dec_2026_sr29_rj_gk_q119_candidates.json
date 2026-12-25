@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "generated_on": "2025-12-25",
+  "description": "SR-29 Q119: Rajasthan-specific DAY-NULM urban women self-help group and credit access candidate. Four substantive Hindi/English options, official final-key answer, Hindi explanation, original page provenance, exact Rajasthan subtopic. Review-only.",
+  "candidate_count": 1,
+  "source_question_count": 1,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q119 is included in the Rajasthan GK/GS priority stage because it explicitly asks how DAY-NULM supports urban poor women in Rajasthan. Q111-Q113, Q117-Q118 and Q120 remain deferred to Indian GK/GS priority stage.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q119",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_day_nulm_urban_women_self_help_groups",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "DAY-NULM एवं शहरी महिला स्वयं सहायता समूह",
+      "question_number": 119,
+      "question_text_hi": "राजस्थान में दीनदयाल अंत्योदय योजना–राष्ट्रीय शहरी आजीविका मिशन (DAY-NULM) शहरी गरीब महिलाओं को आत्मनिर्भरता प्राप्त करने में किस प्रकार सहायता करता है?",
+      "question_text_en": "How does the Deendayal Antyodaya Yojana–National Urban Livelihood Mission (DAY-NULM) assist urban poor women to achieve self-reliance in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "निःशुल्क भूमि प्रदान करके"
+        },
+        {
+          "key": "2",
+          "text": "ब्याज-मुक्त ऋण प्रदान करके"
+        },
+        {
+          "key": "3",
+          "text": "स्वयं सहायता समूह बनाकर और ऋण तक पहुँच आसान बनाकर"
+        },
+        {
+          "key": "4",
+          "text": "रोजगार में आरक्षण प्रदान करके"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "By providing free land"
+        },
+        {
+          "key": "2",
+          "text": "By providing interest-free loans"
+        },
+        {
+          "key": "3",
+          "text": "By forming Self-Help Groups (SHGs) and facilitating easy access to credit"
+        },
+        {
+          "key": "4",
+          "text": "By providing reservation in employment"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — स्वयं सहायता समूह बनाकर और ऋण तक पहुँच आसान बनाकर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 31,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 119",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 119, मूल PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=31",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "DAY-NULM शहरी गरीब महिलाओं को स्वयं सहायता समूहों के माध्यम से संगठित करता है और उन्हें ऋण-सुविधा तक आसान पहुँच देकर आजीविका एवं आत्मनिर्भरता बढ़ाने में सहायता करता है। RPSC की अंतिम उत्तर-कुंजी विकल्प 3 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
