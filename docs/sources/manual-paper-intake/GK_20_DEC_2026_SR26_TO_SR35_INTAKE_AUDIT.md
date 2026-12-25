@@ -1,3 +1,14 @@
+## 2026-12-25 — SR-27 candidate intake Q1–Q20
+
+- SR-27 verified as RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, exam date 25-08-2024, paper code 00, booklet OSA-24, 32 pages and 150 questions. Official final answer key was published 01-04-2025.
+- Added two 10-question offline candidate assets. Q1–Q10 are matched to original paper pages 2–3; Q11–Q13 to page 4; Q14–Q19 to page 5; Q20 to page 6.
+- Official final-key option sequences: Q1–Q10 = **1,1,2,3,4,1,4,4,3,2**; Q11–Q20 = **2,2,2,3,4,4,2,1,3,1**.
+- Both assets carry Hindi question text, four Hindi/English answer choices, final-key answer number, Hindi explanation, source page, source digest and existing topic/subtopic taxonomy. They are registered in pubspec and the local Previous Paper candidate loader, with dedicated data regression tests. Tracker `GK_20_DEC_2026_SR27_QUESTION_TRACKER.csv` updated through Q20.
+- All 20 remain `NEEDS_REVIEW` candidate-only records; no learner-visible import or live DB write.
+- SR-27 remaining: Q21–Q150 (130). Continue in strict 10-question order, then perform whole-paper validation before starting SR-28.
+
+---
+
 ## 2026-12-25 — SR-26 extraction and sequential question candidate intake complete (100/100)
 
 - SR-26 original 24-page PDF was page-rendered and matched with OCR/transcribed content. Ten candidate assets now cover Q1–Q100 sequentially in 10-question batches. The final two assets are Q81–Q90 (original pages 18–20) and Q91–Q100 (original pages 20–22).
