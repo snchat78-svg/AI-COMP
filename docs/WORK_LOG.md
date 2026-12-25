@@ -1,3 +1,13 @@
+## 2026-12-25 — SR-28 Q1–Q19 Rajasthan GK/GS candidate intake
+
+- Added 19 source-image-matched Hindi/English four-option Previous Paper candidates from RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023, booklet SOS-32, exam date 25-02-2024.
+- Confirmed RPSC FINAL key published 02-09-2024; exact Q1–Q19 option sequence: 2,1,1,2,2,3,4,3,3,4,4,2,2,2,2,2,3,1,1.
+- Two assets created (Q1–Q10; Q11–Q19), registered in Flutter pubspec and offline loader, batch regression tests added, global count updated to 2,406, and 150-row per-paper tracker created. See `docs/PROJECT_CONTINUITY_CHECKPOINT.md` for exact commits and current next step.
+- All 19 remain NEEDS_REVIEW, candidate-only, live_database_write=false. Q20–Q150 are deferred Statistics section until Rajasthan/Indian GK sweep across SR-26–SR-35 is complete. No live database or learner-facing publication.
+- **Next:** resume SR-29 cover verification and extract Rajasthan/Indian GK sections; continue through SR-35 before lower-priority subjects.
+
+---
+
 ## 2026-12-25 — SR-26 Q1–Q50 Previous Paper import
 
 - Verified source identity: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan Paper-III, PAS-24, exam 08-09-2024, 100 questions. Official RPSC MODEL key issued 22-10-2024; final key reconciliation not established.
