@@ -1482,6 +1482,11 @@
               "label": "राइजिंग राजस्थान निवेश शिखर सम्मेलन",
               "concept_id": "catalog.rajasthan_economy_trade_and_commerce_rising_rajasthan_investment_summit",
               "description": "राइजिंग राजस्थान वैश्विक निवेश शिखर सम्मेलन, साझेदार देश एवं निवेश घोषणाएँ।"
+            },
+            {
+              "concept_id": "catalog.rajasthan_economy_trade_and_commerce_export_promotion_and_trade_expos",
+              "label": "निर्यात प्रोत्साहन एवं व्यापार मेले",
+              "description": "राजस्थान इंटरनेशनल एक्सपो जैसे निर्यात प्रोत्साहन आयोजन, व्यापार मेले और अंतरराष्ट्रीय खरीदार-विक्रेता संपर्क।"
             }
           ]
         }
