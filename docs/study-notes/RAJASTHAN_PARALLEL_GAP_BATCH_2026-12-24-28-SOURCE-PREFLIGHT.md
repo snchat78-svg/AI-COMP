@@ -1,3 +1,11 @@
+## 2026-12-25 — Official PDF text recheck (image QA still pending)
+
+- Reopened the official CGWB PDF through its indexed official-domain PDF text source. Table 4 appears at printed p.16 / PDF p.25; extracted rows list Banganga 8,583, Ghaggar 5,202, Shekhawati 9,751, Sukli 990 and West Banas 1,831 sq km (PDF text lines 959–983).
+- This independently rechecks the searchable text against the already stored five candidates. It is not an image inspection. Direct PDF open and screenshot of zero-based page 24 both failed as inaccessible; visual QA and independent review remain pending.
+- No candidates were added or promoted; all five RGEO-RBC items remain NEEDS_REVIEW.
+
+---
+
 # Phase 6.56 — Batch 28 source preflight: Rajasthan river-basin area table
 
 Date: 2026-12-24  
