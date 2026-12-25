@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 non-contiguous Rajasthan GK/GS priority candidates Q44, Q46, Q48-Q50 and Q52, with deleted Q54 retained separately. Questions were selected after deferring Indian GK questions, and matched to the RPSC official final key. Review-only.",
+  "candidate_count": 6,
+  "source_question_count": 7,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q44, Q46, Q48, Q49, Q50 and Q52 are Rajasthan GK/GS. Q43, Q45, Q47, Q51 and Q53 are Indian GK and are deferred to priority stage 2. Q54 is deleted by the RPSC final key and preserved separately; it is not an answerable MCQ.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [
+    {
+      "question_number": 54,
+      "pdf_page": 14,
+      "source_id": "SR-29",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 54, मूल PDF पृष्ठ 14",
+      "question_text_hi": "राजस्थान के राज्यपाल की अध्यादेश निर्माण की शक्ति के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+      "question_text_en": "Which of the following statements is incorrect regarding the ordinance-making power of the Governor of Rajasthan?",
+      "options_hi": [
+        "वर्ष 2021 से 2023 के बीच राजस्थान के राज्यपाल द्वारा पारित अध्यादेशों का केवल एक उदाहरण है।",
+        "ऐसा अध्यादेश राज्य की विधान सभा के समक्ष रखा जाएगा और विधानमंडल के पुनः एकत्र होने के छह सप्ताह की समाप्ति पर प्रवर्तन में नहीं रहेगा।",
+        "भारत के संविधान के अनुच्छेद 213 के तहत राजस्थान के राज्यपाल को विधानमंडल के अवकाश के दौरान अध्यादेश जारी करने की शक्ति प्राप्त है।",
+        "अध्यादेश राज्यपाल द्वारा किसी भी समय वापस लिया जा सकता है।"
+      ],
+      "options_en": [
+        "Between 2021 and 2023, there has been only one instance of an Ordinance being promulgated by the Governor of Rajasthan.",
+        "Such Ordinance shall be laid before the Legislative Assembly and shall cease to operate at the expiration of six weeks from the reassembly of the Legislative Assembly.",
+        "Under Article 213 of the Constitution of India, the Governor of Rajasthan is vested with power to promulgate Ordinances during recess of the Legislative Assembly.",
+        "The Ordinance may be withdrawn at any time by the Governor."
+      ],
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "RPSC official final answer key published 22-07-2025 marks question 54 with '*'; it is preserved here for audit but excluded from answerable MCQ candidates."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q044",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_state_election_commission",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "राज्य निर्वाचन आयोग",
+      "question_number": 44,
+      "question_text_hi": "राजस्थान राज्य निर्वाचन आयोग के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+      "question_text_en": "Which of the following statements regarding the State Election Commission of Rajasthan is incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राज्य निर्वाचन आयुक्त को राजस्थान सरकार या भारत सरकार में शासन सचिव/समकक्ष पद का न्यूनतम पाँच वर्ष का अनुभव होना चाहिए।"
+        },
+        {
+          "key": "2",
+          "text": "यह मतदाता सूची तैयार करता है तथा पंचायती राज संस्थाओं और नगर निकायों के चुनाव कराता है।"
+        },
+        {
+          "key": "3",
+          "text": "राज्य निर्वाचन आयुक्त की नियुक्ति भारत के संविधान के अनुच्छेद 243-K के तहत राज्यपाल द्वारा की जाती है।"
+        },
+        {
+          "key": "4",
+          "text": "राजस्थान राज्य निर्वाचन आयोग का गठन जुलाई 1995 में किया गया था।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The State Election Commissioner should have at least five years' experience of the post of Principal Secretary or equivalent in the Government of Rajasthan or India."
+        },
+        {
+          "key": "2",
+          "text": "It prepares electoral rolls and holds elections for Panchayati Raj Institutions as well as Municipal Bodies."
+        },
+        {
+          "key": "3",
+          "text": "The State Election Commissioner is appointed by the Governor under Article 243-K of the Constitution of India."
+        },
+        {
+          "key": "4",
+          "text": "The State Election Commission of Rajasthan was constituted in July 1995."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — राज्य निर्वाचन आयुक्त के लिए पाँच वर्ष का शासन सचिव-स्तरीय अनुभव अनिवार्य होने वाला कथन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 44",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 44, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 को गलत कथन मानती है। मतदाता सूची, पंचायती राज/नगर निकाय चुनाव तथा राज्यपाल द्वारा नियुक्ति अन्य सही बिंदु हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q046",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राजस्थान उच्च न्यायालय",
+      "question_number": 46,
+      "question_text_hi": "1958 में राजस्थान उच्च न्यायालय की जयपुर पीठ को भारत सरकार द्वारा गठित एक समिति की सिफारिश पर समाप्त कर दिया गया। इस समिति में निम्नलिखित में से कौन सदस्य नहीं था?",
+      "question_text_en": "In 1958, the Jaipur Bench of the Rajasthan High Court was abolished on the recommendations of a committee constituted by the Government of India. Who among the following was not a member of this committee?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वी. विश्वनाथन"
+        },
+        {
+          "key": "2",
+          "text": "इंद्रनाथ मोदी"
+        },
+        {
+          "key": "3",
+          "text": "बी. के. गुप्ता"
+        },
+        {
+          "key": "4",
+          "text": "पी. सत्यनारायण राव"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "V. Vishwanathan"
+        },
+        {
+          "key": "2",
+          "text": "Indernath Modi"
+        },
+        {
+          "key": "3",
+          "text": "B. K. Gupta"
+        },
+        {
+          "key": "4",
+          "text": "P. Satyanarayan Rao"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — इंद्रनाथ मोदी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 46",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 46, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 बताती है। प्रश्न 1958 में जयपुर पीठ समाप्त करने की सिफारिश करने वाली समिति की सदस्यता से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q048",
+      "concept_id": "catalog.rajasthan_polity_and_administration_local_self_government_panchayati_raj",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "स्थानीय स्वशासन",
+      "canonical_subtopic": "पंचायती राज",
+      "question_number": 48,
+      "question_text_hi": "राजस्थान पंचायती राज अधिनियम, 1994 की धारा 38 के संबंध में कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following is not correct regarding Section 38 of the Rajasthan Panchayati Raj Act, 1994?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राज्य सरकार पंचायती राज संस्था के अध्यक्ष को उसके पद से हटा सकती है।"
+        },
+        {
+          "key": "2",
+          "text": "हटाया गया अध्यक्ष इस अधिनियम के अधीन दो वर्ष तक चुनाव के लिए पात्र नहीं होगा।"
+        },
+        {
+          "key": "3",
+          "text": "ऐसा निष्कासन राज्य सरकार द्वारा आवश्यक जाँच के बाद किया जा सकता है।"
+        },
+        {
+          "key": "4",
+          "text": "हटाए गए अध्यक्ष को संबंधित पंचायती राज संस्था की सदस्यता से भी हटाया जा सकता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Under Section 38, the State Government may remove a chairperson of a Panchayati Raj Institution from office."
+        },
+        {
+          "key": "2",
+          "text": "Such removed chairperson shall not be eligible for being chosen under the Act for a period of two years."
+        },
+        {
+          "key": "3",
+          "text": "Such removal can be done by the State Government only after making an enquiry as may be deemed necessary."
+        },
+        {
+          "key": "4",
+          "text": "Such removed chairperson may also be removed from the membership of the concerned Panchayati Raj Institution."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — हटाया गया अध्यक्ष दो वर्ष तक चुनाव के लिए अपात्र होगा — यह कथन सही नहीं है",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 48",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 48, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 को असत्य कथन बताती है। धारा 38 के निष्कासन और अयोग्यता संबंधी प्रावधानों में दो वर्ष की अवधि वाला कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q049",
+      "concept_id": "catalog.rajasthan_polity_and_administration_constitutional_and_statutory_bodies_lokayukta",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "संवैधानिक एवं वैधानिक निकाय",
+      "canonical_subtopic": "लोकायुक्त",
+      "question_number": 49,
+      "question_text_hi": "राजस्थान का लोकायुक्त निम्नलिखित में से किनके विरुद्ध शिकायतें नहीं सुन सकता?",
+      "question_text_en": "Lokayukta, Rajasthan cannot hear complaints against which of the following?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जिला कलेक्टर"
+        },
+        {
+          "key": "2",
+          "text": "जिला प्रमुख"
+        },
+        {
+          "key": "3",
+          "text": "राजस्थान के कैबिनेट मंत्री"
+        },
+        {
+          "key": "4",
+          "text": "राजस्थान विधानसभा सचिवालय के अधिकारी एवं कर्मचारी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "District Collector"
+        },
+        {
+          "key": "2",
+          "text": "Zila Pramukh"
+        },
+        {
+          "key": "3",
+          "text": "Cabinet Minister of Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "Officers and personnel of the Rajasthan Legislative Assembly Secretariat"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राजस्थान विधानसभा सचिवालय के अधिकारी एवं कर्मचारी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 49",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 49, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 देती है। लोकायुक्त के वैधानिक अधिकार-क्षेत्र में राजस्थान विधानसभा सचिवालय के अधिकारी एवं कर्मचारी इस प्रश्न के अनुसार शामिल नहीं हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q050",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक नीतियाँ, MSME एवं क्लस्टर",
+      "question_number": 50,
+      "question_text_hi": "राजस्थान MSME नीति–2024 की मुख्य दृष्टि क्या है?",
+      "question_text_en": "What is the main vision of the Rajasthan MSME Policy, 2024?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विदेशी निवेश को मजबूत करना"
+        },
+        {
+          "key": "2",
+          "text": "अंतरराज्यीय MSME को जोड़कर बाज़ार संपर्क मजबूत करना"
+        },
+        {
+          "key": "3",
+          "text": "MSME क्षेत्र के सरकारी बजट को बढ़ाना"
+        },
+        {
+          "key": "4",
+          "text": "राजस्थान में वैश्विक प्रतिस्पर्धी और स्थानीय प्रासंगिक MSME क्षेत्र सृजित करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Strengthening foreign investment"
+        },
+        {
+          "key": "2",
+          "text": "Strengthening market linkages by linking inter-state MSMEs"
+        },
+        {
+          "key": "3",
+          "text": "Enhancement of the Government Budget to MSMEs"
+        },
+        {
+          "key": "4",
+          "text": "Create a globally competitive and locally relevant MSME sector in Rajasthan"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राजस्थान में वैश्विक प्रतिस्पर्धी और स्थानीय प्रासंगिक MSME क्षेत्र सृजित करना",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 50",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 50, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान MSME नीति 2024 की मुख्य दृष्टि राज्य में वैश्विक रूप से प्रतिस्पर्धी और स्थानीय आवश्यकताओं से जुड़ा MSME क्षेत्र विकसित करना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q052",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_state_planning",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "राज्य नियोजन",
+      "question_number": 52,
+      "question_text_hi": "मुख्यमंत्री भजनलाल शर्मा की ‘विकसित भारत–विकसित राजस्थान’ दृष्टि के अंतर्गत अगले पाँच वर्षों में राजस्थान की अर्थव्यवस्था कितने अरब डॉलर की हो जाएगी?",
+      "question_text_en": "Under Chief Minister Bhajanlal Sharma's “Viksit Bharat–Viksit Rajasthan” vision, what will Rajasthan's economy become in the next five years?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "350 अरब डॉलर"
+        },
+        {
+          "key": "2",
+          "text": "550 अरब डॉलर"
+        },
+        {
+          "key": "3",
+          "text": "450 अरब डॉलर"
+        },
+        {
+          "key": "4",
+          "text": "250 अरब डॉलर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "350 billion dollars"
+        },
+        {
+          "key": "2",
+          "text": "550 billion dollars"
+        },
+        {
+          "key": "3",
+          "text": "450 billion dollars"
+        },
+        {
+          "key": "4",
+          "text": "250 billion dollars"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 350 अरब डॉलर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 52",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 52, मूल PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=14",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 देती है। इस प्रश्न में अगले पाँच वर्षों के लिए राजस्थान की अर्थव्यवस्था का लक्ष्य 350 अरब डॉलर बताया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
