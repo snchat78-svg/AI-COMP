@@ -1,0 +1,815 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-26 Q71-Q80: ten page-image-matched Hindi Previous Paper candidate appearances from RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24. Four substantive Hindi options, original English provenance, RPSC official model-key answers, Hindi explanations, exact source pages and existing topic/subtopic mappings; review-only.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Q71-Q74 original PDF p.16; Q75-Q79 p.17; Q80 p.18. All visually matched to source page images. RPSC model key dated 22-10-2024. Later final-key reconciliation is not established. Q80 retains a primary Aastha Card notification review flag.",
+  "source_manifest": {
+    "source_id": "SR-26",
+    "file_name": "26. gk.pdf",
+    "sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+    "pdf_pages": 24,
+    "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+    "exam_date": "2024-09-08",
+    "booklet_code": "PAS-24",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q071",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_employment_and_skill_development",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "रोजगार एवं कौशल विकास",
+      "question_number": 71,
+      "question_text_hi": "मुख्यमंत्री विशेष योग्यजन स्वरोजगार योजना के लिए पात्र होने हेतु विशेष योग्यजन के माता-पिता/अभिभावकों और स्वयं की अधिकतम वार्षिक आय सीमा क्या है?",
+      "question_text_en": "What is the maximum annual income limit for the parents/guardians and self of specially-abled persons to be eligible for the Mukhyamantri Vishesh Yogyajan Swarojgar Yojana?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "₹1 लाख"
+        },
+        {
+          "key": "2",
+          "text": "₹2 लाख"
+        },
+        {
+          "key": "3",
+          "text": "₹3 लाख"
+        },
+        {
+          "key": "4",
+          "text": "₹4 लाख"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "₹1 lakh"
+        },
+        {
+          "key": "2",
+          "text": "₹2 lakh"
+        },
+        {
+          "key": "3",
+          "text": "₹3 lakh"
+        },
+        {
+          "key": "4",
+          "text": "₹4 lakh"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ₹2 लाख",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 71",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 71, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान आर्थिक समीक्षा के अनुसार मुख्यमंत्री विशेष योग्यजन स्वरोजगार योजना में पात्रता हेतु विशेष योग्यजन की स्वयं तथा परिवार की सभी स्रोतों से वार्षिक आय ₹2 लाख से कम होनी चाहिए। इसलिए दिए गए विकल्पों में ₹2 लाख सही सीमा है।",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewH.pdf#page=280"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q072",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_areas",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक क्षेत्र",
+      "question_number": 72,
+      "question_text_hi": "मेडटेक मेडिकल डिवाइसेस पार्क RIICO द्वारा राजस्थान के किस शहर में विकसित किया गया है?",
+      "question_text_en": "In which city has the MedTech Medical Devices Park been developed by RIICO in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजमेर"
+        },
+        {
+          "key": "2",
+          "text": "कोटा"
+        },
+        {
+          "key": "3",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "4",
+          "text": "अलवर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ajmer"
+        },
+        {
+          "key": "2",
+          "text": "Kota"
+        },
+        {
+          "key": "3",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "4",
+          "text": "Alwar"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जोधपुर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 72",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 72, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RIICO के आधिकारिक विवरण के अनुसार MEDtech Medical Devices Park, बोरानाडा एक्सटेंशन औद्योगिक क्षेत्र, जोधपुर में विकसित किया गया है। इसलिए सही उत्तर जोधपुर है।",
+      "supporting_source_urls": [
+        "https://riico.rajasthan.gov.in/writereaddata/Brochure/12312024110024AMb2.pdf#page=14"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q073",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "सामाजिक सुरक्षा एवं बाल कल्याण",
+      "question_number": 73,
+      "question_text_hi": "श्री अन्नपूर्णा रसोई योजना (पूर्व में इंदिरा रसोई योजना) ग्रामीण क्षेत्रों में किस प्रकार संचालित की जाती है?",
+      "question_text_en": "How is the Shri Annapurna Rasoi Yojana (formerly Indira Rasoi Yojana) operated in rural towns?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजीविका के माध्यम से महिला स्वयं सहायता समूहों द्वारा"
+        },
+        {
+          "key": "2",
+          "text": "स्थानीय गैर-सरकारी संगठनों द्वारा"
+        },
+        {
+          "key": "3",
+          "text": "सरकारी एजेंसियों द्वारा"
+        },
+        {
+          "key": "4",
+          "text": "निजी कंपनियों द्वारा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "By Women SHGs through Rajeevika"
+        },
+        {
+          "key": "2",
+          "text": "By local NGOs"
+        },
+        {
+          "key": "3",
+          "text": "By government agencies"
+        },
+        {
+          "key": "4",
+          "text": "By private companies"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — राजीविका के माध्यम से महिला स्वयं सहायता समूहों द्वारा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 73",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 73, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान आर्थिक समीक्षा 2024-25 के अनुसार ग्रामीण श्री अन्नपूर्णा रसोई योजना की पहचान किए गए ग्रामीण कस्बों में राजस्थान ग्रामीण आजीविका विकास परिषद (राजीविका) के माध्यम से महिला स्वयं सहायता समूहों द्वारा संचालन किया जाता है।",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf#page=128"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q074",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_agro_based_industries",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "कृषि-आधारित उद्योग",
+      "question_number": 74,
+      "question_text_hi": "राजस्थान कृषि-प्रसंस्करण, कृषि-व्यवसाय तथा कृषि-निर्यात संवर्धन नीति 2019 के संबंध में निम्नलिखित में से कौन-सी विशेषता इस नीति से संबंधित नहीं है?",
+      "question_text_en": "Rajasthan Agro-processing, Agri-business and Agri-exports Promotion Policy was launched on 12 December 2019. Which of the following features does not belong to this policy?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भूमि सुधार के प्रयासों में वृद्धि"
+        },
+        {
+          "key": "2",
+          "text": "फसल कटाई के बाद नुकसान कम करने के लिए क्लस्टर आधारित दृष्टिकोण"
+        },
+        {
+          "key": "3",
+          "text": "खाद्य प्रसंस्करण प्रशिक्षण पाठ्यक्रमों के माध्यम से रोजगार सृजन और कौशल विकास"
+        },
+        {
+          "key": "4",
+          "text": "मूल्य संवर्धन और आपूर्ति श्रृंखला में सीधे शामिल करके किसानों की आय में वृद्धि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Increasing efforts for land reforms"
+        },
+        {
+          "key": "2",
+          "text": "Cluster-based approach to minimise post-harvest losses"
+        },
+        {
+          "key": "3",
+          "text": "Employment generation and skill development through food-processing training courses"
+        },
+        {
+          "key": "4",
+          "text": "Increasing farmers' income by involving them directly in value addition and the supply chain"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भूमि सुधार के प्रयासों में वृद्धि",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 74",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 74, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान कृषि-प्रसंस्करण एवं कृषि-व्यवसाय नीति का मुख्य जोर कृषि-आधारित उद्योगों, प्रसंस्करण, आपूर्ति-श्रृंखला, मूल्य संवर्धन, फसलोत्तर नुकसान में कमी और रोजगार पर है। भूमि सुधार के प्रयास इस नीति की सूचीबद्ध विशेषता नहीं हैं।",
+      "supporting_source_urls": [
+        "https://istart.rajasthan.gov.in/public/Policies/Rajasthan-Agri-Business-Policy-2019.pdf#page=16"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q075",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "पशुपालन",
+      "question_number": 75,
+      "question_text_hi": "वर्ष 2023-24 में चालू कीमतों पर राजस्थान के सकल राज्य मूल्य वर्धन (GSVA) में कृषि एवं संबद्ध क्षेत्र के निम्न उपक्षेत्रों में से किसका योगदान सर्वाधिक रहा?",
+      "question_text_en": "Which of the following sub-sectors of Agriculture and Allied Sectors contributed the maximum to Rajasthan's Gross State Value Added (GSVA) at current prices in 2023-24?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पशुधन"
+        },
+        {
+          "key": "2",
+          "text": "फसलें"
+        },
+        {
+          "key": "3",
+          "text": "वानिकी, मत्स्य पालन एवं लॉगिंग"
+        },
+        {
+          "key": "4",
+          "text": "वानिकी एवं लॉगिंग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Livestock"
+        },
+        {
+          "key": "2",
+          "text": "Crops"
+        },
+        {
+          "key": "3",
+          "text": "Forestry, fishing and logging"
+        },
+        {
+          "key": "4",
+          "text": "Forestry and logging"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पशुधन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 75",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 75, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान आर्थिक समीक्षा 2023-24 के अनुसार कृषि एवं संबद्ध क्षेत्र में पशुधन का हिस्सा 48.58 प्रतिशत था, जबकि फसलों का 44.53 प्रतिशत, वानिकी एवं लॉगिंग का 6.40 प्रतिशत और मत्स्य पालन का 0.49 प्रतिशत था। अतः सर्वाधिक योगदान पशुधन का रहा।",
+      "supporting_source_urls": [
+        "https://www.finance.rajasthan.gov.in/docs/budget/statebudget/2024-2025%20%28Modified%20Budget%29/EconomicReviewE.pdf#page=45"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q076",
+      "concept_id": "catalog.indian_economy_agriculture",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "कृषि, फसल एवं ग्रामीण योजनाएँ",
+      "question_number": 76,
+      "question_text_hi": "टिकाऊ कृषि के लिए राष्ट्रीय मिशन (NMSA) में तीन उप-मिशन शामिल हैं। निम्नलिखित में से कौन-सा उनमें शामिल नहीं है?",
+      "question_text_en": "National Mission for Sustainable Agriculture consists of three sub-missions. Which of the following is not one of them?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कृषि वानिकी पर उप-मिशन"
+        },
+        {
+          "key": "2",
+          "text": "मृदा परीक्षण एवं मृदा स्वास्थ्य कार्ड वितरण"
+        },
+        {
+          "key": "3",
+          "text": "वर्षा आधारित क्षेत्र विकास"
+        },
+        {
+          "key": "4",
+          "text": "बीज एवं कृषि मशीनीकरण पर उप-मिशन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sub-mission on Agro-forestry"
+        },
+        {
+          "key": "2",
+          "text": "Soil testing and soil health card distribution"
+        },
+        {
+          "key": "3",
+          "text": "Rain-fed Area Development"
+        },
+        {
+          "key": "4",
+          "text": "Sub-mission on seed and agricultural mechanization"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बीज एवं कृषि मशीनीकरण पर उप-मिशन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 76",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 76, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रश्न में दिए गए तीन प्रमुख NMSA उप-मिशनों में कृषि वानिकी, मृदा स्वास्थ्य प्रबंधन तथा वर्षा आधारित क्षेत्र विकास शामिल हैं। बीज एवं कृषि मशीनीकरण NMSA का वह उप-मिशन नहीं है; इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://napccindia.moefcc.gov.in/napcc/mission/nmsa",
+        "https://www.agriwelfare.gov.in/Documents/AR_Eng_2024_25.pdf#page=83"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q077",
+      "concept_id": "catalog.rajasthan_economy_trade_and_commerce_export_commodities",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "व्यापार एवं वाणिज्य",
+      "canonical_subtopic": "राजस्थान की प्रमुख निर्यात वस्तुएँ",
+      "question_number": 77,
+      "question_text_hi": "वर्ष 2023-24 में राजस्थान से निर्यात किए जाने वाले शीर्ष दो उत्पाद कौन-से थे?",
+      "question_text_en": "What were the two topmost products exported from Rajasthan in the year 2023-24?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इंजीनियरिंग वस्तुएँ तथा रत्न एवं आभूषण"
+        },
+        {
+          "key": "2",
+          "text": "कपड़ा तथा रसायन एवं संबद्ध उत्पाद"
+        },
+        {
+          "key": "3",
+          "text": "धातुएँ तथा हस्तशिल्प"
+        },
+        {
+          "key": "4",
+          "text": "हस्तशिल्प तथा इंजीनियरिंग वस्तुएँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Engineering goods, gems and jewellery"
+        },
+        {
+          "key": "2",
+          "text": "Textiles, chemicals and allied products"
+        },
+        {
+          "key": "3",
+          "text": "Metals, handicrafts"
+        },
+        {
+          "key": "4",
+          "text": "Handicrafts, engineering goods"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — इंजीनियरिंग वस्तुएँ तथा रत्न एवं आभूषण",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 77",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 77, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान आर्थिक समीक्षा 2023-24 की निर्यात तालिका में इंजीनियरिंग वस्तुओं का निर्यात ₹16,592.51 करोड़ और रत्न एवं आभूषण का ₹11,183.23 करोड़ दर्ज है। ये दोनों सबसे अधिक मूल्य वाले निर्यात उत्पाद थे।",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2024-2025%20%28Modified%20Budget%29/EconomicReviewE.pdf#page=94"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q078",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक नीतियाँ, MSME एवं क्लस्टर",
+      "question_number": 78,
+      "question_text_hi": "निम्न में से कौन-सी निवेश संवर्धन एजेंसी राजस्थान राज्य में बड़े निवेश प्रस्तावों को सुगम बनाती है?",
+      "question_text_en": "Which of the following is the investment promotion agency of Rajasthan that facilitates large investment proposals in the state?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एकल खिड़की निपटान व्यवस्था"
+        },
+        {
+          "key": "2",
+          "text": "निवेश संवर्धन ब्यूरो"
+        },
+        {
+          "key": "3",
+          "text": "औद्योगिक निवेश प्रोत्साहन परिषद"
+        },
+        {
+          "key": "4",
+          "text": "वृहद निवेश के लिए राज्य अधिकार-प्राप्त समिति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Single Window Clearance System"
+        },
+        {
+          "key": "2",
+          "text": "Bureau of Investment Promotion"
+        },
+        {
+          "key": "3",
+          "text": "Industrial Investment Promotion Council"
+        },
+        {
+          "key": "4",
+          "text": "State Empowered Committee for Large Investment"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — निवेश संवर्धन ब्यूरो (BIP)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 78",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 78, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान सरकार के RAJNIVESH विवरण में Bureau of Investment Promotion (BIP) के अंतर्गत One Stop Shop सुविधा को बड़े निवेश प्रस्तावों की स्वीकृतियों और मंजूरियों को तेज करने के लिए स्थापित बताया गया है। निवेश संवर्धन ब्यूरो ही सही विकल्प है।",
+      "supporting_source_urls": [
+        "https://rajnivesh.rajasthan.gov.in/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q079",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_solar_energy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "सौर ऊर्जा",
+      "question_number": 79,
+      "question_text_hi": "राजस्थान में प्रधानमंत्री कुसुम योजना के घटक ‘B’ के तहत कितनी सब्सिडी (अनुदान) प्रदान की जाती है?",
+      "question_text_en": "How much subsidy is provided under PM Kusum Yojana, Component B, in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "20 प्रतिशत"
+        },
+        {
+          "key": "2",
+          "text": "30 प्रतिशत"
+        },
+        {
+          "key": "3",
+          "text": "40 प्रतिशत"
+        },
+        {
+          "key": "4",
+          "text": "60 प्रतिशत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "20 percent"
+        },
+        {
+          "key": "2",
+          "text": "30 percent"
+        },
+        {
+          "key": "3",
+          "text": "40 percent"
+        },
+        {
+          "key": "4",
+          "text": "60 percent"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 60 प्रतिशत",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 79",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 79, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान आर्थिक समीक्षा के अनुसार PM-KUSUM घटक-B में किसान का हिस्सा 40 प्रतिशत है और शेष 60 प्रतिशत केंद्र तथा राज्य सरकार द्वारा समान रूप से दिया जाता है। इसलिए कुल सरकारी सहायता 60 प्रतिशत है।",
+      "supporting_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf#page=149",
+        "https://web.umang.gov.in/landing/scheme/detail/spppmppmkusum.html"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q080",
+      "concept_id": "catalog.rajasthan_economy_planning_and_development_social_security_and_child_welfare",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "सामाजिक सुरक्षा एवं बाल कल्याण",
+      "question_number": 80,
+      "question_text_hi": "राजस्थान में पात्र परिवारों को आस्था कार्ड से क्या लाभ प्रदान किया जाता है?",
+      "question_text_en": "What benefit does the Aastha Card provide to eligible families in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बच्चों के लिए निःशुल्क शिक्षा"
+        },
+        {
+          "key": "2",
+          "text": "आवास सब्सिडी (अनुदान)"
+        },
+        {
+          "key": "3",
+          "text": "बीपीएल कार्ड धारक के लाभ"
+        },
+        {
+          "key": "4",
+          "text": "निःशुल्क स्वास्थ्य सेवाएँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Free education for children"
+        },
+        {
+          "key": "2",
+          "text": "Housing subsidies"
+        },
+        {
+          "key": "3",
+          "text": "Benefits of a BPL card holder"
+        },
+        {
+          "key": "4",
+          "text": "Free healthcare services"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बीपीएल कार्ड धारक के लाभ",
+      "answer_review_flag": "PRIMARY_AASTHA_CARD_SCHEME_NOTIFICATION_NOT_LOCATED; OFFICIAL_MODEL_KEY_OPTION_3; INDEPENDENT_REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-26 | RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 80",
+      "source_reference": "SR-26 — RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 80, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; PRIMARY_SCHEME_REFERENCE_REVIEW_PENDING",
+      "explanation_hi": "RPSC की आधिकारिक मॉडल उत्तरकुंजी में विकल्प 3 सही दिया गया है। आस्था कार्ड पात्र परिवारों को बीपीएल कार्डधारक के समकक्ष निर्धारित लाभों तक पहुँच प्रदान करने से संबंधित है। इस विशेष योजना-विवरण का स्वतंत्र प्राथमिक सरकारी दस्तावेज़ मिलान शेष है; इसलिए उम्मीदवार उत्तर को समीक्षा के लिए रखा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf"
+      ]
+    }
+  ]
+}
