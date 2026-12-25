@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-26 extraction and sequential question candidate intake complete (100/100)
+
+- SR-26 original 24-page PDF was page-rendered and matched with OCR/transcribed content. Ten candidate assets now cover Q1–Q100 sequentially in 10-question batches. The final two assets are Q81–Q90 (original pages 18–20) and Q91–Q100 (original pages 20–22).
+- RPSC official MODEL key Q81–Q100 option numbers: 81=1, 82=4, 83=2, 84=1, 85=2, 86=1, 87=4, 88=2, 89=1, 90=2, 91=4, 92=2, 93=2, 94=2, 95=2, 96=1, 97=2, 98=3, 99=3, 100=4.
+- New files registered in Flutter offline assets and loader; dedicated regression tests added; tracker now has all question rows populated with the exact mapped topic/subtopic, model key option, page number, review status and candidate asset status.
+- Live-main validation read all ten source candidate assets: **100 records; 100 distinct question numbers; no gaps from 1 to 100; 100 distinct candidate IDs; all records contain Hindi/English stem, four Hindi/English answer options, answer, explanation, subject/topic/subtopic mapping; all have valid review-only and no-live-write guards; all ten assets are registered in both `pubspec.yaml` and offline loader.**
+- Important official-source cross-checks: Ministry of Defence/PIB confirms Jaipur Military Station plastic road (Q82) and Lt Gen Manjinder Singh assumed Sapta Shakti Command (Q91); WHO/UN confirms Yoga for Self and Society (Q88); Sahitya Akademi confirms Sonali Suthar / Sudh Sodhun Jag Angane (Q90); Rajasthan Modified Budget confirms 8.26% medical-health allocation (Q96) and ₹25 lakh Sports Life Insurance cover (Q100); Raj Bhavan confirms Q98 appointments; CDOS/Embassy records confirm India Stonemart 2026 details for Q99.
+- All 100 are still review-only candidates. This is not a verified or student-visible Previous Exam import. The RPSC document is a MODEL answer key; final-key reconciliation remains pending. Specific unresolved flags are stored per-question, not hidden.
+- Exact next source: `docs/sources/27 gk .pdf` (SR-27). Verify its source identity and keys before sequential ingestion, then proceed Q1 onwards in 10-question batches.
+
+---
+
 ## 2026-12-25 — SR-26 Q81–Q90 candidate batch added
 
 - Added Q81–Q90 as ten page-matched candidate records in the offline question bank. Pages: Q81–Q84 original PDF p.18; Q85–Q89 p.19; Q90 p.20.
