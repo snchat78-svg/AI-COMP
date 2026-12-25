@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-29 Q1-Q10: first ten page-image-matched Rajasthan GK/GS Previous Paper candidates from RPSC Revenue Officer Grade-II & Executive Officer Grade-IV Re-Exam 2022, booklet ORE-25. Four Hindi/English choices, RPSC official final-key answers, Hindi explanations and existing topic/subtopic mappings. Review-only.",
+  "candidate_count": 10,
+  "source_question_count": 10,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Cover: Revenue Officer Gr-II & Executive Officer Gr-IV Re-Exam 2022, Local Self Government Department; exam date 23-03-2025; booklet ORE-25; 32 PDF pages; 120 questions. Q1-Q5 original PDF p.2; Q6-Q10 p.3. Answers matched to RPSC official final answer key published 22-07-2025. All records require independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-29",
+    "file_name": "29. gk.pdf",
+    "sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+    "exam_date": "2025-03-23",
+    "booklet_code": "ORE-25",
+    "total_questions": 120,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q001",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_temples",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "स्थापत्य एवं विरासत",
+      "canonical_subtopic": "मंदिर",
+      "question_number": 1,
+      "question_text_hi": "निम्न में से कौन-से मंदिर आमेर में स्थित हैं? (A) जगत शिरोमणि मंदिर, (B) अम्बिकेश्वर महादेव मंदिर, (C) रक्तदंतिका माता मंदिर। सही कूट चुनिए।",
+      "question_text_en": "Which of the following temples are located in Amber? (A) Jagat Shiromani Temple, (B) Ambikeshwar Mahadev Temple, (C) Raktdantika Mata Temple. Select the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (B)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (B)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A), (B) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "(A) and (B)"
+        },
+        {
+          "key": "3",
+          "text": "Only (B)"
+        },
+        {
+          "key": "4",
+          "text": "Only (A)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A) और (B)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 1",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 1, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "जगत शिरोमणि मंदिर तथा अम्बिकेश्वर महादेव मंदिर आमेर में स्थित हैं। रक्तदंतिका माता मंदिर आमेर में नहीं है। इसलिए सही उत्तर विकल्प 2 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q002",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_bikaner_peasant_movement",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "बीकानेर किसान आंदोलन",
+      "question_number": 2,
+      "question_text_hi": "‘कांगड़ काण्ड’ का संबंध निम्न में से किस किसान आंदोलन से था?",
+      "question_text_en": "The “Kangad incident” was related to which of the following peasant movements?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शेखावाटी"
+        },
+        {
+          "key": "2",
+          "text": "मारवाड़"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "बेगूँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shekhawati"
+        },
+        {
+          "key": "2",
+          "text": "Marwar"
+        },
+        {
+          "key": "3",
+          "text": "Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Begun"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बीकानेर किसान आंदोलन",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 2",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 2, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी में विकल्प 3 सही है। कांगड़ काण्ड बीकानेर क्षेत्र के किसान आंदोलन से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q003",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_rulers_and_dynastic_lineages",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्रमुख राजवंश",
+      "canonical_subtopic": "शासक एवं राजवंशों का मिलान",
+      "question_number": 3,
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए और सही कूट चुनिए। सूची-I (शासक): (A) बाउक, (B) राव सीहा, (C) बप्पा, (D) वासुदेव। सूची-II (वंश): (i) प्रतिहार, (ii) राठौड़, (iii) गुहिल, (iv) चौहान।",
+      "question_text_en": "Match List I with List II and select the correct code. List I (Rulers): (A) Bauk, (B) Rao Siha, (C) Bappa, (D) Vasudev. List II (Dynasties): (i) Pratihara, (ii) Rathore, (iii) Guhila, (iv) Chauhan.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(i), (B)-(ii), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "(A)-(i), (B)-(ii), (C)-(iii), (D)-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "(A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+        },
+        {
+          "key": "4",
+          "text": "(A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बाउक–प्रतिहार, राव सीहा–राठौड़, बप्पा–गुहिल, वासुदेव–चौहान",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 3",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 3, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही मिलान है: बाउक प्रतिहार, राव सीहा राठौड़, बप्पा गुहिल तथा वासुदेव चौहान वंश से संबंधित हैं। यह विकल्प 2 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q004",
+      "concept_id": "catalog.rajasthan_history_social_reform_sati_abolition",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "रियासतों में सामाजिक सुधार",
+      "canonical_subtopic": "सती प्रथा का उन्मूलन",
+      "question_number": 4,
+      "question_text_hi": "निम्नलिखित में से किस ब्रिटिश अधिकारी ने बूंदी के शासक राव राजा बिशन सिंह पर दबाव डालकर सती प्रथा के विरुद्ध वातावरण तैयार करने में सफलता प्राप्त की?",
+      "question_text_en": "Which British officer put pressure on the ruler of Bundi, Rao Raja Bishan Singh, and successfully created an atmosphere against the Sati system?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रॉबिन्सन"
+        },
+        {
+          "key": "2",
+          "text": "सी. ई. बर्टन"
+        },
+        {
+          "key": "3",
+          "text": "जेम्स टॉड"
+        },
+        {
+          "key": "4",
+          "text": "जॉन लुडलो"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Robinson"
+        },
+        {
+          "key": "2",
+          "text": "C. E. Burton"
+        },
+        {
+          "key": "3",
+          "text": "James Tod"
+        },
+        {
+          "key": "4",
+          "text": "John Ludlow"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जेम्स टॉड",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 4",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 4, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की 22 जुलाई 2025 की आधिकारिक अंतिम उत्तर-कुंजी इस प्रश्न का सही उत्तर विकल्प 3—जेम्स टॉड—निर्धारित करती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q005",
+      "concept_id": "catalog.rajasthan_history_historical_sources_forts_and_historical_monuments",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत",
+      "canonical_subtopic": "दुर्ग एवं ऐतिहासिक स्मारक",
+      "question_number": 5,
+      "question_text_hi": "रानी रंग देवी का ऐतिहासिक जौहर किस स्थान से संबंधित था?",
+      "question_text_en": "The historical Jauhar of Rani Rang Devi was related to which place?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चित्तौड़गढ़"
+        },
+        {
+          "key": "2",
+          "text": "सिवाणा"
+        },
+        {
+          "key": "3",
+          "text": "रणथम्भौर"
+        },
+        {
+          "key": "4",
+          "text": "जालौर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chittorgarh"
+        },
+        {
+          "key": "2",
+          "text": "Siwana"
+        },
+        {
+          "key": "3",
+          "text": "Ranthambhore"
+        },
+        {
+          "key": "4",
+          "text": "Jalore"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — रणथम्भौर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 5",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 5, मूल PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=2",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 3 देती है। प्रश्न रानी रंग देवी के ऐतिहासिक जौहर और रणथम्भौर दुर्ग के इतिहास से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q006",
+      "concept_id": "catalog.rajasthan_history_peasant_and_tribal_movements_praja_mandal_movements",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "किसान एवं जनजातीय आंदोलन",
+      "canonical_subtopic": "प्रजामंडल आंदोलन",
+      "question_number": 6,
+      "question_text_hi": "प्रजामंडल आंदोलन के संबंध में निम्नलिखित कथनों पर विचार कीजिए: (A) भूपेन्द्रनाथ त्रिवेदी के अथक प्रयासों से बाँसवाड़ा प्रजामंडल की स्थापना हुई। (B) कृष्ण दत्त पालीवाल की अध्यक्षता में धौलपुर प्रजामंडल की स्थापना हुई। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements about the Prajamandal Movement: (A) Banswara Prajamandal was established due to the efforts of Bhupendranath Trivedi. (B) Dholpur Prajamandal was established under the chairmanship of Krishna Dutt Paliwal. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) सत्य है"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B) सत्य है"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (B) दोनों सत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "(A) और (B) दोनों असत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A) is true"
+        },
+        {
+          "key": "2",
+          "text": "Only (B) is true"
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B) are true"
+        },
+        {
+          "key": "4",
+          "text": "Both (A) and (B) are false"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) और (B) दोनों सत्य हैं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 6",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 6, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दोनों कथन प्रजामंडल आंदोलनों से संबंधित हैं और RPSC की अंतिम उत्तर-कुंजी में संयुक्त रूप से सत्य माने गए हैं। सही विकल्प 3 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q007",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_instruments",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "लोक नृत्य एवं संगीत",
+      "canonical_subtopic": "लोक वाद्ययंत्र",
+      "question_number": 7,
+      "question_text_hi": "निम्नलिखित में से कौन-से राजस्थानी लोक संगीत के सुषिर वाद्य यंत्र हैं? (A) अलगोजा, (B) भपंग, (C) सतारा, (D) नड़।",
+      "question_text_en": "Which of the following are aerophone musical instruments of Rajasthani folk music? (A) Algoja, (B) Bhapang, (C) Satara, (D) Nad.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A), (B) और (C)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (C) और (D)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A), (B) and (C)"
+        },
+        {
+          "key": "2",
+          "text": "Only (A)"
+        },
+        {
+          "key": "3",
+          "text": "(A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (C) and (D)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (A), (C) और (D) — अलगोजा, सतारा और नड़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 7",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 7, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अलगोजा, सतारा और नड़ फूँककर बजाए जाने वाले सुषिर वाद्य हैं। भपंग तत्/ताल-आधारित वाद्य है, इसलिए इसे इस समूह में नहीं रखा जाता। सही उत्तर विकल्प 4 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q008",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "भाषा, जनजातियाँ एवं परंपराएँ",
+      "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
+      "question_number": 8,
+      "question_text_hi": "लोक देवता कल्लाजी राठौड़ की समाधि कहाँ स्थित है?",
+      "question_text_en": "Where is the Samadhi of folk deity Kallaji Rathore located?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चित्तौड़गढ़"
+        },
+        {
+          "key": "2",
+          "text": "गागरोण दुर्ग"
+        },
+        {
+          "key": "3",
+          "text": "मेहरानगढ़"
+        },
+        {
+          "key": "4",
+          "text": "कुम्भलगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chittorgarh"
+        },
+        {
+          "key": "2",
+          "text": "Gagron Fort"
+        },
+        {
+          "key": "3",
+          "text": "Mehrangarh"
+        },
+        {
+          "key": "4",
+          "text": "Kumbhalgarh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चित्तौड़गढ़",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 8",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 8, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 1 बताती है। कल्लाजी राठौड़ की समाधि चित्तौड़गढ़ क्षेत्र से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q009",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_stepwells",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "स्थापत्य एवं विरासत",
+      "canonical_subtopic": "बावड़ियाँ",
+      "question_number": 9,
+      "question_text_hi": "नाना साहब का झालरा एवं इब्राहीम का झालरा नामक जलाशय कहाँ अवस्थित हैं?",
+      "question_text_en": "The reservoirs named Nana Sahab’s Jhalra and Ibrahim’s Jhalra are located at which place?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गागरोण (झालावाड़)"
+        },
+        {
+          "key": "2",
+          "text": "तारागढ़ (अजमेर)"
+        },
+        {
+          "key": "3",
+          "text": "बयाना दुर्ग (भरतपुर)"
+        },
+        {
+          "key": "4",
+          "text": "जयगढ़ (जयपुर)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gagron (Jhalawar)"
+        },
+        {
+          "key": "2",
+          "text": "Taragarh (Ajmer)"
+        },
+        {
+          "key": "3",
+          "text": "Bayana Fort (Bharatpur)"
+        },
+        {
+          "key": "4",
+          "text": "Jaigarh (Jaipur)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — तारागढ़ (अजमेर)",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 9",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 9, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 2 सही है। नाना साहब और इब्राहीम के झालरे तारागढ़, अजमेर में स्थित जल-संरचनाएँ हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-29-Q010",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_and_integration_formation_of_greater_rajasthan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "स्वतंत्रता आंदोलन एवं राजस्थान का एकीकरण",
+      "canonical_subtopic": "वृहद राजस्थान का गठन",
+      "question_number": 10,
+      "question_text_hi": "वृहद राजस्थान के एकीकरण के लिए गठित ‘राजस्थान आंदोलन समिति’ का अध्यक्ष निम्न में से कौन था?",
+      "question_text_en": "Who among the following was the President of the “Rajasthan Aandolan Samiti” formed for the integration of Greater Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जय नारायण व्यास"
+        },
+        {
+          "key": "2",
+          "text": "सरदार वल्लभभाई पटेल"
+        },
+        {
+          "key": "3",
+          "text": "हीरालाल शास्त्री"
+        },
+        {
+          "key": "4",
+          "text": "राम मनोहर लोहिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jai Narayan Vyas"
+        },
+        {
+          "key": "2",
+          "text": "Sardar Vallabhbhai Patel"
+        },
+        {
+          "key": "3",
+          "text": "Hiralal Shastri"
+        },
+        {
+          "key": "4",
+          "text": "Ram Manohar Lohia"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राम मनोहर लोहिया",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others",
+      "exam_year": 2022,
+      "exam_date": "2025-03-23",
+      "paper_name": "G.K. & Others",
+      "paper_code": "01",
+      "booklet_code": "ORE-25",
+      "language": "Hindi",
+      "source_sha256": "b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f",
+      "answer_key_label": "RPSC Official Final Answer Key — Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam 2022, published 22-07-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-07-22",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-29 | RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others — प्रश्न 10",
+      "source_reference": "SR-29 — RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others, ORE-25, प्रश्न 10, मूल PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 4—राम मनोहर लोहिया—निर्धारित करती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf"
+      ]
+    }
+  ]
+}
