@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-28 Q11-Q19: Rajasthan GK/GS priority batch from RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023. Transcribed against the original PDF page images; four substantive Hindi and English options, official final-key answer, Hindi explanation and canonical topic/subtopic mapping. Review-only.",
+  "candidate_count": 9,
+  "source_question_count": 9,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Cover: Statistical Officer (Statistics Dept.) Competitive Examination 2023; exam date 25-02-2024; booklet SOS-32; 32 pages; 150 questions. Rajasthan GK/GS questions Q1-Q19 occupy original PDF pages 2-5; Statistics begins at Q20. All final-key matches use the RPSC key published 02-09-2024. Candidates need independent proofreading/explanation review.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02"
+  },
+  "excluded_questions": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q011",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_power_projects",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "विद्युत परियोजनाएँ",
+      "question_number": 11,
+      "question_text_hi": "राजस्थान में निम्नलिखित में से कौन-सा प्राकृतिक गैस पर आधारित विद्युत गृह है?",
+      "question_text_en": "Which of the following is a natural-gas-based power plant in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बरसिंगपुर"
+        },
+        {
+          "key": "2",
+          "text": "छबड़ा"
+        },
+        {
+          "key": "3",
+          "text": "चित्तौड़गढ़"
+        },
+        {
+          "key": "4",
+          "text": "अंता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Barsingpur"
+        },
+        {
+          "key": "2",
+          "text": "Chhabra"
+        },
+        {
+          "key": "3",
+          "text": "Chittorgarh"
+        },
+        {
+          "key": "4",
+          "text": "Anta"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अंता",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 11",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 11, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अंता गैस आधारित विद्युत गृह राजस्थान के बारां जिले में स्थित है। प्रश्न में दिए विकल्पों में अंता विकल्प 4 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q012",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_wind_energy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "पवन ऊर्जा",
+      "question_number": 12,
+      "question_text_hi": "निम्नलिखित में से कौन-सी परियोजना राजस्थान की ‘प्रथम पवन ऊर्जा परियोजना’ थी?",
+      "question_text_en": "Which of the following projects was the first wind-power project in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "देवगढ़ परियोजना"
+        },
+        {
+          "key": "2",
+          "text": "अमर सागर परियोजना"
+        },
+        {
+          "key": "3",
+          "text": "बीठड़ी परियोजना"
+        },
+        {
+          "key": "4",
+          "text": "धूनिया परियोजना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Devgarh Project"
+        },
+        {
+          "key": "2",
+          "text": "Amar Sagar Project"
+        },
+        {
+          "key": "3",
+          "text": "Bithadi Project"
+        },
+        {
+          "key": "4",
+          "text": "Dhooniya Project"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अमर सागर परियोजना",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 12",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 12, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 2 सही है। अमर सागर परियोजना को राजस्थान की प्रथम पवन ऊर्जा परियोजना के रूप में पूछा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q013",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 13,
+      "question_text_hi": "2011 की जनगणना के अनुसार, राजस्थान में कितने जिलों की कुल जनसंख्या में अनुसूचित जनजाति की जनसंख्या 28 प्रतिशत से अधिक है?",
+      "question_text_en": "As per the 2011 Census, how many districts in Rajasthan have more than 28 percent Scheduled Tribe population in their total population?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "08"
+        },
+        {
+          "key": "2",
+          "text": "05"
+        },
+        {
+          "key": "3",
+          "text": "03"
+        },
+        {
+          "key": "4",
+          "text": "01"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "08"
+        },
+        {
+          "key": "2",
+          "text": "05"
+        },
+        {
+          "key": "3",
+          "text": "03"
+        },
+        {
+          "key": "4",
+          "text": "01"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 5 जिले",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 13",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 13, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रश्न कुल जनसंख्या में अनुसूचित जनजाति के 28 प्रतिशत से अधिक हिस्से वाले जिलों की संख्या पूछता है। RPSC की अंतिम कुंजी विकल्प 2 अर्थात 5 जिले बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q014",
+      "concept_id": "catalog.rajasthan_art_and_culture_architecture_and_heritage_cenotaphs_and_chhatris",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "स्थापत्य एवं विरासत",
+      "canonical_subtopic": "छतरियाँ एवं स्मारक",
+      "question_number": 14,
+      "question_text_hi": "‘मूसी महारानी की छतरी’ कहाँ स्थित है?",
+      "question_text_en": "Where is Musi Maharani's Chhatri located?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धौलपुर में"
+        },
+        {
+          "key": "2",
+          "text": "अलवर में"
+        },
+        {
+          "key": "3",
+          "text": "भरतपुर में"
+        },
+        {
+          "key": "4",
+          "text": "कोटा में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dholpur"
+        },
+        {
+          "key": "2",
+          "text": "Alwar"
+        },
+        {
+          "key": "3",
+          "text": "Bharatpur"
+        },
+        {
+          "key": "4",
+          "text": "Kota"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अलवर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 14",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 14, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मूसी महारानी की छतरी अलवर में स्थित ऐतिहासिक स्मारक है। सही विकल्प 2 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q015",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_livestock",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "पशुधन",
+      "question_number": 15,
+      "question_text_hi": "निम्नलिखित में से कौन-सी बकरी की नस्ल है?",
+      "question_text_en": "Which one of the following is a breed of goat?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कांकरेज"
+        },
+        {
+          "key": "2",
+          "text": "सिरोही"
+        },
+        {
+          "key": "3",
+          "text": "मालवी"
+        },
+        {
+          "key": "4",
+          "text": "सांचोरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kankrej"
+        },
+        {
+          "key": "2",
+          "text": "Sirohi"
+        },
+        {
+          "key": "3",
+          "text": "Malvi"
+        },
+        {
+          "key": "4",
+          "text": "Sanchori"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सिरोही",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 15",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 15, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सिरोही राजस्थान की प्रसिद्ध बकरी नस्ल है। कांकरेज गाय की नस्ल है; इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q016",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक नीतियाँ, MSME एवं क्लस्टर",
+      "question_number": 16,
+      "question_text_hi": "राजस्थान में ‘मिशन निर्यातक बनो’ किस वर्ष प्रारम्भ किया गया था?",
+      "question_text_en": "When was “Mission Be an Exporter” (Mission Niryatak Bano) started in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2020 में"
+        },
+        {
+          "key": "2",
+          "text": "2021 में"
+        },
+        {
+          "key": "3",
+          "text": "2022 में"
+        },
+        {
+          "key": "4",
+          "text": "2023 में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2020"
+        },
+        {
+          "key": "2",
+          "text": "2021"
+        },
+        {
+          "key": "3",
+          "text": "2022"
+        },
+        {
+          "key": "4",
+          "text": "2023"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 2021",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 16",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 16, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की आधिकारिक अंतिम उत्तर-कुंजी में विकल्प 2 अर्थात 2021 सही है। यह राजस्थान में नए निर्यातकों को तैयार करने और निर्यात बढ़ाने से जुड़ी पहल है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q017",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_mining_economy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "खनन अर्थव्यवस्था",
+      "question_number": 17,
+      "question_text_hi": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है? (खनिज — खनन क्षेत्र)",
+      "question_text_en": "Which of the following is not correctly matched? (Mineral — Mining area)",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यूरेनियम — रोहिल"
+        },
+        {
+          "key": "2",
+          "text": "फेल्सपार — मकरेड़ा"
+        },
+        {
+          "key": "3",
+          "text": "टंगस्टन — जामसर"
+        },
+        {
+          "key": "4",
+          "text": "बेरिलियम — चम्पागुड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Uranium — Rohil"
+        },
+        {
+          "key": "2",
+          "text": "Feldspar — Makreda"
+        },
+        {
+          "key": "3",
+          "text": "Tungsten — Jamsar"
+        },
+        {
+          "key": "4",
+          "text": "Beryllium — Champaguda"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — टंगस्टन — जामसर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 17",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 17, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=4",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दिए गए विकल्पों में टंगस्टन–जामसर का युग्म सही सुमेलित नहीं है; यही विकल्प 3 है, जिसे RPSC की अंतिम उत्तर-कुंजी भी सही बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q018",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_agricultural_and_livestock_welfare_schemes",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "कृषि एवं पशुपालक कल्याण योजनाएँ",
+      "question_number": 18,
+      "question_text_hi": "मानसून की विफलता के कारण कृषि आय की हानि का बीमा करने के लिए ‘सूखा सुरक्षा कवच योजना’ किसके द्वारा संचालित की जा रही है?",
+      "question_text_en": "To manage the loss of farm income due to monsoon failure, the “Sookha Suraksha Kavach Yojana” is being operated by whom?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारतीय कृषि बीमा कम्पनी द्वारा"
+        },
+        {
+          "key": "2",
+          "text": "जनरल इंश्योरेंस कॉर्पोरेशन ऑफ इंडिया द्वारा"
+        },
+        {
+          "key": "3",
+          "text": "नाबार्ड द्वारा"
+        },
+        {
+          "key": "4",
+          "text": "राजस्थान राज्य बीमा विभाग द्वारा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Agriculture Insurance Company of India"
+        },
+        {
+          "key": "2",
+          "text": "General Insurance Corporation of India"
+        },
+        {
+          "key": "3",
+          "text": "NABARD"
+        },
+        {
+          "key": "4",
+          "text": "State Insurance Department of Rajasthan"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भारतीय कृषि बीमा कम्पनी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 18",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 18, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "प्रश्न में दी गई योजना मानसून विफलता से कृषि आय में होने वाली हानि के बीमा से जुड़ी है। अंतिम उत्तर-कुंजी विकल्प 1 — भारतीय कृषि बीमा कम्पनी — बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q019",
+      "concept_id": "catalog.rajasthan_economy_minerals_and_industry_industrial_policy_msme_clusters",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "औद्योगिक नीतियाँ, MSME एवं क्लस्टर",
+      "question_number": 19,
+      "question_text_hi": "‘आई-स्टार्ट राजस्थान’ किस विभाग की पहल है?",
+      "question_text_en": "“iStart Rajasthan” is an initiative of which department?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सूचना प्रौद्योगिकी एवं संचार विभाग"
+        },
+        {
+          "key": "2",
+          "text": "कॉलेज शिक्षा विभाग"
+        },
+        {
+          "key": "3",
+          "text": "विज्ञान एवं प्रौद्योगिकी विभाग"
+        },
+        {
+          "key": "4",
+          "text": "पर्यटन विभाग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Department of Information Technology and Communication"
+        },
+        {
+          "key": "2",
+          "text": "Department of College Education"
+        },
+        {
+          "key": "3",
+          "text": "Department of Science and Technology"
+        },
+        {
+          "key": "4",
+          "text": "Department of Tourism"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सूचना प्रौद्योगिकी एवं संचार विभाग",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — Statistical Officer (Statistics Dept.) Comp. Exam 2023, published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-28 | RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others — प्रश्न 19",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 19, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=5",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "iStart Rajasthan राज्य का स्टार्टअप एवं नवाचार मंच है, जिसकी पहल सूचना प्रौद्योगिकी एवं संचार विभाग ने की है। सही उत्तर विकल्प 1 है.",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf"
+      ]
+    }
+  ]
+}
