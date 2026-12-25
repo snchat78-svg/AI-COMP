@@ -1,3 +1,18 @@
+## 2026-12-25 — SR-26 Q61–Q70 imported as offline review candidates
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr26_q61_70_candidates.json` with 10 unique question appearances, Q61–Q70, transcribed against original PDF page images: Q61–Q65 page 14; Q66–Q69 page 15; Q70 page 16.
+- Verified the candidate answer numbers against the RPSC official model key issued 22-10-2024: **2, 4, 1, 3, 4, 2, 3, 2, 3, 3** respectively. Hindi stems, four substantive Hindi and English options, answers, explanations, exact page references and existing catalogue concept IDs are included.
+- Registered the new asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`; added Flutter regression coverage for count, sequence, keys, page links, concept IDs and review-only guard.
+- Reconciled tracker rows Q51–Q70 (the Q51–Q60 candidate asset was already on main but its tracker rows still incorrectly said NOT_STARTED).
+- All Q51–Q70 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`. No live DB write, migration, seed, learner Previous Exam publication or Quiz promotion.
+- Q63 retains an explicit primary-project-financing-document review flag: its candidate answer is taken from the official RPSC model key, and independent project-document reconciliation remains required.
+- SR-26 current sequential candidate coverage: **Q1–Q70 (70 of 100)**. Earlier checkpoint lines recording Q51–Q60 as “next” are historical and superseded by this entry.
+- Git commits for this unit: candidate asset `b428be8`; pubspec `68f81bb`; loader `b7327f3`; regression test `993797f`. CI has not yet been verified for these exact commits.
+
+**EXACT NEXT ACTION:** extract, verify and add **SR-26 Q71–Q80**, using PDF page images and the official model key. Continue sequentially to Q100, then begin SR-27; do not skip the remaining SR-26 items.
+ 
+---
+
 ## 2026-12-25 — SR-26 Q1–Q50 Previous Paper import
 
 - Verified source identity: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan Paper-III, PAS-24, exam 08-09-2024, 100 questions. Official RPSC MODEL key issued 22-10-2024; final key reconciliation not established.
