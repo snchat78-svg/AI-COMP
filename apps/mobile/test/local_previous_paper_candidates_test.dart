@@ -10,7 +10,7 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2702));
+    expect(items, hasLength(2732));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
@@ -3844,6 +3844,63 @@ void main() {
     expect(raw['live_database_write'], false);
     expect(raw['deferred_question_numbers'], expectedNumbers);
     expect(raw['deferred_question_numbers'].contains(49), isFalse);
+  });
+
+
+  test('SR-29 Indian and World GK Q43-Q120 loads 30 final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr29Indian = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-29-Q') &&
+      item.conceptId.startsWith('catalog.indian_') ||
+      item.candidateId.startsWith('GK20DEC26-SR-29-Q') &&
+      item.conceptId.startsWith('catalog.international_')).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[43,45,47,51,53,55,56,57,58,60,61,62,63,66,71,72,73,74,75,76,77,78,79,80,111,112,113,117,118,120];
+    const expectedKeys = <int,int>{
+      43:4,45:1,47:2,51:3,53:4,55:1,56:1,57:4,58:3,60:2,
+      61:4,62:3,63:2,66:1,71:1,72:4,73:2,74:4,75:3,76:3,
+      77:2,78:1,79:3,80:1,111:2,112:1,113:2,117:1,118:3,120:2
+    };
+    const expectedPages = <int,int>{
+      43:11,45:11,47:12,51:13,53:14,55:15,56:15,57:16,58:16,60:17,
+      61:17,62:17,63:17,66:18,71:20,72:20,73:20,74:20,75:21,76:21,
+      77:21,78:21,79:22,80:22,111:29,112:29,113:29,117:30,118:31,120:31
+    };
+    expect(sr29Indian, hasLength(30));
+    expect(sr29Indian.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in sr29Indian) {
+      expect(item.examName, 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others');
+      expect(item.examDate, '2025-03-23');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-29 — RPSC Revenue Officer'));
+    }
+    final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr29_indian_world_gk_q43_120_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 30);
+    expect(raw['source_question_count'], 30);
+    expect(raw['exam_total_question_count'], 120);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['deferred_question_numbers'], expectedNumbers);
+    final excluded = (raw['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(excluded, hasLength(1));
+    expect(excluded.single['question_number'], 54);
+    expect(excluded.single['final_answer_key_value'], '*');
   });
 
 
