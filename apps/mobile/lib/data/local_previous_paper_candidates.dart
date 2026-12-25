@@ -655,6 +655,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22',
     );
 
+    final sr27GkFirstRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr27_q1_10_candidates.json',
+      sourceId: 'SR-27',
+      examName: 'RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 10,
+      expectedQuestionNumbers: const <int>{1, 2, 3, 4, 5, 6, 7, 8, 9, 10},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2183,6 +2194,7 @@ class LocalPreviousPaperCandidates {
       ...sr26GkEighthRows,
       ...sr26GkNinthRows,
       ...sr26GkTenthRows,
+      ...sr27GkFirstRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
