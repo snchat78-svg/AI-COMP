@@ -1477,6 +1477,10 @@
             {
               "label": "कृषि, फसल एवं ग्रामीण योजनाएँ",
               "concept_id": "catalog.indian_economy_agriculture"
+            },
+            {
+              "label": "मूल्य सूचकांक एवं क्रय शक्ति",
+              "concept_id": "catalog.indian_economy_statistics_index_numbers"
             }
           ]
         },
@@ -1558,6 +1562,27 @@
             {
               "label": "आधार एवं डिजिटल पहचान",
               "concept_id": "catalog.indian_polity_digital_identity_egovernance"
+            }
+          ]
+        },
+        {
+          "topic_name": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+          "subtopics": [
+            {
+              "label": "प्रतिचयन एवं प्रतिचयन ढाँचा",
+              "concept_id": "catalog.indian_statistics_sampling_theory"
+            },
+            {
+              "label": "मृत्यु दर एवं जीवन सारणी",
+              "concept_id": "catalog.indian_statistics_demography_and_life_tables"
+            },
+            {
+              "label": "सहसंबंध एवं विचरण",
+              "concept_id": "catalog.indian_statistics_correlation_and_variance"
+            },
+            {
+              "label": "परिकल्पना परीक्षण",
+              "concept_id": "catalog.indian_statistics_hypothesis_testing"
             }
           ]
         }
