@@ -4660,19 +4660,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "र"
+          "text": "(i)-(c), (ii)-(b), (iii)-(a)"
         },
         {
           "key": "2",
-          "text": "ा"
+          "text": "(i)-(a), (ii)-(b), (iii)-(c)"
         },
         {
           "key": "3",
-          "text": "ष"
+          "text": "(i)-(b), (ii)-(a), (iii)-(c)"
         },
         {
           "key": "4",
-          "text": "्"
+          "text": "(i)-(b), (ii)-(c), (iii)-(a)"
         }
       ],
       "model_key_option_number": 1,
@@ -4736,19 +4736,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "क"
+          "text": "Only (A) and (B) are correct"
         },
         {
           "key": "2",
-          "text": "े"
+          "text": "Only (A) and (C) are correct"
         },
         {
           "key": "3",
-          "text": "व"
+          "text": "Only (C) is correct"
         },
         {
           "key": "4",
-          "text": "ल"
+          "text": "Only (B) and (C) are correct"
         }
       ],
       "model_key_option_number": 1,
@@ -4812,19 +4812,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "फ"
+          "text": "Both buyers and sellers have perfect information about the market"
         },
         {
           "key": "2",
-          "text": "र"
+          "text": "Free entry and exit of firms"
         },
         {
           "key": "3",
-          "text": "्"
+          "text": "A large number of firms producing and selling a product"
         },
         {
           "key": "4",
-          "text": "म"
+          "text": "The product of all firms is homogeneous"
         }
       ],
       "model_key_option_number": 2,
@@ -4888,19 +4888,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "उ"
+          "text": "Wholesale Price Index"
         },
         {
           "key": "2",
-          "text": "प"
+          "text": "Gross Domestic Product Deflator"
         },
         {
           "key": "3",
-          "text": "भ"
+          "text": "Consumer Food Price Index"
         },
         {
           "key": "4",
-          "text": "ो"
+          "text": "Consumer Price Index"
         }
       ],
       "model_key_option_number": 4,
@@ -4966,19 +4966,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "र"
+          "text": "Exempts units from approvals and inspections under State Laws for seven years"
         },
         {
           "key": "2",
-          "text": "ा"
+          "text": "Exempts units from approvals and inspections under State Laws for five years"
         },
         {
           "key": "3",
-          "text": "ज"
+          "text": "Exempts units from Labour Laws only"
         },
         {
           "key": "4",
-          "text": "्"
+          "text": "Permanently exempts units from inspections under both Central and State Laws"
         }
       ],
       "model_key_option_number": 2,
@@ -5045,19 +5045,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "द"
+          "text": "Statement I is true and Statement II is false"
         },
         {
           "key": "2",
-          "text": "ो"
+          "text": "Both statements I and II are true"
         },
         {
           "key": "3",
-          "text": "न"
+          "text": "Statement I is false and Statement II is true"
         },
         {
           "key": "4",
-          "text": "ो"
+          "text": "Both statements I and II are false"
         }
       ],
       "model_key_option_number": 4,
@@ -5121,19 +5121,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "क"
+          "text": "Neither (A) nor (B) is correct"
         },
         {
           "key": "2",
-          "text": "े"
+          "text": "Both (A) and (B) are correct"
         },
         {
           "key": "3",
-          "text": "व"
+          "text": "Only (B) is correct"
         },
         {
           "key": "4",
-          "text": "ल"
+          "text": "Only (A) is correct"
         }
       ],
       "model_key_option_number": 3,
@@ -5200,19 +5200,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "4"
+          "text": "4.2"
         },
         {
           "key": "2",
-          "text": "."
+          "text": "5.1"
         },
         {
           "key": "3",
-          "text": "7"
+          "text": "4.7"
         },
         {
           "key": "4",
-          "text": "%"
+          "text": "5.4"
         }
       ],
       "model_key_option_number": 3,
@@ -5278,19 +5278,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "स"
+          "text": "France"
         },
         {
           "key": "2",
-          "text": "ं"
+          "text": "United Kingdom (Great Britain)"
         },
         {
           "key": "3",
-          "text": "य"
+          "text": "United States of America"
         },
         {
           "key": "4",
-          "text": "ु"
+          "text": "Bangladesh"
         }
       ],
       "model_key_option_number": 3,
@@ -5356,19 +5356,19 @@
       "options_en": [
         {
           "key": "1",
-          "text": "व"
+          "text": "Manufacturing, Construction and Electricity"
         },
         {
           "key": "2",
-          "text": "ि"
+          "text": "Manufacturing, Construction, Mining and Electricity"
         },
         {
           "key": "3",
-          "text": "न"
+          "text": "Manufacturing, Construction and Mining"
         },
         {
           "key": "4",
-          "text": "ि"
+          "text": "Manufacturing, Mining and Electricity"
         }
       ],
       "model_key_option_number": 4,
