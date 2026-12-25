@@ -1591,6 +1591,10 @@
             {
               "label": "भारत की आधिकारिक सांख्यिकीय व्यवस्था",
               "concept_id": "catalog.indian_statistics_official_statistical_system"
+            },
+            {
+              "label": "सांख्यिकीय माध्य, विषमता एवं प्रसरण",
+              "concept_id": "catalog.indian_statistics_moments_skewness_dispersion"
             }
           ]
         }
