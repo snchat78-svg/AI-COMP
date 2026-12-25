@@ -822,6 +822,50 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22',
     );
 
+    final sr29GkEighthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr29_rj_gk_q81_90_candidates.json',
+      sourceId: 'SR-29',
+      examName: 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 90,
+      expectedQuestionNumbers: const <int>{81, 82, 83, 84, 85, 86, 87, 88, 89, 90},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22',
+    );
+
+    final sr29GkNinthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr29_rj_gk_q91_100_candidates.json',
+      sourceId: 'SR-29',
+      examName: 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 100,
+      expectedQuestionNumbers: const <int>{91, 92, 93, 94, 95, 96, 97, 98, 99, 100},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22',
+    );
+
+    final sr29GkTenthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr29_rj_gk_q101_110_candidates.json',
+      sourceId: 'SR-29',
+      examName: 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 110,
+      expectedQuestionNumbers: const <int>{101, 102, 103, 104, 105, 106, 107, 108, 109, 110},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22',
+    );
+
+    final sr29GkEleventhRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr29_rj_gk_q114_116_candidates.json',
+      sourceId: 'SR-29',
+      examName: 'RPSC Revenue Officer Gr. II & Executive Officer Gr. IV Comp. Re-Exam - 2022 — G.K. & Others',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/29.%20gk.pdf',
+      expectedCount: 3,
+      expectedMaxQuestionNumber: 116,
+      expectedQuestionNumbers: const <int>{114, 115, 116},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-07-22',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -2365,6 +2409,10 @@ class LocalPreviousPaperCandidates {
       ...sr29GkFifthRows,
       ...sr29GkSixthRows,
       ...sr29GkSeventhRows,
+      ...sr29GkEighthRows,
+      ...sr29GkNinthRows,
+      ...sr29GkTenthRows,
+      ...sr29GkEleventhRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
