@@ -1,3 +1,15 @@
+## 2026-12-25 — SR-27 candidate intake Q1–Q30
+
+- Added SR-27 Q21–Q30 as a third ten-question offline candidate batch; original source pages Q21–Q25=p.6 and Q26–Q30=p.7.
+- RPSC official final-key options Q21–Q30: **1,4,4,2,2,1,1,3,2,1**.
+- Mapped to existing Rajasthan Geography (climate regions, soils, physical features, forest cover, minerals), Rajasthan Economy (agro-food parks, Yuva Sambal, DPAP, sugar industry) and Indian Environment.
+- Added one precise existing-catalogue subtopic, “क्षेत्रीय उच्चभूमियाँ एवं मैदान”, because the existing taxonomy did not have a fitting concept for regional physiographic pairs in Q24. No broad empty topic was created.
+- Q21 original question has a crop-season classification issue (sesame described as Rabi); final-key option is recorded as published, but item stays explicitly flagged for review.
+- Q21–Q30 are registered as offline candidates, tracker and tests updated. They remain `NEEDS_REVIEW` and learner-hidden/no live DB writes.
+- Current contiguous SR-27 range: Q1–Q30 (30/150). Next Q31–Q40.
+
+---
+
 ## 2026-12-25 — SR-27 candidate intake Q1–Q20
 
 - SR-27 verified as RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024, exam date 25-08-2024, paper code 00, booklet OSA-24, 32 pages and 150 questions. Official final answer key was published 01-04-2025.
