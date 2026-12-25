@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-25",
+  "description": "SR-26 Q11-Q20: ten page-image-matched Hindi previous-paper candidate appearances from RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24. Each includes four substantive Hindi options, original English source text/options, RPSC official model-key option, Hindi explanation, exact PDF page, source SHA-256 and existing canonical topic. Q11 retains an explicit secondary-source conflict warning. Review-only; no live DB or Quiz promotion.",
+  "candidate_count": 10,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Official RPSC model answer key issued 22-10-2024. Q11 has a conflicting secondary answer-key explanation on one practice site; primary government references for Diggi and Kapil Muni fairs support the RPSC model answer (option 4), but independent review is still required. PDF page 4 covers Q11-Q16; PDF page 5 covers Q17-Q20.",
+  "source_manifest": {
+    "source_id": "SR-26",
+    "file_name": "26. gk.pdf",
+    "sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+    "pdf_pages": 24,
+    "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+    "exam_date": "2024-09-08",
+    "booklet_code": "PAS-24",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q011",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_other_major_fairs",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "मेले एवं त्योहार",
+      "canonical_subtopic": "अन्य प्रमुख मेले",
+      "question_number": 11,
+      "question_text_hi": "निम्नलिखित में से कौन-सा मेला–दिन (तिथि) युग्म सही सुमेलित नहीं है?",
+      "question_text_en": "Which of the following pair (Fair – Day/Tithi) is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बाणगंगा — वैशाख पूर्णिमा"
+        },
+        {
+          "key": "2",
+          "text": "बेणेश्वर — माघ पूर्णिमा"
+        },
+        {
+          "key": "3",
+          "text": "डिग्गी — श्रावण अमावस्या"
+        },
+        {
+          "key": "4",
+          "text": "कपिल मुनि — कार्तिक अमावस्या"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Banganga — Vaishakh Purnima"
+        },
+        {
+          "key": "2",
+          "text": "Baneshwar — Magh Purnima"
+        },
+        {
+          "key": "3",
+          "text": "Diggi — Shravan Amavasya"
+        },
+        {
+          "key": "4",
+          "text": "Kapil Muni — Kartik Amavasya"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कपिल मुनि — कार्तिक अमावस्या",
+      "answer_review_flag": "SECONDARY_SOURCE_DISAGREES_WITH_RPSC_MODEL_KEY; INDEPENDENT_REVIEW_REQUIRED",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 4,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 11",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 11, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=4",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की 22 अक्टूबर 2024 की मॉडल उत्तरकुंजी में विकल्प 4 सही माना गया है। बीकानेर के कोलायत में कपिल मुनि मेला कार्तिक पूर्णिमा को लगता है, अमावस्या को नहीं। डिग्गी कल्याणजी का मेला श्रावण अमावस्या पर आयोजित होता है। इसलिए गलत युग्म कपिल मुनि — कार्तिक अमावस्या है। एक द्वितीयक अभ्यास-साइट पर अलग विकल्प दिया गया है; इसलिए इस प्रश्न को स्वतंत्र समीक्षा के लिए चिह्नित रखा गया है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_MODEL_KEY_OPTION_4; CONFLICTING_SECONDARY_EXPLANATION; FINAL_KEY_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q012",
+      "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_clothing",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "पारंपरिक वेशभूषा एवं पगड़ियाँ",
+      "question_number": 12,
+      "question_text_hi": "‘बगलबंदी’ क्या है?",
+      "question_text_en": "What is ‘Bagal Bandi’?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साफे का एक प्रकार"
+        },
+        {
+          "key": "2",
+          "text": "पुरुषों का ऊपरी वस्त्र"
+        },
+        {
+          "key": "3",
+          "text": "महिलाओं का ऊपरी वस्त्र"
+        },
+        {
+          "key": "4",
+          "text": "विशेष प्रकार का आभूषण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Type of turban"
+        },
+        {
+          "key": "2",
+          "text": "Male upper garment"
+        },
+        {
+          "key": "3",
+          "text": "Female upper garment"
+        },
+        {
+          "key": "4",
+          "text": "Special type of ornament"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — पुरुषों का ऊपरी वस्त्र",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 4,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 12",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 12, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=4",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "बगलबंदी पुरुषों का पारंपरिक ऊपरी वस्त्र है। इसे शरीर के बगल की ओर डोरियों/बंद से बाँधा जाता है और यह बंदी या मिर्जई जैसे परिधानों से संबंधित है। इसलिए इसे साफा या आभूषण नहीं, बल्कि पुरुषों का ऊपरी वस्त्र माना जाता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q013",
+      "concept_id": "catalog.rajasthan_history_princely_cultural_heritage_literature_and_libraries",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "रियासतों की कला, स्थापत्य एवं साहित्य",
+      "canonical_subtopic": "साहित्य एवं पुस्तकालय",
+      "question_number": 13,
+      "question_text_hi": "‘काम प्रबोध’ एवं ‘श्राद्ध प्रयोग चिंतामणि’ ग्रंथों की रचना किस शासक के काल में हुई?",
+      "question_text_en": "‘Kaam Prabodh’ and ‘Shraddha Prayog Chintamani’ texts were composed during the reign of which ruler?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "महाराणा कुम्भा"
+        },
+        {
+          "key": "2",
+          "text": "महाराणा राज सिंह"
+        },
+        {
+          "key": "3",
+          "text": "सवाई जय सिंह"
+        },
+        {
+          "key": "4",
+          "text": "महाराजा अनूप सिंह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Maharana Kumbha"
+        },
+        {
+          "key": "2",
+          "text": "Maharana Raj Singh"
+        },
+        {
+          "key": "3",
+          "text": "Sawai Jai Singh"
+        },
+        {
+          "key": "4",
+          "text": "Maharaja Anup Singh"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — महाराजा अनूप सिंह",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 4,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 13",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 13, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=4",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की मॉडल उत्तरकुंजी के अनुसार सही उत्तर महाराजा अनूप सिंह है। अनूप सिंह बीकानेर के शासक थे और उनके शासनकाल में संस्कृत विद्या, साहित्य तथा धार्मिक ग्रंथों को संरक्षण मिला। ‘काम प्रबोध’ और ‘श्राद्ध प्रयोग चिंतामणि’ की रचना उनके शासनकाल से जोड़ी गई है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q014",
+      "concept_id": "catalog.rajasthan_history_medieval_rajasthan_mewar",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "मेवाड़",
+      "question_number": 14,
+      "question_text_hi": "दिसम्बर 1584 ई. में अकबर ने निम्नलिखित में से किसे महाराणा प्रताप को पकड़कर मुगल दरबार में प्रस्तुत करने का कार्य सौंपा था?",
+      "question_text_en": "In December 1584, who was charged by Akbar with the task of capturing Maharana Pratap and producing him at the Mughal court?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मिर्जा हाकिम"
+        },
+        {
+          "key": "2",
+          "text": "शाहबाज खान"
+        },
+        {
+          "key": "3",
+          "text": "मान सिंह"
+        },
+        {
+          "key": "4",
+          "text": "राजा जगन्नाथ कच्छवाहा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mirza Hakim"
+        },
+        {
+          "key": "2",
+          "text": "Shahbaz Khan"
+        },
+        {
+          "key": "3",
+          "text": "Man Singh"
+        },
+        {
+          "key": "4",
+          "text": "Raja Jagannath Kachhwaha"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राजा जगन्नाथ कच्छवाहा",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 4,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 14",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 14, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=4",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अकबर ने महाराणा प्रताप को पकड़ने के लिए मुगल सेनानायक और आमेर के राजपूत सरदार राजा जगन्नाथ कच्छवाहा को यह दायित्व सौंपा था। प्रश्न दिसम्बर 1584 में दिए गए इसी अभियान-आदेश के बारे में है; इसका अर्थ यह नहीं कि प्रताप को पकड़कर मुगल दरबार में प्रस्तुत कर दिया गया था।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q015",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 15,
+      "question_text_hi": "‘जयवंश महाकाव्यम्’ के लेखक निम्नलिखित में से कौन हैं?",
+      "question_text_en": "Who among the following is the author of ‘Jaivansh – Maha Kavyam’?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "श्री कृष्ण राम भट्ट"
+        },
+        {
+          "key": "2",
+          "text": "सीताराम भट्ट पर्वणीकर"
+        },
+        {
+          "key": "3",
+          "text": "अम्बिकादत्त व्यास"
+        },
+        {
+          "key": "4",
+          "text": "मधुसूदन ओझा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shri Krishna Ram Bhatt"
+        },
+        {
+          "key": "2",
+          "text": "Sitaram Bhatt Parvanikar"
+        },
+        {
+          "key": "3",
+          "text": "Ambikadutt Vyas"
+        },
+        {
+          "key": "4",
+          "text": "Madhusudan Ojha"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सीताराम भट्ट पर्वणीकर",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 4,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 15",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 15, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=4",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "‘जयवंश महाकाव्यम्’ के रचयिता सीताराम भट्ट पर्वणीकर माने जाते हैं। यह संस्कृत महाकाव्य परंपरा से जुड़ी रचना है। इसलिए सही विकल्प 2 है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q016",
+      "concept_id": "catalog.rajasthan_art_and_culture_folk_dance_and_music_folk_instruments",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "लोक नृत्य एवं संगीत",
+      "canonical_subtopic": "लोक वाद्ययंत्र",
+      "question_number": 16,
+      "question_text_hi": "निम्नलिखित में से कौन-सा तत् वाद्य यंत्र है?",
+      "question_text_en": "Which of the following is a string musical instrument?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भपंग"
+        },
+        {
+          "key": "2",
+          "text": "मोरचंग"
+        },
+        {
+          "key": "3",
+          "text": "खड़ताल"
+        },
+        {
+          "key": "4",
+          "text": "अलगोजा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhapang"
+        },
+        {
+          "key": "2",
+          "text": "Morchang"
+        },
+        {
+          "key": "3",
+          "text": "Khartal"
+        },
+        {
+          "key": "4",
+          "text": "Algoja"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भपंग",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 4,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 16",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 16, मूल PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=4",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "भपंग मेवात क्षेत्र से जुड़ा एक लोक वाद्य है, जिसमें तार/डोरी के कंपन से ध्वनि उत्पन्न की जाती है; इसलिए इसे तत् वाद्य वर्ग में रखा जाता है। मोरचंग घन/मुख से बजाया जाने वाला वाद्य, खड़ताल ताल देने वाला घन वाद्य और अलगोजा फूँककर बजाया जाने वाला सुषिर वाद्य है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q017",
+      "concept_id": "catalog.rajasthan_art_and_culture_language_tribes_and_traditions_folk_deities",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "धर्म एवं दर्शन",
+      "canonical_subtopic": "लोकदेवता एवं लोकदेवियाँ",
+      "question_number": 17,
+      "question_text_hi": "तेजाजी के संबंध में निम्न कथनों पर विचार कीजिए और सही विकल्प चुनिए—\nA. तेजाजी खड़नाल के रामकुँवरी एवं ताहड़जी धौलिया जाट के पुत्र थे।\nB. लाछा गुजरी की गायों की रक्षा के लिए तेजाजी ने एक विकट लड़ाई लड़ी।",
+      "question_text_en": "Consider the following statements about Tejaji and choose the correct answer — A. Tejaji was the son of Ramkunwari and Tahar ji Dhauliya Jat of Khadnal. B. Tejaji fought a fierce battle to protect the cows of Lachha Gujari.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A सत्य है"
+        },
+        {
+          "key": "2",
+          "text": "केवल B सत्य है"
+        },
+        {
+          "key": "3",
+          "text": "A और B दोनों असत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "A और B दोनों सत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A is true"
+        },
+        {
+          "key": "2",
+          "text": "Only B is true"
+        },
+        {
+          "key": "3",
+          "text": "A and B both are false"
+        },
+        {
+          "key": "4",
+          "text": "A and B both are true"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — A और B दोनों सत्य हैं",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 5,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 17",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 17, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=5",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजस्थान की लोकपरंपरा तथा RBSE की राजस्थान इतिहास-संस्कृति सामग्री के अनुसार तेजाजी का जन्म खड़नाल में ताहड़जी और रामकुँवरी के घर हुआ था। लाछा गुजरी की गायों को मेरों द्वारा ले जाने पर तेजाजी ने उनका पीछा कर संघर्ष किया और गायों को छुड़ाया। इसलिए दोनों कथन सही हैं।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q018",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्रमुख राजवंश",
+      "canonical_subtopic": "चौहान वंश",
+      "question_number": 18,
+      "question_text_hi": "मुहम्मद शाह के नेतृत्व में मंगोल विद्रोहियों ने किसके पास शरण ली थी?",
+      "question_text_en": "Under whom did Mongol rebels take refuge under the leadership of Muhammad Shah?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रतन सिंह"
+        },
+        {
+          "key": "2",
+          "text": "कान्हड़ देव"
+        },
+        {
+          "key": "3",
+          "text": "सीतल देव"
+        },
+        {
+          "key": "4",
+          "text": "हम्मीर देव"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ratan Singh"
+        },
+        {
+          "key": "2",
+          "text": "Kanhad Dev"
+        },
+        {
+          "key": "3",
+          "text": "Sital Dev"
+        },
+        {
+          "key": "4",
+          "text": "Hammir"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — हम्मीर देव",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 5,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 18",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 18, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=5",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "रणथम्भौर के चौहान शासक हम्मीर देव ने मंगोल विद्रोही मुहम्मद शाह तथा उसके साथियों को शरण दी थी। इतिहासकारों के अनुसार अलाउद्दीन खिलजी के रणथम्भौर अभियान (1301 ई.) के पीछे यह शरण देना भी एक प्रमुख कारण बताया गया। इसलिए सही उत्तर हम्मीर देव है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q019",
+      "concept_id": "catalog.rajasthan_art_and_culture_social_life_ornaments_and_crafts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "आभूषण एवं पारंपरिक शिल्प",
+      "question_number": 19,
+      "question_text_hi": "निम्नलिखित में से कौन-सा आभूषण कान में पहना जाता है?",
+      "question_text_en": "Which of the following ornaments is worn in the ear?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चाँट"
+        },
+        {
+          "key": "2",
+          "text": "पोत"
+        },
+        {
+          "key": "3",
+          "text": "नोगरी"
+        },
+        {
+          "key": "4",
+          "text": "ओखरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chant"
+        },
+        {
+          "key": "2",
+          "text": "Poth"
+        },
+        {
+          "key": "3",
+          "text": "Nogri"
+        },
+        {
+          "key": "4",
+          "text": "Okhari"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ओखरी",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 5,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 19",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 19, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=5",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "ओखरी राजस्थान का पारंपरिक कर्णाभूषण अर्थात कान में पहना जाने वाला आभूषण है। RPSC की मॉडल उत्तरकुंजी में भी विकल्प 4 सही है। पोत गले का आभूषण तथा नोगरी हाथ/कलाई का आभूषण बताया जाता है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-26-Q020",
+      "concept_id": "catalog.rajasthan_art_and_culture_education_and_literature_historians_and_historical_texts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थान के इतिहासकार एवं ऐतिहासिक ग्रंथ",
+      "question_number": 20,
+      "question_text_hi": "‘देश-दर्पण’ की रचना निम्नलिखित में से किसने की थी?",
+      "question_text_en": "Who among the following composed ‘Desh-darpan’?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नरोत्तम स्वामी"
+        },
+        {
+          "key": "2",
+          "text": "दयालदास"
+        },
+        {
+          "key": "3",
+          "text": "मुहणोत नैणसी"
+        },
+        {
+          "key": "4",
+          "text": "बांकीदास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Narottam Swami"
+        },
+        {
+          "key": "2",
+          "text": "Dayaldas"
+        },
+        {
+          "key": "3",
+          "text": "Muhnot Nainsi"
+        },
+        {
+          "key": "4",
+          "text": "Bankidas"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — दयालदास",
+      "answer_review_flag": "",
+      "exam_name": "RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)",
+      "exam_year": 2024,
+      "exam_date": "2024-09-08",
+      "paper_name": "General Studies of Rajasthan (Paper-III)",
+      "paper_code": "00",
+      "booklet_code": "PAS-24",
+      "language": "Hindi",
+      "pdf_page": 5,
+      "source_label": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024 — General Studies of Rajasthan — प्रश्न 20",
+      "source_reference": "RPSC Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, General Studies of Rajasthan (Paper-III), PAS-24, प्रश्न 20, मूल PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.%20gk.pdf#page=5",
+      "source_sha256": "b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e",
+      "answer_key_label": "RPSC Official Model Answer Key — Assistant Professor (Sanskrit Education Department) Comp. Exam-2024, issued 22-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FA7674E5-7517-486A-85D6-2BCC224CABE9.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_OFFICIAL_MODEL_KEY",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; RPSC_OFFICIAL_MODEL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "‘देश-दर्पण’ की रचना दयालदास सिंधायच को समर्पित मानी जाती है। इस ग्रंथ में बीकानेर के भूगोल तथा वहाँ के ठिकानों आदि का विवरण मिलता है। इसलिए सही उत्तर दयालदास है।",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "MATCHED_TO_ORIGINAL_PDF_PAGE_IMAGE; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_MATCHED; FINAL_KEY_RECONCILIATION_NOT_ESTABLISHED; INDEPENDENT_REVIEW_PENDING"
+    }
+  ]
+}
