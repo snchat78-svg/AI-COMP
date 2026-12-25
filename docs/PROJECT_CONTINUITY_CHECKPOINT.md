@@ -1,3 +1,34 @@
+## 2026-12-25 — SR-29 Rajasthan GK/GS priority extraction through Q119
+
+- Applied the global user-approved category order: Rajasthan GK/GS → Indian GK → Hindi → English → Mathematics → Science. The current SR-29 paper remains open until every Rajasthan GK/GS question across its 120 numbered questions has been extracted/marked before moving to Indian GK.
+- Cover-verified source: `docs/sources/29. gk.pdf`, **RPSC Revenue Officer Grade-II & Executive Officer Grade-IV Competitive Re-Exam 2022 — G.K. & Others**, Local Self Government Department, exam date **23-03-2025**, booklet **ORE-25**, paper code 01, 32 PDF pages, 120 printed questions. Source SHA-256: `b5d3be63b830be18773226f93f80fee2a4cde2bf329c9fa10e48136ff65a3f3f`.
+- Applied RPSC **Official FINAL** answer key published **22-07-2025**: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DA8E329E-8CE9-483A-9D46-A11C3032F7FD.pdf`. Do not substitute an older model key.
+- Added **89** valid Hindi/English four-option review candidates for Rajasthan GK/GS:
+  - Q1–Q42 (42 sequential questions; geography, history, culture, resources, Rajasthan polity/admin).
+  - Q44, Q46, Q48–Q50, Q52 (6 candidates).
+  - Q59, Q64, Q65, Q67–Q70 (7 candidates).
+  - Q81–Q110 (30 questions on Rajasthan Municipalities Act 2009, municipal procedure, powers, elections, appeals, taxes, committees and local self-government).
+  - Q114–Q116 (3 Rajasthan-specific HRIDAY, PMAY-U 2.0 and AMRUT 2.0 questions).
+  - Q119 (Rajasthan-specific DAY-NULM support for urban poor women through SHGs and credit access).
+- Q54 is officially marked `*` in the RPSC final key. Its original bilingual stem and all four options remain preserved in `gk_20_dec_2026_sr29_rj_gk_q44_52_candidates.json` under `excluded_questions`; it is not an answerable candidate.
+- **30 questions deferred to priority stage 2 (Indian GK/national schemes):** Q43, Q45, Q47, Q51, Q53, Q55–Q58, Q60–Q63, Q66, Q71–Q80, Q111–Q113, Q117, Q118 and Q120. In particular Q111–Q113 and Q117–Q118/Q120 are nationwide urban mission/Swachh Survekshan questions, not Rajasthan-only facts. No valid Rajasthan-specific items were left deferred in Q114–Q116 or Q119.
+- Created full 120-row tracker: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR29_QUESTION_TRACKER.csv`; every printed number is accounted for: **89 CANDIDATE_ADDED + 1 EXCLUDED_DELETED (Q54) + 30 DEFERRED_FOR_PRIORITY_STAGE_2 = 120**. No question was marked unreadable/skipped in this batch.
+- Candidate data assets added for the current session's batches:
+  - Q81–Q90 `gk_20_dec_2026_sr29_rj_gk_q81_90_candidates.json` commit `1b3eeec6cf674c5ec8606bf6669558a153493c5a`
+  - Q91–Q100 `gk_20_dec_2026_sr29_rj_gk_q91_100_candidates.json` commit `ac34fd831aac44db37c15ddd0b63f7e6442acdd2`
+  - Q101–Q110 `gk_20_dec_2026_sr29_rj_gk_q101_110_candidates.json` commit `d9b7e9a0695df3eb51d776b846ba4c67a640c693`
+  - Q114–Q116 `gk_20_dec_2026_sr29_rj_gk_q114_116_candidates.json` commit `57d547be1f3dbdf0155db9fc9299fe420a6b7b20`
+  - Q119 `gk_20_dec_2026_sr29_rj_gk_q119_candidates.json` commit `21b93f3d3b64df3fd1a666150bc890ae3598cd21`
+  - Tracker commit `ccdf1acb2b7f28cbeda3d9693a2fa0d5dff508fe`.
+- Taxonomy includes exact municipal act subtopic `catalog.rajasthan_polity_and_administration_local_self_government_rajasthan_municipalities_act_2009`, plus Rajasthan urban housing/PMAY-U, AMRUT 2.0 water supply and DAY-NULM urban women SHGs concepts. Relevant taxonomy commits: urban subtopics `edf762c390c05e6142cff756f618262832e44984`; DAY-NULM subtopic `917188e1bda822f7d3de128d073e330968694323`. Previously added supporting Rajasthan concepts remain in the catalogue.
+- Registered all new JSON assets in Flutter `pubspec.yaml` and offline `LocalPreviousPaperCandidates`; the whole-bank regression total has been reconciled to **2,495** (2,406 prior + 89 SR-29 candidates). Latest pubspec `5aa55946312b13781ee588e8429333be27f6f81a`; loader `a949dd5b50968c6affb16f5e4f37a4d132f0abc3`; regression tests/count `047f17ad89e5ee60420e36dd072585a9c3822d71`.
+- All 89 remain `NEEDS_REVIEW`, candidate-only, `live_database_write=false`; no live database or student-facing Quiz/Previous Exam publication, migration or seed.
+- CI must be checked on the final documentation-updated main commit before reporting test success; no fresh passing CI is claimed here.
+
+**EXACT NEXT ACTION:** finish the remaining Rajasthan GK/GS sweep across SR-26–SR-35 before processing the 30 deferred SR-29 Indian GK items. SR-29's Rajasthan-status tracker is complete for this pass. Proceed to SR-30: verify its cover/exam identity, inspect page images and official final/model key, then add all Rajasthan GK/GS questions first. Only after the whole SR-26–SR-35 Rajasthan GK/GS pass is complete should the priority sweep return for Indian GK, then Hindi, English, Mathematics and Science. Continue to skip unclear questions with exact page/question reason; do not guess.
+
+---
+
 ## 2026-12-25 — User-approved global extraction priority and skip policy
 
 - **Priority order across the SR-26–SR-35 source-paper intake:** (1) Rajasthan GK/GS, (2) Indian GK, (3) Hindi, (4) English, (5) Mathematics, (6) Science. Within each category, retain paper/source identity and original question numbering.
