@@ -8,6 +8,22 @@
 - Candidate-only / review gates remain in force: no student-facing Previous Exam/Quiz publication and no live DB write unless a separate approved verification/promotion workflow explicitly authorizes it.
 
 ---
+## 2026-12-25 — SR-28 Rajasthan GK Q1–Q19 added; global priority sweep in progress
+
+- Applied the user-approved cross-paper order: **Rajasthan GK/GS → Indian GK → Hindi → English → Mathematics → Science**. Unreadable/uncertain questions must be skipped with question number, page, source locator and reason; do not guess.
+- Cover-verified SR-28 from `docs/sources/28. gk.pdf`: **RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others**, exam date **25-02-2024**, booklet **SOS-32**, 32 PDF pages, 150 printed questions. Source SHA-256: `2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143`.
+- Reviewed original page images p.2–p.5. SR-28 Q1–Q19 are Rajasthan GK/GS (geography, rivers, climate, soil, peaks, forests, crops, conservation reserves, desertification, irrigation, power and wind projects, Census, heritage, livestock, minerals and Rajasthan initiatives). The Statistics section begins at Q20.
+- RPSC official FINAL answer key for the exact paper was matched. Published **02-09-2024**; official PDF: `https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf`. Q1–Q19 final-key option sequence: **2,1,1,2,2,3,4,3,3,4,4,2,2,2,2,2,3,1,1**.
+- Added 19 Hindi/English four-option candidates in two assets: `gk_20_dec_2026_sr28_q1_10_candidates.json` (10 rows) and `gk_20_dec_2026_sr28_q11_19_candidates.json` (9 rows). Each has the corresponding official final-key option number, Hindi answer/explanation, exact original PDF page, source SHA, SOS-32 exam provenance, and an existing canonical topic/subtopic. No question 20+ statistics content was promoted early.
+- Registered both assets in `pubspec.yaml` and `LocalPreviousPaperCandidates`; added batch regression tests and updated aggregate expected count from **2,387 to 2,406**. Git commits: asset 1–10 `94c819c58919618680a3b3b8bcbf5ed912d78d7b`; asset 11–19 `c2a24a6dfa71d8ed9e3f9c02f1edaf6e497ff144`; pubspec `3059e9b4fe854fdea69a34c5166e0e4e8f644a9d`; loader `22c612f991b5ae645ac9dcc7fdaf40ea0e00cb12`; tests/count `4848fa32d251e0194f562be937574e46cb98af39`; tracker `c91909ef0711a0a5f38184d18862cb911b26ec08`.
+- Created 150-row tracker `GK_20_DEC_2026_SR28_QUESTION_TRACKER.csv`: Q1–Q19 marked candidate-added/review-only; Q20–Q150 marked deferred lower-priority Statistics; official deleted markers are retained in the key column and separately flagged for later audit. All 19 candidates remain `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`.
+- SR-27 Q61 onward remains deferred Statistics content, including the previously verified Q61–Q70 key sequence. No SR-27 or SR-28 statistics candidate records were guessed or added in this priority phase.
+- No learner-facing Previous Exam/Quiz import, production DB write, seed, or migration occurred. CI for the final integration commit still needs checking.
+
+**EXACT NEXT ACTION:** continue the global priority sweep by cover-identifying SR-29, then inspect its original pages and final key to determine the complete Rajasthan/Indian GK section. Extract and register all readable Rajasthan GK/GS and Indian GK appearances first. Continue sequentially through SR-35 before returning to Hindi, English, Mathematics and Science. Track all unreadable/officially deleted questions separately. Do not start SR-28 Q20+ Statistics or SR-27 Q61+ Statistics until the higher-priority cross-paper GK sweep is complete.
+
+---
+
 
 ## 2026-12-25 — SR-27 Q61–Q70 source-retrieval blocker (no fabricated intake)
 
