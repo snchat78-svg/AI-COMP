@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2519 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2519));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2519));
+    expect(items, hasLength(2540));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3528,6 +3528,58 @@ void main() {
     expect(deletedQ24.single['question_number'], 24);
     expect(deletedQ24.single['final_answer_key_value'], '*');
     expect((deletedQ24.single['options_hi'] as List), hasLength(4));
+  });
+
+
+  test('SR-31 Rajasthan GK candidates match the RPSC final key and preserve deleted Q16', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-31-Q')).toList()
+      ..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18,19,20,21,28];
+    const expectedKeys = <int,int>{1:2,2:1,3:4,4:3,5:4,6:2,7:1,8:3,9:3,10:2,11:2,12:3,13:4,14:3,15:2,17:2,18:4,19:2,20:2,21:4,28:4};
+    const expectedPages = <int,int>{1:2,2:2,3:2,4:2,5:3,6:3,7:3,8:3,9:3,10:4,11:4,12:4,13:4,14:4,15:5,17:5,18:5,19:5,20:6,21:6,28:8};
+    expect(rows, hasLength(21));
+    expect(rows.map((x)=>x.questionNumber).toList(), expectedNumbers);
+    for(final item in rows) {
+      expect(item.examName, 'Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject');
+      expect(item.examDate, '2023-06-27');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-31 — Food Safety Officer'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-07-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(rows.first.answerInHindi, 'विकल्प 2 — गरासिया जनजाति');
+    expect(rows[1].answerInHindi, contains('पद्मनाभ'));
+    expect(rows[2].answerInHindi, 'विकल्प 4 — वागड़ी');
+    expect(rows[5].answerInHindi, 'विकल्प 2 — साबरमती नदी');
+    expect(rows[6].answerInHindi, contains('तालछापर–चूरू'));
+    expect(rows[9].answerInHindi, contains('राजसमन्द, करौली और धौलपुर'));
+    expect(rows[13].conceptId, 'catalog.rajasthan_geography_climate_and_environment_rajasthan_state_environment_policy');
+    expect(rows[14].answerInHindi, 'विकल्प 2 — सोना');
+    expect(rows[18].answerInHindi, 'विकल्प 2 — सोरसन, खींचन और हमीरगढ़');
+    expect(rows[19].answerInHindi, 'विकल्प 4 — जयपुर');
+    expect(rows.last.answerInHindi, 'विकल्प 4 — ₹1,500 प्रतिमाह');
+    final batch = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr31_rj_gk_q1_21_q28_candidates.json')) as Map<String,dynamic>;
+    final deleted = (batch['excluded_questions'] as List).cast<Map<String,dynamic>>();
+    expect(deleted, hasLength(1));
+    expect(deleted.single['question_number'], 16);
+    expect(deleted.single['final_answer_key_value'], '*');
+    expect((deleted.single['options_hi'] as List), hasLength(4));
+    expect(batch['review_status'], 'NEEDS_REVIEW');
+    expect(batch['live_database_write'], false);
   });
 
 }
