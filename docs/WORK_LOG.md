@@ -1,3 +1,16 @@
+## 2026-12-25 — SR-30 Rajasthan GK/GS extraction (24 candidates)
+
+- Added 24 original-page-image matched Rajasthan GK/GS candidates from RPSC Senior Teacher (Secondary Education Dept.) Competitive Exam 2022, GK Paper-I Group-B, booklet STB-22, exam date 30-07-2023, source SHA-256 6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c.
+- Used RPSC Group-B Official FINAL key published 29-02-2024. Added Hindi/English stems, four options, final-key number, Hindi answer/explanation, exact source page and canonical mapping for Q1–9, Q13–15, Q17–23, Q25–28 and Q33.
+- Q10 and Q16 remain Indian Constitution/GK for stage 2. Q11, Q12 and Q24 are deleted by the official key and their original bilingual text/options are preserved separately. Q49, Q94 and Q100 also carry deleted markers and remain deferred to their correct category stage.
+- Created five SR-30 candidate assets, registered them in pubspec and the local PreviousPaperCandidates loader, added a regression test, and updated whole-bank expected total to 2,519.
+- Created 100-row tracker GK_20_DEC_2026_SR30_QUESTION_TRACKER.csv; every printed question has candidate/deleted/deferred status.
+- All 24 remain NEEDS_REVIEW/candidate-only/live_database_write=false; no live DB or learner Quiz/Previous Exam import.
+
+**Next:** SR-31 cover/source identity, official answer key and original-page extraction. Keep Rajasthan GK/GS first through SR-35 before Indian GK stage 2.
+
+---
+
 ## 2026-12-25 — SR-29 Rajasthan GK/GS extraction through Q119
 
 - Added 89 source-page-matched Rajasthan GK/GS review candidates across SR-29: Q1–Q42, Q44, Q46, Q48–Q50, Q52, Q59, Q64–Q65, Q67–Q70, Q81–Q110, Q114–Q116 and Q119.
