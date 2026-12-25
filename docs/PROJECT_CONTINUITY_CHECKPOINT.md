@@ -1,3 +1,18 @@
+## 2026-12-25 — SR-27 Q31–Q40 added; contiguous candidate coverage Q1–Q40
+
+- Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q31_40_candidates.json` with ten source-image-matched questions. Q31 is on original PDF p.7; Q32–Q36 p.8; Q37–Q40 p.9.
+- RPSC official FINAL answer key option sequence for Q31–Q40: **3,3,4,3,1,3,4,2,2,3**.
+- Mappings: DD Kisan AI anchors → IT; Amnesty Scheme 2024 → public finance; Raj-CES committee → education; Goldman Prize → forest conservation; NTPC ATD recognition → general current affairs; new-district review committee → district administration; SIPRI defence spending → defence; WRIS dashboard → water resources; district development allocation → district planning; Cannes La Cinef film → arts/culture.
+- Cross-checks against primary sources: PIB confirms AI Krish/AI Bhoomi (Q31); Rajasthan Finance Department notification confirms Amnesty scheme purpose (Q32); Goldman Prize official site confirms Alok Shukla (Q34); NTPC/PIB confirms global third rank (Q35); SIPRI confirms India’s fourth place in 2023 (Q37); WRIS launch coverage confirms March 2024 (Q38); modified budget reporting confirms ₹500 crore (Q39); Cannes Festival/PIB confirms Chidananda Naik (Q40). Q33 and Q36 retain the official RPSC final-key answers.
+- New asset registered in `pubspec.yaml` and the offline candidate loader; dedicated regression test checks exam, key status, exact sequence, four Hindi/English choices, explanations, page mapping and candidate-only/no-write gate. Tracker updated through Q40.
+- Commits: asset `e879c4825c75a8f20a69b0c26a0aa7d8dd0298cb`; pubspec `44a3753886795d22c1b3c24ebd459246630d5253`; loader `5d899c217a5fccc5a66e9bdbfa5b8cc6890f5b72`; regression test `bf2ff115abc29893379a0dea2416cb4ffe4c662c`; tracker `b24f8a6b63804641e9902c56547a87321029cdd6`.
+- All Q31–Q40 remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`. No live DB write, migration, seed, or learner-facing Previous Exam/Quiz publish.
+- SR-27 contiguous candidate coverage is **Q1–Q40 of 150**; SR-26 remains Q1–Q100 candidate-complete.
+
+**EXACT NEXT ACTION:** extract SR-27 Q41–Q50 from original PDF p.9–11, matching source page images and RPSC final answer key. Do not skip forward.
+
+---
+
 ## 2026-12-25 — SR-27 Q21–Q30 added; contiguous candidate coverage Q1–Q30
 
 - Added `apps/mobile/assets/question_bank/gk_20_dec_2026_sr27_q21_30_candidates.json` with ten page-image-matched Hindi question appearances. Q21–Q25 original PDF p.6; Q26–Q30 p.7.
