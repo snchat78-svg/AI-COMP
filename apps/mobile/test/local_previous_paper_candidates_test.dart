@@ -5,11 +5,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2170 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2180 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2170));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2170));
+    expect(items, hasLength(2180));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2180));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -26,7 +26,7 @@ void main() {
 
 
 
-  test('SR-1 Q1-Q40 are page-image matched and reconciled to the official 2026 final key', () async {
+  test('SR-1 Q1-Q50 are page-image matched and reconciled to the official 2026 final key', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr1 = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-1-Q'))
@@ -41,8 +41,10 @@ void main() {
       26: 2, 27: 3, 28: 1, 29: 2, 30: 1,
       31: 1, 32: 4, 33: 2, 34: 3, 35: 2,
       36: 3, 37: 2, 38: 2, 39: 4, 40: 1,
+      41: 4, 42: 3, 43: 1, 44: 1, 45: 3,
+      46: 4, 47: 3, 48: 4, 49: 3, 50: 2,
     };
-    expect(sr1, hasLength(40));
+    expect(sr1, hasLength(50));
     expect(sr1.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in sr1) {
       expect(item.questionTextHindi, isNotEmpty);
@@ -69,7 +71,11 @@ void main() {
                                   ? 8
                                   : item.questionNumber <= 37
                                       ? 9
-                                      : 10;
+                                      : item.questionNumber <= 42
+                                          ? 10
+                                          : item.questionNumber <= 48
+                                              ? 11
+                                              : 12;
       expect(item.pdfPage, expectedPage);
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/1.'));
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29');
@@ -94,10 +100,17 @@ void main() {
     expect(sr1[36].conceptId, 'catalog.indian_statistics_correlation_and_variance');
     expect(sr1[37].conceptId, 'catalog.indian_statistics_hypothesis_testing');
     expect(sr1[38].conceptId, 'catalog.rajasthan_geography_agriculture_and_resources_livestock');
-    expect(sr1[39].conceptId, 'catalog.indian_economy_statistics_index_numbers');
-  });
-
-  test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
+    expect(sr1[40].conceptId, 'catalog.indian_statistics_correlation_and_variance');
+    expect(sr1[41].conceptId, 'catalog.indian_statistics_sampling_theory');
+    expect(sr1[42].conceptId, 'catalog.indian_statistics_time_series_analysis');
+    expect(sr1[43].conceptId, 'catalog.indian_statistics_hypothesis_testing');
+    expect(sr1[44].conceptId, 'catalog.indian_statistics_time_series_analysis');
+    expect(sr1[45].conceptId, 'catalog.indian_statistics_official_statistical_system');
+    expect(sr1[46].conceptId, 'catalog.indian_statistics_demography_and_life_tables');
+    expect(sr1[47].conceptId, 'catalog.indian_statistics_hypothesis_testing');
+    expect(sr1[48].conceptId, 'catalog.indian_statistics_time_series_analysis');
+    expect(sr1[49].conceptId, 'catalog.indian_statistics_hypothesis_testing');
+  });  test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr3 = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-3-Q'))
