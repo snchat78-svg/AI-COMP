@@ -2499,4 +2499,46 @@ void main() {
         contains('INDEPENDENT_REVIEW_REQUIRED'));
   });
 
+
+  test('SR-26 Q61-Q70 are source-page matched Hindi candidates with RPSC model-key options', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr26 = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-26-Q') &&
+      item.questionNumber >= 61 && item.questionNumber <= 70).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{61:2,62:4,63:1,64:3,65:4,66:2,67:3,68:2,69:3,70:3};
+    expect(sr26, hasLength(10));
+    expect(sr26.map((item)=>item.questionNumber).toList(), <int>[61,62,63,64,65,66,67,68,69,70]);
+    for(final item in sr26) {
+      expect(item.examName, 'RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III)');
+      expect(item.examDate, '2024-09-08');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option)=>option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/26.'));
+      expect(item.sourceReference, startsWith('SR-26 — RPSC Assistant Professor'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2024-10-22');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      final expectedPage = item.questionNumber <= 65 ? 14 : item.questionNumber <= 69 ? 15 : 16;
+      expect(item.pdfPage, expectedPage);
+    }
+    expect(sr26.first.answerInHindi, 'विकल्प 2 — 10.60 प्रतिशत');
+    expect(sr26[4].answerInHindi, 'विकल्प 4 — 9.54 प्रतिशत');
+    expect(sr26[5].answerInHindi, 'विकल्प 2 — (A) और (B) दोनों सही हैं');
+    expect(sr26[6].answerInHindi, 'विकल्प 3 — निवेश संवर्धन के लिए एकल खिड़की निपटान व्यवस्था को सुदृढ़ बनाना');
+    expect(sr26.last.answerInHindi, 'विकल्प 3 — पीएम सूर्य घर मुफ्त बिजली योजना');
+    expect(sr26.firstWhere((item)=>item.questionNumber==63).answerReviewFlag,
+      contains('PRIMARY_PROJECT_FINANCING_DOCUMENT_NOT_RECONCILED'));
+    expect(sr26.firstWhere((item)=>item.questionNumber==69).relatedConceptIds,
+      contains('catalog.rajasthan_economy_planning_and_development_health_services_and_arogya'));
+  });
+
 }
