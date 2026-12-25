@@ -1,0 +1,237 @@
+name: extract-gk-20-dec-sr-26-to-35
+run-name: "Extract GK 20 Dec SR-26 to SR-35 source papers"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-gk-20-dec-sr-26-to-35.yml"
+      - "docs/sources/26. gk.pdf"
+      - "docs/sources/27 gk .pdf"
+      - "docs/sources/28. gk.pdf"
+      - "docs/sources/29. gk.pdf"
+      - "docs/sources/30. gk.pdf"
+      - "docs/sources/31. gk.pdf"
+      - "docs/sources/32. gk.pdf"
+      - "docs/sources/33. gk.pdf"
+      - "docs/sources/34. gk.pdf"
+      - "docs/sources/35. gk.pdf"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-comp-gk-20-dec-sr-26-to-35-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout source papers
+        uses: actions/checkout@v4
+
+      - name: Install PDF renderer and Hindi-English OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned PDF parser
+        run: python -m pip install --disable-pip-version-check pypdf==5.1.0
+
+      - name: Extract and render every page for SR-26 to SR-35
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from __future__ import annotations
+
+          import csv
+          import hashlib
+          import json
+          import os
+          import subprocess
+          from pathlib import Path
+          from pypdf import PdfReader
+
+          specs = [
+              ("SR-26", Path("docs/sources/26. gk.pdf")),
+              ("SR-27", Path("docs/sources/27 gk .pdf")),
+              ("SR-28", Path("docs/sources/28. gk.pdf")),
+              ("SR-29", Path("docs/sources/29. gk.pdf")),
+              ("SR-30", Path("docs/sources/30. gk.pdf")),
+              ("SR-31", Path("docs/sources/31. gk.pdf")),
+              ("SR-32", Path("docs/sources/32. gk.pdf")),
+              ("SR-33", Path("docs/sources/33. gk.pdf")),
+              ("SR-34", Path("docs/sources/34. gk.pdf")),
+              ("SR-35", Path("docs/sources/35. gk.pdf")),
+          ]
+          out = Path("paper-extraction")
+          out.mkdir(parents=True, exist_ok=True)
+          manifest = {
+              "series": "GK 20 Dec 2026 — SR-26 to SR-35",
+              "extraction_commit": os.environ.get("GITHUB_SHA", ""),
+              "required_sources": 10,
+              "available_sources": [],
+              "quality_boundary": (
+                  "PDF rendering and embedded-text/Hindi-English OCR are transcription evidence only. "
+                  "Every cover identity, question stem, four content choices, answer, explanation, "
+                  "source page and subject/topic/subtopic mapping requires review. No answer or "
+                  "question is marked verified by this workflow."
+              ),
+          }
+          page_rows = []
+          for source_id, source in specs:
+              if not source.is_file():
+                  raise SystemExit(f"{source_id}: required PDF missing: {source}")
+              payload = source.read_bytes()
+              reader = PdfReader(str(source), strict=False)
+              if reader.is_encrypted or not reader.pages:
+                  raise SystemExit(f"{source_id}: encrypted or empty PDF")
+              source_dir = out / source_id.lower()
+              image_dir = source_dir / "page-images"
+              image_dir.mkdir(parents=True, exist_ok=True)
+              prefix = image_dir / "page"
+              subprocess.run(
+                  ["pdftoppm", "-r", "125", "-jpeg", "-jpegopt", "quality=84",
+                   str(source), str(prefix)],
+                  check=True,
+              )
+              rendered = sorted(image_dir.glob("page-*.jpg"))
+              if len(rendered) != len(reader.pages):
+                  raise SystemExit(
+                      f"{source_id}: rendered {len(rendered)} images for {len(reader.pages)} PDF pages"
+                  )
+              page_records, chunks = [], []
+              for page_no, page in enumerate(reader.pages, start=1):
+                  text_layer = (page.extract_text() or "").strip()
+                  extracted, method, ocr_text = text_layer, "embedded-text", ""
+                  image_path = rendered[page_no - 1]
+                  if len(text_layer) < 120:
+                      proc = subprocess.run(
+                          ["tesseract", str(image_path), "stdout", "-l", "hin+eng", "--psm", "3"],
+                          check=True, capture_output=True, text=True,
+                      )
+                      ocr_text = proc.stdout.strip()
+                      if len(ocr_text) > len(extracted):
+                          extracted, method = ocr_text, "tesseract-hin+eng"
+                  image_rel = image_path.relative_to(out).as_posix()
+                  page_records.append({
+                      "pdf_page": page_no,
+                      "method": method,
+                      "text_layer_characters": len(text_layer),
+                      "ocr_characters": len(ocr_text),
+                      "selected_characters": len(extracted),
+                      "rendered_image": image_rel,
+                      "needs_visual_review": True,
+                  })
+                  chunks.append(
+                      f"\n\n===== {source_id} | PDF PAGE {page_no} | {method} | "
+                      f"{len(extracted)} chars =====\n{extracted}"
+                  )
+                  page_rows.append({
+                      "source_id": source_id,
+                      "source_file": source.name,
+                      "pdf_page": page_no,
+                      "method": method,
+                      "text_layer_characters": len(text_layer),
+                      "ocr_characters": len(ocr_text),
+                      "selected_characters": len(extracted),
+                      "image": image_rel,
+                  })
+              (source_dir / "all_pages.txt").write_text("".join(chunks), encoding="utf-8")
+              manifest["available_sources"].append({
+                  "source_id": source_id,
+                  "path": source.as_posix(),
+                  "file_name": source.name,
+                  "status": "EXTRACTED",
+                  "size_bytes": len(payload),
+                  "sha256": hashlib.sha256(payload).hexdigest(),
+                  "pdf_pages": len(reader.pages),
+                  "rendered_images": len(rendered),
+                  "total_selected_text_characters": sum(
+                      row["selected_characters"] for row in page_records
+                  ),
+                  "pages": page_records,
+              })
+          if len(manifest["available_sources"]) != 10:
+              raise SystemExit("Expected exactly ten SR-26 to SR-35 sources.")
+          (out / "manifest.json").write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
+          )
+          with (out / "page-index.csv").open("w", newline="", encoding="utf-8-sig") as handle:
+              writer = csv.DictWriter(handle, fieldnames=list(page_rows[0]))
+              writer.writeheader()
+              writer.writerows(page_rows)
+          total_pages = 0
+          for item in manifest["available_sources"]:
+              total_pages += item["pdf_pages"]
+              print(
+                  f'{item["source_id"]}: pages={item["pdf_pages"]}; '
+                  f'sha256={item["sha256"]}; chars={item["total_selected_text_characters"]}'
+              )
+          print(f"TOTAL: {total_pages} pages rendered and page-indexed.")
+          PY
+
+      - name: Upload text, hashes, manifests and every rendered page
+        uses: actions/upload-artifact@v4
+        with:
+          name: gk-20-dec-sr-26-to-35-page-extraction
+          path: paper-extraction/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Persist page-wise text and source inventory on main
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR26_TO_SR35"
+          mkdir -p "$target"
+          cp paper-extraction/manifest.json "$target/manifest.json"
+          cp paper-extraction/page-index.csv "$target/page-index.csv"
+          for n in 26 27 28 29 30 31 32 33 34 35; do
+            cp "paper-extraction/sr-$n/all_pages.txt" "$target/sr-$n-all-pages.txt"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          if git diff --cached --quiet; then
+            echo "No extraction text changes to persist."
+            exit 0
+          fi
+          git commit -m "Persist GK SR-26 to SR-35 page extraction text"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Could not safely rebase extraction output onto latest main."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Persisted SR-26 to SR-35 page text on main."
+              exit 0
+            fi
+            sleep "$((attempt * 3))"
+          done
+          echo "::error::Could not safely persist extraction text after five attempts."
+          exit 1
+
+      - name: Publish extraction summary
+        if: always()
+        run: |
+          {
+            echo "## GK 20 Dec 2026 — SR-26 to SR-35"
+            echo
+            echo "- Ten uploaded source PDFs are rendered and page-indexed; hashes and OCR/text are retained."
+            echo "- Extraction is not question verification, answer-key matching, Hindi explanation approval or taxonomy approval."
+            echo "- Repeated questions in separate papers must keep separate paper-specific candidate IDs."
+            echo "- All future candidates remain NEEDS_REVIEW until transcription, answer and topic review pass."
+            echo "- No live DB writes, migrations, verified-history promotion or Quiz promotion."
+          } >> "$GITHUB_STEP_SUMMARY"
