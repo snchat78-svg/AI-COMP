@@ -1545,3 +1545,14 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 - Phase states unchanged: **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED** at operational official-source reachability. Previous Exam verified lists remain empty until all official-paper/final-key/extraction/topic/reviewer gates pass. No production DB, migration, secrets, reviewer credentials or candidate status were changed.
 
 **NEXT ACTION:** obtain the supported Batch 18 page-render artifact and exact page locators for all five RGEO concepts, then perform image-based QA; do not advance to Phase 6.57 until every Phase 6.56 gate passes.
+
+
+## 2026-12-26 — Phase 6.56: official page-image retry and exact-HEAD CI regression repair
+
+- Reconciled live `main` at `db4ad5bfe4dcbffc47238e144b10aebab627fc85`; open PRs #129, #145 and #146 were inspected for awareness only. No branch or PR was created.
+- Re-attempted original CGWB Ground Water Year Book 2021–22 page-image QA through the supported PDF viewer and screenshot route (PDF page 25 / printed page 16, Table 4). PDF text remains accessible and confirms the five Batch 18 basin-area values, but the screenshot service returned an internal/inaccessible error. Therefore no visual QA or independent review is claimed; Batch 18 remains 25/25 NEEDS_REVIEW.
+- Exact-main CI diagnosis: backend [#51766833585](https://github.com/snchat78-svg/AI-COMP/actions/runs/51766833585) failed one assertion (789 passed, 1 failed, 14 warnings): catalogue concept count observed 379 vs stale expected 357; supplementary India GS taxonomy is 46 vs expected 42. This is recorded as hierarchy drift, not silently accepted or changed because canonical hierarchy/count reconciliation is still required. Flutter [#51766774571](https://github.com/snchat78-svg/AI-COMP/actions/runs/51766774571) failed Dart analysis because ten tests referenced nonexistent `questionTextEnglish`; the actual model field is `originalQuestionTextEnglish`. Mobile tests and APK steps were skipped; no artifact was produced. Firebase distributable gate was skipped.
+- Bounded repair: corrected those ten test references to the existing model getter only. No candidate content, taxonomy, database, migration, secrets, review state, Previous Exam or Quiz behavior was changed. Backend count mismatch is intentionally left unresolved pending canonical taxonomy reconciliation.
+- Phase states remain **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED** at operational official-source reachability. No exact-main APK artifact is available for this head; no APK-ready claim.
+
+**NEXT ACTION:** verify the exact-main-head backend and Flutter workflows after this regression-test correction; keep the 379-vs-357 catalogue hierarchy mismatch explicit and do not start SR-34 Indian/World GK before the Rajasthan-first scope is reconciled.
