@@ -1,3 +1,16 @@
+## 2026-12-26 — SR-26/34/35 question-bank reconciliation
+
+- SR-34 Indian/World GK: 25 new offline review candidates; RPSC FINAL key text matched for all 25 (24-01-2025). Q34 deleted; Q9/Q10/Q11/Q14/Q16/Q18/Q37/Q51/Q57 held as OCR unreadable. No screenshot-based QA or independent reviewer sign-off.
+- SR-35 Indian/World GK: 28 new offline review candidates; RPSC FINAL key text matched (29-02-2024). Q9/Q33 unreadable; Q15/Q29/Q60/Q78/Q94/Q100 officially deleted. Together with 45 existing Rajasthan-GK items, the 100-row SR-35 tracker records 73 candidate rows, 2 OCR holds, 6 deleted exclusions and 19 later Educational Psychology rows.
+- SR-26: all Q1–Q100 already exist in local candidate assets; repaired its 90-row tracker by adding the ten omitted candidate references Q67/Q76/Q78/Q82/Q84/Q88/Q90/Q91/Q93/Q97. Do not create a second set of these questions. Its answer provenance remains RPSC MODEL key (22-10-2024), not final-key verified.
+- Flutter offline assets/loader/tests include SR-34 and SR-35. Expected aggregate 2,807 is not CI-verified yet. Prior Flutter lint issue for unused SR32/SR33 path constants was fixed by using those constants in the loader. No tests or APK claims on the new HEAD until exact-main Actions reports.
+- All newly drafted entries remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; the learner's verified Previous Exam route remains separate.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on official-source operational reachability.
+
+**EXACT NEXT ACTION:** inspect exact-main Flutter and Backend Actions for the latest question-bank test commit; resolve only verified failures, then continue the source-order tracker queues.
+
+---
+
 ## 2026-12-26 — Live reconciliation and SR-34 stage-2 update
 
 - SR-34 now has 25 additional Indian/World GK review candidates (Q29–Q33, Q35–Q36, Q38–Q50, Q52–Q56), in `gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; source page images and the linked official final-key PDF were unavailable in the current run, so all remain review-only. Q37/Q51/Q57 are OCR skips, Q34 remains deleted, and Q9/Q10/Q11/Q14/Q16/Q18 remain deferred.
