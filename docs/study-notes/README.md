@@ -1,3 +1,14 @@
+## 2026-12-26 — SR-30 remaining Rajasthan GK review intake
+
+- Added Q80–Q87 and Q96–Q100 (13 review candidates) to `gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json`, with bilingual four-option questions, Hindi answers/explanations, source page/SHA, RPSC final-key option and existing concept mapping.
+- Q94 is deleted by the final key. Q100 is valid and keyed to option 2 (सलहदी तंवर). Q88/Q89/Q90–Q93/Q95 remain OCR/number-mapping holds. The original page image check is still pending.
+- Pubspec, offline candidate loader and Flutter regression test have been updated. All items are still NEEDS_REVIEW and are not learner-facing verified PYQs.
+- Expected local aggregate count: 2,820; exact-main CI runs #51927072662 (Flutter) and #51927072710 (Backend) are queued.
+
+**NEXT:** read those exact-head checks; then move to the next unprocessed paper candidate in source order without repeating IDs.
+
+---
+
 ## 2026-12-26 — Previous Paper asset and tracker checkpoint
 
 - SR-34 Indian/World GK asset: `gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; 25 answer-key-matched review candidates. Official RPSC FINAL key text published 24-01-2025; Q34 deleted; OCR holds Q9/Q10/Q11/Q14/Q16/Q18/Q37/Q51/Q57. Original source-image visual QA and independent proofreading remain pending.
