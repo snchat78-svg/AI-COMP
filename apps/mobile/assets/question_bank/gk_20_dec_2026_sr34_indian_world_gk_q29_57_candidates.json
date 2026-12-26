@@ -9,7 +9,7 @@
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
   "live_database_write": false,
-  "note": "Twenty-five readable questions are drafted and their final-answer-key option numbers were checked against the official RPSC final-key text indexed by RPSC on 2026-12-26 (published 24-01-2025). The direct key PDF screenshot and original source-paper page images remained inaccessible; independent question transcription/explanation review remains pending. Q34 is officially deleted. Q37, Q51 and Q57 remain excluded due OCR loss; early-stage Indian/World GK questions Q9, Q10, Q11, Q14, Q16 and Q18 remain for a separate OCR-readability pass.",
+  "note": "Stage-2 Indian/World GK intake: 25 readable questions Q29-Q56 have bilingual review candidates. Six earlier questions Q9,Q10,Q11,Q14,Q16,Q18 plus Q37,Q51,Q57 were recorded as SKIPPED_OCR_UNREADABLE because two-column OCR does not preserve complete stems/options and original page-image retrieval failed. Q34 is excluded because the official final answer key marks it deleted. All 25 candidates have key options matched to the official RPSC final-key text; original paper page visual QA and independent review remain pending.",
   "source_manifest": {
     "source_id": "SR-34",
     "file_name": "34. gk.pdf",
@@ -27,14 +27,7 @@
     "official_key_pdf_access": "OFFICIAL_RPSC_SEARCH_INDEX_TEXT_AVAILABLE_2026-12-26; DIRECT_PDF_RENDER_INTERNAL_ERROR",
     "final_key_match": "ALL_25_CANDIDATE_OPTIONS_MATCH_OFFICIAL_RPSC_FINAL_KEY_TEXT"
   },
-  "deferred_question_numbers": [
-    9,
-    10,
-    11,
-    14,
-    16,
-    18
-  ],
+  "deferred_question_numbers": [],
   "excluded_questions": [
     {
       "question_number": 34,
@@ -46,11 +39,47 @@
     }
   ],
   "skipped_question_numbers": [
+    9,
+    10,
+    11,
+    14,
+    16,
+    18,
     37,
     51,
     57
   ],
   "skipped_details": [
+    {
+      "question_number": 9,
+      "pdf_page": 3,
+      "reason": "Two-column OCR overlaps adjacent text; the complete statement set and four options cannot be confidently paired. Original page-image access failed."
+    },
+    {
+      "question_number": 10,
+      "pdf_page": 3,
+      "reason": "Article references and multiple answer choices are damaged/interleaved in OCR; the four option texts cannot be transcribed reliably. Original page-image access failed."
+    },
+    {
+      "question_number": 11,
+      "pdf_page": 3,
+      "reason": "The stem appears interleaved with the adjacent column/page continuation and the complete option set is not recoverable from OCR. Original page-image access failed."
+    },
+    {
+      "question_number": 14,
+      "pdf_page": 5,
+      "reason": "Page-five two-column OCR interleaves question and answer text; complete stem/options cannot be assigned reliably to Q14. Original page-image access failed."
+    },
+    {
+      "question_number": 16,
+      "pdf_page": 5,
+      "reason": "Page-five two-column OCR interleaves stems and option codes; complete four-option set cannot be verified for Q16. Original page-image access failed."
+    },
+    {
+      "question_number": 18,
+      "pdf_page": 6,
+      "reason": "Page-six question/column order and option text overlap; complete stem and four choices cannot be confidently isolated for Q18. Original page-image access failed."
+    },
     {
       "question_number": 37,
       "pdf_page": 9,
