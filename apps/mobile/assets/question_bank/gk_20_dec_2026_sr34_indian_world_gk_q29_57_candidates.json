@@ -1,0 +1,2071 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-26",
+  "description": "SR-34 Indian/World GK review-only candidates Q29-Q56. Twenty-five readable questions drafted; Q34 excluded by the RPSC final key, Q37/Q51/Q57 held due OCR loss. No verified learner PYQs.",
+  "candidate_count": 25,
+  "source_question_count": 28,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Added Q29-Q33, Q35-Q36, Q38-Q50 and Q52-Q56. All items are review-only, topic-mapped and have four Hindi/English options plus Hindi answer/explanation. The answer-key option is preserved from the pre-existing SR-34 tracker; the official final-key PDF and original page images were inaccessible during this run, so direct key/page-image QA and independent proofreading remain pending. Q34 is officially deleted. Q37 has an unreadable report year, Q51 has incomplete OCR text, and Q57's matching options are corrupted; no reconstruction was guessed. Early Indian/World GK questions Q9-Q11, Q14, Q16 and Q18 remain for the next SR-34 pass.",
+  "source_manifest": {
+    "source_id": "SR-34",
+    "file_name": "34. gk.pdf",
+    "path": "docs/sources/34. gk.pdf",
+    "sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+    "pdf_pages": 24,
+    "total_questions": 100,
+    "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+    "exam_date": "2023-04-30",
+    "paper_name": "GK and Others (Paper - I)",
+    "paper_code": "00",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+    "direct_pdf_visual_qa": "BLOCKED_INTERNAL_ERROR_2026-12-26",
+    "official_key_pdf_access": "BLOCKED_INTERNAL_ERROR_2026-12-26"
+  },
+  "deferred_question_numbers": [
+    9,
+    10,
+    11,
+    14,
+    16,
+    18
+  ],
+  "excluded_questions": [
+    {
+      "question_number": 34,
+      "pdf_page": 9,
+      "final_answer_key_value": "*",
+      "deletion_status": "RPSC_OFFICIAL_FINAL_KEY_MARKED_DELETED",
+      "app_action": "EXCLUDED_FROM_VALID_CANDIDATE_AND_LEARNER_QUIZ_BANK",
+      "reason": "Existing SR-34 tracker and paper audit mark Q34 deleted in the RPSC official final answer key."
+    }
+  ],
+  "skipped_question_numbers": [
+    37,
+    51,
+    57
+  ],
+  "skipped_details": [
+    {
+      "question_number": 37,
+      "pdf_page": 9,
+      "reason": "OCR corrupts the year/title of India State of Forest Report and the source page image could not be opened; no report year was guessed."
+    },
+    {
+      "question_number": 51,
+      "pdf_page": 13,
+      "reason": "OCR only preserves the tail of the question and answer choices; full stem/options cannot be reliably reconstructed."
+    },
+    {
+      "question_number": 57,
+      "pdf_page": 15,
+      "reason": "UNO Charter chapter-matching table and option code are corrupted in OCR; no matching sequence was guessed."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q029",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 29,
+      "question_text_hi": "विश्व के महासागरों को क्षेत्रफल की दृष्टि से सही अवरोही क्रम में व्यवस्थित कीजिए।",
+      "question_text_en": "Arrange the following oceans of the world in descending order of their area.",
+      "original_question_text_en": "Arrange the following oceans of the world in descending order of their area.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आर्कटिक"
+        },
+        {
+          "key": "2",
+          "text": "प्रशांत"
+        },
+        {
+          "key": "3",
+          "text": "हिंद"
+        },
+        {
+          "key": "4",
+          "text": "अटलांटिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Arctic"
+        },
+        {
+          "key": "2",
+          "text": "Pacific"
+        },
+        {
+          "key": "3",
+          "text": "Indian"
+        },
+        {
+          "key": "4",
+          "text": "Atlantic"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अटलांटिक",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 29",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 29, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "क्षेत्रफल के अनुसार महासागरों का अवरोही क्रम प्रशांत, अटलांटिक, हिंद और आर्कटिक है। इसलिए सही क्रम B–D–C–A है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q030",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 30,
+      "question_text_hi": "संयुक्त राष्ट्र के World Population Prospects–2022 के अनुसार, कुल जनसंख्या का सही आरोही क्रम कौन-सा है?",
+      "question_text_en": "According to World Population Prospects 2022, which of the following is the correct ascending order by total population?",
+      "original_question_text_en": "According to World Population Prospects 2022, which of the following is the correct ascending order by total population?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बांग्लादेश, पाकिस्तान, ब्राज़ील, इंडोनेशिया"
+        },
+        {
+          "key": "2",
+          "text": "बांग्लादेश, ब्राज़ील, इंडोनेशिया, पाकिस्तान"
+        },
+        {
+          "key": "3",
+          "text": "बांग्लादेश, पाकिस्तान, इंडोनेशिया, ब्राज़ील"
+        },
+        {
+          "key": "4",
+          "text": "बांग्लादेश, ब्राज़ील, पाकिस्तान, इंडोनेशिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bangladesh, Pakistan, Brazil, Indonesia"
+        },
+        {
+          "key": "2",
+          "text": "Bangladesh, Brazil, Indonesia, Pakistan"
+        },
+        {
+          "key": "3",
+          "text": "Bangladesh, Pakistan, Indonesia, Brazil"
+        },
+        {
+          "key": "4",
+          "text": "Bangladesh, Brazil, Pakistan, Indonesia"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बांग्लादेश, ब्राज़ील, पाकिस्तान, इंडोनेशिया",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 30",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 30, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "2022 के जनसंख्या अनुमानों में दिए गए चार देशों में बांग्लादेश की जनसंख्या सबसे कम, फिर ब्राज़ील, उसके बाद पाकिस्तान और सबसे अधिक इंडोनेशिया की है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q031",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 31,
+      "question_text_hi": "दक्षिणी गोलार्द्ध में पछुआ पवनों की सामान्य दिशा क्या होती है?",
+      "question_text_en": "What is the direction of the westerly winds in the Southern Hemisphere?",
+      "original_question_text_en": "What is the direction of the westerly winds in the Southern Hemisphere?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उत्तर-पश्चिम से दक्षिण-पूर्व"
+        },
+        {
+          "key": "2",
+          "text": "उत्तर-पूर्व से दक्षिण-पश्चिम"
+        },
+        {
+          "key": "3",
+          "text": "दक्षिण-पूर्व से उत्तर-पश्चिम"
+        },
+        {
+          "key": "4",
+          "text": "दक्षिण-पश्चिम से उत्तर-पूर्व"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "North-West to South-East"
+        },
+        {
+          "key": "2",
+          "text": "North-East to South-West"
+        },
+        {
+          "key": "3",
+          "text": "South-East to North-West"
+        },
+        {
+          "key": "4",
+          "text": "South-West to North-East"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — उत्तर-पश्चिम से दक्षिण-पूर्व",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 31",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 31, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दक्षिणी गोलार्द्ध में पृथ्वी के घूर्णन और कोरिऑलिस प्रभाव के कारण पछुआ पवनें सामान्यतः उत्तर-पश्चिम से दक्षिण-पूर्व की ओर बहती हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q032",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 32,
+      "question_text_hi": "‘वैश्वीकरण के सामाजिक आयाम’ आयोग (Commission on the Social Dimension of Globalisation) का गठन वर्ष 2002 में किस संगठन द्वारा किया गया था?",
+      "question_text_en": "In 2002, the Commission on the Social Dimension of Globalisation was formed by which organisation?",
+      "original_question_text_en": "In 2002, the Commission on the Social Dimension of Globalisation was formed by which organisation?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विश्व व्यापार संगठन (WTO)"
+        },
+        {
+          "key": "2",
+          "text": "अंतरराष्ट्रीय श्रम संगठन (ILO)"
+        },
+        {
+          "key": "3",
+          "text": "विश्व स्वास्थ्य संगठन (WHO)"
+        },
+        {
+          "key": "4",
+          "text": "अंतरराष्ट्रीय मुद्रा कोष (IMF)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "World Trade Organization (WTO)"
+        },
+        {
+          "key": "2",
+          "text": "International Labour Organization (ILO)"
+        },
+        {
+          "key": "3",
+          "text": "World Health Organization (WHO)"
+        },
+        {
+          "key": "4",
+          "text": "International Monetary Fund (IMF)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अंतरराष्ट्रीय श्रम संगठन (ILO)",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 32",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 32, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "वैश्वीकरण के सामाजिक आयाम पर विश्व आयोग का गठन अंतरराष्ट्रीय श्रम संगठन (ILO) ने 2002 में किया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=8"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q033",
+      "concept_id": "catalog.indian_environment_laws_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+      "question_number": 33,
+      "question_text_hi": "Emission Gap Report 2022 के अनुसार, वर्ष 2020 में दिए गए विकल्पों में हरितगृह गैसों का सबसे बड़ा उत्सर्जक कौन था?",
+      "question_text_en": "According to the Emissions Gap Report 2022, which of the following was the largest greenhouse-gas emitter in 2020?",
+      "original_question_text_en": "According to the Emissions Gap Report 2022, which of the following was the largest greenhouse-gas emitter in 2020?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चीन"
+        },
+        {
+          "key": "2",
+          "text": "संयुक्त राज्य अमेरिका"
+        },
+        {
+          "key": "3",
+          "text": "भारत"
+        },
+        {
+          "key": "4",
+          "text": "यूरोपीय संघ–27"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "China"
+        },
+        {
+          "key": "2",
+          "text": "United States of America"
+        },
+        {
+          "key": "3",
+          "text": "India"
+        },
+        {
+          "key": "4",
+          "text": "EU-27"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चीन",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 33",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 33, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "वर्ष 2020 में कुल हरितगृह गैस उत्सर्जन की मात्रा के आधार पर दिए गए विकल्पों में चीन सबसे बड़ा उत्सर्जक था। यह कुल उत्सर्जन का प्रश्न है, प्रति व्यक्ति उत्सर्जन का नहीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q035",
+      "concept_id": "catalog.indian_environment_laws_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+      "question_number": 35,
+      "question_text_hi": "निम्नलिखित में से कौन-सा कथन एल नीनो से संबंधित नहीं माना जाता है?",
+      "question_text_en": "Which of the following statements is not considered related to El Niño?",
+      "original_question_text_en": "Which of the following statements is not considered related to El Niño?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह भारतीय मानसून को प्रभावित करता है।"
+        },
+        {
+          "key": "2",
+          "text": "यह एक संकरी गर्म समुद्री जलधारा के रूप में प्रकट होता है।"
+        },
+        {
+          "key": "3",
+          "text": "यह चक्रवातों को जन्म देता है।"
+        },
+        {
+          "key": "4",
+          "text": "यह कभी-कभी दक्षिण अमेरिका में पेरू के तट के पास दिखाई देता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It affects the Indian monsoon."
+        },
+        {
+          "key": "2",
+          "text": "It appears as a narrow warm ocean current."
+        },
+        {
+          "key": "3",
+          "text": "It gives rise to cyclones."
+        },
+        {
+          "key": "4",
+          "text": "It is sometimes observed near the coast of Peru in South America."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — यह चक्रवातों को जन्म देता है।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 35",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 35, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "एल नीनो विषुवतीय प्रशांत महासागर के तापमान में असामान्य वृद्धि से जुड़ी घटना है और पेरू तट के पास गर्म समुद्री धारा के रूप में पहचानी जाती है। यह मानसून को प्रभावित कर सकती है; इसे चक्रवातों का निश्चित/सामान्य जनक बताना सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q036",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 36,
+      "question_text_hi": "निम्नलिखित में से किस नदी का उद्गम भारत में नहीं है?",
+      "question_text_en": "Which of the following rivers does not originate in India?",
+      "original_question_text_en": "Which of the following rivers does not originate in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "झेलम"
+        },
+        {
+          "key": "2",
+          "text": "सतलुज"
+        },
+        {
+          "key": "3",
+          "text": "चिनाब"
+        },
+        {
+          "key": "4",
+          "text": "रावी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jhelum"
+        },
+        {
+          "key": "2",
+          "text": "Sutlej"
+        },
+        {
+          "key": "3",
+          "text": "Chenab"
+        },
+        {
+          "key": "4",
+          "text": "Ravi"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सतलुज",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 36",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 36, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सतलुज नदी का उद्गम तिब्बत में मानसरोवर–राक्षसताल क्षेत्र के निकट होता है। इसलिए इसका उद्गम भारत के बाहर है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q038",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 38,
+      "question_text_hi": "‘झरिया कोयला खान’ भारत के किस राज्य में स्थित है?",
+      "question_text_en": "In which state of India is the Jharia coalfield located?",
+      "original_question_text_en": "In which state of India is the Jharia coalfield located?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बिहार"
+        },
+        {
+          "key": "2",
+          "text": "पश्चिम बंगाल"
+        },
+        {
+          "key": "3",
+          "text": "ओडिशा"
+        },
+        {
+          "key": "4",
+          "text": "झारखंड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bihar"
+        },
+        {
+          "key": "2",
+          "text": "West Bengal"
+        },
+        {
+          "key": "3",
+          "text": "Odisha"
+        },
+        {
+          "key": "4",
+          "text": "Jharkhand"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — झारखंड",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 38",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 38, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "झरिया कोयला क्षेत्र झारखंड के धनबाद जिले में स्थित है और भारत के प्रमुख कोयला क्षेत्रों में गिना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q039",
+      "concept_id": "catalog.indian_economy_budget",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "राष्ट्रीय अर्थव्यवस्था, बजट एवं वित्त",
+      "question_number": 39,
+      "question_text_hi": "कृषि लागत एवं मूल्य आयोग (CACP) कृषि उपज के न्यूनतम समर्थन मूल्य (MSP) की सिफारिश करते समय कई कारकों पर विचार करता है। निम्न में से कौन-सा उन कारकों में शामिल नहीं है?",
+      "question_text_en": "The Commission for Agricultural Costs and Prices (CACP) considers several factors while recommending minimum support prices. Which of the following is not one of those factors?",
+      "original_question_text_en": "The Commission for Agricultural Costs and Prices (CACP) considers several factors while recommending minimum support prices. Which of the following is not one of those factors?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उत्पादन लागत"
+        },
+        {
+          "key": "2",
+          "text": "घरेलू एवं अंतरराष्ट्रीय कीमतें"
+        },
+        {
+          "key": "3",
+          "text": "पिछले तीन वर्षों के न्यूनतम समर्थन मूल्यों का औसत"
+        },
+        {
+          "key": "4",
+          "text": "मांग और आपूर्ति की स्थितियाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cost of production"
+        },
+        {
+          "key": "2",
+          "text": "Domestic and international prices"
+        },
+        {
+          "key": "3",
+          "text": "Average of the minimum support prices of the previous three years"
+        },
+        {
+          "key": "4",
+          "text": "Demand and supply conditions"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पिछले तीन वर्षों के न्यूनतम समर्थन मूल्यों का औसत",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 39",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 39, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "CACP उत्पादन लागत, मांग-आपूर्ति, घरेलू एवं अंतरराष्ट्रीय कीमतों जैसे कारकों पर विचार करता है। पिछले तीन वर्षों के MSP का औसत इस सूची में निर्धारित कारक नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q040",
+      "concept_id": "catalog.indian_economy_budget",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "राष्ट्रीय अर्थव्यवस्था, बजट एवं वित्त",
+      "question_number": 40,
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए: (A) 1991 की नई आर्थिक नीति में निजीकरण का मुख्य मार्ग विनिवेश रहा। (B) विनिवेश का मुख्य उद्देश्य वित्तीय अनुशासन बढ़ाना और आधुनिकीकरण में सहायता करना था। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements: (A) Disinvestment was the main route of privatisation under the New Economic Policy of 1991. (B) A main objective of disinvestment was to improve financial discipline and assist modernisation. Choose the correct option.",
+      "original_question_text_en": "Consider the following statements: (A) Disinvestment was the main route of privatisation under the New Economic Policy of 1991. (B) A main objective of disinvestment was to improve financial discipline and assist modernisation. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B) दोनों सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (B) दोनों गलत हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (A) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (B) सही है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both (A) and (B) are correct."
+        },
+        {
+          "key": "2",
+          "text": "Both (A) and (B) are incorrect."
+        },
+        {
+          "key": "3",
+          "text": "Only (A) is correct."
+        },
+        {
+          "key": "4",
+          "text": "Only (B) is correct."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A) और (B) दोनों सही हैं।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 40",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 40, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "1991 के आर्थिक सुधारों में सार्वजनिक उपक्रमों में सरकारी हिस्सेदारी घटाने के लिए विनिवेश को प्रमुख साधन बनाया गया। इससे संसाधन जुटाने, वित्तीय अनुशासन और आधुनिकीकरण को बढ़ावा देने का उद्देश्य था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q041",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 41,
+      "question_text_hi": "निम्नलिखित में से कौन-सा उद्योग ‘आठ मूल (कोर) उद्योगों के सूचकांक’ (Index of Eight Core Industries) में शामिल नहीं है?",
+      "question_text_en": "Which of the following industries is not included in the Index of Eight Core Industries?",
+      "original_question_text_en": "Which of the following industries is not included in the Index of Eight Core Industries?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उर्वरक"
+        },
+        {
+          "key": "2",
+          "text": "कोयला"
+        },
+        {
+          "key": "3",
+          "text": "सीमेंट"
+        },
+        {
+          "key": "4",
+          "text": "होटल एवं परिवहन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fertilisers"
+        },
+        {
+          "key": "2",
+          "text": "Coal"
+        },
+        {
+          "key": "3",
+          "text": "Cement"
+        },
+        {
+          "key": "4",
+          "text": "Hotels and transportation"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — होटल एवं परिवहन",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 41",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 41, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "आठ कोर उद्योगों में कोयला, कच्चा तेल, प्राकृतिक गैस, रिफाइनरी उत्पाद, उर्वरक, इस्पात, सीमेंट और विद्युत शामिल हैं। होटल एवं परिवहन इस सूचकांक का हिस्सा नहीं हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q042",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 42,
+      "question_text_hi": "वर्ष 2018 में विश्व निर्यात में भारत की हिस्सेदारी के संदर्भ में निम्नलिखित में से किस वस्तु का हिस्सा सर्वाधिक था?",
+      "question_text_en": "In 2018, which of the following commodities exported by India had the highest share in world exports?",
+      "original_question_text_en": "In 2018, which of the following commodities exported by India had the highest share in world exports?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बुना हुआ सूती कपड़ा"
+        },
+        {
+          "key": "2",
+          "text": "मसाले"
+        },
+        {
+          "key": "3",
+          "text": "चावल"
+        },
+        {
+          "key": "4",
+          "text": "मोती तथा बहुमूल्य एवं अर्द्ध-बहुमूल्य पत्थर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Woven cotton fabrics"
+        },
+        {
+          "key": "2",
+          "text": "Spices"
+        },
+        {
+          "key": "3",
+          "text": "Rice"
+        },
+        {
+          "key": "4",
+          "text": "Pearls, precious and semi-precious stones"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — चावल",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 42",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 42, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत विश्व चावल व्यापार के प्रमुख निर्यातकों में रहा है। दिए गए विकल्पों में चावल का विश्व निर्यात में हिस्सा सर्वाधिक था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q043",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 43,
+      "question_text_hi": "भारत के सेवा क्षेत्र के बारे में निम्न कथनों पर विचार कीजिए: (A) वर्ष 2020 में भारत शीर्ष दस सेवा-निर्यातक देशों में था। (B) वर्ष 2020–21 में भारत में प्रत्यक्ष विदेशी निवेश (FDI) का सबसे बड़ा प्राप्तकर्ता सेवा क्षेत्र था। (C) कोविड के कारण 2020–21 में भारत के सकल मूल्य वर्धन (GVA) में सेवा क्षेत्र की हिस्सेदारी 50 प्रतिशत से नीचे चली गई। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements about India's services sector: (A) India was among the top ten services-exporting countries in 2020. (B) The services sector was the largest recipient of FDI inflows in India in 2020–21. (C) Due to COVID-19, the services sector's share in India's GVA fell below 50 per cent in 2020–21. Choose the correct option.",
+      "original_question_text_en": "Consider the following statements about India's services sector: (A) India was among the top ten services-exporting countries in 2020. (B) The services sector was the largest recipient of FDI inflows in India in 2020–21. (C) Due to COVID-19, the services sector's share in India's GVA fell below 50 per cent in 2020–21. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सभी कथन सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "(A) और (B) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (C) सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "(B) और (C) सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "All statements are correct."
+        },
+        {
+          "key": "2",
+          "text": "Statements (A) and (B) are correct."
+        },
+        {
+          "key": "3",
+          "text": "Statements (A) and (C) are correct."
+        },
+        {
+          "key": "4",
+          "text": "Statements (B) and (C) are correct."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (A) और (B) सही हैं।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 43",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 43, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कथन (A) और (B) सही हैं। सेवा निर्यात में भारत शीर्ष देशों में शामिल था और सेवा क्षेत्र ने 2020–21 में प्रमुख FDI प्राप्त किया। GVA में सेवा क्षेत्र की हिस्सेदारी 50 प्रतिशत से नीचे नहीं गई थी, इसलिए (C) गलत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q044",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 44,
+      "question_text_hi": "निम्नलिखित में से किस अधिनियम द्वारा पहली बार गवर्नर-जनरल को अध्यादेश जारी करने की असाधारण शक्ति प्रदान की गई थी?",
+      "question_text_en": "By which of the following Acts was the Governor-General first given the extraordinary power to issue ordinances?",
+      "original_question_text_en": "By which of the following Acts was the Governor-General first given the extraordinary power to issue ordinances?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारतीय परिषद अधिनियम, 1861"
+        },
+        {
+          "key": "2",
+          "text": "भारतीय परिषद अधिनियम, 1892"
+        },
+        {
+          "key": "3",
+          "text": "भारतीय परिषद अधिनियम, 1909"
+        },
+        {
+          "key": "4",
+          "text": "भारत शासन अधिनियम, 1919"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Indian Councils Act, 1861"
+        },
+        {
+          "key": "2",
+          "text": "Indian Councils Act, 1892"
+        },
+        {
+          "key": "3",
+          "text": "Indian Councils Act, 1909"
+        },
+        {
+          "key": "4",
+          "text": "Government of India Act, 1919"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भारतीय परिषद अधिनियम, 1861",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 44",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 44, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारतीय परिषद अधिनियम, 1861 ने गवर्नर-जनरल को आपात परिस्थितियों में अध्यादेश जारी करने की विशेष शक्ति दी थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q045",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 45,
+      "question_text_hi": "भारत शासन अधिनियम, 1919 के संबंध में निम्नलिखित में से कौन-सा कथन त्रुटिपूर्ण है?",
+      "question_text_en": "Which of the following statements regarding the Government of India Act, 1919 is incorrect?",
+      "original_question_text_en": "Which of the following statements regarding the Government of India Act, 1919 is incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पहली बार द्विसदनीय केंद्रीय विधानमंडल की स्थापना की गई।"
+        },
+        {
+          "key": "2",
+          "text": "इंग्लैंड में भारत के लिए हाई कमिश्नर नियुक्त करने का प्रावधान किया गया।"
+        },
+        {
+          "key": "3",
+          "text": "केंद्रीय विधानमंडल में गैर-सरकारी निर्वाचित सदस्यों का बहुमत किया गया।"
+        },
+        {
+          "key": "4",
+          "text": "गवर्नर-जनरल को विधानमंडल के प्रति उत्तरदायी बनाया गया।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A bicameral central legislature was established for the first time."
+        },
+        {
+          "key": "2",
+          "text": "Provision was made for the appointment of a High Commissioner for India in England."
+        },
+        {
+          "key": "3",
+          "text": "Non-official elected members became the majority in the Central Legislature."
+        },
+        {
+          "key": "4",
+          "text": "The Governor-General was made responsible to the Legislature."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गवर्नर-जनरल को विधानमंडल के प्रति उत्तरदायी बनाया गया।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 45",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 45, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत शासन अधिनियम, 1919 के अंतर्गत गवर्नर-जनरल विधानमंडल के प्रति उत्तरदायी नहीं हुआ था। वह ब्रिटिश सरकार के प्रति उत्तरदायी बना रहा; इसलिए चौथा कथन गलत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q046",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 46,
+      "question_text_hi": "भारत शासन अधिनियम, 1935 की किस धारा के अंतर्गत गवर्नर-जनरल आपातकाल की उद्घोषणा कर सकता था?",
+      "question_text_en": "Under which section of the Government of India Act, 1935 could the Governor-General issue a Proclamation of Emergency?",
+      "original_question_text_en": "Under which section of the Government of India Act, 1935 could the Governor-General issue a Proclamation of Emergency?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धारा 41"
+        },
+        {
+          "key": "2",
+          "text": "धारा 102"
+        },
+        {
+          "key": "3",
+          "text": "धारा 126"
+        },
+        {
+          "key": "4",
+          "text": "धारा 204"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Section 41"
+        },
+        {
+          "key": "2",
+          "text": "Section 102"
+        },
+        {
+          "key": "3",
+          "text": "Section 126"
+        },
+        {
+          "key": "4",
+          "text": "Section 204"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — धारा 102",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 46",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 46, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत शासन अधिनियम, 1935 की धारा 102 में आपातकालीन स्थिति की उद्घोषणा से संबंधित प्रावधान था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q047",
+      "concept_id": "catalog.indian_history_modern_national_movement",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का इतिहास एवं राष्ट्रीय आंदोलन",
+      "canonical_subtopic": "आधुनिक भारत एवं राष्ट्रीय आंदोलन",
+      "question_number": 47,
+      "question_text_hi": "कांग्रेस के किस अधिवेशन में कार्यसमिति को सविनय अवज्ञा आंदोलन आरंभ करने के लिए अधिकृत किया गया था?",
+      "question_text_en": "At which Congress session was the Working Committee authorised to launch the Civil Disobedience Movement?",
+      "original_question_text_en": "At which Congress session was the Working Committee authorised to launch the Civil Disobedience Movement?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नागपुर"
+        },
+        {
+          "key": "2",
+          "text": "मद्रास"
+        },
+        {
+          "key": "3",
+          "text": "लाहौर"
+        },
+        {
+          "key": "4",
+          "text": "लखनऊ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nagpur"
+        },
+        {
+          "key": "2",
+          "text": "Madras"
+        },
+        {
+          "key": "3",
+          "text": "Lahore"
+        },
+        {
+          "key": "4",
+          "text": "Lucknow"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — लाहौर",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 47",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 47, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दिसंबर 1929 के लाहौर अधिवेशन में पूर्ण स्वराज का लक्ष्य स्वीकार किया गया। इसके बाद कार्यसमिति को सविनय अवज्ञा आंदोलन आरंभ करने की दिशा में अधिकृत किया गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q048",
+      "concept_id": "catalog.indian_history_modern_national_movement",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का इतिहास एवं राष्ट्रीय आंदोलन",
+      "canonical_subtopic": "आधुनिक भारत एवं राष्ट्रीय आंदोलन",
+      "question_number": 48,
+      "question_text_hi": "14–15 अगस्त 1947 की मध्यरात्रि को सत्ता ग्रहण करने के प्रस्ताव की स्वीकृति के बाद संविधान सभा को राष्ट्रीय ध्वज किसने भेंट किया था?",
+      "question_text_en": "Who presented the National Flag to the Constituent Assembly after it accepted the proposal to assume power at midnight on 14–15 August 1947?",
+      "original_question_text_en": "Who presented the National Flag to the Constituent Assembly after it accepted the proposal to assume power at midnight on 14–15 August 1947?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सरोजिनी नायडू"
+        },
+        {
+          "key": "2",
+          "text": "सुचेता कृपलानी"
+        },
+        {
+          "key": "3",
+          "text": "राजकुमारी अमृत कौर"
+        },
+        {
+          "key": "4",
+          "text": "हंसा मेहता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sarojini Naidu"
+        },
+        {
+          "key": "2",
+          "text": "Sucheta Kripalani"
+        },
+        {
+          "key": "3",
+          "text": "Rajkumari Amrit Kaur"
+        },
+        {
+          "key": "4",
+          "text": "Hansa Mehta"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — हंसा मेहता",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 48",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 48, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "संविधान सभा को राष्ट्रीय ध्वज हंसा मेहता ने भेंट किया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q049",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 49,
+      "question_text_hi": "सर्वोच्च न्यायालय ने किस वाद में माना कि राष्ट्रीय ध्वज फहराने का अधिकार अनुच्छेद 19(1)(a) के अंतर्गत मौलिक अधिकार है?",
+      "question_text_en": "In which case did the Supreme Court hold that the right to fly the National Flag is a Fundamental Right under Article 19(1)(a)?",
+      "original_question_text_en": "In which case did the Supreme Court hold that the right to fly the National Flag is a Fundamental Right under Article 19(1)(a)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इंद्रा साहनी बनाम भारत संघ (2000)"
+        },
+        {
+          "key": "2",
+          "text": "भारत संघ बनाम नवीन जिंदल (2004)"
+        },
+        {
+          "key": "3",
+          "text": "मिनर्वा मिल्स बनाम भारत संघ (1980)"
+        },
+        {
+          "key": "4",
+          "text": "वामन राव बनाम भारत संघ (1987)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Indra Sawhney v. Union of India (2000)"
+        },
+        {
+          "key": "2",
+          "text": "Union of India v. Naveen Jindal (2004)"
+        },
+        {
+          "key": "3",
+          "text": "Minerva Mills v. Union of India (1980)"
+        },
+        {
+          "key": "4",
+          "text": "Vaman Rao v. Union of India (1987)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भारत संघ बनाम नवीन जिंदल (2004)",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 49",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 49, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "भारत संघ बनाम नवीन जिंदल (2004) मामले में सर्वोच्च न्यायालय ने राष्ट्रीय ध्वज फहराने के अधिकार को अनुच्छेद 19(1)(a) के अंतर्गत अभिव्यक्ति की स्वतंत्रता से जोड़ा।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q050",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 50,
+      "question_text_hi": "राज्य के नीति-निदेशक तत्वों के संबंध में निम्नलिखित कथनों पर विचार कीजिए: (I) अनुच्छेद 38 लोक-कल्याण के लिए सामाजिक व्यवस्था स्थापित करने से संबंधित है। (II) अनुच्छेद 48A पर्यावरण, वन और वन्यजीवों के संरक्षण से संबंधित है। (III) अनुच्छेद 51(a) अंतरराष्ट्रीय शांति और सुरक्षा को बढ़ावा देने से संबंधित है। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements regarding the Directive Principles of State Policy: (I) Article 38 concerns securing a social order for people's welfare. (II) Article 48A concerns protection and improvement of the environment and safeguarding forests and wildlife. (III) Article 51(a) concerns promotion of international peace and security. Choose the correct option.",
+      "original_question_text_en": "Consider the following statements regarding the Directive Principles of State Policy: (I) Article 38 concerns securing a social order for people's welfare. (II) Article 48A concerns protection and improvement of the environment and safeguarding forests and wildlife. (III) Article 51(a) concerns promotion of international peace and security. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन I सही है।"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन II सही है।"
+        },
+        {
+          "key": "3",
+          "text": "कथन I और II दोनों सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "कथन I, II और III सभी सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement I is correct."
+        },
+        {
+          "key": "2",
+          "text": "Only statement II is correct."
+        },
+        {
+          "key": "3",
+          "text": "Statements I and II are both correct."
+        },
+        {
+          "key": "4",
+          "text": "Statements I, II and III are all correct."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कथन I, II और III सभी सही हैं।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 50",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 50, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अनुच्छेद 38 लोककल्याणकारी सामाजिक व्यवस्था, अनुच्छेद 48A पर्यावरण/वन/वन्यजीव संरक्षण और अनुच्छेद 51(a) अंतरराष्ट्रीय शांति एवं सुरक्षा के प्रयास से संबंधित है। तीनों कथन सही हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q052",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 52,
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए: (I) अनुच्छेद 74(2) के अनुसार मंत्रियों द्वारा राष्ट्रपति को दी गई सलाह के विषय में न्यायालय जाँच नहीं कर सकता। (II) अनुच्छेद 75(2) के अनुसार मंत्री राष्ट्रपति के प्रसादपर्यंत पद धारण करते हैं। (III) अनुच्छेद 75(3) के अनुसार मंत्रिमंडल लोकसभा के प्रति सामूहिक रूप से उत्तरदायी होता है। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements: (I) Under Article 74(2), a court cannot inquire into whether, and if so what, advice was tendered by Ministers to the President. (II) Under Article 75(2), Ministers hold office during the pleasure of the President. (III) Under Article 75(3), the Cabinet is collectively responsible to the House of the People. Choose the correct option.",
+      "original_question_text_en": "Consider the following statements: (I) Under Article 74(2), a court cannot inquire into whether, and if so what, advice was tendered by Ministers to the President. (II) Under Article 75(2), Ministers hold office during the pleasure of the President. (III) Under Article 75(3), the Cabinet is collectively responsible to the House of the People. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन II सही है।"
+        },
+        {
+          "key": "2",
+          "text": "कथन I और II दोनों सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "कथन II और III दोनों सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "कथन I, II और III सभी सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement II is correct."
+        },
+        {
+          "key": "2",
+          "text": "Statements I and II are both correct."
+        },
+        {
+          "key": "3",
+          "text": "Statements II and III are both correct."
+        },
+        {
+          "key": "4",
+          "text": "Statements I, II and III are all correct."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कथन I और II दोनों सही हैं।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 52",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 52, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कथन I और II सही हैं। अनुच्छेद 75(3) में सामूहिक उत्तरदायित्व ‘मंत्रिपरिषद’ का लोकसभा के प्रति बताया गया है; प्रश्न में ‘मंत्रिमंडल/Cabinet’ शब्द का प्रयोग होने से कथन III का पाठ संविधान के सटीक शब्दों से मेल नहीं खाता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=13"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q053",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 53,
+      "question_text_hi": "किस संविधान संशोधन अधिनियम द्वारा सहकारी समितियाँ बनाने के अधिकार को मौलिक अधिकार के रूप में शामिल किया गया?",
+      "question_text_en": "By which Constitutional Amendment Act was the right to form cooperative societies inserted as a Fundamental Right?",
+      "original_question_text_en": "By which Constitutional Amendment Act was the right to form cooperative societies inserted as a Fundamental Right?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "88वाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "2",
+          "text": "89वाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "3",
+          "text": "97वाँ संविधान संशोधन अधिनियम"
+        },
+        {
+          "key": "4",
+          "text": "98वाँ संविधान संशोधन अधिनियम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "88th Constitutional Amendment Act"
+        },
+        {
+          "key": "2",
+          "text": "89th Constitutional Amendment Act"
+        },
+        {
+          "key": "3",
+          "text": "97th Constitutional Amendment Act"
+        },
+        {
+          "key": "4",
+          "text": "98th Constitutional Amendment Act"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 97वाँ संविधान संशोधन अधिनियम",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 53",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 53, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "97वें संविधान संशोधन अधिनियम, 2011 ने अनुच्छेद 19(1)(c) में सहकारी समितियाँ बनाने के अधिकार को शामिल किया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=13"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q054",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 54,
+      "question_text_hi": "भारतीय संविधान की दसवीं अनुसूची में दल-बदल के आधार पर अयोग्यता संबंधी प्रश्नों के विनिश्चय का प्रावधान किस पैरा में है?",
+      "question_text_en": "In which paragraph of the Tenth Schedule of the Indian Constitution is the provision for deciding questions of disqualification on the ground of defection mentioned?",
+      "original_question_text_en": "In which paragraph of the Tenth Schedule of the Indian Constitution is the provision for deciding questions of disqualification on the ground of defection mentioned?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पैरा 2"
+        },
+        {
+          "key": "2",
+          "text": "पैरा 4"
+        },
+        {
+          "key": "3",
+          "text": "पैरा 5"
+        },
+        {
+          "key": "4",
+          "text": "पैरा 6"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Paragraph 2"
+        },
+        {
+          "key": "2",
+          "text": "Paragraph 4"
+        },
+        {
+          "key": "3",
+          "text": "Paragraph 5"
+        },
+        {
+          "key": "4",
+          "text": "Paragraph 6"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — पैरा 6",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 54",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 54, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=14",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दसवीं अनुसूची के पैरा 6 में दल-बदल के आधार पर अयोग्यता से संबंधित प्रश्नों के निर्णय का प्रावधान है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=14"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q055",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 55,
+      "question_text_hi": "निम्नलिखित में से कौन-सा मूल कर्तव्य भारतीय संविधान में अक्षरशः इस रूप में उल्लेखित नहीं है?",
+      "question_text_en": "Which of the following Fundamental Duties is not mentioned in the Indian Constitution in exactly this form?",
+      "original_question_text_en": "Which of the following Fundamental Duties is not mentioned in the Indian Constitution in exactly this form?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हमारी सामासिक संस्कृति की गौरवशाली परंपरा का महत्त्व समझना और उसका परिरक्षण करना।"
+        },
+        {
+          "key": "2",
+          "text": "सार्वजनिक संपत्ति को सुरक्षित रखना और हिंसा से दूर रहना।"
+        },
+        {
+          "key": "3",
+          "text": "विधि द्वारा स्थापित नियमों का पालन करना।"
+        },
+        {
+          "key": "4",
+          "text": "देश की रक्षा करना और आह्वान किए जाने पर राष्ट्रीय सेवा करना।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "To value and preserve the rich heritage of our composite culture."
+        },
+        {
+          "key": "2",
+          "text": "To safeguard public property and to abjure violence."
+        },
+        {
+          "key": "3",
+          "text": "To abide by the rules established by law."
+        },
+        {
+          "key": "4",
+          "text": "To defend the country and render national service when called upon to do so."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — विधि द्वारा स्थापित नियमों का पालन करना।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 55",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 55, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=14",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अनुच्छेद 51A में सार्वजनिक संपत्ति की रक्षा, हिंसा से दूर रहने, संस्कृति के संरक्षण और देश की रक्षा जैसे कर्तव्य दिए गए हैं। ‘विधि द्वारा स्थापित नियमों का पालन करना’ इस रूप में सूचीबद्ध मूल कर्तव्य नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=14"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q056",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 56,
+      "question_text_hi": "‘पंचशील’ के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following statements is not correct regarding Panchsheel?",
+      "original_question_text_en": "Which of the following statements is not correct regarding Panchsheel?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एक-दूसरे की प्रादेशिक अखंडता और संप्रभुता का पारस्परिक सम्मान।"
+        },
+        {
+          "key": "2",
+          "text": "पारस्परिक अनाक्रमण।"
+        },
+        {
+          "key": "3",
+          "text": "दोनों राष्ट्रों द्वारा सामूहिक सुरक्षा की अवधारणा स्वीकार करना।"
+        },
+        {
+          "key": "4",
+          "text": "एक-दूसरे के आंतरिक मामलों में पारस्परिक हस्तक्षेप न करना।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mutual respect for each other's territorial integrity and sovereignty."
+        },
+        {
+          "key": "2",
+          "text": "Mutual non-aggression."
+        },
+        {
+          "key": "3",
+          "text": "Acceptance of the concept of collective security by both nations."
+        },
+        {
+          "key": "4",
+          "text": "Mutual non-interference in each other's internal affairs."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — दोनों राष्ट्रों द्वारा सामूहिक सुरक्षा की अवधारणा स्वीकार करना।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; FINAL_KEY_OPTION_CARRIED_FROM_PRE-EXISTING_SR34_TRACKER; DIRECT_FINAL_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "TESSERACT_OCR_RECONCILED_FOR_REVIEW_DRAFT; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RETAINED_FROM_EXISTING_TRACKER; DIRECT_KEY_PDF_AND_ORIGINAL_PAGE_IMAGE_RECHECK_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 56",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 56, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=14",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "पंचशील के सिद्धांतों में संप्रभुता एवं प्रादेशिक अखंडता का सम्मान, अनाक्रमण और आंतरिक मामलों में हस्तक्षेप न करना शामिल हैं। सामूहिक सुरक्षा की स्वीकृति पंचशील का मूल सिद्धांत नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=14"
+      ]
+    }
+  ]
+}
