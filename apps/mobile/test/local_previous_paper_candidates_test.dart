@@ -4080,6 +4080,19 @@ void main() {
     expect(sr34.any((item) => item.questionNumber == 37), isFalse);
     expect(sr34.any((item) => item.questionNumber == 51), isFalse);
     expect(sr34.any((item) => item.questionNumber == 57), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 9), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 10), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 11), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 14), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 16), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 18), isFalse);
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['deferred_question_numbers'], isEmpty);
+    expect(raw['skipped_question_numbers'], <int>[9, 10, 11, 14, 16, 18, 37, 51, 57]);
+    final manifest = raw['source_manifest'] as Map<String, dynamic>;
+    expect(manifest['final_key_match'], 'ALL_25_CANDIDATE_OPTIONS_MATCH_OFFICIAL_RPSC_FINAL_KEY_TEXT');
   });
 
 
