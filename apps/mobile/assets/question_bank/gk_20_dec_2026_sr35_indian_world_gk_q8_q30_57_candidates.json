@@ -1,0 +1,2266 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-26",
+  "description": "SR-35 Indian/World GK and Constitution stage-2 candidates. Includes question 8 and Q30-Q57 except Q33; 28 review-only candidates. Q9 held because its option text is OCR-corrupted; Q33 held because matching-code options are OCR-corrupted.",
+  "candidate_count": 28,
+  "source_question_count": 30,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "source_manifest": {
+    "source_id": "SR-35",
+    "file_name": "35. gk.pdf",
+    "path": "docs/sources/35. gk.pdf",
+    "sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+    "pdf_pages": 24,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-07-30",
+    "paper_name": "GK (Group - A)",
+    "booklet_code": "STA-22",
+    "paper_code": "OA",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+    "official_final_key_text_source": "RPSC official indexed PDF, opened 2026-12-26, published 29-02-2024",
+    "final_key_reconciled_question_numbers": [
+      8,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "source_page_image_visual_qa": "PENDING_ORIGINAL_PDF_PAGE_IMAGE_ACCESS",
+    "independent_reviewer_approval": "NOT_OBTAINED"
+  },
+  "deferred_priority_stage_2_question_numbers": [
+    9,
+    33
+  ],
+  "skipped_question_numbers": [
+    9,
+    33
+  ],
+  "skipped_details": [
+    {
+      "question_number": 9,
+      "pdf_page": 3,
+      "reason": "The amendment-number answer may be identified from the official key, but the first/other option texts are damaged and OCR renders inconsistent amendment numbers. Four-option transcription is not reliable."
+    },
+    {
+      "question_number": 33,
+      "pdf_page": 8,
+      "reason": "Ocean-to-marginal-sea matching codes are corrupted across OCR lines; the four code options cannot be confidently reconstructed from the accessible text."
+    }
+  ],
+  "note": "Added 28 review-only candidates: Q8, Q30-Q32 and Q34-Q57. All answer option numbers match the RPSC official final answer-key text (published 29-02-2024). Q9 and Q33 remain held because source OCR does not preserve complete four-option sets. Question 29 was officially deleted and is not part of the stage-2 queue; the Rajasthan first-pass asset records it as excluded. All records remain NEEDS_REVIEW and are not learner-facing Previous Exam PYQs.",
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q008",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 8,
+      "question_text_hi": "भारतीय राज्य के राज्यपाल के बारे में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
+      "question_text_en": "Which one of the following statements about the Governor of an Indian State is not true?",
+      "original_question_text_english": "Which one of the following statements about the Governor of an Indian State is not true?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उनकी नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है।"
+        },
+        {
+          "key": "2",
+          "text": "वह एक से अधिक राज्यों का राज्यपाल हो सकता है।"
+        },
+        {
+          "key": "3",
+          "text": "वह पाँच वर्ष की अवधि के लिए पद पर रहता है।"
+        },
+        {
+          "key": "4",
+          "text": "यदि संबंधित राज्य की विधानमंडल उसे हटाने के लिए प्रस्ताव पारित करती है तो उसे पहले भी हटाया जा सकता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "He is appointed by the President of India."
+        },
+        {
+          "key": "2",
+          "text": "He can be Governor of more than one State."
+        },
+        {
+          "key": "3",
+          "text": "He holds office for a term of five years."
+        },
+        {
+          "key": "4",
+          "text": "He can be removed earlier if the Legislature of the concerned State passes a resolution for his removal."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — यदि संबंधित राज्य की विधानमंडल उसे हटाने के लिए प्रस्ताव पारित करती है तो उसे पहले भी हटाया जा सकता है।",
+      "explanation_hi": "राज्यपाल की नियुक्ति राष्ट्रपति करते हैं और एक व्यक्ति दो या अधिक राज्यों का राज्यपाल हो सकता है। पाँच वर्ष का कार्यकाल राष्ट्रपति के प्रसादपर्यंत होता है; राज्य विधानमंडल अपने प्रस्ताव से राज्यपाल को नहीं हटा सकती। इसलिए चौथा कथन असत्य है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 3,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 8",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 8, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=3",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=3"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q030",
+      "concept_id": "catalog.indian_environment_laws_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "पर्यावरण कानून, जलवायु एवं प्रदूषण",
+      "question_number": 30,
+      "question_text_hi": "‘पृथ्वी दिवस’ कब मनाया जाता है?",
+      "question_text_en": "Earth Day is celebrated on:",
+      "original_question_text_english": "Earth Day is celebrated on:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "22 अप्रैल"
+        },
+        {
+          "key": "2",
+          "text": "8 अप्रैल"
+        },
+        {
+          "key": "3",
+          "text": "28 मई"
+        },
+        {
+          "key": "4",
+          "text": "2 फरवरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "22 April"
+        },
+        {
+          "key": "2",
+          "text": "8 April"
+        },
+        {
+          "key": "3",
+          "text": "28 May"
+        },
+        {
+          "key": "4",
+          "text": "2 February"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 22 अप्रैल",
+      "explanation_hi": "विश्व पृथ्वी दिवस प्रतिवर्ष 22 अप्रैल को पर्यावरण संरक्षण और पृथ्वी के प्रति जागरूकता बढ़ाने के लिए मनाया जाता है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 30",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 30, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q031",
+      "concept_id": "catalog.indian_geography_population",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "जनसंख्या एवं जनगणना",
+      "question_number": 31,
+      "question_text_hi": "निम्नलिखित में से किस देश का जनसंख्या घनत्व सबसे कम है?",
+      "question_text_en": "Which among the following countries recorded the lowest population density?",
+      "original_question_text_english": "Which among the following countries recorded the lowest population density?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ऑस्ट्रेलिया"
+        },
+        {
+          "key": "2",
+          "text": "रूस"
+        },
+        {
+          "key": "3",
+          "text": "यूक्रेन"
+        },
+        {
+          "key": "4",
+          "text": "सिएरा लियोन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Australia"
+        },
+        {
+          "key": "2",
+          "text": "Russia"
+        },
+        {
+          "key": "3",
+          "text": "Ukraine"
+        },
+        {
+          "key": "4",
+          "text": "Sierra Leone"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ऑस्ट्रेलिया",
+      "explanation_hi": "दिए गए विकल्पों में ऑस्ट्रेलिया का जनसंख्या घनत्व सबसे कम है। यह प्रश्न कुल जनसंख्या नहीं, प्रति इकाई क्षेत्रफल जनसंख्या की तुलना करता है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 31",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 31, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q032",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 32,
+      "question_text_hi": "विश्व युवा रिपोर्ट 2005 के अनुसार, निम्नलिखित में से कौन-सा वैश्वीकरण का युवाओं के जीवन पर प्रभाव नहीं है?",
+      "question_text_en": "As per the World Youth Report 2005, which of the following is not an effect of globalisation on the lives of young people?",
+      "original_question_text_english": "As per the World Youth Report 2005, which of the following is not an effect of globalisation on the lives of young people?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रवास"
+        },
+        {
+          "key": "2",
+          "text": "युवा संस्कृति"
+        },
+        {
+          "key": "3",
+          "text": "वैश्विक नागरिकता"
+        },
+        {
+          "key": "4",
+          "text": "वस्तुओं की सर्वसुलभ उपलब्धता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Migration"
+        },
+        {
+          "key": "2",
+          "text": "Youth culture"
+        },
+        {
+          "key": "3",
+          "text": "Global citizenship"
+        },
+        {
+          "key": "4",
+          "text": "Easy availability of goods"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वस्तुओं की सर्वसुलभ उपलब्धता",
+      "explanation_hi": "प्रवास, युवा संस्कृति और वैश्विक नागरिकता वैश्वीकरण के युवाओं पर पहचाने गए सामाजिक प्रभाव हैं। वस्तुओं की सर्वसुलभ उपलब्धता इस प्रश्न में दिए गए युवा-जीवन के प्रभावों की सूची का हिस्सा नहीं है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 32",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 32, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q034",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 34,
+      "question_text_hi": "नर्मदा और ताप्ती की घाटियों के मध्य कौन-सी पर्वत श्रेणी स्थित है?",
+      "question_text_en": "Which range lies between the valleys of the Narmada and Tapi?",
+      "original_question_text_english": "Which range lies between the valleys of the Narmada and Tapi?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रायलसीमा"
+        },
+        {
+          "key": "2",
+          "text": "सह्याद्रि"
+        },
+        {
+          "key": "3",
+          "text": "विंध्य"
+        },
+        {
+          "key": "4",
+          "text": "सतपुड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rayalaseema"
+        },
+        {
+          "key": "2",
+          "text": "Sahyadri"
+        },
+        {
+          "key": "3",
+          "text": "Vindhyan"
+        },
+        {
+          "key": "4",
+          "text": "Satpura"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — सतपुड़ा",
+      "explanation_hi": "नर्मदा घाटी के दक्षिण में सतपुड़ा श्रेणी स्थित है और ताप्ती घाटी इसके दक्षिण में पड़ती है। इसलिए दोनों घाटियों के मध्य सतपुड़ा श्रेणी उत्तर सही है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 34",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 34, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q035",
+      "concept_id": "catalog.indian_environment_biodiversity",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं जैव-विविधता",
+      "canonical_subtopic": "वन, जैव-विविधता एवं संरक्षण",
+      "question_number": 35,
+      "question_text_hi": "अंडमान और निकोबार द्वीपसमूह में अधिकांशतः किस प्रकार के वन पाए जाते हैं?",
+      "question_text_en": "Which type of forest is largely found in the Andaman and Nicobar Islands?",
+      "original_question_text_english": "Which type of forest is largely found in the Andaman and Nicobar Islands?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उष्णकटिबंधीय शुष्क पर्णपाती वन"
+        },
+        {
+          "key": "2",
+          "text": "आर्द्र शीतोष्ण वन"
+        },
+        {
+          "key": "3",
+          "text": "नम उष्णकटिबंधीय पर्णपाती वन"
+        },
+        {
+          "key": "4",
+          "text": "उष्णकटिबंधीय सदाबहार वन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tropical dry deciduous forest"
+        },
+        {
+          "key": "2",
+          "text": "Wet temperate forest"
+        },
+        {
+          "key": "3",
+          "text": "Moist tropical deciduous forest"
+        },
+        {
+          "key": "4",
+          "text": "Tropical evergreen forest"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — उष्णकटिबंधीय सदाबहार वन",
+      "explanation_hi": "अंडमान और निकोबार की गर्म एवं आर्द्र समुद्री जलवायु में उष्णकटिबंधीय सदाबहार तथा अर्ध-सदाबहार वन पाए जाते हैं। दिए गए विकल्पों में सदाबहार वन सही है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 35",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 35, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q036",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 36,
+      "question_text_hi": "निम्नलिखित में से गलत युग्म चुनिए।",
+      "question_text_en": "Select the incorrect pair.",
+      "original_question_text_english": "Select the incorrect pair.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नाहरकटिया — गैस"
+        },
+        {
+          "key": "2",
+          "text": "झरिया — कोयला"
+        },
+        {
+          "key": "3",
+          "text": "अलीबेट — तेल"
+        },
+        {
+          "key": "4",
+          "text": "मोरान–हुग्रीजन — कोयला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Naharkatiya — Gas"
+        },
+        {
+          "key": "2",
+          "text": "Jharia — Coal"
+        },
+        {
+          "key": "3",
+          "text": "Aliabet — Oil"
+        },
+        {
+          "key": "4",
+          "text": "Moran–Hugrijan — Coal"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मोरान–हुग्रीजन — कोयला",
+      "explanation_hi": "नाहरकटिया गैस/तेल क्षेत्र, झरिया कोयला क्षेत्र और अलीबेट तेल क्षेत्र से संबंधित हैं। मोरान–हुग्रीजन कोयला क्षेत्र नहीं है; इसलिए चौथा युग्म गलत है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 36",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 36, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q037",
+      "concept_id": "catalog.indian_geography_rivers_climate",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "नदियाँ, जलवायु एवं मौसम",
+      "question_number": 37,
+      "question_text_hi": "मानसूनी वर्षा में क्षेत्रीय भिन्नता किस कार्य में सहायक होती है?",
+      "question_text_en": "Regional variation in monsoon rainfall helps in:",
+      "original_question_text_english": "Regional variation in monsoon rainfall helps in:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विभिन्न प्रकार की फसलें उगाने में"
+        },
+        {
+          "key": "2",
+          "text": "तापमान बढ़ाने में"
+        },
+        {
+          "key": "3",
+          "text": "भूमि की क्षमता बढ़ाने में"
+        },
+        {
+          "key": "4",
+          "text": "सूखा शमन में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Growing various types of crops"
+        },
+        {
+          "key": "2",
+          "text": "Increasing temperature"
+        },
+        {
+          "key": "3",
+          "text": "Increasing land capability"
+        },
+        {
+          "key": "4",
+          "text": "Drought mitigation"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — विभिन्न प्रकार की फसलें उगाने में",
+      "explanation_hi": "विभिन्न क्षेत्रों में वर्षा की मात्रा और समय अलग होने से अलग-अलग फसल-पद्धतियाँ विकसित होती हैं। इसलिए मानसूनी वर्षा की क्षेत्रीय भिन्नता विभिन्न प्रकार की फसलें उगाने में सहायक है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 37",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 37, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q038",
+      "concept_id": "catalog.indian_geography_physical",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
+      "canonical_subtopic": "भौतिक भूगोल, पर्वत एवं तटीय स्थलरूप",
+      "question_number": 38,
+      "question_text_hi": "कोंकण, कन्नड़ (कनारा) और मालाबार किस भौगोलिक प्रदेश के उप-प्रदेश हैं?",
+      "question_text_en": "Konkan, Kanara and Malabar are sub-regions of:",
+      "original_question_text_english": "Konkan, Kanara and Malabar are sub-regions of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पश्चिमी घाट"
+        },
+        {
+          "key": "2",
+          "text": "पूर्वी तटीय मैदान"
+        },
+        {
+          "key": "3",
+          "text": "गुजरात तटीय मैदान"
+        },
+        {
+          "key": "4",
+          "text": "पश्चिमी तटीय मैदान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Western Ghats"
+        },
+        {
+          "key": "2",
+          "text": "East Coastal Plain"
+        },
+        {
+          "key": "3",
+          "text": "Gujarat Coastal Plain"
+        },
+        {
+          "key": "4",
+          "text": "West Coastal Plain"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — पश्चिमी तटीय मैदान",
+      "explanation_hi": "कोंकण, कनारा और मालाबार भारत के पश्चिमी तटीय मैदान के प्रमुख उप-प्रदेश हैं।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 38",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 38, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q039",
+      "concept_id": "catalog.indian_economy_agriculture",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "कृषि, फसल एवं ग्रामीण योजनाएँ",
+      "question_number": 39,
+      "question_text_hi": "किस केंद्रीय बजट में सरकार ने घोषणा की कि किसानों को उनकी उत्पादन लागत से कम-से-कम डेढ़ गुना न्यूनतम समर्थन मूल्य दिया जाएगा?",
+      "question_text_en": "In which Union Budget did the Government announce that farmers in India would be given an MSP of at least one and a half times the cost of production?",
+      "original_question_text_english": "In which Union Budget did the Government announce that farmers in India would be given an MSP of at least one and a half times the cost of production?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केंद्रीय बजट 2018–19"
+        },
+        {
+          "key": "2",
+          "text": "केंद्रीय बजट 2019–20"
+        },
+        {
+          "key": "3",
+          "text": "केंद्रीय बजट 2020–21"
+        },
+        {
+          "key": "4",
+          "text": "केंद्रीय बजट 2021–22"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Union Budget 2018–19"
+        },
+        {
+          "key": "2",
+          "text": "Union Budget 2019–20"
+        },
+        {
+          "key": "3",
+          "text": "Union Budget 2020–21"
+        },
+        {
+          "key": "4",
+          "text": "Union Budget 2021–22"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केंद्रीय बजट 2018–19",
+      "explanation_hi": "केंद्रीय बजट 2018–19 में खरीफ फसलों के लिए उत्पादन लागत के कम-से-कम 1.5 गुना MSP देने की नीति की घोषणा की गई थी।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 39",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 39, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q040",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 40,
+      "question_text_hi": "भारत में भारतीय निर्यातकों और बैंकों को निर्यात ऋण बीमा सेवाएँ कौन-सी संस्था प्रदान करती है?",
+      "question_text_en": "Which institution provides export credit insurance services to Indian exporters and banks in India?",
+      "original_question_text_english": "Which institution provides export credit insurance services to Indian exporters and banks in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "निर्यात ऋण गारंटी निगम (ECGC)"
+        },
+        {
+          "key": "2",
+          "text": "निर्यात ऋण बीमा निगम"
+        },
+        {
+          "key": "3",
+          "text": "भारतीय विदेश व्यापार संस्थान"
+        },
+        {
+          "key": "4",
+          "text": "वाणिज्य मंत्रालय का विदेश व्यापार विभाग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Export Credit Guarantee Corporation (ECGC)"
+        },
+        {
+          "key": "2",
+          "text": "Export Credit Insurance Corporation"
+        },
+        {
+          "key": "3",
+          "text": "Indian Institute of Foreign Trade"
+        },
+        {
+          "key": "4",
+          "text": "Foreign Trade Department of the Ministry of Commerce"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — निर्यात ऋण गारंटी निगम (ECGC)",
+      "explanation_hi": "एक्सपोर्ट क्रेडिट गारंटी कॉरपोरेशन (ECGC) निर्यातकों और बैंकों को निर्यात ऋण जोखिम के विरुद्ध बीमा/गारंटी सेवाएँ देता है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 40",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 40, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q041",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 41,
+      "question_text_hi": "राष्ट्रीय रसद नीति, 2022 के लक्ष्यों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: (A) वर्ष 2030 तक भारत में लॉजिस्टिक्स लागत को घटाकर वैश्विक मानकों के निकट लाना। (B) वर्ष 2030 तक लॉजिस्टिक्स परफॉर्मेंस इंडेक्स में भारत को शीर्ष 25 देशों में लाना। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the following statements regarding the targets of the National Logistics Policy 2022: (A) Reducing logistics costs in India to levels comparable to global benchmarks by 2030. (B) To place India among the top 25 countries in the Logistics Performance Index by 2030. Choose the correct option.",
+      "original_question_text_english": "Consider the following statements regarding the targets of the National Logistics Policy 2022: (A) Reducing logistics costs in India to levels comparable to global benchmarks by 2030. (B) To place India among the top 25 countries in the Logistics Performance Index by 2030. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन (A) सही है।"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन (B) सही है।"
+        },
+        {
+          "key": "3",
+          "text": "कथन (A) और (B) दोनों सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "न तो कथन (A), न ही कथन (B) सही है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Statement (A) is correct."
+        },
+        {
+          "key": "2",
+          "text": "Statement (B) is correct."
+        },
+        {
+          "key": "3",
+          "text": "Both statements (A) and (B) are correct."
+        },
+        {
+          "key": "4",
+          "text": "Neither statement (A) nor statement (B) is correct."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कथन (A) और (B) दोनों सही हैं।",
+      "explanation_hi": "राष्ट्रीय रसद नीति का लक्ष्य लॉजिस्टिक्स लागत को वैश्विक मानकों के निकट लाना और भारत की लॉजिस्टिक्स प्रदर्शन रैंकिंग सुधारना है। प्रश्न में दिए गए दोनों लक्ष्य सही हैं।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 41",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 41, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q042",
+      "concept_id": "catalog.indian_economy_industry_trade",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "उद्योग, व्यापार एवं निर्यात",
+      "question_number": 42,
+      "question_text_hi": "भारत में सूक्ष्म, लघु और मध्यम उद्यमों के कागजरहित तथा शून्य लागत पंजीकरण के लिए कौन-सा पोर्टल शुरू किया गया है?",
+      "question_text_en": "Which portal was launched in India for paperless and zero-cost registration of micro, small and medium enterprises?",
+      "original_question_text_english": "Which portal was launched in India for paperless and zero-cost registration of micro, small and medium enterprises?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "समाधान पोर्टल"
+        },
+        {
+          "key": "2",
+          "text": "उद्यम पोर्टल"
+        },
+        {
+          "key": "3",
+          "text": "चैंपियन्स पोर्टल"
+        },
+        {
+          "key": "4",
+          "text": "रेम्प पोर्टल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Samadhan Portal"
+        },
+        {
+          "key": "2",
+          "text": "Udyam Portal"
+        },
+        {
+          "key": "3",
+          "text": "CHAMPIONS Portal"
+        },
+        {
+          "key": "4",
+          "text": "RAMP Portal"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — उद्यम पोर्टल",
+      "explanation_hi": "उद्यम पंजीकरण पोर्टल सूक्ष्म, लघु और मध्यम उद्यमों के लिए ऑनलाइन, कागजरहित और निःशुल्क पंजीकरण की सुविधा देता है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 42",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 42, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q043",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 43,
+      "question_text_hi": "भारत शासन अधिनियम, 1935 के अंतर्गत प्रस्तावित संघ में अवशिष्ट शक्तियाँ किसे दी गई थीं?",
+      "question_text_en": "In the Federation under the Government of India Act, 1935, residuary powers were given to the:",
+      "original_question_text_english": "In the Federation under the Government of India Act, 1935, residuary powers were given to the:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रांतीय विधानमंडल"
+        },
+        {
+          "key": "2",
+          "text": "प्रांतीय गवर्नर"
+        },
+        {
+          "key": "3",
+          "text": "गवर्नर-जनरल"
+        },
+        {
+          "key": "4",
+          "text": "संघीय विधायिका"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Provincial Legislature"
+        },
+        {
+          "key": "2",
+          "text": "Provincial Governor"
+        },
+        {
+          "key": "3",
+          "text": "Governor-General"
+        },
+        {
+          "key": "4",
+          "text": "Federal Legislature"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — गवर्नर-जनरल",
+      "explanation_hi": "भारत शासन अधिनियम, 1935 की संघीय योजना में अवशिष्ट शक्तियाँ गवर्नर-जनरल को देने का प्रावधान था।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 43",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 43, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q044",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 44,
+      "question_text_hi": "भारत शासन अधिनियम, 1919 के अंतर्गत भारतीय जनसंख्या के किस वर्ग को मताधिकार दिया गया था?",
+      "question_text_en": "Which section of the Indian population was given the right to vote under the Government of India Act, 1919?",
+      "original_question_text_english": "Which section of the Indian population was given the right to vote under the Government of India Act, 1919?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारत के सभी नागरिकों को"
+        },
+        {
+          "key": "2",
+          "text": "भारत में रहने वाले केवल ब्रिटिश नागरिकों को"
+        },
+        {
+          "key": "3",
+          "text": "निश्चित संपत्ति और शैक्षिक योग्यताएँ पूरी करने वाले पुरुषों को"
+        },
+        {
+          "key": "4",
+          "text": "निश्चित संपत्ति और शैक्षिक योग्यताएँ पूरी करने वाली महिलाओं को"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "All citizens of India"
+        },
+        {
+          "key": "2",
+          "text": "Only British citizens living in India"
+        },
+        {
+          "key": "3",
+          "text": "Only men meeting certain property and educational qualifications"
+        },
+        {
+          "key": "4",
+          "text": "Only women meeting certain property and educational qualifications"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — निश्चित संपत्ति और शैक्षिक योग्यताएँ पूरी करने वाले पुरुषों को",
+      "explanation_hi": "भारत शासन अधिनियम, 1919 के तहत मताधिकार सार्वभौमिक नहीं था। इसे सीमित संपत्ति, कर एवं शैक्षिक योग्यताओं के आधार पर कुछ पुरुषों तक सीमित रखा गया था।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 44",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 44, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q045",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 45,
+      "question_text_hi": "भारत में प्रेस की स्वतंत्रता किस रूप में मान्य है?",
+      "question_text_en": "Freedom of the Press in India is:",
+      "original_question_text_english": "Freedom of the Press in India is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संविधान में अलग से स्पष्ट रूप से दी गई है।"
+        },
+        {
+          "key": "2",
+          "text": "अभिव्यक्ति की स्वतंत्रता के अधिकार में निहित है।"
+        },
+        {
+          "key": "3",
+          "text": "संसद के अधिनियमों के अंतर्गत ही उपलब्ध है।"
+        },
+        {
+          "key": "4",
+          "text": "कार्यकारी आदेशों के अंतर्गत उपलब्ध है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Specifically provided in the Constitution."
+        },
+        {
+          "key": "2",
+          "text": "Implied in the right to freedom of expression."
+        },
+        {
+          "key": "3",
+          "text": "Available under Acts of Parliament."
+        },
+        {
+          "key": "4",
+          "text": "Available under Executive orders."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अभिव्यक्ति की स्वतंत्रता के अधिकार में निहित है।",
+      "explanation_hi": "भारतीय संविधान में प्रेस की स्वतंत्रता के लिए अलग अनुच्छेद नहीं है; इसे अनुच्छेद 19(1)(a) के अभिव्यक्ति एवं विचार की स्वतंत्रता के अधिकार का हिस्सा माना गया है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 45",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 45, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q046",
+      "concept_id": "catalog.indian_economy_statistics_index_numbers",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
+      "canonical_subtopic": "मूल्य सूचकांक एवं क्रय शक्ति",
+      "question_number": 46,
+      "question_text_hi": "भारतीय राज्यों और केंद्रशासित प्रदेशों के लिए ‘निर्यात तत्परता सूचकांक’ (Export Preparedness Index) कौन तैयार करता है?",
+      "question_text_en": "Who prepares the Export Preparedness Index for Indian States and Union Territories?",
+      "original_question_text_english": "Who prepares the Export Preparedness Index for Indian States and Union Territories?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विदेश मंत्रालय"
+        },
+        {
+          "key": "2",
+          "text": "वाणिज्य एवं उद्योग मंत्रालय"
+        },
+        {
+          "key": "3",
+          "text": "भारत सरकार का वित्त आयोग"
+        },
+        {
+          "key": "4",
+          "text": "नीति आयोग एवं प्रतिस्पर्धात्मकता संस्थान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ministry of External Affairs"
+        },
+        {
+          "key": "2",
+          "text": "Ministry of Commerce and Industry"
+        },
+        {
+          "key": "3",
+          "text": "Finance Commission, Government of India"
+        },
+        {
+          "key": "4",
+          "text": "NITI Aayog and the Institute of Competitiveness"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — नीति आयोग एवं प्रतिस्पर्धात्मकता संस्थान",
+      "explanation_hi": "निर्यात तत्परता सूचकांक नीति आयोग और प्रतिस्पर्धात्मकता संस्थान द्वारा तैयार किया जाता है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 46",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 46, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q047",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 47,
+      "question_text_hi": "संविधान सभा में निर्णय सामान्यतः किस आधार पर लिए गए थे?",
+      "question_text_en": "On which of the following bases were decisions taken in the Constituent Assembly?",
+      "original_question_text_english": "On which of the following bases were decisions taken in the Constituent Assembly?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सर्वसम्मति से"
+        },
+        {
+          "key": "2",
+          "text": "बहुमत से"
+        },
+        {
+          "key": "3",
+          "text": "सहमति और समायोजन से"
+        },
+        {
+          "key": "4",
+          "text": "अल्पमत से"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Unanimously"
+        },
+        {
+          "key": "2",
+          "text": "By majority"
+        },
+        {
+          "key": "3",
+          "text": "By consent and accommodation"
+        },
+        {
+          "key": "4",
+          "text": "By minority"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सहमति और समायोजन से",
+      "explanation_hi": "संविधान सभा ने विभिन्न मतों और हितों के बीच संवाद, सहमति और समायोजन के आधार पर निर्णय लेने का प्रयास किया।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 47",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 47, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q048",
+      "concept_id": "catalog.indian_polity_judiciary",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "न्यायपालिका एवं न्यायिक प्रक्रिया",
+      "question_number": 48,
+      "question_text_hi": "किस मामले में सर्वोच्च न्यायालय ने माना कि संविधान संशोधन भी अनुच्छेद 13 के अर्थ में ‘विधि’ है और मौलिक अधिकारों से असंगत होने पर शून्य हो सकता है?",
+      "question_text_en": "In which case did the Supreme Court hold that a Constitutional Amendment is also a law under Article 13 and can be declared void if inconsistent with Fundamental Rights?",
+      "original_question_text_english": "In which case did the Supreme Court hold that a Constitutional Amendment is also a law under Article 13 and can be declared void if inconsistent with Fundamental Rights?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गोलकनाथ मामला"
+        },
+        {
+          "key": "2",
+          "text": "केशवानंद भारती मामला"
+        },
+        {
+          "key": "3",
+          "text": "मिनर्वा मिल्स मामला"
+        },
+        {
+          "key": "4",
+          "text": "मेनका गांधी मामला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Golaknath case"
+        },
+        {
+          "key": "2",
+          "text": "Kesavananda Bharati case"
+        },
+        {
+          "key": "3",
+          "text": "Minerva Mills case"
+        },
+        {
+          "key": "4",
+          "text": "Maneka Gandhi case"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — गोलकनाथ मामला",
+      "explanation_hi": "गोलकनाथ बनाम पंजाब राज्य (1967) में सर्वोच्च न्यायालय ने माना कि संविधान संशोधन अनुच्छेद 13 के अर्थ में विधि है और मौलिक अधिकारों को सीमित नहीं कर सकता। बाद में केशवानंद भारती निर्णय ने संसद की संशोधन शक्ति पर मूल संरचना की सीमा स्पष्ट की।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 48",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 48, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q049",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 49,
+      "question_text_hi": "भारतीय संविधान का कौन-सा भाग राज्य के नीति-निदेशक तत्वों से संबंधित है?",
+      "question_text_en": "Which part of the Indian Constitution deals with the Directive Principles of State Policy?",
+      "original_question_text_english": "Which part of the Indian Constitution deals with the Directive Principles of State Policy?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भाग III"
+        },
+        {
+          "key": "2",
+          "text": "भाग I"
+        },
+        {
+          "key": "3",
+          "text": "भाग V"
+        },
+        {
+          "key": "4",
+          "text": "भाग IV"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Part III"
+        },
+        {
+          "key": "2",
+          "text": "Part I"
+        },
+        {
+          "key": "3",
+          "text": "Part V"
+        },
+        {
+          "key": "4",
+          "text": "Part IV"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — भाग IV",
+      "explanation_hi": "राज्य के नीति-निदेशक तत्व भारतीय संविधान के भाग IV (अनुच्छेद 36 से 51) में दिए गए हैं।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 49",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 49, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q050",
+      "concept_id": "catalog.indian_polity_constitutional_bodies",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संवैधानिक संस्थाएँ एवं निर्वाचन",
+      "question_number": 50,
+      "question_text_hi": "भारत में राष्ट्रपति के निर्वाचन के लिए कौन-सी पद्धति अपनाई गई है?",
+      "question_text_en": "Which method has been adopted for the election of the President in India?",
+      "original_question_text_english": "Which method has been adopted for the election of the President in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रत्यक्ष निर्वाचन"
+        },
+        {
+          "key": "2",
+          "text": "अप्रत्यक्ष निर्वाचन"
+        },
+        {
+          "key": "3",
+          "text": "मनोनयन"
+        },
+        {
+          "key": "4",
+          "text": "वंशानुगत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Direct election"
+        },
+        {
+          "key": "2",
+          "text": "Indirect election"
+        },
+        {
+          "key": "3",
+          "text": "Nomination"
+        },
+        {
+          "key": "4",
+          "text": "Hereditary succession"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अप्रत्यक्ष निर्वाचन",
+      "explanation_hi": "भारत के राष्ट्रपति का निर्वाचन निर्वाचक मंडल द्वारा अप्रत्यक्ष रूप से किया जाता है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 50",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 50, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q051",
+      "concept_id": "catalog.indian_polity_constitution",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संविधान एवं संवैधानिक प्रावधान",
+      "question_number": 51,
+      "question_text_hi": "संविधान सभा के सदस्यों को प्रत्यक्ष रूप से किसने निर्वाचित किया था?",
+      "question_text_en": "Who directly elected the members of the Constituent Assembly?",
+      "original_question_text_english": "Who directly elected the members of the Constituent Assembly?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रांतों की जनता ने"
+        },
+        {
+          "key": "2",
+          "text": "प्रांतों की विधानसभाओं ने"
+        },
+        {
+          "key": "3",
+          "text": "संघीय विधायिका ने"
+        },
+        {
+          "key": "4",
+          "text": "प्रांतीय और संघीय दोनों विधायिकाओं ने"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The people of the provinces"
+        },
+        {
+          "key": "2",
+          "text": "The provincial Legislative Assemblies"
+        },
+        {
+          "key": "3",
+          "text": "The Federal Legislature"
+        },
+        {
+          "key": "4",
+          "text": "Both Provincial and Federal Legislatures"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रांतों की विधानसभाओं ने",
+      "explanation_hi": "संविधान सभा के प्रांतीय प्रतिनिधियों का निर्वाचन प्रांतीय विधानसभाओं के निर्वाचित सदस्यों ने अप्रत्यक्ष रूप से किया था; जनता ने सीधे संविधान सभा को नहीं चुना था।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 51",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 51, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q052",
+      "concept_id": "catalog.indian_polity_constitutional_bodies",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संवैधानिक संस्थाएँ एवं निर्वाचन",
+      "question_number": 52,
+      "question_text_hi": "वर्ष 2009 के आम चुनावों में राष्ट्रीय राजनीतिक दलों के प्रत्याशी कुल कितनी सीटों पर विजयी हुए थे?",
+      "question_text_en": "In the General Elections of 2009, how many seats were won by candidates of National Political Parties?",
+      "original_question_text_english": "In the General Elections of 2009, how many seats were won by candidates of National Political Parties?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "405"
+        },
+        {
+          "key": "2",
+          "text": "272"
+        },
+        {
+          "key": "3",
+          "text": "342"
+        },
+        {
+          "key": "4",
+          "text": "397"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "405"
+        },
+        {
+          "key": "2",
+          "text": "272"
+        },
+        {
+          "key": "3",
+          "text": "342"
+        },
+        {
+          "key": "4",
+          "text": "397"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 397",
+      "explanation_hi": "इस प्रश्न के लिए RPSC की अंतिम उत्तर-कुंजी में चौथा विकल्प दिया गया है, अर्थात 397 सीटें।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 52",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 52, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q053",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 53,
+      "question_text_hi": "CII और FICCI किस प्रकार के संगठन माने जाते हैं?",
+      "question_text_en": "CII and FICCI are:",
+      "original_question_text_english": "CII and FICCI are:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दबाव समूह"
+        },
+        {
+          "key": "2",
+          "text": "राजनीतिक दल"
+        },
+        {
+          "key": "3",
+          "text": "परमाणु संधि"
+        },
+        {
+          "key": "4",
+          "text": "आतंकवादी संगठन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pressure groups"
+        },
+        {
+          "key": "2",
+          "text": "Political parties"
+        },
+        {
+          "key": "3",
+          "text": "Nuclear treaty"
+        },
+        {
+          "key": "4",
+          "text": "Terrorist organizations"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — दबाव समूह",
+      "explanation_hi": "CII और FICCI उद्योग एवं व्यापार क्षेत्र के संगठन हैं, जो नीतिगत विषयों पर सरकार के सामने अपने सदस्यों के हित रखते हैं। इस दृष्टि से इन्हें दबाव समूह माना जाता है।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 53",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 53, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q054",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 54,
+      "question_text_hi": "भारत और चीन के बीच पंचशील समझौते पर किस ऐतिहासिक दिन हस्ताक्षर हुए थे?",
+      "question_text_en": "On which historic date was the Panchsheel Agreement signed between India and China?",
+      "original_question_text_english": "On which historic date was the Panchsheel Agreement signed between India and China?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "26 अप्रैल 1954"
+        },
+        {
+          "key": "2",
+          "text": "27 अप्रैल 1954"
+        },
+        {
+          "key": "3",
+          "text": "29 अप्रैल 1954"
+        },
+        {
+          "key": "4",
+          "text": "30 अप्रैल 1954"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "26 April 1954"
+        },
+        {
+          "key": "2",
+          "text": "27 April 1954"
+        },
+        {
+          "key": "3",
+          "text": "29 April 1954"
+        },
+        {
+          "key": "4",
+          "text": "30 April 1954"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 29 अप्रैल 1954",
+      "explanation_hi": "भारत-चीन पंचशील समझौते से जुड़े समझौते पर 29 अप्रैल 1954 को हस्ताक्षर हुए थे।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 54",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 54, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q055",
+      "concept_id": "catalog.indian_history_modern_national_movement",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत का इतिहास एवं राष्ट्रीय आंदोलन",
+      "canonical_subtopic": "आधुनिक भारत एवं राष्ट्रीय आंदोलन",
+      "question_number": 55,
+      "question_text_hi": "प्रसिद्ध पुस्तक ‘Twilight in China’ किसने लिखी थी?",
+      "question_text_en": "Who wrote the famous book “Twilight in China”?",
+      "original_question_text_english": "Who wrote the famous book “Twilight in China”?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "के.पी.एस. मेनन"
+        },
+        {
+          "key": "2",
+          "text": "के.एम. पनिक्कर"
+        },
+        {
+          "key": "3",
+          "text": "जवाहरलाल नेहरू"
+        },
+        {
+          "key": "4",
+          "text": "के. नटवर सिंह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "K.P.S. Menon"
+        },
+        {
+          "key": "2",
+          "text": "K.M. Panikkar"
+        },
+        {
+          "key": "3",
+          "text": "Jawaharlal Nehru"
+        },
+        {
+          "key": "4",
+          "text": "K. Natwar Singh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — के.पी.एस. मेनन",
+      "explanation_hi": "‘Twilight in China’ के लेखक के.पी.एस. मेनन हैं।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 55",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 55, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q056",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 56,
+      "question_text_hi": "संयुक्त राष्ट्र महासभा की अध्यक्ष बनने वाली पहली महिला कौन थीं?",
+      "question_text_en": "Who was the first woman to become President of the United Nations General Assembly?",
+      "original_question_text_english": "Who was the first woman to become President of the United Nations General Assembly?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अरुणा आसफ अली"
+        },
+        {
+          "key": "2",
+          "text": "सरोजिनी नायडू"
+        },
+        {
+          "key": "3",
+          "text": "विजयलक्ष्मी पंडित"
+        },
+        {
+          "key": "4",
+          "text": "एनी बेसेंट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Aruna Asaf Ali"
+        },
+        {
+          "key": "2",
+          "text": "Sarojini Naidu"
+        },
+        {
+          "key": "3",
+          "text": "Vijaya Lakshmi Pandit"
+        },
+        {
+          "key": "4",
+          "text": "Annie Besant"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — विजयलक्ष्मी पंडित",
+      "explanation_hi": "विजयलक्ष्मी पंडित संयुक्त राष्ट्र महासभा की पहली महिला अध्यक्ष बनी थीं।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 56",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 56, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-35-Q057",
+      "concept_id": "catalog.indian_polity_constitutional_bodies",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "संवैधानिक संस्थाएँ एवं निर्वाचन",
+      "question_number": 57,
+      "question_text_hi": "लोकसभा का नेता कौन होता है?",
+      "question_text_en": "Who is the Leader of the Lok Sabha?",
+      "original_question_text_english": "Who is the Leader of the Lok Sabha?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रपति"
+        },
+        {
+          "key": "2",
+          "text": "प्रधानमंत्री"
+        },
+        {
+          "key": "3",
+          "text": "लोकसभा अध्यक्ष"
+        },
+        {
+          "key": "4",
+          "text": "उपराष्ट्रपति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "President"
+        },
+        {
+          "key": "2",
+          "text": "Prime Minister"
+        },
+        {
+          "key": "3",
+          "text": "Speaker of the Lok Sabha"
+        },
+        {
+          "key": "4",
+          "text": "Vice-President"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रधानमंत्री",
+      "explanation_hi": "सामान्य संसदीय व्यवहार में प्रधानमंत्री लोकसभा में सदन के नेता होते हैं।",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "GK (Group - A)",
+      "paper_code": "OA",
+      "booklet_code": "STA-22",
+      "language": "Hindi and English",
+      "source_sha256": "c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f",
+      "answer_key_label": "RPSC Official Final Answer Key — published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_TESSERACT_OCR; QUESTION_OPTIONS_RECONCILED_TO_SOURCE_OCR; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED_ON_2026-12-26; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29_QNO_RES_MATCHED_2026-12-26; ORIGINAL_PAGE_IMAGE_AND_EXPLANATION_REVIEW_PENDING",
+      "transcription_status": "UPLOADED_SOURCE_PDF_OCR_TRANSCRIBED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-35 | GK (Group - A) — प्रश्न 57",
+      "source_reference": "SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group - A), booklet STA-22, प्रश्न 57, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CATALOGUE_CONCEPT",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
+      ]
+    }
+  ]
+}
