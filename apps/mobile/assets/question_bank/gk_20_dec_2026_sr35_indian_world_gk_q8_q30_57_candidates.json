@@ -79,7 +79,7 @@
   "note": "Added 28 review-only candidates: Q8, Q30-Q32 and Q34-Q57. All answer option numbers match the RPSC official final answer-key text (published 29-02-2024). Q9 and Q33 remain held because source OCR does not preserve complete four-option sets. Question 29 was officially deleted and is not part of the stage-2 queue; the Rajasthan first-pass asset records it as excluded. All records remain NEEDS_REVIEW and are not learner-facing Previous Exam PYQs.",
   "items": [
     {
-      "candidate_id": "GK20DEC26-SR-35-Q008",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q008",
       "concept_id": "catalog.indian_polity_constitution",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -87,7 +87,6 @@
       "question_number": 8,
       "question_text_hi": "भारतीय राज्य के राज्यपाल के बारे में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
       "question_text_en": "Which one of the following statements about the Governor of an Indian State is not true?",
-      "original_question_text_english": "Which one of the following statements about the Governor of an Indian State is not true?",
       "options_hi": [
         {
           "key": "1",
@@ -154,10 +153,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=3"
-      ]
+      ],
+      "original_question_text_en": "Which one of the following statements about the Governor of an Indian State is not true?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q030",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q030",
       "concept_id": "catalog.indian_environment_laws_climate",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "पर्यावरण एवं जैव-विविधता",
@@ -165,7 +165,6 @@
       "question_number": 30,
       "question_text_hi": "‘पृथ्वी दिवस’ कब मनाया जाता है?",
       "question_text_en": "Earth Day is celebrated on:",
-      "original_question_text_english": "Earth Day is celebrated on:",
       "options_hi": [
         {
           "key": "1",
@@ -232,10 +231,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8"
-      ]
+      ],
+      "original_question_text_en": "Earth Day is celebrated on:"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q031",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q031",
       "concept_id": "catalog.indian_geography_population",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
@@ -243,7 +243,6 @@
       "question_number": 31,
       "question_text_hi": "निम्नलिखित में से किस देश का जनसंख्या घनत्व सबसे कम है?",
       "question_text_en": "Which among the following countries recorded the lowest population density?",
-      "original_question_text_english": "Which among the following countries recorded the lowest population density?",
       "options_hi": [
         {
           "key": "1",
@@ -310,10 +309,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8"
-      ]
+      ],
+      "original_question_text_en": "Which among the following countries recorded the lowest population density?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q032",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q032",
       "concept_id": "catalog.indian_general_studies_misc",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
@@ -321,7 +321,6 @@
       "question_number": 32,
       "question_text_hi": "विश्व युवा रिपोर्ट 2005 के अनुसार, निम्नलिखित में से कौन-सा वैश्वीकरण का युवाओं के जीवन पर प्रभाव नहीं है?",
       "question_text_en": "As per the World Youth Report 2005, which of the following is not an effect of globalisation on the lives of young people?",
-      "original_question_text_english": "As per the World Youth Report 2005, which of the following is not an effect of globalisation on the lives of young people?",
       "options_hi": [
         {
           "key": "1",
@@ -388,10 +387,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=8"
-      ]
+      ],
+      "original_question_text_en": "As per the World Youth Report 2005, which of the following is not an effect of globalisation on the lives of young people?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q034",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q034",
       "concept_id": "catalog.indian_geography_physical",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
@@ -399,7 +399,6 @@
       "question_number": 34,
       "question_text_hi": "नर्मदा और ताप्ती की घाटियों के मध्य कौन-सी पर्वत श्रेणी स्थित है?",
       "question_text_en": "Which range lies between the valleys of the Narmada and Tapi?",
-      "original_question_text_english": "Which range lies between the valleys of the Narmada and Tapi?",
       "options_hi": [
         {
           "key": "1",
@@ -466,10 +465,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
-      ]
+      ],
+      "original_question_text_en": "Which range lies between the valleys of the Narmada and Tapi?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q035",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q035",
       "concept_id": "catalog.indian_environment_biodiversity",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "पर्यावरण एवं जैव-विविधता",
@@ -477,7 +477,6 @@
       "question_number": 35,
       "question_text_hi": "अंडमान और निकोबार द्वीपसमूह में अधिकांशतः किस प्रकार के वन पाए जाते हैं?",
       "question_text_en": "Which type of forest is largely found in the Andaman and Nicobar Islands?",
-      "original_question_text_english": "Which type of forest is largely found in the Andaman and Nicobar Islands?",
       "options_hi": [
         {
           "key": "1",
@@ -544,10 +543,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
-      ]
+      ],
+      "original_question_text_en": "Which type of forest is largely found in the Andaman and Nicobar Islands?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q036",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q036",
       "concept_id": "catalog.indian_geography_physical",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
@@ -555,7 +555,6 @@
       "question_number": 36,
       "question_text_hi": "निम्नलिखित में से गलत युग्म चुनिए।",
       "question_text_en": "Select the incorrect pair.",
-      "original_question_text_english": "Select the incorrect pair.",
       "options_hi": [
         {
           "key": "1",
@@ -622,10 +621,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
-      ]
+      ],
+      "original_question_text_en": "Select the incorrect pair."
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q037",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q037",
       "concept_id": "catalog.indian_geography_rivers_climate",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
@@ -633,7 +633,6 @@
       "question_number": 37,
       "question_text_hi": "मानसूनी वर्षा में क्षेत्रीय भिन्नता किस कार्य में सहायक होती है?",
       "question_text_en": "Regional variation in monsoon rainfall helps in:",
-      "original_question_text_english": "Regional variation in monsoon rainfall helps in:",
       "options_hi": [
         {
           "key": "1",
@@ -700,10 +699,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
-      ]
+      ],
+      "original_question_text_en": "Regional variation in monsoon rainfall helps in:"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q038",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q038",
       "concept_id": "catalog.indian_geography_physical",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत का भूगोल एवं जनसंख्या",
@@ -711,7 +711,6 @@
       "question_number": 38,
       "question_text_hi": "कोंकण, कन्नड़ (कनारा) और मालाबार किस भौगोलिक प्रदेश के उप-प्रदेश हैं?",
       "question_text_en": "Konkan, Kanara and Malabar are sub-regions of:",
-      "original_question_text_english": "Konkan, Kanara and Malabar are sub-regions of:",
       "options_hi": [
         {
           "key": "1",
@@ -778,10 +777,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=9"
-      ]
+      ],
+      "original_question_text_en": "Konkan, Kanara and Malabar are sub-regions of:"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q039",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q039",
       "concept_id": "catalog.indian_economy_agriculture",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
@@ -789,7 +789,6 @@
       "question_number": 39,
       "question_text_hi": "किस केंद्रीय बजट में सरकार ने घोषणा की कि किसानों को उनकी उत्पादन लागत से कम-से-कम डेढ़ गुना न्यूनतम समर्थन मूल्य दिया जाएगा?",
       "question_text_en": "In which Union Budget did the Government announce that farmers in India would be given an MSP of at least one and a half times the cost of production?",
-      "original_question_text_english": "In which Union Budget did the Government announce that farmers in India would be given an MSP of at least one and a half times the cost of production?",
       "options_hi": [
         {
           "key": "1",
@@ -856,10 +855,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
-      ]
+      ],
+      "original_question_text_en": "In which Union Budget did the Government announce that farmers in India would be given an MSP of at least one and a half times the cost of production?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q040",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q040",
       "concept_id": "catalog.indian_economy_industry_trade",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
@@ -867,7 +867,6 @@
       "question_number": 40,
       "question_text_hi": "भारत में भारतीय निर्यातकों और बैंकों को निर्यात ऋण बीमा सेवाएँ कौन-सी संस्था प्रदान करती है?",
       "question_text_en": "Which institution provides export credit insurance services to Indian exporters and banks in India?",
-      "original_question_text_english": "Which institution provides export credit insurance services to Indian exporters and banks in India?",
       "options_hi": [
         {
           "key": "1",
@@ -934,10 +933,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
-      ]
+      ],
+      "original_question_text_en": "Which institution provides export credit insurance services to Indian exporters and banks in India?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q041",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q041",
       "concept_id": "catalog.indian_economy_industry_trade",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
@@ -945,7 +945,6 @@
       "question_number": 41,
       "question_text_hi": "राष्ट्रीय रसद नीति, 2022 के लक्ष्यों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: (A) वर्ष 2030 तक भारत में लॉजिस्टिक्स लागत को घटाकर वैश्विक मानकों के निकट लाना। (B) वर्ष 2030 तक लॉजिस्टिक्स परफॉर्मेंस इंडेक्स में भारत को शीर्ष 25 देशों में लाना। सही विकल्प चुनिए।",
       "question_text_en": "Consider the following statements regarding the targets of the National Logistics Policy 2022: (A) Reducing logistics costs in India to levels comparable to global benchmarks by 2030. (B) To place India among the top 25 countries in the Logistics Performance Index by 2030. Choose the correct option.",
-      "original_question_text_english": "Consider the following statements regarding the targets of the National Logistics Policy 2022: (A) Reducing logistics costs in India to levels comparable to global benchmarks by 2030. (B) To place India among the top 25 countries in the Logistics Performance Index by 2030. Choose the correct option.",
       "options_hi": [
         {
           "key": "1",
@@ -1012,10 +1011,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
-      ]
+      ],
+      "original_question_text_en": "Consider the following statements regarding the targets of the National Logistics Policy 2022: (A) Reducing logistics costs in India to levels comparable to global benchmarks by 2030. (B) To place India among the top 25 countries in the Logistics Performance Index by 2030. Choose the correct option."
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q042",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q042",
       "concept_id": "catalog.indian_economy_industry_trade",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
@@ -1023,7 +1023,6 @@
       "question_number": 42,
       "question_text_hi": "भारत में सूक्ष्म, लघु और मध्यम उद्यमों के कागजरहित तथा शून्य लागत पंजीकरण के लिए कौन-सा पोर्टल शुरू किया गया है?",
       "question_text_en": "Which portal was launched in India for paperless and zero-cost registration of micro, small and medium enterprises?",
-      "original_question_text_english": "Which portal was launched in India for paperless and zero-cost registration of micro, small and medium enterprises?",
       "options_hi": [
         {
           "key": "1",
@@ -1090,10 +1089,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=10"
-      ]
+      ],
+      "original_question_text_en": "Which portal was launched in India for paperless and zero-cost registration of micro, small and medium enterprises?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q043",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q043",
       "concept_id": "catalog.indian_polity_constitution",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1101,7 +1101,6 @@
       "question_number": 43,
       "question_text_hi": "भारत शासन अधिनियम, 1935 के अंतर्गत प्रस्तावित संघ में अवशिष्ट शक्तियाँ किसे दी गई थीं?",
       "question_text_en": "In the Federation under the Government of India Act, 1935, residuary powers were given to the:",
-      "original_question_text_english": "In the Federation under the Government of India Act, 1935, residuary powers were given to the:",
       "options_hi": [
         {
           "key": "1",
@@ -1168,10 +1167,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
-      ]
+      ],
+      "original_question_text_en": "In the Federation under the Government of India Act, 1935, residuary powers were given to the:"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q044",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q044",
       "concept_id": "catalog.indian_polity_constitution",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1179,7 +1179,6 @@
       "question_number": 44,
       "question_text_hi": "भारत शासन अधिनियम, 1919 के अंतर्गत भारतीय जनसंख्या के किस वर्ग को मताधिकार दिया गया था?",
       "question_text_en": "Which section of the Indian population was given the right to vote under the Government of India Act, 1919?",
-      "original_question_text_english": "Which section of the Indian population was given the right to vote under the Government of India Act, 1919?",
       "options_hi": [
         {
           "key": "1",
@@ -1246,10 +1245,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
-      ]
+      ],
+      "original_question_text_en": "Which section of the Indian population was given the right to vote under the Government of India Act, 1919?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q045",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q045",
       "concept_id": "catalog.indian_polity_constitution",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1257,7 +1257,6 @@
       "question_number": 45,
       "question_text_hi": "भारत में प्रेस की स्वतंत्रता किस रूप में मान्य है?",
       "question_text_en": "Freedom of the Press in India is:",
-      "original_question_text_english": "Freedom of the Press in India is:",
       "options_hi": [
         {
           "key": "1",
@@ -1324,10 +1323,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
-      ]
+      ],
+      "original_question_text_en": "Freedom of the Press in India is:"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q046",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q046",
       "concept_id": "catalog.indian_economy_statistics_index_numbers",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारतीय अर्थव्यवस्था एवं कृषि",
@@ -1335,7 +1335,6 @@
       "question_number": 46,
       "question_text_hi": "भारतीय राज्यों और केंद्रशासित प्रदेशों के लिए ‘निर्यात तत्परता सूचकांक’ (Export Preparedness Index) कौन तैयार करता है?",
       "question_text_en": "Who prepares the Export Preparedness Index for Indian States and Union Territories?",
-      "original_question_text_english": "Who prepares the Export Preparedness Index for Indian States and Union Territories?",
       "options_hi": [
         {
           "key": "1",
@@ -1402,10 +1401,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=11"
-      ]
+      ],
+      "original_question_text_en": "Who prepares the Export Preparedness Index for Indian States and Union Territories?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q047",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q047",
       "concept_id": "catalog.indian_polity_constitution",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1413,7 +1413,6 @@
       "question_number": 47,
       "question_text_hi": "संविधान सभा में निर्णय सामान्यतः किस आधार पर लिए गए थे?",
       "question_text_en": "On which of the following bases were decisions taken in the Constituent Assembly?",
-      "original_question_text_english": "On which of the following bases were decisions taken in the Constituent Assembly?",
       "options_hi": [
         {
           "key": "1",
@@ -1480,10 +1479,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
-      ]
+      ],
+      "original_question_text_en": "On which of the following bases were decisions taken in the Constituent Assembly?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q048",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q048",
       "concept_id": "catalog.indian_polity_judiciary",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1491,7 +1491,6 @@
       "question_number": 48,
       "question_text_hi": "किस मामले में सर्वोच्च न्यायालय ने माना कि संविधान संशोधन भी अनुच्छेद 13 के अर्थ में ‘विधि’ है और मौलिक अधिकारों से असंगत होने पर शून्य हो सकता है?",
       "question_text_en": "In which case did the Supreme Court hold that a Constitutional Amendment is also a law under Article 13 and can be declared void if inconsistent with Fundamental Rights?",
-      "original_question_text_english": "In which case did the Supreme Court hold that a Constitutional Amendment is also a law under Article 13 and can be declared void if inconsistent with Fundamental Rights?",
       "options_hi": [
         {
           "key": "1",
@@ -1558,10 +1557,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
-      ]
+      ],
+      "original_question_text_en": "In which case did the Supreme Court hold that a Constitutional Amendment is also a law under Article 13 and can be declared void if inconsistent with Fundamental Rights?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q049",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q049",
       "concept_id": "catalog.indian_polity_constitution",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1569,7 +1569,6 @@
       "question_number": 49,
       "question_text_hi": "भारतीय संविधान का कौन-सा भाग राज्य के नीति-निदेशक तत्वों से संबंधित है?",
       "question_text_en": "Which part of the Indian Constitution deals with the Directive Principles of State Policy?",
-      "original_question_text_english": "Which part of the Indian Constitution deals with the Directive Principles of State Policy?",
       "options_hi": [
         {
           "key": "1",
@@ -1636,10 +1635,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
-      ]
+      ],
+      "original_question_text_en": "Which part of the Indian Constitution deals with the Directive Principles of State Policy?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q050",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q050",
       "concept_id": "catalog.indian_polity_constitutional_bodies",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1647,7 +1647,6 @@
       "question_number": 50,
       "question_text_hi": "भारत में राष्ट्रपति के निर्वाचन के लिए कौन-सी पद्धति अपनाई गई है?",
       "question_text_en": "Which method has been adopted for the election of the President in India?",
-      "original_question_text_english": "Which method has been adopted for the election of the President in India?",
       "options_hi": [
         {
           "key": "1",
@@ -1714,10 +1713,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
-      ]
+      ],
+      "original_question_text_en": "Which method has been adopted for the election of the President in India?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q051",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q051",
       "concept_id": "catalog.indian_polity_constitution",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1725,7 +1725,6 @@
       "question_number": 51,
       "question_text_hi": "संविधान सभा के सदस्यों को प्रत्यक्ष रूप से किसने निर्वाचित किया था?",
       "question_text_en": "Who directly elected the members of the Constituent Assembly?",
-      "original_question_text_english": "Who directly elected the members of the Constituent Assembly?",
       "options_hi": [
         {
           "key": "1",
@@ -1792,10 +1791,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=12"
-      ]
+      ],
+      "original_question_text_en": "Who directly elected the members of the Constituent Assembly?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q052",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q052",
       "concept_id": "catalog.indian_polity_constitutional_bodies",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -1803,7 +1803,6 @@
       "question_number": 52,
       "question_text_hi": "वर्ष 2009 के आम चुनावों में राष्ट्रीय राजनीतिक दलों के प्रत्याशी कुल कितनी सीटों पर विजयी हुए थे?",
       "question_text_en": "In the General Elections of 2009, how many seats were won by candidates of National Political Parties?",
-      "original_question_text_english": "In the General Elections of 2009, how many seats were won by candidates of National Political Parties?",
       "options_hi": [
         {
           "key": "1",
@@ -1870,10 +1869,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
-      ]
+      ],
+      "original_question_text_en": "In the General Elections of 2009, how many seats were won by candidates of National Political Parties?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q053",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q053",
       "concept_id": "catalog.indian_general_studies_misc",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
@@ -1881,7 +1881,6 @@
       "question_number": 53,
       "question_text_hi": "CII और FICCI किस प्रकार के संगठन माने जाते हैं?",
       "question_text_en": "CII and FICCI are:",
-      "original_question_text_english": "CII and FICCI are:",
       "options_hi": [
         {
           "key": "1",
@@ -1948,10 +1947,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
-      ]
+      ],
+      "original_question_text_en": "CII and FICCI are:"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q054",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q054",
       "concept_id": "catalog.indian_general_studies_misc",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
@@ -1959,7 +1959,6 @@
       "question_number": 54,
       "question_text_hi": "भारत और चीन के बीच पंचशील समझौते पर किस ऐतिहासिक दिन हस्ताक्षर हुए थे?",
       "question_text_en": "On which historic date was the Panchsheel Agreement signed between India and China?",
-      "original_question_text_english": "On which historic date was the Panchsheel Agreement signed between India and China?",
       "options_hi": [
         {
           "key": "1",
@@ -2026,10 +2025,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
-      ]
+      ],
+      "original_question_text_en": "On which historic date was the Panchsheel Agreement signed between India and China?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q055",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q055",
       "concept_id": "catalog.indian_history_modern_national_movement",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत का इतिहास एवं राष्ट्रीय आंदोलन",
@@ -2037,7 +2037,6 @@
       "question_number": 55,
       "question_text_hi": "प्रसिद्ध पुस्तक ‘Twilight in China’ किसने लिखी थी?",
       "question_text_en": "Who wrote the famous book “Twilight in China”?",
-      "original_question_text_english": "Who wrote the famous book “Twilight in China”?",
       "options_hi": [
         {
           "key": "1",
@@ -2104,10 +2103,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
-      ]
+      ],
+      "original_question_text_en": "Who wrote the famous book “Twilight in China”?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q056",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q056",
       "concept_id": "catalog.indian_general_studies_misc",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
@@ -2115,7 +2115,6 @@
       "question_number": 56,
       "question_text_hi": "संयुक्त राष्ट्र महासभा की अध्यक्ष बनने वाली पहली महिला कौन थीं?",
       "question_text_en": "Who was the first woman to become President of the United Nations General Assembly?",
-      "original_question_text_english": "Who was the first woman to become President of the United Nations General Assembly?",
       "options_hi": [
         {
           "key": "1",
@@ -2182,10 +2181,11 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
-      ]
+      ],
+      "original_question_text_en": "Who was the first woman to become President of the United Nations General Assembly?"
     },
     {
-      "candidate_id": "GK20DEC26-SR-35-Q057",
+      "candidate_id": "GK20DEC26-SR-35-IND-Q057",
       "concept_id": "catalog.indian_polity_constitutional_bodies",
       "canonical_subject": "भारत सामान्य अध्ययन",
       "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
@@ -2193,7 +2193,6 @@
       "question_number": 57,
       "question_text_hi": "लोकसभा का नेता कौन होता है?",
       "question_text_en": "Who is the Leader of the Lok Sabha?",
-      "original_question_text_english": "Who is the Leader of the Lok Sabha?",
       "options_hi": [
         {
           "key": "1",
@@ -2260,7 +2259,8 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page=13"
-      ]
+      ],
+      "original_question_text_en": "Who is the Leader of the Lok Sabha?"
     }
   ]
 }
