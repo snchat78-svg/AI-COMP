@@ -1,3 +1,35 @@
+## 2026-12-26 — Source intake reconciliation update
+
+This section supersedes older statements below that reported SR-26 Q51–Q100 as pending or said SR-26–SR35 candidates were not yet wired.
+
+### SR-26
+- Source: `docs/sources/26. gk.pdf`, SHA-256 `b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e`; RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan (Paper-III), PAS-24; exam date 08-09-2024; 100 questions.
+- Sequential candidate assets Q1–Q100 are already present in ten-question ranges and loaded offline; no repeat extraction was done for Q51–Q100.
+- The tracker had 90 rows and omitted Q67, Q76, Q78, Q82, Q84, Q88, Q90, Q91, Q93 and Q97. These ten references were restored from the matching existing asset records. Tracker now has all question numbers 1–100, with unique candidate IDs and page/key/concept references.
+- Answer source status remains the official RPSC MODEL key issued 22-10-2024; later final-key reconciliation is not established. Q93 and Q97 keep their pre-existing review flags. No candidate was promoted.
+
+### SR-34
+- Source: `docs/sources/34. gk.pdf`, SHA-256 `29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0`; Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022; GK and Others (Paper-I); 30-04-2023; 100 questions.
+- Candidate asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; 25 Indian/World GK candidates Q29–33, Q35–36, Q38–50 and Q52–56.
+- Official RPSC FINAL key published 24-01-2025: `https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf`. Its indexed text was checked 26-12-2026; all 25 candidate key options match. Direct key-PDF screenshot rendering and original paper page-image retrieval returned internal errors, so visual QA remains pending.
+- Q34 officially deleted. Q9/Q10/Q11/Q14/Q16/Q18/Q37/Q51/Q57 are logged as OCR-unreadable (PDF-page locators/reasons are in the tracker and asset metadata). Educational Psychology is a later separate paper lane. All candidates remain NEEDS_REVIEW, local/offline only.
+
+### SR-35
+- Source: `docs/sources/35. gk.pdf`, SHA-256 `c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f`; Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022; GK (Group-A); booklet STA-22; paper OA; 30-07-2023; 100 questions.
+- Candidate asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr35_indian_world_gk_q8_q30_57_candidates.json`; 28 Indian/World GK candidates Q8 and Q30–57 excluding Q33, plus existing Rajasthan GK asset with 45 candidates.
+- Official RPSC FINAL key published 29-02-2024: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf`. Indexed official text checked 26-12-2026; all 28 candidate options match. Direct screenshot rendering/original source page-image review remains pending.
+- Full 100-row tracker status: 73 local review candidates (45 Rajasthan + 28 Indian/World GK), Q9/Q33 OCR holds, six official deletions Q15/Q29/Q60/Q78/Q94/Q100, and 19 Educational Psychology items reserved for the later subject lane. No question number is missing from the tracker.
+
+### Flutter integration and gates
+- SR-34 and SR-35 assets are registered in mobile pubspec, loaded through `LocalPreviousPaperCandidates`, and covered by source/key/review guard regression tests. Expected bundle count is 2,807, awaiting exact-main CI.
+- All SR-34/SR-35 AI-authored candidates remain NEEDS_REVIEW; no live DB write, verified Previous Exam publication, migration, seed or independent reviewer approval.
+- Exact current-head CI and APK verification are pending; do not treat an older APK artifact as current or Firebase production-signed.
+- SR-26–SR-35 first-priority paper processing should continue from each live tracker, not from the old broad inventory wording. Never repeat a question appearance already present in its paper-local asset.
+
+**NEXT:** verify exact-current-main Backend/Flutter CI, then audit the next source-order pending tracker range (without duplicating existing candidate IDs).
+
+---
+
 ## 2026-12-25 — Stage 2 Indian/World GK: SR-33 completed (12 candidates)
 
 - Source: `docs/sources/33. gk.pdf`; SHA-256 `b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7`; 16 pages. Exam: **Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022**, GK/GS & Civil Engineering, date **21-05-2023**, 120 questions.
