@@ -948,7 +948,7 @@ class LocalPreviousPaperCandidates {
     );
 
     final sr32RajasthanGkRows = await _readSeriesGkAsset(
-      'assets/question_bank/gk_20_dec_2026_sr32_rj_gk_q1_40_candidates.json',
+      _sr32RajasthanGkAssetPath,
       sourceId: 'SR-32',
       examName: 'Assistant Town Planner (Town Planning Department) Comp. Exam - 2022 — GK & Concerned Subject',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/32.gk.pdf',
@@ -959,7 +959,7 @@ class LocalPreviousPaperCandidates {
     );
 
     final sr33RajasthanGkRows = await _readSeriesGkAsset(
-      'assets/question_bank/gk_20_dec_2026_sr33_rj_gk_q1_40_candidates.json',
+      _sr33RajasthanGkAssetPath,
       sourceId: 'SR-33',
       examName: 'Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf',
@@ -1055,6 +1055,17 @@ class LocalPreviousPaperCandidates {
       expectedMaxQuestionNumber: 57,
       expectedQuestionNumbers: const <int>{29, 30, 31, 32, 33, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 55, 56},
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24',
+    );
+
+    final sr35IndianWorldGkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr35_indian_world_gk_q8_q30_57_candidates.json',
+      sourceId: 'SR-35',
+      examName: 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf',
+      expectedCount: 28,
+      expectedMaxQuestionNumber: 57,
+      expectedQuestionNumbers: const <int>{8, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
     );
 
     final sr8SubjectDecoded =
@@ -2616,6 +2627,7 @@ class LocalPreviousPaperCandidates {
       ...sr32IndianWorldGkRows,
       ...sr33IndianWorldGkRows,
       ...sr34IndianWorldGkRows,
+      ...sr35IndianWorldGkRows,
       ...sr31RajasthanGkRows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
