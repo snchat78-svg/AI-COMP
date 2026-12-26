@@ -1,3 +1,19 @@
+## 2026-12-26 — SR-34 Indian/World GK: 25 review candidates added
+
+- Source: `docs/sources/34. gk.pdf`; SHA-256 `29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0`; 24 pages. Exam: **Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022**, GK and Others (Paper-I), exam date **30-04-2023**.
+- Added **25** candidates: Q29–Q33, Q35–Q36, Q38–Q50 and Q52–Q56. Topics include world geography/population, climate and emissions, India environment, MSP and disinvestment, core industries and exports, services/FDI, constitutional provisions, freedom movement and Panchsheel/UN-related context. Every added record has bilingual stem/options, four options in each language, RPSC-key option from the pre-existing tracker, Hindi answer/explanation, exact source PDF page and existing Indian concept mapping.
+- Candidate asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`. Registered in `pubspec.yaml`, added to `LocalPreviousPaperCandidates`, and covered by a 25-question regression test. The candidate bank expected appearance count moves **2,754 → 2,779**; exact-head Flutter test is pending.
+- SR-34 tracker updated: 25 candidate rows; Q37, Q51, Q57 skipped with OCR reasons; Q34 remains officially deleted; six early-stage questions Q9, Q10, Q11, Q14, Q16, Q18 remain pending; Q58–Q78 Educational Psychology remains separate.
+- Source QA limitation: RPSC final-key PDF and original paper page images both returned Internal Error during this run. The option number was copied from the existing SR-34 tracker; it was not newly verified from a newly opened final-key PDF. All records remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no learner Previous Exam publication, database change or independent reviewer approval.
+- Reconciled a stale Phase Registry/roadmap instruction: SR-26 Q51–Q100 assets already exist in five 10-question JSONs and are wired in the local loader. They are not to be re-added. Its tracker has 90 rows, so a 100-question bookkeeping/deleted-number audit remains.
+- No changes to `QUESTION_BANK_CONTENT_COVERAGE.md/.csv`: these record Rajasthan concept-wise one-liner coverage, not previous-paper question appearances.
+- Commits: asset `370fbac`; tracker `9658682`; pubspec `432b8a2`; loader `32228a0`; regression test `f8eb7df`.
+- Previous exact-main Backend run [#51892818696](https://github.com/snchat78-svg/AI-COMP/actions/runs/51892818696): 789 passed, 1 failed, 14 warnings. The existing failure is the 357-vs-379 concept count assertion; no artifacts on that run.
+
+**NEXT:** continue SR-34 Q9, Q10, Q11, Q14, Q16 and Q18 from their existing OCR pages; do not guess damaged text/options. Then complete the SR-35 Indian/World GK queue.
+ 
+---
+
 ## 2026-12-25 — Stage 2 Indian/World GK: SR-33 completed (12 candidates)
 
 - Source: `docs/sources/33. gk.pdf`; SHA-256 `b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7`; 16 pages. Exam: **Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022**, GK/GS & Civil Engineering, date **21-05-2023**, 120 questions.
