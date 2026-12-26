@@ -10,8 +10,8 @@ void main() {
   test('bundled RPSC previous-paper candidates contain 2779 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2807));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2807));
+    expect(items, hasLength(2820));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2820));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3530,6 +3530,61 @@ void main() {
     expect((deletedQ24.single['options_hi'] as List), hasLength(4));
   });
 
+
+  test('SR-30 Rajasthan GK Q80-Q87 and Q96-Q100 loads 13 final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-30-Q') &&
+            <int>{80, 81, 82, 83, 84, 85, 86, 87, 96, 97, 98, 99, 100}
+                .contains(item.questionNumber))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[80, 81, 82, 83, 84, 85, 86, 87, 96, 97, 98, 99, 100];
+    const expectedKeys = <int, int>{
+      80: 4, 81: 2, 82: 2, 83: 4, 84: 3, 85: 4, 86: 4,
+      87: 4, 96: 4, 97: 1, 98: 3, 99: 3, 100: 2,
+    };
+    const expectedPages = <int, int>{
+      80: 20, 81: 20, 82: 20, 83: 20, 84: 20, 85: 21, 86: 21,
+      87: 21, 96: 23, 97: 23, 98: 23, 99: 23, 100: 23,
+    };
+    expect(rows, hasLength(13));
+    expect(rows.map((item) => item.questionNumber).toList(), expectedNumbers);
+    for (final item in rows) {
+      expect(item.examName, 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)');
+      expect(item.examDate, '2023-07-30');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.rajasthan_'));
+      expect(item.pdfPage, expectedPages[item.questionNumber]);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf#page='));
+      expect(item.sourceReference, startsWith('SR-30 — Sr. Teacher'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 13);
+    expect(raw['skipped_question_numbers'], <int>[88, 89, 90, 91, 92, 93, 95]);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    final deleted = (raw['excluded_questions'] as List).cast<Map<String, dynamic>>();
+    expect(deleted, hasLength(1));
+    expect(deleted.single['question_number'], 94);
+    expect(deleted.single['final_answer_key_value'], '*');
+    expect(rows.last.questionNumber, 100);
+    expect(rows.last.answerInHindi, 'विकल्प 2 — सलहदी तंवर');
+  });
 
   test('SR-31 Rajasthan GK candidates match the RPSC final key and preserve deleted Q16', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
