@@ -1,3 +1,15 @@
+## 2026-12-26 — Previous Paper asset and tracker checkpoint
+
+- SR-34 Indian/World GK asset: `gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; 25 answer-key-matched review candidates. Official RPSC FINAL key text published 24-01-2025; Q34 deleted; OCR holds Q9/Q10/Q11/Q14/Q16/Q18/Q37/Q51/Q57. Original source-image visual QA and independent proofreading remain pending.
+- SR-35 Indian/World GK asset: `gk_20_dec_2026_sr35_indian_world_gk_q8_q30_57_candidates.json`; 28 review candidates. Official RPSC FINAL key text published 29-02-2024; OCR holds Q9/Q33; deleted Q15/Q29/Q60/Q78/Q94/Q100. Combined with the existing 45 Rajasthan GK candidates, its 100-row tracker has 73 candidates, 2 OCR holds, 6 deleted and 19 Educational Psychology later-lane questions.
+- SR-26 Q51–Q100 five ten-question assets were already present; the tracker alone omitted Q67/Q76/Q78/Q82/Q84/Q88/Q90/Q91/Q93/Q97. These ten rows are now recovered from the existing assets, making the SR-26 tracker 100/100. Do not re-enter them.
+- SR-34/35 new candidates are registered in Flutter pubspec, loaded by `LocalPreviousPaperCandidates` and covered by regression assertions. Expected local candidate appearances: 2,807; exact-main CI verification is pending.
+- Candidate assets remain offline review-only and are not verified-history or learner-visible PYQs. No database writes, seeds, migrations or candidate promotion.
+
+**NEXT EXACT ACTION:** verify current-main Flutter/Backend CI and the 2,807 candidate-bundle regression; then continue the next still-pending paper queue in source order.
+
+---
+
 ## 2026-12-26 — Live reconciliation and SR-34 stage-2 update
 
 - SR-34 now has 25 additional Indian/World GK review candidates (Q29–Q33, Q35–Q36, Q38–Q50, Q52–Q56), in `gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; source page images and the linked official final-key PDF were unavailable in the current run, so all remain review-only. Q37/Q51/Q57 are OCR skips, Q34 remains deleted, and Q9/Q10/Q11/Q14/Q16/Q18 remain deferred.
