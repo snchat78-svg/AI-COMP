@@ -1,3 +1,16 @@
+## 2026-12-26 — SR-26 to SR-35 Previous Paper checkpoint reconciliation
+
+- SR-34: 25 additional Indian/World GK offline candidates with Hindi/English stems/options and Hindi answers/explanations. Their answer choices match RPSC's FINAL answer-key text published 24-01-2025. Q34 is deleted; Q9/Q10/Q11/Q14/Q16/Q18/Q37/Q51/Q57 are logged as unreadable OCR holds with exact source page/reason. All candidates are still `NEEDS_REVIEW`.
+- SR-35: 28 additional Indian/World GK offline candidates (Q8, Q30–32, Q34–57) with answer choices matching RPSC's FINAL key text published 29-02-2024. Q9/Q33 are unreadable holds; Q15/Q29/Q60/Q78/Q94/Q100 are deleted. Full 100-row tracker status: 73 candidate rows (45 Rajasthan GK + 28 Indian/World GK), 2 OCR holds, 6 deleted exclusions, 19 Educational Psychology items held for their later lane.
+- SR-26: its Q51–Q100 assets were already present; no repeat intake. Ten previously missing tracker rows (Q67/Q76/Q78/Q82/Q84/Q88/Q90/Q91/Q93/Q97) now reconcile the tracker to a complete 100 question-number ledger. Its answer source is still the RPSC MODEL key, not final-key verified.
+- Flutter registration, offline loader and regression assertions now include SR-34 and SR-35. Candidate count expectation is 2,807 and awaits exact-main CI confirmation. No claim of passed Dart analysis/mobile tests/release build or APK until the exact run confirms.
+- Do not treat any of these local candidate assets as verified learner-facing PYQs. No live DB writes, migration, seed, or candidate promotion. All remain `NEEDS_REVIEW` and candidate-only.
+- Phase states unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on official-source operational reachability.
+
+**EXACT NEXT ACTION:** verify the latest exact-main Flutter analysis, mobile regression tests, release APK build/verification and Backend CI; then continue the remaining SR-26–SR-35 source-ordered tracker queue without duplicating existing assets.
+
+---
+
 ## 2026-12-26 — Live reconciliation and SR-34 stage-2 update
 
 - SR-34 now has 25 additional Indian/World GK review candidates (Q29–Q33, Q35–Q36, Q38–Q50, Q52–Q56), in `gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; source page images and the linked official final-key PDF were unavailable in the current run, so all remain review-only. Q37/Q51/Q57 are OCR skips, Q34 remains deleted, and Q9/Q10/Q11/Q14/Q16/Q18 remain deferred.
