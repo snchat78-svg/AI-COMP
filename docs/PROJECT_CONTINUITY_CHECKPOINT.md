@@ -1,3 +1,18 @@
+## 2026-12-26 — SR-34 Indian/World GK incremental intake: 25 candidates added
+
+- Main-only work on `main`; current work adds 25 SR-34 Indian/World GK review candidates: Q29–Q33, Q35–Q36, Q38–Q50 and Q52–Q56. Candidate JSON: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; each record has Hindi/English stem, four bilingual options, Hindi answer/explanation, exact existing Indian taxonomy concept, source PDF SHA/page, and the RPSC final-key option retained from the pre-existing paper tracker.
+- Updated `GK_20_DEC_2026_SR34_QUESTION_TRACKER.csv`: 25 rows `CANDIDATE_REVIEW_ONLY`; Q37, Q51, Q57 `SKIPPED_OCR_UNREADABLE` with reasons; Q34 remains excluded (officially deleted). Still deferred for SR-34 priority stage 2: Q9, Q10, Q11, Q14, Q16 and Q18. Educational Psychology Q58–Q78 remains a separate later lane.
+- All 25 stay `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`. Direct RPSC final-key PDF access and original paper page-image visual QA returned Internal Error on 2026-12-26; the answer-key option was retained from the prior tracker, not newly re-verified. Independent reviewer approval has not occurred.
+- Flutter offline wiring: asset registered in `pubspec.yaml`, loaded through `LocalPreviousPaperCandidates` with exact question-number/key guard, and covered by an SR-34 regression test. Aggregate expectation adjusted from 2,754 to 2,779 candidate appearances; Flutter test result is pending exact-HEAD Actions.
+- Reconciliation: SR-26 Q51–Q100 JSON assets (five 10-question files) already exist and are wired in the local loader; the Phase Registry/roadmap statement that Q51–Q100 is still pending is stale. SR-26 tracker has fewer than 100 question rows and needs an explicit missing/deleted-number reconciliation before claiming full paper bookkeeping. Do not duplicate the existing Q51–Q100 assets.
+- The separate Rajasthan one-liner topic coverage files are unchanged; previous-paper appearances are a separate lane.
+- Phase state remains: 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on official-source operational reachability.
+- Backend exact-HEAD on prior main `32848e1`: run [#51892818696](https://github.com/snchat78-svg/AI-COMP/actions/runs/51892818696), 789 passed / 1 failed / 14 warnings. Failure is existing coverage assertion expecting 357 concepts while the live catalogue has 379; no phase or content count is promoted because of it. No artifact on that run. Re-run exact-head Backend + Flutter after these changes.
+
+**EXACT NEXT ACTION:** finish SR-34's remaining six Indian/World GK candidates (Q9, Q10, Q11, Q14, Q16, Q18) only where the extracted text/options can be reliably reconstructed; record unreadable items with page and reason, then continue SR-35's 30-question Indian/World GK queue. Do not repeat any SR-34 Q29–Q56 candidate added above or SR-26 Q51–Q100 assets.
+ 
+---
+
 ## 2026-12-25 — Stage 2 Indian/World GK: SR-33 completed (12 candidates)
 
 - Source: `docs/sources/33. gk.pdf`; SHA-256 `b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7`; 16 pages. Exam: **Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022**, GK/GS & Civil Engineering, date **21-05-2023**, 120 questions.
