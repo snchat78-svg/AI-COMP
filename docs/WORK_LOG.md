@@ -1,3 +1,20 @@
+## 2026-12-26 — SR-30 Q80–87/Q96–100 Rajasthan GK candidates added
+
+- Source: `docs/sources/30. gk.pdf`, SHA-256 `6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c`; Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, booklet STB-22, paper OB, exam date 30-07-2023.
+- Added 13 candidates Q80–87 and Q96–100 with Hindi/English stems, four options each, RPSC final-key answer option, Hindi answer/explanation, exact page locator, source SHA, and existing canonical concepts. Candidate file `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json`.
+- Official final key URL: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf`. Key option values checked for Q80–100: 80=4,81=2,82=2,83=4,84=3,85=4,86=4,87=4,88=3,89=4,90=1,91=2,92=1,93=1,94=*,95=2,96=4,97=1,98=3,99=3,100=2.
+- Important correction: Q94 is deleted; Q100 is valid (option 2 — सलहदी तंवर). The pre-existing tracker had Q100 incorrectly marked deleted; corrected to candidate.
+- Q88 (unreadable matching code), Q89 (missing stem), Q90–Q93 and Q95 (question-number/stem association ambiguous on two-column OCR p22) are recorded as skips. These are not candidate questions until page-image verification can resolve them.
+- Q82 historical datum (32,864.62 sq km as at 31-03-2022) also cites Rajasthan Forest Department Annual Administrative Report 2021–22, PDF p10: `https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/annual-reports/Annual_Administrative_Report_Year_2021_22.pdf#page=10`. Dynamic/historical data are date-labelled.
+- Pubspec and LocalPreviousPaperCandidates loader now include the new asset. Regression test expects total candidate appearances 2,820 (previous 2,807 +13), verifies 13 question numbers/keys/source pages and the review-only/deleted/skip guards.
+- Commits: [88e8b3b asset](https://github.com/snchat78-svg/AI-COMP/commit/88e8b3baa10528ed7e09222b40d5edc928dc0f16), [5440a9c pubspec](https://github.com/snchat78-svg/AI-COMP/commit/5440a9ca078b4a66cd9d5f78981e2737071e3804), [a6c6bce loader](https://github.com/snchat78-svg/AI-COMP/commit/a6c6bcef9992979a3d4a98bb22479b10cb1a6edf), [6e7a025 tracker](https://github.com/snchat78-svg/AI-COMP/commit/6e7a025ffc8cacf88ebb74e6dd9880a3f490ff31), [6684ddf regression](https://github.com/snchat78-svg/AI-COMP/commit/6684ddf9dcc58346604aac2189f0cf2e23076594).
+- Original page-image verification is pending; do not claim independent reviewer approval. All 13 items remain NEEDS_REVIEW, candidate-only and `live_database_write=false`. No live DB write or verified PYQ publication.
+- Exact-main Actions at commit `6684ddf9dcc58346604aac2189f0cf2e23076594`: Flutter run #51927072662 and Backend run #51927072710 queued when checked. APK result/artifact not yet inspected.
+
+**NEXT EXACT ACTION:** inspect the queued exact-head actions and the release APK gate before continuing the next source-order question batch.
+
+---
+
 ## 2026-12-26 — SR-34/SR-35 Indian GK intake; SR-26 tracker repaired
 
 ### SR-34
