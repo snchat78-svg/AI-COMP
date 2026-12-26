@@ -1,3 +1,14 @@
+## 2026-12-26 — Live reconciliation and SR-34 stage-2 update
+
+- SR-34 now has 25 additional Indian/World GK review candidates (Q29–Q33, Q35–Q36, Q38–Q50, Q52–Q56), in `gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`; source page images and the linked official final-key PDF were unavailable in the current run, so all remain review-only. Q37/Q51/Q57 are OCR skips, Q34 remains deleted, and Q9/Q10/Q11/Q14/Q16/Q18 remain deferred.
+- **Supersedes the stale SR-26 Q51–Q100 pending note below:** the five 10-question candidate assets Q51–Q60 through Q91–Q100 are present on `main`, registered in pubspec, and loaded by the local candidate loader. They must not be re-entered. The SR-26 tracker has only 90 question rows; reconcile its omitted ten numbers/deletion evidence before marking the paper bookkeeping fully closed.
+- The Previous Paper offline candidate aggregate is expected to increase 2,754 → 2,779. Exact-head Flutter regression is pending; no verified-history or live DB promotion.
+- Phases unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED and gated; 6.58 BLOCKED; 2.2 BLOCKED on operational official-source reachability.
+
+**EXACT NEXT ACTION:** inspect SR-34 OCR for Q9, Q10, Q11, Q14, Q16 and Q18; add only complete, source-located four-option items, and log any unreadable remainder before proceeding to SR-35's 30-question Indian/World GK queue.
+
+---
+
 ## 2026-12-25 — SR-26 Q1–Q50 Previous Paper import
 
 - Verified source identity: RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024 — General Studies of Rajasthan Paper-III, PAS-24, exam 08-09-2024, 100 questions. Official RPSC MODEL key issued 22-10-2024; final key reconciliation not established.
