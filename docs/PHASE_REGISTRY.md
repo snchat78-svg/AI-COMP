@@ -2029,3 +2029,9 @@ Implementation branch: `ui/phase-6-56-unified-study-quiz-previous-papers-2026-12
 - Phase states remain **6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED** at operational official-source reachability. No exact-main APK artifact is available for this head; no APK-ready claim.
 
 **NEXT ACTION:** verify the exact-main-head backend and Flutter workflows after this regression-test correction; keep the 379-vs-357 catalogue hierarchy mismatch explicit and do not start SR-34 Indian/World GK before the Rajasthan-first scope is reconciled.
+
+
+### 2026-12-26 — CI artifact inspection addendum
+
+- The newest available Flutter APK artifact found during this run is [artifact #17736463188](https://github.com/snchat78-svg/AI-COMP/actions/runs/51506956796/artifacts/17736463188), from older main SHA `f3b6ca946fc88a37858929f0a74ca67a41547f33` (not the current main HEAD). Flutter workflow #51506956796 passed Dart analysis, mobile tests, release-mode test APK build, APK verification and upload; the Firebase-configured distributable gate was SKIPPED.
+- Downloaded and inspected ZIP: 26,517,394 bytes; GitHub digest `sha256:bf8c19a991c3a3263e7e9c1c59067e64777f606f8673c45f89e4437e05c6469c`. It contains `app-release.apk` (56,108,799 bytes), SHA-256 `3d72d6ebc48bce6ef8101d31d16a4edf35e3bc5a4137b92ae679692116ed5d07`. This is an older CI test APK only and does not validate or represent the current main HEAD.
