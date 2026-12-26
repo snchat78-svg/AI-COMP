@@ -3476,7 +3476,7 @@ void main() {
       expect(item.examDate, '2023-07-30');
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
       expect(item.optionsEnglish, hasLength(4));
@@ -3545,7 +3545,7 @@ void main() {
       expect(item.examDate, '2023-06-27');
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option)=>option.text.isNotEmpty), isTrue);
       expect(item.optionsEnglish, hasLength(4));
@@ -3653,7 +3653,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
@@ -3707,7 +3707,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
@@ -3766,7 +3766,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
@@ -3820,7 +3820,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
@@ -3874,7 +3874,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
@@ -3922,7 +3922,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
@@ -3966,7 +3966,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
@@ -4014,7 +4014,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.pdfPage, expectedPages[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.questionTextEnglish, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
