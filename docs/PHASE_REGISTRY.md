@@ -1,3 +1,15 @@
+## 2026-12-26 — SR-30 GK intake checkpoint
+
+- Added 13 SR-30 Rajasthan GK candidates Q80–87/Q96–100; bilingual options, Hindi answers/explanations, final-key options and exact concept/page provenance. Candidate asset is offline-only and all rows NEEDS_REVIEW.
+- Q94 is the only deleted item in the newly processed tail; Q100 is a valid Q2? correction: official final key option 2 (सलहदी तंवर). Q88/Q89/Q90–Q93/Q95 are held due incomplete OCR/number mapping. No question text guessed.
+- SR-30 tracker is complete as a 100-question ledger; 13 candidate rows, seven OCR holds, Q94 deleted in this segment. SR-30 app candidate count expectation has risen to 2,820 globally.
+- Flutter pubspec, loader and regression test cover the new asset. Exact-head Flutter run #51927072662 and Backend run #51927072710 were queued; phase gates do not pass until their actual results and APK checks are inspected.
+- Phase 6.56 remains IN_PROGRESS; 6.57 remains PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on operational official-source reachability.
+
+**NEXT:** inspect those exact-head CI runs and resolve the first evidence-confirmed failure before advancing the SR26–SR35 source queue.
+
+---
+
 ## 2026-12-26 — SR-26/34/35 question-bank reconciliation
 
 - SR-34 Indian/World GK: 25 new offline review candidates; RPSC FINAL key text matched for all 25 (24-01-2025). Q34 deleted; Q9/Q10/Q11/Q14/Q16/Q18/Q37/Q51/Q57 held as OCR unreadable. No screenshot-based QA or independent reviewer sign-off.
