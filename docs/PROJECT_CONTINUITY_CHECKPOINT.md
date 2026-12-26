@@ -1,3 +1,18 @@
+## 2026-12-26 — SR-30 remaining Rajasthan GK questions added
+
+- On `main`, added 13 source-attributed SR-30 Group-B Rajasthan GK candidates: Q80–Q87 and Q96–Q100, in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json`. The questions have Hindi/English stems and four options, RPSC final-key answer option, Hindi answer/explanation, existing canonical concept IDs, source PDF SHA and exact page locators. All remain `NEEDS_REVIEW`, offline candidate-only, `live_database_write=false`.
+- SR-30 official final RPSC answer-key options Q80–100 checked from the official RPSC source URL: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf`. Corrected the tracker: Q94 is deleted (`*`); Q100 is valid, option 2, सलहदी तंवर. It is not deleted.
+- Q88 (matching option codes unreadable), Q89 (question absent from OCR), Q90–Q93 and Q95 (page-22 OCR cannot safely map all stems to question numbers) are logged as holds with page/reason. No guessing. Source page images remain unverified for p20–21 and p23.
+- SR-30 tracker `GK_20_DEC_2026_SR30_QUESTION_TRACKER.csv` remains 100 question-number rows; updated 13 candidate rows, 7 OCR holds and Q94 deleted. No duplicated question IDs.
+- Registered the JSON in mobile pubspec, added it to `LocalPreviousPaperCandidates`, and added regression assertions. Expected aggregate candidate appearances now **2,820** (previous 2,807 + 13); exact-main tests are queued, not yet passed.
+- Commits: [88e8b3b asset](https://github.com/snchat78-svg/AI-COMP/commit/88e8b3baa10528ed7e09222b40d5edc928dc0f16), [5440a9c pubspec](https://github.com/snchat78-svg/AI-COMP/commit/5440a9ca078b4a66cd9d5f78981e2737071e3804), [a6c6bce loader](https://github.com/snchat78-svg/AI-COMP/commit/a6c6bcef9992979a3d4a98bb22479b10cb1a6edf), [6e7a025 tracker](https://github.com/snchat78-svg/AI-COMP/commit/6e7a025ffc8cacf88ebb74e6dd9880a3f490ff31), [6684ddf regression test](https://github.com/snchat78-svg/AI-COMP/commit/6684ddf9dcc58346604aac2189f0cf2e23076594).
+- Exact-head GitHub Actions on test commit `6684ddf9dcc58346604aac2189f0cf2e23076594`: Flutter mobile run [#51927072662](https://github.com/snchat78-svg/AI-COMP/actions/runs/51927072662) and Backend run [#51927072710](https://github.com/snchat78-svg/AI-COMP/actions/runs/51927072710) were queued at checkpoint time. No pass/fail, APK or artifact claim yet.
+- Phases remain 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED at operational official-source reachability. SR26/SR34/SR35 and SR30 now have 100-row trackers; this does not mean all SR26–SR35 question intake is complete.
+
+**EXACT NEXT ACTION:** inspect the queued exact-head Flutter and Backend runs, fix any verified regression, then continue the next still-pending Rajasthan GK/GS or Indian GK item from the live SR26–SR35 trackers without duplicating existing assets.
+
+---
+
 ## 2026-12-26 — SR-34/SR-35 Indian GK intake and SR-26 tracker reconciliation
 
 - Main-only; no branches or PRs. Current work head before this checkpoint-doc commit: `2cd5ded6b5ce05b452340e66aa1d5127d2e39b8b`.
