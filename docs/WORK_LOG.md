@@ -1,3 +1,34 @@
+## 2026-12-26 — SR-34/SR-35 Indian GK intake; SR-26 tracker repaired
+
+### SR-34
+- Source: `docs/sources/34. gk.pdf`, SHA-256 `29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0`, 24 pages; Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), exam date 30-04-2023.
+- Added 25 candidates Q29–33, Q35–36, Q38–50, Q52–56. Each has Hindi/English stem/options, answer/explanation, page/source hash, RPSC FINAL key option and existing Indian concept mapping.
+- Official RPSC FINAL key text checked 26-12-2026; answer options match for all 25. Key publication date 24-01-2025; URL `https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf`.
+- Q34 is officially deleted. Q9/Q10/Q11/Q14/Q16/Q18/Q37/Q51/Q57 logged as OCR unreadable with page/reason. Candidate asset: `apps/mobile/assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json`. All 25 stay NEEDS_REVIEW/candidate-only. Original PDF page-image access failed; key PDF screenshot rendering also failed, so visual QA and independent review remain pending.
+
+### SR-35
+- Source: `docs/sources/35. gk.pdf`, SHA-256 `c0e382ac552484e1c14a67bca0ab1af626ea26bdb2370b3986148617bd76c52f`, 24 pages; Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK (Group-A), booklet STA-22, paper OA, exam date 30-07-2023.
+- Added 28 candidates Q8, Q30–32, Q34–57 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr35_indian_world_gk_q8_q30_57_candidates.json`, with Hindi/English stems and four options, Hindi answers/explanations, page/hash provenance and exact existing concept IDs.
+- Official RPSC FINAL key text checked 26-12-2026; all 28 key options match. Key published 29-02-2024; URL `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/983D5E90-D905-402D-9132-2DCD0BD1037F.pdf`.
+- Q9 and Q33 held due damaged OCR. Deleted Q15/Q29/Q60/Q78/Q94/Q100 remain excluded. Tracker `GK_20_DEC_2026_SR35_QUESTION_TRACKER.csv` is complete (Q1–Q100): 73 candidate rows (45 existing Rajasthan GK + 28 Indian/World GK), 2 OCR holds, 6 deleted, 19 Educational Psychology items kept for later. No missing question-number rows.
+
+### SR-26 ledger reconciliation
+- Original source `docs/sources/26. gk.pdf`; SHA-256 `b255a92f48be715f0fabba7ac8ce2cf087386d3096be2b4250c3fc9d8b3ef19e`; exam RPSC Assistant Professor (Sanskrit Education Department) Competitive Examination 2024, General Studies of Rajasthan (Paper-III), PAS-24, 100 questions.
+- Five local ten-question assets Q51–Q100 already existed in the Flutter loader. Ten question numbers were missing only from its 90-row tracker: Q67/Q76/Q78/Q82/Q84/Q88/Q90/Q91/Q93/Q97. Added tracker rows directly from the exact existing candidates, with candidate IDs, page, concepts and RPSC MODEL-key option. No duplicate assets/candidates created.
+- SR-26 tracker now contains Q1–Q100; 50 rows first-half and 50 rows second-half candidate assets. Official model-key source dated 22-10-2024 is not represented as final-key verified. Existing review flags on Q93 and Q97 preserved.
+
+### Flutter integration
+- SR-34 and SR-35 candidate JSON assets are registered in `pubspec.yaml`; both are loaded by `LocalPreviousPaperCandidates`; regression tests validate exact question IDs, key numbers, bilingual options/answers, page references and review-only guards.
+- Global aggregate expected count adjusted 2,754 → 2,779 → **2,807** (SR-34 +25; SR-35 +28). This is a test assertion expectation until CI passes.
+- Loader commit also replaced two previously literal SR-32/SR-33 asset paths with their existing constants to resolve the last observed `flutter analyze` unused-field failure.
+- Main commits: SR-34 asset `370fbac`; SR-34 tracker `9658682`; SR-35 asset `3360a73`; SR-35 ID/schema correction `d8dbd9a`; SR-35 pubspec `8d26c82`; loader/lint fix `bca617d`; SR-35 tracker `02207b7` then ID sync `7df306b`; tests `6e152b4`; SR-34 OCR hold update `fee7cd0` and tracker `f36f9a4`; regression QA update `24c2b61`; SR-26 tracker completion `2cd5ded`.
+- Exact-main CI for `2cd5ded6b5ce05b452340e66aa1d5127d2e39b8b` was not returned at check time. The workflow check on prior head `24c2b61a385b69fb70f6277c65a4ab27334c9fb5` had test and Flutter workflows in progress at last poll. No exact-current-head Dart/test/release APK result or APK artifact is claimed. Firebase-configured signed distribution is not confirmed.
+- All added content remains NEEDS_REVIEW and offline-candidate-only, not live DB/quiz/verified Previous Exam. No DB migration, seed, production write or publication.
+
+**NEXT EXACT ACTION:** inspect the latest current-main Flutter and Backend Actions; verify the 2,807 bundle-count regression, Dart analysis, mobile tests and release APK checks. Then continue only the next still-unprocessed SR-26–SR-35 paper queue; do not repeat already-present assets.
+
+---
+
 ## 2026-12-26 — SR-34 Indian/World GK: 25 review candidates added
 
 - Source: `docs/sources/34. gk.pdf`; SHA-256 `29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0`; 24 pages. Exam: **Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022**, GK and Others (Paper-I), exam date **30-04-2023**.
