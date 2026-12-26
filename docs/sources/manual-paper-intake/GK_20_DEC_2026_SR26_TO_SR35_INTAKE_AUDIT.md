@@ -1,3 +1,18 @@
+## 2026-12-26 — SR-30 Rajasthan GK tail
+
+- Source `docs/sources/30. gk.pdf`, SHA-256 `6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c`, Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Paper-I Group-B, booklet STB-22, paper OB.
+- Added 13 review-only questions Q80–Q87/Q96–Q100 to `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json`. All 13 have four Hindi/English options, Hindi answer/explanation, RPSC official final-key option, current canonical concept and source page/hash.
+- Correction to earlier tracker state: RPSC final-key Q94 is deleted; Q100 is **valid, option 2 (सलहदी तंवर)**. Do not mark Q100 deleted.
+- Q88 matching-code choices unreadable, Q89 absent in OCR, Q90–Q93 and Q95 have ambiguous question-to-stem mappings on the two-column OCR p22; hold with reasons. Original page-image QA pending.
+- Q82 date-specific forest-area value cites Forest Department Administrative Report 2021–22 p10, 32,864.62 sq km as of 31-03-2022; do not present as current.
+- SR-30 tracker remains 100/100 with 13 candidates, 7 OCR holds and Q94 deleted. Asset is registered/loaded offline and has a regression test. Expected candidate aggregate 2,820.
+- Exact source-content/test head `6684ddf9dcc58346604aac2189f0cf2e23076594`: Flutter job `160547385831` and Backend job `160547385809` were running at the last poll; current docs-only main head `39352290f8b596660970d29ba096ddaf7a4f72a1` has an additional Backend run #51927188421 queued. No passing results or APK artifact verified yet.
+- All 13 additions remain NEEDS_REVIEW and candidate-only; no live database writes or Previous Exam verified-history publication.
+
+**NEXT:** inspect those exact-head jobs and APK gate; then process next live pending source queue without repeating existing assets.
+
+---
+
 ## 2026-12-26 — Source intake reconciliation update
 
 This section supersedes older statements below that reported SR-26 Q51–Q100 as pending or said SR-26–SR35 candidates were not yet wired.
