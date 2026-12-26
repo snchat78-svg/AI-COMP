@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2540 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2779 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2754));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2540));
+    expect(items, hasLength(2779));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2779));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -4037,6 +4037,49 @@ void main() {
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
     expect(raw['deferred_question_numbers'], expectedNumbers);
+  });
+
+
+
+  test('SR-34 Indian and World GK Q29-Q56 loads 25 Hindi final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr34 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-34-Q') &&
+            item.conceptId.startsWith('catalog.indian_'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      29: 4, 30: 4, 31: 1, 32: 2, 33: 1,
+      35: 3, 36: 2, 38: 4, 39: 3, 40: 1,
+      41: 4, 42: 3, 43: 2, 44: 1, 45: 4,
+      46: 2, 47: 3, 48: 4, 49: 2, 50: 4,
+      52: 2, 53: 3, 54: 4, 55: 3, 56: 3,
+    };
+    expect(sr34, hasLength(25));
+    expect(sr34.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr34) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.indian_'));
+      expect(item.pdfPage, inInclusiveRange(8, 14));
+      expect(item.sourceReference, startsWith('SR-34 — Senior Physical Education Teacher'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page='));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(sr34.any((item) => item.questionNumber == 34), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 37), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 51), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 57), isFalse);
   });
 
 
