@@ -1,0 +1,684 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-28 Q101-Q124: seven readable candidates Q116 and Q119-Q124. Q117 and Q118 officially deleted. Q101-Q115 skipped because math/complex-analysis expressions and options are corrupted in OCR.",
+  "candidate_count": 7,
+  "source_question_count": 24,
+  "excluded_question_numbers": [
+    117,
+    118
+  ],
+  "skipped_question_numbers": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "skipped_questions": [
+    {
+      "question_number": 101,
+      "pdf_page": 22,
+      "reason": "Polynomial/differential/matrix expressions or options are corrupted in OCR."
+    },
+    {
+      "question_number": 102,
+      "pdf_page": 22,
+      "reason": "Polynomial/differential/matrix expressions or options are corrupted in OCR."
+    },
+    {
+      "question_number": 103,
+      "pdf_page": 22,
+      "reason": "Polynomial/differential/matrix expressions or options are corrupted in OCR."
+    },
+    {
+      "question_number": 104,
+      "pdf_page": 23,
+      "reason": "Differential-equation or integral expression/options are corrupted in OCR."
+    },
+    {
+      "question_number": 105,
+      "pdf_page": 23,
+      "reason": "Differential-equation or integral expression/options are corrupted in OCR."
+    },
+    {
+      "question_number": 106,
+      "pdf_page": 23,
+      "reason": "Differential-equation or integral expression/options are corrupted in OCR."
+    },
+    {
+      "question_number": 107,
+      "pdf_page": 23,
+      "reason": "Differential-equation or integral expression/options are corrupted in OCR."
+    },
+    {
+      "question_number": 108,
+      "pdf_page": 24,
+      "reason": "Complex-analysis statements, contour/Laurent expressions or surface equation are unreadable in OCR."
+    },
+    {
+      "question_number": 109,
+      "pdf_page": 24,
+      "reason": "Complex-analysis statements, contour/Laurent expressions or surface equation are unreadable in OCR."
+    },
+    {
+      "question_number": 110,
+      "pdf_page": 24,
+      "reason": "Complex-analysis statements, contour/Laurent expressions or surface equation are unreadable in OCR."
+    },
+    {
+      "question_number": 111,
+      "pdf_page": 24,
+      "reason": "Complex-analysis statements, contour/Laurent expressions or surface equation are unreadable in OCR."
+    },
+    {
+      "question_number": 112,
+      "pdf_page": 25,
+      "reason": "Special-function formulas or integral expressions/options are garbled in OCR; cannot safely reconstruct."
+    },
+    {
+      "question_number": 113,
+      "pdf_page": 25,
+      "reason": "Special-function formulas or integral expressions/options are garbled in OCR; cannot safely reconstruct."
+    },
+    {
+      "question_number": 114,
+      "pdf_page": 25,
+      "reason": "Special-function formulas or integral expressions/options are garbled in OCR; cannot safely reconstruct."
+    },
+    {
+      "question_number": 115,
+      "pdf_page": 25,
+      "reason": "Special-function formulas or integral expressions/options are garbled in OCR; cannot safely reconstruct."
+    }
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "RPSC official final key cross-checked; original uploaded PDF page-image QA pending. Candidates remain review-only. Questions with unreadable equations were not guessed.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+    "secondary_question_reference": "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q116",
+      "concept_id": "catalog.computer_application_powerpoint",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं सूचना प्रौद्योगिकी",
+      "canonical_subtopic": "MS PowerPoint — वीडियो में बुकमार्क जोड़ना",
+      "question_number": 116,
+      "question_text_hi": "एक छात्र PowerPoint वीडियो में बुकमार्क जोड़ना चाहता है। उसे कौन-से चरण अपनाने चाहिए?",
+      "original_question_text_en": "A student wants to add a bookmark to a PowerPoint video. Which steps should be followed?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Insert टैब पर क्लिक कर बुकमार्क जोड़ना"
+        },
+        {
+          "key": "2",
+          "text": "Playback टैब पर क्लिक कर बुकमार्क जोड़ना"
+        },
+        {
+          "key": "3",
+          "text": "View टैब पर क्लिक कर बुकमार्क जोड़ना"
+        },
+        {
+          "key": "4",
+          "text": "Design टैब पर क्लिक कर बुकमार्क जोड़ना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Click the Insert tab and add a bookmark"
+        },
+        {
+          "key": "2",
+          "text": "Click the Playback tab and add a bookmark"
+        },
+        {
+          "key": "3",
+          "text": "Click the View tab and add a bookmark"
+        },
+        {
+          "key": "4",
+          "text": "Click the Design tab and add a bookmark"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Playback टैब पर क्लिक कर बुकमार्क जोड़ना",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 26,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 116",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 116, मूल PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=26",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; QUESTION TRANSCRIPTION CROSS-CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "PowerPoint में वीडियो चुनने के बाद Playback टैब के अंतर्गत Add Bookmark विकल्प से वीडियो में बुकमार्क जोड़ा जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q119",
+      "concept_id": "catalog.computer_application_excel",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं सूचना प्रौद्योगिकी",
+      "canonical_subtopic": "MS Excel — COUNTIF/SUMIF में wildcard characters",
+      "question_number": 119,
+      "question_text_hi": "Excel में COUNTIF या SUMIF जैसे फ़ंक्शनों में टेक्स्ट स्ट्रिंग के भीतर या search criteria के रूप में किन wildcard characters का उपयोग किया जा सकता है?",
+      "original_question_text_en": "Which characters can be used as wildcard characters within a text string or as part of a search criterion in Excel functions such as COUNTIF or SUMIF?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "< और >"
+        },
+        {
+          "key": "2",
+          "text": "@ और /"
+        },
+        {
+          "key": "3",
+          "text": "~ और *"
+        },
+        {
+          "key": "4",
+          "text": "* और ?"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "< and >"
+        },
+        {
+          "key": "2",
+          "text": "@ and /"
+        },
+        {
+          "key": "3",
+          "text": "~ and *"
+        },
+        {
+          "key": "4",
+          "text": "* and ?"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — * और ?",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 26,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 119",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 119, मूल PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=26",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; QUESTION TRANSCRIPTION CROSS-CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "Excel में * शून्य या अधिक वर्णों और ? किसी एक वर्ण का प्रतिनिधित्व करता है। इसलिए सामान्य wildcard जोड़ी * और ? है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q120",
+      "concept_id": "catalog.accounting_information_system_final_accounts",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "लेखांकन एवं कंप्यूटर",
+      "canonical_subtopic": "लेखांकन सूचना प्रणाली — अंतिम खाता उप-प्रणाली",
+      "question_number": 120,
+      "question_text_hi": "लेखांकन सूचना प्रणाली (AIS) में अंतिम खाता उप-प्रणाली किससे संबंधित है?",
+      "original_question_text_en": "The final account sub-system in an Accounting Information System (AIS) deals with:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बजट की तैयारी"
+        },
+        {
+          "key": "2",
+          "text": "वेतन/Payroll तैयार करना"
+        },
+        {
+          "key": "3",
+          "text": "अंतिम खाते तैयार करना"
+        },
+        {
+          "key": "4",
+          "text": "इनमें से कोई नहीं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Preparation of budget"
+        },
+        {
+          "key": "2",
+          "text": "Preparation of payroll"
+        },
+        {
+          "key": "3",
+          "text": "Preparation of final accounts"
+        },
+        {
+          "key": "4",
+          "text": "None of these"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अंतिम खाते तैयार करना",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 120",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 120, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=27",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; QUESTION TRANSCRIPTION CROSS-CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अंतिम खाता उप-प्रणाली का कार्य वित्तीय अवधि के अंत में अंतिम खाते तैयार करना है, न कि बजट या payroll तैयार करना।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q121",
+      "concept_id": "catalog.computer_networking_email",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं सूचना प्रौद्योगिकी",
+      "canonical_subtopic": "ईमेल — ईमेल सेवाएँ एवं उपयोग",
+      "question_number": 121,
+      "question_text_hi": "ईमेल के संबंध में निम्नलिखित कथनों पर विचार कीजिए: A. ईमेल आईडी का उपयोग संचार के लिए किया जाता है। B. Outlook पर ईमेल आईडी बनाई जा सकती है। C. अपने द्वारा भेजे गए ईमेल को खोजा नहीं जा सकता। D. ईमेल भेजने की shortcut key Shift+Enter है। सही कथन चुनिए।",
+      "original_question_text_en": "Which of the following statements about email are correct? A. Email IDs are used for communication. B. An email ID can be created on Outlook. C. You cannot search an email sent by you. D. The shortcut key for sending email is Shift+Enter.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B और C सही हैं"
+        },
+        {
+          "key": "2",
+          "text": "A और B सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "B, C और D सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "सभी सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A, B and C are correct"
+        },
+        {
+          "key": "2",
+          "text": "A and B are correct"
+        },
+        {
+          "key": "3",
+          "text": "B, C and D are correct"
+        },
+        {
+          "key": "4",
+          "text": "All are correct"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — A और B सही हैं",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 121",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 121, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=27",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; QUESTION TRANSCRIPTION CROSS-CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "A और B सही हैं। भेजे गए ईमेल को Sent Items में खोजा जा सकता है, इसलिए C गलत है; Shift+Enter ईमेल भेजने की सामान्य सार्वभौमिक shortcut key नहीं है, इसलिए D भी गलत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q122",
+      "concept_id": "catalog.computer_security_malware",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं सूचना प्रौद्योगिकी",
+      "canonical_subtopic": "साइबर सुरक्षा — Worm malware",
+      "question_number": 122,
+      "question_text_hi": "ऐसा स्वतंत्र malicious program कौन-सा है जिसे चलने के लिए किसी host program की आवश्यकता नहीं होती?",
+      "original_question_text_en": "Which type of independent malicious program does not require a host program?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Trojan Horse"
+        },
+        {
+          "key": "2",
+          "text": "Worm"
+        },
+        {
+          "key": "3",
+          "text": "Trapdoor"
+        },
+        {
+          "key": "4",
+          "text": "Virus"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Trojan Horse"
+        },
+        {
+          "key": "2",
+          "text": "Worm"
+        },
+        {
+          "key": "3",
+          "text": "Trapdoor"
+        },
+        {
+          "key": "4",
+          "text": "Virus"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Worm",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 122",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 122, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=27",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; QUESTION TRANSCRIPTION CROSS-CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "Worm स्वतंत्र malware होता है जो स्वयं की प्रतियाँ बनाकर फैल सकता है; उसे किसी host program से जुड़ने की आवश्यकता नहीं होती।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q123",
+      "concept_id": "catalog.computer_security_digital_signatures",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं सूचना प्रौद्योगिकी",
+      "canonical_subtopic": "साइबर सुरक्षा — डिजिटल हस्ताक्षर",
+      "question_number": 123,
+      "question_text_hi": "डिजिटल हस्ताक्षर किसकी पुष्टि करने वाली तकनीक है?",
+      "original_question_text_en": "A digital signature is a technique which validates:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रामाणिकता (Authenticity)"
+        },
+        {
+          "key": "2",
+          "text": "अखंडता (Integrity)"
+        },
+        {
+          "key": "3",
+          "text": "अस्वीकरण न कर पाना (Non-repudiation)"
+        },
+        {
+          "key": "4",
+          "text": "ये सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Authenticity"
+        },
+        {
+          "key": "2",
+          "text": "Integrity"
+        },
+        {
+          "key": "3",
+          "text": "Non-repudiation"
+        },
+        {
+          "key": "4",
+          "text": "All of these"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ये सभी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 123",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 123, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=27",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; QUESTION TRANSCRIPTION CROSS-CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "डिजिटल हस्ताक्षर प्रेषक की प्रामाणिकता, संदेश की अखंडता और non-repudiation प्रदान करने में मदद करता है। इसलिए सभी तीनों गुण सही हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q124",
+      "concept_id": "catalog.computer_application_excel",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं सूचना प्रौद्योगिकी",
+      "canonical_subtopic": "MS Excel — Function Library की श्रेणियाँ",
+      "question_number": 124,
+      "question_text_hi": "MS Excel की Function Library में निम्नलिखित में से किस श्रेणी के सूत्र शामिल नहीं होते?",
+      "original_question_text_en": "Function Library of MS Excel does not include formulas of which category?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Logical formulas"
+        },
+        {
+          "key": "2",
+          "text": "Date and Time formulas"
+        },
+        {
+          "key": "3",
+          "text": "Chemical formulas"
+        },
+        {
+          "key": "4",
+          "text": "Financial formulas"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Logical formulas"
+        },
+        {
+          "key": "2",
+          "text": "Date and Time formulas"
+        },
+        {
+          "key": "3",
+          "text": "Chemical formulas"
+        },
+        {
+          "key": "4",
+          "text": "Financial formulas"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — Chemical formulas",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 124",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 124, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=27",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; QUESTION TRANSCRIPTION CROSS-CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "Excel की Function Library में Logical, Date & Time और Financial जैसी श्रेणियाँ होती हैं; Chemical formulas नाम की कोई मानक श्रेणी नहीं होती।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    }
+  ]
+}

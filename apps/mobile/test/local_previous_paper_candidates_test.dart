@@ -3679,6 +3679,16 @@ void main() {
         'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
   });
 
+  test('SR-28 Q101-Q124 loads readable candidates and records deleted/OCR skips', () async {
+    final items=await LocalPreviousPaperCandidates.loadAll();
+    final rows=items.where((x)=>x.candidateId.startsWith('GK20DEC26-SR-28-Q')&&x.questionNumber>=101&&x.questionNumber<=124).toList()..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const expected=<int,int>{116:2,119:4,120:3,121:2,122:2,123:4,124:3};
+    expect(rows,hasLength(7));expect(rows.map((x)=>x.questionNumber).toSet(),expected.keys.toSet());
+    for(final x in rows){expect(x.modelKeyOptionNumber,expected[x.questionNumber]);expect(x.questionTextHindi,isNotEmpty);expect(x.originalQuestionTextEnglish,isNotEmpty);expect(x.optionsHindi,hasLength(4));expect(x.optionsEnglish,hasLength(4));expect(x.answerInHindi,isNotEmpty);expect(x.explanationHindi,isNotEmpty);expect(x.answerKeyStatus,'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');expect(x.reviewStatus,'NEEDS_REVIEW');expect(x.liveDatabaseWrite,isFalse);}
+    final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr28_gk_q101_124_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'],7);expect(raw['source_question_count'],24);expect(raw['excluded_question_numbers'],<int>[117,118]);expect(raw['skipped_question_numbers'],List<int>.generate(15,(i)=>i+101));expect(raw['live_database_write'],false);
+  });
+
   test('SR-28 Q81-Q100 loads readable candidates and records deleted/OCR skips', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-28-Q') && item.questionNumber >= 81 && item.questionNumber <= 100).toList()..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));

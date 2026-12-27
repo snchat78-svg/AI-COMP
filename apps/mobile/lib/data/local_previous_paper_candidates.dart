@@ -884,6 +884,14 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02',
     );
 
+    final sr28GkNinthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr28_gk_q101_124_candidates.json',
+      sourceId:'SR-28', examName:'RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others', sourcePathPrefix:'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf',
+      expectedCount:7, expectedMaxQuestionNumber:124,
+      expectedQuestionNumbers:const <int>{116,119,120,121,122,123,124},
+      excludedQuestionNumbers:const <int>{117,118}, answerKeyStatus:'RPSC_OFFICIAL_FINAL_KEY_2024-09-02',
+    );
+
     final sr28GkEighthRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr28_gk_q81_100_candidates.json',
       sourceId: 'SR-28', examName: 'RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others', sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf',
@@ -2920,6 +2928,7 @@ class LocalPreviousPaperCandidates {
       ...sr28StatisticsSixthRows,
       ...sr28StatisticsSeventhRows,
       ...sr28GkEighthRows,
+      ...sr28GkNinthRows,
       ...sr29GkFirstRows,
       ...sr29GkSecondRows,
       ...sr29GkThirdRows,
