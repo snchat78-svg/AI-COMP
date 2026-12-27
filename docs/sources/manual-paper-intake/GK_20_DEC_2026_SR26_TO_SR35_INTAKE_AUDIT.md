@@ -1,5 +1,11 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-28 Q81–Q100 intake
+- Added 13 readable candidates Q81–Q86, Q88–Q92, Q94 and Q98 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr28_gk_q81_100_candidates.json`; each includes four Hindi/English options, official RPSC final-key option and Hindi explanation draft. Registered app loader/pubspec and regression test.
+- Q95 is officially deleted and excluded. Q87, Q93, Q96, Q97, Q99 and Q100 skipped without guessing because year/percentage, Gini numeric value, matrix/equation/limit expressions are corrupted in OCR; page and reason recorded.
+- Updated SR-28 tracker Q81–Q100 to final-key/deleted/candidate/skipped status. Candidates remain review-only; page-image QA and independent proofreading pending. No live DB write.
+- Next source-order range: SR-28 Q101–Q120, then Q121–Q140 and Q141–Q150.
+
 ## 2026-12-27 — SR-28 Q61–Q80 source-order intake
 - Added 11 readable candidates Q64, Q66, Q67, Q70, Q72–Q75 and Q77–Q79 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr28_statistics_q61_80_candidates.json`, each with four Hindi/English options, official RPSC final-key option and Hindi explanation draft. Registered in app loader and `pubspec.yaml`; added regression test.
 - Q69 is confirmed officially deleted. Q61–Q63, Q65, Q68, Q71, Q76 and Q80 were skipped without guessing because factorial/exponential formulas, option order or formula alternatives are corrupted in current OCR; exact PDF page and reason are stored in the JSON and tracker.

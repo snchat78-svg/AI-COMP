@@ -3679,6 +3679,16 @@ void main() {
         'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
   });
 
+  test('SR-28 Q81-Q100 loads readable candidates and records deleted/OCR skips', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-28-Q') && item.questionNumber >= 81 && item.questionNumber <= 100).toList()..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{81:1,82:2,83:1,84:1,85:1,86:4,88:3,89:2,90:1,91:2,92:2,94:1,98:4};
+    expect(rows,hasLength(13)); expect(rows.map((x)=>x.questionNumber).toSet(),expectedKeys.keys.toSet());
+    for(final item in rows){expect(item.modelKeyOptionNumber,expectedKeys[item.questionNumber]);expect(item.questionTextHindi,isNotEmpty);expect(item.originalQuestionTextEnglish,isNotEmpty);expect(item.optionsHindi,hasLength(4));expect(item.optionsEnglish,hasLength(4));expect(item.answerInHindi,isNotEmpty);expect(item.explanationHindi,isNotEmpty);expect(item.pdfPage,inInclusiveRange(18,21));expect(item.answerKeyStatus,'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');expect(item.reviewStatus,'NEEDS_REVIEW');expect(item.previousYearPaperLane,'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');expect(item.liveDatabaseWrite,isFalse);}
+    final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr28_gk_q81_100_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'],13);expect(raw['source_question_count'],20);expect(raw['excluded_question_numbers'],<int>[95]);expect(raw['skipped_question_numbers'],<int>[87,93,96,97,99,100]);expect(raw['review_status'],'NEEDS_REVIEW');expect(raw['live_database_write'],false);
+  });
+
   test('SR-28 Q61-Q80 loads readable candidates and records official deletion/OCR skips', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final rows = items.where((item) =>

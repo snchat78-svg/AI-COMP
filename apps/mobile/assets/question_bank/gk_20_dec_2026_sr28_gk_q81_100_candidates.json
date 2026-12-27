@@ -1,0 +1,1109 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-28 Q81-Q100: 13 readable candidates added (Q81-Q86, Q88-Q92, Q94 and Q98). Q95 officially deleted. Q87, Q93, Q96, Q97, Q99 and Q100 skipped due OCR-corrupted percentage/Gini/formula text.",
+  "candidate_count": 13,
+  "source_question_count": 20,
+  "excluded_question_numbers": [
+    95
+  ],
+  "skipped_question_numbers": [
+    87,
+    93,
+    96,
+    97,
+    99,
+    100
+  ],
+  "skipped_questions": [
+    {
+      "question_number": 87,
+      "pdf_page": 19,
+      "reason": "Year text and the four export-share percentage options are corrupted in OCR; official key option alone does not safely reconstruct the correct percentage."
+    },
+    {
+      "question_number": 93,
+      "pdf_page": 20,
+      "reason": "The Gini-coefficient value in statement (ii) is corrupted (OCR reads '00'); cannot decide whether the printed value is 0.0 or 1.0 without page-image QA."
+    },
+    {
+      "question_number": 96,
+      "pdf_page": 21,
+      "reason": "Quadratic-root expression and answer choices are broken across OCR lines; formulas cannot be reconstructed reliably."
+    },
+    {
+      "question_number": 97,
+      "pdf_page": 21,
+      "reason": "Determinant expression and requested algebraic result are corrupted in OCR; no safe transcription."
+    },
+    {
+      "question_number": 99,
+      "pdf_page": 22,
+      "reason": "Matrix/eigenvector expression is partially lost in OCR; matrix entries and option ratios cannot be confidently restored."
+    },
+    {
+      "question_number": 100,
+      "pdf_page": 22,
+      "reason": "Limit expression and its answer options are corrupted in OCR; no reliable mathematical reconstruction."
+    }
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Official RPSC final key cross-checked. Original uploaded PDF page-image visual QA is pending; candidates remain review-only, with no live DB write. Skip formulas/figures where OCR is incomplete rather than guessing.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+    "secondary_question_reference": "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q081",
+      "concept_id": "catalog.indian_economics_national_income",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र",
+      "canonical_subtopic": "राष्ट्रीय आय लेखांकन — सकल घरेलू उत्पाद",
+      "question_number": 81,
+      "question_text_hi": "सकल घरेलू उत्पाद (GDP) क्या है?",
+      "original_question_text_en": "Gross Domestic Product (GDP) is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एक वर्ष में देश की घरेलू सीमा के भीतर उत्पादित अंतिम वस्तुओं और सेवाओं का मूल्य"
+        },
+        {
+          "key": "2",
+          "text": "एक वर्ष में घरेलू सीमा के भीतर उत्पादित मध्यवर्ती वस्तुओं और सेवाओं का मूल्य"
+        },
+        {
+          "key": "3",
+          "text": "देश की घरेलू सीमा में उत्पादित केवल उपभोग वस्तुओं और सेवाओं का मूल्य"
+        },
+        {
+          "key": "4",
+          "text": "देश की घरेलू सीमा में उत्पादित केवल विनियोग वस्तुओं और सेवाओं का मूल्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The value of final goods and services produced within the domestic territory of a country during a year"
+        },
+        {
+          "key": "2",
+          "text": "The value of intermediate goods and services produced within domestic territory during a year"
+        },
+        {
+          "key": "3",
+          "text": "The value of only consumption goods and services produced within domestic territory"
+        },
+        {
+          "key": "4",
+          "text": "The value of only investment goods and services produced within domestic territory"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — एक वर्ष में देश की घरेलू सीमा के भीतर उत्पादित अंतिम वस्तुओं और सेवाओं का मूल्य",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 18,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 81",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 81, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=18",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "GDP किसी देश की घरेलू सीमा के भीतर एक निश्चित अवधि में उत्पादित अंतिम वस्तुओं और सेवाओं के बाजार मूल्य को मापता है। मध्यवर्ती वस्तुओं को दोहरी गणना से बचाने के लिए अलग से नहीं जोड़ा जाता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q082",
+      "concept_id": "catalog.indian_economics_keynesian_multiplier",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र",
+      "canonical_subtopic": "राष्ट्रीय आय — कीन्सीय व्यय गुणक",
+      "question_number": 82,
+      "question_text_hi": "यदि सीमान्त उपभोग प्रवृत्ति (MPC) का मान 0.75 है, तो व्यय गुणक का मान क्या होगा?",
+      "original_question_text_en": "If the value of Marginal Propensity to Consume (MPC) is 0.75, the value of the multiplier will be:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2"
+        },
+        {
+          "key": "2",
+          "text": "4"
+        },
+        {
+          "key": "3",
+          "text": "3"
+        },
+        {
+          "key": "4",
+          "text": "0.75"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2"
+        },
+        {
+          "key": "2",
+          "text": "4"
+        },
+        {
+          "key": "3",
+          "text": "3"
+        },
+        {
+          "key": "4",
+          "text": "0.75"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 4",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 18,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 82",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 82, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=18",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सरल व्यय गुणक k = 1/(1−MPC)। MPC=0.75 रखने पर k=1/0.25=4 होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q083",
+      "concept_id": "catalog.indian_economics_taxation_gst",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र एवं कर व्यवस्था",
+      "canonical_subtopic": "वस्तु एवं सेवा कर — GST की पृष्ठभूमि एवं प्रावधान",
+      "question_number": 83,
+      "question_text_hi": "भारत में वस्तु एवं सेवा कर (GST) के संबंध में निम्नलिखित कथनों में से कौन-से सही हैं? (i) GST का प्रस्ताव 2000 में अप्रत्यक्ष करों पर केलकर कार्यदल ने दिया था। (ii) कुछ विलासिता एवं हानिकारक वस्तुओं पर मुआवजा उपकर लगाया जाता है। (iii) प्रश्न में दी गई संरचना के अनुसार कंपोजिशन योजना की कारोबार सीमा 2 करोड़ रुपये तथा विशेष श्रेणी राज्यों में 50 लाख रुपये है। सही विकल्प चुनिए।",
+      "original_question_text_en": "Which statements about GST in India are correct? (i) GST was first proposed by the Kelkar Task Force on Indirect Taxes in 2000. (ii) Compensation cess is levied on demerit goods and certain luxury items. (iii) The composition scheme limit stated in the question is ₹2 crore and ₹50 lakh for special-category states.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (i) और (ii)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (ii) और (iii)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (i) और (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(i), (ii) और (iii) सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (i) and (ii)"
+        },
+        {
+          "key": "2",
+          "text": "Only (ii) and (iii)"
+        },
+        {
+          "key": "3",
+          "text": "Only (i) and (iii)"
+        },
+        {
+          "key": "4",
+          "text": "All (i), (ii) and (iii)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल (i) और (ii)",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 18,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 83",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 83, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=18",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम कुंजी विकल्प 1 (केवल कथन i और ii) निर्धारित करती है। तीसरे कथन में कारोबार सीमा की दी गई राशि तत्कालीन सामान्य प्रावधान से मेल नहीं खाती; इसलिए इसे सही नहीं माना गया। प्रश्न की समय-सापेक्ष सीमा को स्वतंत्र review में जाँचना चाहिए।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q084",
+      "concept_id": "catalog.indian_economics_monetary_policy",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र एवं मौद्रिक नीति",
+      "canonical_subtopic": "मौद्रिक नीति — खुले बाजार की क्रियाएँ",
+      "question_number": 84,
+      "question_text_hi": "अर्थव्यवस्था में मुद्रा की आपूर्ति बढ़ाने के लिए किसी देश का केंद्रीय बैंक क्या करता है?",
+      "original_question_text_en": "To increase the money supply in the economy, the Central Bank of a country:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "खुले बाजार में सरकारी प्रतिभूतियाँ खरीदता है"
+        },
+        {
+          "key": "2",
+          "text": "अनिवार्य आरक्षित अनुपात बढ़ाता है"
+        },
+        {
+          "key": "3",
+          "text": "ब्याज दर बढ़ाता है"
+        },
+        {
+          "key": "4",
+          "text": "खुले बाजार में सरकारी प्रतिभूतियाँ बेचता है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Purchases Government securities in the open market"
+        },
+        {
+          "key": "2",
+          "text": "Raises the required reserve ratio"
+        },
+        {
+          "key": "3",
+          "text": "Raises the level of interest rate"
+        },
+        {
+          "key": "4",
+          "text": "Sells Government securities in the open market"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — खुले बाजार में सरकारी प्रतिभूतियाँ खरीदता है",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 18,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 84",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 84, मूल PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=18",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "खुले बाजार में सरकारी प्रतिभूतियाँ खरीदने पर केंद्रीय बैंक बैंकिंग प्रणाली में धन डालता है। इससे बैंकों की तरलता और ऋण देने की क्षमता बढ़ सकती है; इसलिए मुद्रा आपूर्ति बढ़ती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q085",
+      "concept_id": "catalog.indian_economics_public_finance",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र एवं सार्वजनिक वित्त",
+      "canonical_subtopic": "राजकोषीय घाटा — प्रभावी राजस्व घाटा",
+      "question_number": 85,
+      "question_text_hi": "भारत के संघीय बजट में प्रभावी राजस्व घाटा किसे दर्शाता है?",
+      "original_question_text_en": "Effective revenue deficit in the Union Budget of India denotes:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजस्व घाटा − पूँजीगत परिसंपत्तियों के सृजन हेतु सहायता अनुदान"
+        },
+        {
+          "key": "2",
+          "text": "राजस्व घाटा + पूँजीगत परिसंपत्तियों के सृजन हेतु सहायता अनुदान"
+        },
+        {
+          "key": "3",
+          "text": "राजस्व घाटा − ब्याज भुगतान"
+        },
+        {
+          "key": "4",
+          "text": "राजस्व घाटा + ब्याज भुगतान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Revenue deficit minus grants-in-aid for creation of capital assets"
+        },
+        {
+          "key": "2",
+          "text": "Revenue deficit plus grants-in-aid for creation of capital assets"
+        },
+        {
+          "key": "3",
+          "text": "Revenue deficit minus interest payments"
+        },
+        {
+          "key": "4",
+          "text": "Revenue deficit plus interest payments"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — राजस्व घाटा − पूँजीगत परिसंपत्तियों के सृजन हेतु सहायता अनुदान",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 19,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 85",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 85, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=19",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "प्रभावी राजस्व घाटा = राजस्व घाटा − पूँजीगत परिसंपत्तियों के निर्माण के लिए दिए गए अनुदान। इसका उद्देश्य चालू व्यय और पूँजी निर्माण के लिए दिए गए अनुदानों में अंतर स्पष्ट करना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q086",
+      "concept_id": "catalog.indian_economics_foreign_trade_policy",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र एवं व्यापार नीति",
+      "canonical_subtopic": "विदेश व्यापार नीति 2023 — प्रमुख दृष्टिकोण",
+      "question_number": 86,
+      "question_text_hi": "विदेश व्यापार नीति 2023 के प्रमुख दृष्टिकोणों में निम्नलिखित में से कौन-सा शामिल नहीं है?",
+      "original_question_text_en": "Which of the following does not belong to the key approach of the Foreign Trade Policy 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "निर्यातकों, राज्यों, जिलों और भारतीय मिशनों के सहयोग से निर्यात प्रोत्साहन"
+        },
+        {
+          "key": "2",
+          "text": "व्यापार में सुगमता, लेनदेन लागत में कमी और ई-पहल"
+        },
+        {
+          "key": "3",
+          "text": "ई-कॉमर्स जिलों को निर्यात केंद्र बनाना तथा SCOMET नीति को सरल करना"
+        },
+        {
+          "key": "4",
+          "text": "भारत के प्रमुख औद्योगिक राज्यों में नए विशेष आर्थिक क्षेत्र (SEZ) स्थापित करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Export promotion through collaboration among exporters, states, districts and Indian missions"
+        },
+        {
+          "key": "2",
+          "text": "Ease of doing business, reducing transaction costs and e-initiatives"
+        },
+        {
+          "key": "3",
+          "text": "Developing e-commerce districts as export hubs and streamlining SCOMET policy"
+        },
+        {
+          "key": "4",
+          "text": "Developing new SEZs in major industrial states of India"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — भारत के प्रमुख औद्योगिक राज्यों में नए विशेष आर्थिक क्षेत्र (SEZ) स्थापित करना",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 19,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 86",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 86, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=19",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "विदेश व्यापार नीति 2023 में सहयोग आधारित निर्यात प्रोत्साहन, व्यापार सुगमता, ई-पहल और उभरते क्षेत्रों पर बल है। प्रमुख राज्यों में नए SEZ स्थापित करना इस सूची में नीति का मुख्य स्तंभ नहीं है; इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q088",
+      "concept_id": "catalog.indian_economics_balance_of_payments",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र एवं अंतरराष्ट्रीय व्यापार",
+      "canonical_subtopic": "भुगतान संतुलन — चालू खाते के डेबिट",
+      "question_number": 88,
+      "question_text_hi": "भुगतान संतुलन के चालू खाते में निम्नलिखित में से कौन-सा लेन-देन ऋणात्मक (debit) रूप में दर्ज होता है?",
+      "original_question_text_en": "Which of the following transactions is recorded as a debit in the current account of the Balance of Payments?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "माल का निर्यात"
+        },
+        {
+          "key": "2",
+          "text": "सेवाओं का निर्यात"
+        },
+        {
+          "key": "3",
+          "text": "विदेशियों को हस्तांतरण भुगतान"
+        },
+        {
+          "key": "4",
+          "text": "विदेशियों से हस्तांतरण भुगतान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Export of merchandise"
+        },
+        {
+          "key": "2",
+          "text": "Export of services"
+        },
+        {
+          "key": "3",
+          "text": "Transfer payments to foreigners"
+        },
+        {
+          "key": "4",
+          "text": "Transfer payments from foreigners"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — विदेशियों को हस्तांतरण भुगतान",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 19,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 88",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 88, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=19",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "विदेशियों को हस्तांतरण भुगतान देश से बाहर भुगतान का प्रवाह है और चालू खाते में डेबिट माना जाता है। निर्यात तथा विदेशियों से प्राप्त हस्तांतरण भुगतान क्रेडिट पक्ष में आते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q089",
+      "concept_id": "catalog.indian_economics_public_goods",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र",
+      "canonical_subtopic": "सार्वजनिक वस्तुएँ — प्रतिद्वंद्विता एवं अपवर्जन",
+      "question_number": 89,
+      "question_text_hi": "सार्वजनिक वस्तु (Public Good) की सही विशेषता क्या है?",
+      "original_question_text_en": "A public good is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रतिद्वंद्वी और अपवर्जी"
+        },
+        {
+          "key": "2",
+          "text": "गैर-प्रतिद्वंद्वी और गैर-अपवर्जी"
+        },
+        {
+          "key": "3",
+          "text": "प्रतिद्वंद्वी और गैर-अपवर्जी"
+        },
+        {
+          "key": "4",
+          "text": "गैर-प्रतिद्वंद्वी और अपवर्जी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rival and excludable"
+        },
+        {
+          "key": "2",
+          "text": "Non-rival and non-excludable"
+        },
+        {
+          "key": "3",
+          "text": "Rival and non-excludable"
+        },
+        {
+          "key": "4",
+          "text": "Non-rival and excludable"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — गैर-प्रतिद्वंद्वी और गैर-अपवर्जी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 19,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 89",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 89, मूल PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=19",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सार्वजनिक वस्तु में एक व्यक्ति का उपभोग दूसरे के उपभोग को कम नहीं करता (गैर-प्रतिद्वंद्वी) और लोगों को इसके उपयोग से बाहर रखना कठिन होता है (गैर-अपवर्जी)।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q090",
+      "concept_id": "catalog.indian_environment_sustainable_development",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "पर्यावरण एवं सतत विकास",
+      "canonical_subtopic": "अंतरराष्ट्रीय पर्यावरण सम्मेलन — एजेंडा 21",
+      "question_number": 90,
+      "question_text_hi": "एजेंडा 21 को निम्नलिखित में से किस सम्मेलन में अपनाया गया था?",
+      "original_question_text_en": "At which of the following summits was Agenda 21 adopted?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जून 1992 में ब्राजील के रियो डी जेनेरियो में आयोजित पृथ्वी शिखर सम्मेलन"
+        },
+        {
+          "key": "2",
+          "text": "सितंबर 2000 में न्यूयॉर्क में आयोजित सहस्राब्दि शिखर सम्मेलन"
+        },
+        {
+          "key": "3",
+          "text": "2002 में दक्षिण अफ्रीका में आयोजित सतत विकास पर विश्व शिखर सम्मेलन"
+        },
+        {
+          "key": "4",
+          "text": "सितंबर 2015 में संयुक्त राष्ट्र सतत विकास शिखर सम्मेलन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The Earth Summit in Rio de Janeiro, Brazil, June 1992"
+        },
+        {
+          "key": "2",
+          "text": "The Millennium Summit, New York, September 2000"
+        },
+        {
+          "key": "3",
+          "text": "World Summit on Sustainable Development, South Africa, 2002"
+        },
+        {
+          "key": "4",
+          "text": "UN Sustainable Development Summit, September 2015"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — जून 1992 में ब्राजील के रियो डी जेनेरियो में आयोजित पृथ्वी शिखर सम्मेलन",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 20,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 90",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 90, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=20",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "एजेंडा 21 को 1992 में ब्राजील के रियो डी जेनेरियो में आयोजित UN Conference on Environment and Development (Earth Summit) में अपनाया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q091",
+      "concept_id": "catalog.indian_economics_human_development",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "मानव विकास एवं सूचकांक",
+      "canonical_subtopic": "मानव विकास सूचकांक — आयाम एवं गणना",
+      "question_number": 91,
+      "question_text_hi": "मानव विकास रिपोर्ट 2021–2022 के बारे में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
+      "original_question_text_en": "Which of the following statements is not true about the Human Development Report 2021–2022?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "HDI के तीन आयाम दीर्घ एवं स्वस्थ जीवन, ज्ञान तक पहुँच और सभ्य जीवन स्तर हैं।"
+        },
+        {
+          "key": "2",
+          "text": "HDI तीन आयामों के सामान्यीकृत सूचकांकों का अंकगणितीय माध्य है।"
+        },
+        {
+          "key": "3",
+          "text": "जन्म के समय जीवन प्रत्याशा के आँकड़े UNDESA से लिए गए थे।"
+        },
+        {
+          "key": "4",
+          "text": "भारत का HDI मान 2021–2022 में 0.633 था।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The three HDI dimensions are a long and healthy life, access to knowledge and a decent standard of living"
+        },
+        {
+          "key": "2",
+          "text": "HDI is the arithmetic mean of the normalized indices for the three dimensions"
+        },
+        {
+          "key": "3",
+          "text": "Life-expectancy-at-birth data were collected from UNDESA"
+        },
+        {
+          "key": "4",
+          "text": "India's HDI value in 2021–2022 was 0.633"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — HDI तीन आयामों के सामान्यीकृत सूचकांकों का अंकगणितीय माध्य है।",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 20,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 91",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 91, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=20",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "HDI तीन सामान्यीकृत आयाम सूचकांकों का ज्यामितीय माध्य है, अंकगणितीय माध्य नहीं। इसलिए कथन 2 गलत है। रिपोर्ट में भारत का HDI मान 0.633 दिया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q092",
+      "concept_id": "catalog.indian_agriculture_organic_farming",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कृषि एवं पर्यावरण",
+      "canonical_subtopic": "जैविक कृषि — सिक्किम",
+      "question_number": 92,
+      "question_text_hi": "भारत का कौन-सा राज्य विश्व का पहला पूर्ण जैविक कृषि वाला राज्य बना?",
+      "original_question_text_en": "Which state of India became the first state in the world to become fully organic in farming?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उत्तराखंड"
+        },
+        {
+          "key": "2",
+          "text": "सिक्किम"
+        },
+        {
+          "key": "3",
+          "text": "त्रिपुरा"
+        },
+        {
+          "key": "4",
+          "text": "झारखंड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Uttarakhand"
+        },
+        {
+          "key": "2",
+          "text": "Sikkim"
+        },
+        {
+          "key": "3",
+          "text": "Tripura"
+        },
+        {
+          "key": "4",
+          "text": "Jharkhand"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सिक्किम",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 20,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 92",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 92, मूल PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=20",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सिक्किम ने राज्यव्यापी स्तर पर जैविक खेती अपनाने की दिशा में अग्रणी पहल की और 2016 में इसे पूर्ण जैविक राज्य घोषित किया गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q094",
+      "concept_id": "catalog.indian_economics_innovation_index",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारतीय अर्थव्यवस्था एवं नवाचार",
+      "canonical_subtopic": "इंडिया इनोवेशन इंडेक्स 2021",
+      "question_number": 94,
+      "question_text_hi": "नीति आयोग द्वारा तैयार इंडिया इनोवेशन इंडेक्स 2021 में प्रमुख राज्यों की श्रेणी में कौन-सा राज्य शीर्ष पर था?",
+      "original_question_text_en": "Which state topped the major-states category in the India Innovation Index 2021 prepared by NITI Aayog?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कर्नाटक"
+        },
+        {
+          "key": "2",
+          "text": "तेलंगाना"
+        },
+        {
+          "key": "3",
+          "text": "हरियाणा"
+        },
+        {
+          "key": "4",
+          "text": "गुजरात"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Karnataka"
+        },
+        {
+          "key": "2",
+          "text": "Telangana"
+        },
+        {
+          "key": "3",
+          "text": "Haryana"
+        },
+        {
+          "key": "4",
+          "text": "Gujarat"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कर्नाटक",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 21,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 94",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 94, मूल PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=21",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इंडिया इनोवेशन इंडेक्स 2021 में प्रमुख राज्यों की श्रेणी में कर्नाटक शीर्ष पर था। सूचकांक राज्यों की नवाचार क्षमता और प्रदर्शन की तुलना करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q098",
+      "concept_id": "catalog.indian_government_schemes_rural_employment",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सरकारी योजनाएँ",
+      "canonical_subtopic": "ग्रामीण रोजगार — प्रधानमंत्री गरीब कल्याण रोजगार अभियान",
+      "question_number": 98,
+      "question_text_hi": "कोविड-19 महामारी से प्रभावित ग्रामीण आबादी की समस्याओं को संबोधित करने के लिए प्रधानमंत्री द्वारा कौन-सी योजना शुरू की गई थी?",
+      "original_question_text_en": "Which scheme was launched by the Prime Minister to address the issues of rural population affected by the COVID-19 pandemic?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आत्मनिर्भर भारत रोजगार योजना (ABRY)"
+        },
+        {
+          "key": "2",
+          "text": "प्रधानमंत्री रोजगार प्रोत्साहन योजना (PMRPY)"
+        },
+        {
+          "key": "3",
+          "text": "प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP)"
+        },
+        {
+          "key": "4",
+          "text": "प्रधानमंत्री गरीब कल्याण रोजगार अभियान (PMGKRA)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Atmanirbhar Bharat Rojgar Yojana (ABRY)"
+        },
+        {
+          "key": "2",
+          "text": "Pradhan Mantri Rojgar Protsahan Yojana (PMRPY)"
+        },
+        {
+          "key": "3",
+          "text": "Prime Minister's Employment Generation Programme (PMEGP)"
+        },
+        {
+          "key": "4",
+          "text": "Pradhan Mantri Garib Kalyan Rojgar Abhiyaan (PMGKRA)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — प्रधानमंत्री गरीब कल्याण रोजगार अभियान (PMGKRA)",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 21,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 98",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 98, मूल PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=21",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "प्रधानमंत्री गरीब कल्याण रोजगार अभियान कोविड-19 के कारण प्रभावित प्रवासी श्रमिकों और ग्रामीण क्षेत्रों में रोजगार/आजीविका के अवसर बढ़ाने के लिए शुरू किया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    }
+  ]
+}
