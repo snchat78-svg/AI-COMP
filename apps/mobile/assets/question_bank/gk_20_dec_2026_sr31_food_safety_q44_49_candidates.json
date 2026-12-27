@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q44-Q49: six valid Food Safety Officer concerned-subject questions on probiotics, food canning microbiology, acidophilus milk and fermentation. Bilingual questions/options, final-key answers and Hindi explanation drafts. Review-only.",
+  "candidate_count": 6,
+  "source_question_count": 6,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "note": "Printed OSF-32 page 11 contains Q44-Q48; Q49 follows on printed page 12. Original repository PDF page-image QA and independent content/taxonomy proofreading remain pending. No learner-facing publication or live database write.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q044",
+      "concept_id": "catalog.food_safety_microbiology_probiotics",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "प्रोबायोटिक — प्राकृतिक खाद्य स्रोत",
+      "question_number": 44,
+      "question_text_hi": "एक को छोड़कर सभी प्रोबायोटिक के समृद्ध प्राकृतिक स्रोत हैं:",
+      "question_text_en": "All are rich natural sources of probiotic except:",
+      "original_question_text_en": "All are rich natural sources of probiotic except:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "छाछ"
+        },
+        {
+          "key": "2",
+          "text": "केफिर"
+        },
+        {
+          "key": "3",
+          "text": "टेम्पेह"
+        },
+        {
+          "key": "4",
+          "text": "खट्टी रोटी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Buttermilk"
+        },
+        {
+          "key": "2",
+          "text": "Kefir"
+        },
+        {
+          "key": "3",
+          "text": "Tempeh"
+        },
+        {
+          "key": "4",
+          "text": "Sourdough bread"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — खट्टी रोटी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL PAPER TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 44",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 44, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=11",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इस प्रश्न में आधिकारिक कुंजी विकल्प 4 बताती है। छाछ, केफिर और टेम्पेह में जीवित लाभकारी सूक्ष्मजीवों के स्रोत मिल सकते हैं। खट्टी रोटी किण्वित खाद्य है, पर इसे समान अर्थ में समृद्ध प्रोबायोटिक स्रोत नहीं माना जाता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q045",
+      "concept_id": "catalog.food_safety_microbiology_food_bacteria",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य परिरक्षण — डिब्बाबंद खाद्य का सूक्ष्मजीवी जोखिम",
+      "question_number": 45,
+      "question_text_hi": "डिब्बाबंदी उद्योग में प्रमुख सूक्ष्मजीवी संदूषक कौन है?",
+      "question_text_en": "The chief microbial contaminant in the canning industry is:",
+      "original_question_text_en": "The chief microbial contaminant in the canning industry is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लैक्टोबैसिलस रैम्नोसस"
+        },
+        {
+          "key": "2",
+          "text": "क्लोस्ट्रीडियम बोटुलिनम"
+        },
+        {
+          "key": "3",
+          "text": "बैसिलस सबटिलिस"
+        },
+        {
+          "key": "4",
+          "text": "ट्राइकोडर्मा पॉलीस्पोरम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lactobacillus rhamnosus"
+        },
+        {
+          "key": "2",
+          "text": "Clostridium botulinum"
+        },
+        {
+          "key": "3",
+          "text": "Bacillus subtilis"
+        },
+        {
+          "key": "4",
+          "text": "Trichoderma polysporum"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — क्लोस्ट्रीडियम बोटुलिनम",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL PAPER TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 45",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 45, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=11",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "Clostridium botulinum अवायवीय परिस्थितियों में बीजाणु बनाकर बढ़ सकता है और बोटुलिनम विष उत्पन्न कर सकता है। अनुचित रूप से संसाधित कम-अम्लीय डिब्बाबंद खाद्य में यह गंभीर खाद्य-सुरक्षा जोखिम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q046",
+      "concept_id": "catalog.food_safety_microbiology_dairy_technology",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Dairy Technology",
+      "canonical_subtopic": "किण्वित दुग्ध उत्पाद — एसिडोफिलस दूध",
+      "question_number": 46,
+      "question_text_hi": "एसिडोफिलस दूध के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+      "question_text_en": "Which of the following statements is correct with respect to acidophilus milk?",
+      "original_question_text_en": "Which of the following statements is correct with respect to acidophilus milk?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह कम वसा/स्किम्ड दूध से तैयार होता है।"
+        },
+        {
+          "key": "2",
+          "text": "लैक्टोबैसिलस एसिडोफिलस इसके उत्पादन के लिए मुख्य जीव है।"
+        },
+        {
+          "key": "3",
+          "text": "इसके उत्पादन का इष्टतम तापमान लगभग 37 °C है।"
+        },
+        {
+          "key": "4",
+          "text": "उपरोक्त सभी सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It is prepared from low-fat/skimmed milk."
+        },
+        {
+          "key": "2",
+          "text": "Lactobacillus acidophilus is the main organism used for its production."
+        },
+        {
+          "key": "3",
+          "text": "The optimum production temperature is about 37 °C."
+        },
+        {
+          "key": "4",
+          "text": "All are correct."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — उपरोक्त सभी सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL PAPER TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 46",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 46, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=11",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "तीनों कथन सही हैं: एसिडोफिलस दूध प्रायः कम वसा/स्किम्ड दूध से तैयार किया जाता है, इसमें Lactobacillus acidophilus मुख्य कल्चर है और लगभग 37 °C तापमान उपयुक्त होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q047",
+      "concept_id": "catalog.food_safety_microbiology_fermentation",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य किण्वन — एल यीस्ट",
+      "question_number": 47,
+      "question_text_hi": "एल यीस्ट का प्रयोग ______ के रूप में किया जाता है।",
+      "question_text_en": "Ale yeast is used as:",
+      "original_question_text_en": "Ale yeast is used as:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वाइन उत्पादन के लिए शीर्ष-किण्वन खमीर"
+        },
+        {
+          "key": "2",
+          "text": "बीयर उत्पादन के लिए शीर्ष-किण्वन खमीर"
+        },
+        {
+          "key": "3",
+          "text": "वाइन उत्पादन के लिए नीचे-किण्वन खमीर"
+        },
+        {
+          "key": "4",
+          "text": "बीयर उत्पादन के लिए नीचे-किण्वन खमीर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Top-fermenting yeast for wine production"
+        },
+        {
+          "key": "2",
+          "text": "Top-fermenting yeast for beer production"
+        },
+        {
+          "key": "3",
+          "text": "Bottom-fermenting yeast for wine production"
+        },
+        {
+          "key": "4",
+          "text": "Bottom-fermenting yeast for beer production"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बीयर उत्पादन के लिए शीर्ष-किण्वन खमीर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL PAPER TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 47",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 47, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=11",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "एल यीस्ट सामान्यतः Saccharomyces cerevisiae का शीर्ष-किण्वन प्रकार है और एले बीयर के निर्माण में उपयोग होता है। नीचे-किण्वन यीस्ट का संबंध सामान्यतः लेगर बीयर से है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q048",
+      "concept_id": "catalog.food_safety_microbiology_fermentation",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य किण्वन — सॉकरक्राउट एवं लैक्टिक अम्ल जीवाणु",
+      "question_number": 48,
+      "question_text_hi": "गोभी के किण्वन में अत्यधिक उच्च तापमान किस सूक्ष्मजीव की वृद्धि को रोकते हैं?",
+      "question_text_en": "An excessively high temperature in the fermentation of sauerkraut may inhibit the growth of:",
+      "original_question_text_en": "An excessively high temperature in the fermentation of sauerkraut may inhibit the growth of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बैसिलस मेसेन्टेरोइड्स"
+        },
+        {
+          "key": "2",
+          "text": "ल्यूकोनोस्टोक"
+        },
+        {
+          "key": "3",
+          "text": "दोनों बैसिलस मेसेन्टेरोइड्स और ल्यूकोनोस्टोक"
+        },
+        {
+          "key": "4",
+          "text": "न तो बैसिलस मेसेन्टेरोइड्स और न ही ल्यूकोनोस्टोक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bacillus mesenteroides"
+        },
+        {
+          "key": "2",
+          "text": "Leuconostoc"
+        },
+        {
+          "key": "3",
+          "text": "Both Bacillus mesenteroides and Leuconostoc"
+        },
+        {
+          "key": "4",
+          "text": "Neither Bacillus mesenteroides nor Leuconostoc"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ल्यूकोनोस्टोक",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL PAPER TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 48",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 48, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=11",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "सॉकरक्राउट के प्रारंभिक किण्वन में Leuconostoc जैसे मेसोफिलिक लैक्टिक-अम्ल जीवाणु महत्वपूर्ण होते हैं। बहुत अधिक तापमान इनकी वृद्धि को बाधित कर सकता है; आधिकारिक कुंजी विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q049",
+      "concept_id": "catalog.food_safety_microbiology_fermentation",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Processing",
+      "canonical_subtopic": "किण्वित पेय — बीयर का कच्चा माल",
+      "question_number": 49,
+      "question_text_hi": "बीयर के उत्पादन के लिए किस सब्सट्रेट का उपयोग किया जाता है?",
+      "question_text_en": "Which substrate is used for the production of beer?",
+      "original_question_text_en": "Which substrate is used for the production of beer?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गुड़ का शीरा"
+        },
+        {
+          "key": "2",
+          "text": "गन्ने का रस"
+        },
+        {
+          "key": "3",
+          "text": "अंगूर"
+        },
+        {
+          "key": "4",
+          "text": "जौ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Molasses"
+        },
+        {
+          "key": "2",
+          "text": "Sugarcane juice"
+        },
+        {
+          "key": "3",
+          "text": "Grapes"
+        },
+        {
+          "key": "4",
+          "text": "Barley"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जौ",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL PAPER TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 49",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 49, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "बीयर बनाने में माल्टेड जौ प्रमुख अनाज/सब्सट्रेट होता है। अंकुरित जौ के एंजाइम स्टार्च को किण्वनीय शर्करा में बदलने में मदद करते हैं, जिसे यीस्ट अल्कोहल और कार्बन डाइऑक्साइड में किण्वित करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}
