@@ -1,3 +1,11 @@
+## 2026-12-27 — Latest available APK artifact reconciliation
+
+- Newest non-expired `ai-comp-mobile-android-apk` artifact currently listed: artifact **17736463188**, created 2026-12-24 04:23:21Z, SHA-256 `bf8c19a991c3a3263e7e9c1c59067e64777f606f8673c45f89e4437e05c6469c`, 26,517,394 bytes. Its successful workflow is [#51506956796](https://github.com/snchat78-svg/AI-COMP/actions/runs/51506956796) on main SHA `f3b6ca946fc88a37858929f0a74ca67a41547f33`.
+- The historical run's Dart analysis, mobile tests, release-mode test APK build, APK verification and upload all passed. The “Require real Firebase configuration for distributable APK” step was **skipped**, so this is a CI test APK, not a Firebase-configured signed distributable. It predates the current SR-28 intake and is not evidence for the latest app code.
+- Current main after the documentation audit is `39ad5f7afb99d942c5446c851598dbe6ea3694f9`; no push-triggered workflow run is associated with this docs-only head. The relevant code-head Flutter run #52047607817 remains in progress and Backend #52047607840 remains queued; no artifact exists for those runs at the last inspection.
+
+---
+
 ## 2026-12-27 — SR-30 official page-image access diagnosis
 
 - Re-attempted the original SR-30 Group-B source image for Rajasthan-GK Q88–Q93/Q95. The official RPSC source URL resolved from its official-paper listing is `https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/6FFF087D-A7E3-4B0B-8562-4BF044952FFA.pdf`; supported PDF opening returned “URL is not accessible via this tool”. The stored GitHub raw PDF also could not be opened in the supported viewer. No question text/options were taken from unofficial mirrors.
