@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 3039 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3049 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3039));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3039));
+    expect(items, hasLength(3049));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3049));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3319,6 +3319,62 @@ void main() {
         'catalog.indian_mathematics_differential_equations');
     final raw = jsonDecode(await rootBundle.loadString(
       'assets/question_bank/gk_20_dec_2026_sr27_mathematics_q121_130_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 10);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+  });
+
+  test('SR-27 Mathematics Q131-Q140 loads ten Hindi final-key candidates with explanations', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-27-Q') &&
+            item.questionNumber >= 131 &&
+            item.questionNumber <= 140)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      131: 4, 132: 2, 133: 3, 134: 4, 135: 2,
+      136: 3, 137: 1, 138: 4, 139: 2, 140: 1,
+    };
+    expect(sr27, hasLength(10));
+    expect(sr27.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr27) {
+      expect(item.subject, 'गणित');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.indian_mathematics_'));
+      expect(item.pdfPage, inInclusiveRange(27, 28));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourceReference, contains('SR-27'));
+    }
+    expect(sr27.firstWhere((item) => item.questionNumber == 131).conceptId,
+        'catalog.indian_mathematics_optimization');
+    expect(sr27.firstWhere((item) => item.questionNumber == 132).conceptId,
+        'catalog.indian_mathematics_differential_equations');
+    expect(sr27.firstWhere((item) => item.questionNumber == 134).conceptId,
+        'catalog.indian_mathematics_special_functions');
+    expect(sr27.firstWhere((item) => item.questionNumber == 136).conceptId,
+        'catalog.indian_mathematics_numerical_methods');
+    expect(sr27.firstWhere((item) => item.questionNumber == 137).answerInHindi,
+        'विकल्प 1 — 0.9389');
+    expect(sr27.firstWhere((item) => item.questionNumber == 139).answerInHindi,
+        'विकल्प 2 — J₋₁(x)');
+    expect(sr27.firstWhere((item) => item.questionNumber == 140).conceptId,
+        'catalog.indian_mathematics_linear_algebra');
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr27_mathematics_q131_140_candidates.json',
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 10);
     expect(raw['review_status'], 'NEEDS_REVIEW');
