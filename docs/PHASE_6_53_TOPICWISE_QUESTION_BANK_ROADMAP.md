@@ -1598,3 +1598,14 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 
 - The newest available Flutter APK artifact found during this run is [artifact #17736463188](https://github.com/snchat78-svg/AI-COMP/actions/runs/51506956796/artifacts/17736463188), from older main SHA `f3b6ca946fc88a37858929f0a74ca67a41547f33` (not the current main HEAD). Flutter workflow #51506956796 passed Dart analysis, mobile tests, release-mode test APK build, APK verification and upload; the Firebase-configured distributable gate was SKIPPED.
 - Downloaded and inspected ZIP: 26,517,394 bytes; GitHub digest `sha256:bf8c19a991c3a3263e7e9c1c59067e64777f606f8673c45f89e4437e05c6469c`. It contains `app-release.apk` (56,108,799 bytes), SHA-256 `3d72d6ebc48bce6ef8101d31d16a4edf35e3bc5a4137b92ae679692116ed5d07`. This is an older CI test APK only and does not validate or represent the current main HEAD.
+
+## 2026-12-27 — SR-27 Statistics/Mathematics completion and next content priority
+
+- Completed the SR-27 150-question paper tracker and imported all 146 readable candidates through Q150. Officially deleted Q47/Q54/Q113 remain excluded; Q101 is an explicit OCR conflict skip (do not fabricate a candidate).
+- New SR-27 ranges: Statistics Q61–Q100 (40 candidates); Q102–Q110 (9); Mathematics Q111–Q112/Q114–Q120 (9); Q121–Q130 (10); Q131–Q140 (10); Q141–Q150 (10). All have four Hindi options, answer in Hindi, explanation draft, final-key option, source PDF/page and canonical/local topic mapping.
+- Registered assets, offline loader and per-range Flutter tests. Global candidate aggregate assertion is 3,059 (was 2,971 before the 88 new SR-27 candidate appearances). Latest runs `52046254750` (Flutter) and `52046254591` (backend tests) were still queued at checkpoint time; tracker close-out backend run `52046272142` was also queued. Await exact-head CI before claiming validation or publishing an APK.
+- All new rows remain `NEEDS_REVIEW`, offline candidate-only, no live DB write, no verified-history promotion. Original page-image visual QA and independent proofreading are still pending.
+
+**NEXT:** follow the cross-paper order—reconcile and finish the deferred SR-34 Indian GK items Q9, Q10, Q11, Q14, Q16 and Q18 where full stems/options can be recovered; record any unreadable item as OCR skip without guessing. Then inspect any further Indian GK tracker gaps before moving back to Hindi/English/Maths/Science. Continue from `docs/PROJECT_CONTINUITY_CHECKPOINT.md` first.
+
+---
