@@ -117,7 +117,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संधि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संधि-विच्छेद में त्रुटिपूर्ण विकल्प की पहचान। संधि/संधि-विच्छेद में मूल पदों की पहचान और स्वर-व्यंजन के मेल से बनने वाले ध्वनि-रूप को नियम से जाँचा जाता है। दिए गए रूप में वही विकल्प सही/त्रुटिपूर्ण माना जाएगा जिसका पद-विभाजन और ध्वनि-परिवर्तन नियम से मेल खाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ‘अक्षौहिणी’ का दिया गया संधि-विच्छेद अशुद्ध है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-002",
@@ -169,7 +171,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "सभी शब्द शुद्ध लिखे गए विकल्प का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: रीत्यनुसार, अभयारण्य।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-003",
@@ -221,7 +225,9 @@
       "canonical_topic": "भाषा प्रयोग एवं साहित्य",
       "canonical_subtopic": "विराम-चिह्न",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "जिस वाक्य में विराम-चिह्नों का असंगत प्रयोग है, उसकी पहचान। विराम-चिह्न वाक्य का आशय, ठहराव और प्रश्न/कथन का स्वरूप स्पष्ट करते हैं। सही चिह्न वाक्य की रचना और अर्थ के अनुसार चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ‘कृपया, यह बताने का कष्ट करें कि हम क्या पढ़ें?’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-004",
@@ -273,7 +279,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "स्त्रीलिंग शब्द की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: देह।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-005",
@@ -325,7 +333,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "अव्यय एवं उसके भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संबंधसूचक अव्यय के बिना बने वाक्य की पहचान। अव्यय का रूप लिंग, वचन या पुरुष के अनुसार नहीं बदलता। संबंधसूचक अव्यय संज्ञा/सर्वनाम का दूसरे पद से संबंध बताता है, जबकि स्थान/काल बताने वाला शब्द क्रिया-विशेषण हो सकता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘नौकर यहाँ रहता है।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-006",
@@ -377,7 +387,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संधि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संधि की दृष्टि से त्रुटिरहित विकल्प का चयन। संधि/संधि-विच्छेद में मूल पदों की पहचान और स्वर-व्यंजन के मेल से बनने वाले ध्वनि-रूप को नियम से जाँचा जाता है। दिए गए रूप में वही विकल्प सही/त्रुटिपूर्ण माना जाएगा जिसका पद-विभाजन और ध्वनि-परिवर्तन नियम से मेल खाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ध्वनि + अर्थ = ध्वन्यर्थ।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-007",
@@ -429,7 +441,9 @@
       "canonical_topic": "भाषा प्रयोग एवं साहित्य",
       "canonical_subtopic": "विराम-चिह्न",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "उपविराम के चिह्न की पहचान। विराम-चिह्न वाक्य का आशय, ठहराव और प्रश्न/कथन का स्वरूप स्पष्ट करते हैं। सही चिह्न वाक्य की रचना और अर्थ के अनुसार चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: द्विबिंदु (:).। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-008",
@@ -481,7 +495,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "उपसर्ग",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "एकाधिक उपसर्ग से निर्मित शब्द की पहचान। उपसर्ग मूल शब्द के पहले जुड़कर उसके अर्थ में परिवर्तन या विशेषता लाता है। शब्द में जुड़े आरंभिक अर्थपूर्ण अंशों की संख्या और उनका वास्तविक प्रयोग देखकर उत्तर तय होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: परिसंख्या।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-009",
@@ -533,7 +549,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "वाक्य भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "मिश्र वाक्य का उदाहरण न होने वाले वाक्य का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ‘मैंने उसे बहुत समझाया परंतु वह नहीं आया।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-010",
@@ -585,7 +603,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "अनेक शब्दों के लिए एक शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "असंगत वाक्यांश–एक शब्द युग्म की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘जिसे अधिकार दिया गया हो — अधिवेत्ता’ असंगत युग्म है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-011",
@@ -637,7 +657,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "वाक्य शुद्धि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अशुद्ध वाक्य की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ‘गत रविवार को क्या दिन था?’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-012",
@@ -689,7 +711,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "तत्सम और तद्भव",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "तत्सम शब्द की पहचान। तत्सम शब्द संस्कृत के मूल रूप के निकट रहता है; तद्भव शब्द ध्वनि-परिवर्तन से विकसित होता है। देशज शब्द स्थानीय भाषिक विकास से और विदेशी शब्द अन्य भाषाओं से आए होते हैं। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: कुटीर।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-013",
@@ -741,7 +765,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "वाच्य",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "भाववाच्य के उदाहरण की पहचान। कर्तृवाच्य में कर्ता प्रमुख होता है, कर्मवाच्य में कर्म/जिस पर क्रिया होती है वह प्रमुख होता है और भाववाच्य में कर्ता गौण रहकर क्रिया के भाव पर बल दिया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘मुझसे चला नहीं जाता।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-014",
@@ -793,7 +819,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "जिस विकल्प के सभी शब्द अशुद्ध हैं, उसका चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘तत्वाधान’ और ‘प्रसंशा’ अशुद्ध रूप हैं।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-015",
@@ -845,7 +873,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "पर्यायवाची शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘मोर’ का पर्याय न होने वाले शब्द की पहचान। पर्यायवाची शब्दों के अर्थ समान या निकट होते हैं, लेकिन उनका प्रयोग संदर्भ के अनुसार जाँचना चाहिए। प्रश्न में दिए गए अर्थ-क्षेत्र से मेल न खाने वाला शब्द सही उत्तर होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: कलकंठ।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-016",
@@ -897,7 +927,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "तत्सम और तद्भव",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "विदेशी मूल के शब्द की पहचान। तत्सम शब्द संस्कृत के मूल रूप के निकट रहता है; तद्भव शब्द ध्वनि-परिवर्तन से विकसित होता है। देशज शब्द स्थानीय भाषिक विकास से और विदेशी शब्द अन्य भाषाओं से आए होते हैं। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ईसवी।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-017",
@@ -949,7 +981,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "समास",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "तत्पुरुष समास वाले सभी शब्दों के समूह का चयन। समास में दो या अधिक पद मिलकर संक्षिप्त पद बनाते हैं। तत्पुरुष समास में उत्तरपद प्रधान होता है और विग्रह में दोनों पदों के बीच कारक-संबंध समझा जा सकता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: गृहस्थ, जलज, खग।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-018",
@@ -1001,7 +1035,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "तत्सम और तद्भव",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "तद्भव शब्द की पहचान। तत्सम शब्द संस्कृत के मूल रूप के निकट रहता है; तद्भव शब्द ध्वनि-परिवर्तन से विकसित होता है। देशज शब्द स्थानीय भाषिक विकास से और विदेशी शब्द अन्य भाषाओं से आए होते हैं। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: छाज।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-019",
@@ -1053,7 +1089,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "मुहावरे",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "मुहावरे और उसके अर्थ का असंगत युग्म। मुहावरे और लोकोक्तियों का अर्थ रूढ़/प्रचलित होता है; उनका अर्थ शब्दों के शाब्दिक अर्थ से नहीं, पूरे प्रयोग और प्रसंग से समझा जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘टेक निभाना — हठ करना’ असंगत युग्म है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-020",
@@ -1105,7 +1143,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "कारक",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘से’ परसर्ग का करण कारक में प्रयोग न होने वाले वाक्य की पहचान। कारक संज्ञा/सर्वनाम का क्रिया या वाक्य के अन्य पदों से संबंध बताता है। ‘से’ जैसे परसर्ग का कारक-निर्णय उसके अर्थ और वाक्य में भूमिका—साधन, पृथक्करण आदि—से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: ‘गाड़ी से बचकर चलो।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-021",
@@ -1157,7 +1197,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "तत्सम और तद्भव",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "देशज शब्द की पहचान। तत्सम शब्द संस्कृत के मूल रूप के निकट रहता है; तद्भव शब्द ध्वनि-परिवर्तन से विकसित होता है। देशज शब्द स्थानीय भाषिक विकास से और विदेशी शब्द अन्य भाषाओं से आए होते हैं। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: चसक।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-022",
@@ -1209,7 +1251,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "विलोम शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "असंगत विलोम युग्म की पहचान। विलोम शब्द किसी शब्द के विपरीत अर्थ को व्यक्त करता है। सही युग्म में दोनों शब्द अर्थ की दृष्टि से वास्तविक विपरीत होने चाहिए, केवल समान ध्वनि या रूप पर्याप्त नहीं है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: अदेह–विदेह।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-023",
@@ -1261,7 +1305,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "तत्सम और तद्भव",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "तत्सम शब्दों के पूर्ण समूह का चयन। तत्सम शब्द संस्कृत के मूल रूप के निकट रहता है; तद्भव शब्द ध्वनि-परिवर्तन से विकसित होता है। देशज शब्द स्थानीय भाषिक विकास से और विदेशी शब्द अन्य भाषाओं से आए होते हैं। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: अंचल, कांचन, गुहा।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-024",
@@ -1313,7 +1359,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "प्रत्यय",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘अक’ प्रत्यय से निर्मित न होने वाले शब्द की पहचान। प्रत्यय मूल शब्द/धातु के अंत में जुड़कर नया शब्द बनाता है। प्रत्यय की पहचान शब्द-निर्माण की प्रक्रिया से होती है, केवल अंत में समान अक्षर दिखने से नहीं। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: बालक।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-025",
@@ -1366,7 +1414,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "वाक्य भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "साधारण वाक्य का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: ‘तेजी के साथ दौड़ती हुई छोटी-छोटी सुनहरी मछलियाँ साफ दिखाई पड़ती थीं।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-026",
@@ -1418,7 +1468,9 @@
       "canonical_topic": "शब्द भंडार",
       "canonical_subtopic": "पारिभाषिक शब्दावली",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संगत अंग्रेज़ी–हिंदी पारिभाषिक शब्द-युग्म। पारिभाषिक शब्द किसी विशिष्ट विषय के मान्य तकनीकी अर्थ को व्यक्त करता है। सही हिंदी रूप वही है जो अंग्रेज़ी पद का सटीक और प्रचलित अर्थ देता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: EXPLICIT = स्पष्ट।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-027",
@@ -1470,7 +1522,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "क्रिया से निर्मित भाववाचक संज्ञाओं के समूह का चयन। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: मार, दौड़, चलन।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-028",
@@ -1522,7 +1576,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "गुणवाचक विशेषण का प्रयोग न होने वाले वाक्य की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘राम ने श्याम को बहुत समझाया।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-029",
@@ -1574,7 +1630,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "लोकोक्तियाँ",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘सूत न कपास, जुलाहे से लट्ठमलट्ठा’ का भावार्थ। मुहावरे और लोकोक्तियों का अर्थ रूढ़/प्रचलित होता है; उनका अर्थ शब्दों के शाब्दिक अर्थ से नहीं, पूरे प्रयोग और प्रसंग से समझा जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: अकारण झगड़ा करना।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-030",
@@ -1626,7 +1684,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संधि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संधि की दृष्टि से त्रुटिपूर्ण विकल्प की पहचान। संधि/संधि-विच्छेद में मूल पदों की पहचान और स्वर-व्यंजन के मेल से बनने वाले ध्वनि-रूप को नियम से जाँचा जाता है। दिए गए रूप में वही विकल्प सही/त्रुटिपूर्ण माना जाएगा जिसका पद-विभाजन और ध्वनि-परिवर्तन नियम से मेल खाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: तीसरा दिया गया संधि-रूप त्रुटिपूर्ण है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-031",
@@ -1678,7 +1738,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "विलोम शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "असंगत विलोम युग्म का चयन। विलोम शब्द किसी शब्द के विपरीत अर्थ को व्यक्त करता है। सही युग्म में दोनों शब्द अर्थ की दृष्टि से वास्तविक विपरीत होने चाहिए, केवल समान ध्वनि या रूप पर्याप्त नहीं है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: विहित–निहित।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-032",
@@ -1730,7 +1792,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘कुछ’ का अनिश्चयवाचक सर्वनाम के रूप में प्रयोग न होने वाले वाक्य की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘तुम कुछ काम किया करो।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-033",
@@ -1782,7 +1846,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "पर्यायवाची शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "परस्पर पर्यायवाची शब्दों वाले समूह का चयन। पर्यायवाची शब्दों के अर्थ समान या निकट होते हैं, लेकिन उनका प्रयोग संदर्भ के अनुसार जाँचना चाहिए। प्रश्न में दिए गए अर्थ-क्षेत्र से मेल न खाने वाला शब्द सही उत्तर होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: रद, दशन, द्विज।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-034",
@@ -1834,7 +1900,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "वाक्य शुद्धि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "शुद्ध वाक्य का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘यह कविता अनेक भाव प्रकट करती है।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-035",
@@ -1886,7 +1954,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "क्रिया एवं काल",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "सातत्यबोधक पक्ष वाले वाक्य की पहचान। क्रिया और काल का निर्णय कार्य के समय तथा उसकी निरंतरता/पूर्णता से होता है। सहायक क्रिया और क्रिया-रूप यह बताते हैं कि कार्य वर्तमान, भूत या भविष्य में है और जारी है या पूरा हो चुका है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: ‘वायुयान उड़ रहा है।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-036",
@@ -1938,7 +2008,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "वाक्य भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "वाक्य में उद्देश्य की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘मेरा भाई प्रशांत’।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-037",
@@ -1990,7 +2062,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "लोकोक्तियाँ",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘सावन हरे न भादों सूखे’ का निकटतम अर्थ। मुहावरे और लोकोक्तियों का अर्थ रूढ़/प्रचलित होता है; उनका अर्थ शब्दों के शाब्दिक अर्थ से नहीं, पूरे प्रयोग और प्रसंग से समझा जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: हर अवस्था में एक-सा रहना।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-038",
@@ -2042,7 +2116,9 @@
       "canonical_topic": "शब्द भंडार",
       "canonical_subtopic": "पारिभाषिक शब्दावली",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "असंगत पारिभाषिक शब्द-युग्म की पहचान। पारिभाषिक शब्द किसी विशिष्ट विषय के मान्य तकनीकी अर्थ को व्यक्त करता है। सही हिंदी रूप वही है जो अंग्रेज़ी पद का सटीक और प्रचलित अर्थ देता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: APPLICABLE = आवेदन असंगत है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-039",
@@ -2094,7 +2170,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "अनेक शब्दों के लिए एक शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "वाक्यांश के लिए उपयुक्त एक शब्द का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘जो पार कर चुका हो’ = निस्तीर्ण।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-040",
@@ -2146,7 +2224,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "जातिवाचक संज्ञाओं वाले समूह की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: बहन, मंत्री, ठग।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-041",
@@ -2198,7 +2278,9 @@
       "canonical_topic": "शब्द भंडार",
       "canonical_subtopic": "पारिभाषिक शब्दावली",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "DEBARRED का हिंदी पारिभाषिक अर्थ। पारिभाषिक शब्द किसी विशिष्ट विषय के मान्य तकनीकी अर्थ को व्यक्त करता है। सही हिंदी रूप वही है जो अंग्रेज़ी पद का सटीक और प्रचलित अर्थ देता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: विवर्जित।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-042",
@@ -2250,7 +2332,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "वाक्य भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अर्थ के आधार पर वाक्य के प्रकार की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: संदेहसूचक वाक्य।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-043",
@@ -2302,7 +2386,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "क्रिया एवं काल",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संकेतार्थ वृत्ति के उदाहरण की पहचान। क्रिया और काल का निर्णय कार्य के समय तथा उसकी निरंतरता/पूर्णता से होता है। सहायक क्रिया और क्रिया-रूप यह बताते हैं कि कार्य वर्तमान, भूत या भविष्य में है और जारी है या पूरा हो चुका है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ‘यदि तुम पढ़ते तो पास हो जाते।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-044",
@@ -2354,7 +2440,9 @@
       "canonical_topic": "भाषा प्रयोग एवं साहित्य",
       "canonical_subtopic": "विराम-चिह्न",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "रेखांकित ‘है’ के बाद उपयुक्त विराम-चिह्न। विराम-चिह्न वाक्य का आशय, ठहराव और प्रश्न/कथन का स्वरूप स्पष्ट करते हैं। सही चिह्न वाक्य की रचना और अर्थ के अनुसार चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: पूर्ण विराम।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-045",
@@ -2406,7 +2494,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "निजवाचक सर्वनाम ‘आप’ के प्रयोग वाले वाक्य की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘राजा ने सेनापति को विदा किया और आप चलने का विचार करने लगे।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-046",
@@ -2458,7 +2548,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "समास",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "द्वंद्व समास का उदाहरण न होने वाले शब्द की पहचान। समास में दो या अधिक पद मिलकर संक्षिप्त पद बनाते हैं। तत्पुरुष समास में उत्तरपद प्रधान होता है और विग्रह में दोनों पदों के बीच कारक-संबंध समझा जा सकता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: धर्मसेतु।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-047",
@@ -2510,7 +2602,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "वाक्य भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संयुक्त वाक्य का उदाहरण न होने वाले विकल्प की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: ‘जिनका यह सिद्धांत है…’ वाला मिश्र वाक्य।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-048",
@@ -2562,7 +2656,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "मुहावरे",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘ओखली में सिर देना’ मुहावरे का अर्थ। मुहावरे और लोकोक्तियों का अर्थ रूढ़/प्रचलित होता है; उनका अर्थ शब्दों के शाब्दिक अर्थ से नहीं, पूरे प्रयोग और प्रसंग से समझा जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: जान-बूझकर अपने को जोखिम में डालना।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-049",
@@ -2614,7 +2710,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "सामान्यतः एकवचन में प्रयुक्त न होने वाले शब्द की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: आँसू।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-050",
@@ -2666,7 +2764,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "श्रुतिसम भिन्नार्थक",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘सुरभि–सुरभी’ के क्रमशः अर्थों वाले असंगत विकल्प की पहचान। श्रुतिसम भिन्नार्थक शब्दों का उच्चारण समान या मिलता-जुलता हो सकता है, पर वर्तनी और अर्थ अलग होते हैं। सही विकल्प में प्रसंगानुकूल अर्थ का ध्यान रखा जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘छोटी माला–सुपारी’ असंगत अर्थ-युग्म है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-051",
@@ -2718,7 +2818,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अशुद्ध न होने वाले शब्द का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: उपलक्ष्य।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-052",
@@ -2770,7 +2872,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "उपसर्ग",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘आ’ उपसर्ग से निर्मित न होने वाले शब्द की पहचान। उपसर्ग मूल शब्द के पहले जुड़कर उसके अर्थ में परिवर्तन या विशेषता लाता है। शब्द में जुड़े आरंभिक अर्थपूर्ण अंशों की संख्या और उनका वास्तविक प्रयोग देखकर उत्तर तय होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: आधुनिक।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-053",
@@ -2822,7 +2926,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "क्रिया एवं काल",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "वाक्य में प्रयुक्त काल की पहचान। क्रिया और काल का निर्णय कार्य के समय तथा उसकी निरंतरता/पूर्णता से होता है। सहायक क्रिया और क्रिया-रूप यह बताते हैं कि कार्य वर्तमान, भूत या भविष्य में है और जारी है या पूरा हो चुका है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: संभाव्य भूतकाल।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-054",
@@ -2874,7 +2980,9 @@
       "canonical_topic": "भाषा प्रयोग एवं साहित्य",
       "canonical_subtopic": "विराम-चिह्न",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अल्पविराम का असंगत प्रयोग वाले वाक्य की पहचान। विराम-चिह्न वाक्य का आशय, ठहराव और प्रश्न/कथन का स्वरूप स्पष्ट करते हैं। सही चिह्न वाक्य की रचना और अर्थ के अनुसार चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘वे लोग, नदी, नाले पार करते चले गए।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-055",
@@ -2926,7 +3034,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "प्रत्यय",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "शब्द और उसमें प्रयुक्त प्रत्यय का असंगत युग्म। प्रत्यय मूल शब्द/धातु के अंत में जुड़कर नया शब्द बनाता है। प्रत्यय की पहचान शब्द-निर्माण की प्रक्रिया से होती है, केवल अंत में समान अक्षर दिखने से नहीं। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: बाँसुरी–ई।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-056",
@@ -2978,7 +3088,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संधि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "संधि-विच्छेद की दृष्टि से त्रुटिपूर्ण विकल्प। संधि/संधि-विच्छेद में मूल पदों की पहचान और स्वर-व्यंजन के मेल से बनने वाले ध्वनि-रूप को नियम से जाँचा जाता है। दिए गए रूप में वही विकल्प सही/त्रुटिपूर्ण माना जाएगा जिसका पद-विभाजन और ध्वनि-परिवर्तन नियम से मेल खाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: दिया गया ‘पितृच्छा’ संधि-विच्छेद त्रुटिपूर्ण है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-057",
@@ -3030,7 +3142,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अशुद्ध शब्द की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: निर्षेक्ष (शुद्ध रूप: निरपेक्ष)।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-058",
@@ -3082,7 +3196,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "वाक्य शुद्धि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अशुद्ध वाक्य की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: ‘मैं और मेरे मित्रों का इस मेले में जाना हुआ।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-059",
@@ -3134,7 +3250,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "पर्यायवाची शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "जिस समूह के सभी शब्द पर्यायवाची नहीं हैं, उसका चयन। पर्यायवाची शब्दों के अर्थ समान या निकट होते हैं, लेकिन उनका प्रयोग संदर्भ के अनुसार जाँचना चाहिए। प्रश्न में दिए गए अर्थ-क्षेत्र से मेल न खाने वाला शब्द सही उत्तर होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: अभ्र, अंबक, अमिय।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-060",
@@ -3186,7 +3304,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "क्रिया एवं काल",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "द्विकर्मक क्रिया वाले वाक्य की पहचान। क्रिया और काल का निर्णय कार्य के समय तथा उसकी निरंतरता/पूर्णता से होता है। सहायक क्रिया और क्रिया-रूप यह बताते हैं कि कार्य वर्तमान, भूत या भविष्य में है और जारी है या पूरा हो चुका है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘मालिक ने नौकर को पानी पिलाया।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-061",
@@ -3238,7 +3358,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "अव्यय एवं उसके भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "क्रिया-विशेषण का प्रयोग न होने वाले वाक्य की पहचान। अव्यय का रूप लिंग, वचन या पुरुष के अनुसार नहीं बदलता। संबंधसूचक अव्यय संज्ञा/सर्वनाम का दूसरे पद से संबंध बताता है, जबकि स्थान/काल बताने वाला शब्द क्रिया-विशेषण हो सकता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: ‘दो और दो चार होते हैं।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-062",
@@ -3290,7 +3412,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "अव्यय एवं उसके भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "विस्मयादिबोधक अव्यय के अर्थ-भेद का असंगत युग्म। अव्यय का रूप लिंग, वचन या पुरुष के अनुसार नहीं बदलता। संबंधसूचक अव्यय संज्ञा/सर्वनाम का दूसरे पद से संबंध बताता है, जबकि स्थान/काल बताने वाला शब्द क्रिया-विशेषण हो सकता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: शोकबोधक–ओहो।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-063",
@@ -3342,7 +3466,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "क्रिया एवं काल",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "पूर्वकालिक क्रिया का उदाहरण न होने वाले वाक्य की पहचान। क्रिया और काल का निर्णय कार्य के समय तथा उसकी निरंतरता/पूर्णता से होता है। सहायक क्रिया और क्रिया-रूप यह बताते हैं कि कार्य वर्तमान, भूत या भविष्य में है और जारी है या पूरा हो चुका है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: ‘मैं छात्र को दर्शन पढ़ाता हूँ।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-064",
@@ -3394,7 +3520,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "शुद्ध-अशुद्ध शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "शुद्ध शब्द की पहचान। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: निर्वृत्ति।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-065",
@@ -3446,7 +3574,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "वाक्य शुद्धि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "शुद्ध वाक्य का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ‘इस कुएँ के ऊपर एक टीन डाल दिया जाए तो अच्छा हो।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-066",
@@ -3498,7 +3628,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "श्रुतिसम भिन्नार्थक",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "शब्द-युग्म के क्रमशः अर्थ का असंगत विकल्प। श्रुतिसम भिन्नार्थक शब्दों का उच्चारण समान या मिलता-जुलता हो सकता है, पर वर्तनी और अर्थ अलग होते हैं। सही विकल्प में प्रसंगानुकूल अर्थ का ध्यान रखा जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: उपयुक्त–उपर्युक्त के अर्थों का क्रम उलटा है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-067",
@@ -3550,7 +3682,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "उत्तम पुरुष का प्रयोग न होने वाले वाक्य की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘आपने इसकी शांति का भी कुछ उपाय किया है।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-068",
@@ -3602,7 +3736,9 @@
       "canonical_topic": "शब्द भंडार",
       "canonical_subtopic": "पारिभाषिक शब्दावली",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "MISAPPROPRIATION का हिंदी पारिभाषिक शब्द। पारिभाषिक शब्द किसी विशिष्ट विषय के मान्य तकनीकी अर्थ को व्यक्त करता है। सही हिंदी रूप वही है जो अंग्रेज़ी पद का सटीक और प्रचलित अर्थ देता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: दुर्विनियोजन।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-069",
@@ -3654,7 +3790,9 @@
       "canonical_topic": "शब्द भंडार",
       "canonical_subtopic": "पारिभाषिक शब्दावली",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "METHOD का हिंदी पारिभाषिक शब्द न होने वाला विकल्प। पारिभाषिक शब्द किसी विशिष्ट विषय के मान्य तकनीकी अर्थ को व्यक्त करता है। सही हिंदी रूप वही है जो अंग्रेज़ी पद का सटीक और प्रचलित अर्थ देता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: कार्यप्रणाली।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-070",
@@ -3706,7 +3844,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "अव्यय एवं उसके भेद",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "निपात रहित वाक्य की पहचान। अव्यय का रूप लिंग, वचन या पुरुष के अनुसार नहीं बदलता। संबंधसूचक अव्यय संज्ञा/सर्वनाम का दूसरे पद से संबंध बताता है, जबकि स्थान/काल बताने वाला शब्द क्रिया-विशेषण हो सकता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: ‘अब आप जा सकते हैं।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-071",
@@ -3758,7 +3898,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "संज्ञा सर्वनाम विशेषण",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "सार्वनामिक विशेषण का प्रयोग न होने वाले विकल्प की पहचान। संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताती है; सर्वनाम संज्ञा के स्थान पर आता है और विशेषण संज्ञा/सर्वनाम की विशेषता बताता है। पद की पहचान वाक्य में उसके प्रयोग से होती है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: ‘नौकर आया; वह बाहर खड़ा है।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-072",
@@ -3810,7 +3952,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "विलोम शब्द",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "असंगत विलोम युग्म की पहचान। विलोम शब्द किसी शब्द के विपरीत अर्थ को व्यक्त करता है। सही युग्म में दोनों शब्द अर्थ की दृष्टि से वास्तविक विपरीत होने चाहिए, केवल समान ध्वनि या रूप पर्याप्त नहीं है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: अलिप्त–निर्लिप्त।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-073",
@@ -3862,7 +4006,9 @@
       "canonical_topic": "भाषा प्रयोग एवं साहित्य",
       "canonical_subtopic": "विराम-चिह्न",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "प्रश्नवाचक चिह्न का सही प्रयोग वाले वाक्य की पहचान। विराम-चिह्न वाक्य का आशय, ठहराव और प्रश्न/कथन का स्वरूप स्पष्ट करते हैं। सही चिह्न वाक्य की रचना और अर्थ के अनुसार चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘तुम दस रुपये कब दोगे?’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-074",
@@ -3915,7 +4061,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "मुहावरे",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘तूती बोलना’ मुहावरे का अर्थ। मुहावरे और लोकोक्तियों का अर्थ रूढ़/प्रचलित होता है; उनका अर्थ शब्दों के शाब्दिक अर्थ से नहीं, पूरे प्रयोग और प्रसंग से समझा जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: अत्यधिक प्रभाव होना।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-HI-075",
@@ -3967,7 +4115,9 @@
       "canonical_topic": "Usage and Literature",
       "canonical_subtopic": "वाक्य शुद्धि",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "शुद्ध वाक्य का चयन। इस प्रश्न में संबंधित हिंदी व्याकरण/भाषा-प्रयोग के नियम को वाक्य और विकल्पों पर लागू करके उत्तर चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: ‘उपस्थित लोगों ने संकल्प किया।’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-076",
@@ -4041,7 +4191,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "दिए गए passive वाक्य का active voice रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: अधिकारियों को यह गति-सीमा धीरे-धीरे लागू करनी है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-077",
@@ -4115,7 +4267,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Smoke filled the room’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: कमरा धुएँ से भर गया था।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-078",
@@ -4189,7 +4343,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘I’d like someone to clear away this rubbish’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: मैं चाहूँगा कि यह कचरा हटा दिया जाए।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-079",
@@ -4263,7 +4419,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘The committee agreed to support the idea’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: विचार का समर्थन करने पर सहमति व्यक्त की गई।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-080",
@@ -4337,7 +4495,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘These TV sets are made by a Japanese firm’ का active रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: एक जापानी कंपनी ये टीवी सेट बनाती है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-081",
@@ -4411,7 +4571,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "चार phrasal verbs को उनके अर्थों से मिलाना। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: A-होश में आना; B-काम जारी रखना; C-वादा तोड़ना; D-खराब मौसम/आदत आदि शुरू होना।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-082",
@@ -4485,7 +4647,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘If he ___, he’ll get there in time’ में सही verb form। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: चलता है। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-083",
@@ -4559,7 +4723,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘It is unpleasant if someone laughs at you’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: आप पर हँसा जाना अप्रिय है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-084",
@@ -4633,7 +4799,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘She has been invited to the party’ का active रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: किसी ने उसे पार्टी में आमंत्रित किया है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-085",
@@ -4707,7 +4875,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "परदे वाले वाक्य में उपयुक्त coordinating conjunction। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: या। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-086",
@@ -4781,7 +4951,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "तीन वाक्यों में determiner के सही प्रयोग का चयन। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: (i) और (ii) सही हैं।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-087",
@@ -4855,7 +5027,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Let’s not say anything…’ का indirect speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: उसने सुझाव दिया कि अधिक तथ्य सुनने तक उन्हें इस बारे में कुछ नहीं कहना चाहिए।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-088",
@@ -4929,7 +5103,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Gild the lily’ मुहावरे का अर्थ। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: जो चीज़ पहले से पूर्ण/सुंदर हो उसे और सजाने-सुधारने की कोशिश करके बिगाड़ देना।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-089",
@@ -5003,7 +5179,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Don’t come tomorrow…’ का indirect speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: उसने उससे कहा कि अगले दिन न आए, क्योंकि वह वहाँ नहीं होगा।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-090",
@@ -5077,7 +5255,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "photographs वाले वाक्य में सही determiners। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: कोई नहीं, कुछ। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-091",
@@ -5151,7 +5331,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘It’s time the children ___ in bed’ में सही verb form। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: होते/हो जाएँ (भूतकाल रूप)। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-092",
@@ -5225,7 +5407,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Who wrote it?’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: यह किसके द्वारा लिखा गया था?। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-093",
@@ -5299,7 +5483,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘He ___ sad’ में सही verb form। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: दिखाई देता है / लगता है। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-094",
@@ -5373,7 +5559,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "dishwasher/electricity वाले वाक्य में उपयुक्त मात्रा-सूचक पद। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: (i), (ii) और (iv) सही हैं।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-095",
@@ -5447,7 +5635,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Let’s wait till he finishes his work’ वाला सही वाक्य। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: चलो तब तक प्रतीक्षा करें जब तक वह अपना काम पूरा कर ले।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-096",
@@ -5521,7 +5711,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "चार वर्ष पूरे होने तक अध्ययन की अवधि बताने वाला सही रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: चार वर्षों से पढ़ाई करता आ रहा होगा। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-097",
@@ -5595,7 +5787,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘He asked her if she liked it…’ का direct speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: उसने कहा, “क्या तुम्हें यह पसंद है?” उसने कहा, “हाँ।”। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-098",
@@ -5669,7 +5863,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘He was found guilty ___ he was punished’ में सही जोड़ने वाला पद। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: इसलिए। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-099",
@@ -5743,7 +5939,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Do you know the doctor?’ का indirect speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: उसने मुझसे पूछा कि क्या मैं डॉक्टर को जानता हूँ/था।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-100",
@@ -5817,7 +6015,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘out of her mind with grief’ के समान अर्थ वाला idiom। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: दुःख से आपे से बाहर / अत्यंत व्याकुल। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-101",
@@ -5891,7 +6091,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "आग से हुई क्षति और किसी के घायल न होने वाले वाक्य में सही verb forms। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: क्षतिग्रस्त हुआ था, घायल हुआ था। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-102",
@@ -5965,7 +6167,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "Queen Elizabeth और ‘one’ से जुड़े वाक्यों का सही मूल्यांकन। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: A सही है, B गलत है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-103",
@@ -6039,7 +6243,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘You can play with these cubs quite safely’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: इन शावकों के साथ सुरक्षित रूप से खेला जा सकता है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-104",
@@ -6113,7 +6319,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Bicycles must not be left in the hall’ का active रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: लोगों को हॉल में साइकिलें नहीं छोड़नी चाहिए।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-105",
@@ -6187,7 +6395,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "champagne वाले conditional sentence में सही verb forms। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: पीते, ऊब जाते। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-106",
@@ -6261,7 +6471,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "परीक्षा में सफल होने की बात वाले reported speech का direct रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: उसने कहा, “हुर्रे! मैंने परीक्षा पास कर ली है।”। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-107",
@@ -6335,7 +6547,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Modals",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अतीत में पूरी न हुई अपेक्षा/सलाह दर्शाने वाला modal। Modal verbs क्षमता, संभावना, अनुमति, आवश्यकता या अतीत की क्षमता व्यक्त करते हैं। Modal के बाद मुख्य क्रिया का base form आता है; काल और संदर्भ से सही modal चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: करना चाहिए था। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-108",
@@ -6409,7 +6623,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "घंटी बजने और काम पूरा होने वाले वाक्य में सही tense forms। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: बजी, पूरा कर चुके थे। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-109",
@@ -6483,7 +6699,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "लंबे वाक्य में principal/main clause की पहचान। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: वह बूढ़ा व्यक्ति … उत्तर देता था।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-110",
@@ -6557,7 +6775,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘at sixes and sevens’ का अर्थ। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: अव्यवस्थित / अस्त-व्यस्त। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-111",
@@ -6631,7 +6851,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "black hair और fisherman वाले वाक्य में सही determiner। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: पहले रिक्त स्थान पर कोई निर्धारक नहीं, दूसरे पर ‘एक’। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-112",
@@ -6705,7 +6927,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "cancer/early detection वाले वाक्य में सही subordinate conjunction। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: हालाँकि। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-113",
@@ -6779,7 +7003,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘March forward, now!’ आदेश का indirect speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: कप्तान ने सेना को उसी समय आगे बढ़ने का आदेश दिया।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-114",
@@ -6853,7 +7079,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "दिए चार वाक्यों में जो passive voice में नहीं हैं, उनका चयन। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: (ii) और (iv)। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-115",
@@ -6927,7 +7155,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "information और advice के पहले उपयुक्त article का चयन। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: दोनों स्थानों पर article नहीं आएगा। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-116",
@@ -7001,7 +7231,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Modals",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "वचन/प्रतिज्ञा का भाव व्यक्त करने वाला modal। Modal verbs क्षमता, संभावना, अनुमति, आवश्यकता या अतीत की क्षमता व्यक्त करते हैं। Modal के बाद मुख्य क्रिया का base form आता है; काल और संदर्भ से सही modal चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: होगा/प्राप्त करेगा। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-117",
@@ -7075,7 +7307,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘he had had to rush home’ वाले indirect कथन का direct रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: उसने कहा, “व्याख्यान के बाद मुझे घर जाना पड़ा।”। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-118",
@@ -7149,7 +7383,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘I was angry ___ I kept quiet’ में सही conjunction। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: फिर भी। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-119",
@@ -7223,7 +7459,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Tom exclaimed that he was very clever’ का direct रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: टॉम ने कहा, “मैं कितना चतुर हूँ!”। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-120",
@@ -7297,7 +7535,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "एक साथ चल रही तीन क्रियाओं के लिए सही verb forms। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: बो रहा था, खोद रहा था, तोड़ रहा था। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-121",
@@ -7371,7 +7611,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Do as I tell you’ का indirect speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: उसने अपने सेवक को वैसा करने का आदेश दिया जैसा उसने उसे बताया था।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-122",
@@ -7445,7 +7687,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Modals",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "अतीत की क्षमता दर्शाने वाला modal। Modal verbs क्षमता, संभावना, अनुमति, आवश्यकता या अतीत की क्षमता व्यक्त करते हैं। Modal के बाद मुख्य क्रिया का base form आता है; काल और संदर्भ से सही modal चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: सकता था। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-123",
@@ -7519,7 +7763,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Did you have a good trip?’ का indirect speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: मेरे मित्रों ने पूछा/जानना चाहा कि क्या मेरी यात्रा अच्छी रही थी।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-124",
@@ -7593,7 +7839,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘It’s time…’ वाले चार वाक्यों में गलत वाक्य की पहचान। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: केवल (D) गलत है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-125",
@@ -7667,7 +7915,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘You will succeed ___ you work hard’ में सही conjunction। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: यदि। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-126",
@@ -7741,7 +7991,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘He asked if I would mind coming early’ का direct speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: उसने कहा, “क्या तुम्हें जल्दी आने पर आपत्ति होगी?”। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-127",
@@ -7815,7 +8067,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "Tom के वर्णन वाले वाक्य में who/that/whose का सही क्रम। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: (i) जो (who), (ii) जिसे/वह (that/whom), (iii) जिसका (whose)। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-128",
@@ -7889,7 +8143,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘She says, “Coffee is ready”’ का indirect रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: वह कहती है कि कॉफी तैयार है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-129",
@@ -7963,7 +8219,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Not a word was spoken by him’ का active रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: उसने एक शब्द भी नहीं बोला।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-130",
@@ -8037,7 +8295,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Why don’t you play the guitar anymore?’ का indirect रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: मैंने उससे पूछा कि वह अब गिटार क्यों नहीं बजाता।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-131",
@@ -8111,7 +8371,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "since ten o’clock के साथ सही tense। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: खेलते आ रहे हैं। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-132",
@@ -8185,7 +8447,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "दो यात्रियों से मुलाकात के अर्थ में सही phrasal verb। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: संयोग से मिला / साथ हो गया। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-133",
@@ -8259,7 +8523,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘They say he was a spy’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: कहा जाता है कि वह जासूस रहा था।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-134",
@@ -8333,7 +8599,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Burglars broke into the house’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: चोरों द्वारा घर में सेंध लगाई गई।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-135",
@@ -8407,7 +8675,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘How is butter made?’ का active रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: वे मक्खन कैसे बनाते हैं?। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-136",
@@ -8481,7 +8751,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Tenses",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘I ___ staying here till Sunday’ में सही tense। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: रहूँगा। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-137",
@@ -8555,7 +8827,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘He has hardly any money’ के समान अर्थ वाला वाक्य। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: उसके पास बहुत कम पैसा है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-138",
@@ -8629,7 +8903,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "असाधारण/आश्चर्यजनक काम करने का अर्थ देने वाला idiom। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: वह कभी कोई असाधारण/आश्चर्यजनक काम नहीं करेगा।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-139",
@@ -8703,7 +8979,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Reena is slow ___ she is sure’ में सही conjunction। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: लेकिन। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-140",
@@ -8777,7 +9055,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Active and Passive Voice",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘His wife needs tactful handling’ का passive रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: उसकी पत्नी को कुशलतापूर्वक संभालने की आवश्यकता है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-141",
@@ -8851,7 +9131,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Don’t let ___ one in…see ___ body’ में सही determiners। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: किसी को भी, किसी को भी। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-142",
@@ -8925,7 +9207,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "possessive forms वाले चार वाक्यों का सही मूल्यांकन। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: (i), (ii) और (iii) सही हैं।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-143",
@@ -8999,7 +9283,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘___ of John’s sisters are tall’ में सही determiner। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: दोनों। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-144",
@@ -9073,7 +9359,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Would you like to go on a trip…?’ का indirect speech रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 4 बताती है: शिक्षक ने गोविंद से पूछा कि क्या वह कश्मीर-यात्रा पर जाना चाहेगा।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-145",
@@ -9147,7 +9435,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "द्वितीय conditional वाले direct कथन का indirect रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: उसने कहा कि यदि उसके पास पैसे होते, तो वह मुझे पेय पिलाती।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-146",
@@ -9221,7 +9511,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Direct and Indirect Speech",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘Ajay requested him to wait there till he returned’ का direct रूप। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: अजय ने उससे कहा, “कृपया यहाँ मेरे लौटने तक प्रतीक्षा करो।”। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-147",
@@ -9295,7 +9587,9 @@
       "canonical_topic": "व्याकरण",
       "canonical_subtopic": "Determiners",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘a black and a white cat’ तथा ‘a black and white cat’ के अर्थांतर की पहचान। Determiners संज्ञा से पहले आकर उसकी निश्चितता, मात्रा, संख्या या स्वामित्व बताते हैं। सही determiner का चुनाव noun countable/uncountable है या singular/plural, और वाक्य का आशय क्या है—इन बातों से होता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 3 बताती है: (A) का अर्थ है कि उसके पास दो बिल्लियाँ हैं—एक काली और दूसरी सफेद; (B) का अर्थ है कि उसके पास एक काली-सफेद रंग की बिल्ली है।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-148",
@@ -9369,7 +9663,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘put up’ phrase के सही प्रयोग वाले वाक्यों का चयन। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: (ii) और (iii) सही हैं।। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-149",
@@ -9443,7 +9739,9 @@
       "canonical_topic": "Vocabulary",
       "canonical_subtopic": "Idioms and Phrases",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘on tenterhooks’ का अर्थ। English idioms और phrasal expressions का अर्थ प्रायः शाब्दिक नहीं होता। सही विकल्प स्थिर/प्रचलित अर्थ और वाक्य के संदर्भ से चुना जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 1 बताती है: तीव्र बेचैनी, चिंता या तनावपूर्ण प्रतीक्षा की स्थिति में। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     },
     {
       "record_id": "RPSC-JLO25-P4-EN-150",
@@ -9517,7 +9815,9 @@
       "canonical_topic": "Grammar",
       "canonical_subtopic": "Clauses and Sentences",
       "canonical_mapping_status": "NEEDS_INDEPENDENT_TOPIC_REVIEW",
-      "related_concept_ids": []
+      "related_concept_ids": [],
+      "explanation_hi": "‘He gave them no money ___ did he help them’ में सही conjunction। इस प्रश्न का उत्तर अंग्रेज़ी व्याकरण/प्रयोग के नियम और दिए गए वाक्य के संदर्भ को देखकर तय किया जाता है। इस प्रश्न में उपलब्ध RPSC मॉडल उत्तर-कुंजी विकल्प 2 बताती है: और न ही। यह प्रारंभिक व्याख्या है; अंतिम उत्तर-कुंजी, पाठ और विषय-मैपिंग की स्वतंत्र समीक्षा बाकी है।",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW"
     }
   ],
   "transcription_batches": [
@@ -9549,6 +9849,6 @@
     "status": "NEEDS_REVIEW",
     "imported_to_verified_previous_exam": false,
     "final_answer_key_located": false,
-    "note": "All question text and options have been transcribed. The RPSC official model key is available, but no later final key was located in the checked sources. Do not show these candidates as verified PYQs until proofreading, final-key adjudication, canonical topic review and independent answer review pass."
+    "note": "150 unique source-located Hindi/English candidates are prepared; Hindi explanation drafts have now been added. All remain model-key-only and candidate-only. No later final answer key was located; independent proofreading, Hindi translation and canonical topic review are still required."
   }
 }
