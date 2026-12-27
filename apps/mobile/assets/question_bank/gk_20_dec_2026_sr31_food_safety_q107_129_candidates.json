@@ -1,0 +1,1916 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q107-Q129: 23 valid Food Safety Officer concerned-subject questions spanning livestock, veterinary disease, dairy technology, animal production, food standards, food preservation and food chemistry. Bilingual options, RPSC final-key answers and Hindi explanation drafts.",
+  "candidate_count": 23,
+  "source_question_count": 23,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129
+  ],
+  "note": "Printed OSF-32 page mapping: Q107-Q109 p.21; Q110-Q114 p.22; Q115-Q120 p.23; Q121-Q125 p.25; Q126-Q129 p.26. Q130 is officially deleted and excluded. Original repository PDF page-image QA, independent explanations and specialist taxonomy review pending.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q107",
+      "concept_id": "catalog.food_safety_animal_husbandry_breeding_policy",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Animal Husbandry and Policy",
+      "canonical_subtopic": "पशुधन नीति — राष्ट्रीय गोकुल मिशन",
+      "question_number": 107,
+      "question_text_hi": "भारत में राष्ट्रीय गोकुल मिशन का मुख्य उद्देश्य क्या है?",
+      "question_text_en": "What is the major aim of Rashtriya Gokul Mission in India?",
+      "original_question_text_en": "What is the major aim of Rashtriya Gokul Mission in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गौजातीय देशी नस्लों में बीमारी प्रबन्ध"
+        },
+        {
+          "key": "2",
+          "text": "भारत में डेरी फार्मों का प्रबन्ध"
+        },
+        {
+          "key": "3",
+          "text": "भारत में डेरी फार्म के भवनों का निर्माण"
+        },
+        {
+          "key": "4",
+          "text": "वैज्ञानिक ढंग से देशी गौजातीय नस्लों का विकास और संरक्षण करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Disease control in indigenous bovine breeds"
+        },
+        {
+          "key": "2",
+          "text": "Management of dairy farms in India"
+        },
+        {
+          "key": "3",
+          "text": "Construction of dairy farm buildings in India"
+        },
+        {
+          "key": "4",
+          "text": "Scientific development and conservation of indigenous bovine breeds"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वैज्ञानिक ढंग से देशी गौजातीय नस्लों का विकास और संरक्षण करना",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 107",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 107, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=21",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "राष्ट्रीय गोकुल मिशन का प्रमुख लक्ष्य देशी गौवंशीय नस्लों का वैज्ञानिक संरक्षण और विकास करना, उनकी आनुवंशिक गुणवत्ता बढ़ाना तथा उत्पादकता सुधारना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q108",
+      "concept_id": "catalog.food_safety_veterinary_reproductive_diseases",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Veterinary Microbiology",
+      "canonical_subtopic": "पशु रोग — ब्रुसेलोसिस",
+      "question_number": 108,
+      "question_text_hi": "गायों और भैंसों में होने वाली ब्रुसेलोसिस बीमारी के संबंध में कौन-सा कथन सही है?",
+      "question_text_en": "Which statement is correct about brucellosis in cattle and buffaloes?",
+      "original_question_text_en": "Which statement is correct about brucellosis in cattle and buffaloes?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह गौ पशुओं और भैंसों की प्रजनन प्रणाली की बीमारी है।"
+        },
+        {
+          "key": "2",
+          "text": "यह उपापचय संबंधी बीमारी है।"
+        },
+        {
+          "key": "3",
+          "text": "यह विषाणु से होने वाली बीमारी है।"
+        },
+        {
+          "key": "4",
+          "text": "यह त्वचा संबंधी बीमारी है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It is a reproductive disease of cattle and buffaloes."
+        },
+        {
+          "key": "2",
+          "text": "It is a metabolic disease."
+        },
+        {
+          "key": "3",
+          "text": "It is a viral disease."
+        },
+        {
+          "key": "4",
+          "text": "It is a skin disease."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — यह गौ पशुओं और भैंसों की प्रजनन प्रणाली की बीमारी है।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 108",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 108, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=21",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "ब्रुसेलोसिस जीवाणुजनित जूनोटिक रोग है। पशुओं में यह गर्भपात, बांझपन और प्रजनन संबंधी समस्याएँ उत्पन्न कर सकता है; इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q109",
+      "concept_id": "catalog.food_safety_veterinary_disease_agents",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Veterinary Microbiology",
+      "canonical_subtopic": "पशु रोग — रोगकारक एवं वर्गीकरण",
+      "question_number": 109,
+      "question_text_hi": "निम्नलिखित पशु रोगों का उनके कारकों के साथ मिलान कीजिए: (a) ट्यूबरकुलोसिस, (b) राउंड वॉर्म, (c) थिलेरियोसिस। कारक: A. हेल्मिंथिक परजीवी, B. बैक्टीरिया, C. प्रोटोजोआ परजीवी।",
+      "question_text_en": "Match the following livestock diseases with their agents: (a) Tuberculosis, (b) Roundworm, (c) Theileriosis. Agents: A. Helminthic parasite, B. Bacteria, C. Protozoan parasite.",
+      "original_question_text_en": "Match the following livestock diseases with their agents: (a) Tuberculosis, (b) Roundworm, (c) Theileriosis. Agents: A. Helminthic parasite, B. Bacteria, C. Protozoan parasite.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ट्यूबरकुलोसिस–A, राउंड वॉर्म–B, थिलेरियोसिस–C"
+        },
+        {
+          "key": "2",
+          "text": "ट्यूबरकुलोसिस–B, राउंड वॉर्म–A, थिलेरियोसिस–C"
+        },
+        {
+          "key": "3",
+          "text": "ट्यूबरकुलोसिस–C, राउंड वॉर्म–B, थिलेरियोसिस–A"
+        },
+        {
+          "key": "4",
+          "text": "ट्यूबरकुलोसिस–A, राउंड वॉर्म–C, थिलेरियोसिस–B"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tuberculosis–A, Roundworm–B, Theileriosis–C"
+        },
+        {
+          "key": "2",
+          "text": "Tuberculosis–B, Roundworm–A, Theileriosis–C"
+        },
+        {
+          "key": "3",
+          "text": "Tuberculosis–C, Roundworm–B, Theileriosis–A"
+        },
+        {
+          "key": "4",
+          "text": "Tuberculosis–A, Roundworm–C, Theileriosis–B"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ट्यूबरकुलोसिस–B, राउंड वॉर्म–A, थिलेरियोसिस–C",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 109",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 109, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=21",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "ट्यूबरकुलोसिस का कारक जीवाणु है, राउंड वॉर्म हेल्मिंथिक परजीवी है और थिलेरियोसिस प्रोटोजोआ परजीवी Theileria से होता है। इसलिए सही मिलान B, A, C है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q110",
+      "concept_id": "catalog.food_safety_animal_reproduction_semen",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Animal Reproduction",
+      "canonical_subtopic": "प्रजनन प्रबंधन — मेढ़े के वीर्य के गुण",
+      "question_number": 110,
+      "question_text_hi": "प्रजनन हेतु नर भेड़ (मेढ़े) से एक स्खलन में प्राप्त वीर्य की विशेषताओं के संबंध में कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which one of the following is not correct about semen characteristics in a single ejaculate of a breeding ram?",
+      "original_question_text_en": "Which one of the following is not correct about semen characteristics in a single ejaculate of a breeding ram?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्खलित मात्रा = 5–8 mL"
+        },
+        {
+          "key": "2",
+          "text": "शुक्राणु सांद्रता = 2000–3000 मिलियन प्रति mL"
+        },
+        {
+          "key": "3",
+          "text": "प्रत्येक स्खलन में शुक्राणु = 1.6–3.6 बिलियन"
+        },
+        {
+          "key": "4",
+          "text": "गतिशील शुक्राणु = 60–80 प्रतिशत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ejaculate volume = 5–8 mL"
+        },
+        {
+          "key": "2",
+          "text": "Sperm concentration = 2000–3000 million per mL"
+        },
+        {
+          "key": "3",
+          "text": "Sperm per ejaculate = 1.6–3.6 billion"
+        },
+        {
+          "key": "4",
+          "text": "Motile sperm = 60–80 percent"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — स्खलित मात्रा = 5–8 mL",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 110",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 110, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=22",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "मेढ़े के एक स्खलन की सामान्य मात्रा लगभग 0.5–2 mL के आसपास होती है; 5–8 mL असामान्य रूप से अधिक है। इसलिए विकल्प 1 गलत कथन है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q111",
+      "concept_id": "catalog.food_safety_animal_husbandry_calfing_management",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Animal Husbandry and Management",
+      "canonical_subtopic": "डेयरी प्रबंधन — प्रसव से पूर्व गाय की देखभाल",
+      "question_number": 111,
+      "question_text_hi": "गर्भावस्था के अंतिम चरण में गायों के लिए कौन-सी महत्वपूर्ण प्रबंधन गतिविधि अनिवार्य है?",
+      "question_text_en": "What is the most important management activity required for advanced-pregnant cows?",
+      "original_question_text_en": "What is the most important management activity required for advanced-pregnant cows?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गायों को अलग से काविंग पेन में रखना"
+        },
+        {
+          "key": "2",
+          "text": "गायों की पानी से सफाई करना"
+        },
+        {
+          "key": "3",
+          "text": "गायों को झुंड में रखना"
+        },
+        {
+          "key": "4",
+          "text": "गायों को केवल दाना खिलाना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Keep cows separately in a calving pen"
+        },
+        {
+          "key": "2",
+          "text": "Clean the cows with water"
+        },
+        {
+          "key": "3",
+          "text": "Keep cows in the herd"
+        },
+        {
+          "key": "4",
+          "text": "Feed cows only concentrates"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — गायों को अलग से काविंग पेन में रखना",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 111",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 111, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=22",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "प्रसव के निकट गाय को स्वच्छ, सूखे और सुरक्षित अलग काविंग पेन में रखना चाहिए। इससे प्रसव पर निगरानी, स्वच्छता और नवजात बछड़े की सुरक्षा बेहतर होती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q112",
+      "concept_id": "catalog.food_safety_dairy_products",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Dairy Technology",
+      "canonical_subtopic": "दुग्ध उत्पाद — खोया एवं छेना आधारित मिठाइयाँ",
+      "question_number": 112,
+      "question_text_hi": "निम्नलिखित में से कौन-सा खोया-आधारित दुग्ध उत्पाद नहीं है?",
+      "question_text_en": "Which one of the following is not a khoa-based milk product?",
+      "original_question_text_en": "Which one of the following is not a khoa-based milk product?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कलाकंद"
+        },
+        {
+          "key": "2",
+          "text": "बर्फी"
+        },
+        {
+          "key": "3",
+          "text": "गुलाब जामुन"
+        },
+        {
+          "key": "4",
+          "text": "संदेश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kalakand"
+        },
+        {
+          "key": "2",
+          "text": "Burfi"
+        },
+        {
+          "key": "3",
+          "text": "Gulab Jamun"
+        },
+        {
+          "key": "4",
+          "text": "Sandesh"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — संदेश",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 112",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 112, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=22",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "संदेश मुख्यतः छेना/पनीर से बनाया जाता है, खोया से नहीं। कलाकंद, बर्फी और गुलाब जामुन की पारंपरिक विधियों में खोया का उपयोग होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q113",
+      "concept_id": "catalog.food_safety_food_standards_dairy",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Standards and Regulation",
+      "canonical_subtopic": "दुग्ध उत्पाद मानक — क्रीम में वसा",
+      "question_number": 113,
+      "question_text_hi": "FSSA (2006) के तहत कम वसा वाली क्रीम में कम से कम कितनी दूध-वसा होनी चाहिए?",
+      "question_text_en": "According to FSSA (2006), the minimum milk fat content in low-fat cream should be:",
+      "original_question_text_en": "According to FSSA (2006), the minimum milk fat content in low-fat cream should be:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10%"
+        },
+        {
+          "key": "2",
+          "text": "80%"
+        },
+        {
+          "key": "3",
+          "text": "25%"
+        },
+        {
+          "key": "4",
+          "text": "99%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10%"
+        },
+        {
+          "key": "2",
+          "text": "80%"
+        },
+        {
+          "key": "3",
+          "text": "25%"
+        },
+        {
+          "key": "4",
+          "text": "99%"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 25%",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 113",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 113, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=22",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इस परीक्षा की RPSC अंतिम उत्तर-कुंजी विकल्प 3 (25%) बताती है। प्रश्न को विनियामक मानक से जोड़कर पढ़ना चाहिए; नियमों के बाद के संशोधनों से मानक बदल सकते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q114",
+      "concept_id": "catalog.food_safety_dairy_products",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Dairy Technology",
+      "canonical_subtopic": "मक्खन — संरचना एवं गुणवत्ता मानक",
+      "question_number": 114,
+      "question_text_hi": "मक्खन के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which one of the following statements is not correct about butter?",
+      "original_question_text_en": "Which one of the following statements is not correct about butter?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इसमें 18–20% नमी होती है।"
+        },
+        {
+          "key": "2",
+          "text": "इसमें 78–81% वसा होती है।"
+        },
+        {
+          "key": "3",
+          "text": "इसमें 1–1.5% दही/कर्ड घटक होता है।"
+        },
+        {
+          "key": "4",
+          "text": "इसमें 0.2% से अधिक लैक्टिक अम्ल होता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It contains 18–20 percent moisture."
+        },
+        {
+          "key": "2",
+          "text": "It contains 78–81 percent butter fat."
+        },
+        {
+          "key": "3",
+          "text": "It contains 1–1.5 percent curd."
+        },
+        {
+          "key": "4",
+          "text": "It contains more than 0.2 percent lactic acid."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — इसमें 0.2% से अधिक लैक्टिक अम्ल होता है।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 114",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 114, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=22",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "परीक्षा-कुंजी के अनुसार विकल्प 4 गलत कथन है। मक्खन में नमी और वसा का अनुपात मानक सीमा में रहता है; लैक्टिक अम्ल की मात्रा 0.2% से अधिक होना सामान्य गुणवत्ता-विवरण नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q115",
+      "concept_id": "catalog.food_safety_animal_husbandry_production_statistics",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Animal Husbandry and Statistics",
+      "canonical_subtopic": "पशुधन उत्पादन आँकड़े — दूध, मांस, अंडा एवं ऊन",
+      "question_number": 115,
+      "question_text_hi": "भारत में वर्ष 2021–22 के उत्पादन आँकड़ों के संबंध में निम्नलिखित में से कौन-सा आँकड़ा सही नहीं है?",
+      "question_text_en": "Which one of the following is not correct in relation to production data for 2021–22 in India?",
+      "original_question_text_en": "Which one of the following is not correct in relation to production data for 2021–22 in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दूध उत्पादन = 221.06 मिलियन टन"
+        },
+        {
+          "key": "2",
+          "text": "मांस उत्पादन = 19.29 मिलियन किलोग्राम"
+        },
+        {
+          "key": "3",
+          "text": "अंडा उत्पादन = 129.60 बिलियन"
+        },
+        {
+          "key": "4",
+          "text": "ऊन उत्पादन = 33.04 मिलियन किलोग्राम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Milk production = 221.06 million tonnes"
+        },
+        {
+          "key": "2",
+          "text": "Meat production = 19.29 million kg"
+        },
+        {
+          "key": "3",
+          "text": "Egg production = 129.60 billion"
+        },
+        {
+          "key": "4",
+          "text": "Wool production = 33.04 million kg"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मांस उत्पादन = 19.29 मिलियन किलोग्राम",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 115",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 115, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=23",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "कुंजी विकल्प 2 बताती है। भारत के मांस उत्पादन का आँकड़ा मिलियन टन में व्यक्त किया जाता है; 19.29 मिलियन किलोग्राम की इकाई/मान यहाँ असंगत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q116",
+      "concept_id": "catalog.food_safety_dairy_products",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Dairy Technology",
+      "canonical_subtopic": "दुग्ध उत्पाद — घी का इतिहास",
+      "question_number": 116,
+      "question_text_hi": "घी की उत्पत्ति किस देश में हुई मानी जाती है?",
+      "question_text_en": "In which country is ghee considered to have originated?",
+      "original_question_text_en": "In which country is ghee considered to have originated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नेपाल"
+        },
+        {
+          "key": "2",
+          "text": "भारत"
+        },
+        {
+          "key": "3",
+          "text": "चीन"
+        },
+        {
+          "key": "4",
+          "text": "सिंगापुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nepal"
+        },
+        {
+          "key": "2",
+          "text": "India"
+        },
+        {
+          "key": "3",
+          "text": "China"
+        },
+        {
+          "key": "4",
+          "text": "Singapore"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भारत",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 116",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 116, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=23",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "घी भारतीय उपमहाद्वीप की प्राचीन खाद्य परंपरा का प्रमुख उत्पाद है। परीक्षा की आधिकारिक उत्तर-कुंजी भारत, विकल्प 2, को सही मानती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q117",
+      "concept_id": "catalog.food_safety_food_additives_antioxidants",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Additives and Standards",
+      "canonical_subtopic": "खाद्य योजक — BHA की अनुमत सीमा",
+      "question_number": 117,
+      "question_text_hi": "FSSA (2006) ने पूर्ण दूध पाउडर में वसा के ऑक्सीकरण को रोकने के लिए ब्यूटाइलेटेड हाइड्रॉक्सी एनिसोल (BHA) को तैयार उत्पाद के भार के आधार पर कितनी दर से मिलाने की अनुमति दी है?",
+      "question_text_en": "At what rate did FSSA (2006) permit addition of butylated hydroxyanisole (BHA) by weight of finished product to prevent fat oxidation in whole milk powder?",
+      "original_question_text_en": "At what rate did FSSA (2006) permit addition of butylated hydroxyanisole (BHA) by weight of finished product to prevent fat oxidation in whole milk powder?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "0.05%"
+        },
+        {
+          "key": "2",
+          "text": "0.02%"
+        },
+        {
+          "key": "3",
+          "text": "1.5%"
+        },
+        {
+          "key": "4",
+          "text": "0.01%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "0.05%"
+        },
+        {
+          "key": "2",
+          "text": "0.02%"
+        },
+        {
+          "key": "3",
+          "text": "1.5%"
+        },
+        {
+          "key": "4",
+          "text": "0.01%"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 0.01%",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 117",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 117, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=23",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 4 (0.01%) बताती है। BHA एक एंटीऑक्सीडेंट है, जिसका उपयोग वसा के ऑक्सीकरण और उससे होने वाली गुणवत्ता-हानि को धीमा करने के लिए किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q118",
+      "concept_id": "catalog.food_safety_dairy_processing",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Dairy Technology",
+      "canonical_subtopic": "दूध प्रसंस्करण — होमोजिनाइजेशन",
+      "question_number": 118,
+      "question_text_hi": "निम्नलिखित में से कौन-सी प्रक्रिया इमल्शन की स्थिरता बढ़ाती है, जिससे भंडारण के दौरान क्रीम अलग नहीं होती?",
+      "question_text_en": "Which operation increases emulsion stability so that cream does not separate during storage?",
+      "original_question_text_en": "Which operation increases emulsion stability so that cream does not separate during storage?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्टरलाइजेशन"
+        },
+        {
+          "key": "2",
+          "text": "पाश्चुरीकरण"
+        },
+        {
+          "key": "3",
+          "text": "होमोजिनाइजेशन"
+        },
+        {
+          "key": "4",
+          "text": "परिरक्षण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sterilization"
+        },
+        {
+          "key": "2",
+          "text": "Pasteurization"
+        },
+        {
+          "key": "3",
+          "text": "Homogenisation"
+        },
+        {
+          "key": "4",
+          "text": "Preservation"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — होमोजिनाइजेशन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 118",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 118, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=23",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "होमोजिनाइजेशन में दूध की वसा-गोलिकाओं का आकार घटाकर उन्हें अधिक समान रूप से वितरित किया जाता है। इससे क्रीम का ऊपर अलग होकर जमा होना कम होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q119",
+      "concept_id": "catalog.food_safety_agriculture_state_policy",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Agricultural Policy",
+      "canonical_subtopic": "राजस्थान कृषि-प्रसंस्करण एवं निर्यात प्रोत्साहन नीति, 2019",
+      "question_number": 119,
+      "question_text_hi": "राजस्थान कृषि-प्रसंस्करण, कृषि-व्यवसाय और कृषि-निर्यात प्रोत्साहन नीति, 2019 कब अधिसूचित की गई थी?",
+      "question_text_en": "When was the Rajasthan Agro-Processing, Agri-Business and Agri-Export Promotion Policy, 2019 notified?",
+      "original_question_text_en": "When was the Rajasthan Agro-Processing, Agri-Business and Agri-Export Promotion Policy, 2019 notified?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "12 मार्च, 2019"
+        },
+        {
+          "key": "2",
+          "text": "12 जून, 2019"
+        },
+        {
+          "key": "3",
+          "text": "12 सितंबर, 2019"
+        },
+        {
+          "key": "4",
+          "text": "12 दिसंबर, 2019"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "12 March 2019"
+        },
+        {
+          "key": "2",
+          "text": "12 June 2019"
+        },
+        {
+          "key": "3",
+          "text": "12 September 2019"
+        },
+        {
+          "key": "4",
+          "text": "12 December 2019"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 12 दिसंबर, 2019",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 119",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 119, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=23",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इस नीति की अधिसूचना की तारीख 12 दिसंबर 2019 है; इसलिए विकल्प 4 सही है। नीति का उद्देश्य कृषि-प्रसंस्करण, कृषि-व्यवसाय और कृषि निर्यात को बढ़ावा देना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q120",
+      "concept_id": "catalog.food_safety_food_processing_vegetables",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Processing",
+      "canonical_subtopic": "फल एवं सब्जी प्रसंस्करण — ब्लांचिंग",
+      "question_number": 120,
+      "question_text_hi": "निम्नलिखित में से कौन-सी गतिविधि फल एवं सब्जियों से रोगाणुओं और अवांछित पदार्थों को हटाने से संबंधित है?",
+      "question_text_en": "Which of the following activities refers to removal of germs and unwanted materials from fruits and vegetables?",
+      "original_question_text_en": "Which of the following activities refers to removal of germs and unwanted materials from fruits and vegetables?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सल्फिटेशन"
+        },
+        {
+          "key": "2",
+          "text": "प्रिकलिंग"
+        },
+        {
+          "key": "3",
+          "text": "ब्लांचिंग"
+        },
+        {
+          "key": "4",
+          "text": "पाश्चुरीकरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sulphitation"
+        },
+        {
+          "key": "2",
+          "text": "Pickling"
+        },
+        {
+          "key": "3",
+          "text": "Blanching"
+        },
+        {
+          "key": "4",
+          "text": "Pasteurisation"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ब्लांचिंग",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 120",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 120, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=23",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "परीक्षा की अंतिम कुंजी विकल्प 3 बताती है। ब्लांचिंग में फल/सब्जियों को थोड़े समय के लिए गर्म पानी या भाप देकर एंजाइम निष्क्रिय किए जाते हैं और सतही सूक्ष्मजीव भार घट सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q121",
+      "concept_id": "catalog.food_safety_food_preservation_methods",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Preservation",
+      "canonical_subtopic": "खाद्य परिरक्षण की विधियाँ",
+      "question_number": 121,
+      "question_text_hi": "निम्नलिखित में से कौन-सी खाद्य परिरक्षण की विधियाँ हैं? A. शुष्कन, B. किण्वन, C. जमाना, D. मिश्रण।",
+      "question_text_en": "Which of the following are methods of food preservation? A. Desiccation, B. Fermentation, C. Freezing, D. Mixing.",
+      "original_question_text_en": "Which of the following are methods of food preservation? A. Desiccation, B. Fermentation, C. Freezing, D. Mixing.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A, B और C सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल A, B और D सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल A, C और D सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "केवल B, C और D सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A, B and C are correct."
+        },
+        {
+          "key": "2",
+          "text": "Only A, B and D are correct."
+        },
+        {
+          "key": "3",
+          "text": "Only A, C and D are correct."
+        },
+        {
+          "key": "4",
+          "text": "Only B, C and D are correct."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल A, B और C सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 121",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 121, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=25",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "शुष्कन से जल सक्रियता घटती है, किण्वन में उपयोगी सूक्ष्मजीव/अम्लता खाद्य को सुरक्षित रखने में मदद करते हैं और जमाने से सूक्ष्मजीवी वृद्धि धीमी होती है। केवल मिश्रण अपने-आप में परिरक्षण विधि नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q122",
+      "concept_id": "catalog.food_safety_food_preservation_sugar",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Preservation",
+      "canonical_subtopic": "शक्कर द्वारा परिरक्षण — जल सक्रियता",
+      "question_number": 122,
+      "question_text_hi": "शक्कर मिलाने से खाद्य पदार्थ किस कारण सुरक्षित रहते हैं?",
+      "question_text_en": "Preservation of foods by addition of sugar is because it:",
+      "original_question_text_en": "Preservation of foods by addition of sugar is because it:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "खाद्य पदार्थ को बहुत अम्लीय बना देती है।"
+        },
+        {
+          "key": "2",
+          "text": "पानी के साथ बंधन बनाकर उसे सूक्ष्मजीवों के लिए अनुपलब्ध कर देती है।"
+        },
+        {
+          "key": "3",
+          "text": "सूक्ष्मजीवों को प्रभावी रूप से पूरी तरह मार देती है।"
+        },
+        {
+          "key": "4",
+          "text": "पौधों से प्राप्त खाद्य में कोशिका भित्ति को घोल देती है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Makes the food too acidic for spoilage to occur."
+        },
+        {
+          "key": "2",
+          "text": "Binds with water, making it unavailable to microorganisms."
+        },
+        {
+          "key": "3",
+          "text": "Effectively kills microorganisms."
+        },
+        {
+          "key": "4",
+          "text": "Dissolves cell walls in plant foods."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — पानी के साथ बंधन बनाकर उसे सूक्ष्मजीवों के लिए अनुपलब्ध कर देती है।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 122",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 122, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=25",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "अधिक शक्कर पानी को बांधती है और जल सक्रियता घटाती है। इससे अनेक सूक्ष्मजीवों को वृद्धि के लिए पर्याप्त उपलब्ध जल नहीं मिलता; शक्कर उन्हें सीधे पूरी तरह मारती नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q123",
+      "concept_id": "catalog.food_safety_food_preservation_cold_storage",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Preservation",
+      "canonical_subtopic": "शीत भंडारण एवं फ्रीजिंग तापमान",
+      "question_number": 123,
+      "question_text_hi": "खाद्य पदार्थों को कुछ महीनों से लेकर एक वर्ष तक किस तापमान पर भंडारित किया जा सकता है?",
+      "question_text_en": "At which temperature can foods be stored for a few months to a year?",
+      "original_question_text_en": "At which temperature can foods be stored for a few months to a year?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कमरे के तापमान पर"
+        },
+        {
+          "key": "2",
+          "text": "4°C पर"
+        },
+        {
+          "key": "3",
+          "text": "0°C पर"
+        },
+        {
+          "key": "4",
+          "text": "−20°C से नीचे"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "At room temperature"
+        },
+        {
+          "key": "2",
+          "text": "At 4°C"
+        },
+        {
+          "key": "3",
+          "text": "At 0°C"
+        },
+        {
+          "key": "4",
+          "text": "Below −20°C"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — −20°C से नीचे",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 123",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 123, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=25",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "लंबी अवधि के जमे भंडारण के लिए लगभग −18°C या उससे कम तापमान उपयोग किया जाता है। दिए विकल्पों में −20°C से नीचे सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q124",
+      "concept_id": "catalog.food_safety_food_preservation_canning",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Preservation",
+      "canonical_subtopic": "खाद्य संरक्षण का इतिहास — कैनिंग",
+      "question_number": 124,
+      "question_text_hi": "कैनिंग प्रक्रिया का आविष्कार किसने किया?",
+      "question_text_en": "Who invented the process of canning?",
+      "original_question_text_en": "Who invented the process of canning?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लुई पाश्चर"
+        },
+        {
+          "key": "2",
+          "text": "नॉर्मन बोरलॉग"
+        },
+        {
+          "key": "3",
+          "text": "वाल्टर हेस्से"
+        },
+        {
+          "key": "4",
+          "text": "निकोलस एपर्ट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Louis Pasteur"
+        },
+        {
+          "key": "2",
+          "text": "Norman Borlaug"
+        },
+        {
+          "key": "3",
+          "text": "Walter Hesse"
+        },
+        {
+          "key": "4",
+          "text": "Nicolas Appert"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — निकोलस एपर्ट",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 124",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 124, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=25",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "निकोलस एपर्ट ने खाद्य को बंद पात्रों में गर्म करके लंबे समय तक सुरक्षित रखने की विधि विकसित की; उन्हें आधुनिक कैनिंग/फूड प्रिजर्वेशन का अग्रदूत माना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q125",
+      "concept_id": "catalog.food_safety_food_processing_browning",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Biochemistry",
+      "canonical_subtopic": "फल-सब्जियों का एंजाइमी ब्राउनिंग",
+      "question_number": 125,
+      "question_text_hi": "फल और सब्जियों को काटने पर उनकी सतह भूरी होने का कारण निम्न में से कौन-सी क्रिया है? A. सूक्ष्मजीवी क्रिया, B. एंजाइमी क्रिया, C. रासायनिक क्रिया, D. अत्यधिक गर्म करना।",
+      "question_text_en": "Which reaction causes browning on cut surfaces of fruits and vegetables? A. Microbial action, B. Enzymatic action, C. Chemical reaction, D. Excessive heating.",
+      "original_question_text_en": "Which reaction causes browning on cut surfaces of fruits and vegetables? A. Microbial action, B. Enzymatic action, C. Chemical reaction, D. Excessive heating.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और C"
+        },
+        {
+          "key": "2",
+          "text": "A और D"
+        },
+        {
+          "key": "3",
+          "text": "केवल D"
+        },
+        {
+          "key": "4",
+          "text": "केवल B"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A and C"
+        },
+        {
+          "key": "2",
+          "text": "A and D"
+        },
+        {
+          "key": "3",
+          "text": "Only D"
+        },
+        {
+          "key": "4",
+          "text": "Only B"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल B",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 25,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 125",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 125, PDF पृष्ठ 25",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=25",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "कटे फल-सब्जियों में पॉलीफेनॉल ऑक्सीडेज जैसे एंजाइम ऑक्सीजन की उपस्थिति में फिनोलिक यौगिकों का ऑक्सीकरण करते हैं, जिससे भूरा रंग बनता है। इसलिए केवल B सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q126",
+      "concept_id": "catalog.food_safety_food_additives_antioxidants",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Nutrition and Additives",
+      "canonical_subtopic": "विटामिन E — एंटीऑक्सीडेंट भूमिका",
+      "question_number": 126,
+      "question_text_hi": "खाद्य पदार्थों में विटामिन E की भूमिका किस रूप में उपयोगी हो सकती है?",
+      "question_text_en": "The role of vitamin E in food products may be useful as:",
+      "original_question_text_en": "The role of vitamin E in food products may be useful as:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रोगाणुरोधी"
+        },
+        {
+          "key": "2",
+          "text": "एंटीऑक्सीडेंट"
+        },
+        {
+          "key": "3",
+          "text": "जल सक्रियता कम करने वाला"
+        },
+        {
+          "key": "4",
+          "text": "ब्राउनिंग क्रिया कम करने वाला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Antimicrobial"
+        },
+        {
+          "key": "2",
+          "text": "Antioxidant"
+        },
+        {
+          "key": "3",
+          "text": "Reducing water activity"
+        },
+        {
+          "key": "4",
+          "text": "Reducing browning"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — एंटीऑक्सीडेंट",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 126",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 126, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "विटामिन E वसा में घुलनशील एंटीऑक्सीडेंट है। यह लिपिड के ऑक्सीकरण को रोकने/धीमा करने में मदद करता है और खाद्य उत्पादों में ऑक्सीडेटिव खराबी घटा सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q127",
+      "concept_id": "catalog.food_safety_food_preservation_jams",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Preservation",
+      "canonical_subtopic": "जैम निर्माण — इन्वर्ट शक्कर एवं क्रिस्टलीकरण",
+      "question_number": 127,
+      "question_text_hi": "यदि जैम में इन्वर्ट शक्कर का प्रतिशत किस सीमा से कम हो, तो शक्कर क्रिस्टलीकृत होकर अलग हो सकती है?",
+      "question_text_en": "Sugar may crystallize out from jam if the percentage of invert sugar is less than:",
+      "original_question_text_en": "Sugar may crystallize out from jam if the percentage of invert sugar is less than:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10%"
+        },
+        {
+          "key": "2",
+          "text": "20%"
+        },
+        {
+          "key": "3",
+          "text": "30%"
+        },
+        {
+          "key": "4",
+          "text": "50%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10%"
+        },
+        {
+          "key": "2",
+          "text": "20%"
+        },
+        {
+          "key": "3",
+          "text": "30%"
+        },
+        {
+          "key": "4",
+          "text": "50%"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 30%",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 127",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 127, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इन्वर्ट शक्कर सुक्रोज के क्रिस्टलीकरण को नियंत्रित करने में मदद करती है। प्रश्न की अंतिम कुंजी विकल्प 3 (30%) बताती है; उससे कम होने पर क्रिस्टलीकरण का जोखिम बढ़ सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q128",
+      "concept_id": "catalog.food_safety_food_preservation_juice",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Preservation",
+      "canonical_subtopic": "रस परिरक्षण — सल्फर डाइऑक्साइड",
+      "question_number": 128,
+      "question_text_hi": "व्यावसायिक रूप से सांद्रित रसों को सल्फर डाइऑक्साइड की कितनी मात्रा से संरक्षित किया जाता है?",
+      "question_text_en": "Commercially concentrated juices are preserved with sulphur dioxide at:",
+      "original_question_text_en": "Commercially concentrated juices are preserved with sulphur dioxide at:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "100 ppm"
+        },
+        {
+          "key": "2",
+          "text": "500 ppm"
+        },
+        {
+          "key": "3",
+          "text": "1500 ppm"
+        },
+        {
+          "key": "4",
+          "text": "2000 ppm"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "100 ppm"
+        },
+        {
+          "key": "2",
+          "text": "500 ppm"
+        },
+        {
+          "key": "3",
+          "text": "1500 ppm"
+        },
+        {
+          "key": "4",
+          "text": "2000 ppm"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 1500 ppm",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 128",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 128, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इस प्रश्न की RPSC अंतिम कुंजी विकल्प 3 (1500 ppm) देती है। सल्फर डाइऑक्साइड सूक्ष्मजीवरोधी और एंटीऑक्सीडेंट परिरक्षक के रूप में उपयोग होता है; वास्तविक अनुमत सीमा उत्पाद और लागू मानक पर निर्भर करती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q129",
+      "concept_id": "catalog.food_safety_food_chemistry_maillard_reaction",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Chemistry",
+      "canonical_subtopic": "मेलार्ड अभिक्रिया — गैर-एंजाइमी ब्राउनिंग",
+      "question_number": 129,
+      "question_text_hi": "खाद्य पदार्थों में मेलार्ड अभिक्रिया निम्नलिखित में से किस प्रकार की अभिक्रिया है? A. एंजाइमी, B. जैव-रासायनिक, C. एलिमेंट्री, D. गैर-एलिमेंट्री।",
+      "question_text_en": "Maillard reaction in foods is a reaction of which kind? A. Enzymatic, B. Biochemical, C. Elementary, D. Non-elementary.",
+      "original_question_text_en": "Maillard reaction in foods is a reaction of which kind? A. Enzymatic, B. Biochemical, C. Elementary, D. Non-elementary.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A"
+        },
+        {
+          "key": "2",
+          "text": "A और D"
+        },
+        {
+          "key": "3",
+          "text": "केवल D"
+        },
+        {
+          "key": "4",
+          "text": "B और D"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A"
+        },
+        {
+          "key": "2",
+          "text": "A and D"
+        },
+        {
+          "key": "3",
+          "text": "Only D"
+        },
+        {
+          "key": "4",
+          "text": "B and D"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केवल D",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 129",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 129, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "मेलार्ड अभिक्रिया अपचायक शर्करा और अमीनो यौगिकों के बीच होने वाली जटिल, बहु-चरणीय गैर-एंजाइमी ब्राउनिंग अभिक्रिया है। दी गई वर्गीकरण-श्रेणी में इसे non-elementary माना गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}
