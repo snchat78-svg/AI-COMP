@@ -1609,3 +1609,15 @@ Implementation PR [#153](https://github.com/snchat78-svg/AI-COMP/pull/153) keeps
 **NEXT:** follow the cross-paper order—reconcile and finish the deferred SR-34 Indian GK items Q9, Q10, Q11, Q14, Q16 and Q18 where full stems/options can be recovered; record any unreadable item as OCR skip without guessing. Then inspect any further Indian GK tracker gaps before moving back to Hindi/English/Maths/Science. Continue from `docs/PROJECT_CONTINUITY_CHECKPOINT.md` first.
 
 ---
+
+## 2026-12-27 — SR-28 Statistics Q20–Q60 incremental import
+
+- Added 33 SR-28 Hindi review candidates: Q20–26/Q28–30 (10); Q31/Q32/Q34–Q39 (8); Q41/Q42/Q44–Q50 (9); Q51/Q52/Q54/Q55/Q57/Q59 (6). All include four Hindi options, answer/explanation, source PDF page and final-key status.
+- Q23 Sambal Gram Scheme is mapped to Rajasthan Economy → Planning & Development → State Planning. Other items are mapped to existing Statistics, Probability, Sampling, Hypothesis Testing, Multivariate Analysis and Experimental Design concepts.
+- Q27/Q33/Q53/Q56/Q58/Q60 are skipped for formula/option transcription ambiguity; Q40 and Q43 are official deletions. Q56 is not a deletion (final-key option 4) but is held because the factorial options are unreadable.
+- Assets are wired in pubspec and LocalPreviousPaperCandidates; per-range tests added; tracker rows updated. Expected aggregate review candidate count is 3,092. Exact-head CI/APK is not yet verified.
+- All newly added records remain NEEDS_REVIEW, candidate-only, no live DB write or Quiz promotion; original page-image visual review and independent proofreading remain pending.
+
+**NEXT:** continue SR-28 Q61–Q70; inspect every stem, option and formula against source transcription, and skip unreadable content with a tracker reason. Finish SR-28 before moving to SR-29 and preserve the cross-paper order defined in the project checkpoint.
+
+---
