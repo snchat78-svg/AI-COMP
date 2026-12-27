@@ -1082,6 +1082,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
     );
 
+    final sr31FoodSafetyQ51To71Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr31_food_safety_q51_71_candidates.json',
+      sourceId: 'SR-31',
+      examName: 'Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf',
+      expectedCount: 21,
+      expectedMaxQuestionNumber: 71,
+      expectedQuestionNumbers: const <int>{51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-07-29',
+    );
+
     final sr31FoodSafetyQ44To49Rows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr31_food_safety_q44_49_candidates.json',
       sourceId: 'SR-31',
@@ -2862,6 +2873,7 @@ class LocalPreviousPaperCandidates {
       ...sr31RajasthanGkRows,
       ...sr31FoodSafetyRows,
       ...sr31FoodSafetyQ44To49Rows,
+      ...sr31FoodSafetyQ51To71Rows,
       ...sr32RajasthanGkRows,
       ...sr33RajasthanGkRows,
       ...sr34RajasthanGkRows,

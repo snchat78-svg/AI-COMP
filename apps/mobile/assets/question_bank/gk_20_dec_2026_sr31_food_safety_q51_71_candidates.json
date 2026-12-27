@@ -1,0 +1,1752 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q51-Q71: 21 valid Food Safety Officer concerned-subject questions from microbiology, nutrition, food biochemistry, toxicology and physiology. Bilingual questions/options with final-key answers and Hindi explanation drafts. Review-only.",
+  "candidate_count": 21,
+  "source_question_count": 21,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "note": "The source booklet text identifies page 12 for Q51-Q61, page 13 for Q62-Q64, page 14 for Q65, page 15 for Q66-Q70 and page 16 for Q71. Question 72 is deleted by the RPSC final key and is not included. Original repository PDF page-image QA, independent explanations and specialist taxonomy review remain pending.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q051",
+      "concept_id": "catalog.food_safety_microbiology_food_bacteria",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "जीवाणु कोशिका भित्ति — लिपोपॉलीसैकेराइड",
+      "question_number": 51,
+      "question_text_hi": "“लाइपोपॉलीसैकेराइड” कोशिका भित्ति का मुख्य घटक निम्न में से किसमें पाया जाता है?",
+      "question_text_en": "“Lipopolysaccharide” is a major component of the cell wall in:",
+      "original_question_text_en": "“Lipopolysaccharide” is a major component of the cell wall in:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ग्राम-पॉजिटिव जीवाणु"
+        },
+        {
+          "key": "2",
+          "text": "ग्राम-नेगेटिव जीवाणु"
+        },
+        {
+          "key": "3",
+          "text": "परजीवी"
+        },
+        {
+          "key": "4",
+          "text": "कवक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gram-positive bacteria"
+        },
+        {
+          "key": "2",
+          "text": "Gram-negative bacteria"
+        },
+        {
+          "key": "3",
+          "text": "Parasites"
+        },
+        {
+          "key": "4",
+          "text": "Fungi"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ग्राम-नेगेटिव जीवाणु",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 51",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 51, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "लाइपोपॉलीसैकेराइड (LPS) ग्राम-नेगेटिव जीवाणुओं की बाहरी झिल्ली का प्रमुख घटक है। यह एंडोटॉक्सिन गतिविधि से भी जुड़ा होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q052",
+      "concept_id": "catalog.food_safety_microbiology_foodborne_illness",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य-जनित रोग — रोगकारक सूक्ष्मजीव",
+      "question_number": 52,
+      "question_text_hi": "खाद्य-जनित बीमारी और उसके प्रेरक सूक्ष्मजीव का गलत जोड़ा है:",
+      "question_text_en": "The incorrect pair of food-borne illness and its causative microorganism is:",
+      "original_question_text_en": "The incorrect pair of food-borne illness and its causative microorganism is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ब्रुसेलोसिस — B. abortus"
+        },
+        {
+          "key": "2",
+          "text": "पेप्टिक अल्सर — B. subtilis"
+        },
+        {
+          "key": "3",
+          "text": "साल्मोनेलोसिस — S. typhimurium"
+        },
+        {
+          "key": "4",
+          "text": "क्यू फीवर — C. burnetii"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Brucellosis — B. abortus"
+        },
+        {
+          "key": "2",
+          "text": "Peptic ulcers — B. subtilis"
+        },
+        {
+          "key": "3",
+          "text": "Salmonellosis — S. typhimurium"
+        },
+        {
+          "key": "4",
+          "text": "Q fever — C. burnetii"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — पेप्टिक अल्सर — B. subtilis",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 52",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 52, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "Bacillus subtilis को पेप्टिक अल्सर का सामान्य प्रेरक नहीं माना जाता; पेप्टिक अल्सर का प्रमुख संबंध Helicobacter pylori से है। बाकी जोड़े प्रश्न में दिए रोगों और उनके उपयुक्त सूक्ष्मजीवों को दर्शाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q053",
+      "concept_id": "catalog.food_safety_microbiology_fermentation",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "सॉकरक्राउट — प्रारंभिक लैक्टिक-अम्ल किण्वन",
+      "question_number": 53,
+      "question_text_hi": "खट्टी गोभी (Sauerkraut) के किण्वन में गोभी की शर्करा का उपयोग करने वाला प्रारंभिक लैक्टिक-अम्ल जीवाणु कौन है?",
+      "question_text_en": "The initial lactic acid bacterium utilizing sugars of cabbage in sauerkraut fermentation is:",
+      "original_question_text_en": "The initial lactic acid bacterium utilizing sugars of cabbage in sauerkraut fermentation is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Lactobacillus plantarum"
+        },
+        {
+          "key": "2",
+          "text": "Leuconostoc mesenteroides"
+        },
+        {
+          "key": "3",
+          "text": "Pediococcus pentosaceus"
+        },
+        {
+          "key": "4",
+          "text": "इनमें से कोई नहीं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lactobacillus plantarum"
+        },
+        {
+          "key": "2",
+          "text": "Leuconostoc mesenteroides"
+        },
+        {
+          "key": "3",
+          "text": "Pediococcus pentosaceus"
+        },
+        {
+          "key": "4",
+          "text": "None of these"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Leuconostoc mesenteroides",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 53",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 53, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "सॉकरक्राउट किण्वन के प्रारंभिक चरण में Leuconostoc mesenteroides प्रमुख भूमिका निभाता है। यह गोभी की शर्करा का उपयोग कर लैक्टिक अम्ल तथा अन्य किण्वन उत्पाद बनाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q054",
+      "concept_id": "catalog.food_safety_nutrition_dairy_and_glycemic_index",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Nutrition",
+      "canonical_subtopic": "दूध एवं पोषण — ग्लाइसेमिक इंडेक्स",
+      "question_number": 54,
+      "question_text_hi": "पूर्ण वसा युक्त दूध (Whole Milk) के ग्लाइसेमिक इंडेक्स की सीमा है:",
+      "question_text_en": "The glycemic index of full-fat, whole milk is in the range of:",
+      "original_question_text_en": "The glycemic index of full-fat, whole milk is in the range of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10–18"
+        },
+        {
+          "key": "2",
+          "text": "35–40"
+        },
+        {
+          "key": "3",
+          "text": "50–55"
+        },
+        {
+          "key": "4",
+          "text": "75–80"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10–18"
+        },
+        {
+          "key": "2",
+          "text": "35–40"
+        },
+        {
+          "key": "3",
+          "text": "50–55"
+        },
+        {
+          "key": "4",
+          "text": "75–80"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 35–40",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 54",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 54, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इस प्रश्न की RPSC अंतिम उत्तर-कुंजी में विकल्प 2 (35–40) दिया गया है। ग्लाइसेमिक इंडेक्स कार्बोहाइड्रेट युक्त खाद्य के बाद रक्त ग्लूकोज प्रतिक्रिया की तुलना करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q055",
+      "concept_id": "catalog.food_safety_biochemistry_carbohydrates",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Biochemistry",
+      "canonical_subtopic": "कार्बोहाइड्रेट — सेलुलोज की संरचना",
+      "question_number": 55,
+      "question_text_hi": "सेलुलोज में मौजूद दोहराई जाने वाली डाइसैकेराइड इकाई (Repeating disaccharide unit) है:",
+      "question_text_en": "The repeating disaccharide unit present in cellulose is:",
+      "original_question_text_en": "The repeating disaccharide unit present in cellulose is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "डेक्सट्रिन"
+        },
+        {
+          "key": "2",
+          "text": "सेलोबायोस"
+        },
+        {
+          "key": "3",
+          "text": "माल्टोस"
+        },
+        {
+          "key": "4",
+          "text": "डेक्सट्रोज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dextrin"
+        },
+        {
+          "key": "2",
+          "text": "Cellobiose"
+        },
+        {
+          "key": "3",
+          "text": "Maltose"
+        },
+        {
+          "key": "4",
+          "text": "Dextrose"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सेलोबायोस",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 55",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 55, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "सेलुलोज में β(1→4) ग्लाइकोसिडिक बंध से जुड़े β-D-ग्लूकोज अवशेष होते हैं। इसकी दोहराई जाने वाली डाइसैकेराइड इकाई सेलोबायोस है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q056",
+      "concept_id": "catalog.food_safety_nutrition_proteins_and_amino_acids",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Nutrition",
+      "canonical_subtopic": "प्रोटीन गुणवत्ता — अनाजों के सीमित अमीनो अम्ल",
+      "question_number": 56,
+      "question_text_hi": "निम्नलिखित में से कौन-सा गेहूँ और चावल के लिए सीमित अमीनो अम्ल है?",
+      "question_text_en": "Which among the following is a limiting amino acid in wheat and rice?",
+      "original_question_text_en": "Which among the following is a limiting amino acid in wheat and rice?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लाइसिन"
+        },
+        {
+          "key": "2",
+          "text": "मेथियोनिन"
+        },
+        {
+          "key": "3",
+          "text": "फेनिलएलनिन"
+        },
+        {
+          "key": "4",
+          "text": "ट्रिप्टोफैन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lysine"
+        },
+        {
+          "key": "2",
+          "text": "Methionine"
+        },
+        {
+          "key": "3",
+          "text": "Phenylalanine"
+        },
+        {
+          "key": "4",
+          "text": "Tryptophan"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — लाइसिन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 56",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 56, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "गेहूँ और चावल जैसे अनाजों में लाइसिन सामान्यतः सीमित आवश्यक अमीनो अम्ल होता है। दालों के साथ अनाज लेने से अमीनो अम्लों की पूरकता बढ़ सकती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q057",
+      "concept_id": "catalog.food_safety_biochemistry_protein_metabolism",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Biochemistry",
+      "canonical_subtopic": "अमीनो अम्ल चयापचय — यूरिया चक्र",
+      "question_number": 57,
+      "question_text_hi": "निम्नलिखित में से कौन-सा मेटाबोलाइट सीधे यूरिया चक्र से संबंधित नहीं है?",
+      "question_text_en": "Which of the following metabolites is not directly related to the urea cycle?",
+      "original_question_text_en": "Which of the following metabolites is not directly related to the urea cycle?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ऑर्निथिन"
+        },
+        {
+          "key": "2",
+          "text": "सिट्रूलिन"
+        },
+        {
+          "key": "3",
+          "text": "ऐलानिन"
+        },
+        {
+          "key": "4",
+          "text": "आर्जिनिन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ornithine"
+        },
+        {
+          "key": "2",
+          "text": "Citrulline"
+        },
+        {
+          "key": "3",
+          "text": "Alanine"
+        },
+        {
+          "key": "4",
+          "text": "Arginine"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ऐलानिन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 57",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 57, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "ऑर्निथिन, सिट्रूलिन और आर्जिनिन यूरिया चक्र के प्रमुख मध्यवर्ती यौगिक हैं। ऐलानिन ग्लूकोज-अलानिन चक्र तथा अमीनो समूह के परिवहन में महत्वपूर्ण है, पर सीधे यूरिया चक्र का मध्यवर्ती नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q058",
+      "concept_id": "catalog.food_safety_nutrition_lipids",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Nutrition",
+      "canonical_subtopic": "वसा एवं तेल — आवश्यक फैटी अम्ल",
+      "question_number": 58,
+      "question_text_hi": "निम्नलिखित में से कौन-सा जोड़ा आवश्यक फैटी अम्लों का प्रतिनिधित्व करता है?",
+      "question_text_en": "Which of the following pairs represent essential fatty acids?",
+      "original_question_text_en": "Which of the following pairs represent essential fatty acids?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लिनोलिक और पामिटिक"
+        },
+        {
+          "key": "2",
+          "text": "लिनोलिक और लिनोलेनिक"
+        },
+        {
+          "key": "3",
+          "text": "स्टीयरिक और ओलिक"
+        },
+        {
+          "key": "4",
+          "text": "पामिटिक और स्टीयरिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Linoleic and palmitic"
+        },
+        {
+          "key": "2",
+          "text": "Linoleic and linolenic"
+        },
+        {
+          "key": "3",
+          "text": "Stearic and oleic"
+        },
+        {
+          "key": "4",
+          "text": "Palmitic and stearic"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लिनोलिक और लिनोलेनिक",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 58",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 58, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "लिनोलिक अम्ल (ओमेगा-6) और अल्फा-लिनोलेनिक अम्ल (ओमेगा-3) आवश्यक फैटी अम्ल हैं, क्योंकि मानव शरीर इन्हें पर्याप्त मात्रा में स्वयं नहीं बना सकता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q059",
+      "concept_id": "catalog.food_safety_nutrition_lipids",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Nutrition",
+      "canonical_subtopic": "लिपोप्रोटीन — HDL एवं रिवर्स कोलेस्ट्रॉल परिवहन",
+      "question_number": 59,
+      "question_text_hi": "एचडीएल (High Density Lipoprotein) का प्रमुख कार्य है:",
+      "question_text_en": "The function of HDL (High Density Lipoprotein) is:",
+      "original_question_text_en": "The function of HDL (High Density Lipoprotein) is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आँत से वसा ऊतक तक ट्राइग्लिसराइड का परिवहन"
+        },
+        {
+          "key": "2",
+          "text": "लीवर से परिधीय ऊतक तक कोलेस्ट्रॉल का परिवहन"
+        },
+        {
+          "key": "3",
+          "text": "परिधीय ऊतक से लीवर तक कोलेस्ट्रॉल का परिवहन"
+        },
+        {
+          "key": "4",
+          "text": "वसा ऊतक से आँत तक ट्राइग्लिसराइड का परिवहन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Transport of triglycerides from intestine to adipose tissue"
+        },
+        {
+          "key": "2",
+          "text": "Transport of cholesterol from liver to peripheral tissue"
+        },
+        {
+          "key": "3",
+          "text": "Transport of cholesterol from peripheral tissues to liver"
+        },
+        {
+          "key": "4",
+          "text": "Transport of triglycerides from adipose tissue to intestine"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — परिधीय ऊतक से लीवर तक कोलेस्ट्रॉल का परिवहन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 59",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 59, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "HDL परिधीय ऊतकों से अतिरिक्त कोलेस्ट्रॉल को लेकर लीवर तक पहुँचाने में मदद करता है। इस प्रक्रिया को रिवर्स कोलेस्ट्रॉल ट्रांसपोर्ट कहते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q060",
+      "concept_id": "catalog.food_safety_nutrition_vitamins",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Nutrition",
+      "canonical_subtopic": "विटामिन — नियासिन की कमी",
+      "question_number": 60,
+      "question_text_hi": "नियासिन (विटामिन B₃) की कमी से कौन-सा रोग होता है?",
+      "question_text_en": "Niacin deficiency causes:",
+      "original_question_text_en": "Niacin deficiency causes:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बेरीबेरी"
+        },
+        {
+          "key": "2",
+          "text": "रक्ताल्पता"
+        },
+        {
+          "key": "3",
+          "text": "पेलाग्रा"
+        },
+        {
+          "key": "4",
+          "text": "स्कर्वी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Beriberi"
+        },
+        {
+          "key": "2",
+          "text": "Anemia"
+        },
+        {
+          "key": "3",
+          "text": "Pellagra"
+        },
+        {
+          "key": "4",
+          "text": "Scurvy"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पेलाग्रा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 60",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 60, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "नियासिन (विटामिन B₃) की कमी से पेलाग्रा होता है। इसके पारंपरिक लक्षणों में त्वचा-शोथ, दस्त और तंत्रिका-तंत्र संबंधी परिवर्तन शामिल हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q061",
+      "concept_id": "catalog.food_safety_nutrition_vitamins",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Nutrition",
+      "canonical_subtopic": "विटामिन D — सक्रिय हार्मोनल रूप",
+      "question_number": 61,
+      "question_text_hi": "विटामिन D का सक्रिय रूप है:",
+      "question_text_en": "The active form of Vitamin D is:",
+      "original_question_text_en": "The active form of Vitamin D is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोलीकैल्सीफेरॉल"
+        },
+        {
+          "key": "2",
+          "text": "25-हाइड्रॉक्सी कोलीकैल्सीफेरॉल"
+        },
+        {
+          "key": "3",
+          "text": "कैल्सिट्रिऑल"
+        },
+        {
+          "key": "4",
+          "text": "एर्गोकैल्सीफेरॉल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cholecalciferol"
+        },
+        {
+          "key": "2",
+          "text": "25-hydroxy cholecalciferol (25-OH cholecalciferol)"
+        },
+        {
+          "key": "3",
+          "text": "Calcitriol"
+        },
+        {
+          "key": "4",
+          "text": "Ergocalciferol"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कैल्सिट्रिऑल",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 61",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 61, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=12",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "कैल्सिट्रिऑल (1,25-dihydroxyvitamin D) विटामिन D का सक्रिय हार्मोनल रूप है। यह आंत में कैल्शियम और फॉस्फेट के अवशोषण को नियंत्रित करने में मदद करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q062",
+      "concept_id": "catalog.food_safety_biochemistry_enzymes_and_cofactors",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Biochemistry",
+      "canonical_subtopic": "एंजाइम सहकारक — कोएंजाइम एवं जैव-रासायनिक क्रियाएँ",
+      "question_number": 62,
+      "question_text_hi": "निम्नलिखित में से कौन-सा कोएंजाइम–जैव-रासायनिक क्रिया का संयोजन गलत है?",
+      "question_text_en": "Which of the following combinations of coenzyme and biochemical function is wrong?",
+      "original_question_text_en": "Which of the following combinations of coenzyme and biochemical function is wrong?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाइरिडॉक्सल फॉस्फेट — ऑक्सीकरण-अपचयन अभिक्रिया"
+        },
+        {
+          "key": "2",
+          "text": "फ्लेविन एडेनिन डाइन्यूक्लियोटाइड — ऑक्सीकरण-अपचयन अभिक्रिया"
+        },
+        {
+          "key": "3",
+          "text": "पाइरिडॉक्सल फॉस्फेट — ट्रांसएमिनेशन अभिक्रिया"
+        },
+        {
+          "key": "4",
+          "text": "बायोसाइटिन — कार्बोक्सिलेशन अभिक्रिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pyridoxal phosphate — Oxidation-reduction reaction"
+        },
+        {
+          "key": "2",
+          "text": "Flavin adenine dinucleotide — Oxidation-reduction reaction"
+        },
+        {
+          "key": "3",
+          "text": "Pyridoxal phosphate — Transamination reaction"
+        },
+        {
+          "key": "4",
+          "text": "Biocytin — Carboxylation reaction"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पाइरिडॉक्सल फॉस्फेट — ऑक्सीकरण-अपचयन अभिक्रिया",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 62",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 62, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=13",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "पाइरिडॉक्सल फॉस्फेट (PLP) मुख्यतः अमीनो अम्लों की ट्रांसएमिनेशन जैसी क्रियाओं में सहकारक है, सामान्य ऑक्सीकरण-अपचयन का नहीं। FAD रेडॉक्स अभिक्रियाओं तथा बायोसाइटिन कार्बोक्सिलेशन में काम करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q063",
+      "concept_id": "catalog.food_safety_food_processing_enzymatic_processing",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Processing",
+      "canonical_subtopic": "एंजाइम तकनीक — उच्च फ्रुक्टोज कॉर्न सिरप",
+      "question_number": 63,
+      "question_text_hi": "उच्च फ्रुक्टोज कॉर्न सिरप (High-fructose corn syrup), जो कैंडी और शीतल पेय में प्रयुक्त होता है, के उत्पादन में किस एंजाइम की आवश्यकता होती है?",
+      "question_text_en": "Which enzyme is required in the production of high-fructose corn syrup, a liquid sweetener commonly used in candies and soft drinks?",
+      "original_question_text_en": "Which enzyme is required in the production of high-fructose corn syrup, a liquid sweetener commonly used in candies and soft drinks?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ग्लूकोज ऑक्सीडेज"
+        },
+        {
+          "key": "2",
+          "text": "अमीनोपेप्टिडेज"
+        },
+        {
+          "key": "3",
+          "text": "लाइपेज"
+        },
+        {
+          "key": "4",
+          "text": "ग्लूकोज आइसोमरेज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Glucose oxidase"
+        },
+        {
+          "key": "2",
+          "text": "Aminopeptidase"
+        },
+        {
+          "key": "3",
+          "text": "Lipase"
+        },
+        {
+          "key": "4",
+          "text": "Glucose isomerase"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ग्लूकोज आइसोमरेज",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 63",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 63, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=13",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "ग्लूकोज आइसोमरेज ग्लूकोज को फ्रुक्टोज में बदलता है। इस एंजाइम-आधारित समावयवीकरण से उच्च फ्रुक्टोज कॉर्न सिरप बनाया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q064",
+      "concept_id": "catalog.food_safety_toxicology_plant_toxins",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Toxicology",
+      "canonical_subtopic": "खाद्य विषविज्ञान — खेसरी दाल एवं लैथिरिज्म",
+      "question_number": 64,
+      "question_text_hi": "Lathyrus sativus (खेसरी दाल) का अधिक मात्रा में सेवन करने से होने वाले Lathyrism में उपस्थित विषाक्त घटक है:",
+      "question_text_en": "The toxic component present in Lathyrus sativus (Khesari dal), associated with lathyrism, is:",
+      "original_question_text_en": "The toxic component present in Lathyrus sativus (Khesari dal), associated with lathyrism, is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हाइड्रोसायनिक अम्ल"
+        },
+        {
+          "key": "2",
+          "text": "विसिन"
+        },
+        {
+          "key": "3",
+          "text": "मोनोअमीन ऑक्सीडेज"
+        },
+        {
+          "key": "4",
+          "text": "बीटा-ऑक्सेलिल अमीनो एलानिन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hydrocyanic acid"
+        },
+        {
+          "key": "2",
+          "text": "Vicin"
+        },
+        {
+          "key": "3",
+          "text": "Monoamine oxidase"
+        },
+        {
+          "key": "4",
+          "text": "Beta-oxalyl amino alanine"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बीटा-ऑक्सेलिल अमीनो एलानिन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 64",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 64, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=13",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "खेसरी दाल (Lathyrus sativus) में β-oxalyl amino alanine (BOAA/ODAP) नामक न्यूरोटॉक्सिक अमीनो अम्ल हो सकता है। अत्यधिक सेवन से लैथिरिज्म नामक तंत्रिका-सम्बन्धी विकार का जोखिम होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q065",
+      "concept_id": "catalog.food_safety_biochemistry_food_additives",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Biochemistry",
+      "canonical_subtopic": "खाद्य योजक — एंटीऑक्सीडेंट, स्वीटनर एवं पायसीकारी",
+      "question_number": 65,
+      "question_text_hi": "कॉलम-A की मदों को कॉलम-B में दी गई मदों से सुमेलित कीजिए और सही संयोजन चुनिए। कॉलम-A: (a) एस्कॉर्बिक अम्ल, (b) एस्पार्टेम, (c) लेसिथिन। कॉलम-B: (i) एंटीऑक्सीडेंट, (ii) डाइपेप्टाइड, (iii) पायसीकारी, (iv) ट्राइपेप्टाइड।",
+      "question_text_en": "Match Column-A with Column-B and select the correct combination. Column-A: (a) Ascorbic acid, (b) Aspartame, (c) Lecithin. Column-B: (i) Antioxidant, (ii) Dipeptide, (iii) Emulsifier, (iv) Tripeptide.",
+      "original_question_text_en": "Match Column-A with Column-B and select the correct combination. Column-A: (a) Ascorbic acid, (b) Aspartame, (c) Lecithin. Column-B: (i) Antioxidant, (ii) Dipeptide, (iii) Emulsifier, (iv) Tripeptide.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "a–i, b–ii, c–iii"
+        },
+        {
+          "key": "2",
+          "text": "a–i, b–iv, c–iii"
+        },
+        {
+          "key": "3",
+          "text": "a–iii, b–ii, c–i"
+        },
+        {
+          "key": "4",
+          "text": "a–i, b–iv, c–ii"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a–i, b–ii, c–iii"
+        },
+        {
+          "key": "2",
+          "text": "a–i, b–iv, c–iii"
+        },
+        {
+          "key": "3",
+          "text": "a–iii, b–ii, c–i"
+        },
+        {
+          "key": "4",
+          "text": "a–i, b–iv, c–ii"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — a–i, b–ii, c–iii",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 65",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 65, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=14",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "एस्कॉर्बिक अम्ल एंटीऑक्सीडेंट है; एस्पार्टेम ऐस्पार्टिक अम्ल और फेनिलएलनिन से बना डाइपेप्टाइड-आधारित स्वीटनर है; लेसिथिन एक पायसीकारी है। अतः क्रम (i), (ii), (iii) सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q066",
+      "concept_id": "catalog.food_safety_toxicology_heavy_metals",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Toxicology",
+      "canonical_subtopic": "भारी धातु विषाक्तता — सीसा एवं हीम संश्लेषण",
+      "question_number": 66,
+      "question_text_hi": "कौन-सी भारी धातु विषाक्तता हीम संश्लेषण के एंजाइमों को बाधित करके गंभीर रक्ताल्पता उत्पन्न करती है?",
+      "question_text_en": "Which heavy-metal toxicity inhibits the enzymes of heme synthesis, causing severe anemia?",
+      "original_question_text_en": "Which heavy-metal toxicity inhibits the enzymes of heme synthesis, causing severe anemia?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सीसा"
+        },
+        {
+          "key": "2",
+          "text": "आर्सेनिक"
+        },
+        {
+          "key": "3",
+          "text": "एल्यूमिनियम"
+        },
+        {
+          "key": "4",
+          "text": "कैडमियम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lead"
+        },
+        {
+          "key": "2",
+          "text": "Arsenic"
+        },
+        {
+          "key": "3",
+          "text": "Aluminium"
+        },
+        {
+          "key": "4",
+          "text": "Cadmium"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सीसा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 66",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 66, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=15",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "सीसा कई एंजाइमों, विशेषकर δ-aminolevulinic acid dehydratase और ferrochelatase, को बाधित करता है। इससे हीम संश्लेषण बाधित होता है और एनीमिया हो सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q067",
+      "concept_id": "catalog.food_safety_biochemistry_enzymes_and_cofactors",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Biochemistry",
+      "canonical_subtopic": "एंजाइम गतिकी — प्रतिस्पर्धी निषेध",
+      "question_number": 67,
+      "question_text_hi": "प्रतिवर्ती प्रतिस्पर्धी एंजाइम निषेध में निम्नलिखित में से कौन-से कथन सही हैं? (i) अवरोधक सब्सट्रेट के लिए संरचनात्मक समानता रखता है। (ii) Kₘ और Vₘₐₓ दोनों बढ़ते हैं। (iii) अवरोधक सब्सट्रेट के लिए संरचनात्मक समानता नहीं रखता है। (iv) Kₘ बढ़ता है जबकि Vₘₐₓ अपरिवर्तित रहता है।",
+      "question_text_en": "In reversible competitive enzyme inhibition, select the correct statements: (i) The inhibitor resembles the substrate structurally. (ii) Both Km and Vmax increase. (iii) The inhibitor does not resemble the substrate. (iv) Km increases whereas Vmax remains unchanged.",
+      "original_question_text_en": "In reversible competitive enzyme inhibition, select the correct statements: (i) The inhibitor resembles the substrate structurally. (ii) Both Km and Vmax increase. (iii) The inhibitor does not resemble the substrate. (iv) Km increases whereas Vmax remains unchanged.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i) और (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(i) और (ii)"
+        },
+        {
+          "key": "3",
+          "text": "(iii) और (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(ii) और (iii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i) and (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(i) and (ii)"
+        },
+        {
+          "key": "3",
+          "text": "(iii) and (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(ii) and (iii)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (i) और (iv)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 67",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 67, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=15",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "प्रतिस्पर्धी अवरोधक प्रायः सब्सट्रेट से संरचनात्मक समानता रखता है और सक्रिय स्थल के लिए प्रतिस्पर्धा करता है। इससे प्रेक्षित Km बढ़ता है, जबकि पर्याप्त सब्सट्रेट पर Vmax अपरिवर्तित रहता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q068",
+      "concept_id": "catalog.food_safety_biochemistry_nucleic_acids",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Biochemistry",
+      "canonical_subtopic": "न्यूक्लिक अम्ल — RNA की संरचना एवं गुण",
+      "question_number": 68,
+      "question_text_hi": "राइबोन्यूक्लिक अम्ल (RNA) के बारे में कौन-सा कथन सत्य नहीं है?",
+      "question_text_en": "What is not true about ribonucleic acid (RNA)?",
+      "original_question_text_en": "What is not true about ribonucleic acid (RNA)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मुख्यतः साइटोप्लाज्म में पाया जाता है।"
+        },
+        {
+          "key": "2",
+          "text": "सामान्यतः 100–5000 बेस होते हैं।"
+        },
+        {
+          "key": "3",
+          "text": "सामान्यतः एकल-सूत्री होता है।"
+        },
+        {
+          "key": "4",
+          "text": "क्षार के प्रति प्रतिरोधी होता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mainly seen in cytoplasm"
+        },
+        {
+          "key": "2",
+          "text": "Usually 100–5000 bases"
+        },
+        {
+          "key": "3",
+          "text": "Generally single-stranded"
+        },
+        {
+          "key": "4",
+          "text": "Alkali resistant"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — क्षार के प्रति प्रतिरोधी होता है।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 68",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 68, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=15",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "RNA में राइबोज शर्करा का 2′-OH समूह होता है, जिसके कारण यह क्षारीय माध्यम में अपेक्षाकृत आसानी से टूटता है। इसलिए ‘क्षार प्रतिरोधी’ कथन गलत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q069",
+      "concept_id": "catalog.food_safety_microbiology_microorganism_groups",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "सूक्ष्मजीव वर्गीकरण — शैवाल",
+      "question_number": 69,
+      "question_text_hi": "निम्नलिखित विशेषताओं पर विचार कीजिए: (i) यूकेरियोटिक तथा प्रकाश-संश्लेषण करने वाले सूक्ष्मजीव, (ii) एककोशीय, बहुकोशीय या कॉलोनी बनाने वाले, (iii) अलैंगिक व लैंगिक दोनों प्रकार से प्रजनन, (iv) ऑक्सीजनिक प्रकाश-संश्लेषण। ये विशेषताएँ किस समूह की हैं?",
+      "question_text_en": "Consider these characteristics: (i) eukaryotic and photosynthetic microbes, (ii) unicellular, multicellular or colonial, (iii) reproduce sexually and asexually, and (iv) oxygenic photosynthesis. Which group has these characteristics?",
+      "original_question_text_en": "Consider these characteristics: (i) eukaryotic and photosynthetic microbes, (ii) unicellular, multicellular or colonial, (iii) reproduce sexually and asexually, and (iv) oxygenic photosynthesis. Which group has these characteristics?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कवक"
+        },
+        {
+          "key": "2",
+          "text": "शैवाल"
+        },
+        {
+          "key": "3",
+          "text": "प्रोटोजोआ"
+        },
+        {
+          "key": "4",
+          "text": "विषाणु"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fungi"
+        },
+        {
+          "key": "2",
+          "text": "Algae"
+        },
+        {
+          "key": "3",
+          "text": "Protozoa"
+        },
+        {
+          "key": "4",
+          "text": "Viruses"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — शैवाल",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 69",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 69, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=15",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "शैवाल यूकेरियोटिक प्रकाश-संश्लेषी जीव हैं। इनमें एककोशीय, कॉलोनी बनाने वाले और बहुकोशीय रूप मिलते हैं तथा कई समूह लैंगिक और अलैंगिक दोनों प्रकार से प्रजनन करते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q070",
+      "concept_id": "catalog.food_safety_human_physiology_respiratory_system",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Human Physiology",
+      "canonical_subtopic": "श्वसन तंत्र — श्वसनिकाओं की उपकला",
+      "question_number": 70,
+      "question_text_hi": "श्वसनिका (Bronchiole) की उपकला मुख्यतः किस प्रकार की कोशिकाओं से बनी होती है?",
+      "question_text_en": "Epithelium of bronchioles comprises of:",
+      "original_question_text_en": "Epithelium of bronchioles comprises of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सरल घनाकार कोशिकाएँ"
+        },
+        {
+          "key": "2",
+          "text": "आभासी स्तरीय स्तम्भाकार कोशिकाएँ"
+        },
+        {
+          "key": "3",
+          "text": "सरल शल्की कोशिकाएँ"
+        },
+        {
+          "key": "4",
+          "text": "आभासी स्तरीय संवेदी कोशिकाएँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Simple cuboidal cells"
+        },
+        {
+          "key": "2",
+          "text": "Pseudostratified columnar cells"
+        },
+        {
+          "key": "3",
+          "text": "Simple squamous cells"
+        },
+        {
+          "key": "4",
+          "text": "Pseudostratified sensory cells"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सरल घनाकार कोशिकाएँ",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 70",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 70, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=15",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "छोटी श्वसनिकाओं में उपकला सामान्यतः सरल घनाकार होती है; बड़े वायुमार्गों से छोटी श्वसनिकाओं की ओर जाते समय उपकला की संरचना सरल होती जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q071",
+      "concept_id": "catalog.food_safety_human_physiology_digestive_system",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Human Physiology",
+      "canonical_subtopic": "पाचन तंत्र — पित्त एवं वसा अवशोषण",
+      "question_number": 71,
+      "question_text_hi": "निम्नलिखित में से कौन-सा पित्त का कार्य नहीं है?",
+      "question_text_en": "Which one of the following is NOT a function of bile?",
+      "original_question_text_en": "Which one of the following is NOT a function of bile?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लिपिड का पायसीकरण करने में मदद करना"
+        },
+        {
+          "key": "2",
+          "text": "मिसेल बनाकर पानी में अघुलनशील लिपिड को घोल में बनाए रखने में मदद करना"
+        },
+        {
+          "key": "3",
+          "text": "लिपिड के परिवहन तथा अवशोषण में मदद करना"
+        },
+        {
+          "key": "4",
+          "text": "जल में घुलनशील विटामिनों के अवशोषण में मदद करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Helps in emulsification of lipids"
+        },
+        {
+          "key": "2",
+          "text": "Helps form micelles that keep water-insoluble lipids in solution"
+        },
+        {
+          "key": "3",
+          "text": "Helps in transport and absorption of lipids"
+        },
+        {
+          "key": "4",
+          "text": "Helps in absorption of water-soluble vitamins"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जल में घुलनशील विटामिनों के अवशोषण में मदद करना",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 71",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 71, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=16",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "पित्त लवण वसा का पायसीकरण करते हैं और मिसेल बनाकर वसा तथा वसा में घुलनशील विटामिनों के अवशोषण में मदद करते हैं। जल में घुलनशील विटामिनों का अवशोषण पित्त का विशिष्ट कार्य नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}

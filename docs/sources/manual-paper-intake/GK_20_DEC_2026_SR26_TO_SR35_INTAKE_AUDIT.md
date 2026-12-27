@@ -1,5 +1,11 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-31 Food Safety Officer Q51–Q71 intake
+- Added 21 valid concerned-subject questions Q51–Q71 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q51_71_candidates.json`: food microbiology, nutrition, food biochemistry, toxicology and physiology. Each has four bilingual options, official RPSC final-key option, Hindi answer and explanation draft.
+- Registered asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`; added regression test for exact question numbers, key options, printed page labels and review-only safeguards. Updated 21 tracker rows to candidate-added.
+- Published OSF-32 booklet text places Q51–Q61 on page 12, Q62–Q64 on page 13, Q65 on page 14, Q66–Q70 on page 15 and Q71 on page 16. Q72 is officially deleted and excluded. The uploaded repository PDF still needs direct page-image QA; all candidate records remain review-only with no live DB write.
+- Next SR-31 valid range is Q73–Q105 (Q106 deleted), then Q107–Q129 (Q130 deleted), then Q131–Q150. After SR-31, process SR-28 Statistics Q61–Q150 and resolve the SR-27 QA backlog before declaring SR-26–SR-31 complete.
+
 ## 2026-12-27 — SR-31 Food Safety Officer Q44–Q49 intake
 - Added six valid questions Q44–Q49 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q44_49_candidates.json`: probiotics, canning-industry contamination, acidophilus milk, ale yeast, sauerkraut fermentation and beer substrate. Four Hindi/English options, RPSC final-key answer and Hindi explanation draft included.
 - Registered in `pubspec.yaml` and `LocalPreviousPaperCandidates`, added regression test, and updated six tracker rows. Q44–Q48 are printed page 11; Q49 is page 12. All remain offline review-only with no live DB write; original uploaded-PDF page-image QA and specialist-concept review remain open.
