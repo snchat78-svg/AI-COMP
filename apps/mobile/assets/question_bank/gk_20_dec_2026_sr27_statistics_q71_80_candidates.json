@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-27 Statistics Q71-Q80: ten Hindi four-option candidates with RPSC official final-key answers and Hindi explanation drafts. Original page-image visual QA and independent review remain pending.",
+  "candidate_count": 10,
+  "source_question_count": 10,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "RPSC final-key options: Q71=2,Q72=3,Q73=4,Q74=1,Q75=4,Q76=4,Q77=1,Q78=4,Q79=3,Q80=4. All question and option transcriptions cross-checked against secondary question transcription; original PDF image QA remains pending.",
+  "source_manifest": {
+    "source_id": "SR-27",
+    "file_name": "27 gk .pdf",
+    "sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+    "exam_date": "2024-08-25",
+    "booklet_code": "OSA-24",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+    "secondary_question_reference": "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q071",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "स्वतंत्र घटनाएँ एवं प्रायिकता",
+      "question_number": 71,
+      "question_text_hi": "दो घटनाओं A तथा B के लिए P(A)=2/3, P(B)=3/8 तथा P(A∩B)=1/4 है। तब A तथा B किस प्रकार की घटनाएँ हैं?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परस्पर अपवर्जी हैं, लेकिन स्वतंत्र नहीं हैं"
+        },
+        {
+          "key": "2",
+          "text": "स्वतंत्र हैं, लेकिन परस्पर अपवर्जी नहीं हैं"
+        },
+        {
+          "key": "3",
+          "text": "परस्पर अपवर्जी नहीं हैं तथा स्वतंत्र भी नहीं हैं"
+        },
+        {
+          "key": "4",
+          "text": "परस्पर अपवर्जी तथा स्वतंत्र हैं"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — स्वतंत्र हैं, लेकिन परस्पर अपवर्जी नहीं हैं",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 15,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 71",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 71, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=15",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "P(A)×P(B)=(2/3)×(3/8)=1/4=P(A∩B), इसलिए घटनाएँ स्वतंत्र हैं। चूँकि P(A∩B)=1/4 शून्य नहीं है, वे परस्पर अपवर्जी नहीं हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q072",
+      "concept_id": "catalog.indian_statistics_moments_skewness_dispersion",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "कर्टोसिस एवं वितरण का शिखरत्व",
+      "question_number": 72,
+      "question_text_hi": "कर्टोसिस (Kurtosis) निम्न में से किसका मापक है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चतुर्थकों का"
+        },
+        {
+          "key": "2",
+          "text": "वक्र की सममिति का"
+        },
+        {
+          "key": "3",
+          "text": "वक्र के शिखरत्व/ऊँचाई का"
+        },
+        {
+          "key": "4",
+          "text": "वक्र के प्रसरण का"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — वक्र के शिखरत्व/ऊँचाई का",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 15,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 72",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 72, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=15",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "कर्टोसिस वितरण-वक्र के शिखरत्व (peakedness) को मापता है। β₂>3 होने पर वितरण लेप्टोकर्टिक, β₂=3 पर मेसोकर्टिक और β₂<3 पर प्लेटीकर्टिक कहलाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q073",
+      "concept_id": "catalog.indian_statistics_anova_and_experimental_design",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "भ्रमित बहुउपादानी प्रयोग एवं अन्योन्यक्रिया",
+      "question_number": 73,
+      "question_text_hi": "एक 2³ भ्रमित बहुउपादानी प्रयोग में कुंजी खण्डक (1), (ab), (ac), (bc) है। तब कौन-सी अन्योन्यक्रिया भ्रमित होगी?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "AC"
+        },
+        {
+          "key": "2",
+          "text": "BC"
+        },
+        {
+          "key": "3",
+          "text": "AB"
+        },
+        {
+          "key": "4",
+          "text": "ABC"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ABC",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 15,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 73",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 73, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=15",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "कुंजी खण्डक के चारों संयोजनों में a, b और c के घातों का गुणनफल धनात्मक रहता है। इसलिए ABC अन्योन्यक्रिया कुंजी खण्डक के साथ भ्रमित होती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q074",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "संयोजन एवं ताश के पत्तों की प्रायिकता",
+      "question_number": 74,
+      "question_text_hi": "अच्छी तरह फेंटी गई 52 ताश के पत्तों की गड्डी में से 4 पत्ते यादृच्छिक रूप से निकाले जाते हैं। सभी पत्ते एक ही रंग (सभी काले या सभी लाल) के होने की प्रायिकता क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2·C(26,4) / C(52,4)"
+        },
+        {
+          "key": "2",
+          "text": "C(26,13) / C(52,13)"
+        },
+        {
+          "key": "3",
+          "text": "2·C(26,13) / C(52,13)"
+        },
+        {
+          "key": "4",
+          "text": "C(26,4) / C(52,4)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 2·C(26,4) / C(52,4)",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 15,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 74",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 74, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=15",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "गड्डी में 26 काले और 26 लाल पत्ते होते हैं। सभी काले चुनने के तरीके C(26,4) और सभी लाल चुनने के तरीके C(26,4) हैं। कुल चयन C(52,4) हैं; अतः प्रायिकता 2·C(26,4)/C(52,4) है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q075",
+      "concept_id": "catalog.indian_statistics_multivariate_analysis",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "बहु-सहसंबंध गुणांक",
+      "question_number": 75,
+      "question_text_hi": "सामान्य संकेताक्षरों में बहु-सहसंबंध गुणांक R²₁.₂₃ का सूत्र निम्न में से कौन-सा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(r₁₂²+r₁₃²−r₁₂r₁₃r₂₃)/(1−2r₂₃²)"
+        },
+        {
+          "key": "2",
+          "text": "(r₁₂²+r₁₃²−2r₂₃)/(1−r₂₃²)"
+        },
+        {
+          "key": "3",
+          "text": "(r₁₂²+r₁₃²−2r₁₂r₁₃)/(1−r₂₃²)"
+        },
+        {
+          "key": "4",
+          "text": "(r₁₂²+r₁₃²−2r₁₂r₁₃r₂₃)/(1−r₂₃²)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (r₁₂²+r₁₃²−2r₁₂r₁₃r₂₃)/(1−r₂₃²)",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 75",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 75, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=16",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "दो स्वतंत्र चर 2 और 3 के आधार पर चर 1 का बहु-सहसंबंध गुणांक इसी मानक सूत्र से मिलता है। अंश में r₁₂²+r₁₃²−2r₁₂r₁₃r₂₃ और हर में 1−r₂₃² आता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q076",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "स्वतंत्र घटनाएँ एवं पूरक प्रायिकता",
+      "question_number": 76,
+      "question_text_hi": "A और B दो स्वतंत्र घटनाएँ हैं। यदि P(Ā)=0.7, P(B̄)=k तथा P(A∪B)=0.8 है, तो k का मान क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "5/7"
+        },
+        {
+          "key": "2",
+          "text": "1"
+        },
+        {
+          "key": "3",
+          "text": "2/5"
+        },
+        {
+          "key": "4",
+          "text": "2/7"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 2/7",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 76",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 76, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=16",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "P(A)=1−0.7=0.3। स्वतंत्र घटनाओं के लिए P(A∪B)=P(A)+P(B)−P(A)P(B)। अतः 0.8=0.3+0.7P(B), इसलिए P(B)=5/7 और k=P(B̄)=2/7।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q077",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "स्वतंत्र प्वायसाँ चर",
+      "question_number": 77,
+      "question_text_hi": "यदि X और Y स्वतंत्र प्वायसाँ यादृच्छिक चर हैं, जिनके माध्य क्रमशः λ₁ और λ₂ हैं, तो P(X=Y) क्या होगा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "e^−(λ₁+λ₂) Σᵣ₌₀^∞ (λ₁λ₂)ʳ/(r!)²"
+        },
+        {
+          "key": "2",
+          "text": "e^−(λ₁+λ₂)·λ₁λ₂/r"
+        },
+        {
+          "key": "3",
+          "text": "(λ₁e^−λ₁)(λ₂e^−λ₂)"
+        },
+        {
+          "key": "4",
+          "text": "e^−(λ₁+λ₂)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — e^−(λ₁+λ₂) Σᵣ₌₀^∞ (λ₁λ₂)ʳ/(r!)²",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 77",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 77, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=16",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "P(X=Y)=Σᵣ₌₀∞P(X=r)P(Y=r)। स्वतंत्र प्वायसाँ चरों के लिए प्रत्येक पद e^−(λ₁+λ₂)(λ₁λ₂)ʳ/(r!)² होता है। सभी r पर योग करने से विकल्प 1 प्राप्त होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q078",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "गुणात्मक लक्षण एवं अनुपात का आकलन",
+      "question_number": 78,
+      "question_text_hi": "एक समष्टि को गुण A की उपस्थिति/अनुपस्थिति के आधार पर दो भागों में बाँटा गया है। यदि A वाले अनुपात P=N₁/N तथा Q=1−P है, तो SRSWR में P के अनभिनत आकलक का प्रसरण क्या है? प्रतिदर्श का आकार n है।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(1/n−1/N)·PQ"
+        },
+        {
+          "key": "2",
+          "text": "(N/n−1)·PQ"
+        },
+        {
+          "key": "3",
+          "text": "PQ/(n−1)"
+        },
+        {
+          "key": "4",
+          "text": "PQ/n"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — PQ/n",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 78",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 78, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=16",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "SRSWR में प्रत्येक चयन स्वतंत्र होता है। गुण A की उपस्थिति को Bernoulli चर मानने पर प्रतिदर्श अनुपात का प्रसरण P(1−P)/n = PQ/n होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q079",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "SRSWR में समावेशन प्रायिकता",
+      "question_number": 79,
+      "question_text_hi": "6 इकाइयों वाली समष्टि से SRSWR द्वारा आकार 2 का प्रतिदर्श लिया जाता है। किसी निश्चित iवीं इकाई के कम-से-कम एक बार प्रतिदर्श में शामिल होने की प्रायिकता क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1/6"
+        },
+        {
+          "key": "2",
+          "text": "2/6"
+        },
+        {
+          "key": "3",
+          "text": "11/36"
+        },
+        {
+          "key": "4",
+          "text": "25/36"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 11/36",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 79",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 79, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=16",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "एक चयन में निश्चित इकाई न चुने जाने की प्रायिकता 5/6 है। दो स्वतंत्र चयन में वह बिल्कुल न आए, इसकी प्रायिकता (5/6)²=25/36 है। कम-से-कम एक बार आने की प्रायिकता 1−25/36=11/36 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q080",
+      "concept_id": "catalog.indian_statistics_official_statistical_system",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय की संरचना",
+      "question_number": 80,
+      "question_text_hi": "निम्नलिखित में से कौन-सा राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय (NSSO) का प्रभाग नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आँकड़ा प्रसंस्करण प्रभाग"
+        },
+        {
+          "key": "2",
+          "text": "क्षेत्र संचालन प्रभाग"
+        },
+        {
+          "key": "3",
+          "text": "सर्वेक्षण समन्वय प्रभाग"
+        },
+        {
+          "key": "4",
+          "text": "औद्योगिक सांख्यिकी प्रभाग"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — औद्योगिक सांख्यिकी प्रभाग",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 80",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 80, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=17",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "NSSO में सर्वेक्षण डिज़ाइन/अनुसंधान, क्षेत्र संचालन, आँकड़ा प्रसंस्करण और सर्वेक्षण समन्वय जैसे कार्य होते हैं। औद्योगिक सांख्यिकी प्रभाग केंद्रीय सांख्यिकी संगठन (CSO) से संबंधित है, NSSO से नहीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    }
+  ]
+}
