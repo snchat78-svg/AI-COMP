@@ -1,5 +1,11 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-31 Food Safety Officer Q29–Q42 intake
+- Added 14 bilingual candidate questions Q29–Q42 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q29_42_candidates.json`, each with four Hindi/English options, RPSC final-key option, Hindi answer and explanation draft. Chemistry Q29–Q38 use existing General Science Chemistry concepts; Food Microbiology Q39–Q42 are assigned specialist concept IDs and flagged for taxonomy review.
+- Registered in `pubspec.yaml` and `LocalPreviousPaperCandidates`; added regression test for all 14 question numbers, keys, pages and review-only safeguards. Updated corresponding SR-31 tracker rows.
+- Source booklet text confirms Q29–31 on printed page 8, Q32–35 on page 9 and Q36–42 on page 10; RPSC final answer key published 29-07-2024 confirms options. Original repository PDF page-image QA and independent Hindi explanation proofing remain pending. No live database write or learner-facing publication.
+- Next exact SR-31 source range: Q44–Q49 (Q43 deleted; Q50 deleted), then Q51–Q71 (Q72 deleted), then Q73–Q105 (Q106 deleted), then Q107–Q129 (Q130 deleted), then Q131–Q150. Continue exact paper order; exclude only official deletions and logged OCR-unreadable items. After SR-31, finish SR-28 Statistics Q61–Q150 and reconcile SR-27's 8 review rows. Do not say SR-26–31 is complete until all valid readable items are processed and all trackers reconcile.
+
 ## 2026-12-27 — SR-30 Q58–Q79 additional paper-section intake
 - Added 22 review-only candidates in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_other_section_q58_79_candidates.json`: Q58 (Indian polity/trade-union mapping), Q61 (world-history/current-affairs mapping), and Q59–Q60/Q62–Q79 (Education Psychology). Each has four Hindi/English options, RPSC official final-key option, Hindi answer and explanation draft.
 - Added the asset to `pubspec.yaml` and `LocalPreviousPaperCandidates`; added a regression test for the 22 question numbers and key options. Updated SR-30 tracker Q58–Q79 to `CANDIDATE_ADDED` / `NEEDS_REVIEW`.

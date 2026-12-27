@@ -1,0 +1,1178 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q29-Q42: 14 valid questions from the Food Safety Officer 2022 concerned-subject paper. Bilingual stems/options, RPSC official final-key options and Hindi explanation drafts. Chemistry uses existing General Science concepts; Food Microbiology receives two specialist review concepts. Page numbers follow the published OSF-32 booklet text. Review-only.",
+  "candidate_count": 14,
+  "source_question_count": 14,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "note": "Original repository PDF page-image QA and independent Hindi explanation proofing remain pending. Food Microbiology concepts are new specialist taxonomy candidates and need taxonomy review before learner-facing promotion. No live database write.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q029",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "रासायनिक बंध — आणविक कक्षक एवं आबंध क्रम",
+      "question_number": 29,
+      "question_text_hi": "O₂⁻ में आबंध क्रम है।",
+      "question_text_en": "In O₂⁻, the bond order is",
+      "original_question_text_en": "In O₂⁻, the bond order is",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1.0"
+        },
+        {
+          "key": "2",
+          "text": "2.0"
+        },
+        {
+          "key": "3",
+          "text": "1.5"
+        },
+        {
+          "key": "4",
+          "text": "2.5"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1.0"
+        },
+        {
+          "key": "2",
+          "text": "2.0"
+        },
+        {
+          "key": "3",
+          "text": "1.5"
+        },
+        {
+          "key": "4",
+          "text": "2.5"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 1.5",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 29",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 29, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "O₂ का आबंध क्रम 2 होता है। O₂⁻ में एक अतिरिक्त इलेक्ट्रॉन प्रति-आबंधी π* कक्षक में जाता है, जिससे आबंध क्रम 1.5 हो जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q030",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "अम्ल-क्षार — प्रबल अम्लों के विलयन का pH",
+      "question_number": 30,
+      "question_text_hi": "प्रबल अम्लों के दो विलयनों A और B, जिनका pH क्रमशः 6 और 4 है, की समान मात्राओं को मिलाकर बनने वाले विलयन का pH है (दिया गया है log 5, 0.699 है)।",
+      "question_text_en": "The pH of a solution formed by mixing equal volumes of two solutions A and B of a strong acid having pH 6 and pH 4 respectively is (given log 5 is 0.699).",
+      "original_question_text_en": "The pH of a solution formed by mixing equal volumes of two solutions A and B of a strong acid having pH 6 and pH 4 respectively is (given log 5 is 0.699).",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "6 से अधिक"
+        },
+        {
+          "key": "2",
+          "text": "4 से कम"
+        },
+        {
+          "key": "3",
+          "text": "4 और 5 के मध्य"
+        },
+        {
+          "key": "4",
+          "text": "5 और 6 के मध्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Greater than 6"
+        },
+        {
+          "key": "2",
+          "text": "Less than 4"
+        },
+        {
+          "key": "3",
+          "text": "Between 4 and 5"
+        },
+        {
+          "key": "4",
+          "text": "Between 5 and 6"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 4 और 5 के मध्य",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 30",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 30, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "pH 6 और pH 4 पर H⁺ सांद्रताएँ क्रमशः 10⁻⁶ और 10⁻⁴ mol/L हैं। समान आयतन मिलाने पर औसत सांद्रता 5.05 × 10⁻⁵ mol/L होती है और pH लगभग 4.30 आता है; अतः 4 और 5 के बीच।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q031",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "रासायनिक गतिकी — अभिक्रिया की कोटि",
+      "question_number": 31,
+      "question_text_hi": "A और B की अभिक्रिया में, जब A की सान्द्रता, B की सान्द्रता स्थिर रखते हुये, दुगुनी कर दी जाती है तो अभिक्रिया वेग का मान दुगुना हो जाता है। दूसरी ओर, A की सान्द्रता स्थिर रखकर जब B की सान्द्रता आधी कर दी जाती है तो अभिक्रिया वेग एक-चौथाई रह जाता है। अभिक्रिया की कोटि क्या है?",
+      "question_text_en": "For a reaction between A and B, the rate of the reaction doubles when the concentration of A is doubled while keeping concentration of B constant. On the other hand, at constant concentration of A, when concentration of B is reduced to half, the rate of the reaction is reduced to one-fourth. What is the order of the reaction?",
+      "original_question_text_en": "For a reaction between A and B, the rate of the reaction doubles when the concentration of A is doubled while keeping concentration of B constant. On the other hand, at constant concentration of A, when concentration of B is reduced to half, the rate of the reaction is reduced to one-fourth. What is the order of the reaction?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1"
+        },
+        {
+          "key": "2",
+          "text": "2"
+        },
+        {
+          "key": "3",
+          "text": "3"
+        },
+        {
+          "key": "4",
+          "text": "2½"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1"
+        },
+        {
+          "key": "2",
+          "text": "2"
+        },
+        {
+          "key": "3",
+          "text": "3"
+        },
+        {
+          "key": "4",
+          "text": "2½"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 3",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 31",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 31, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=8",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "वेग नियम r = k[A]ᵐ[B]ⁿ मानें। [A] दुगुनी करने पर वेग दुगुना होता है, इसलिए m=1। [B] आधी करने पर वेग चौथाई होता है, इसलिए n=2। कुल कोटि m+n=3 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q032",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "रासायनिक साम्य — गतिशील संतुलन",
+      "question_number": 32,
+      "question_text_hi": "अधोलिखित कथनों में रासायनिक साम्य के संबंध में सत्य कथन कौन-सा है?",
+      "question_text_en": "Which of the following statements about chemical equilibrium is correct?",
+      "original_question_text_en": "Which of the following statements about chemical equilibrium is correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साम्य पर निकाय कोई शुद्ध परिवर्तन नहीं करता है।"
+        },
+        {
+          "key": "2",
+          "text": "साम्य पर अग्र एवं प्रतीप अभिक्रियाएँ बंद हो जाती हैं।"
+        },
+        {
+          "key": "3",
+          "text": "साम्य पर अभिकारकों एवं उत्पादों की सांद्रताएँ समान होती हैं।"
+        },
+        {
+          "key": "4",
+          "text": "उत्प्रेरक साम्य की स्थिति परिवर्तित कर देता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "At equilibrium, the system undergoes no net change."
+        },
+        {
+          "key": "2",
+          "text": "At equilibrium, the forward and backward reactions cease to occur."
+        },
+        {
+          "key": "3",
+          "text": "At equilibrium, the concentrations of reactants and products are equal."
+        },
+        {
+          "key": "4",
+          "text": "Catalysts shift the position of the equilibrium."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — साम्य पर निकाय कोई शुद्ध परिवर्तन नहीं करता है।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 32",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 32, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "रासायनिक साम्य गतिशील होता है; अग्र और प्रतीप अभिक्रियाएँ समान दर से चलती रहती हैं। इसलिए कोई शुद्ध परिवर्तन नहीं दिखता। अभिकारकों और उत्पादों की सांद्रताएँ आवश्यक नहीं कि समान हों, और उत्प्रेरक साम्य की स्थिति नहीं बदलता।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q033",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "कार्बनिक रसायन — एरोमैटिक यौगिक एवं विषमता",
+      "question_number": 33,
+      "question_text_hi": "निम्नलिखित में से कौन-सा एरोमैटिक यौगिक नहीं है?",
+      "question_text_en": "Which of the following is not an aromatic compound?",
+      "original_question_text_en": "Which of the following is not an aromatic compound?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साइक्लोप्रोपीन — तीन-सदस्यीय कार्बन वलय में एक द्विबंध"
+        },
+        {
+          "key": "2",
+          "text": "फ्यूरान — ऑक्सीजन युक्त पाँच-सदस्यीय वलय"
+        },
+        {
+          "key": "3",
+          "text": "ऐनिलीन — बेंजीन वलय पर –NH₂ समूह"
+        },
+        {
+          "key": "4",
+          "text": "पाइरीडीन — नाइट्रोजन युक्त छह-सदस्यीय वलय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cyclopropene — three-membered carbon ring with one double bond"
+        },
+        {
+          "key": "2",
+          "text": "Furan — five-membered oxygen heterocycle"
+        },
+        {
+          "key": "3",
+          "text": "Aniline — benzene ring bearing an –NH₂ group"
+        },
+        {
+          "key": "4",
+          "text": "Pyridine — six-membered nitrogen heterocycle"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — साइक्लोप्रोपीन — तीन-सदस्यीय कार्बन वलय में एक द्विबंध",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 33",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 33, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "साइक्लोप्रोपीन का वलय पूर्ण संयुग्मित नहीं है, इसलिए यह एरोमैटिक नहीं है। फ्यूरान, ऐनिलीन और पाइरीडीन एरोमैटिक प्रणालियाँ हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q034",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "कार्बनिक रसायन — इलेक्ट्रोफिलिक प्रतिस्थापन एवं निर्देशक प्रभाव",
+      "question_number": 34,
+      "question_text_hi": "अधोलिखित अभिक्रिया में उत्पाद है — बेंजोइक अम्ल को सांद्र HNO₃ तथा सांद्र H₂SO₄ से अभिक्रिया कराने पर।",
+      "question_text_en": "In the following reaction, the product is formed when benzoic acid is treated with concentrated HNO₃ and concentrated H₂SO₄.",
+      "original_question_text_en": "In the following reaction, the product is formed when benzoic acid is treated with concentrated HNO₃ and concentrated H₂SO₄.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "o-नाइट्रो बेंजोइक अम्ल"
+        },
+        {
+          "key": "2",
+          "text": "p-नाइट्रो बेंजोइक अम्ल"
+        },
+        {
+          "key": "3",
+          "text": "m-नाइट्रो बेंजोइक अम्ल"
+        },
+        {
+          "key": "4",
+          "text": "बेंजीन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "o-nitro benzoic acid"
+        },
+        {
+          "key": "2",
+          "text": "p-nitro benzoic acid"
+        },
+        {
+          "key": "3",
+          "text": "m-nitro benzoic acid"
+        },
+        {
+          "key": "4",
+          "text": "Benzene"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — m-नाइट्रो बेंजोइक अम्ल",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 34",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 34, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "बेंजोइक अम्ल में –COOH समूह इलेक्ट्रॉन आकर्षित करने वाला तथा meta-directing होता है। इसलिए नाइट्रेशन में मुख्य उत्पाद m-नाइट्रो बेंजोइक अम्ल बनता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q035",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "गुणात्मक कार्बनिक विश्लेषण — सल्फर की पहचान",
+      "question_number": 35,
+      "question_text_hi": "सोडियम संगलन निष्कर्ष को सोडियम नाइट्रोप्रुसाइड के साथ अभिक्रियित करने पर बैंगनी रंग का बनना निम्नलिखित में से किसके कारण है?",
+      "question_text_en": "On treating sodium fusion extract with sodium nitroprusside, appearance of violet colour is due to which of the following?",
+      "original_question_text_en": "On treating sodium fusion extract with sodium nitroprusside, appearance of violet colour is due to which of the following?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Fe₄[Fe(CN)₆]₃"
+        },
+        {
+          "key": "2",
+          "text": "[Fe(CN)₅NO]²⁻"
+        },
+        {
+          "key": "3",
+          "text": "[Fe(CN)₅NOS]⁴⁻"
+        },
+        {
+          "key": "4",
+          "text": "[Fe(SCN)]²⁻"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fe₄[Fe(CN)₆]₃"
+        },
+        {
+          "key": "2",
+          "text": "[Fe(CN)₅NO]²⁻"
+        },
+        {
+          "key": "3",
+          "text": "[Fe(CN)₅NOS]⁴⁻"
+        },
+        {
+          "key": "4",
+          "text": "[Fe(SCN)]²⁻"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — [Fe(CN)₅NOS]⁴⁻",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 35",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 35, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=9",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "सोडियम संगलन में सल्फर सल्फाइड आयन के रूप में उपस्थित हो सकता है। सोडियम नाइट्रोप्रुसाइड के साथ यह बैंगनी रंग का थायोनाइट्रोप्रुसाइड संकुल [Fe(CN)₅NOS]⁴⁻ बनाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q036",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "विलयन — सांद्रता की इकाइयाँ",
+      "question_number": 36,
+      "question_text_hi": "अधोलिखित में कौन-सी सान्द्रता इकाई ताप पर निर्भर होती है?",
+      "question_text_en": "Which of the following concentration units is dependent on temperature?",
+      "original_question_text_en": "Which of the following concentration units is dependent on temperature?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मोललता"
+        },
+        {
+          "key": "2",
+          "text": "मोलरता"
+        },
+        {
+          "key": "3",
+          "text": "मोल भिन्न"
+        },
+        {
+          "key": "4",
+          "text": "मोल प्रतिशत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Molality"
+        },
+        {
+          "key": "2",
+          "text": "Molarity"
+        },
+        {
+          "key": "3",
+          "text": "Mole fraction"
+        },
+        {
+          "key": "4",
+          "text": "Mole percent"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मोलरता",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 36",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 36, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "मोलरता = विलेय के मोल/विलयन का आयतन (लीटर में)। आयतन ताप से बदलता है, इसलिए मोलरता ताप पर निर्भर करती है। मोललता, मोल-भिन्न और मोल प्रतिशत द्रव्यमान/मोल पर आधारित हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q037",
+      "concept_id": "catalog.general_science_chemistry_elements_and_compounds",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "कोलॉइड — सॉल, इमल्शन एवं एरोसोल",
+      "question_number": 37,
+      "question_text_hi": "अधोलिखित कोलॉइडों में कौन-सा सॉल के रूप में जाना जाता है?",
+      "question_text_en": "Which of the following colloids is known as a sol?",
+      "original_question_text_en": "Which of the following colloids is known as a sol?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोशिका तरल"
+        },
+        {
+          "key": "2",
+          "text": "दूध"
+        },
+        {
+          "key": "3",
+          "text": "चीज"
+        },
+        {
+          "key": "4",
+          "text": "बादल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cell fluid"
+        },
+        {
+          "key": "2",
+          "text": "Milk"
+        },
+        {
+          "key": "3",
+          "text": "Cheese"
+        },
+        {
+          "key": "4",
+          "text": "Cloud"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कोशिका तरल",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 37",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 37, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "सॉल में ठोस कण द्रव माध्यम में परिक्षिप्त रहते हैं। कोशिका तरल को सॉल का उदाहरण माना गया है; दूध इमल्शन तथा बादल एरोसोल का उदाहरण है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q038",
+      "concept_id": "catalog.general_science_chemistry_chemical_reactions",
+      "canonical_subject": "General Science",
+      "canonical_topic": "Chemistry",
+      "canonical_subtopic": "भौतिक रसायन — अधिशोषण एवं क्रांतिक ताप",
+      "question_number": 38,
+      "question_text_hi": "नीचे दिए गए आँकड़ों के आधार पर बताइए कि निम्नलिखित में से कौन-सी गैस चारकोल की एक निश्चित मात्रा पर न्यूनतम अधिशोषण प्रदर्शित करती है। दिए गए क्रांतिक ताप: CO₂ 304 K, SO₂ 630 K, CH₄ 190 K, H₂ 33 K।",
+      "question_text_en": "On the basis of the critical-temperature data given below, which gas shows the least adsorption on a definite amount of charcoal? CO₂ 304 K, SO₂ 630 K, CH₄ 190 K, H₂ 33 K.",
+      "original_question_text_en": "On the basis of the critical-temperature data given below, which gas shows the least adsorption on a definite amount of charcoal? CO₂ 304 K, SO₂ 630 K, CH₄ 190 K, H₂ 33 K.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "CO₂"
+        },
+        {
+          "key": "2",
+          "text": "SO₂"
+        },
+        {
+          "key": "3",
+          "text": "CH₄"
+        },
+        {
+          "key": "4",
+          "text": "H₂"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "CO₂"
+        },
+        {
+          "key": "2",
+          "text": "SO₂"
+        },
+        {
+          "key": "3",
+          "text": "CH₄"
+        },
+        {
+          "key": "4",
+          "text": "H₂"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — H₂",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 38",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 38, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_GENERAL_SCIENCE_CONCEPT",
+      "explanation_hi": "अधिशोषण सामान्यतः अधिक आसानी से द्रवीभूत होने वाली गैसों में अधिक होता है। कम क्रांतिक ताप का अर्थ कमजोर अंतराआणविक आकर्षण/कम द्रवीकरण-क्षमता है। दिए विकल्पों में H₂ का क्रांतिक ताप सबसे कम (33 K) है, अतः इसका अधिशोषण न्यूनतम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q039",
+      "concept_id": "catalog.food_safety_microbiology_food_microflora",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य पदार्थों का प्राकृतिक माइक्रोफ्लोरा",
+      "question_number": 39,
+      "question_text_hi": "खाद्य पदार्थों द्वारा ले जाए जाने वाले स्वयं के माइक्रोफ्लोरा को कहा जाता है:",
+      "question_text_en": "Own microflora carried by food materials is termed as:",
+      "original_question_text_en": "Own microflora carried by food materials is termed as:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आंतरिक माइक्रोफ्लोरा"
+        },
+        {
+          "key": "2",
+          "text": "प्रसंस्करण माइक्रोफ्लोरा"
+        },
+        {
+          "key": "3",
+          "text": "फाइलोस्फियर माइक्रोफ्लोरा"
+        },
+        {
+          "key": "4",
+          "text": "भंडारण माइक्रोफ्लोरा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Internal microflora"
+        },
+        {
+          "key": "2",
+          "text": "Processing microflora"
+        },
+        {
+          "key": "3",
+          "text": "Phyllosphere microflora"
+        },
+        {
+          "key": "4",
+          "text": "Storage microflora"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — आंतरिक माइक्रोफ्लोरा",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 39",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 39, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=10",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "आंतरिक माइक्रोफ्लोरा वे सूक्ष्मजीव हैं जो खाद्य कच्चे पदार्थों/पौधों के साथ स्वाभाविक रूप से जुड़े रहते हैं। प्रसंस्करण और भंडारण के दौरान जुड़ने वाले सूक्ष्मजीव अलग श्रेणियाँ हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q040",
+      "concept_id": "catalog.food_safety_microbiology_food_bacteria",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य सूक्ष्मजीव — ग्राम-पॉजिटिव एवं बीजाणु-निर्माता जीवाणु",
+      "question_number": 40,
+      "question_text_hi": "ग्राम-पॉजिटिव, एंडोस्पोर बनाने वाली छड़ें किस बैक्टीरिया में पाई जाती हैं?",
+      "question_text_en": "Gram-positive, endospore-forming rods are produced by which bacterium?",
+      "original_question_text_en": "Gram-positive, endospore-forming rods are produced by which bacterium?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एश्चेरिचिया"
+        },
+        {
+          "key": "2",
+          "text": "स्टैफिलोकोकस"
+        },
+        {
+          "key": "3",
+          "text": "बैसिलस"
+        },
+        {
+          "key": "4",
+          "text": "स्यूडोमोनास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Escherichia"
+        },
+        {
+          "key": "2",
+          "text": "Staphylococcus"
+        },
+        {
+          "key": "3",
+          "text": "Bacillus"
+        },
+        {
+          "key": "4",
+          "text": "Pseudomonas"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बैसिलस",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 40",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 40, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=10",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "बैसिलस वंश के जीवाणु ग्राम-पॉजिटिव छड़ाकार होते हैं और प्रतिकूल परिस्थितियों में एंडोस्पोर बना सकते हैं। Escherichia और Pseudomonas ग्राम-नेगेटिव हैं, जबकि Staphylococcus गोलाकार (cocci) होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q041",
+      "concept_id": "catalog.food_safety_microbiology_food_bacteria",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य किण्वन — लैक्टोबैसिली की वृद्धि",
+      "question_number": 41,
+      "question_text_hi": "लैक्टोबैसिली, खाद्य सूक्ष्मजीव विज्ञान में बैक्टीरिया के महत्वपूर्ण समूह का pH optimum किस श्रेणी में आता है?",
+      "question_text_en": "Lactobacilli, important groups of bacteria in food microbiology, have their pH optima between:",
+      "original_question_text_en": "Lactobacilli, important groups of bacteria in food microbiology, have their pH optima between:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "6.0–8.0"
+        },
+        {
+          "key": "2",
+          "text": "4.5–6.0"
+        },
+        {
+          "key": "3",
+          "text": "5.0–6.0"
+        },
+        {
+          "key": "4",
+          "text": "3.5–4.0"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "6.0–8.0"
+        },
+        {
+          "key": "2",
+          "text": "4.5–6.0"
+        },
+        {
+          "key": "3",
+          "text": "5.0–6.0"
+        },
+        {
+          "key": "4",
+          "text": "3.5–4.0"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 5.0–6.0",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 41",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 41, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=10",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इस प्रश्न की आधिकारिक उत्तर-कुंजी में विकल्प 3 दिया गया है। प्रश्नपत्र के अनुसार लैक्टोबैसिली का pH optimum 5.0–6.0 की श्रेणी में है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q042",
+      "concept_id": "catalog.food_safety_microbiology_food_bacteria",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "खाद्य संदूषण — नाइट्रेट युक्त खाद्य एवं सूक्ष्मजीव वृद्धि",
+      "question_number": 42,
+      "question_text_hi": "नाइट्रेट युक्त खाद्य पदार्थ निम्नलिखित में से किस सूक्ष्मजीव की अत्यधिक वृद्धि को बढ़ावा देते हैं?",
+      "question_text_en": "Nitrate rich foods favour the luxurious growth of which of the following?",
+      "original_question_text_en": "Nitrate rich foods favour the luxurious growth of which of the following?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "म्यूकोर"
+        },
+        {
+          "key": "2",
+          "text": "लैक्टोबैसिली"
+        },
+        {
+          "key": "3",
+          "text": "स्यूडोमोनास"
+        },
+        {
+          "key": "4",
+          "text": "स्टैफिलोकोकस"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mucor"
+        },
+        {
+          "key": "2",
+          "text": "Lactobacilli"
+        },
+        {
+          "key": "3",
+          "text": "Pseudomonas"
+        },
+        {
+          "key": "4",
+          "text": "Staphylococcus"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — स्यूडोमोनास",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT_BILINGUAL_PAPER_TRANSCRIPTION_CHECKED; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL_BOOKLET_TRANSCRIPTION_CHECKED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VISUAL_REVIEW_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; QUESTION_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 42",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 42, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=10",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "आधिकारिक उत्तर-कुंजी विकल्प 3 को सही बताती है। प्रश्नपत्र में नाइट्रेट-समृद्ध खाद्य पदार्थों से Pseudomonas की अत्यधिक वृद्धि जुड़ी बताई गई है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}
