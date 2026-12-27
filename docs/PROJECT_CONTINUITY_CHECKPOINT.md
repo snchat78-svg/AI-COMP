@@ -1,3 +1,14 @@
+## 2026-12-27 — Batch 18 official source-text corroboration; image gate remains open
+
+- Reopened the official Government of Rajasthan Finance Department Economic Review 2024-25 PDF: `https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf`. Its searchable text in “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71, confirms the five existing RGEO-URB candidates: Jaipur 30.46 lakh, Jodhpur 11.38 lakh, Kota 10.02 lakh, Bikaner 6.44 lakh and Banswara 1.01 lakh. The source explicitly states Census 2011.
+- Attempted supported screenshot/page-image verification at the printed-p.71 location; the PDF screenshot endpoint returned “URL is not accessible via this tool”. This is text corroboration only, not visual QA. No item was promoted and all five remain NEEDS_REVIEW pending image-based QA and independent review.
+- Audit detail is in `docs/study-notes/RAJASTHAN_PARALLEL_GAP_BATCH_2026-12-24-28.md` (commit [3e9d1c1](https://github.com/snchat78-svg/AI-COMP/commit/3e9d1c138730482720a5da3e125095d9f8af8bf2)).
+- No new questions, asset/code changes, DB writes, migrations, seeds, or phase-gate changes in this audit. Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on official-source operational reachability.
+
+**NEXT EXACT ACTION:** retry the official Economic Review printed-p.71 page image through a supported viewer; keep RGEO-URB-001–005 NEEDS_REVIEW until visual QA and independent review pass.
+
+---
+
 ## 2026-12-27 — SR-30 page-image gate retry and source-priority correction
 
 - Retried the unresolved SR-30 Group-B page-image gate for the remaining Rajasthan-GK OCR holds Q88–Q93/Q95. The official RPSC question-paper PDF destination was resolved from the official-source link as `https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/6FFF087D-A7E3-4B0B-8562-4BF044952FFA.pdf`, but the supported page fetch returned “URL is not accessible via this tool”. The repository's stored PDF raw URL also failed to open in the supported viewer. No page-image visual QA is claimed; no question text/options were reconstructed from unofficial mirrors.
