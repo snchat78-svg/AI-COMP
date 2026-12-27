@@ -1,0 +1,604 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q73-Q79: seven valid concerned-subject questions on human physiology, immunology, vitamins and statistics. Bilingual options, RPSC official final-key answers and Hindi explanation drafts. Q78 flagged because options 3 and 4 are duplicate names for riboflavin.",
+  "candidate_count": 7,
+  "source_question_count": 7,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "note": "Printed page 16 contains Q73-Q76; printed page 17 contains Q77-Q79. Q78 has duplicate equivalent options Riboflavin and Vitamin B2; official key marks option 3, but human review is required before verified status. Original repository PDF page-image QA and all explanations still require review.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q073",
+      "concept_id": "catalog.food_safety_human_physiology_cardiovascular_system",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Human Physiology",
+      "canonical_subtopic": "हृदय एवं हार्मोन — एट्रियल नैट्रियूरेटिक कारक",
+      "question_number": 73,
+      "question_text_hi": "हृदय के आलिन्द से संश्लेषित होने वाला कौन-सा पॉलीपेप्टाइड हार्मोन रेनिन व एल्डोस्टेरोन के स्राव को रोकता है?",
+      "question_text_en": "Which polypeptide hormone synthesized by cells of the heart atrium inhibits secretion of renin and aldosterone?",
+      "original_question_text_en": "Which polypeptide hormone synthesized by cells of the heart atrium inhibits secretion of renin and aldosterone?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कॉर्टिकोट्रॉपिक कारक"
+        },
+        {
+          "key": "2",
+          "text": "कार्डियोडायलेटिन"
+        },
+        {
+          "key": "3",
+          "text": "एट्रियल नैट्रियूरेटिक कारक"
+        },
+        {
+          "key": "4",
+          "text": "एंजियोटेंसिन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Corticotropic factor"
+        },
+        {
+          "key": "2",
+          "text": "Cardiodilatin"
+        },
+        {
+          "key": "3",
+          "text": "Atrial natriuretic factor"
+        },
+        {
+          "key": "4",
+          "text": "Angiotensin"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — एट्रियल नैट्रियूरेटिक कारक",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 73",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 73, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=16",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "एट्रियल नैट्रियूरेटिक पेप्टाइड/फैक्टर (ANP/ANF) हृदय के आलिन्दों से निकलता है। यह रेनिन और एल्डोस्टेरोन को दबाकर सोडियम व जल के उत्सर्जन को बढ़ाने में मदद करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q074",
+      "concept_id": "catalog.food_safety_human_physiology_muscle",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Human Physiology",
+      "canonical_subtopic": "पेशीय संकुचन — ट्रोपोनिन एवं ट्रोपोमायोसिन",
+      "question_number": 74,
+      "question_text_hi": "शिथिल पेशी में सामान्य एक्टिन तंतु के सक्रिय स्थलों को कौन बाधित करता है?",
+      "question_text_en": "The active sites on the normal actin filament of a relaxed muscle are inhibited by the:",
+      "original_question_text_en": "The active sites on the normal actin filament of a relaxed muscle are inhibited by the:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कैल्शियम आयन"
+        },
+        {
+          "key": "2",
+          "text": "मैग्नीशियम आयन और ATP"
+        },
+        {
+          "key": "3",
+          "text": "ट्रोपोनिन–ट्रोपोमायोसिन कॉम्प्लेक्स"
+        },
+        {
+          "key": "4",
+          "text": "पॉलीमराइज्ड G-एक्टिन अणु"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Calcium ions"
+        },
+        {
+          "key": "2",
+          "text": "Magnesium ions and ATP"
+        },
+        {
+          "key": "3",
+          "text": "Troponin–tropomyosin complex"
+        },
+        {
+          "key": "4",
+          "text": "Polymerised G-actin molecule"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ट्रोपोनिन–ट्रोपोमायोसिन कॉम्प्लेक्स",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 74",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 74, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=16",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "शिथिल पेशी में ट्रोपोमायोसिन एक्टिन के मायोसिन-बाइंडिंग स्थलों को ढकता है। ट्रोपोनिन कॉम्प्लेक्स इस अवरोध को नियंत्रित करता है; कैल्शियम जुड़ने पर कॉम्प्लेक्स की स्थिति बदलती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q075",
+      "concept_id": "catalog.food_safety_human_physiology_endocrine_system",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Human Physiology",
+      "canonical_subtopic": "अंतःस्रावी तंत्र — अग्न्याशय की डेल्टा कोशिकाएँ",
+      "question_number": 75,
+      "question_text_hi": "अग्न्याशय की डेल्टा कोशिकाएँ निम्नलिखित में से किस हार्मोन का स्राव करती हैं?",
+      "question_text_en": "The delta cells of pancreas secrete which of the following hormones?",
+      "original_question_text_en": "The delta cells of pancreas secrete which of the following hormones?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इंसुलिन"
+        },
+        {
+          "key": "2",
+          "text": "ग्लूकागॉन"
+        },
+        {
+          "key": "3",
+          "text": "सोमैटोस्टेटिन"
+        },
+        {
+          "key": "4",
+          "text": "एल्डोस्टेरोन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Insulin"
+        },
+        {
+          "key": "2",
+          "text": "Glucagon"
+        },
+        {
+          "key": "3",
+          "text": "Somatostatin"
+        },
+        {
+          "key": "4",
+          "text": "Aldosterone"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सोमैटोस्टेटिन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 75",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 75, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=16",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "अग्न्याशय की लैंगरहैंस द्वीपिकाओं की डेल्टा कोशिकाएँ सोमैटोस्टेटिन स्रावित करती हैं। यह इंसुलिन और ग्लूकागॉन सहित कई हार्मोनों के स्राव को नियंत्रित करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q076",
+      "concept_id": "catalog.food_safety_human_physiology_reproductive_system",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Human Physiology",
+      "canonical_subtopic": "प्रजनन तंत्र — लेयडिग कोशिकाएँ एवं एण्ड्रोजन",
+      "question_number": 76,
+      "question_text_hi": "मानव शरीर में पाई जाने वाली लेयडिग कोशिकाएँ किसका स्राव करती हैं?",
+      "question_text_en": "The Leydig cells found in the human body are the secretory source of:",
+      "original_question_text_en": "The Leydig cells found in the human body are the secretory source of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रोजेस्टेरोन"
+        },
+        {
+          "key": "2",
+          "text": "कैल्सिटोनिन"
+        },
+        {
+          "key": "3",
+          "text": "ग्लूकागॉन"
+        },
+        {
+          "key": "4",
+          "text": "एण्ड्रोजेन्स"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Progesterone"
+        },
+        {
+          "key": "2",
+          "text": "Calcitonin"
+        },
+        {
+          "key": "3",
+          "text": "Glucagon"
+        },
+        {
+          "key": "4",
+          "text": "Androgens"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — एण्ड्रोजेन्स",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 76",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 76, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=16",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "वृषण की अंतरालीय लेयडिग कोशिकाएँ मुख्यतः टेस्टोस्टेरोन सहित एण्ड्रोजन हार्मोन बनाती हैं। ये हार्मोन पुरुष प्रजनन अंगों और द्वितीयक लैंगिक लक्षणों के विकास में महत्वपूर्ण हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q077",
+      "concept_id": "catalog.food_safety_immunology_antigen_antibody_interaction",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Immunology",
+      "canonical_subtopic": "प्रतिरक्षा विज्ञान — एंटीजन–एंटीबॉडी बंधन",
+      "question_number": 77,
+      "question_text_hi": "एंटीजन–एंटीबॉडी के बंधन की शक्ति (strength of binding) कहलाती है:",
+      "question_text_en": "The strength of binding between an antigen and an antibody is known as:",
+      "original_question_text_en": "The strength of binding between an antigen and an antibody is known as:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एविडिटी (Avidity)"
+        },
+        {
+          "key": "2",
+          "text": "एफिनिटी (Affinity)"
+        },
+        {
+          "key": "3",
+          "text": "सक्रिय परिवहन"
+        },
+        {
+          "key": "4",
+          "text": "एंटीबॉडी संश्लेषण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Avidity"
+        },
+        {
+          "key": "2",
+          "text": "Affinity"
+        },
+        {
+          "key": "3",
+          "text": "Active transport"
+        },
+        {
+          "key": "4",
+          "text": "Antibody synthesis"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — एफिनिटी (Affinity)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 77",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 77, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "एफिनिटी एक एंटीजनिक एपिटोप और एंटीबॉडी के एकल बाइंडिंग स्थल के बीच बंधन की शक्ति है। एविडिटी कई बाइंडिंग स्थलों के संयुक्त प्रभाव को दर्शाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q078",
+      "concept_id": "catalog.food_safety_nutrition_vitamins",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Food Nutrition",
+      "canonical_subtopic": "विटामिन — राइबोफ्लेविन की कमी",
+      "question_number": 78,
+      "question_text_hi": "निम्न में किस विटामिन की कमी से कंजंक्टिवाइटिस, केराटाइटिस तथा प्रकाश के प्रति संवेदनशीलता बढ़ सकती है?",
+      "question_text_en": "Deficiency of which vitamin causes conjunctivitis, keratitis and increased sensitivity to light?",
+      "original_question_text_en": "Deficiency of which vitamin causes conjunctivitis, keratitis and increased sensitivity to light?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विटामिन A"
+        },
+        {
+          "key": "2",
+          "text": "निकोटिनिक अम्ल"
+        },
+        {
+          "key": "3",
+          "text": "राइबोफ्लेविन"
+        },
+        {
+          "key": "4",
+          "text": "विटामिन B₂"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Vitamin A"
+        },
+        {
+          "key": "2",
+          "text": "Nicotinic acid"
+        },
+        {
+          "key": "3",
+          "text": "Riboflavin"
+        },
+        {
+          "key": "4",
+          "text": "Vitamin B₂"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राइबोफ्लेविन",
+      "answer_review_flag": "DUPLICATE_OPTIONS_3_AND_4_SAME_RIBOFLAVIN; OFFICIAL_KEY_SELECTS_3",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "OFFICIAL KEY MATCHED; DUPLICATE CHOICES REQUIRE MANUAL REVIEW",
+      "pdf_page": 17,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 78",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 78, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "प्रश्नपत्र में राइबोफ्लेविन की कमी को सही विकल्प बताया गया है। ध्यान दें: विकल्प 3 ‘Riboflavin’ और विकल्प 4 ‘Vitamin B₂’ एक ही विटामिन के नाम हैं; इसलिए प्रश्न में विकल्प-दोहराव है और इसे स्वतंत्र रूप से verify करना आवश्यक है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q079",
+      "concept_id": "catalog.food_safety_statistics_regression",
+      "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
+      "canonical_topic": "Statistics",
+      "canonical_subtopic": "सांख्यिकी — प्रतिगमन गुणांक एवं प्रतिगमन समीकरण",
+      "question_number": 79,
+      "question_text_hi": "दो चर X और Y को ध्यान में रखते हुए, यदि Y = 7.284 + 0.929X है, तो bᵧₓ बराबर होगा:",
+      "question_text_en": "Considering two variables X and Y, if Y = 7.284 + 0.929X, then b_yx will be equal to:",
+      "original_question_text_en": "Considering two variables X and Y, if Y = 7.284 + 0.929X, then b_yx will be equal to:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "7.284"
+        },
+        {
+          "key": "2",
+          "text": "8.213"
+        },
+        {
+          "key": "3",
+          "text": "6.355"
+        },
+        {
+          "key": "4",
+          "text": "0.929"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "7.284"
+        },
+        {
+          "key": "2",
+          "text": "8.213"
+        },
+        {
+          "key": "3",
+          "text": "6.355"
+        },
+        {
+          "key": "4",
+          "text": "0.929"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 0.929",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 79",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 79, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "प्रतिगमन समीकरण Y = a + bᵧₓX में X का गुणांक ही Y on X का प्रतिगमन गुणांक होता है। यहाँ X का गुणांक 0.929 है, इसलिए bᵧₓ = 0.929।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-31 Food Safety Officer Q73–Q79 intake
+- Added seven valid questions Q73–Q79 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q73_79_candidates.json`; each includes four bilingual options, official RPSC final-key answer and Hindi explanation draft. Q73–Q76 are printed page 16; Q77–Q79 page 17.
+- Registered asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`, added regression test and updated the seven tracker rows. Q78 has duplicate equivalent options (Riboflavin and Vitamin B₂): it is kept review-only with explicit ambiguity flag despite the official key marking option 3.
+- Q72 is officially deleted and excluded. Original uploaded-PDF page-image QA, subject-taxonomy review and independent explanation proofing remain pending; no live database write.
+- Next SR-31 valid range: Q80–Q105 (Q106 deleted), then Q107–Q129 (Q130 deleted), then Q131–Q150. After SR-31, finish SR-28 statistics queue and SR-27 QA/reconciliation.
+
 ## 2026-12-27 — SR-31 Food Safety Officer Q51–Q71 intake
 - Added 21 valid concerned-subject questions Q51–Q71 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q51_71_candidates.json`: food microbiology, nutrition, food biochemistry, toxicology and physiology. Each has four bilingual options, official RPSC final-key option, Hindi answer and explanation draft.
 - Registered asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`; added regression test for exact question numbers, key options, printed page labels and review-only safeguards. Updated 21 tracker rows to candidate-added.
