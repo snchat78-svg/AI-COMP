@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-28 Statistics Q51-Q60: six readable candidates; Q53/Q58/Q60 skipped due unreadable formulas/options, Q56 officially deleted.",
+  "candidate_count": 6,
+  "source_question_count": 10,
+  "excluded_question_numbers": [
+    56
+  ],
+  "skipped_question_numbers": [
+    53,
+    58,
+    60
+  ],
+  "skipped_questions": [
+    {
+      "question_number": 53,
+      "pdf_page": 12,
+      "reason": "The two options with the Wald-Wolfowitz expected run-count expression are indistinguishable in OCR/searchable transcription; denominator/constant term cannot be safely reconstructed."
+    },
+    {
+      "question_number": 58,
+      "pdf_page": 13,
+      "reason": "The OCR/searchable transcription has unreadable/duplicated variance-estimator options and inconsistent denominator fragments; no safe four-option transcription."
+    },
+    {
+      "question_number": 60,
+      "pdf_page": 13,
+      "reason": "The variance-estimator coefficient options are broken across lines in the original OCR and cannot be matched confidently to their numbered choices."
+    }
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Final-key options Q51=2,Q52=3,Q53=4 (skipped),Q54=1,Q55=1,Q56=deleted,Q57=3,Q58=2 (skipped),Q59=2,Q60=3 (skipped). Original PDF page-image QA pending.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+    "secondary_question_reference": "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q051",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "पर्याप्त सांख्यिकी एवं प्राचल आकलन",
+      "question_number": 51,
+      "question_text_hi": "यदि X₁, X₂, …, Xₙ, N(0, σ²) से लिया गया यादृच्छिक प्रतिदर्श है, तो σ² के लिए पर्याप्त सांख्यिकी कौन-सी है?",
+      "original_question_text_en": "If X1, X2, ..., Xn is a random sample from N(0, σ²), then the sufficient statistic for σ² is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Σxᵢ"
+        },
+        {
+          "key": "2",
+          "text": "Σxᵢ²"
+        },
+        {
+          "key": "3",
+          "text": "(Σxᵢ)²"
+        },
+        {
+          "key": "4",
+          "text": "|Σxᵢ|"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Σxᵢ²",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 11,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 51",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 51, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=11",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "सामान्य समष्टि N(0,σ²) का संयुक्त घनत्व exp[−Σxᵢ²/(2σ²)] पर निर्भर करता है। इसलिए फैक्टराइजेशन प्रमेय के अनुसार Σxᵢ², σ² के लिए पर्याप्त सांख्यिकी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q052",
+      "concept_id": "catalog.indian_statistics_hypothesis_testing",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "गैर-पैरामीट्रिक रन परीक्षण",
+      "question_number": 52,
+      "question_text_hi": "प्रेक्षणों की किसी श्रेणी की यादृच्छिकता का परीक्षण करने के लिए निम्नलिखित में से कौन-सा परीक्षण उपयोग किया जाता है?",
+      "original_question_text_en": "For testing randomness of a series of observations, which of the following test is used?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "काई-वर्ग परीक्षण"
+        },
+        {
+          "key": "2",
+          "text": "चिह्न परीक्षण"
+        },
+        {
+          "key": "3",
+          "text": "रन परीक्षण"
+        },
+        {
+          "key": "4",
+          "text": "माध्यिका परीक्षण"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — रन परीक्षण",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 12,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 52",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 52, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=12",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "रन परीक्षण में समान प्रकार के लगातार प्रेक्षणों के समूहों की संख्या और क्रम देखा जाता है। यह जाँचने में उपयोगी है कि प्रेक्षणों का क्रम यादृच्छिक है या उसमें कोई व्यवस्थित पैटर्न है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q054",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "मान-व्हिटनी U परीक्षण का प्रसरण",
+      "question_number": 54,
+      "question_text_hi": "मान-व्हिटनी परीक्षण में यदि दो प्रतिदर्शों के आकार n₁ और n₂ बड़े हों, तो U चर के बंटन का प्रसरण कितना होगा?",
+      "original_question_text_en": "If the size of two samples n1 and n2 are large in Mann-Whitney test, the variable U is distributed with variance equal to:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "n₁n₂(n₁+n₂+1)/12"
+        },
+        {
+          "key": "2",
+          "text": "n₁n₂(n₁+n₂−1)/12"
+        },
+        {
+          "key": "3",
+          "text": "n₁n₂(n₁+n₂)/12"
+        },
+        {
+          "key": "4",
+          "text": "n₁n₂(n₁n₂+1)/12"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — n₁n₂(n₁+n₂+1)/12",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 12,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 54",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 54, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=12",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "Mann–Whitney U परीक्षण के शून्य परिकल्पना के अंतर्गत, tie correction न होने पर U का प्रसरण n₁n₂(n₁+n₂+1)/12 होता है। यही मान प्रश्न के बड़े प्रतिदर्श वाले प्रसंग में प्रयुक्त होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q055",
+      "concept_id": "catalog.indian_statistics_hypothesis_testing",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "नेमन-पियर्सन मूल प्रमेय",
+      "question_number": 55,
+      "question_text_hi": "नेमन-पियर्सन का आधारभूत प्रमेय किस प्रकार की परिकल्पना के परीक्षण के लिए सर्वाधिक शक्तिशाली परीक्षण प्रदान करता है?",
+      "original_question_text_en": "Neyman Pearson fundamental lemma provides most powerful test for testing hypothesis:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सरल शून्य परिकल्पना बनाम सरल वैकल्पिक परिकल्पना"
+        },
+        {
+          "key": "2",
+          "text": "मिश्रित शून्य परिकल्पना बनाम सरल वैकल्पिक परिकल्पना"
+        },
+        {
+          "key": "3",
+          "text": "सरल शून्य परिकल्पना बनाम मिश्रित वैकल्पिक परिकल्पना"
+        },
+        {
+          "key": "4",
+          "text": "मिश्रित शून्य परिकल्पना बनाम मिश्रित वैकल्पिक परिकल्पना"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सरल शून्य परिकल्पना बनाम सरल वैकल्पिक परिकल्पना",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 12,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 55",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 55, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=12",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "Neyman–Pearson lemma दो सरल परिकल्पनाओं—एक simple null और एक simple alternative—के बीच दिए गए आकार पर सर्वाधिक शक्तिशाली परीक्षण की संरचना बताता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q057",
+      "concept_id": "catalog.indian_statistics_sampling_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "स्तरीकृत प्रतिचयन में समानुपाती नियतन",
+      "question_number": 57,
+      "question_text_hi": "स्तरीकृत यादृच्छिक प्रतिचयन में स्तरों के आकार क्रमशः 100, 200, 400 और 700 हैं। यदि कुल प्रतिदर्श आकार 280 है, तो समानुपाती नियतन द्वारा प्रतिदर्श को स्तरों में किस प्रकार बाँटा जाएगा?",
+      "original_question_text_en": "In stratified random sampling the sizes of strata are respectively 100, 200, 400 and 700. How will you allocate a sample of size 280 using proportional allocation?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(25, 35, 70, 150)"
+        },
+        {
+          "key": "2",
+          "text": "(20, 40, 70, 150)"
+        },
+        {
+          "key": "3",
+          "text": "(20, 40, 80, 140)"
+        },
+        {
+          "key": "4",
+          "text": "(25, 35, 80, 40)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (20, 40, 80, 140)",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 13,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 57",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 57, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=13",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "कुल समष्टि आकार N=100+200+400+700=1400 तथा प्रतिदर्श आकार n=280 है। समानुपाती नियतन nₕ=n(Nₕ/N) से क्रमशः 20, 40, 80 और 140 प्राप्त होते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q059",
+      "concept_id": "catalog.indian_statistics_anova_and_experimental_design",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "प्रयोग-अभिकल्पना में स्थानीय नियंत्रण",
+      "question_number": 59,
+      "question_text_hi": "प्रयोग-अभिकल्पना में स्थानीय नियंत्रण (Local Control) का उपयोग किसे बनाए रखने के लिए किया जाता है?",
+      "original_question_text_en": "Local control is a device to maintain:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "खण्डों के बीच समरूपता"
+        },
+        {
+          "key": "2",
+          "text": "एक खण्ड के भीतर प्लॉटों में समरूपता"
+        },
+        {
+          "key": "3",
+          "text": "खण्डों के बीच तथा एक खण्ड के प्लॉटों में दोनों प्रकार की समरूपता"
+        },
+        {
+          "key": "4",
+          "text": "एक खण्ड के प्लॉटों में विषमरूपता"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — एक खण्ड के भीतर प्लॉटों में समरूपता",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 13,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 59",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 59, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=13",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "स्थानीय नियंत्रण का उद्देश्य प्रत्येक block के भीतर प्रयोगात्मक इकाइयों/plots को यथासंभव समान बनाना है। इससे block के भीतर अनावश्यक भिन्नता घटती है और उपचार प्रभाव का अधिक स्पष्ट आकलन संभव होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    }
+  ]
+}
