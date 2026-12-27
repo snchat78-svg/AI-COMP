@@ -4621,6 +4621,49 @@ void main() {
   });
 
 
+  test('SR-31 Food Safety Officer Q101-Q105 loads five official-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-31-Q') &&
+      item.questionNumber >= 101 && item.questionNumber <= 105).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[101, 102, 103, 104, 105];
+    const expectedKeys = <int,int>{101:2,102:4,103:2,104:1,105:4};
+    expect(rows, hasLength(5));
+    expect(rows.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in rows) {
+      expect(item.examName, 'Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject');
+      expect(item.examDate, '2023-06-27');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.pdfPage, 20);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-07-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-31 — Food Safety Officer'));
+    }
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr31_food_safety_q101_105_candidates.json',
+    )) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 5);
+    expect(raw['source_question_count'], 5);
+    expect(raw['exam_total_question_count'], 150);
+    expect(raw['deferred_question_numbers'], expectedNumbers);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+  });
+
+
   test('SR-31 Food Safety Officer Q80-Q100 loads 21 official-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final rows = items.where((item) =>

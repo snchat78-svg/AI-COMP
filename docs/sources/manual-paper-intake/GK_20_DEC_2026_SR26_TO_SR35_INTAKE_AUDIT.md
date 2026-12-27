@@ -1,5 +1,11 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-31 Food Safety Officer Q101–Q105 intake
+- Added five valid questions Q101–Q105 to `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q101_105_candidates.json`: Karnal bunt and trimethylamine, MSP recommendation body, Seeds (Control) Order 1983, Rajasthan poultry census and Marwari sheep breed. All have four Hindi/English options, RPSC official final-key option and Hindi explanation draft.
+- Registered the asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`, added a regression test and updated five tracker rows. OSF-32 booklet places Q101–Q105 on printed page 20. Q106 is officially deleted and excluded.
+- All five remain review-only; original uploaded-PDF page-image QA, independent explanations and concept mapping remain pending. No live DB write.
+- Next source-order batch: Q107–Q129 (Q130 deleted), then Q131–Q150. After SR-31 is reconciled, process SR-28 Statistics backlog and SR-27 QA backlog before declaring SR-26–SR-31 complete.
+
 ## 2026-12-27 — SR-31 Food Safety Officer Q80–Q100 intake
 - Added 21 valid questions Q80–Q100 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q80_100_candidates.json`, covering environment, microbiology, plant biotechnology, statistics, geography, crop science, horticulture and plant protection. All include four Hindi/English options, official RPSC final-key answer and Hindi explanation draft.
 - Registered the asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`, added a regression test for every question number/key/page, and updated 21 tracker rows. Page mapping from OSF-32 booklet text: Q80–Q82 p.17; Q83–Q87 p.18; Q88–Q93 p.19; Q94–Q100 p.20.

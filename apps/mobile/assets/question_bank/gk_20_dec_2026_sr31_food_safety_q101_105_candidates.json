@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q101-Q105: five valid Food Safety Officer concerned-subject questions on plant pathology, MSP policy, seed law, livestock census and sheep breeds. Bilingual options, RPSC official final-key answers and Hindi explanation drafts. Review-only.",
+  "candidate_count": 5,
+  "source_question_count": 5,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "note": "The OSF-32 booklet transcription places Q101-Q105 on printed page 20; Q106 is deleted by the official final key and excluded. Original uploaded-PDF page-image QA, independent Hindi explanation proofing and specialist taxonomy review remain pending. No live database write.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q101",
+      "concept_id": "catalog.food_safety_plant_pathology_wheat_diseases",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Pathology",
+      "canonical_subtopic": "गेहूँ रोग — करनाल बंट एवं दुर्गन्धयुक्त यौगिक",
+      "question_number": 101,
+      "question_text_hi": "करनाल बंट नामक गेहूँ की बीमारी से दुर्गन्ध फैलाने वाले कम्पाउण्ड का नाम क्या है?",
+      "question_text_en": "Which compound is responsible for the foul smell associated with Karnal bunt disease of wheat?",
+      "original_question_text_en": "Which compound is responsible for the foul smell associated with Karnal bunt disease of wheat?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टेट्रामिथाइल अमीन"
+        },
+        {
+          "key": "2",
+          "text": "ट्राइमिथाइल अमीन"
+        },
+        {
+          "key": "3",
+          "text": "डाइएलिल प्रोपाइल सल्फाइड"
+        },
+        {
+          "key": "4",
+          "text": "एलिल प्रोपाइल डाइसल्फाइड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tetramethylamine"
+        },
+        {
+          "key": "2",
+          "text": "Trimethylamine"
+        },
+        {
+          "key": "3",
+          "text": "Diallyl propyl sulphide"
+        },
+        {
+          "key": "4",
+          "text": "Allyl propyl disulphide"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ट्राइमिथाइल अमीन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 101",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 101, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "करनाल बंट से संक्रमित गेहूँ में ट्राइमिथाइल अमीन के कारण अप्रिय मछली जैसी दुर्गन्ध आती है। इस प्रश्न की आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q102",
+      "concept_id": "catalog.food_safety_agriculture_price_policy",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Agricultural Economics",
+      "canonical_subtopic": "कृषि मूल्य नीति — न्यूनतम समर्थन मूल्य",
+      "question_number": 102,
+      "question_text_hi": "भारत में कृषि उत्पादों के न्यूनतम समर्थन मूल्य (MSP) की सिफारिश सरकार को कौन करता है?",
+      "question_text_en": "Which body recommends the Minimum Support Prices (MSP) of agricultural commodities to the Government of India?",
+      "original_question_text_en": "Which body recommends the Minimum Support Prices (MSP) of agricultural commodities to the Government of India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नेफेड (NAFED)"
+        },
+        {
+          "key": "2",
+          "text": "भारतीय कृषि अनुसंधान परिषद (ICAR)"
+        },
+        {
+          "key": "3",
+          "text": "राज्य कृषि विश्वविद्यालय"
+        },
+        {
+          "key": "4",
+          "text": "कृषि लागत एवं मूल्य आयोग (CACP)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "NAFED"
+        },
+        {
+          "key": "2",
+          "text": "Indian Council of Agricultural Research (ICAR)"
+        },
+        {
+          "key": "3",
+          "text": "State Agricultural Universities"
+        },
+        {
+          "key": "4",
+          "text": "Commission for Agricultural Costs and Prices (CACP)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कृषि लागत एवं मूल्य आयोग (CACP)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 102",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 102, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "कृषि लागत एवं मूल्य आयोग (CACP) प्रमुख कृषि जिंसों के लिए MSP की सिफारिश करता है। अंतिम निर्णय भारत सरकार लेती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q103",
+      "concept_id": "catalog.food_safety_agriculture_seed_regulation",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Agricultural Policy and Law",
+      "canonical_subtopic": "बीज नीति एवं विनियमन — बीज (नियंत्रण) आदेश, 1983",
+      "question_number": 103,
+      "question_text_hi": "बीजों को किस अधिनियम/आदेश के अंतर्गत आवश्यक वस्तु घोषित किया गया है?",
+      "question_text_en": "Under which Act/Order have seeds been declared an essential commodity?",
+      "original_question_text_en": "Under which Act/Order have seeds been declared an essential commodity?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीज अधिनियम, 1966"
+        },
+        {
+          "key": "2",
+          "text": "बीज (नियंत्रण) आदेश, 1983"
+        },
+        {
+          "key": "3",
+          "text": "नई बीज नीति, 1988"
+        },
+        {
+          "key": "4",
+          "text": "बीज विधेयक, 2004"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Seeds Act, 1966"
+        },
+        {
+          "key": "2",
+          "text": "Seeds (Control) Order, 1983"
+        },
+        {
+          "key": "3",
+          "text": "New Seeds Policy, 1988"
+        },
+        {
+          "key": "4",
+          "text": "Seeds Bill, 2004"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बीज (नियंत्रण) आदेश, 1983",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 103",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 103, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "बीज (नियंत्रण) आदेश, 1983 को आवश्यक वस्तु अधिनियम के अंतर्गत लागू किया गया था। इसका उद्देश्य बीजों की गुणवत्ता, बिक्री, पैकिंग और वितरण को नियंत्रित करना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q104",
+      "concept_id": "catalog.food_safety_animal_husbandry_livestock_census",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Animal Husbandry and Statistics",
+      "canonical_subtopic": "पशुधन गणना — राजस्थान में कुक्कुट आबादी",
+      "question_number": 104,
+      "question_text_hi": "20वीं पशुधन गणना (2019) के अनुसार राजस्थान में कुक्कुट (Poultry) की आबादी कितनी थी?",
+      "question_text_en": "According to the 20th Livestock Census (2019), what was the poultry population in Rajasthan?",
+      "original_question_text_en": "According to the 20th Livestock Census (2019), what was the poultry population in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "193.46 लाख"
+        },
+        {
+          "key": "2",
+          "text": "106.26 लाख"
+        },
+        {
+          "key": "3",
+          "text": "146.23 लाख"
+        },
+        {
+          "key": "4",
+          "text": "133.46 लाख"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "193.46 lakh"
+        },
+        {
+          "key": "2",
+          "text": "106.26 lakh"
+        },
+        {
+          "key": "3",
+          "text": "146.23 lakh"
+        },
+        {
+          "key": "4",
+          "text": "133.46 lakh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 193.46 लाख",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 104",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 104, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "20वीं पशुधन गणना 2019 के प्रश्न में राजस्थान की कुक्कुट आबादी 193.46 लाख दी गई है। यह संख्या राज्य-स्तरीय पशुधन आँकड़ों के संदर्भ में याद रखने योग्य है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q105",
+      "concept_id": "catalog.food_safety_animal_husbandry_sheep_breeds",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Animal Husbandry and Breeding",
+      "canonical_subtopic": "भेड़ की नस्लें — मारवाड़ी नस्ल की पहचान",
+      "question_number": 105,
+      "question_text_hi": "किस भेड़ की नस्ल में काला चेहरा (Black face) एक विशिष्ट लक्षण है?",
+      "question_text_en": "Black face is a characteristic feature of which sheep breed?",
+      "original_question_text_en": "Black face is a characteristic feature of which sheep breed?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मगरा"
+        },
+        {
+          "key": "2",
+          "text": "सोनाड़ी"
+        },
+        {
+          "key": "3",
+          "text": "नाली"
+        },
+        {
+          "key": "4",
+          "text": "मारवाड़ी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Magra"
+        },
+        {
+          "key": "2",
+          "text": "Sonadi"
+        },
+        {
+          "key": "3",
+          "text": "Nali"
+        },
+        {
+          "key": "4",
+          "text": "Marwari"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मारवाड़ी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 105",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 105, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "मारवाड़ी भेड़ की प्रमुख पहचान काला चेहरा और काले पैर हैं। यह राजस्थान की शुष्क परिस्थितियों के अनुकूल स्थानीय नस्लों में गिनी जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}
