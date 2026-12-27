@@ -4,11 +4,10 @@
   "description": "SR-28 Statistics Q51-Q60: six readable candidates; Q53/Q58/Q60 skipped due unreadable formulas/options, Q56 officially deleted.",
   "candidate_count": 6,
   "source_question_count": 10,
-  "excluded_question_numbers": [
-    56
-  ],
+  "excluded_question_numbers": [],
   "skipped_question_numbers": [
     53,
+    56,
     58,
     60
   ],
@@ -17,6 +16,11 @@
       "question_number": 53,
       "pdf_page": 12,
       "reason": "The two options with the Wald-Wolfowitz expected run-count expression are indistinguishable in OCR/searchable transcription; denominator/constant term cannot be safely reconstructed."
+    },
+    {
+      "question_number": 56,
+      "pdf_page": 13,
+      "reason": "The stem is readable (number of ordered samples without replacement) but the four factorial-expression alternatives are corrupted/indistinguishable in raw OCR and secondary transcription. Official key option 4 alone is insufficient to rebuild the option text; skipped without guessing."
     },
     {
       "question_number": 58,
@@ -32,7 +36,7 @@
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
   "live_database_write": false,
-  "note": "Final-key options Q51=2,Q52=3,Q53=4 (skipped),Q54=1,Q55=1,Q56=deleted,Q57=3,Q58=2 (skipped),Q59=2,Q60=3 (skipped). Original PDF page-image QA pending.",
+  "note": "Final-key options Q51=2,Q52=3,Q53=4 (skipped),Q54=1,Q55=1,Q56=4 (skipped),Q57=3,Q58=2 (skipped),Q59=2,Q60=3 (skipped). Q56 is NOT deleted: its factorial-expression options cannot be reconstructed confidently. All other candidate rows remain review-only.",
   "source_manifest": {
     "source_id": "SR-28",
     "file_name": "28. gk.pdf",
