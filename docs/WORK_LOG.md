@@ -1,3 +1,14 @@
+## 2026-12-27 — Batch 18 Economic Review source-text corroboration
+
+- Official source opened: Government of Rajasthan, Finance Department, Economic Review 2024-25 English PDF, `https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf`.
+- Searchable official text under “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71, confirms the five existing candidate values: Jaipur 30.46 lakh; Jodhpur 11.38 lakh; Kota 10.02 lakh; Bikaner 6.44 lakh; Banswara 1.01 lakh. The source attributes these to Census 2011. No value or candidate ID was changed.
+- Supported screenshot/page-image attempt failed with “URL is not accessible via this tool”. Visual QA and independent reviewer approval remain outstanding; RGEO-URB-001–005 remain NEEDS_REVIEW. No app asset/code change, candidate promotion, live DB write, migration or seed.
+- Detailed audit note commit: [3e9d1c1](https://github.com/snchat78-svg/AI-COMP/commit/3e9d1c138730482720a5da3e125095d9f8af8bf2); continuity checkpoint update commit: [dc8070e](https://github.com/snchat78-svg/AI-COMP/commit/dc8070e4dcf44299822b503a41b61dd81cc0a68b).
+
+**NEXT:** retry the official PDF page image for printed p.71; do not clear the review gate on searchable text alone.
+
+---
+
 ## 2026-12-27 — Latest available APK artifact reconciliation
 
 - Newest non-expired `ai-comp-mobile-android-apk` artifact currently listed: artifact **17736463188**, created 2026-12-24 04:23:21Z, SHA-256 `bf8c19a991c3a3263e7e9c1c59067e64777f606f8673c45f89e4437e05c6469c`, 26,517,394 bytes. Its successful workflow is [#51506956796](https://github.com/snchat78-svg/AI-COMP/actions/runs/51506956796) on main SHA `f3b6ca946fc88a37858929f0a74ca67a41547f33`.
