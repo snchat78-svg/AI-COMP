@@ -1,3 +1,15 @@
+## 2026-12-27 — SR-30 official page-image access diagnosis
+
+- Re-attempted the original SR-30 Group-B source image for Rajasthan-GK Q88–Q93/Q95. The official RPSC source URL resolved from its official-paper listing is `https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/6FFF087D-A7E3-4B0B-8562-4BF044952FFA.pdf`; supported PDF opening returned “URL is not accessible via this tool”. The stored GitHub raw PDF also could not be opened in the supported viewer. No question text/options were taken from unofficial mirrors.
+- Rechecked the official RPSC final-key PDF (published 29-02-2024): Q88=3, Q89=4, Q90=1, Q91=2, Q92=1, Q93=1, Q94=deleted, Q95=2. Key confirmation does not resolve the OCR page/stem pairing; Q88/Q89/Q90–Q93/Q95 remain held, and no candidate rows were added.
+- Source-order correction: SR-28 Q61–Q70 are Statistics and are explicitly deferred in its tracker until the Rajasthan/Indian-GK sweep is complete. Do not advance into Statistics while earlier Rajasthan-GK rows remain unresolved.
+- Exact source/code head `87dc61cd0a0ef40d9d3f4a1a70bcfdf227967dc4`: Flutter run [#52047607817](https://github.com/snchat78-svg/AI-COMP/actions/runs/52047607817) has Dart analysis PASS; mobile tests still running; release APK build/verification/upload pending; Firebase distributable gate skipped; artifact list empty at inspection. Backend run [#52047607840](https://github.com/snchat78-svg/AI-COMP/actions/runs/52047607840) queued. These runs do not validate later documentation-only commit(s).
+- Continuity checkpoint diagnosis recorded in commit [ab3ba2a](https://github.com/snchat78-svg/AI-COMP/commit/ab3ba2a08fd57b13207509ddf043c55908a5fe70). No question content, app code, phase gate, production DB or review status changed.
+
+**NEXT EXACT ACTION:** resume the earliest still-unprocessed Rajasthan-GK question in the SR-26–SR-35 trackers using an accessible official/authorized source page; retain OCR holds where complete stems and all four options cannot be inspected.
+ 
+---
+
 ## 2026-12-26 — SR-30 Q80–87/Q96–100 Rajasthan GK candidates added
 
 - Source: `docs/sources/30. gk.pdf`, SHA-256 `6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c`; Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022, GK Paper-I Group-B, booklet STB-22, paper OB, exam date 30-07-2023.
