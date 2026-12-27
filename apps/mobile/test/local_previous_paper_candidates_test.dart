@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 3069 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3077 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3069));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3069));
+    expect(items, hasLength(3077));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3077));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3564,6 +3564,59 @@ void main() {
     expect(raw['candidate_count'], 10);
     expect(raw['source_question_count'], 11);
     expect(raw['skipped_question_numbers'], <int>[27]);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+  });
+
+  test('SR-28 Statistics Q31-Q40 loads eight candidates and records Q33 OCR skip and Q40 deleted', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr28 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-28-Q') &&
+            item.questionNumber >= 31 &&
+            item.questionNumber <= 40)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      31: 3, 32: 3, 34: 2, 35: 1,
+      36: 2, 37: 1, 38: 1, 39: 3,
+    };
+    expect(sr28, hasLength(8));
+    expect(sr28.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    expect(sr28.any((item) => item.questionNumber == 33), isFalse);
+    expect(sr28.any((item) => item.questionNumber == 40), isFalse);
+    for (final item in sr28) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId,
+          'catalog.indian_statistics_probability_distributions_and_random_variables');
+      expect(item.pdfPage, inInclusiveRange(7, 8));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourceReference, contains('SR-28'));
+    }
+    expect(sr28.firstWhere((item) => item.questionNumber == 32).answerInHindi,
+        'विकल्प 3 — बीटा-द्वितीय बंटन β₂(1/2, 1)');
+    expect(sr28.firstWhere((item) => item.questionNumber == 35).answerInHindi,
+        'विकल्प 1 — 14');
+    expect(sr28.firstWhere((item) => item.questionNumber == 38).answerInHindi,
+        contains('1+X=1/Y'));
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr28_statistics_q31_40_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 8);
+    expect(raw['source_question_count'], 10);
+    expect(raw['skipped_question_numbers'], <int>[33]);
+    expect(raw['excluded_question_numbers'], <int>[40]);
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
     expect(raw['previous_year_paper_lane'],
