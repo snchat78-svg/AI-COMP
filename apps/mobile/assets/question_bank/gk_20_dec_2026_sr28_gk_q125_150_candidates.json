@@ -1,0 +1,1663 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-28 Q125-Q150: 20 readable candidates added from computer/digital payments and Rajasthan GK, with five OCR or answer-conflict skips and Q129 official deletion.",
+  "candidate_count": 20,
+  "source_question_count": 26,
+  "excluded_question_numbers": [
+    129
+  ],
+  "skipped_question_numbers": [
+    131,
+    133,
+    139,
+    140,
+    147
+  ],
+  "skipped_questions": [
+    {
+      "question_number": 131,
+      "pdf_page": 29,
+      "reason": "OCR garbles the key proper noun/title in the question; exact question cannot be safely transcribed."
+    },
+    {
+      "question_number": 133,
+      "pdf_page": 29,
+      "reason": "Question stem/lineage name is garbled; source wording and matching option cannot be confidently restored."
+    },
+    {
+      "question_number": 139,
+      "pdf_page": 30,
+      "reason": "Ornament names and pair-matching options are heavily corrupted in OCR."
+    },
+    {
+      "question_number": 140,
+      "pdf_page": 30,
+      "reason": "Custom name and full four-option choice set are not sufficiently clear in OCR."
+    },
+    {
+      "question_number": 147,
+      "pdf_page": 31,
+      "reason": "Official final-key option conflicts with commonly cited authorship of Ranmall Chhand; hold for original page-image and independent source verification."
+    }
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "All candidates are review-only. Original source PDF page-image QA and independent subject proofreading remain pending. Q147 intentionally held due conflicting source/key claim. Q129 is officially deleted.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+    "secondary_question_reference": "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q125",
+      "concept_id": "catalog.computer_digital_payments",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं डिजिटल भुगतान",
+      "canonical_subtopic": "डिजिटल भुगतान के माध्यम",
+      "question_number": 125,
+      "question_text_hi": "डिजिटल भुगतान के निम्नलिखित तरीकों पर विचार कीजिए: (A) Point of Sale (POS), (B) स्मार्ट कार्ड, (C) इंटरनेट बैंकिंग। सही विकल्प चुनिए।",
+      "original_question_text_en": "Consider the following modes of digital payment: (A) Point of Sale (POS), (B) Smart Card, (C) Internet Banking. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A"
+        },
+        {
+          "key": "2",
+          "text": "केवल A और B"
+        },
+        {
+          "key": "3",
+          "text": "केवल B और C"
+        },
+        {
+          "key": "4",
+          "text": "A, B और C सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A"
+        },
+        {
+          "key": "2",
+          "text": "Only A and B"
+        },
+        {
+          "key": "3",
+          "text": "Only B and C"
+        },
+        {
+          "key": "4",
+          "text": "A, B and C"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — A, B और C सभी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 125",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 125, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=28",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "POS, स्मार्ट कार्ड और इंटरनेट बैंकिंग तीनों डिजिटल भुगतान के मान्य माध्यम हैं। इसलिए तीनों विकल्प सही हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q126",
+      "concept_id": "catalog.computer_banking_rtgs",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "बैंकिंग एवं डिजिटल भुगतान",
+      "canonical_subtopic": "इलेक्ट्रॉनिक भुगतान — RTGS",
+      "question_number": 126,
+      "question_text_hi": "RTGS का पूर्ण रूप क्या है?",
+      "original_question_text_en": "What is the full form of RTGS?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Real Time Gross Settlement"
+        },
+        {
+          "key": "2",
+          "text": "Real Time General Settlement"
+        },
+        {
+          "key": "3",
+          "text": "Rapid Transfer Gross System"
+        },
+        {
+          "key": "4",
+          "text": "Real Transfer Government Settlement"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Real Time Gross Settlement"
+        },
+        {
+          "key": "2",
+          "text": "Real Time General Settlement"
+        },
+        {
+          "key": "3",
+          "text": "Rapid Transfer Gross System"
+        },
+        {
+          "key": "4",
+          "text": "Real Transfer Government Settlement"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — Real Time Gross Settlement",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 126",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 126, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=28",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RTGS का अर्थ Real Time Gross Settlement है। इसमें भुगतान निर्देशों का निपटान वास्तविक समय में और लेन-देन-दर-लेन-देन किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q127",
+      "concept_id": "catalog.rajasthan_e_governance_rajnet",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान सामान्य ज्ञान एवं ई-गवर्नेंस",
+      "canonical_subtopic": "राजनेट — संचार एवं कनेक्टिविटी",
+      "question_number": 127,
+      "question_text_hi": "राजनेट (RajNET) में कनेक्टिविटी के लिए निम्नलिखित में से कौन-से माध्यम प्रयुक्त होते हैं?",
+      "original_question_text_en": "Which of the following connectivity modes are used in RajNET?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उपग्रह"
+        },
+        {
+          "key": "2",
+          "text": "LAN"
+        },
+        {
+          "key": "3",
+          "text": "SWAN"
+        },
+        {
+          "key": "4",
+          "text": "उपरोक्त सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Satellite"
+        },
+        {
+          "key": "2",
+          "text": "LAN"
+        },
+        {
+          "key": "3",
+          "text": "SWAN"
+        },
+        {
+          "key": "4",
+          "text": "All of these"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — उपरोक्त सभी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 127",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 127, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=28",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजनेट राज्य के विभिन्न सरकारी संस्थानों को जोड़ने के लिए उपग्रह, LAN और State Wide Area Network (SWAN) जैसी कनेक्टिविटी का उपयोग करता है। इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q128",
+      "concept_id": "catalog.rajasthan_e_governance_rajcad",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान सामान्य ज्ञान एवं ई-गवर्नेंस",
+      "canonical_subtopic": "राजकैड — सरकारी कार्यप्रवाह स्वचालन",
+      "question_number": 128,
+      "question_text_hi": "राजकैड (RajCAD) किस प्रकार की प्रणाली है?",
+      "original_question_text_en": "RajCAD is which type of system?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल ऑनलाइन शिकायत प्रणाली"
+        },
+        {
+          "key": "2",
+          "text": "नियमित सरकारी कार्यप्रवाहों के लिए एंड-टू-एंड स्वचालन प्रणाली"
+        },
+        {
+          "key": "3",
+          "text": "केवल भूमि अभिलेख देखने की प्रणाली"
+        },
+        {
+          "key": "4",
+          "text": "केवल वीडियो कॉन्फ्रेंसिंग प्रणाली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "An online grievance-only system"
+        },
+        {
+          "key": "2",
+          "text": "An end-to-end automation system for routine workflows"
+        },
+        {
+          "key": "3",
+          "text": "A land-record viewing-only system"
+        },
+        {
+          "key": "4",
+          "text": "A video-conferencing-only system"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — नियमित सरकारी कार्यप्रवाहों के लिए एंड-टू-एंड स्वचालन प्रणाली",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 128",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 128, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=28",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राजकैड को सरकारी कार्यालयों में नियमित कार्यप्रवाहों के लिए end-to-end automation system के रूप में परिभाषित किया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q130",
+      "concept_id": "catalog.computer_banking_upi",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "कंप्यूटर एवं डिजिटल भुगतान",
+      "canonical_subtopic": "एकीकृत भुगतान इंटरफेस — UPI",
+      "question_number": 130,
+      "question_text_hi": "UPI का पूर्ण रूप क्या है?",
+      "original_question_text_en": "What is the full form of UPI?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Unified Payment Interface"
+        },
+        {
+          "key": "2",
+          "text": "Universal Payment Interface"
+        },
+        {
+          "key": "3",
+          "text": "Unified Payments Interface"
+        },
+        {
+          "key": "4",
+          "text": "Unique Payment Instrument"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Unified Payment Interface"
+        },
+        {
+          "key": "2",
+          "text": "Universal Payment Interface"
+        },
+        {
+          "key": "3",
+          "text": "Unified Payments Interface"
+        },
+        {
+          "key": "4",
+          "text": "Unique Payment Instrument"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — Unified Payments Interface",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 130",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 130, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=28",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "UPI का आधिकारिक विस्तार Unified Payments Interface है। यह तत्काल डिजिटल भुगतान की सुविधा देता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q132",
+      "concept_id": "catalog.rajasthan_history_temples_chauhans",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास एवं स्थापत्य",
+      "canonical_subtopic": "चौहान वंश — हर्षनाथ मंदिर",
+      "question_number": 132,
+      "question_text_hi": "किस चौहान शासक ने हर्षनाथ मंदिर का निर्माण करवाया था?",
+      "original_question_text_en": "Which Chauhan ruler built the Harshnath Temple?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चंदनराज"
+        },
+        {
+          "key": "2",
+          "text": "जयवर्मन"
+        },
+        {
+          "key": "3",
+          "text": "गुवक प्रथम"
+        },
+        {
+          "key": "4",
+          "text": "वाक्पतिराज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chandanraj"
+        },
+        {
+          "key": "2",
+          "text": "Jayavarman"
+        },
+        {
+          "key": "3",
+          "text": "Guvaka I"
+        },
+        {
+          "key": "4",
+          "text": "Vakpatiraja"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — गुवक प्रथम",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 132",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 132, मूल PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=29",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "हर्षनाथ मंदिर सीकर क्षेत्र में स्थित है और इसका निर्माण चौहान शासक गुवक प्रथम के समय से जोड़ा जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q134",
+      "concept_id": "catalog.rajasthan_history_mughal_relations",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास",
+      "canonical_subtopic": "मारवाड़ रियासत — गज सिंह एवं जहाँगीर",
+      "question_number": 134,
+      "question_text_hi": "मुगल सम्राट जहाँगीर ने ‘दलथम्भन’ की उपाधि किसे प्रदान की थी?",
+      "original_question_text_en": "To whom did Mughal Emperor Jahangir confer the title 'Dalthambhan'?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गज सिंह"
+        },
+        {
+          "key": "2",
+          "text": "जसवंत सिंह"
+        },
+        {
+          "key": "3",
+          "text": "सूर सिंह"
+        },
+        {
+          "key": "4",
+          "text": "अजीत सिंह"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gaj Singh"
+        },
+        {
+          "key": "2",
+          "text": "Jaswant Singh"
+        },
+        {
+          "key": "3",
+          "text": "Sur Singh"
+        },
+        {
+          "key": "4",
+          "text": "Ajit Singh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — गज सिंह",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 134",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 134, मूल PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=29",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "जहाँगीर ने मारवाड़ के गज सिंह को ‘दलथम्भन’ की उपाधि दी थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q135",
+      "concept_id": "catalog.rajasthan_history_journalism",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास एवं पत्रकारिता",
+      "canonical_subtopic": "राजस्थान के समाचार-पत्र — स्थापना वर्ष",
+      "question_number": 135,
+      "question_text_hi": "निम्नलिखित समाचार-पत्रों और उनके प्रारंभ-वर्षों में कौन-सा युग्म सही सुमेलित नहीं है?",
+      "original_question_text_en": "Which of the following newspapers and their years of commencement is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नवज्योति — 1936"
+        },
+        {
+          "key": "2",
+          "text": "नवजीवन — 1939"
+        },
+        {
+          "key": "3",
+          "text": "लोकवाणी — 1948"
+        },
+        {
+          "key": "4",
+          "text": "त्यागभूमि — 1929"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Navjyoti — 1936"
+        },
+        {
+          "key": "2",
+          "text": "Navjeevan — 1939"
+        },
+        {
+          "key": "3",
+          "text": "Lokvani — 1948"
+        },
+        {
+          "key": "4",
+          "text": "Tyag Bhumi — 1929"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — त्यागभूमि — 1929",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 135",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 135, मूल PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=29",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 को गलत सुमेलित युग्म मानती है। राजस्थान के समाचार-पत्रों के इतिहास में इनके प्रकाशन-वर्षों का मिलान मूल स्रोत से पुनः जाँचना चाहिए।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q136",
+      "concept_id": "catalog.rajasthan_history_praja_mandals",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास",
+      "canonical_subtopic": "बीकानेर प्रजामंडल — प्रमुख सदस्य",
+      "question_number": 136,
+      "question_text_hi": "बीकानेर प्रजामंडल के सदस्य कौन थे? (i) मघाराम वैद्य, (ii) भीखालाल बोहरा, (iii) लक्ष्मणदास स्वामी।",
+      "original_question_text_en": "Who were members of the Bikaner Praja Mandal? (i) Magharam Vaidya, (ii) Bhikhalal Bohra, (iii) Laxman Das Swami.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (i)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (i) और (ii)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (ii) और (iii)"
+        },
+        {
+          "key": "4",
+          "text": "(i), (ii) और (iii) सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (i)"
+        },
+        {
+          "key": "2",
+          "text": "Only (i) and (ii)"
+        },
+        {
+          "key": "3",
+          "text": "Only (ii) and (iii)"
+        },
+        {
+          "key": "4",
+          "text": "All (i), (ii) and (iii)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (i), (ii) और (iii) सभी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 136",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 136, मूल PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=29",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "प्रश्न की आधिकारिक कुंजी तीनों व्यक्तियों को बीकानेर प्रजामंडल से संबंधित मानती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q137",
+      "concept_id": "catalog.rajasthan_history_archaeology_sites",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास एवं पुरातत्व",
+      "canonical_subtopic": "बागोर पुरातात्विक स्थल",
+      "question_number": 137,
+      "question_text_hi": "बागोर (भीलवाड़ा) के प्रागैतिहासिक स्थल का उत्खनन किसके निर्देशन में किया गया था?",
+      "original_question_text_en": "Under whose direction was the prehistoric site of Bagor (Bhilwara) excavated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "डी.पी. अग्रवाल"
+        },
+        {
+          "key": "2",
+          "text": "एच.डी. सांकलिया"
+        },
+        {
+          "key": "3",
+          "text": "वी.एन. मिश्रा"
+        },
+        {
+          "key": "4",
+          "text": "बी.बी. लाल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "D. P. Agrawal"
+        },
+        {
+          "key": "2",
+          "text": "H. D. Sankalia"
+        },
+        {
+          "key": "3",
+          "text": "V. N. Mishra"
+        },
+        {
+          "key": "4",
+          "text": "B. B. Lal"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — वी.एन. मिश्रा",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 29,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 137",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 137, मूल PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=29",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "बागोर के मध्यपाषाणकालीन पुरातात्विक स्थल का उत्खनन वी.एन. मिश्रा के निर्देशन में किया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q138",
+      "concept_id": "catalog.rajasthan_history_integration",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास",
+      "canonical_subtopic": "राजस्थान एकीकरण — राजप्रमुख पद का उन्मूलन",
+      "question_number": 138,
+      "question_text_hi": "राजस्थान में राजप्रमुख का पद कब समाप्त किया गया था?",
+      "original_question_text_en": "When was the post of Rajpramukh abolished in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1 नवम्बर 1949"
+        },
+        {
+          "key": "2",
+          "text": "1 नवम्बर 1956"
+        },
+        {
+          "key": "3",
+          "text": "26 जनवरी 1950"
+        },
+        {
+          "key": "4",
+          "text": "30 मार्च 1949"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1 November 1949"
+        },
+        {
+          "key": "2",
+          "text": "1 November 1956"
+        },
+        {
+          "key": "3",
+          "text": "26 January 1950"
+        },
+        {
+          "key": "4",
+          "text": "30 March 1949"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 1 नवम्बर 1956",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 30,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 138",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 138, मूल PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=30",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "राज्यों के पुनर्गठन के बाद 1 नवम्बर 1956 को राजप्रमुख का पद समाप्त किया गया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q141",
+      "concept_id": "catalog.rajasthan_fairs_and_festivals",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान कला एवं संस्कृति",
+      "canonical_subtopic": "राजस्थान के मेले — स्थान",
+      "question_number": 141,
+      "question_text_hi": "निम्नलिखित मेलों में से कौन-सा मेला अपने स्थान के साथ सही सुमेलित नहीं है?",
+      "original_question_text_en": "Which of the following fairs is not correctly matched with its location?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गोगामेड़ी मेला — हनुमानगढ़"
+        },
+        {
+          "key": "2",
+          "text": "कपिल मुनि मेला — कोटा"
+        },
+        {
+          "key": "3",
+          "text": "बेणेश्वर मेला — डूंगरपुर"
+        },
+        {
+          "key": "4",
+          "text": "रामदेवरा मेला — जैसलमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gogamedi Fair — Hanumangarh"
+        },
+        {
+          "key": "2",
+          "text": "Kapil Muni Fair — Kota"
+        },
+        {
+          "key": "3",
+          "text": "Beneshwar Fair — Dungarpur"
+        },
+        {
+          "key": "4",
+          "text": "Ramdevra Fair — Jaisalmer"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कपिल मुनि मेला — कोटा",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 30,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 141",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 141, मूल PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=30",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "कपिल मुनि मेला कोलायत, बीकानेर में आयोजित होता है, कोटा में नहीं। इसलिए विकल्प 2 गलत सुमेलित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q142",
+      "concept_id": "catalog.rajasthan_history_forts",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास एवं भूगोल",
+      "canonical_subtopic": "राजस्थान के दुर्ग — धाराधरगढ़",
+      "question_number": 142,
+      "question_text_hi": "धाराधरगढ़ दुर्ग राजस्थान के किस स्थान पर स्थित है?",
+      "original_question_text_en": "Where is Dharadhargarh Fort located in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चौमूँ"
+        },
+        {
+          "key": "2",
+          "text": "प्रतापगढ़"
+        },
+        {
+          "key": "3",
+          "text": "हनुमानगढ़"
+        },
+        {
+          "key": "4",
+          "text": "टोंक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chomu"
+        },
+        {
+          "key": "2",
+          "text": "Pratapgarh"
+        },
+        {
+          "key": "3",
+          "text": "Hanumangarh"
+        },
+        {
+          "key": "4",
+          "text": "Tonk"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चौमूँ",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 30,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 142",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 142, मूल PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=30",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "प्रश्न की RPSC अंतिम कुंजी विकल्प 1 (चौमूँ) बताती है। इस दुर्ग की पहचान/नाम की वर्तनी मूल PDF में दृश्य जाँच से पुष्ट की जानी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q143",
+      "concept_id": "catalog.rajasthan_history_social_reform",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान इतिहास",
+      "canonical_subtopic": "मेवाड़ — श्री देश हितैषिणी सभा",
+      "question_number": 143,
+      "question_text_hi": "श्री देश हितैषिणी सभा की स्थापना किसने की थी?",
+      "original_question_text_en": "Who founded the Shri Desh Hiteshini Sabha?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शम्भू सिंह"
+        },
+        {
+          "key": "2",
+          "text": "फतेह सिंह"
+        },
+        {
+          "key": "3",
+          "text": "सज्जन सिंह"
+        },
+        {
+          "key": "4",
+          "text": "सर वॉल्टर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shambhu Singh"
+        },
+        {
+          "key": "2",
+          "text": "Fateh Singh"
+        },
+        {
+          "key": "3",
+          "text": "Sajjan Singh"
+        },
+        {
+          "key": "4",
+          "text": "Sir Walter"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सज्जन सिंह",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 30,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 143",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 143, मूल PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=30",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "श्री देश हितैषिणी सभा की स्थापना मेवाड़ के महाराणा सज्जन सिंह से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q144",
+      "concept_id": "catalog.rajasthan_folk_music_instruments",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान कला एवं संस्कृति",
+      "canonical_subtopic": "राजस्थान के लोक वाद्य — तंतु वाद्य",
+      "question_number": 144,
+      "question_text_hi": "निम्नलिखित में से कौन-से तंतु वाद्य हैं? A. जंतर, B. रावज, C. भपंग।",
+      "original_question_text_en": "Which of the following are string instruments? A. Jantar, B. Ravaj, C. Bhapang.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A"
+        },
+        {
+          "key": "2",
+          "text": "केवल A और B"
+        },
+        {
+          "key": "3",
+          "text": "केवल B और C"
+        },
+        {
+          "key": "4",
+          "text": "A, B और C सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A"
+        },
+        {
+          "key": "2",
+          "text": "Only A and B"
+        },
+        {
+          "key": "3",
+          "text": "Only B and C"
+        },
+        {
+          "key": "4",
+          "text": "All A, B and C"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — A, B और C सभी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 144",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 144, मूल PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=31",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "जंतर, रावज और भपंग को प्रश्न की अंतिम उत्तर-कुंजी में तंतु वाद्य समूह के रूप में स्वीकार किया गया है। भपंग के वाद्य-वर्गीकरण को स्वतंत्र विषय-विशेषज्ञ समीक्षा में पुष्ट करना चाहिए।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q145",
+      "concept_id": "catalog.rajasthan_religious_movements",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान धर्म एवं संस्कृति",
+      "canonical_subtopic": "निष्कलंक सम्प्रदाय — संत मावजी",
+      "question_number": 145,
+      "question_text_hi": "निष्कलंक सम्प्रदाय के संस्थापक कौन थे?",
+      "original_question_text_en": "Who was the founder of the Nishkalank sect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संत मावजी"
+        },
+        {
+          "key": "2",
+          "text": "दादूदयाल"
+        },
+        {
+          "key": "3",
+          "text": "जसनाथजी"
+        },
+        {
+          "key": "4",
+          "text": "रामचरणजी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sant Mavji"
+        },
+        {
+          "key": "2",
+          "text": "Dadu Dayal"
+        },
+        {
+          "key": "3",
+          "text": "Jas Nath Ji"
+        },
+        {
+          "key": "4",
+          "text": "Ram Charan Ji"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — संत मावजी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 145",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 145, मूल PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=31",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "निष्कलंक सम्प्रदाय का संबंध संत मावजी से माना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q146",
+      "concept_id": "catalog.rajasthan_folk_deities_centres",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान कला एवं संस्कृति",
+      "canonical_subtopic": "लोक देवता — पूजा स्थल एवं केन्द्र",
+      "question_number": 146,
+      "question_text_hi": "निम्नलिखित लोकदेवताओं और उनके पूजा-स्थलों में कौन-सा युग्म गलत सुमेलित है?",
+      "original_question_text_en": "Which of the following pairs of folk deities and their worship centres is incorrectly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हरभूजी — बैंगटी"
+        },
+        {
+          "key": "2",
+          "text": "मल्लीनाथजी — तिलवाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "तेजाजी/तल्लीनाथजी — पांचोटा"
+        },
+        {
+          "key": "4",
+          "text": "धन्नाजी — सिम्भूदड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Harbhuji — Bengti"
+        },
+        {
+          "key": "2",
+          "text": "Mallinathji — Tilwara"
+        },
+        {
+          "key": "3",
+          "text": "Tallinathji — Panchota"
+        },
+        {
+          "key": "4",
+          "text": "Dhannaji — Simbhudara"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — धन्नाजी — सिम्भूदड़ा",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 146",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 146, मूल PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=31",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अंतिम कुंजी विकल्प 4 को गलत युग्म बताती है। स्थान-नामों की वर्तनी और संबंधित लोकदेवता की पहचान को मूल प्रश्न-पृष्ठ पर पुनः जाँचना आवश्यक है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q148",
+      "concept_id": "catalog.rajasthan_folk_music_literature",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान कला एवं संस्कृति",
+      "canonical_subtopic": "संगीत साहित्य — रागकल्पद्रुम",
+      "question_number": 148,
+      "question_text_hi": "‘रागकल्पद्रुम’ ग्रंथ के रचयिता कौन हैं?",
+      "original_question_text_en": "Who is the author of the text 'Rag Kalpadrum'?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भावभट्ट"
+        },
+        {
+          "key": "2",
+          "text": "कृष्णानन्द व्यास"
+        },
+        {
+          "key": "3",
+          "text": "पुण्डरीक विट्ठल"
+        },
+        {
+          "key": "4",
+          "text": "हम्मीर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhavabhatta"
+        },
+        {
+          "key": "2",
+          "text": "Krishnanand Vyas"
+        },
+        {
+          "key": "3",
+          "text": "Pundarik Vitthala"
+        },
+        {
+          "key": "4",
+          "text": "Hammir"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कृष्णानन्द व्यास",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 148",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 148, मूल PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=31",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "RPSC अंतिम उत्तर-कुंजी विकल्प 2 (कृष्णानन्द व्यास) बताती है। रचना और लेखक की वर्तनी/ऐतिहासिक पहचान को स्वतंत्र स्रोत से सत्यापित करना चाहिए।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q149",
+      "concept_id": "catalog.rajasthan_folk_literature",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान कला एवं साहित्य",
+      "canonical_subtopic": "लोक साहित्य — परची/परचई",
+      "question_number": 149,
+      "question_text_hi": "राजस्थानी लोक साहित्य में ‘परची/परचई’ शब्द का अर्थ क्या है?",
+      "original_question_text_en": "In Rajasthani folk literature, what does the term 'Parchi/Parichayi' mean?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संतों का जीवन-चरित्र"
+        },
+        {
+          "key": "2",
+          "text": "वीरगाथा"
+        },
+        {
+          "key": "3",
+          "text": "वंशावली"
+        },
+        {
+          "key": "4",
+          "text": "लोकगीत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Life sketch/biography of saints"
+        },
+        {
+          "key": "2",
+          "text": "Heroic ballad"
+        },
+        {
+          "key": "3",
+          "text": "Genealogy"
+        },
+        {
+          "key": "4",
+          "text": "Folk song"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — संतों का जीवन-चरित्र",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 149",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 149, मूल PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=31",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "परची/परचई संतों के जीवन-वृत्त या जीवन-चरित्र से संबंधित साहित्यिक रचना को कहा जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q150",
+      "concept_id": "catalog.rajasthan_painting_artists",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "राजस्थान कला एवं संस्कृति",
+      "canonical_subtopic": "राजस्थानी चित्रकला — आदमकद व्यक्तिचित्र",
+      "question_number": 150,
+      "question_text_hi": "राजस्थान में आदमकद व्यक्तिचित्र बनाने के लिए कौन-सा चित्रकार प्रसिद्ध था?",
+      "original_question_text_en": "Which painter in Rajasthan was famous for making life-size portraits?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "निहालचंद"
+        },
+        {
+          "key": "2",
+          "text": "अमरसिंह"
+        },
+        {
+          "key": "3",
+          "text": "साहिबराम"
+        },
+        {
+          "key": "4",
+          "text": "कृपाराम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nihal Chand"
+        },
+        {
+          "key": "2",
+          "text": "Amar Singh"
+        },
+        {
+          "key": "3",
+          "text": "Sahib Ram"
+        },
+        {
+          "key": "4",
+          "text": "Kriparam"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — साहिबराम",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 31,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 150",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 150, मूल PDF पृष्ठ 31",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=31",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "साहिबराम जयपुर दरबार के प्रसिद्ध चित्रकार थे और आदमकद व्यक्तिचित्रों के लिए जाने जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    }
+  ]
+}

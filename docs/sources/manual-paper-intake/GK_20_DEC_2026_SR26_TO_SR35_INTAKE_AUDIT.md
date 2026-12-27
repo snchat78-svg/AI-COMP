@@ -1,5 +1,11 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-28 Q125–Q150 intake
+- Added 20 readable candidates Q125–Q128, Q130, Q132, Q134–Q138, Q141–Q146 and Q148–Q150 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr28_gk_q125_150_candidates.json`, with four Hindi/English options, official RPSC final-key option and Hindi explanation draft. Registered loader, pubspec and regression test.
+- Q129 is officially deleted. Q131, Q133, Q139 and Q140 were skipped because OCR damaged the stem/options; Q147 is held because the official key conflicts with commonly cited authorship and needs original-page verification. All skip reasons are in the asset and tracker.
+- Reconciled SR-28 tracker Q125–Q150 keys/deleted/candidate/skip statuses. New candidates remain review-only, no live DB write; original uploaded PDF page-image and independent subject QA pending.
+- SR-28 source-order intake Q61–Q150 is now represented by added review candidates, official-deleted exclusions and exact OCR/ambiguity skips. Next: reconcile SR-27 backlog and verify SR-26/SR-29/SR-30 tracker counts; do not mark the entire SR-26–SR-31 task complete until those passes finish.
+
 ## 2026-12-27 — SR-28 Q101–Q124 intake
 - Added seven readable candidates Q116 and Q119–Q124 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr28_gk_q101_124_candidates.json`, with four Hindi/English options, official RPSC final-key answer and Hindi explanation draft. Registered app loader/pubspec and regression test.
 - Q117–Q118 are officially deleted. Q101–Q115 skipped because mathematical, differential-equation, complex-analysis, special-function and integral expressions/options are corrupted in OCR; precise range/page and reason recorded.
