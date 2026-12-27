@@ -1,3 +1,17 @@
+## 2026-12-27 — SR-28 Statistics Q20–Q60 incremental intake
+
+- Started the Statistics section of SR-28 (RPSC Statistical Officer, 25-02-2024, booklet SOS-32). Added 33 Hindi review candidates: Q20–26/Q28–30 (10), Q31/Q32/Q34–Q39 (8), Q41/Q42/Q44–Q50 (9), and Q51/Q52/Q54/Q55/Q57/Q59 (6).
+- Topic mapping includes Statistics/Probability/Sampling/Inference/Experimental Design, plus SR-28 Q23 Sambal Gram Scheme under Rajasthan Economy → Planning & Development → State Planning.
+- Source/key status: RPSC official final key published 02-09-2024. Candidates carry Hindi stems/options/answers/explanations, source page references and existing canonical concepts; original PDF page-image visual QA and independent proofreading remain pending.
+- SR-28 exclusions/holds so far: Q27 (partial-correlation formula alternatives unreadable), Q33 (MGF expression unreadable), Q40 (officially deleted), Q43 (officially deleted), Q53 (expected runs formula options indistinguishable), Q56 (not deleted; factorial-formula options unreadable), Q58 (variance-estimator choices duplicated/inconsistent in OCR), Q60 (variance coefficient options broken across lines). No candidate generated for these numbers.
+- Assets are wired in pubspec + LocalPreviousPaperCandidates: `gk_20_dec_2026_sr28_statistics_q20_30_candidates.json` (10), `_q31_40_candidates.json` (8), `_q41_50_candidates.json` (9), `_q51_60_candidates.json` (6). Regression tests and tracker updates cover all four ranges. The global candidate-loader expectation increased from 3,059 to **3,092**.
+- All 33 new rows remain `NEEDS_REVIEW`, candidate-only and `live_database_write=false`; no verified-history/Quiz promotion or production database write.
+- The previous tracker interpretation that SR-28 Q56 was deleted was incorrect; Q56 is preserved as an OCR skip (official final key lists option 4). It is not added to the active app asset because its four formula options cannot be reconstructed with confidence.
+- Exact-head Flutter/backend validation and new APK artifact for these most recent SR-28 changes have not yet been verified; do not claim pass or APK availability.
+
+**EXACT NEXT ACTION:** continue SR-28 in question-number order from Q61–Q70. Reconcile each question stem, all four options and its source page against the raw PDF extraction and searchable secondary transcription; use the official final key for answer choice. Skip any unreadable formula/options and log the reason. After SR-28 is reconciled through Q150, continue SR-29 in the same GK → Indian GK → Hindi → English → Mathematics → Science priority order.
+
+---
 ## 2026-12-27 — SR-27 complete question-number reconciliation; Statistics and Mathematics imported
 
 - Completed SR-27 RPSC Assistant Statistical Officer (Agriculture Department) Exam-2024, 150-question number ledger. `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR27_QUESTION_TRACKER.csv` now has exactly 150 unique rows for Q1–Q150, no missing numbers and no duplicate question numbers.
