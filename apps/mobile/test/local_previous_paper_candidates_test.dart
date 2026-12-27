@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 3059 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3069 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3059));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3059));
+    expect(items, hasLength(3069));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3069));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3512,6 +3512,63 @@ void main() {
     expect(sr28.last.answerInHindi, 'विकल्प 1 — सूचना प्रौद्योगिकी एवं संचार विभाग');
   });
 
+
+  test('SR-28 Q20-Q30 loads ten readable candidates and keeps Q27 OCR formula skip', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr28 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-28-Q') &&
+            item.questionNumber >= 20 &&
+            item.questionNumber <= 30)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      20: 4, 21: 2, 22: 1, 23: 1, 24: 3,
+      25: 2, 26: 1, 28: 4, 29: 2, 30: 4,
+    };
+    expect(sr28, hasLength(10));
+    expect(sr28.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    expect(sr28.any((item) => item.questionNumber == 27), isFalse);
+    for (final item in sr28) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, inInclusiveRange(5, 7));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourceReference, contains('SR-28'));
+    }
+    final q23 = sr28.firstWhere((item) => item.questionNumber == 23);
+    expect(q23.subject, 'राजस्थान अर्थव्यवस्था');
+    expect(q23.topic, 'योजना एवं विकास');
+    expect(q23.conceptId, 'catalog.rajasthan_economy_planning_and_development_state_planning');
+    expect(q23.answerInHindi, 'विकल्प 1 — आर्थिक विकास');
+    expect(sr28.firstWhere((item) => item.questionNumber == 24).conceptId,
+        'catalog.indian_statistics_correlation_and_variance');
+    expect(sr28.firstWhere((item) => item.questionNumber == 25).answerInHindi,
+        'विकल्प 2 — Σdᵢ² अधिकतम होने पर');
+    expect(sr28.firstWhere((item) => item.questionNumber == 28).conceptId,
+        'catalog.indian_statistics_moments_skewness_dispersion');
+    expect(sr28.firstWhere((item) => item.questionNumber == 29).conceptId,
+        'catalog.indian_statistics_probability_distributions_and_random_variables');
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr28_statistics_q20_30_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 10);
+    expect(raw['source_question_count'], 11);
+    expect(raw['skipped_question_numbers'], <int>[27]);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+  });
 
   test('SR-29 Q1-Q10 are page-image matched Rajasthan GK candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
