@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 3077 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3086 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3077));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3077));
+    expect(items, hasLength(3086));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3086));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3617,6 +3617,62 @@ void main() {
     expect(raw['source_question_count'], 10);
     expect(raw['skipped_question_numbers'], <int>[33]);
     expect(raw['excluded_question_numbers'], <int>[40]);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+  });
+
+  test('SR-28 Statistics Q41-Q50 loads nine Hindi final-key candidates and excludes deleted Q43', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr28 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-28-Q') &&
+            item.questionNumber >= 41 &&
+            item.questionNumber <= 50)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      41: 1, 42: 1, 44: 4, 45: 1, 46: 3,
+      47: 2, 48: 3, 49: 2, 50: 2,
+    };
+    expect(sr28, hasLength(9));
+    expect(sr28.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    expect(sr28.any((item) => item.questionNumber == 43), isFalse);
+    for (final item in sr28) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.indian_statistics_'));
+      expect(item.pdfPage, inInclusiveRange(9, 11));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourceReference, contains('SR-28'));
+    }
+    expect(sr28.firstWhere((item) => item.questionNumber == 41).conceptId,
+        'catalog.indian_statistics_multivariate_analysis');
+    expect(sr28.firstWhere((item) => item.questionNumber == 42).conceptId,
+        'catalog.indian_statistics_probability_distributions_and_random_variables');
+    expect(sr28.firstWhere((item) => item.questionNumber == 44).conceptId,
+        'catalog.indian_statistics_sampling_theory');
+    expect(sr28.firstWhere((item) => item.questionNumber == 46).answerInHindi,
+        'विकल्प 3 — विशार्ट बंटन');
+    expect(sr28.firstWhere((item) => item.questionNumber == 48).conceptId,
+        'catalog.indian_statistics_hypothesis_testing');
+    expect(sr28.firstWhere((item) => item.questionNumber == 50).answerInHindi,
+        'विकल्प 2 — द्वितीय प्रकार की त्रुटि के आकार से');
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr28_statistics_q41_50_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 9);
+    expect(raw['source_question_count'], 10);
+    expect(raw['excluded_question_numbers'], <int>[43]);
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
     expect(raw['previous_year_paper_lane'],
