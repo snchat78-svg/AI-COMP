@@ -3727,8 +3727,8 @@ void main() {
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 6);
     expect(raw['source_question_count'], 10);
-    expect(raw['skipped_question_numbers'], <int>[53, 58, 60]);
-    expect(raw['excluded_question_numbers'], <int>[56]);
+    expect(raw['skipped_question_numbers'], <int>[53, 56, 58, 60]);
+    expect(raw['excluded_question_numbers'], isEmpty);
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
     expect(raw['previous_year_paper_lane'],
