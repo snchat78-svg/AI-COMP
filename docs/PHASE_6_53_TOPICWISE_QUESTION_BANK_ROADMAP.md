@@ -1,3 +1,12 @@
+## 2026-12-27 — Batch 18 official source-text corroboration
+
+- Official Finance Department Economic Review 2024-25 searchable text, printed p.71, confirms all five RGEO-URB city/urban-agglomeration values and identifies them as Census 2011. Supported page-image screenshot failed; all five remain NEEDS_REVIEW and visual/independent review gates are not passed.
+- The exact official source URL and printed-page/section locator are recorded in the candidate provenance and the Batch 18 study-note audit. No content promotion or live data changes.
+
+**NEXT:** retry supported page-image access for the official Economic Review printed p.71; do not clear RGEO-URB review status based on text extraction alone.
+
+---
+
 ## 2026-12-27 — Source-priority and official page-image gate correction
 
 - SR-30 Group-B remaining Rajasthan-GK OCR holds Q88–Q93/Q95 were retried against the official RPSC question-paper PDF URL `https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/6FFF087D-A7E3-4B0B-8562-4BF044952FFA.pdf`; supported PDF access failed. Official final-key choices are known, but complete question stems/options are not. Keep these rows held; no guessed import.
