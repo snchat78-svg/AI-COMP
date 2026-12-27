@@ -891,7 +891,6 @@ class LocalPreviousPaperCandidates {
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf',
       expectedCount: 6,
       expectedMaxQuestionNumber: 60,
-      excludedQuestionNumbers: const <int>{56},
       expectedQuestionNumbers: const <int>{51, 52, 54, 55, 57, 59},
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02',
     );
