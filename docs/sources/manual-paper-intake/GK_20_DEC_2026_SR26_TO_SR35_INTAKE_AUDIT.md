@@ -1,5 +1,12 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-28 Q61–Q80 source-order intake
+- Added 11 readable candidates Q64, Q66, Q67, Q70, Q72–Q75 and Q77–Q79 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr28_statistics_q61_80_candidates.json`, each with four Hindi/English options, official RPSC final-key option and Hindi explanation draft. Registered in app loader and `pubspec.yaml`; added regression test.
+- Q69 is confirmed officially deleted. Q61–Q63, Q65, Q68, Q71, Q76 and Q80 were skipped without guessing because factorial/exponential formulas, option order or formula alternatives are corrupted in current OCR; exact PDF page and reason are stored in the JSON and tracker.
+- Reconciled SR-28 tracker Q61–Q150 against RPSC final key: updated every final-key option; corrected deleted markers to Q69, Q95, Q117, Q118, Q129. Earlier wrong “deleted” labels for Q100, Q116 and Q128 were corrected because the official key has options 4, 2 and 2 respectively.
+- Source: RPSC official final answer key published 02-09-2024 (single-page PDF); original page-image screenshot attempt failed, so all items remain review-only. No live DB write.
+- Next SR-28 source-order queue starts Q81–Q100. Preserve question-number order, exclude only official-deleted questions, and skip unreadable options with precise page/reason. After finishing SR-28 Q61–Q150, reconcile SR-27 QA and earlier SR-26–SR-31 trackers.
+
 ## 2026-12-27 — SR-31 official final-key corrections
 - Rechecked the official RPSC final-key PDF against the uploaded OSF-32 booklet. Corrected Q77 to option 1 (Avidity), Q78 to option 1 (Vitamin A; options 3 and 4 are duplicate names for Riboflavin/B₂ and are explicitly quality-flagged), and Q104 to option 3 (146.23 lakh).
 - Patched the three candidate JSON records, the two regression-test expected-key maps, and SR-31 tracker key fields. All remain `NEEDS_REVIEW`; no live DB write or learner-verified publication.

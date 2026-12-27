@@ -3679,6 +3679,44 @@ void main() {
         'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
   });
 
+  test('SR-28 Q61-Q80 loads readable candidates and records official deletion/OCR skips', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-28-Q') &&
+      item.questionNumber >= 61 && item.questionNumber <= 80).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int,int>{64:1,66:3,67:2,70:3,72:3,73:2,74:1,75:3,77:1,78:2,79:4};
+    expect(rows, hasLength(11));
+    expect(rows.map((x) => x.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in rows) {
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, inInclusiveRange(14, 17));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-09-02');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr28_statistics_q61_80_candidates.json',
+    )) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 11);
+    expect(raw['source_question_count'], 20);
+    expect(raw['excluded_question_numbers'], <int>[69]);
+    expect(raw['skipped_question_numbers'], <int>[61, 62, 63, 65, 68, 71, 76, 80]);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+  });
+
+
   test('SR-28 Statistics Q51-Q60 loads six candidates and records deleted/unreadable exclusions', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr28 = items

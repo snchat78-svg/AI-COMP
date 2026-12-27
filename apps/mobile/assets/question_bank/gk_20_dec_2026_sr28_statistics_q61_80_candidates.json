@@ -1,0 +1,961 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-28 Q61-Q80: 11 readable candidates added (Q64,66,67,70,72-75,77-79). Q69 is officially deleted. Q61-63,65,68,71,76,80 skipped because formula/order/options are not recoverable from current OCR.",
+  "candidate_count": 11,
+  "source_question_count": 20,
+  "excluded_question_numbers": [
+    69
+  ],
+  "skipped_question_numbers": [
+    61,
+    62,
+    63,
+    65,
+    68,
+    71,
+    76,
+    80
+  ],
+  "skipped_questions": [
+    {
+      "question_number": 61,
+      "pdf_page": 14,
+      "reason": "The 2^k factorial-design layout and block-entry alternatives are corrupted in OCR; treatment labels cannot be reliably reconstructed."
+    },
+    {
+      "question_number": 62,
+      "pdf_page": 14,
+      "reason": "Quarterly-increment options are duplicated/garbled in OCR; the final-key option number alone is insufficient to reconstruct all options safely."
+    },
+    {
+      "question_number": 63,
+      "pdf_page": 14,
+      "reason": "The shifted exponential-curve expression and parameter/options are badly corrupted in OCR."
+    },
+    {
+      "question_number": 65,
+      "pdf_page": 14,
+      "reason": "The 2^3 factorial experiment error-degrees-of-freedom formula/options are not readable enough to reconstruct."
+    },
+    {
+      "question_number": 68,
+      "pdf_page": 15,
+      "reason": "Salary/CPI allowance calculation options are corrupted; no reliable four-option text."
+    },
+    {
+      "question_number": 71,
+      "pdf_page": 16,
+      "reason": "The life-table probability formula options are broken in OCR; full numbered choices cannot be safely restored."
+    },
+    {
+      "question_number": 76,
+      "pdf_page": 17,
+      "reason": "Census 2011 population-density ordering and option order are garbled; no confident four-option mapping."
+    },
+    {
+      "question_number": 80,
+      "pdf_page": 17,
+      "reason": "The livestock-census interval question's option labels are corrupted in OCR; do not guess the complete choice set."
+    }
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "Official RPSC final key used for answer options. Source page-image visual QA, independent proofreading and concept review remain pending. Official deleted question 69 is excluded; OCR failures are logged rather than guessed.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+    "secondary_question_reference": "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q064",
+      "concept_id": "catalog.indian_statistics_time_series",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं समय-श्रृंखला",
+      "canonical_subtopic": "उपनति विश्लेषण — प्रारंभिक वक्र चयन",
+      "question_number": 64,
+      "question_text_hi": "प्रारंभ में उपयुक्त उपनति वक्र का आकलन किस विधि से किया जा सकता है?",
+      "original_question_text_en": "The suitable trend curve can initially be estimated by which method?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ग्राफिकल विधि"
+        },
+        {
+          "key": "2",
+          "text": "चरांतर विधि"
+        },
+        {
+          "key": "3",
+          "text": "श्रृंखला आपेक्षिक विधि"
+        },
+        {
+          "key": "4",
+          "text": "न्यूनतम वर्ग विधि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Graphical method"
+        },
+        {
+          "key": "2",
+          "text": "Variate difference method"
+        },
+        {
+          "key": "3",
+          "text": "Link-relative method"
+        },
+        {
+          "key": "4",
+          "text": "Principle of least squares"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ग्राफिकल विधि",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 14,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 64",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 64, मूल PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=14",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "समय-श्रृंखला के प्रारंभिक अध्ययन में ग्राफिकल विधि से आँकड़ों का रुझान देखकर उपयुक्त उपनति वक्र का प्रारंभिक रूप चुना जा सकता है। बाद में अधिक औपचारिक आकलन के लिए न्यूनतम वर्ग जैसी विधियाँ अपनाई जाती हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q066",
+      "concept_id": "catalog.indian_statistics_index_numbers",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सूचकांक संख्या",
+      "canonical_subtopic": "भारित मूल्य सूचकांक — मार्शल–एजवर्थ",
+      "question_number": 66,
+      "question_text_hi": "कौन-सा सूचकांक आधार वर्ष और चालू वर्ष—दोनों की मात्राओं के अंकगणितीय माध्य को भार के रूप में उपयोग करता है?",
+      "original_question_text_en": "Which index number uses the arithmetic mean of the quantities of both the current year and base year as weights?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फिशर का आदर्श सूचकांक"
+        },
+        {
+          "key": "2",
+          "text": "लैस्पेयर्स सूचकांक"
+        },
+        {
+          "key": "3",
+          "text": "मार्शल–एजवर्थ सूचकांक"
+        },
+        {
+          "key": "4",
+          "text": "पाशे सूचकांक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fisher's ideal index"
+        },
+        {
+          "key": "2",
+          "text": "Laspeyres index"
+        },
+        {
+          "key": "3",
+          "text": "Marshall–Edgeworth index"
+        },
+        {
+          "key": "4",
+          "text": "Paasche index"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — मार्शल–एजवर्थ सूचकांक",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 15,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 66",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 66, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=15",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "मार्शल–एजवर्थ सूचकांक में आधार वर्ष और चालू वर्ष की मात्राओं के योग (q₀+q₁) को भार के रूप में लिया जाता है। यह दोनों वर्षों की मात्राओं को संयुक्त रूप से शामिल करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q067",
+      "concept_id": "catalog.indian_statistics_index_numbers",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सूचकांक संख्या",
+      "canonical_subtopic": "मूल्य सूचकांक — डॉर्बिश–बाउले सूचकांक",
+      "question_number": 67,
+      "question_text_hi": "डॉर्बिश–बाउले मूल्य सूचकांक का सूत्र किसके बराबर होता है?",
+      "original_question_text_en": "The Drobisch–Bowley price index formula is the:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लैस्पेयर्स और पाशे सूचकांकों का गुणोत्तर माध्य"
+        },
+        {
+          "key": "2",
+          "text": "लैस्पेयर्स और पाशे सूचकांकों का समान्तर माध्य"
+        },
+        {
+          "key": "3",
+          "text": "भारित गुणोत्तर माध्य"
+        },
+        {
+          "key": "4",
+          "text": "भारित समान्तर माध्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Geometric mean of Laspeyres and Paasche indices"
+        },
+        {
+          "key": "2",
+          "text": "Arithmetic mean of Laspeyres and Paasche indices"
+        },
+        {
+          "key": "3",
+          "text": "Weighted geometric mean"
+        },
+        {
+          "key": "4",
+          "text": "Weighted arithmetic mean"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लैस्पेयर्स और पाशे सूचकांकों का समान्तर माध्य",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 15,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 67",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 67, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=15",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "डॉर्बिश–बाउले सूचकांक, लैस्पेयर्स और पाशे मूल्य सूचकांकों का साधारण अंकगणितीय माध्य है: (P_L + P_P)/2।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q070",
+      "concept_id": "catalog.indian_statistics_demography",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "जनांकिकी",
+      "canonical_subtopic": "जनसंख्या संकेतक — जीवन सूचकांक",
+      "question_number": 70,
+      "question_text_hi": "एक वर्ष में होने वाले जन्मों और उसी वर्ष की कुल मौतों का अनुपात क्या कहलाता है?",
+      "original_question_text_en": "The ratio of births to the total deaths in a year is called:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उत्तरजीविता दर"
+        },
+        {
+          "key": "2",
+          "text": "पूर्ण प्रजनन सूचकांक"
+        },
+        {
+          "key": "3",
+          "text": "जीवन सूचकांक (Vital Index)"
+        },
+        {
+          "key": "4",
+          "text": "समष्टि मृत्यु दर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Survival rate"
+        },
+        {
+          "key": "2",
+          "text": "Total fertility index"
+        },
+        {
+          "key": "3",
+          "text": "Vital index"
+        },
+        {
+          "key": "4",
+          "text": "Population death rate"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जीवन सूचकांक (Vital Index)",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 70",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 70, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=16",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "जीवन सूचकांक (Vital Index) सामान्यतः प्रति 100 मौतों पर जन्मों की संख्या को दर्शाता है। यह जन्म और मृत्यु के अनुपात से जनसंख्या के प्राकृतिक परिवर्तन का संकेत देता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q072",
+      "concept_id": "catalog.indian_statistics_life_tables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "जनांकिकी एवं जीवन सारणी",
+      "canonical_subtopic": "संक्षिप्त जीवन सारणी — किंग विधि",
+      "question_number": 72,
+      "question_text_hi": "किंग की संक्षिप्त जीवन सारणियाँ किसकी गणना पर आधारित होती हैं?",
+      "original_question_text_en": "King's abridged life tables are based on the calculation of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल केन्द्रीय मृत्यु दर"
+        },
+        {
+          "key": "2",
+          "text": "आयु-अंतराल के केन्द्रीय आयु-बिंदु पर व्यक्तियों और मृतकों की संख्या"
+        },
+        {
+          "key": "3",
+          "text": "केन्द्रीय मृत्यु दर तथा केन्द्रीय आयु-बिंदु पर व्यक्तियों और मृतकों की संख्या—दोनों"
+        },
+        {
+          "key": "4",
+          "text": "इनमें से कोई नहीं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Central mortality rate only"
+        },
+        {
+          "key": "2",
+          "text": "Number of persons and deaths at the central age in the interval"
+        },
+        {
+          "key": "3",
+          "text": "Both central mortality rate and number of persons and deaths at the central age"
+        },
+        {
+          "key": "4",
+          "text": "Neither of these"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केन्द्रीय मृत्यु दर तथा केन्द्रीय आयु-बिंदु पर व्यक्तियों और मृतकों की संख्या—दोनों",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 72",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 72, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=16",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "किंग की संक्षिप्त जीवन सारणी में आयु-अंतराल के केन्द्रीय आयु-बिंदु पर जनसंख्या और मृत्यु-संख्या के साथ केन्द्रीय मृत्यु दर का उपयोग किया जाता है। इसलिए संयुक्त विकल्प 3 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q073",
+      "concept_id": "catalog.indian_statistics_demography",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "जनांकिकी",
+      "canonical_subtopic": "जनसंख्या वृद्धि — शुद्ध प्रजनन दर",
+      "question_number": 73,
+      "question_text_hi": "यदि शुद्ध प्रजनन दर (NRR) 1 से कम हो, तो यह किस स्थिति को दर्शाती है?",
+      "original_question_text_en": "The value of NRR below 1 is indicative of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जनसंख्या में वृद्धि"
+        },
+        {
+          "key": "2",
+          "text": "जनसंख्या में कमी"
+        },
+        {
+          "key": "3",
+          "text": "जनसंख्या का स्थिर रहना"
+        },
+        {
+          "key": "4",
+          "text": "जनसंख्या वृद्धि पर नियंत्रण मात्र"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Increase in population"
+        },
+        {
+          "key": "2",
+          "text": "Reduction in population"
+        },
+        {
+          "key": "3",
+          "text": "Constancy in population"
+        },
+        {
+          "key": "4",
+          "text": "Control of population growth"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जनसंख्या में कमी",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 73",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 73, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=16",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "NRR 1 से कम होने का अर्थ है कि वर्तमान पीढ़ी की प्रत्येक महिला के स्थान पर अगली पीढ़ी में औसतन एक से कम बेटियाँ होंगी। दीर्घकाल में इससे जनसंख्या घटने की प्रवृत्ति बनती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q074",
+      "concept_id": "catalog.indian_statistics_index_numbers",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सूचकांक संख्या",
+      "canonical_subtopic": "सूचकांक परीक्षण — समय एवं गुणक उत्क्रमण",
+      "question_number": 74,
+      "question_text_hi": "यदि लैस्पेयर्स मूल्य सूचकांक, पाशे मूल्य सूचकांक के बराबर हो, तो दोनों सूचकांक कौन-से परीक्षण संतुष्ट करते हैं?",
+      "original_question_text_en": "If Laspeyres' price index is equal to Paasche's price index, then both indices will satisfy which tests?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "समय उत्क्रमण तथा गुणक उत्क्रमण—दोनों परीक्षण"
+        },
+        {
+          "key": "2",
+          "text": "समय उत्क्रमण, पर गुणक उत्क्रमण नहीं"
+        },
+        {
+          "key": "3",
+          "text": "गुणक उत्क्रमण, पर समय उत्क्रमण नहीं"
+        },
+        {
+          "key": "4",
+          "text": "न तो समय उत्क्रमण, न ही गुणक उत्क्रमण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Both time-reversal and factor-reversal tests"
+        },
+        {
+          "key": "2",
+          "text": "Time-reversal but not factor-reversal test"
+        },
+        {
+          "key": "3",
+          "text": "Factor-reversal but not time-reversal test"
+        },
+        {
+          "key": "4",
+          "text": "Neither time-reversal nor factor-reversal test"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — समय उत्क्रमण तथा गुणक उत्क्रमण—दोनों परीक्षण",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 16,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 74",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 74, मूल PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=16",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "इस प्रश्न के लिए RPSC की अंतिम उत्तर-कुंजी विकल्प 1 निर्धारित करती है। यह सूत्र-आधारित कथन candidate review में रखा गया है; मूल प्रश्न-पृष्ठ की दृश्य जाँच और स्वतंत्र सांख्यिकीय सत्यापन अभी लंबित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q075",
+      "concept_id": "catalog.indian_statistics_census",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "जनांकिकी एवं जनगणना",
+      "canonical_subtopic": "भारत की जनगणना — संगठनात्मक नियंत्रण",
+      "question_number": 75,
+      "question_text_hi": "भारत में जनगणना संगठन किसके नियंत्रण में कार्य करता है?",
+      "original_question_text_en": "The Census Organisation in India works under the control of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केन्द्रीय सांख्यिकी कार्यालय (CSO)"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रीय नमूना सर्वेक्षण कार्यालय (NSSO)"
+        },
+        {
+          "key": "3",
+          "text": "भारत के महारजिस्ट्रार"
+        },
+        {
+          "key": "4",
+          "text": "योजना आयोग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Central Statistical Office (CSO)"
+        },
+        {
+          "key": "2",
+          "text": "National Sample Survey Office (NSSO)"
+        },
+        {
+          "key": "3",
+          "text": "Registrar General of India"
+        },
+        {
+          "key": "4",
+          "text": "Planning Commission"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — भारत के महारजिस्ट्रार",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 75",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 75, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=17",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "भारत में जनगणना का कार्य गृह मंत्रालय के अधीन भारत के महारजिस्ट्रार एवं जनगणना आयुक्त के कार्यालय द्वारा किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q077",
+      "concept_id": "catalog.indian_economics_demand_elasticity",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र",
+      "canonical_subtopic": "माँग की लोच — पूरक वस्तुओं की पार-मूल्य लोच",
+      "question_number": 77,
+      "question_text_hi": "यदि वस्तुएँ X और Y पूरक (complementary) हैं, तो उनकी पार-मूल्य माँग लोच कैसी होगी?",
+      "original_question_text_en": "If goods X and Y are complementary, the cross-price elasticity of demand will be:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ऋणात्मक"
+        },
+        {
+          "key": "2",
+          "text": "धनात्मक"
+        },
+        {
+          "key": "3",
+          "text": "शून्य"
+        },
+        {
+          "key": "4",
+          "text": "एक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Negative"
+        },
+        {
+          "key": "2",
+          "text": "Positive"
+        },
+        {
+          "key": "3",
+          "text": "Zero"
+        },
+        {
+          "key": "4",
+          "text": "One"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ऋणात्मक",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 77",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 77, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=17",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "पूरक वस्तुओं में एक वस्तु की कीमत बढ़ने पर दूसरी की माँग घटती है। इसलिए पार-मूल्य माँग लोच ऋणात्मक होती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q078",
+      "concept_id": "catalog.indian_economics_market_structures",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र",
+      "canonical_subtopic": "एकाधिकार — सीमांत आगम एवं सीमांत लागत",
+      "question_number": 78,
+      "question_text_hi": "यदि लाभ-अधिकतम करने वाला एकाधिकारी इस मात्रा का उत्पादन कर रहा है जहाँ सीमांत आगम, सीमांत लागत से अधिक है, तो क्या निष्कर्ष निकलेगा?",
+      "original_question_text_en": "If a profit-maximising monopolist is producing a quantity at which marginal revenue exceeds marginal cost, what can be concluded?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फर्म लाभ अधिकतम कर रही है"
+        },
+        {
+          "key": "2",
+          "text": "फर्म का उत्पादन लाभ-अधिकतम मात्रा से कम है"
+        },
+        {
+          "key": "3",
+          "text": "फर्म का उत्पादन लाभ-अधिकतम मात्रा से अधिक है"
+        },
+        {
+          "key": "4",
+          "text": "उत्पादन लाभ अधिकतम नहीं है, पर यह नहीं कहा जा सकता कि उत्पादन अधिक है या कम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The firm is maximising profit"
+        },
+        {
+          "key": "2",
+          "text": "The firm's output is smaller than the profit-maximising quantity"
+        },
+        {
+          "key": "3",
+          "text": "The firm's output is larger than the profit-maximising quantity"
+        },
+        {
+          "key": "4",
+          "text": "The firm is not maximising profit, but output may be too high or too low"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — फर्म का उत्पादन लाभ-अधिकतम मात्रा से कम है",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 78",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 78, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=17",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "यदि MR > MC है, तो एक अतिरिक्त इकाई के उत्पादन से अतिरिक्त आगम अतिरिक्त लागत से अधिक होगा। इसलिए लाभ बढ़ाने के लिए उत्पादन बढ़ाना चाहिए; वर्तमान उत्पादन लाभ-अधिकतम मात्रा से कम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q079",
+      "concept_id": "catalog.indian_economics_consumer_theory",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "अर्थशास्त्र",
+      "canonical_subtopic": "उपभोक्ता व्यवहार — पूर्ण स्थानापन्न वस्तुएँ",
+      "question_number": 79,
+      "question_text_hi": "यदि X और Y पूर्ण स्थानापन्न वस्तुएँ हैं, तो उदासीनता वक्र की निम्नलिखित में से कौन-सी मान्यता संतुष्ट नहीं होती?",
+      "original_question_text_en": "If goods X and Y are perfect substitutes, which assumption about indifference curves is not satisfied?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पूर्णता"
+        },
+        {
+          "key": "2",
+          "text": "संक्रमणशीलता"
+        },
+        {
+          "key": "3",
+          "text": "अधिक को कम से बेहतर मानना"
+        },
+        {
+          "key": "4",
+          "text": "घटती हुई प्रतिस्थापन की सीमांत दर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Completeness"
+        },
+        {
+          "key": "2",
+          "text": "Transitivity"
+        },
+        {
+          "key": "3",
+          "text": "More is preferred to less"
+        },
+        {
+          "key": "4",
+          "text": "Diminishing marginal rate of substitution"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — घटती हुई प्रतिस्थापन की सीमांत दर",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 17,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 79",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 79, मूल PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=17",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; OCR_AND_SECONDARY_TRANSCRIPTION_CROSS_CHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "पूर्ण स्थानापन्न वस्तुओं के लिए सीमांत प्रतिस्थापन दर स्थिर रहती है, घटती नहीं है। इसलिए घटती हुई MRS की मान्यता संतुष्ट नहीं होती।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    }
+  ]
+}
