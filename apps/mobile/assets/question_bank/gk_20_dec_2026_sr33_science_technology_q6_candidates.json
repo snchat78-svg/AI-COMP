@@ -1,0 +1,108 @@
+{
+  "source_manifest": {
+    "source_id": "SR-33",
+    "file_name": "33. gk.pdf",
+    "path": "docs/sources/33. gk.pdf",
+    "sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+    "pdf_pages": 16,
+    "total_questions": 120,
+    "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-05-21",
+    "paper_name": "G.K, G.S. & Civil Engg.",
+    "paper_code": "00",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+    "reference_page_url": "https://quizcurrent.com/question-papers/region/rajasthan-government-jobs/engineer/pdf/2712",
+    "page_visual_qa": "PENDING"
+  },
+  "candidate_count": 1,
+  "source_question_count": 1,
+  "exam_total_question_count": 120,
+  "review_status": "NEEDS_REVIEW",
+  "live_database_write": false,
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "deferred_question_numbers": [],
+  "skipped_question_numbers": [],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-33-Q006",
+      "concept_id": "catalog.indian_science_physical_chemical",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "भौतिक एवं रासायनिक विज्ञान",
+      "question_number": 6,
+      "question_text_hi": "विद्युत सर्किट में कैपेसिटर (संधारित्र) का मुख्य कार्य क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विद्युत आवेश को संग्रहित करना"
+        },
+        {
+          "key": "2",
+          "text": "विद्युत धारा का प्रवर्धन करना"
+        },
+        {
+          "key": "3",
+          "text": "प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में बदलना"
+        },
+        {
+          "key": "4",
+          "text": "वोल्टेज को नियंत्रित करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "To store electric charge"
+        },
+        {
+          "key": "2",
+          "text": "To amplify current"
+        },
+        {
+          "key": "3",
+          "text": "To convert alternating current (AC) into direct current (DC)"
+        },
+        {
+          "key": "4",
+          "text": "To regulate voltage"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — विद्युत आवेश को संग्रहित करना।",
+      "exam_name": "Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-05-21",
+      "paper_name": "G.K, G.S. & Civil Engg.",
+      "paper_code": "00",
+      "booklet_code": "Question booklet number unclear in source OCR; not inferred",
+      "language": "Hindi",
+      "pdf_page": 2,
+      "source_label": "SR-33 | Assistant Engineer DLB Civil 2022 — प्रश्न 6",
+      "source_reference": "SR-33 — Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022, GK/GS, प्रश्न 6, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=2",
+      "source_sha256": "b9c28f30aa46fb29d75397f261aacd492c54d1fb4c1c14c7fe2dc7277d65e8b7",
+      "reference_page_url": "https://quizcurrent.com/question-papers/region/rajasthan-government-jobs/engineer/pdf/2712",
+      "answer_key_label": "RPSC Official Final Answer Key published 20-06-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-06-20",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_IDENTITY_AND_SHA256; SECONDARY_QUESTION_PREVIEW_TRANSCRIPTION; RPSC_OFFICIAL_FINAL_ANSWER_KEY; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "explanation_hi": "संधारित्र में दो चालक प्लेटों पर समान परिमाण के विपरीत आवेश जमा होते हैं। इनके बीच बने विद्युत क्षेत्र में ऊर्जा संचित रहती है। इसलिए विद्युत परिपथ में कैपेसिटर का प्रमुख कार्य विद्युत आवेश/ऊर्जा को संग्रहित करना है; यह धारा का प्रवर्धन करने या AC को DC में बदलने वाला उपकरण नहीं है।",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_1_MATCHED; SECONDARY_TRANSCRIPTION_USED; ORIGINAL_PAGE_IMAGE_AND_INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "QUESTION_AND_FOUR_OPTIONS_TRANSCRIBED_FROM_SECONDARY_PREVIEW; HINDI_OPTIONS_TRANSLATED; ORIGINAL_PAGE_IMAGE_VISUAL_PROOFREAD_PENDING",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/6D36A888-E9F3-4625-A244-E627101F0633.pdf",
+        "https://quizcurrent.com/question-papers/region/rajasthan-government-jobs/engineer/pdf/2712"
+      ]
+    }
+  ]
+}
