@@ -1,3 +1,12 @@
+## 2026-12-27 — SR-28 Q56 status correction and Q51-Q60 intake detail
+
+- SR-28 Q51–Q60 candidate asset is integrated: **6 candidates** Q51, Q52, Q54, Q55, Q57, Q59. Q53, Q56, Q58 and Q60 are `SKIPPED_OCR_UNREADABLE`; Q56 is **not deleted** (RPSC final key lists option 4) but its factorial-expression options cannot be reconstructed with confidence. Q56 must not be marked as an official deletion.
+- Q56 correction is reflected in the asset, loader guard and regression test; tracker now marks it `SKIPPED_OCR_UNREADABLE`, preserves final-key option 4 and records why it was not imported. The global candidate expectation remains **3,092** (6 SR-28 candidates added in this range).
+- SR-28 question intake through Q60: 33 candidates total across Q20–Q60, with official deletions Q40/Q43 and OCR skips Q27/Q33/Q53/Q56/Q58/Q60. Q56 is an OCR skip, not a deletion.
+
+**EXACT NEXT ACTION:** continue SR-28 Q61–Q70 with verified question stems/options and official final-key choices. Do not manufacture formula options where the OCR/page transcription is uncertain.
+
+---
 ## 2026-12-27 — SR-28 Statistics Q20–Q60 incremental intake
 
 - Started the Statistics section of SR-28 (RPSC Statistical Officer, 25-02-2024, booklet SOS-32). Added 33 Hindi review candidates: Q20–26/Q28–30 (10), Q31/Q32/Q34–Q39 (8), Q41/Q42/Q44–Q50 (9), and Q51/Q52/Q54/Q55/Q57/Q59 (6).
