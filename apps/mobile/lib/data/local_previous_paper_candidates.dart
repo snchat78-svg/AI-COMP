@@ -1137,6 +1137,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
     );
 
+    final sr30OtherSectionRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr30_other_section_q58_79_candidates.json',
+      sourceId: 'SR-30',
+      examName: 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf',
+      expectedCount: 22,
+      expectedMaxQuestionNumber: 79,
+      expectedQuestionNumbers: const <int>{58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
+    );
+
     final sr30IndianWorldGkRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr30_indian_world_gk_q10_57_candidates.json',
       sourceId: 'SR-30',
@@ -2817,6 +2828,7 @@ class LocalPreviousPaperCandidates {
       ...sr30RajasthanGkFifthRows,
       ...sr30RajasthanGkSixthRows,
       ...sr30IndianWorldGkRows,
+      ...sr30OtherSectionRows,
       ...sr29IndianWorldGkRows,
       ...sr31IndianWorldGkRows,
       ...sr32IndianWorldGkRows,

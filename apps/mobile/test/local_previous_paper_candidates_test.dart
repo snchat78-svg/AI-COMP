@@ -4621,6 +4621,49 @@ void main() {
   });
 
 
+  test('SR-30 Q58-Q79 loads 22 bilingual Indian GK and Education Psychology review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-30-Q') &&
+      item.questionNumber >= 58 && item.questionNumber <= 79).toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedNumbers = <int>[58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79];
+    const expectedKeys = <int,int>{58:3, 59:3, 60:2, 61:2, 62:4, 63:1, 64:2, 65:4, 66:3, 67:2, 68:1, 69:4, 70:2, 71:1, 72:4, 73:4, 74:3, 75:1, 76:3, 77:2, 78:3, 79:3};
+    expect(rows, hasLength(22));
+    expect(rows.map((x) => x.questionNumber).toList(), expectedNumbers);
+    for (final item in rows) {
+      expect(item.examName, 'Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)');
+      expect(item.examDate, '2023-07-30');
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf'));
+      expect(item.sourceReference, startsWith('SR-30 — Sr. Teacher'));
+      expect(item.pdfPage, item.questionNumber == 58 ? 13 : isNull);
+    }
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr30_other_section_q58_79_candidates.json',
+    )) as Map<String,dynamic>;
+    expect(raw['candidate_count'], 22);
+    expect(raw['source_question_count'], 22);
+    expect(raw['exam_total_question_count'], 100);
+    expect(raw['deferred_question_numbers'], expectedNumbers);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+  });
+
+
   test('SR-29 Indian and World GK Q43-Q120 loads 30 final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr29Indian = items.where((item) =>

@@ -1,0 +1,1812 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-30 Q58-Q79: 22 additional bilingual (Hindi/English) review-only candidates. Q58 and Q61 map to Indian General Studies; Q59-Q60 and Q62-Q79 map to Education Psychology. Hindi answer and explanation drafts included; official RPSC final-key options cross-checked. Original repository PDF page-image QA remains pending except Q58 page reference already present in tracker.",
+  "candidate_count": 22,
+  "source_question_count": 22,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "note": "Do not mark verified or learner-ready yet. Original page images for Q59-Q79 need visual transcription QA; independently proofread Hindi translation, explanations and taxonomy mapping before promotion. These candidates were not previously present in the loader.",
+  "source_manifest": {
+    "source_id": "SR-30",
+    "file_name": "30. gk.pdf",
+    "sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+    "pdf_pages": 24,
+    "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+    "exam_date": "2023-07-30",
+    "booklet_code": "STB-22",
+    "paper_code": "OB",
+    "total_questions": 100,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q058",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "भारत की राजव्यवस्था एवं संविधान",
+      "canonical_subtopic": "राजनीतिक दल एवं श्रमिक संगठनों का संबंध",
+      "question_number": 58,
+      "question_text_hi": "निम्नलिखित में से कौन-सा विकल्प सही नहीं है?",
+      "question_text_en": "Which of the following option is not correct?",
+      "original_question_text_en": "Which of the following option is not correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारतीय कम्युनिस्ट पार्टी : अखिल भारतीय ट्रेड यूनियन कांग्रेस (AITUC)"
+        },
+        {
+          "key": "2",
+          "text": "भारतीय राष्ट्रीय कांग्रेस : इंडियन नेशनल ट्रेड यूनियन कांग्रेस (INTUC)"
+        },
+        {
+          "key": "3",
+          "text": "भारतीय जनता पार्टी : हिंद मजदूर सभा (HMS)"
+        },
+        {
+          "key": "4",
+          "text": "ऑल इंडिया फॉरवर्ड ब्लॉक : ट्रेड यूनियन कोऑर्डिनेशन सेंटर (TUCC)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Communist Party of India : AITUC"
+        },
+        {
+          "key": "2",
+          "text": "Indian National Congress : INTUC"
+        },
+        {
+          "key": "3",
+          "text": "Bharatiya Janata Party : HMS"
+        },
+        {
+          "key": "4",
+          "text": "All India Forward Bloc : TUCC"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — भारतीय जनता पार्टी : हिंद मजदूर सभा (HMS)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 58",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 58, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 3 है। भारतीय जनता पार्टी से संबद्ध प्रमुख श्रमिक संगठन भारतीय मजदूर संघ (BMS) है, जबकि हिंद मजदूर सभा (HMS) अलग श्रमिक संगठन है। AITUC का संबंध CPI, INTUC का कांग्रेस और TUCC का ऑल इंडिया फॉरवर्ड ब्लॉक से बताया जाता है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q059",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "स्वरूप एवं आधार",
+      "canonical_subtopic": "शिक्षा मनोविज्ञान की प्रकृति एवं विशेषताएँ",
+      "question_number": 59,
+      "question_text_hi": "शैक्षिक मनोविज्ञान एक सकारात्मक विज्ञान है। निम्नलिखित में से कौन-सा कथन इसकी इस प्रकृति के अनुरूप नहीं है?",
+      "question_text_en": "Educational Psychology is a positive science. Which one of the following statements is not appropriate for this nature of Educational Psychology?",
+      "original_question_text_en": "Educational Psychology is a positive science. Which one of the following statements is not appropriate for this nature of Educational Psychology?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह तथ्यों का अध्ययन वैसा ही करता है, जैसे वे हैं।"
+        },
+        {
+          "key": "2",
+          "text": "यह तथ्यों के कार्य करने के ढंग का अध्ययन करता है।"
+        },
+        {
+          "key": "3",
+          "text": "यह तथ्यों का अध्ययन वैसा करता है, जैसा उन्हें तार्किक और नैतिक रूप से होना चाहिए।"
+        },
+        {
+          "key": "4",
+          "text": "यह बाल-व्यवहार का अध्ययन वैसा ही करता है, जैसा वह है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It deals with facts as they are."
+        },
+        {
+          "key": "2",
+          "text": "It deals with facts as they operate."
+        },
+        {
+          "key": "3",
+          "text": "It deals with the facts logically and ethically as they ought to be."
+        },
+        {
+          "key": "4",
+          "text": "It deals with child behaviour as it is."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — यह तथ्यों का अध्ययन वैसा करता है, जैसा उन्हें तार्किक और नैतिक रूप से होना चाहिए।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 59",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 59, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 3 है। सकारात्मक विज्ञान तथ्यों का वर्णन करता है—वे जैसे हैं और जैसे कार्य करते हैं। तथ्यों को जैसा होना चाहिए, वैसा निर्धारित करना मानकात्मक दृष्टिकोण है, सकारात्मक विज्ञान का नहीं।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q060",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "शिक्षण-अधिगम प्रक्रिया",
+      "canonical_subtopic": "शैक्षिक मनोविज्ञान का क्षेत्र एवं भूमिका",
+      "question_number": 60,
+      "question_text_hi": "शैक्षिक मनोविज्ञान के संदर्भ में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following is not the correct statement in context of Educational Psychology?",
+      "original_question_text_en": "Which of the following is not the correct statement in context of Educational Psychology?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शैक्षिक मनोविज्ञान, शिक्षा के क्षेत्र में मनोविज्ञान के निष्कर्षों और सिद्धांतों का अनुप्रयोग है।"
+        },
+        {
+          "key": "2",
+          "text": "शैक्षिक मनोविज्ञान मनोविज्ञान की वह शाखा है जो केवल शिक्षण से संबंधित है।"
+        },
+        {
+          "key": "3",
+          "text": "यह शैक्षिक परिस्थितियों के मनोवैज्ञानिक पक्षों का अध्ययन करता है।"
+        },
+        {
+          "key": "4",
+          "text": "यह शैक्षिक विकास का व्यवस्थित अध्ययन है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Educational Psychology is the application of findings and theories of Psychology in the field of education."
+        },
+        {
+          "key": "2",
+          "text": "Educational Psychology is that branch of Psychology which deals with teaching only."
+        },
+        {
+          "key": "3",
+          "text": "Educational Psychology is the study of psychological aspects of educational situations."
+        },
+        {
+          "key": "4",
+          "text": "Educational Psychology is a systematic study of educational growth."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — शैक्षिक मनोविज्ञान मनोविज्ञान की वह शाखा है जो केवल शिक्षण से संबंधित है।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 60",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 60, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 2 है। शैक्षिक मनोविज्ञान केवल शिक्षण तक सीमित नहीं है; यह शिक्षार्थी, अधिगम, विकास, व्यक्तिगत भिन्नताओं, कक्षा-परिस्थिति और मूल्यांकन का भी अध्ययन करता है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q061",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "विश्व इतिहास एवं अंतरराष्ट्रीय घटनाक्रम",
+      "canonical_subtopic": "सोवियत संघ में ग्लासनोस्त एवं पेरेस्त्रोइका",
+      "question_number": 61,
+      "question_text_hi": "सोवियत संघ में ‘ग्लासनोस्त’ और ‘पेरेस्त्रोइका’ की प्रक्रियाएँ किसने शुरू की थीं?",
+      "question_text_en": "Who initiated the processes of ‘Glasnost’ and ‘Perestroika’ in the Soviet Union?",
+      "original_question_text_en": "Who initiated the processes of ‘Glasnost’ and ‘Perestroika’ in the Soviet Union?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लियोनिद ब्रेझनेव"
+        },
+        {
+          "key": "2",
+          "text": "मिखाइल गोर्बाचेव"
+        },
+        {
+          "key": "3",
+          "text": "बोरिस येल्तसिन"
+        },
+        {
+          "key": "4",
+          "text": "व्लादिमीर पुतिन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Leonid Brezhnev"
+        },
+        {
+          "key": "2",
+          "text": "Mikhail Gorbachev"
+        },
+        {
+          "key": "3",
+          "text": "Boris Yeltsin"
+        },
+        {
+          "key": "4",
+          "text": "Vladimir Putin"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मिखाइल गोर्बाचेव",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 61",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 61, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 2 है। मिखाइल गोर्बाचेव ने 1980 के दशक के मध्य में ‘ग्लासनोस्त’ (खुलापन) और ‘पेरेस्त्रोइका’ (पुनर्गठन) की नीतियाँ शुरू कीं। इन सुधारों का उद्देश्य सोवियत व्यवस्था में राजनीतिक और आर्थिक बदलाव लाना था।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q062",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "सामाजिक-सांस्कृतिक अधिगम सिद्धांत",
+      "question_number": 62,
+      "question_text_hi": "अनौपचारिक बातचीत और औपचारिक स्कूली शिक्षा—दोनों के माध्यम से वयस्क बच्चों को बताते हैं कि उनकी संस्कृति दुनिया को किस प्रकार समझती और उसके प्रति प्रतिक्रिया करती है। यह मान्यता विकास के किस सिद्धांत से संबंधित है?",
+      "question_text_en": "Through both informal conversations and formal schooling, adults convey to children the ways in which their culture interprets and responds to the world. This basic assumption is related to which one of the following development theory?",
+      "original_question_text_en": "Through both informal conversations and formal schooling, adults convey to children the ways in which their culture interprets and responds to the world. This basic assumption is related to which one of the following development theory?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उरी ब्रॉनफेनब्रेनर"
+        },
+        {
+          "key": "2",
+          "text": "एरिक एरिक्सन"
+        },
+        {
+          "key": "3",
+          "text": "जीन पियाजे"
+        },
+        {
+          "key": "4",
+          "text": "लेव वाइगोत्स्की"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Urie Bronfenbrenner"
+        },
+        {
+          "key": "2",
+          "text": "Erik Erikson"
+        },
+        {
+          "key": "3",
+          "text": "Jean Piaget"
+        },
+        {
+          "key": "4",
+          "text": "Lev Vygotsky"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लेव वाइगोत्स्की",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 62",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 62, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 4 है। लेव वाइगोत्स्की का सामाजिक-सांस्कृतिक सिद्धांत बताता है कि बच्चा सामाजिक सहभागिता, भाषा और संस्कृति के माध्यम से सीखता है। वयस्क बच्चे को सांस्कृतिक ज्ञान और सोचने के तरीके उपलब्ध कराते हैं।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q063",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "ब्रॉनफेनब्रेनर का पारिस्थितिक तंत्र सिद्धांत",
+      "question_number": 63,
+      "question_text_hi": "ब्रॉनफेनब्रेनर के विकास सिद्धांत के अनुसार, जिस परिवेश में बच्चा पर्याप्त समय बिताता है—जैसे परिवार, मित्र, विद्यालय और पड़ोस—उसे क्या कहा जाता है?",
+      "question_text_en": "According to Bronfenbrenner’s Theory of Development, setting in which a child spends considerable time, such as the student’s family, peers, school and neighbourhood, is called –",
+      "original_question_text_en": "According to Bronfenbrenner’s Theory of Development, setting in which a child spends considerable time, such as the student’s family, peers, school and neighbourhood, is called –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सूक्ष्म तंत्र (माइक्रोसिस्टम)"
+        },
+        {
+          "key": "2",
+          "text": "मध्यवर्ती तंत्र (मेसोसिस्टम)"
+        },
+        {
+          "key": "3",
+          "text": "व्यापक तंत्र (मैक्रोसिस्टम)"
+        },
+        {
+          "key": "4",
+          "text": "बाह्य तंत्र (एक्सोसिस्टम)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Microsystem"
+        },
+        {
+          "key": "2",
+          "text": "Mesosystem"
+        },
+        {
+          "key": "3",
+          "text": "Macrosystem"
+        },
+        {
+          "key": "4",
+          "text": "Exosystem"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सूक्ष्म तंत्र (माइक्रोसिस्टम)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 63",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 63, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 1 है। माइक्रोसिस्टम बच्चे का निकटतम परिवेश है, जिसमें परिवार, सहपाठी, विद्यालय और पड़ोस आते हैं। मेसोसिस्टम इन निकट परिवेशों के आपसी संबंधों को दर्शाता है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q064",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "विकास के सिद्धांत",
+      "question_number": 64,
+      "question_text_hi": "बच्चे का भाषा-विकास जन्म के समय सामान्य रुदन से शुरू होता है, फिर प्रतिक्रियाओं में भेद विकसित होता है और धीरे-धीरे वह अनेक शब्द सीखता है। यह उदाहरण विकास के किस सिद्धांत को दर्शाता है?",
+      "question_text_en": "Language development of the child begins from the birth cry as mass response, then differentiation starts and gradually the child acquires vocabulary of many words. Which principle is best reflected in the above example?",
+      "original_question_text_en": "Language development of the child begins from the birth cry as mass response, then differentiation starts and gradually the child acquires vocabulary of many words. Which principle is best reflected in the above example?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विकास आनुवंशिकता और वातावरण का परिणाम है।"
+        },
+        {
+          "key": "2",
+          "text": "विकास सामान्य से विशिष्ट की ओर बढ़ता है।"
+        },
+        {
+          "key": "3",
+          "text": "विकास पूर्वानुमेय होता है।"
+        },
+        {
+          "key": "4",
+          "text": "विकास एक वैयक्तिक प्रक्रिया है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Development is a product of heredity and environment."
+        },
+        {
+          "key": "2",
+          "text": "Development proceeds from the general to the specific."
+        },
+        {
+          "key": "3",
+          "text": "Development is predictable."
+        },
+        {
+          "key": "4",
+          "text": "Development is an individualized process."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — विकास सामान्य से विशिष्ट की ओर बढ़ता है।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 64",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 64, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 2 है। शिशु की शुरुआत सामान्य रुदन जैसी व्यापक प्रतिक्रिया से होती है। विकास के साथ प्रतिक्रियाएँ अलग-अलग और अधिक विशिष्ट होती जाती हैं, फिर शब्दों का प्रयोग विकसित होता है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q065",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "अधिगम को प्रभावित करने वाले कारक",
+      "question_number": 65,
+      "question_text_hi": "अधिगम के निर्धारक निम्नलिखित हैं: (a) अधिगम की प्रकृति, (b) अभिप्रेरणा का प्रभाव, (c) मानसिक तत्परता (सेट) का प्रभाव और (d) अभ्यास। सही विकल्प चुनिए।",
+      "question_text_en": "Determinants of learning are given below: (a) Nature of Learning (b) Effect of Motivation (c) Effect of Set (d) Practice. By using above determinants, find which option is correct in context of determinants of learning?",
+      "original_question_text_en": "Determinants of learning are given below: (a) Nature of Learning (b) Effect of Motivation (c) Effect of Set (d) Practice. By using above determinants, find which option is correct in context of determinants of learning?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (a) और (b)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (b) और (c)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (a), (b) और (c)"
+        },
+        {
+          "key": "4",
+          "text": "(a), (b), (c) और (d) सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a) & (b) only"
+        },
+        {
+          "key": "2",
+          "text": "(b) & (c) only"
+        },
+        {
+          "key": "3",
+          "text": "(a), (b) & (c) only"
+        },
+        {
+          "key": "4",
+          "text": "(a), (b), (c) & (d)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (a), (b), (c) और (d) सभी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 65",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 65, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 4 है। अधिगम की प्रकृति, प्रेरणा, मानसिक तत्परता और अभ्यास—चारों सीखने की गति और गुणवत्ता को प्रभावित करते हैं। किसी एक कारक को अलग करके अधिगम की पूरी प्रक्रिया नहीं समझी जा सकती।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q066",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "रचनावादी अधिगम",
+      "question_number": 66,
+      "question_text_hi": "रचनावादी अधिगम के लिए निम्नलिखित में से कौन-सी परिस्थितियाँ उपयुक्त हैं? (a) नया अधिगम पूर्वज्ञान पर आधारित हो, (b) सार्थक कार्य हों, (c) ज्ञान का सक्रिय निर्माण और अर्थ-निर्माण हो तथा (d) सामाजिक अंतःक्रिया को बढ़ावा मिले।",
+      "question_text_en": "Which of the following are appropriate conditions for constructivist learning? (a) New learning based on learner’s previous knowledge (b) To construct meaningful tasks (c) Active creation and interpretation of knowledge (d) Facilitation of social interaction. Select the correct code.",
+      "original_question_text_en": "Which of the following are appropriate conditions for constructivist learning? (a) New learning based on learner’s previous knowledge (b) To construct meaningful tasks (c) Active creation and interpretation of knowledge (d) Facilitation of social interaction. Select the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (a) और (d)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (a), (b) और (c)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (b), (c) और (d) सभी"
+        },
+        {
+          "key": "4",
+          "text": "केवल (b), (c) और (d)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a) and (d)"
+        },
+        {
+          "key": "2",
+          "text": "(a), (b) and (c)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (b), (c) and (d)"
+        },
+        {
+          "key": "4",
+          "text": "(b), (c) and (d)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (a), (b), (c) और (d) सभी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 66",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 66, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 3 है। रचनावाद में विद्यार्थी पूर्वज्ञान के आधार पर सक्रिय रूप से अर्थ और ज्ञान का निर्माण करता है। सार्थक गतिविधियाँ और सामाजिक संवाद इस प्रक्रिया को मजबूत करते हैं।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q067",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "व्यक्तित्व के गुण एवं वर्गीकरण",
+      "question_number": 67,
+      "question_text_hi": "अमित उपलब्धि प्राप्त करने के लिए अत्यधिक समर्पित है और यह व्यक्तित्व-गुण उसके पूरे जीवन में दिखाई देता है। ऑलपोर्ट के वर्गीकरण में इसे क्या कहते हैं?",
+      "question_text_en": "Mr. Amit is devoted to achievement and this trait of his personality pervades the whole life. According to Allport’s classification, this trait is called –",
+      "original_question_text_en": "Mr. Amit is devoted to achievement and this trait of his personality pervades the whole life. According to Allport’s classification, this trait is called –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केंद्रीय गुण"
+        },
+        {
+          "key": "2",
+          "text": "प्रधान/कार्डिनल गुण"
+        },
+        {
+          "key": "3",
+          "text": "द्वितीयक प्रवृत्ति"
+        },
+        {
+          "key": "4",
+          "text": "स्रोत गुण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Central"
+        },
+        {
+          "key": "2",
+          "text": "Cardinal"
+        },
+        {
+          "key": "3",
+          "text": "Secondary disposition"
+        },
+        {
+          "key": "4",
+          "text": "Source"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रधान/कार्डिनल गुण",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 67",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 67, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 2 है। ऑलपोर्ट के अनुसार कार्डिनल गुण इतना प्रभावशाली होता है कि वह व्यक्ति के अधिकांश व्यवहार और पूरे जीवन को दिशा देता है। केंद्रीय गुण सामान्य प्रमुख विशेषताएँ होते हैं, जबकि द्वितीयक गुण परिस्थितियों के अनुसार दिखते हैं।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q068",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "व्यक्तित्व एवं व्यक्तित्व मापन",
+      "question_number": 68,
+      "question_text_hi": "व्यक्तित्व-मापन की प्रक्षेपी तकनीकों की निम्नलिखित में से कौन-सी विशेषता नहीं है?",
+      "question_text_en": "Which one of the following is not a characteristic of projective techniques of personality assessment?",
+      "original_question_text_en": "Which one of the following is not a characteristic of projective techniques of personality assessment?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चेतन मन से ही प्रतिक्रिया प्राप्त होना"
+        },
+        {
+          "key": "2",
+          "text": "अस्पष्ट सामग्री का प्रयोग"
+        },
+        {
+          "key": "3",
+          "text": "प्रतिक्रियाओं की बहुआयामिता"
+        },
+        {
+          "key": "4",
+          "text": "प्रतिक्रिया देने की स्वतंत्रता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Response from the consciousness"
+        },
+        {
+          "key": "2",
+          "text": "Ambiguous material"
+        },
+        {
+          "key": "3",
+          "text": "Multidimensionality of responses"
+        },
+        {
+          "key": "4",
+          "text": "Freedom of responses"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चेतन मन से ही प्रतिक्रिया प्राप्त होना",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 68",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 68, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 1 है। प्रक्षेपी परीक्षण अस्पष्ट चित्रों या सामग्री के प्रति व्यक्ति की प्रतिक्रियाओं से अचेतन इच्छाओं और भावनाओं के संकेत समझने का प्रयास करते हैं। इसलिए प्रतिक्रिया केवल चेतन स्तर तक सीमित नहीं मानी जाती।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q069",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "समायोजन एवं व्यवहार",
+      "question_number": 69,
+      "question_text_hi": "पर्यावरण की माँगों के अनुसार व्यवहार करना क्या कहलाता है?",
+      "question_text_en": "Behaving according to environmental demand is called:",
+      "original_question_text_en": "Behaving according to environmental demand is called:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दबाव"
+        },
+        {
+          "key": "2",
+          "text": "विकल्प का चयन"
+        },
+        {
+          "key": "3",
+          "text": "अनुक्रिया"
+        },
+        {
+          "key": "4",
+          "text": "समायोजन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pressure"
+        },
+        {
+          "key": "2",
+          "text": "Selection of alternative"
+        },
+        {
+          "key": "3",
+          "text": "Response"
+        },
+        {
+          "key": "4",
+          "text": "Adjustment"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — समायोजन",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 69",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 69, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 4 है। समायोजन वह प्रक्रिया है जिसमें व्यक्ति अपनी आवश्यकताओं और आसपास के वातावरण की माँगों के बीच संतुलन बनाते हुए व्यवहार करता है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q070",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "बंडूरा का प्रेक्षणात्मक अधिगम",
+      "question_number": 70,
+      "question_text_hi": "प्रेक्षणात्मक अधिगम की प्रक्रिया का सही क्रम कौन-सा है?",
+      "question_text_en": "Correct sequence of observational learning process is –",
+      "original_question_text_en": "Correct sequence of observational learning process is –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धारण → पुनरुत्पादन → अभिप्रेरणा → ध्यान"
+        },
+        {
+          "key": "2",
+          "text": "ध्यान → धारण → पुनरुत्पादन → अभिप्रेरणा"
+        },
+        {
+          "key": "3",
+          "text": "अभिप्रेरणा → ध्यान → पुनरुत्पादन → धारण"
+        },
+        {
+          "key": "4",
+          "text": "ध्यान → पुनरुत्पादन → अभिप्रेरणा → धारण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Retentional → Production → Motivational → Attentional"
+        },
+        {
+          "key": "2",
+          "text": "Attentional → Retentional → Production → Motivational"
+        },
+        {
+          "key": "3",
+          "text": "Motivational → Attentional → Production → Retentional"
+        },
+        {
+          "key": "4",
+          "text": "Attentional → Production → Motivational → Retentional"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ध्यान → धारण → पुनरुत्पादन → अभिप्रेरणा",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 70",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 70, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 2 है। बंडूरा के अनुसार पहले व्यक्ति मॉडल पर ध्यान देता है, फिर व्यवहार को स्मृति में धारण करता है, उसके बाद उसका पुनरुत्पादन करता है और अंत में उसे दोहराने की प्रेरणा प्राप्त होती है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q071",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "बहु-बुद्धि सिद्धांत",
+      "question_number": 71,
+      "question_text_hi": "गार्डनर के बहु-बुद्धि सिद्धांत का निम्नलिखित में से कौन-सा प्रकार नहीं है?",
+      "question_text_en": "Which of the following is not the type of Gardner’s Multiple Intelligence Theory?",
+      "original_question_text_en": "Which of the following is not the type of Gardner’s Multiple Intelligence Theory?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रवाही बुद्धि"
+        },
+        {
+          "key": "2",
+          "text": "तार्किक-गणितीय बुद्धि"
+        },
+        {
+          "key": "3",
+          "text": "भाषिक बुद्धि"
+        },
+        {
+          "key": "4",
+          "text": "संगीतात्मक बुद्धि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fluid Intelligence"
+        },
+        {
+          "key": "2",
+          "text": "Logical-Mathematical Intelligence"
+        },
+        {
+          "key": "3",
+          "text": "Linguistic Intelligence"
+        },
+        {
+          "key": "4",
+          "text": "Musical Intelligence"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — प्रवाही बुद्धि",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 71",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 71, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 1 है। प्रवाही बुद्धि कैटेल के तरल एवं स्फटिकीकृत बुद्धि के वर्गीकरण से संबंधित है। गार्डनर के बहु-बुद्धि सिद्धांत में भाषिक, तार्किक-गणितीय और संगीतात्मक बुद्धि शामिल हैं।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q072",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "सृजनात्मकता",
+      "canonical_subtopic": "बाकर मेहदी का सृजनात्मक चिंतन परीक्षण",
+      "question_number": 72,
+      "question_text_hi": "बाकर मेहदी का सृजनात्मकता परीक्षण किन उप-परीक्षणों से मिलकर बना है?",
+      "question_text_en": "Baqer Mehdi’s creativity test consists –",
+      "original_question_text_en": "Baqer Mehdi’s creativity test consists –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तीन मौखिक और तीन अमौखिक उप-परीक्षण"
+        },
+        {
+          "key": "2",
+          "text": "तीन मौखिक और चार अमौखिक उप-परीक्षण"
+        },
+        {
+          "key": "3",
+          "text": "चार मौखिक और चार अमौखिक उप-परीक्षण"
+        },
+        {
+          "key": "4",
+          "text": "चार मौखिक और तीन अमौखिक उप-परीक्षण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Three verbal and three non-verbal sub-tests"
+        },
+        {
+          "key": "2",
+          "text": "Three verbal and four non-verbal sub-tests"
+        },
+        {
+          "key": "3",
+          "text": "Four verbal and four non-verbal sub-tests"
+        },
+        {
+          "key": "4",
+          "text": "Four verbal and three non-verbal sub-tests"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — चार मौखिक और तीन अमौखिक उप-परीक्षण",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 72",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 72, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 4 है। बाकर मेहदी के सृजनात्मक चिंतन परीक्षण में चार मौखिक और तीन अमौखिक उप-परीक्षण बताए जाते हैं, अर्थात कुल सात उप-परीक्षण।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q073",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "जैवजन्य एवं मनोजन्य अभिप्रेरक",
+      "question_number": 73,
+      "question_text_hi": "निम्नलिखित में से कौन-सा जैवजन्य (Biogenic) अभिप्रेरक नहीं है?",
+      "question_text_en": "Which of the following is not the Biogenic motive?",
+      "original_question_text_en": "Which of the following is not the Biogenic motive?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भूख की प्रेरणा"
+        },
+        {
+          "key": "2",
+          "text": "प्यास की प्रेरणा"
+        },
+        {
+          "key": "3",
+          "text": "यौन प्रेरणा"
+        },
+        {
+          "key": "4",
+          "text": "जिज्ञासा की प्रेरणा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hunger Drive"
+        },
+        {
+          "key": "2",
+          "text": "Thirst Drive"
+        },
+        {
+          "key": "3",
+          "text": "Sexual Drive"
+        },
+        {
+          "key": "4",
+          "text": "Curiosity Drive"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जिज्ञासा की प्रेरणा",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 73",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 73, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 4 है। भूख, प्यास और यौन प्रेरणा शरीर की जैविक आवश्यकताओं से जुड़ी हैं। जिज्ञासा एक मनोवैज्ञानिक/अन्वेषणात्मक प्रेरक है, इसलिए इसे जैवजन्य प्रेरक नहीं माना जाता।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q074",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "मैस्लो का आवश्यकता पदानुक्रम",
+      "question_number": 74,
+      "question_text_hi": "मैस्लो के सिद्धांत में सर्वोच्च आवश्यकता कौन-सी मानी गई है?",
+      "question_text_en": "The highest need assumed in Maslow’s theory:",
+      "original_question_text_en": "The highest need assumed in Maslow’s theory:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आत्म-सम्मान"
+        },
+        {
+          "key": "2",
+          "text": "संज्ञानात्मक आवश्यकता"
+        },
+        {
+          "key": "3",
+          "text": "आत्म-साक्षात्कार"
+        },
+        {
+          "key": "4",
+          "text": "अपनत्व/संबद्धता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Esteem"
+        },
+        {
+          "key": "2",
+          "text": "Cognitive"
+        },
+        {
+          "key": "3",
+          "text": "Self-actualization"
+        },
+        {
+          "key": "4",
+          "text": "Belongingness"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — आत्म-साक्षात्कार",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 74",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 74, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 3 है। मैस्लो के आवश्यकता पदानुक्रम में आत्म-साक्षात्कार सर्वोच्च स्तर है, जिसमें व्यक्ति अपनी क्षमताओं और संभावनाओं को पूर्ण रूप से विकसित करने का प्रयास करता है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q075",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "थॉर्नडाइक का बहु-कारक सिद्धांत",
+      "question_number": 75,
+      "question_text_hi": "थॉर्नडाइक के बहु-कारक सिद्धांत के अनुसार, व्यक्ति जिस कठिनाई-स्तर के कार्य को हल कर सकता है, उस विशेषता को क्या कहा जाता है?",
+      "question_text_en": "According to Multifactor Theory of Thorndike, an attribute refers to the difficulty of a task that can be solved by an individual is called –",
+      "original_question_text_en": "According to Multifactor Theory of Thorndike, an attribute refers to the difficulty of a task that can be solved by an individual is called –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्तर (Level)"
+        },
+        {
+          "key": "2",
+          "text": "परास (Range)"
+        },
+        {
+          "key": "3",
+          "text": "क्षेत्र (Area)"
+        },
+        {
+          "key": "4",
+          "text": "गति (Speed)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Level"
+        },
+        {
+          "key": "2",
+          "text": "Range"
+        },
+        {
+          "key": "3",
+          "text": "Area"
+        },
+        {
+          "key": "4",
+          "text": "Speed"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — स्तर (Level)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 75",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 75, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 1 है। थॉर्नडाइक के वर्गीकरण में ‘स्तर’ उस कठिनाई-स्तर को दर्शाता है जिस तक व्यक्ति कार्य हल कर सकता है। परास, क्षेत्र और गति अलग-अलग मापन-पहलुओं को दर्शाते हैं।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q076",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "प्रतिभाशाली बालक एवं उनकी विशेषताएँ",
+      "question_number": 76,
+      "question_text_hi": "निम्नलिखित में से कौन-सी विशेषता प्रतिभाशाली बच्चों पर लागू नहीं होती?",
+      "question_text_en": "Which one of the following characteristics is not applicable on gifted children?",
+      "original_question_text_en": "Which one of the following characteristics is not applicable on gifted children?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अल्पायु में उन्नत विकास (Precocity)"
+        },
+        {
+          "key": "2",
+          "text": "अपनी अलग गति और तरीके से सीखना"
+        },
+        {
+          "key": "3",
+          "text": "अज्ञानता"
+        },
+        {
+          "key": "4",
+          "text": "किसी विषय में महारत प्राप्त करने की प्रबल इच्छा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Precocity"
+        },
+        {
+          "key": "2",
+          "text": "Marching to their own drummer"
+        },
+        {
+          "key": "3",
+          "text": "Ignorance"
+        },
+        {
+          "key": "4",
+          "text": "A passion to master"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अज्ञानता",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 76",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 76, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 3 है। प्रतिभाशाली बच्चों में शीघ्र विकसित क्षमताएँ, स्वतंत्र ढंग से सीखने की प्रवृत्ति और किसी क्षेत्र में दक्षता पाने की तीव्र रुचि हो सकती है। अज्ञानता को उनकी विशिष्ट पहचान नहीं माना जाता।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q077",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "अभिवृत्ति के घटक",
+      "question_number": 77,
+      "question_text_hi": "लोग किसी उम्मीदवार की नीतियों के बारे में अपने विश्वासों से अधिक इस बात के आधार पर मतदान करते हैं कि वे उस उम्मीदवार के प्रति कैसा महसूस करते हैं। यह अभिवृत्ति का कौन-सा घटक है?",
+      "question_text_en": "People usually vote caring more about how they feel about a candidate than their beliefs about his/her specific policies. This component of attitude is –",
+      "original_question_text_en": "People usually vote caring more about how they feel about a candidate than their beliefs about his/her specific policies. This component of attitude is –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "संज्ञानात्मक"
+        },
+        {
+          "key": "2",
+          "text": "भावात्मक"
+        },
+        {
+          "key": "3",
+          "text": "व्यवहारात्मक"
+        },
+        {
+          "key": "4",
+          "text": "सामाजिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cognitive"
+        },
+        {
+          "key": "2",
+          "text": "Affective"
+        },
+        {
+          "key": "3",
+          "text": "Behavioural"
+        },
+        {
+          "key": "4",
+          "text": "Social"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भावात्मक",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 77",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 77, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 2 है। अभिवृत्ति का भावात्मक घटक किसी व्यक्ति या वस्तु के प्रति भावना और भावनात्मक प्रतिक्रिया को दर्शाता है। संज्ञानात्मक घटक विचारों/विश्वासों और व्यवहारात्मक घटक कार्य करने की प्रवृत्ति से जुड़ा है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q078",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "स्व-अवधारणा के प्रकार",
+      "question_number": 78,
+      "question_text_hi": "दूसरे लोगों के साथ अपने संबंधों के आधार पर स्वयं को परिभाषित करना और यह मानना कि अपना व्यवहार दूसरों के विचारों, भावनाओं और कार्यों से प्रभावित होता है—स्व-अवधारणा का यह दृष्टिकोण क्या कहलाता है?",
+      "question_text_en": "A way of defining oneself in terms of one’s relationships to other people and recognising that one’s behaviour is often determined by the thoughts, feelings and actions of others, this view of self-concept is –",
+      "original_question_text_en": "A way of defining oneself in terms of one’s relationships to other people and recognising that one’s behaviour is often determined by the thoughts, feelings and actions of others, this view of self-concept is –",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "व्यक्तिवादी"
+        },
+        {
+          "key": "2",
+          "text": "स्वतंत्र"
+        },
+        {
+          "key": "3",
+          "text": "परस्पर-निर्भर"
+        },
+        {
+          "key": "4",
+          "text": "भावनात्मक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Individualistic"
+        },
+        {
+          "key": "2",
+          "text": "Independent"
+        },
+        {
+          "key": "3",
+          "text": "Interdependent"
+        },
+        {
+          "key": "4",
+          "text": "Emotional"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — परस्पर-निर्भर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 78",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 78, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 3 है। परस्पर-निर्भर स्व-अवधारणा में व्यक्ति स्वयं को अपने सामाजिक संबंधों के संदर्भ में समझता है। इसके विपरीत स्वतंत्र स्व-अवधारणा व्यक्ति को दूसरों से अलग, स्वतंत्र इकाई के रूप में देखती है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-30-Q079",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "मंद गति से सीखने वाले विद्यार्थी",
+      "question_number": 79,
+      "question_text_hi": "नई शिक्षण-सामग्री को छोटे और सरल चरणों में प्रस्तुत करना तथा उसे विद्यार्थी के पूर्वज्ञान से जोड़ना—यह रणनीति किसके लिए सबसे उपयुक्त है?",
+      "question_text_en": "Student should introduce new material in small, easy steps, relating it to what he/she already knows. This teaching strategy is most appropriate for which one of the following?",
+      "original_question_text_en": "Student should introduce new material in small, easy steps, relating it to what he/she already knows. This teaching strategy is most appropriate for which one of the following?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सृजनात्मक विद्यार्थी"
+        },
+        {
+          "key": "2",
+          "text": "प्रतिभाशाली विद्यार्थी"
+        },
+        {
+          "key": "3",
+          "text": "मंद गति से सीखने वाला विद्यार्थी"
+        },
+        {
+          "key": "4",
+          "text": "अपराधी प्रवृत्ति वाला बालक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Creative student"
+        },
+        {
+          "key": "2",
+          "text": "Gifted student"
+        },
+        {
+          "key": "3",
+          "text": "Slow learner"
+        },
+        {
+          "key": "4",
+          "text": "Delinquent child"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — मंद गति से सीखने वाला विद्यार्थी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B)",
+      "exam_year": 2022,
+      "exam_date": "2023-07-30",
+      "paper_name": "General Knowledge (Paper-I, Group B)",
+      "paper_code": "OB",
+      "booklet_code": "STB-22",
+      "language": "Hindi",
+      "source_sha256": "6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c",
+      "answer_key_label": "RPSC Official Final Answer Key — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Group-B, published 29-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; PUBLISHED_PAPER_TRANSCRIPTION_CROSSCHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ENGLISH_PAPER_TRANSCRIPTION_CHECKED_AND_HINDI_TRANSLATION_DRAFTED; ORIGINAL_REPOSITORY_PDF_PAGE_IMAGE_VERIFICATION_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_AND_EXPLANATION_INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": null,
+      "source_label": "SR-30 | Senior Teacher Paper-I Group-B — प्रश्न 79",
+      "source_reference": "SR-30 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022 — General Knowledge (Paper-I, Group B), STB-22, प्रश्न 79, PDF पृष्ठ सत्यापन लंबित",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_CONCEPT; SUBTOPIC_REVIEW_PENDING",
+      "explanation_hi": "सही उत्तर विकल्प 3 है। मंद गति से सीखने वाले विद्यार्थियों के लिए विषय-वस्तु को छोटे, क्रमिक चरणों में पढ़ाना और पूर्वज्ञान से जोड़ना उपयोगी होता है। पुनरावृत्ति, अभ्यास और व्यक्तिगत सहायता से समझ बेहतर होती है।",
+      "supporting_source_urls": [
+        "https://topkaro.com/rpsc/senior-teacher/previous-year-papers/2022-group-b",
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/CB023630-267E-42B4-A3B4-84AC5F87CC20.pdf"
+      ]
+    }
+  ]
+}

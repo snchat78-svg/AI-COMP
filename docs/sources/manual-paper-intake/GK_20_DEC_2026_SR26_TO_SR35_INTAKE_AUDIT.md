@@ -1,5 +1,12 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-30 Q58–Q79 additional paper-section intake
+- Added 22 review-only candidates in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_other_section_q58_79_candidates.json`: Q58 (Indian polity/trade-union mapping), Q61 (world-history/current-affairs mapping), and Q59–Q60/Q62–Q79 (Education Psychology). Each has four Hindi/English options, RPSC official final-key option, Hindi answer and explanation draft.
+- Added the asset to `pubspec.yaml` and `LocalPreviousPaperCandidates`; added a regression test for the 22 question numbers and key options. Updated SR-30 tracker Q58–Q79 to `CANDIDATE_ADDED` / `NEEDS_REVIEW`.
+- Source: repository paper `docs/sources/30. gk.pdf` (SHA-256 `6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c`), RPSC official final key (29-02-2024). The independent published transcription was used to capture question text. **Original PDF page-image QA is still pending for Q59–Q79**; only Q58 retains the page 13 location already in the tracker. This is review-only, not learner-published and not live-database written.
+- Q58–Q79 are now accounted for in the local candidate loader; next SR-30 content gap is none from the currently tracked 100 question numbers other than previously logged unreadable/deleted entries. The next work should resume the exact unfinished SR-26–SR-31 paper queue: SR-28 Statistics Q61–Q150 (exclude official deletions and previously added candidates), then SR-31 Food Safety Officer concerned-subject Q29–Q150 (exclude official deletions/confirmed unreadable items). SR-27 still needs its 8 review-status rows and original-page QA reconciled before any claim of full completion.
+- Do not promote these records until page-image transcription, Hindi explanations, and concept mappings have been independently proofread.
+
 - Source `docs/sources/30. gk.pdf`, SHA-256 `6799174efaa1111b1f5472e657ea611269f0425b3ad145f199004582b393564c`, Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam 2022, GK Paper-I Group-B, booklet STB-22, paper OB.
 - Added 13 review-only questions Q80–Q87/Q96–Q100 to `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json`. All 13 have four Hindi/English options, Hindi answer/explanation, RPSC official final-key option, current canonical concept and source page/hash.
 - Correction to earlier tracker state: RPSC final-key Q94 is deleted; Q100 is **valid, option 2 (सलहदी तंवर)**. Do not mark Q100 deleted.
