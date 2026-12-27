@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2779 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2821 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2820));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2820));
+    expect(items, hasLength(2821));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2821));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3963,6 +3963,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr31Indian = items.where((item) =>
       item.candidateId.startsWith('GK20DEC26-SR-31-Q') &&
+      item.questionNumber != 6 &&
       (item.conceptId.startsWith('catalog.indian_') ||
        item.conceptId.startsWith('catalog.international_'))).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
@@ -4095,6 +4096,35 @@ void main() {
   });
 
 
+
+  test('SR-33 Science and Technology Q6 loads a Hindi capacitor candidate with final-key answer', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr33Science = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-33-Q') &&
+      item.questionNumber == 6).toList();
+
+    expect(sr33Science, hasLength(1));
+    final item = sr33Science.single;
+    expect(item.subject, 'भारत सामान्य अध्ययन');
+    expect(item.topic, 'विज्ञान एवं प्रौद्योगिकी');
+    expect(item.subtopic, 'भौतिक एवं रासायनिक विज्ञान');
+    expect(item.conceptId, 'catalog.indian_science_physical_chemical');
+    expect(item.questionTextHindi, contains('कैपेसिटर'));
+    expect(item.optionsHindi, hasLength(4));
+    expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+    expect(item.optionsEnglish, hasLength(4));
+    expect(item.modelKeyOptionNumber, 1);
+    expect(item.answerInHindi, 'विकल्प 1 — विद्युत आवेश को संग्रहित करना।');
+    expect(item.explanationHindi, contains('विद्युत क्षेत्र'));
+    expect(item.pdfPage, 2);
+    expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-06-20');
+    expect(item.answerReviewFlag, 'ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING');
+    expect(item.reviewStatus, 'NEEDS_REVIEW');
+    expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+    expect(item.liveDatabaseWrite, isFalse);
+    expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=2'));
+    expect(item.sourceReference, startsWith('SR-33 — Assistant Engineer'));
+  });
 
   test('SR-34 Indian and World GK Q29-Q56 loads 25 Hindi final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
