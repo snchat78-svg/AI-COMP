@@ -1187,22 +1187,22 @@ class _TopicQuestionBankDetailScreenState
             if (item.answerReviewFlag.isNotEmpty) ...[
               const SizedBox(height: 5),
               Text(
-                item.answerReviewFlag,
+                'समीक्षा टिप्पणी: ${item.answerReviewFlag}',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
-            ] else if (item.answerInHindi.isNotEmpty) ...[
+            ],
+            if (item.answerInHindi.isNotEmpty) ...[
               const SizedBox(height: 5),
               Text(
-                'उत्तर/व्याख्या: ${item.answerInHindi}',
+                'उत्तर: ${item.answerInHindi}',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
             if (item.explanationHindi != null &&
-                item.explanationHindi!.isNotEmpty &&
-                item.answerReviewFlag.isEmpty) ...[
+                item.explanationHindi!.isNotEmpty) ...[
               const SizedBox(height: 5),
               Text(
-                item.explanationHindi!,
+                'व्याख्या: ${item.explanationHindi!}',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
