@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2981 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2991 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2981));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2981));
+    expect(items, hasLength(2991));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2991));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -2987,6 +2987,61 @@ void main() {
         'catalog.indian_statistics_time_series_analysis');
     final raw = jsonDecode(await rootBundle.loadString(
       'assets/question_bank/gk_20_dec_2026_sr27_statistics_q61_70_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 10);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+  });
+
+  test('SR-27 Statistics Q71-Q80 loads ten Hindi final-key candidates with explanations', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-27-Q') &&
+            item.questionNumber >= 71 &&
+            item.questionNumber <= 80)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      71: 2, 72: 3, 73: 4, 74: 1, 75: 4,
+      76: 4, 77: 1, 78: 4, 79: 3, 80: 4,
+    };
+    expect(sr27, hasLength(10));
+    expect(sr27.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr27) {
+      expect(item.subject, 'भारत सामान्य अध्ययन');
+      expect(item.topic, 'सांख्यिकी एवं मात्रात्मक विश्लेषण');
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.indian_statistics_'));
+      expect(item.pdfPage, inInclusiveRange(15, 17));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.answerReviewFlag,
+          'ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourceReference, contains('SR-27'));
+    }
+    expect(sr27.firstWhere((item) => item.questionNumber == 71).conceptId,
+        'catalog.indian_statistics_probability_distributions_and_random_variables');
+    expect(sr27.firstWhere((item) => item.questionNumber == 73).conceptId,
+        'catalog.indian_statistics_anova_and_experimental_design');
+    expect(sr27.firstWhere((item) => item.questionNumber == 75).conceptId,
+        'catalog.indian_statistics_multivariate_analysis');
+    expect(sr27.firstWhere((item) => item.questionNumber == 78).conceptId,
+        'catalog.indian_statistics_sampling_theory');
+    expect(sr27.firstWhere((item) => item.questionNumber == 80).conceptId,
+        'catalog.indian_statistics_official_statistical_system');
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr27_statistics_q71_80_candidates.json',
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 10);
     expect(raw['review_status'], 'NEEDS_REVIEW');
