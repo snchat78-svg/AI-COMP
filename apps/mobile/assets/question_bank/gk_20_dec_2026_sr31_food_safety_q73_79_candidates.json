@@ -403,8 +403,8 @@
           "text": "Antibody synthesis"
         }
       ],
-      "model_key_option_number": 2,
-      "answer_in_hindi": "विकल्प 2 — एफिनिटी (Affinity)",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — एविडिटी (Avidity)",
       "answer_review_flag": "",
       "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
       "exam_year": 2022,
@@ -426,13 +426,13 @@
       "related_topics": [],
       "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
-      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY OPTION 1 MATCHED; TERMINOLOGY REVIEW FLAG: QUESTION STEM IS BROAD; EXPLANATION DISTINGUISHES AVIDITY FROM AFFINITY",
       "pdf_page": 17,
       "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 77",
       "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 77, PDF पृष्ठ 17",
       "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
       "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
-      "explanation_hi": "एफिनिटी एक एंटीजनिक एपिटोप और एंटीबॉडी के एकल बाइंडिंग स्थल के बीच बंधन की शक्ति है। एविडिटी कई बाइंडिंग स्थलों के संयुक्त प्रभाव को दर्शाती है।",
+      "explanation_hi": "एविडिटी एंटीजन और एंटीबॉडी के बहु-बिंदु/समग्र बंधन की कुल शक्ति को दर्शाती है। एफिनिटी एकल एंटीजनिक एपिटोप और एंटीबॉडी बाइंडिंग स्थल के बीच बंधन की शक्ति है। RPSC की अंतिम उत्तर-कुंजी इस प्रश्न के लिए विकल्प 1 (Avidity) निर्धारित करती है।",
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
         "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
@@ -443,7 +443,7 @@
       "concept_id": "catalog.food_safety_nutrition_vitamins",
       "canonical_subject": "खाद्य सुरक्षा एवं सूक्ष्मजीव विज्ञान",
       "canonical_topic": "Food Nutrition",
-      "canonical_subtopic": "विटामिन — राइबोफ्लेविन की कमी",
+      "canonical_subtopic": "विटामिन A — दृष्टि एवं नेत्र स्वास्थ्य",
       "question_number": 78,
       "question_text_hi": "निम्न में किस विटामिन की कमी से कंजंक्टिवाइटिस, केराटाइटिस तथा प्रकाश के प्रति संवेदनशीलता बढ़ सकती है?",
       "question_text_en": "Deficiency of which vitamin causes conjunctivitis, keratitis and increased sensitivity to light?",
@@ -484,9 +484,9 @@
           "text": "Vitamin B₂"
         }
       ],
-      "model_key_option_number": 3,
-      "answer_in_hindi": "विकल्प 3 — राइबोफ्लेविन",
-      "answer_review_flag": "DUPLICATE_OPTIONS_3_AND_4_SAME_RIBOFLAVIN; OFFICIAL_KEY_SELECTS_3",
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — विटामिन A",
+      "answer_review_flag": "DUPLICATE_OPTIONS_3_AND_4_SAME_RIBOFLAVIN; OFFICIAL_KEY_SELECTS_1_VITAMIN_A",
       "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
       "exam_year": 2022,
       "exam_date": "2023-06-27",
@@ -507,13 +507,13 @@
       "related_topics": [],
       "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
-      "answer_review_status": "OFFICIAL KEY MATCHED; DUPLICATE CHOICES REQUIRE MANUAL REVIEW",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY OPTION 1 MATCHED; OPTIONS 3 AND 4 ARE DUPLICATE EQUIVALENT NAMES AND REQUIRE ITEM-QUALITY REVIEW",
       "pdf_page": 17,
       "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 78",
       "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 78, PDF पृष्ठ 17",
       "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
       "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
-      "explanation_hi": "प्रश्नपत्र में राइबोफ्लेविन की कमी को सही विकल्प बताया गया है। ध्यान दें: विकल्प 3 ‘Riboflavin’ और विकल्प 4 ‘Vitamin B₂’ एक ही विटामिन के नाम हैं; इसलिए प्रश्न में विकल्प-दोहराव है और इसे स्वतंत्र रूप से verify करना आवश्यक है।",
+      "explanation_hi": "विटामिन A की कमी से आँखों की सतह सूख सकती है और कंजंक्टाइवा/कॉर्निया प्रभावित हो सकते हैं; गंभीर अवस्था में केराटाइटिस तथा प्रकाश-संवेदनशीलता जैसे लक्षण दिख सकते हैं। विकल्प 3 राइबोफ्लेविन और विकल्प 4 विटामिन B₂ एक ही विटामिन के नाम हैं, लेकिन RPSC की अंतिम उत्तर-कुंजी विकल्प 1 (विटामिन A) बताती है।",
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
         "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"

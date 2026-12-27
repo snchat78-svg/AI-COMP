@@ -4716,7 +4716,7 @@ void main() {
       item.questionNumber >= 101 && item.questionNumber <= 105).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[101, 102, 103, 104, 105];
-    const expectedKeys = <int,int>{101:2,102:4,103:2,104:1,105:4};
+    const expectedKeys = <int,int>{101:2,102:4,103:2,104:3,105:4};
     expect(rows, hasLength(5));
     expect(rows.map((x) => x.questionNumber).toList(), expectedNumbers);
     for (final item in rows) {
@@ -4803,7 +4803,7 @@ void main() {
       item.questionNumber >= 73 && item.questionNumber <= 79).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[73, 74, 75, 76, 77, 78, 79];
-    const expectedKeys = <int,int>{73:3,74:3,75:3,76:4,77:2,78:3,79:4};
+    const expectedKeys = <int,int>{73:3,74:3,75:3,76:4,77:1,78:1,79:4};
     const expectedPages = <int,int>{73:16,74:16,75:16,76:16,77:17,78:17,79:17};
     expect(rows, hasLength(7));
     expect(rows.map((x) => x.questionNumber).toList(), expectedNumbers);

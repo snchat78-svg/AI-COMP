@@ -1,5 +1,10 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-31 official final-key corrections
+- Rechecked the official RPSC final-key PDF against the uploaded OSF-32 booklet. Corrected Q77 to option 1 (Avidity), Q78 to option 1 (Vitamin A; options 3 and 4 are duplicate names for Riboflavin/B₂ and are explicitly quality-flagged), and Q104 to option 3 (146.23 lakh).
+- Patched the three candidate JSON records, the two regression-test expected-key maps, and SR-31 tracker key fields. All remain `NEEDS_REVIEW`; no live DB write or learner-verified publication.
+- Official final key: `https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf` (published 29-07-2024).
+
 ## 2026-12-27 — SR-31 Food Safety Officer Q131–Q150 intake complete
 - Added the final 20 valid questions Q131–Q150 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q131_150_candidates.json`: food storage, food-law history, allergens, aseptic packaging, HACCP/GHP/GMP, packaging science, and Rajasthan history/culture/folk traditions. Each record has four bilingual options, RPSC final-key answer and Hindi explanation draft.
 - Registered the asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`, added regression coverage for all question numbers, key choices and source page references, and updated 20 tracker rows.
