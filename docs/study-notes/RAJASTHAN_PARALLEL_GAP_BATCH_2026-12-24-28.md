@@ -35,3 +35,14 @@ The five answers are copied from the Table 4 “Area in sq km” column. Questio
 Python and Flutter regression tests check the five exact IDs, Hindi question/answer pairs, concept hierarchy, official PDF URL, Table 4 page locator, dated-report wording and NEEDS_REVIEW state. Global ID and normalized-stem uniqueness checks remain enabled.
 
 **Next exact action:** continue with the next Rajasthan source-backed gap only after refreshing the coverage CSV and running the full duplicate preflight; keep the Batch 18 page-image gate blocked until the official source pages become accessible through supported means.
+
+
+## 2026-12-27 — Batch 18 urban-centre source-text recheck
+
+- Opened the official Government of Rajasthan Economic Review 2024-25 English PDF from the Finance Department: `https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf`.
+- Its searchable text at the section “Cities/Urban agglomeration (UAs) with population of 1 lakh and above”, printed p.71, independently confirms all five existing RGEO-URB values: Jaipur 30.46 lakh; Jodhpur 11.38 lakh; Kota 10.02 lakh; Bikaner 6.44 lakh; Banswara 1.01 lakh. The paragraph explicitly identifies the figures as Census 2011.
+- The official PDF text therefore corroborates the five candidate values and their Census-2011 date label. A supported screenshot request for the PDF page (attempted around the printed p.71 location) returned “URL is not accessible via this tool”; visual page-image QA remains blocked.
+- No question text/value or candidate ID changed. All five remain NEEDS_REVIEW; no independent reviewer approval, live DB write, seed, migration, verified/PYQ promotion, or syllabus applicability is claimed.
+- Source-text confirmation is not a substitute for page-image review. Retain the exact official PDF URL and section/printed-page locator on each record.
+
+**NEXT:** keep the five RGEO-URB candidates in NEEDS_REVIEW until a supported page image or independent reviewer can complete the visual check; continue only with a separate, non-duplicative official-source task in the Rajasthan-first queue.
