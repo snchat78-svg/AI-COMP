@@ -794,6 +794,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01',
     );
 
+    final sr27MathsThirteenthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr27_mathematics_q121_130_candidates.json',
+      sourceId: 'SR-27',
+      examName: 'RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 130,
+      expectedQuestionNumbers: const <int>{121, 122, 123, 124, 125, 126, 127, 128, 129, 130},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01',
+    );
+
     final sr28GkFirstRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr28_q1_10_candidates.json',
       sourceId: 'SR-28',
@@ -2710,6 +2721,7 @@ class LocalPreviousPaperCandidates {
       ...sr27StatisticsTenthRows,
       ...sr27MathsEleventhRows,
       ...sr27MathsTwelfthRows,
+      ...sr27MathsThirteenthRows,
       ...sr28GkFirstRows,
       ...sr28GkSecondRows,
       ...sr29GkFirstRows,
