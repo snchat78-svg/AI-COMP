@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 2821 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 2971 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(2821));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(2821));
+    expect(items, hasLength(2971));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(2971));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -4124,6 +4124,70 @@ void main() {
     expect(item.liveDatabaseWrite, isFalse);
     expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf#page=2'));
     expect(item.sourceReference, startsWith('SR-33 — Assistant Engineer'));
+  });
+
+  test('RPSC JLO Paper-IV loads 75 Hindi and 75 English review candidates with Hindi explanations', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final jlo = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-JLO-P4-Q'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+
+    expect(jlo, hasLength(150));
+    expect(jlo.map((item) => item.candidateId).toSet(), hasLength(150));
+    expect(jlo.map((item) => item.questionNumber).toSet(),
+        Set<int>.from(List<int>.generate(150, (index) => index + 1)));
+    expect(jlo.where((item) => item.subject == 'Hindi'), hasLength(75));
+    expect(jlo.where((item) => item.subject == 'English'), hasLength(75));
+    for (final item in jlo) {
+      expect(item.examName,
+          'RPSC Junior Legal Officer (Jaipur Development Authority Department) Competitive Examination 2025');
+      expect(item.examYear, 2025);
+      expect(item.examDate, '2026-07-27');
+      expect(item.paperName, contains('Paper-IV'));
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, inInclusiveRange(1, 4));
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, inInclusiveRange(
+          item.questionNumber <= 75 ? 2 : 12,
+          item.questionNumber <= 75 ? 11 : 23));
+      expect(item.answerKeyStatus, 'MODEL_KEY_ONLY_FINAL_KEY_NOT_LOCATED');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourcePdfUrl,
+          startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf#page='));
+      expect(item.sourceReference, contains('RPSC Junior Legal Officer'));
+    }
+
+    final hindiQuestion = jlo.firstWhere((item) => item.questionNumber == 1);
+    expect(hindiQuestion.subject, 'Hindi');
+    expect(hindiQuestion.originalQuestionTextEnglish, isNull);
+    expect(hindiQuestion.optionsEnglish, isEmpty);
+
+    final englishQuestion = jlo.firstWhere((item) => item.questionNumber == 76);
+    expect(englishQuestion.subject, 'English');
+    expect(englishQuestion.originalQuestionTextEnglish,
+        contains('Transform the given sentence into active voice'));
+    expect(englishQuestion.optionsEnglish, hasLength(4));
+    expect(englishQuestion.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+    expect(englishQuestion.answerReviewFlag,
+        'BILINGUAL_TRANSLATION_AND_KEY_REVIEW_PENDING');
+
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/rpsc_jlo_2025_paper_iv_hindi_english_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 150);
+    expect(raw['source_question_count'], 150);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
   });
 
   test('SR-34 Indian and World GK Q29-Q56 loads 25 Hindi final-key review candidates', () async {
