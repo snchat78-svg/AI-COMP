@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-27 Mathematics Q131-Q140: ten Hindi candidates with RPSC official final-key answers and Hindi explanation drafts; original page-image visual QA pending.",
+  "candidate_count": 10,
+  "source_question_count": 10,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "RPSC official final-key options: Q131=4,Q132=2,Q133=3,Q134=4,Q135=2,Q136=3,Q137=1,Q138=4,Q139=2,Q140=1. Transcriptions were cross-checked to raw PDF OCR and a searchable secondary question transcription. Original page-image visual QA pending.",
+  "source_manifest": {
+    "source_id": "SR-27",
+    "file_name": "27 gk .pdf",
+    "sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+    "exam_date": "2024-08-25",
+    "booklet_code": "OSA-24",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+    "secondary_question_reference": "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q131",
+      "concept_id": "catalog.indian_mathematics_optimization",
+      "canonical_subject": "गणित",
+      "canonical_topic": "अनुकूलन एवं उत्तल समुच्चय",
+      "canonical_subtopic": "उत्तल समुच्चय एवं रैखिक संयोजन",
+      "question_number": 131,
+      "question_text_hi": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बंद अर्ध-समष्टियाँ H₁={x|c·x≥z} और H₂={x|c·x≤z} उत्तल समुच्चय हैं।"
+        },
+        {
+          "key": "2",
+          "text": "दो उत्तल समुच्चयों का प्रतिच्छेद भी उत्तल समुच्चय होता है।"
+        },
+        {
+          "key": "3",
+          "text": "यदि S और T दो अरिक्त असंयुक्त उत्तल समुच्चय हैं, तो A={x₁−x₂ | x₁∈S, x₂∈T} भी उत्तल समुच्चय होता है।"
+        },
+        {
+          "key": "4",
+          "text": "यदि Rⁿ में S और T उत्तल समुच्चय हैं, तो सभी अदिश α और β के लिए αS+βT उत्तल नहीं होता।"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — αS+βT उत्तल नहीं होता (यह कथन गलत है)",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 131",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 131, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=27",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "उत्तल समुच्चयों S और T के लिए उनका प्रत्यक्ष योग αS+βT भी उत्तल होता है, क्योंकि उत्तल संयोजन लेने पर परिणाम फिर उसी समुच्चय में रहता है। अर्ध-समष्टियाँ और दो उत्तल समुच्चयों का प्रतिच्छेद भी उत्तल होते हैं। इसलिए चौथा कथन गलत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q132",
+      "concept_id": "catalog.indian_mathematics_differential_equations",
+      "canonical_subject": "गणित",
+      "canonical_topic": "आंशिक अवकल समीकरण",
+      "canonical_subtopic": "लाग्रांज सहायक समीकरण एवं प्रथम समाकल",
+      "question_number": 132,
+      "question_text_hi": "आंशिक अवकल समीकरण yzp+zxq=xy का एक स्वतंत्र हल कौन-सा है? (जहाँ p=∂z/∂x तथा q=∂z/∂y)",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "x²+y²=c"
+        },
+        {
+          "key": "2",
+          "text": "x²−y²=c"
+        },
+        {
+          "key": "3",
+          "text": "x+y=c"
+        },
+        {
+          "key": "4",
+          "text": "x−y=c"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — x²−y²=c",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 132",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 132, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=27",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "लाग्रांज सहायक समीकरण dx/(yz)=dy/(zx)=dz/(xy) हैं। पहले दो अनुपातों से dy/dx=x/y मिलता है। अतः y dy=x dx और समाकलन करने पर y²−x²=स्थिरांक, जिसे समतुल्य रूप में x²−y²=c लिखा जा सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q133",
+      "concept_id": "catalog.indian_mathematics_calculus",
+      "canonical_subject": "गणित",
+      "canonical_topic": "अवकलन एवं समघात फलन",
+      "canonical_subtopic": "ऑयलर प्रमेय एवं समघात फलन",
+      "question_number": 133,
+      "question_text_hi": "यदि u=sin⁻¹((x³+y³)/(√x+√y)) है, तो x(∂u/∂x)+y(∂u/∂y) का मान क्या होगा?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(2/5)tan u"
+        },
+        {
+          "key": "2",
+          "text": "(2/5)cot u"
+        },
+        {
+          "key": "3",
+          "text": "(5/2)tan u"
+        },
+        {
+          "key": "4",
+          "text": "(5/2)cot u"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (5/2)tan u",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 133",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 133, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=27",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "sin u=(x³+y³)/(√x+√y) एक समघात फलन है जिसकी घात 3−1/2=5/2 है। ऑयलर प्रमेय से x∂(sin u)/∂x+y∂(sin u)/∂y=(5/2)sin u। चेन नियम से cos u·(xuₓ+yuᵧ)=(5/2)sin u, इसलिए परिणाम (5/2)tan u है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q134",
+      "concept_id": "catalog.indian_mathematics_special_functions",
+      "canonical_subject": "गणित",
+      "canonical_topic": "विशेष फलन एवं श्रेणियाँ",
+      "canonical_subtopic": "गाउस अतिज्यामितीय फलन",
+      "question_number": 134,
+      "question_text_hi": "अतिज्यामितीय फलन ₂F₁(α,β;β;x) किसके बराबर है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(1−x)^α"
+        },
+        {
+          "key": "2",
+          "text": "(1+x)^α"
+        },
+        {
+          "key": "3",
+          "text": "(1+x)^(−α)"
+        },
+        {
+          "key": "4",
+          "text": "(1−x)^(−α)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (1−x)^(−α)",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 27,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 134",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 134, मूल PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=27",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "जब ₂F₁(α,β;β;x) में दूसरा और तीसरा प्राचल समान हों, तो श्रृंखला β वाले घटकों के कटने के बाद Σ(α)ₙxⁿ/n! रह जाती है। द्विपद श्रेणी के अनुसार यह (1−x)^(−α) है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q135",
+      "concept_id": "catalog.indian_mathematics_differential_equations",
+      "canonical_subject": "गणित",
+      "canonical_topic": "अवकल समीकरण",
+      "canonical_subtopic": "स्थिर गुणांक रूपांतरण द्वारा हल",
+      "question_number": 135,
+      "question_text_hi": "अवकल समीकरण x(d²y/dx²)−(2x−1)(dy/dx)+(x−1)y=0 का सामान्य हल कौन-सा है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "y=logₑx(C₁eˣ+C₂)"
+        },
+        {
+          "key": "2",
+          "text": "y=eˣ(C₁logₑx+C₂)"
+        },
+        {
+          "key": "3",
+          "text": "y=logₑx(C₁e^(−x)+C₂)"
+        },
+        {
+          "key": "4",
+          "text": "y=e^(−x)(C₁logₑx+C₂)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — y=eˣ(C₁logₑx+C₂)",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 135",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 135, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=28",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "y=eˣv रखने पर y′=eˣ(v+v′), y″=eˣ(v+2v′+v″) मिलता है। मूल समीकरण सरल होकर xv″+v′=0 बनता है। इससे v′=C₁/x और v=C₁log x+C₂ प्राप्त होता है। अतः y=eˣ(C₁log x+C₂)।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q136",
+      "concept_id": "catalog.indian_mathematics_numerical_methods",
+      "canonical_subject": "गणित",
+      "canonical_topic": "संख्यात्मक विधियाँ",
+      "canonical_subtopic": "लाग्रांज अंतर्वेशन सूत्र",
+      "question_number": 136,
+      "question_text_hi": "लाग्रांज अंतर्वेशन सूत्र का उपयोग किस प्रकार के अंतरालों के लिए किया जा सकता है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल समान अंतरालों के लिए"
+        },
+        {
+          "key": "2",
+          "text": "केवल असमान अंतरालों के लिए"
+        },
+        {
+          "key": "3",
+          "text": "समान और असमान दोनों अंतरालों के लिए"
+        },
+        {
+          "key": "4",
+          "text": "इनमें से कोई नहीं"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — समान और असमान दोनों अंतरालों के लिए",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 136",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 136, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=28",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "लाग्रांज अंतर्वेशन बहुपद अलग-अलग x मानों के लिए बनाया जाता है; x मानों के बीच समान अंतराल होना आवश्यक नहीं। इसलिए यह समान तथा असमान दोनों प्रकार के अंतरालों पर लागू होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q137",
+      "concept_id": "catalog.indian_mathematics_numerical_methods",
+      "canonical_subject": "गणित",
+      "canonical_topic": "संख्यात्मक विधियाँ",
+      "canonical_subtopic": "स्टर्लिंग अंतर्वेशन सूत्र",
+      "question_number": 137,
+      "question_text_hi": "स्टर्लिंग अंतर्वेशन सूत्र से निम्न सारणी के आधार पर f(1.22) का मान ज्ञात कीजिए: x=1.0, 1.1, 1.2, 1.3, 1.4 तथा f(x)=0.841, 0.891, 0.932, 0.963, 0.985।",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "0.9389"
+        },
+        {
+          "key": "2",
+          "text": "0.9492"
+        },
+        {
+          "key": "3",
+          "text": "0.9481"
+        },
+        {
+          "key": "4",
+          "text": "0.9380"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 0.9389",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 137",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 137, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=28",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "केंद्रीय मान x₀=1.2, अंतर h=0.1 और p=(1.22−1.2)/0.1=0.2 है। केंद्रीय अंतर सारणी के मानों को स्टर्लिंग सूत्र में रखने पर f(1.22) लगभग 0.9389 मिलता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q138",
+      "concept_id": "catalog.indian_mathematics_calculus",
+      "canonical_subject": "गणित",
+      "canonical_topic": "अवकलन एवं वक्रता",
+      "canonical_subtopic": "वक्रता त्रिज्या",
+      "question_number": 138,
+      "question_text_hi": "वक्र y²=2x(3−x²) की उस स्थिति में वक्रता त्रिज्या क्या होगी जहाँ स्पर्श रेखा x-अक्ष के समानांतर है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1/2"
+        },
+        {
+          "key": "2",
+          "text": "1/4"
+        },
+        {
+          "key": "3",
+          "text": "1/5"
+        },
+        {
+          "key": "4",
+          "text": "1/3"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1/3",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 138",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 138, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=28",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "अवकलन से 2yy′=6−6x² मिलता है। क्षैतिज स्पर्शरेखा पर y′=0, इसलिए x=1; मूल वक्र से y=±2। दूसरे अवकलन से y″=−6/y, अतः |y″|=3। वक्रता त्रिज्या R=(1+y′²)^(3/2)/|y″|=1/3।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q139",
+      "concept_id": "catalog.indian_mathematics_special_functions",
+      "canonical_subject": "गणित",
+      "canonical_topic": "विशेष फलन एवं बेसल फलन",
+      "canonical_subtopic": "बेसल फलन का अवकलज",
+      "question_number": 139,
+      "question_text_hi": "यदि Jₙ(x) प्रथम प्रकार का बेसल फलन है, तो J₀′(x) का मान क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "J₂(x)"
+        },
+        {
+          "key": "2",
+          "text": "J₋₁(x)"
+        },
+        {
+          "key": "3",
+          "text": "−J₂(x)"
+        },
+        {
+          "key": "4",
+          "text": "J₁(x)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — J₋₁(x)",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 139",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 139, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=28",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "बेसल फलनों के अवकलज संबंध से J₀′(x)=−J₁(x) होता है। साथ ही पूर्णांक क्रम के लिए J₋₁(x)=−J₁(x), इसलिए J₀′(x)=J₋₁(x)।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-27-Q140",
+      "concept_id": "catalog.indian_mathematics_linear_algebra",
+      "canonical_subject": "गणित",
+      "canonical_topic": "बीजगणित एवं आव्यूह",
+      "canonical_subtopic": "महत्तम पूर्णांक फलन एवं सारणिक",
+      "question_number": 140,
+      "question_text_hi": "यदि [x], x से कम या बराबर महत्तम पूर्णांक को दर्शाता है तथा −1≤a<0, 0≤b<1, 1≤c<2 है, तो सारणिक | [a]+1  [b]  [c]; [a] [b]+1 [c]; [a] [b] [c]+1 | का मान क्या है?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "[c]"
+        },
+        {
+          "key": "2",
+          "text": "[b]"
+        },
+        {
+          "key": "3",
+          "text": "0"
+        },
+        {
+          "key": "4",
+          "text": "[a]"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — [c]",
+      "exam_name": "RPSC Assistant Statistical Officer (Agriculture Department) Competitive Examination 2024 — G.K. & Concerned Subject",
+      "exam_year": 2024,
+      "exam_date": "2024-08-25",
+      "paper_name": "G.K. & Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSA-24",
+      "language": "Hindi",
+      "pdf_page": 28,
+      "source_label": "SR-27 | Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024 — प्रश्न 140",
+      "source_reference": "SR-27 — RPSC Assistant Statistical Officer (Agriculture Department) Comp. Exam-2024, OSA-24, प्रश्न 140, मूल PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/27%20gk%20.pdf#page=28",
+      "source_sha256": "2b44056c43a8de7192cc988df1167d1bb8bc17e2bf908eeeb2710180f46625cf",
+      "answer_key_label": "RPSC Official Final Answer Key — published 01-04-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-04-01",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSS_CHECKED_TO_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_LOCAL_MATHEMATICS_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "दी गई सीमाओं से [a]=−1, [b]=0 और [c]=1 मिलते हैं। इसलिए सारणिक का आव्यूह [[0,0,1],[-1,1,1],[-1,0,2]] है। प्रथम पंक्ति के अनुसार सारणिक का मान 1=[c] है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F1765C1-4A12-48D3-B408-236772ADBF06.pdf",
+        "https://pyqsaarthi.com/paper/rpsc-agriculture-deptt-exam-asst-statistical-officer-gk-and-statistics-2024/"
+      ]
+    }
+  ]
+}
