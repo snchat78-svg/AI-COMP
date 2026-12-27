@@ -955,7 +955,7 @@ void main() {
   });
 
 
-  testWidgets('Previous Exam shows topic-mapped source candidates separately as review-pending',
+  testWidgets('Previous Exam shows flagged source candidates with their Hindi answer and explanation',
       (tester) async {
     LocalPreviousPaperCandidates.primeForTests([
       const LocalPreviousPaperCandidate(
@@ -974,6 +974,7 @@ void main() {
         ],
         modelKeyOptionNumber: 2,
         answerInHindi: 'विकल्प 2 — अरावली पर्वतमाला।',
+        explanationHindi: 'लूणी नदी का उद्गम नाग पहाड़ के निकट अरावली क्षेत्र में माना जाता है।',
         examName: 'पटवार भर्ती परीक्षा 2015',
         examYear: 2015,
         examDate: '2015',
@@ -984,6 +985,7 @@ void main() {
         sourcePdfUrl: 'https://github.com/snchat78-svg/AI-COMP/blob/main/paper.pdf#page=3',
         answerKeyLabel: 'आधिकारिक मॉडल उत्तर-कुंजी',
         answerKeyStatus: 'MODEL_KEY_ONLY_FINAL_KEY_NOT_LOCATED',
+        answerReviewFlag: 'INDEPENDENT_REVIEW_REQUIRED',
         reviewStatus: 'NEEDS_REVIEW',
         previousYearPaperLane: 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM',
         liveDatabaseWrite: false,
@@ -1039,7 +1041,12 @@ void main() {
     expect(find.textContaining('समीक्षा लंबित'), findsWidgets);
     expect(find.textContaining('पटवार भर्ती परीक्षा 2015'), findsWidgets);
     expect(find.textContaining('विकल्प 2 — अरावली पर्वतमाला।'), findsOneWidget);
-    expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
+    expect(find.textContaining('समीक्षा टिप्पणी: INDEPENDENT_REVIEW_REQUIRED'), findsOneWidget);
+    expect(find.textContaining('उत्तर: विकल्प 2 — अरावली पर्वतमाला।'), findsOneWidget);
+    expect(
+      find.textContaining('व्याख्या: लूणी नदी का उद्गम नाग पहाड़ के निकट अरावली क्षेत्र में माना जाता है।'),
+      findsOneWidget,
+    );
     expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
   });
 
