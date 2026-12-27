@@ -7,11 +7,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   tearDown(LocalPreviousPaperCandidates.resetForTests);
 
-  test('bundled RPSC previous-paper candidates contain 3011 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3020 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3011));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3011));
+    expect(items, hasLength(3020));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3020));
     expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
@@ -3153,6 +3153,65 @@ void main() {
       'assets/question_bank/gk_20_dec_2026_sr27_statistics_q91_100_candidates.json',
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 10);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+  });
+
+  test('SR-27 Q102-Q110 loads nine Maths and Statistics candidates and records Q101 OCR skip', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr27 = items
+        .where((item) =>
+            item.candidateId.startsWith('GK20DEC26-SR-27-Q') &&
+            item.questionNumber >= 101 &&
+            item.questionNumber <= 110)
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      102: 3, 103: 4, 104: 3, 105: 1, 106: 4,
+      107: 3, 108: 1, 109: 4, 110: 4,
+    };
+    expect(sr27, hasLength(9));
+    expect(sr27.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    expect(sr27.any((item) => item.questionNumber == 101), isFalse);
+    for (final item in sr27) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, inInclusiveRange(21, 23));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-04-01');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane,
+          'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+      expect(item.sourceReference, contains('SR-27'));
+    }
+    expect(sr27.firstWhere((item) => item.questionNumber == 106).subject, 'गणित');
+    expect(sr27.firstWhere((item) => item.questionNumber == 106).topic,
+        'संक्रियात्मक अनुसंधान एवं अनुकूलन');
+    expect(sr27.firstWhere((item) => item.questionNumber == 107).conceptId,
+        'catalog.indian_mathematics_linear_algebra');
+    expect(sr27.firstWhere((item) => item.questionNumber == 108).conceptId,
+        'catalog.indian_mathematics_orthogonal_polynomials');
+    expect(sr27.firstWhere((item) => item.questionNumber == 109).conceptId,
+        'catalog.indian_mathematics_differential_equations');
+    expect(sr27.firstWhere((item) => item.questionNumber == 110).conceptId,
+        'catalog.indian_mathematics_linear_algebra');
+    expect(
+      sr27.firstWhere((item) => item.questionNumber == 103).answerReviewFlag,
+      contains('OFFICIAL_KEY_CONDITION_STRICT_INEQUALITY'),
+    );
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr27_statistics_q101_110_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 9);
+    expect(raw['source_question_count'], 10);
+    expect(raw['skipped_question_numbers'], <int>[101]);
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
     expect(raw['previous_year_paper_lane'],
