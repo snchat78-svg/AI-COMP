@@ -1,3 +1,13 @@
+## 2026-12-27 — Source-priority and official page-image gate correction
+
+- SR-30 Group-B remaining Rajasthan-GK OCR holds Q88–Q93/Q95 were retried against the official RPSC question-paper PDF URL `https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/6FFF087D-A7E3-4B0B-8562-4BF044952FFA.pdf`; supported PDF access failed. Official final-key choices are known, but complete question stems/options are not. Keep these rows held; no guessed import.
+- SR-28 Q61–Q70 are Statistics and tracker status explicitly defers them until the Rajasthan/Indian-GK sweep is complete. The higher-level Rajasthan-first/Indian-GK-next order takes precedence over the stale immediate Q61–Q70 handoff.
+- Phase 6.56 remains IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED on operational official-source reachability.
+
+**NEXT:** continue the earliest unresolved Rajasthan-GK tracker item across SR-26–SR-35 from an accessible official/authorized source page; do not advance to SR-28 Statistics until the Rajasthan/Indian-GK sweep is closed.
+
+---
+
 ## 2026-12-26 — SR-30 Rajasthan GK/GS additional batch
 
 - Added SR-30 Q80–87/Q96–100 (13 candidates) to the local offline candidate set. Four-option Hindi/English transcription, RPSC final-key answer, Hindi explanation, exact existing concepts and source page/SHA recorded. Candidate file: `gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json`.
