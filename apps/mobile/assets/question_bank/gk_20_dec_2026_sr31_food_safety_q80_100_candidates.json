@@ -1,0 +1,1752 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q80-Q100: 21 valid Food Safety Officer concerned-subject questions spanning environment, microbiology, plant biotechnology, statistics, geography, crop science, horticulture and plant protection. Bilingual stems/options, RPSC official final-key answers and Hindi explanation drafts. Review-only.",
+  "candidate_count": 21,
+  "source_question_count": 21,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "note": "Printed OSF-32 page mapping: Q80-Q82 page 17; Q83-Q87 page 18; Q88-Q93 page 19; Q94-Q100 page 20. Published booklet transcription and RPSC official final key cross-checked. Original uploaded-repository PDF page-image QA and specialist taxonomy/explanation proofing remain pending; no live database write.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q080",
+      "concept_id": "catalog.food_safety_environment_bioindicators",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Environment and Ecology",
+      "canonical_subtopic": "वायु प्रदूषण — लाइकेन सूचक जीव",
+      "question_number": 80,
+      "question_text_hi": "निम्नलिखित में से कौन-सा पौधा सल्फर डाइऑक्साइड प्रदूषण का संकेतक है?",
+      "question_text_en": "Which of the following plants can be used as an indicator of sulphur dioxide pollution in air?",
+      "original_question_text_en": "Which of the following plants can be used as an indicator of sulphur dioxide pollution in air?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लिवरवर्ट्स"
+        },
+        {
+          "key": "2",
+          "text": "हॉर्नवर्ट्स"
+        },
+        {
+          "key": "3",
+          "text": "एपिफाइटिक लाइकेन"
+        },
+        {
+          "key": "4",
+          "text": "फर्न"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Liverworts"
+        },
+        {
+          "key": "2",
+          "text": "Hornworts"
+        },
+        {
+          "key": "3",
+          "text": "Epiphytic lichens"
+        },
+        {
+          "key": "4",
+          "text": "Ferns"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — एपिफाइटिक लाइकेन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 80",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 80, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "लाइकेन वायु प्रदूषण, विशेषकर सल्फर डाइऑक्साइड, के प्रति संवेदनशील होते हैं। इसलिए एपिफाइटिक लाइकेन की उपस्थिति/अनुपस्थिति वायु गुणवत्ता के जैव-संकेतक के रूप में उपयोग की जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q081",
+      "concept_id": "catalog.food_safety_microbiology_culture_media",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Microbiology",
+      "canonical_subtopic": "सूक्ष्मजीव संवर्धन — मैककॉन्की अगर",
+      "question_number": 81,
+      "question_text_hi": "मैककॉन्की अगर किस प्रकार का संवर्धन माध्यम है?",
+      "question_text_en": "MacConkey agar is a type of:",
+      "original_question_text_en": "MacConkey agar is a type of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चयनात्मक माध्यम"
+        },
+        {
+          "key": "2",
+          "text": "अंतरात्मक माध्यम"
+        },
+        {
+          "key": "3",
+          "text": "परिवहन माध्यम"
+        },
+        {
+          "key": "4",
+          "text": "चयनात्मक एवं अंतरात्मक दोनों"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Selective medium"
+        },
+        {
+          "key": "2",
+          "text": "Differential medium"
+        },
+        {
+          "key": "3",
+          "text": "Transport medium"
+        },
+        {
+          "key": "4",
+          "text": "Both selective and differential medium"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — चयनात्मक एवं अंतरात्मक दोनों",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 81",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 81, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "मैककॉन्की अगर ग्राम-नेगेटिव जीवाणुओं के लिए चयनात्मक है और लैक्टोज किण्वन के आधार पर जीवाणुओं में अंतर भी करता है। इसलिए यह चयनात्मक और अंतरात्मक दोनों माध्यम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q082",
+      "concept_id": "catalog.food_safety_plant_biotechnology_male_sterility",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Biotechnology",
+      "canonical_subtopic": "पादप जैव-प्रौद्योगिकी — नर-बाँझपन एवं बार्नेज जीन",
+      "question_number": 82,
+      "question_text_hi": "जेनेटिक इंजीनियरिंग द्वारा नर-बाँझ (male-sterile) पौधे उत्पन्न करने के लिए किस जीन को प्रविष्ट कराया जा सकता है?",
+      "question_text_en": "Genetically engineered male-sterile crop plants can be produced by inserting which gene?",
+      "original_question_text_en": "Genetically engineered male-sterile crop plants can be produced by inserting which gene?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Bt टॉक्सिन जीन"
+        },
+        {
+          "key": "2",
+          "text": "बार्नेज जीन"
+        },
+        {
+          "key": "3",
+          "text": "लेक्टिन जीन"
+        },
+        {
+          "key": "4",
+          "text": "काइटिनेज जीन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bt toxin gene"
+        },
+        {
+          "key": "2",
+          "text": "Barnase gene"
+        },
+        {
+          "key": "3",
+          "text": "Lectin gene"
+        },
+        {
+          "key": "4",
+          "text": "Chitinase gene"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बार्नेज जीन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 82",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 82, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=17",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "बार्नेज एक राइबोन्यूक्लिएज एंजाइम है। इसे परागकोष/टैपेटम-विशिष्ट नियंत्रण में व्यक्त कराने से पराग विकास बाधित किया जा सकता है और नर-बाँझ पौधे प्राप्त किए जा सकते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q083",
+      "concept_id": "catalog.food_safety_plant_biotechnology_disease_resistance",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Biotechnology",
+      "canonical_subtopic": "पादप रोग-प्रतिरोध — प्रतिरोधी जीन",
+      "question_number": 83,
+      "question_text_hi": "कुछ क्लोन किए गए पादप रोग-प्रतिरोधी जीन दिए गए हैं: A. Pto, B. L₆, C. Cf, D. Hm1। इनमें से कौन-से जीन टमाटर के लिए नहीं हैं?",
+      "question_text_en": "Some cloned plant disease-resistance genes are listed: A. Pto, B. L6, C. Cf, D. Hm1. Which of these are not for tomato?",
+      "original_question_text_en": "Some cloned plant disease-resistance genes are listed: A. Pto, B. L6, C. Cf, D. Hm1. Which of these are not for tomato?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A एवं B"
+        },
+        {
+          "key": "2",
+          "text": "A एवं C"
+        },
+        {
+          "key": "3",
+          "text": "C एवं D"
+        },
+        {
+          "key": "4",
+          "text": "B एवं D"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A and B"
+        },
+        {
+          "key": "2",
+          "text": "A and C"
+        },
+        {
+          "key": "3",
+          "text": "C and D"
+        },
+        {
+          "key": "4",
+          "text": "B and D"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — B एवं D",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 83",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 83, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=18",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "Pto और Cf टमाटर में रोग-प्रतिरोध से जुड़े जीन हैं। L₆ फ्लैक्स तथा Hm1 मक्का में रोग-प्रतिरोध से संबंधित हैं; इसलिए टमाटर के लिए नहीं वाले जीन B एवं D हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q084",
+      "concept_id": "catalog.food_safety_statistics_correlation",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Statistics",
+      "canonical_subtopic": "सहसंबंध — सहविचरण एवं विचरण से गुणांक",
+      "question_number": 84,
+      "question_text_hi": "यदि X और Y का सहविचरण 4, X का विचरण 4 तथा Y का विचरण 16 है, तो X और Y के बीच सह-संबंध गुणांक कितना होगा?",
+      "question_text_en": "If covariance of X and Y is 4, variance of X is 4 and variance of Y is 16, what is the correlation between X and Y?",
+      "original_question_text_en": "If covariance of X and Y is 4, variance of X is 4 and variance of Y is 16, what is the correlation between X and Y?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1.5"
+        },
+        {
+          "key": "2",
+          "text": "1"
+        },
+        {
+          "key": "3",
+          "text": "0.5"
+        },
+        {
+          "key": "4",
+          "text": "0.25"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1.5"
+        },
+        {
+          "key": "2",
+          "text": "1"
+        },
+        {
+          "key": "3",
+          "text": "0.5"
+        },
+        {
+          "key": "4",
+          "text": "0.25"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 0.5",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 84",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 84, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=18",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "सहसंबंध r = Cov(X,Y) / √[Var(X)Var(Y)] = 4 / √(4×16) = 4/8 = 0.5। अतः विकल्प 3 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q085",
+      "concept_id": "catalog.food_safety_statistics_distributions",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Statistics",
+      "canonical_subtopic": "वितरण — सममित वितरण में केंद्रीय प्रवृत्ति",
+      "question_number": 85,
+      "question_text_hi": "पूर्णतः सममित वितरण में निम्नलिखित में से कौन-सा संबंध सही होता है?",
+      "question_text_en": "In a perfectly symmetrical distribution, which of the following relations holds true?",
+      "original_question_text_en": "In a perfectly symmetrical distribution, which of the following relations holds true?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "माध्य > माध्यिका > बहुलक"
+        },
+        {
+          "key": "2",
+          "text": "माध्य < माध्यिका > बहुलक"
+        },
+        {
+          "key": "3",
+          "text": "माध्य < माध्यिका < बहुलक"
+        },
+        {
+          "key": "4",
+          "text": "माध्य = माध्यिका = बहुलक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mean > Median > Mode"
+        },
+        {
+          "key": "2",
+          "text": "Mean < Median > Mode"
+        },
+        {
+          "key": "3",
+          "text": "Mean < Median < Mode"
+        },
+        {
+          "key": "4",
+          "text": "Mean = Median = Mode"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — माध्य = माध्यिका = बहुलक",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 85",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 85, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=18",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "पूर्णतः सममित और एक-शिखरी वितरण में माध्य, माध्यिका और बहुलक केंद्रीय बिंदु पर समान होते हैं। इसलिए mean = median = mode।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q086",
+      "concept_id": "catalog.food_safety_statistics_dispersion",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Statistics",
+      "canonical_subtopic": "प्रसरण — परिवर्तन का गुणांक",
+      "question_number": 86,
+      "question_text_hi": "भिन्नता के निम्नलिखित मापों में से कौन-सा मापन की इकाई से स्वतंत्र है?",
+      "question_text_en": "Which of the following measures of variation is independent of the unit of measurement?",
+      "original_question_text_en": "Which of the following measures of variation is independent of the unit of measurement?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परिवर्तन का गुणांक (Coefficient of Variation)"
+        },
+        {
+          "key": "2",
+          "text": "मानक विचलन"
+        },
+        {
+          "key": "3",
+          "text": "मानक त्रुटि"
+        },
+        {
+          "key": "4",
+          "text": "माध्य विचलन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Coefficient of Variation"
+        },
+        {
+          "key": "2",
+          "text": "Standard Deviation"
+        },
+        {
+          "key": "3",
+          "text": "Standard Error"
+        },
+        {
+          "key": "4",
+          "text": "Mean Deviation"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — परिवर्तन का गुणांक (Coefficient of Variation)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 86",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 86, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=18",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "परिवर्तन का गुणांक CV = (मानक विचलन/माध्य) × 100 होता है। इसमें समान इकाइयों का अनुपात लिया जाता है, इसलिए यह विमाहीन है और मापन की इकाई से स्वतंत्र रहता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q087",
+      "concept_id": "catalog.food_safety_environment_phytoremediation",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Environment and Ecology",
+      "canonical_subtopic": "पर्यावरणीय उपचार — फाइटोरेमेडिएशन",
+      "question_number": 87,
+      "question_text_hi": "निम्नलिखित में से कौन-सा कथन सही है?",
+      "question_text_en": "Which of the following statements is correct?",
+      "original_question_text_en": "Which of the following statements is correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पौधों द्वारा जैव-उपचारण को ग्रीन रेमेडिएशन कहते हैं।"
+        },
+        {
+          "key": "2",
+          "text": "पौधों द्वारा जैव-उपचारण को बायोएटेन्यूएशन कहते हैं।"
+        },
+        {
+          "key": "3",
+          "text": "पौधों द्वारा जैव-उपचारण को फाइटोरेमेडिएशन कहते हैं।"
+        },
+        {
+          "key": "4",
+          "text": "पौधों द्वारा जैव-उपचारण को बायोस्टिम्युलेशन कहते हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bioremediation using plants is called green remediation."
+        },
+        {
+          "key": "2",
+          "text": "Bioremediation using plants is called bioattenuation."
+        },
+        {
+          "key": "3",
+          "text": "Bioremediation using plants is called phytoremediation."
+        },
+        {
+          "key": "4",
+          "text": "Bioremediation using plants is called biostimulation."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पौधों द्वारा जैव-उपचारण को फाइटोरेमेडिएशन कहते हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 87",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 87, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=18",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "पौधों की सहायता से मिट्टी या जल से प्रदूषकों को हटाने/स्थिर करने की प्रक्रिया फाइटोरेमेडिएशन कहलाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q088",
+      "concept_id": "catalog.food_safety_plant_biotechnology_tissue_culture",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Biotechnology",
+      "canonical_subtopic": "पादप ऊतक संवर्धन — मेरिस्टेम, क्रायोप्रिजर्वेशन एवं टोटीपोटेंसी",
+      "question_number": 88,
+      "question_text_hi": "सूची-I को सूची-II से सुमेलित कीजिए: (a) मेरिस्टेम संवर्धन, (b) क्रायोप्रिजर्वेशन, (c) पराग संवर्धन, (d) टोटीपोटेंसी। सूची-II: (i) अगुणित पौधे, (ii) हैबरलैंड्ट, (iii) विषाणु-मुक्त पौधे, (iv) तरल नाइट्रोजन।",
+      "question_text_en": "Match List-I: (a) Meristem culture, (b) Cryopreservation, (c) Pollen culture, (d) Totipotency, with List-II: (i) Haploid plants, (ii) Haberlandt, (iii) Virus-free plants, (iv) Liquid nitrogen.",
+      "original_question_text_en": "Match List-I: (a) Meristem culture, (b) Cryopreservation, (c) Pollen culture, (d) Totipotency, with List-II: (i) Haploid plants, (ii) Haberlandt, (iii) Virus-free plants, (iv) Liquid nitrogen.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "a–iii, b–iv, c–i, d–ii"
+        },
+        {
+          "key": "2",
+          "text": "a–ii, b–i, c–iv, d–iii"
+        },
+        {
+          "key": "3",
+          "text": "a–i, b–iii, c–ii, d–iv"
+        },
+        {
+          "key": "4",
+          "text": "a–iv, b–ii, c–iii, d–i"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a–iii, b–iv, c–i, d–ii"
+        },
+        {
+          "key": "2",
+          "text": "a–ii, b–i, c–iv, d–iii"
+        },
+        {
+          "key": "3",
+          "text": "a–i, b–iii, c–ii, d–iv"
+        },
+        {
+          "key": "4",
+          "text": "a–iv, b–ii, c–iii, d–i"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — a–iii, b–iv, c–i, d–ii",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 88",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 88, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=19",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "मेरिस्टेम संवर्धन से विषाणु-मुक्त पौधे मिल सकते हैं; क्रायोप्रिजर्वेशन में तरल नाइट्रोजन प्रयुक्त होती है; पराग संवर्धन से अगुणित पौधे बनते हैं; टोटीपोटेंसी की अवधारणा हैबरलैंड्ट से जुड़ी है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q089",
+      "concept_id": "catalog.food_safety_geography_land_resources",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Geography and Environment",
+      "canonical_subtopic": "भारत का भूगोल — बंजर भूमि का वितरण",
+      "question_number": 89,
+      "question_text_hi": "भारतवर्ष में बंजर भूमि का सबसे बड़ा हिस्सा किस राज्य का है?",
+      "question_text_en": "Which state of India has the largest share of barren land?",
+      "original_question_text_en": "Which state of India has the largest share of barren land?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हरियाणा"
+        },
+        {
+          "key": "2",
+          "text": "महाराष्ट्र"
+        },
+        {
+          "key": "3",
+          "text": "राजस्थान"
+        },
+        {
+          "key": "4",
+          "text": "हिमाचल प्रदेश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Haryana"
+        },
+        {
+          "key": "2",
+          "text": "Maharashtra"
+        },
+        {
+          "key": "3",
+          "text": "Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "Himachal Pradesh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राजस्थान",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 89",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 89, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=19",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "भारत के शुष्क और अर्ध-शुष्क पश्चिमी भाग में स्थित राजस्थान में बंजर/अनुपयोगी भूमि का बड़ा हिस्सा है। इस प्रश्न की आधिकारिक उत्तर-कुंजी विकल्प 3 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q090",
+      "concept_id": "catalog.food_safety_agriculture_pulse_varieties",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Crop Science",
+      "canonical_subtopic": "दलहनी फसलें — मूँग की किस्में",
+      "question_number": 90,
+      "question_text_hi": "RMG-62 किस फसल की किस्म है?",
+      "question_text_en": "RMG-62 is a variety of which crop?",
+      "original_question_text_en": "RMG-62 is a variety of which crop?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लोबिया"
+        },
+        {
+          "key": "2",
+          "text": "मोठ"
+        },
+        {
+          "key": "3",
+          "text": "उड़द"
+        },
+        {
+          "key": "4",
+          "text": "मूँग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cowpea"
+        },
+        {
+          "key": "2",
+          "text": "Moth bean"
+        },
+        {
+          "key": "3",
+          "text": "Urd bean"
+        },
+        {
+          "key": "4",
+          "text": "Moong bean"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मूँग",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 90",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 90, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=19",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "RMG-62 मूँग की किस्म है। फसल-किस्मों की पहचान कृषि उत्पादन, बीज चयन और क्षेत्रीय अनुकूलता के अध्ययन में उपयोगी होती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q091",
+      "concept_id": "catalog.food_safety_agriculture_seed_germination",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Crop Science",
+      "canonical_subtopic": "बीज अंकुरण — मूँग का एपीजियल अंकुरण",
+      "question_number": 91,
+      "question_text_hi": "मूँग (Green gram) फसल में किस प्रकार का अंकुरण होता है?",
+      "question_text_en": "The type of germination in green gram is:",
+      "original_question_text_en": "The type of germination in green gram is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एपीजियल"
+        },
+        {
+          "key": "2",
+          "text": "हाइपोजियल"
+        },
+        {
+          "key": "3",
+          "text": "हाइपोएपीजियल"
+        },
+        {
+          "key": "4",
+          "text": "एपीहाइपोजियल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Epigeal"
+        },
+        {
+          "key": "2",
+          "text": "Hypogeal"
+        },
+        {
+          "key": "3",
+          "text": "Hypoepigeal"
+        },
+        {
+          "key": "4",
+          "text": "Epihypogeal"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — एपीजियल",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 91",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 91, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=19",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "मूँग में अंकुरण एपीजियल प्रकार का होता है। इसमें हाइपोकॉटिल बढ़कर बीजपत्रों को मिट्टी की सतह के ऊपर ले आता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q092",
+      "concept_id": "catalog.food_safety_agriculture_parasitic_weeds",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Protection",
+      "canonical_subtopic": "खरपतवार विज्ञान — सरसों का परजीवी खरपतवार",
+      "question_number": 92,
+      "question_text_hi": "सरसों की फसल में सामान्यतः पाया जाने वाला परजीवी खरपतवार कौन-सा है?",
+      "question_text_en": "Which parasitic weed is commonly associated with mustard?",
+      "original_question_text_en": "Which parasitic weed is commonly associated with mustard?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ओरोबैंकी"
+        },
+        {
+          "key": "2",
+          "text": "स्ट्राइगा"
+        },
+        {
+          "key": "3",
+          "text": "कस्कुटा"
+        },
+        {
+          "key": "4",
+          "text": "लोरैंथस"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Orobanche"
+        },
+        {
+          "key": "2",
+          "text": "Striga"
+        },
+        {
+          "key": "3",
+          "text": "Cuscuta"
+        },
+        {
+          "key": "4",
+          "text": "Loranthus"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ओरोबैंकी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 92",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 92, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=19",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "Orobanche एक जड़-परजीवी खरपतवार है जो सरसों सहित कुछ द्विबीजपत्री फसलों की जड़ों से पोषण ले सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q093",
+      "concept_id": "catalog.food_safety_horticulture_mango",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Horticulture",
+      "canonical_subtopic": "फल विज्ञान — आम में बहुभ्रूणता एवं न्यूसेलर पौधे",
+      "question_number": 93,
+      "question_text_hi": "आम के बहुभ्रूणीय बीजों से उत्पन्न होने वाले न्यूसेलर अंकुर किस प्रकार के मूलवृंत माने जाते हैं?",
+      "question_text_en": "Nucellar seedlings arising from polyembryonic seeds of mango are considered as which type of rootstock?",
+      "original_question_text_en": "Nucellar seedlings arising from polyembryonic seeds of mango are considered as which type of rootstock?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ओजपूर्ण मूलवृंत"
+        },
+        {
+          "key": "2",
+          "text": "क्लोनल मूलवृंत"
+        },
+        {
+          "key": "3",
+          "text": "सीडलिंग मूलवृंत"
+        },
+        {
+          "key": "4",
+          "text": "बौना मूलवृंत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Vigorous rootstock"
+        },
+        {
+          "key": "2",
+          "text": "Clonal rootstock"
+        },
+        {
+          "key": "3",
+          "text": "Seedling rootstock"
+        },
+        {
+          "key": "4",
+          "text": "Dwarfing rootstock"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — क्लोनल मूलवृंत",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 93",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 93, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=19",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "आम के बहुभ्रूणीय बीजों में न्यूसेलर भ्रूण मातृ पौधे के समान आनुवंशिक रूप रखते हैं। इसलिए उनसे प्राप्त पौधों को क्लोनल मूलवृंत के रूप में उपयोग किया जा सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q094",
+      "concept_id": "catalog.food_safety_horticulture_tomato",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Horticulture",
+      "canonical_subtopic": "सब्जी विज्ञान — चेरी टमाटर का वानस्पतिक नाम",
+      "question_number": 94,
+      "question_text_hi": "चेरी टमाटर का वानस्पतिक नाम है:",
+      "question_text_en": "The botanical name of cherry tomato is:",
+      "original_question_text_en": "The botanical name of cherry tomato is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Lycopersicon esculentum var. cerasiforme"
+        },
+        {
+          "key": "2",
+          "text": "Lycopersicon esculentum var. commune"
+        },
+        {
+          "key": "3",
+          "text": "Lycopersicon esculentum var. pyriforme"
+        },
+        {
+          "key": "4",
+          "text": "Lycopersicon esculentum var. validium"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lycopersicon esculentum var. cerasiforme"
+        },
+        {
+          "key": "2",
+          "text": "Lycopersicon esculentum var. commune"
+        },
+        {
+          "key": "3",
+          "text": "Lycopersicon esculentum var. pyriforme"
+        },
+        {
+          "key": "4",
+          "text": "Lycopersicon esculentum var. validium"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — Lycopersicon esculentum var. cerasiforme",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 94",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 94, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "चेरी टमाटर पारंपरिक रूप से Lycopersicon esculentum var. cerasiforme नाम से जाना जाता है। आधुनिक वर्गीकरण में इसे Solanum lycopersicum var. cerasiforme भी लिखा जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q095",
+      "concept_id": "catalog.food_safety_horticulture_aromatic_plants",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Horticulture",
+      "canonical_subtopic": "सुगंधित पौधे — दमिश्क गुलाब में तेल की मात्रा",
+      "question_number": 95,
+      "question_text_hi": "रोजा डेमिस्क (Rosa damascena) में तेल की मात्रा लगभग कितनी होती है?",
+      "question_text_en": "The oil present in Rosa damascena is approximately:",
+      "original_question_text_en": "The oil present in Rosa damascena is approximately:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "0.5%"
+        },
+        {
+          "key": "2",
+          "text": "0.1%"
+        },
+        {
+          "key": "3",
+          "text": "0.01%"
+        },
+        {
+          "key": "4",
+          "text": "0.05%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "0.5%"
+        },
+        {
+          "key": "2",
+          "text": "0.1%"
+        },
+        {
+          "key": "3",
+          "text": "0.01%"
+        },
+        {
+          "key": "4",
+          "text": "0.05%"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 0.05%",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 95",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 95, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "Rosa damascena की पंखुड़ियों से सुगंधित गुलाब तेल निकाला जाता है। इस प्रश्न की RPSC अंतिम उत्तर-कुंजी में तेल की मात्रा 0.05% (विकल्प 4) दी गई है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q096",
+      "concept_id": "catalog.food_safety_agriculture_abiotic_stress",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Crop Science",
+      "canonical_subtopic": "फसल शरीर क्रिया — लवणता सहनशीलता",
+      "question_number": 96,
+      "question_text_hi": "निम्नलिखित में से कौन-सी फसल उच्च लवणता सहन कर सकती है?",
+      "question_text_en": "Which of the following is a high salt-tolerant crop?",
+      "original_question_text_en": "Which of the following is a high salt-tolerant crop?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "टमाटर"
+        },
+        {
+          "key": "2",
+          "text": "चुकन्दर"
+        },
+        {
+          "key": "3",
+          "text": "फलियाँ"
+        },
+        {
+          "key": "4",
+          "text": "मिर्च"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tomato"
+        },
+        {
+          "key": "2",
+          "text": "Sugar beet"
+        },
+        {
+          "key": "3",
+          "text": "Beans"
+        },
+        {
+          "key": "4",
+          "text": "Chilli"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — चुकन्दर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 96",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 96, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "चुकन्दर अपेक्षाकृत अधिक लवण-सहिष्णु फसलों में से एक है। लवणता वाले क्षेत्रों में फसल चयन करते समय सहनशीलता एक महत्वपूर्ण गुण है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q097",
+      "concept_id": "catalog.food_safety_plant_pathology_tomato_diseases",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Pathology",
+      "canonical_subtopic": "सब्जी रोग — टमाटर का बक-आई रॉट",
+      "question_number": 97,
+      "question_text_hi": "टमाटर के बक-आई रॉट रोग का कारक कौन है?",
+      "question_text_en": "Buck-eye rot disease of tomato is caused by:",
+      "original_question_text_en": "Buck-eye rot disease of tomato is caused by:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Phytophthora nicotianae"
+        },
+        {
+          "key": "2",
+          "text": "Phytophthora lycopersici"
+        },
+        {
+          "key": "3",
+          "text": "Phytophthora colocasiae"
+        },
+        {
+          "key": "4",
+          "text": "Phytophthora infestans"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Phytophthora nicotianae"
+        },
+        {
+          "key": "2",
+          "text": "Phytophthora lycopersici"
+        },
+        {
+          "key": "3",
+          "text": "Phytophthora colocasiae"
+        },
+        {
+          "key": "4",
+          "text": "Phytophthora infestans"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — Phytophthora nicotianae",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 97",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 97, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "टमाटर का बक-आई रॉट Phytophthora nicotianae से जुड़ा रोग है। फल पर भूरे धब्बे और संकेंद्रित वलय जैसे लक्षण दिखाई दे सकते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q098",
+      "concept_id": "catalog.food_safety_plant_pathology_millets",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Pathology",
+      "canonical_subtopic": "अनाज रोग — बाजरे का हरित बाली रोग",
+      "question_number": 98,
+      "question_text_hi": "बाजरे का हरित बाली रोग (Green ear disease) किस रोगकारक से होता है?",
+      "question_text_en": "Green ear disease of pearl millet is caused by:",
+      "original_question_text_en": "Green ear disease of pearl millet is caused by:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Sclerospora graminicola"
+        },
+        {
+          "key": "2",
+          "text": "Plasmopara viticola"
+        },
+        {
+          "key": "3",
+          "text": "Peronospora parasitica"
+        },
+        {
+          "key": "4",
+          "text": "Peronospora sorghi"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sclerospora graminicola"
+        },
+        {
+          "key": "2",
+          "text": "Plasmopara viticola"
+        },
+        {
+          "key": "3",
+          "text": "Peronospora parasitica"
+        },
+        {
+          "key": "4",
+          "text": "Peronospora sorghi"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — Sclerospora graminicola",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 98",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 98, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "बाजरे का हरित बाली रोग oomycete Sclerospora graminicola से होता है। प्रभावित पुष्पक्रम में दानों के स्थान पर पत्ती-जैसी संरचनाएँ बन सकती हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q099",
+      "concept_id": "catalog.food_safety_agriculture_maize",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Crop Science",
+      "canonical_subtopic": "मक्का — फ्लिंट कॉर्न का वर्गीकरण",
+      "question_number": 99,
+      "question_text_hi": "भारत में सामान्यतः उगाए जाने वाले फ्लिंट कॉर्न को किस नाम से जाना जाता है?",
+      "question_text_en": "Flint corn commonly grown in India is also known as:",
+      "original_question_text_en": "Flint corn commonly grown in India is also known as:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Zea mays indentata"
+        },
+        {
+          "key": "2",
+          "text": "Zea mays indurata"
+        },
+        {
+          "key": "3",
+          "text": "Zea mays everta"
+        },
+        {
+          "key": "4",
+          "text": "Zea mays saccharata"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Zea mays indentata"
+        },
+        {
+          "key": "2",
+          "text": "Zea mays indurata"
+        },
+        {
+          "key": "3",
+          "text": "Zea mays everta"
+        },
+        {
+          "key": "4",
+          "text": "Zea mays saccharata"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Zea mays indurata",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 99",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 99, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "फ्लिंट कॉर्न का वानस्पतिक समूह Zea mays indurata है। इसके दानों का बाहरी भाग कठोर होता है, जो इसे डेंट कॉर्न से अलग करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q100",
+      "concept_id": "catalog.food_safety_agriculture_plant_virus_vectors",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Plant Protection",
+      "canonical_subtopic": "मूँग रोग — येलो मोजेक वायरस का वाहक",
+      "question_number": 100,
+      "question_text_hi": "मूँग फसल के येलो मोजेक वायरस (MYMV) का वाहक कौन है?",
+      "question_text_en": "Which of the following is the vector of mungbean yellow mosaic virus (MYMV)?",
+      "original_question_text_en": "Which of the following is the vector of mungbean yellow mosaic virus (MYMV)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Aphis craccivora"
+        },
+        {
+          "key": "2",
+          "text": "Bemisia tabaci"
+        },
+        {
+          "key": "3",
+          "text": "Megalurothrips distalis"
+        },
+        {
+          "key": "4",
+          "text": "Empoasca spp."
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Aphis craccivora"
+        },
+        {
+          "key": "2",
+          "text": "Bemisia tabaci"
+        },
+        {
+          "key": "3",
+          "text": "Megalurothrips distalis"
+        },
+        {
+          "key": "4",
+          "text": "Empoasca spp."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Bemisia tabaci",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; INDEPENDENT BILINGUAL BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 100",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 100, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=20",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "मूँग येलो मोजेक वायरस का प्रमुख वाहक सफेद मक्खी Bemisia tabaci है। यह रस चूसने वाला कीट संक्रमित पौधे से स्वस्थ पौधों तक विषाणु पहुँचा सकता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}
