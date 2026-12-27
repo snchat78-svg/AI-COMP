@@ -1,3 +1,15 @@
+## 2026-12-27 — SR-30 page-image gate retry and source-priority correction
+
+- Retried the unresolved SR-30 Group-B page-image gate for the remaining Rajasthan-GK OCR holds Q88–Q93/Q95. The official RPSC question-paper PDF destination was resolved from the official-source link as `https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/6FFF087D-A7E3-4B0B-8562-4BF044952FFA.pdf`, but the supported page fetch returned “URL is not accessible via this tool”. The repository's stored PDF raw URL also failed to open in the supported viewer. No page-image visual QA is claimed; no question text/options were reconstructed from unofficial mirrors.
+- The official RPSC final answer key remains accessible and confirms the option sequence for Q88–Q95: 88=3, 89=4, 90=1, 91=2, 92=1, 93=1, 94=deleted, 95=2. This validates answer-key metadata only; it does not supply the missing stems/options or clear the OCR holds.
+- Reconciled the stale immediate-next-action note: SR-28 Q61–Q70 are Statistics, and its tracker explicitly marks them deferred until the Rajasthan/Indian-GK sweep is complete. Do not start them ahead of the user's subject priority. Continue with the earliest remaining Rajasthan/Indian-GK tracker item that can be transcribed from an accessible, source-attributed official source; otherwise keep it explicitly held.
+- Current main at start of this audit: `87dc61cd0a0ef40d9d3f4a1a70bcfdf227967dc4`. Exact-head Flutter run [#52047607817](https://github.com/snchat78-svg/AI-COMP/actions/runs/52047607817): Dart analysis passed; mobile tests still in progress; release APK build/verification/upload pending; Firebase distributable gate skipped. Exact-head backend run [#52047607840](https://github.com/snchat78-svg/AI-COMP/actions/runs/52047607840) queued. Flutter run had no artifact at inspection. No APK availability or distributable signing is claimed.
+- Phases unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on operational official-source reachability. No candidate promotion, live DB write, migration, or security bypass.
+
+**EXACT NEXT ACTION:** resume the first unprocessed Rajasthan-GK tracker row across SR-26–SR-35; use only the stored official source or another official/authorized institutional copy, and leave any item whose full four-option page cannot be inspected as an OCR hold.
+ 
+---
+
 ## 2026-12-27 — SR-28 Q56 status correction and Q51-Q60 intake detail
 
 - SR-28 Q51–Q60 candidate asset is integrated: **6 candidates** Q51, Q52, Q54, Q55, Q57, Q59. Q53, Q56, Q58 and Q60 are `SKIPPED_OCR_UNREADABLE`; Q56 is **not deleted** (RPSC final key lists option 4) but its factorial-expression options cannot be reconstructed with confidence. Q56 must not be marked as an official deletion.
