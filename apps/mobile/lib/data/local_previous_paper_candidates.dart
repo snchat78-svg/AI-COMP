@@ -1057,6 +1057,19 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-20',
     );
 
+    final jloPaperIvRows = await _readSeriesGkAsset(
+      'assets/question_bank/rpsc_jlo_2025_paper_iv_hindi_english_candidates.json',
+      sourceId: 'JLO-P4',
+      examName: 'RPSC Junior Legal Officer (Jaipur Development Authority Department) Competitive Examination 2025',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/manual-paper-intake/%20rpsc%20hindi%20english.pdf',
+      expectedCount: 150,
+      expectedMaxQuestionNumber: 150,
+      expectedQuestionNumbers: const <int>{
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150
+      },
+      answerKeyStatus: 'MODEL_KEY_ONLY_FINAL_KEY_NOT_LOCATED',
+    );
+
     final sr34IndianWorldGkRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json',
       sourceId: 'SR-34',
@@ -2650,6 +2663,7 @@ class LocalPreviousPaperCandidates {
       ...sr32IndianWorldGkRows,
       ...sr33IndianWorldGkRows,
       ...sr33ScienceRows,
+      ...jloPaperIvRows,
       ...sr34IndianWorldGkRows,
       ...sr35IndianWorldGkRows,
       ...sr31RajasthanGkRows,
