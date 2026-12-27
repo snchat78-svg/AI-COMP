@@ -1,0 +1,535 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-28 Statistics Q31-Q40: eight readable review candidates; Q33 skipped due broken MGF transcription and Q40 excluded as officially deleted.",
+  "candidate_count": 8,
+  "source_question_count": 10,
+  "excluded_question_numbers": [
+    40
+  ],
+  "skipped_question_numbers": [
+    33
+  ],
+  "skipped_questions": [
+    {
+      "question_number": 33,
+      "pdf_page": 7,
+      "reason": "The MGF expression is broken in the raw OCR/searchable transcription (denominator/power and normalization unreadable). The official key says option 2, but the MGF cannot be reconstructed reliably; skipped without guessing."
+    }
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "note": "RPSC final-key options: Q31=3,Q32=3,Q33=2 (skipped because MGF unreadable),Q34=2,Q35=1,Q36=2,Q37=1,Q38=1,Q39=3,Q40=deleted. All candidates remain review-only.",
+  "source_manifest": {
+    "source_id": "SR-28",
+    "file_name": "28. gk.pdf",
+    "sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+    "pdf_pages": 32,
+    "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+    "exam_date": "2024-02-25",
+    "booklet_code": "SOS-32",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+    "secondary_question_reference": "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q031",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "संयोजन एवं प्रायिकता",
+      "question_number": 31,
+      "question_text_hi": "तीन सिक्कों को एक साथ उछालने पर अधिकतम एक चित (Head) आने की प्रायिकता कितनी है?",
+      "original_question_text_en": "In tossing three coins at a time, the probability of getting at most one head is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "3/8"
+        },
+        {
+          "key": "2",
+          "text": "7/8"
+        },
+        {
+          "key": "3",
+          "text": "1/2"
+        },
+        {
+          "key": "4",
+          "text": "1/8"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 1/2",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 7,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 31",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 31, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=7",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "तीन सिक्कों के कुल 2³=8 समान संभावित परिणाम होते हैं। अधिकतम एक चित आने के अनुकूल परिणाम TTT, HTT, THT और TTH हैं, कुल 4। इसलिए प्रायिकता 4/8=1/2 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q032",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "नमूना अनुपात एवं बीटा-द्वितीय वितरण",
+      "question_number": 32,
+      "question_text_hi": "यदि X₁, X₂ और X₃ स्वतंत्र मानक प्रसामान्य यादृच्छिक चर हैं, तो U = X₁²/(X₂² + X₃²) का प्रायिकता बंटन कौन-सा होगा?",
+      "original_question_text_en": "If X₁, X₂ and X₃ are independent standard normal random variables, then the distribution of U = X₁²/(X₂² + X₃²) is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "β₂(1/2, 1/2)"
+        },
+        {
+          "key": "2",
+          "text": "β₁(1/2, 1/2)"
+        },
+        {
+          "key": "3",
+          "text": "β₂(1/2, 1)"
+        },
+        {
+          "key": "4",
+          "text": "F(1, 2)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बीटा-द्वितीय बंटन β₂(1/2, 1)",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 7,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 32",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 32, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=7",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "SQUARED_NUMERATOR_RECONCILED_TO_RAW_PDF_OCR; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "X₁² का बंटन χ²(1) और X₂²+X₃² का बंटन χ²(2) होता है। ये स्वतंत्र हैं। दो स्वतंत्र काई-वर्ग चरों का अनुपात बीटा-द्वितीय (Beta-prime) बंटन देता है; यहाँ प्राचल 1/2 और 1 हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q034",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "परस्पर अपवर्जी घटनाएँ एवं पूरक प्रायिकता",
+      "question_number": 34,
+      "question_text_hi": "घटना A के होने की प्रायिकता 0.60 और घटना B की 0.25 है। यदि A और B परस्पर अपवर्जी घटनाएँ हैं, तो दोनों में से किसी के भी नहीं होने की प्रायिकता कितनी है?",
+      "original_question_text_en": "The probability of occurrence of event A is 0.60 and that of B is 0.25. If A and B are mutually exclusive, the probability that neither occurs is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "0.35"
+        },
+        {
+          "key": "2",
+          "text": "0.15"
+        },
+        {
+          "key": "3",
+          "text": "0.75"
+        },
+        {
+          "key": "4",
+          "text": "0.85"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 0.15",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 7,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 34",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 34, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=7",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "परस्पर अपवर्जी घटनाओं के लिए P(A∪B)=P(A)+P(B)=0.60+0.25=0.85। किसी भी घटना के न होने की प्रायिकता 1−0.85=0.15 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q035",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "स्वतंत्र प्वायसाँ चर एवं प्रसरण",
+      "question_number": 35,
+      "question_text_hi": "यदि X और Y स्वतंत्र प्वायसाँ चर हैं तथा P(X=1)=P(X=2) और P(Y=2)=P(Y=3), तो (X−2Y) का प्रसरण कितना होगा?",
+      "original_question_text_en": "If X and Y are independent Poisson variates such that P(X=1)=P(X=2) and P(Y=2)=P(Y=3), then the variance of (X−2Y) is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "14"
+        },
+        {
+          "key": "2",
+          "text": "8"
+        },
+        {
+          "key": "3",
+          "text": "10"
+        },
+        {
+          "key": "4",
+          "text": "15"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 14",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 8,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 35",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 35, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=8",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "प्वायसाँ चर के लिए P(X=1)=P(X=2) से λₓ=2 प्राप्त होता है। इसी प्रकार P(Y=2)=P(Y=3) से λᵧ=3। स्वतंत्रता के कारण Var(X−2Y)=Var(X)+4Var(Y)=2+4×3=14।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q036",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "स्वतंत्र गामा चर एवं बीटा-प्रथम वितरण",
+      "question_number": 36,
+      "question_text_hi": "यदि X और Y क्रमशः m तथा n प्राचलों वाले दो स्वतंत्र गामा चर हैं, तो X/(X+Y) का बंटन कौन-सा होगा?",
+      "original_question_text_en": "If X and Y are two independent Gamma variates with parameters m and n respectively, then the distribution of X/(X+Y) is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गामा बंटन"
+        },
+        {
+          "key": "2",
+          "text": "प्रथम प्रकार का बीटा बंटन"
+        },
+        {
+          "key": "3",
+          "text": "द्वितीय प्रकार का बीटा बंटन"
+        },
+        {
+          "key": "4",
+          "text": "ज्यामितीय बंटन"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रथम प्रकार का बीटा बंटन",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 8,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 36",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 36, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=8",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "समान scale parameter वाले स्वतंत्र Gamma(m) और Gamma(n) चरों के अनुपात X/(X+Y) का बंटन Beta-I(m,n) होता है। इसका मान 0 और 1 के बीच रहता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q037",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "मानक प्रसामान्य चरों का अनुपात एवं कॉशी बंटन",
+      "question_number": 37,
+      "question_text_hi": "यदि X और Y दो स्वतंत्र मानक प्रसामान्य चर हैं, तो X/Y का बंटन कौन-सा होगा?",
+      "original_question_text_en": "If X and Y are two independent standard normal variates, then the distribution of X/Y is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मानक कॉशी बंटन"
+        },
+        {
+          "key": "2",
+          "text": "मानक प्रसामान्य बंटन"
+        },
+        {
+          "key": "3",
+          "text": "गामा बंटन"
+        },
+        {
+          "key": "4",
+          "text": "प्रथम प्रकार का बीटा बंटन"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मानक कॉशी बंटन",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 8,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 37",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 37, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=8",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "दो स्वतंत्र मानक सामान्य चरों का अनुपात मानक Cauchy वितरण का अनुसरण करता है। इसका घनत्व f(t)=1/[π(1+t²)] होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q038",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "बीटा-द्वितीय से बीटा-प्रथम बंटन में रूपांतरण",
+      "question_number": 38,
+      "question_text_hi": "यदि X का बंटन बीटा-द्वितीय β₂(u,v) है, तो X और Y के बीच कौन-सा रूपांतरण Y को बीटा-प्रथम β₁(u,v) बंटन देगा?",
+      "original_question_text_en": "If X ~ Beta-II(u,v), then which transformation between X and Y gives Y ~ Beta-I(u,v)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1 + X = 1/Y"
+        },
+        {
+          "key": "2",
+          "text": "1 + Y = 1/X"
+        },
+        {
+          "key": "3",
+          "text": "X = 1 + 1/Y"
+        },
+        {
+          "key": "4",
+          "text": "X = 1 + Y"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 1+X=1/Y (अर्थात Y=1/(1+X))",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 8,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 38",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 38, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=8",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "बीटा-द्वितीय चर X का मान धनात्मक होता है। रूपांतरण Y=1/(1+X) उसे (0,1) के बीच सीमित करता है और Beta-I(u,v) बंटन प्राप्त होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-28-Q039",
+      "concept_id": "catalog.indian_statistics_probability_distributions_and_random_variables",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "सांख्यिकी एवं मात्रात्मक विश्लेषण",
+      "canonical_subtopic": "बीटा-प्रथम एवं बीटा-द्वितीय बंटन की सीमा",
+      "question_number": 39,
+      "question_text_hi": "निम्नलिखित में से किस बंटन का परास (0, ∞) है?",
+      "original_question_text_en": "Which of the following distributions has range (0, infinity)?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रसामान्य बंटन"
+        },
+        {
+          "key": "2",
+          "text": "कॉशी बंटन"
+        },
+        {
+          "key": "3",
+          "text": "बीटा-द्वितीय बंटन (β₂)"
+        },
+        {
+          "key": "4",
+          "text": "बीटा-प्रथम बंटन (β₁)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बीटा-द्वितीय बंटन (β₂)",
+      "exam_name": "RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others",
+      "exam_year": 2023,
+      "exam_date": "2024-02-25",
+      "paper_name": "G.K. & Others",
+      "paper_code": "00",
+      "booklet_code": "SOS-32",
+      "language": "Hindi",
+      "pdf_page": 8,
+      "source_label": "SR-28 | Statistical Officer (Statistics Dept.) Comp. Exam-2023 — प्रश्न 39",
+      "source_reference": "SR-28 — RPSC Statistical Officer (Statistics Dept.) Competitive Examination 2023 — G.K. & Others, SOS-32, प्रश्न 39, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/28.%20gk.pdf#page=8",
+      "source_sha256": "2ba1aa46f2b23a709287daed3088cd15d45a7998dc1b30a22806844179359143",
+      "answer_key_label": "RPSC Official Final Answer Key — published 02-09-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-09-02",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_OCR; SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION_CROSS_CHECK; RPSC_OFFICIAL_FINAL_ANSWER_KEY",
+      "answer_review_flag": "ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_PROOFREADING_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; SECONDARY_TRANSCRIPTION_RECONCILED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_CROSS_CHECKED_TO_SEARCHABLE_SECONDARY_QUESTION_TRANSCRIPTION; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_hi": "बीटा-प्रथम बंटन का परास (0,1) होता है, जबकि बीटा-द्वितीय (Beta-prime) बंटन धनात्मक वास्तविक संख्याओं पर परिभाषित होता है। इसलिए इसका परास (0,∞) है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/582EAB3D-DC58-4454-9BF0-6F643CBDF29A.pdf",
+        "https://realnorth.app/en/exam/rpsc-statistical-officer/paper/2023"
+      ]
+    }
+  ]
+}
