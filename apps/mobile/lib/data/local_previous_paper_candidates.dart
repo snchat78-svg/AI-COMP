@@ -1046,6 +1046,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-20',
     );
 
+    final sr33ScienceRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr33_science_technology_q6_candidates.json',
+      sourceId: 'SR-33',
+      examName: 'Assistant Engineer - Civil (Local Self Govt. Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/33.%20gk.pdf',
+      expectedCount: 1,
+      expectedMaxQuestionNumber: 40,
+      expectedQuestionNumbers: const <int>{6},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-06-20',
+    );
+
     final sr34IndianWorldGkRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json',
       sourceId: 'SR-34',
@@ -2638,6 +2649,7 @@ class LocalPreviousPaperCandidates {
       ...sr31IndianWorldGkRows,
       ...sr32IndianWorldGkRows,
       ...sr33IndianWorldGkRows,
+      ...sr33ScienceRows,
       ...sr34IndianWorldGkRows,
       ...sr35IndianWorldGkRows,
       ...sr31RajasthanGkRows,
