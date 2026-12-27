@@ -1,0 +1,1670 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-27",
+  "description": "SR-31 Q131-Q150: final 20 valid questions from the Food Safety Officer 2022 booklet. Includes food storage, standards, packaging, Rajasthan history, culture, folk deities and music. Bilingual options with RPSC official final-key answers and Hindi explanation drafts.",
+  "candidate_count": 20,
+  "source_question_count": 20,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "deferred_question_numbers": [
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "note": "Printed OSF-32 page mapping: Q131-Q134 p.26; Q135-Q138 p.27; Q139-Q142 p.28; Q143-Q146 p.29; Q147-Q150 p.30. RPSC official final-key choices cross-checked. Original repository PDF page-image QA, independent Hindi explanation proofreading and specialist taxonomy review remain pending. Q130 is officially deleted and excluded.",
+  "source_manifest": {
+    "source_id": "SR-31",
+    "file_name": "31. gk.pdf",
+    "sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+    "pdf_pages": 32,
+    "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+    "exam_date": "2023-06-27",
+    "booklet_code": "OSF-32",
+    "paper_code": "00",
+    "total_questions": 150,
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29"
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q131",
+      "concept_id": "catalog.food_safety_food_storage_respiration",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Storage and Physiology",
+      "canonical_subtopic": "सब्जियों की श्वसन दर — भंडारण व्यवहार",
+      "question_number": 131,
+      "question_text_hi": "निम्नलिखित सब्जियों को उनकी श्वसन दर से सुमेलित कीजिए: लहसुन, गाजर और मटर।",
+      "question_text_en": "Match the following vegetables with their respiration rates: garlic, carrot and peas.",
+      "original_question_text_en": "Match the following vegetables with their respiration rates: garlic, carrot and peas.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "निम्न—मटर, मध्यम—गाजर, उच्च—लहसुन"
+        },
+        {
+          "key": "2",
+          "text": "निम्न—लहसुन, मध्यम—गाजर, उच्च—मटर"
+        },
+        {
+          "key": "3",
+          "text": "निम्न—गाजर, मध्यम—लहसुन, उच्च—मटर"
+        },
+        {
+          "key": "4",
+          "text": "निम्न—लहसुन, मध्यम—मटर, उच्च—गाजर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "निम्न—मटर, मध्यम—गाजर, उच्च—लहसुन"
+        },
+        {
+          "key": "2",
+          "text": "निम्न—लहसुन, मध्यम—गाजर, उच्च—मटर"
+        },
+        {
+          "key": "3",
+          "text": "निम्न—गाजर, मध्यम—लहसुन, उच्च—मटर"
+        },
+        {
+          "key": "4",
+          "text": "निम्न—लहसुन, मध्यम—मटर, उच्च—गाजर"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — निम्न—लहसुन, मध्यम—गाजर, उच्च—मटर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 131",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 131, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "लहसुन की श्वसन दर कम, गाजर की मध्यम और मटर की अधिक होती है। अधिक श्वसन दर वाले उत्पाद सामान्यतः जल्दी गुणवत्ता खोते हैं, इसलिए उनका भंडारण अधिक सावधानी से किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q132",
+      "concept_id": "catalog.food_safety_food_laws_history",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Standards and Regulation",
+      "canonical_subtopic": "खाद्य कानून — PFA, FPO और AGMARK के वर्ष",
+      "question_number": 132,
+      "question_text_hi": "निम्नलिखित अधिनियमों/आदेशों को उनके स्थापना-वर्ष के साथ सुमेलित कीजिए: (a) खाद्य अपमिश्रण निवारण अधिनियम (PFA), (b) फल उत्पाद आदेश (FPO), (c) कृषि उपज (ग्रेडिंग एवं मार्केटिंग) अधिनियम (AGMARK)।",
+      "question_text_en": "Match the following acts/orders with their year of inception: (a) Prevention of Food Adulteration Act (PFA), (b) Fruit Products Order (FPO), (c) Agricultural Produce (Grading and Marketing) Act (AGMARK).",
+      "original_question_text_en": "Match the following acts/orders with their year of inception: (a) Prevention of Food Adulteration Act (PFA), (b) Fruit Products Order (FPO), (c) Agricultural Produce (Grading and Marketing) Act (AGMARK).",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "PFA–1954, FPO–1937, AGMARK–1955"
+        },
+        {
+          "key": "2",
+          "text": "PFA–1937, FPO–1954, AGMARK–1955"
+        },
+        {
+          "key": "3",
+          "text": "PFA–1955, FPO–1954, AGMARK–1937"
+        },
+        {
+          "key": "4",
+          "text": "PFA–1954, FPO–1955, AGMARK–1937"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "PFA–1954, FPO–1937, AGMARK–1955"
+        },
+        {
+          "key": "2",
+          "text": "PFA–1937, FPO–1954, AGMARK–1955"
+        },
+        {
+          "key": "3",
+          "text": "PFA–1955, FPO–1954, AGMARK–1937"
+        },
+        {
+          "key": "4",
+          "text": "PFA–1954, FPO–1955, AGMARK–1937"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — PFA–1954, FPO–1955, AGMARK–1937",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 132",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 132, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "PFA अधिनियम 1954, FPO 1955 तथा AGMARK व्यवस्था/कानून 1937 से संबंधित है। इसलिए सही क्रम PFA–1954, FPO–1955, AGMARK–1937 अर्थात विकल्प 4 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q133",
+      "concept_id": "catalog.food_safety_food_allergens",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Safety and Allergens",
+      "canonical_subtopic": "खाद्य एलर्जेन — ग्लूटेन युक्त अनाज",
+      "question_number": 133,
+      "question_text_hi": "CODEX मानकों के अनुसार निम्नलिखित में से कौन-सा खाद्य एलर्जेन समूह है?",
+      "question_text_en": "According to CODEX standards, which of the following is a food allergen?",
+      "original_question_text_en": "According to CODEX standards, which of the following is a food allergen?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनाज (Cereals)"
+        },
+        {
+          "key": "2",
+          "text": "फल"
+        },
+        {
+          "key": "3",
+          "text": "सब्जियाँ"
+        },
+        {
+          "key": "4",
+          "text": "फलों के रस"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cereals"
+        },
+        {
+          "key": "2",
+          "text": "Fruits"
+        },
+        {
+          "key": "3",
+          "text": "Vegetables"
+        },
+        {
+          "key": "4",
+          "text": "Fruit juices"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अनाज (Cereals)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 133",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 133, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "CODEX के प्रमुख एलर्जेन समूहों में ग्लूटेन युक्त अनाज जैसे गेहूँ, राई और जौ शामिल हैं। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q134",
+      "concept_id": "catalog.food_safety_food_packaging_aseptic",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Packaging",
+      "canonical_subtopic": "एसेप्टिक पैकेजिंग — भंडारण एवं उत्पाद प्रकार",
+      "question_number": 134,
+      "question_text_hi": "कथनों पर विचार कीजिए: कथन 1—एसेप्टिक पैकेज को रेफ्रिजरेटर में रखना चाहिए। कथन 2—एसेप्टिक पैकेजिंग में केवल तरल उत्पाद ही पैक किए जाते हैं।",
+      "question_text_en": "Consider the statements: Statement 1—Aseptic packages should be stored in a refrigerator. Statement 2—Only liquid products are packed by aseptic packaging.",
+      "original_question_text_en": "Consider the statements: Statement 1—Aseptic packages should be stored in a refrigerator. Statement 2—Only liquid products are packed by aseptic packaging.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कथन 1 सत्य, कथन 2 असत्य"
+        },
+        {
+          "key": "2",
+          "text": "दोनों कथन असत्य"
+        },
+        {
+          "key": "3",
+          "text": "दोनों कथन सत्य"
+        },
+        {
+          "key": "4",
+          "text": "कथन 1 असत्य, कथन 2 सत्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Statement 1 is true but Statement 2 is false"
+        },
+        {
+          "key": "2",
+          "text": "Both statements are false"
+        },
+        {
+          "key": "3",
+          "text": "Both statements are true"
+        },
+        {
+          "key": "4",
+          "text": "Statement 1 is false but Statement 2 is true"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — दोनों कथन असत्य",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 26,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 134",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 134, PDF पृष्ठ 26",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=26",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "वाणिज्यिक रूप से स्टेराइल एसेप्टिक पैकेज सामान्यतः कमरे के तापमान पर सुरक्षित रखे जा सकते हैं। एसेप्टिक पैकेजिंग केवल तरल पदार्थों तक सीमित नहीं है; प्यूरी और कुछ ठोस/अर्धठोस उत्पाद भी पैक किए जा सकते हैं। दोनों कथन असत्य हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q135",
+      "concept_id": "catalog.food_safety_haccp_ghp_gmp",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Safety Management",
+      "canonical_subtopic": "खाद्य सुरक्षा प्रणालियाँ — GHP, HACCP एवं GMP",
+      "question_number": 135,
+      "question_text_hi": "निम्नलिखित में से कौन-से खाद्य सुरक्षा उपकरण/प्रणालियाँ हैं? A. अच्छा स्वच्छता अभ्यास (GHP), B. जोखिम विश्लेषण एवं महत्वपूर्ण नियंत्रण बिंदु (HACCP), C. अच्छा विनिर्माण अभ्यास (GMP), D. हेल्थ फूड प्रोडक्शन।",
+      "question_text_en": "Which of the following are food safety tools? A. Good Hygiene Practice (GHP), B. Hazard Analysis and Critical Control Points (HACCP), C. Good Manufacturing Practice (GMP), D. Health Food Production.",
+      "original_question_text_en": "Which of the following are food safety tools? A. Good Hygiene Practice (GHP), B. Hazard Analysis and Critical Control Points (HACCP), C. Good Manufacturing Practice (GMP), D. Health Food Production.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A"
+        },
+        {
+          "key": "2",
+          "text": "A और D"
+        },
+        {
+          "key": "3",
+          "text": "A, B और C"
+        },
+        {
+          "key": "4",
+          "text": "केवल B"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A"
+        },
+        {
+          "key": "2",
+          "text": "A and D"
+        },
+        {
+          "key": "3",
+          "text": "A, B and C"
+        },
+        {
+          "key": "4",
+          "text": "Only B"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — A, B और C",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 27,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 135",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 135, PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=27",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "GHP, HACCP और GMP खाद्य स्वच्छता तथा जोखिम नियंत्रण की मान्य प्रणालियाँ हैं। ‘Health Food Production’ इस सूची में मानक खाद्य-सुरक्षा उपकरण नहीं है; इसलिए A, B और C सही हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q136",
+      "concept_id": "catalog.food_safety_food_packaging_active",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Packaging",
+      "canonical_subtopic": "सक्रिय पैकेजिंग — एथिलीन स्कैवेंजर",
+      "question_number": 136,
+      "question_text_hi": "सक्रिय पैकेजिंग में निम्नलिखित में से किस पदार्थ का उपयोग एथिलीन स्कैवेंजर के रूप में किया जा सकता है?",
+      "question_text_en": "Which of the following can be used as an ethylene scavenger in active packaging?",
+      "original_question_text_en": "Which of the following can be used as an ethylene scavenger in active packaging?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फेरस ऑक्साइड"
+        },
+        {
+          "key": "2",
+          "text": "मैग्नीशियम ऑक्साइड"
+        },
+        {
+          "key": "3",
+          "text": "कैल्शियम ऑक्साइड"
+        },
+        {
+          "key": "4",
+          "text": "पोटैशियम परमैंगनेट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ferrous oxide"
+        },
+        {
+          "key": "2",
+          "text": "Magnesium oxide"
+        },
+        {
+          "key": "3",
+          "text": "Calcium oxide"
+        },
+        {
+          "key": "4",
+          "text": "Potassium permanganate"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — पोटैशियम परमैंगनेट",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 27,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 136",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 136, PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=27",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "पोटैशियम परमैंगनेट एथिलीन का ऑक्सीकरण करके उसकी सांद्रता कम करता है। इसका उपयोग फल-सब्जियों के भंडारण में पकने की प्रक्रिया धीमी करने के लिए एथिलीन स्कैवेंजर के रूप में किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q137",
+      "concept_id": "catalog.food_safety_food_packaging_permeability",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Packaging",
+      "canonical_subtopic": "पैकेजिंग सामग्री — गैस पारगम्यता के कारक",
+      "question_number": 137,
+      "question_text_hi": "प्लास्टिक में गैसों के पारगमन की दर निम्नलिखित में से किन कारकों पर निर्भर करती है? A. प्लास्टिक का प्रकार, B. प्लास्टिक की मोटाई, C. गैस की सांद्रता/दाब-अंतर, D. गैस का तापमान।",
+      "question_text_en": "On which of the following does the rate of gas permeation through plastics depend? A. Type of plastic, B. Thickness of plastic, C. Gas concentration/pressure gradient, D. Gas temperature.",
+      "original_question_text_en": "On which of the following does the rate of gas permeation through plastics depend? A. Type of plastic, B. Thickness of plastic, C. Gas concentration/pressure gradient, D. Gas temperature.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A, B और C"
+        },
+        {
+          "key": "2",
+          "text": "केवल A, B और D"
+        },
+        {
+          "key": "3",
+          "text": "केवल B, C और D"
+        },
+        {
+          "key": "4",
+          "text": "A, B, C और D सभी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A, B and C"
+        },
+        {
+          "key": "2",
+          "text": "Only A, B and D"
+        },
+        {
+          "key": "3",
+          "text": "Only B, C and D"
+        },
+        {
+          "key": "4",
+          "text": "A, B, C and D"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — A, B, C और D सभी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 27,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 137",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 137, PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=27",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "गैस पारगम्यता पॉलिमर के प्रकार, फिल्म की मोटाई, गैस के आंशिक-दाब/सांद्रता अंतर और तापमान पर निर्भर करती है। इसलिए चारों कारक शामिल हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q138",
+      "concept_id": "catalog.food_safety_food_laws_adulteration",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Food Standards and Regulation",
+      "canonical_subtopic": "खाद्य मिलावट — PFA के अंतर्गत स्थितियाँ",
+      "question_number": 138,
+      "question_text_hi": "खाद्य अपमिश्रण निवारण अधिनियम (PFA) के अनुसार किन स्थितियों में खाद्य पदार्थ को मिलावटी माना जा सकता है? A. रोगग्रस्त पशु से प्राप्त, B. मसालों को उनका सार निकाले जाने के बाद बेचना, C. निर्धारित सीमा से अधिक निषिद्ध/अनुमत परिरक्षक मिलाना, D. लेबल पर झूठे दावे करना।",
+      "question_text_en": "Under the Prevention of Food Adulteration Act, when may food be considered adulterated? A. Obtained from a diseased animal, B. Spices sold after their essence has been removed, C. Preservatives used beyond prescribed limits, D. False claims made on the label.",
+      "original_question_text_en": "Under the Prevention of Food Adulteration Act, when may food be considered adulterated? A. Obtained from a diseased animal, B. Spices sold after their essence has been removed, C. Preservatives used beyond prescribed limits, D. False claims made on the label.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A और C"
+        },
+        {
+          "key": "2",
+          "text": "A और D"
+        },
+        {
+          "key": "3",
+          "text": "A, B और C"
+        },
+        {
+          "key": "4",
+          "text": "C और D"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A and C"
+        },
+        {
+          "key": "2",
+          "text": "A and D"
+        },
+        {
+          "key": "3",
+          "text": "A, B and C"
+        },
+        {
+          "key": "4",
+          "text": "C and D"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — A, B और C",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 27,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 138",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 138, PDF पृष्ठ 27",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=27",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "रोगग्रस्त पशु से प्राप्त खाद्य, सार-विहीन मसाले बेचना तथा परिरक्षकों का निर्धारित सीमा से अधिक उपयोग मिलावट की श्रेणी में आते हैं। झूठे लेबल दावे misbranding की श्रेणी से जुड़े हैं; इसलिए A, B और C सही हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q139",
+      "concept_id": "catalog.rajasthan_history_archaeology_sites",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan History and Archaeology",
+      "canonical_subtopic": "पुरातत्व — भरतपुर का नोह स्थल",
+      "question_number": 139,
+      "question_text_hi": "भरतपुर जिले के किस गाँव में उत्खनन से ताम्रयुगीन सभ्यता के अवशेष मिले हैं?",
+      "question_text_en": "From the excavation of which village in Bharatpur district have remains of a Copper Age civilisation been found?",
+      "original_question_text_en": "From the excavation of which village in Bharatpur district have remains of a Copper Age civilisation been found?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नदबई"
+        },
+        {
+          "key": "2",
+          "text": "नोह"
+        },
+        {
+          "key": "3",
+          "text": "रूपबास"
+        },
+        {
+          "key": "4",
+          "text": "कुम्हेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Nadbai"
+        },
+        {
+          "key": "2",
+          "text": "Noh"
+        },
+        {
+          "key": "3",
+          "text": "Roopbas"
+        },
+        {
+          "key": "4",
+          "text": "Kumher"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — नोह",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 28,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 139",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 139, PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=28",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "भरतपुर जिले का नोह पुरातात्विक स्थल उत्खनन में ताम्रयुगीन/प्राचीन सांस्कृतिक अवशेषों के लिए जाना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q140",
+      "concept_id": "catalog.rajasthan_history_mughal_relations",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan History",
+      "canonical_subtopic": "बीकानेर रियासत — महाराजा रायसिंह की मनसब",
+      "question_number": 140,
+      "question_text_hi": "मुगल सम्राट जहाँगीर ने बीकानेर के महाराजा रायसिंह को कितनी मनसब प्रदान की थी?",
+      "question_text_en": "What mansab was granted to Maharaja Rai Singh of Bikaner by Mughal Emperor Jahangir?",
+      "original_question_text_en": "What mansab was granted to Maharaja Rai Singh of Bikaner by Mughal Emperor Jahangir?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "4,500"
+        },
+        {
+          "key": "2",
+          "text": "5,000"
+        },
+        {
+          "key": "3",
+          "text": "6,000"
+        },
+        {
+          "key": "4",
+          "text": "4,000"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Four thousand five hundred"
+        },
+        {
+          "key": "2",
+          "text": "Five thousand"
+        },
+        {
+          "key": "3",
+          "text": "Six thousand"
+        },
+        {
+          "key": "4",
+          "text": "Four thousand"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 5,000",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 28,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 140",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 140, PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=28",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी में विकल्प 2 (5,000) सही है। मनसब मुगल प्रशासन में पद/सैन्य दायित्व का दर्जा दर्शाता था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q141",
+      "concept_id": "catalog.rajasthan_history_freedom_movement",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan History",
+      "canonical_subtopic": "जयपुर में राजनीतिक जागरण — अर्जुनलाल सेठी",
+      "question_number": 141,
+      "question_text_hi": "जयपुर में राजनीतिक चेतना के उदय और विकास में निम्नलिखित में से किसने योगदान दिया?",
+      "question_text_en": "Which of the following contributed to the emergence and development of political consciousness in Jaipur?",
+      "original_question_text_en": "Which of the following contributed to the emergence and development of political consciousness in Jaipur?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयनारायण व्यास"
+        },
+        {
+          "key": "2",
+          "text": "अर्जुनलाल सेठी"
+        },
+        {
+          "key": "3",
+          "text": "माणिक्यलाल वर्मा"
+        },
+        {
+          "key": "4",
+          "text": "भोगीलाल पांड्या"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jainarayan Vyas"
+        },
+        {
+          "key": "2",
+          "text": "Arjunlal Sethi"
+        },
+        {
+          "key": "3",
+          "text": "Manikya Lal Verma"
+        },
+        {
+          "key": "4",
+          "text": "Bhojilal Pandya"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अर्जुनलाल सेठी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 28,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 141",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 141, PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=28",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "अर्जुनलाल सेठी जयपुर के प्रमुख क्रांतिकारी और राष्ट्रवादी कार्यकर्ता थे। उन्होंने युवाओं में राजनीतिक चेतना और स्वतंत्रता आंदोलन की भावना विकसित करने में योगदान दिया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q142",
+      "concept_id": "catalog.rajasthan_history_peasant_movements",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan History",
+      "canonical_subtopic": "किसान आंदोलन — बेगूँ आंदोलन के नेता",
+      "question_number": 142,
+      "question_text_hi": "निम्नलिखित में से कौन-सा किसान और किसान आंदोलन का युग्म सही सुमेलित है?",
+      "question_text_en": "Which of the following pairs of peasants and peasant movements is correctly matched?",
+      "original_question_text_en": "Which of the following pairs of peasants and peasant movements is correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रूपाजी एवं कृपाजी — बेगूँ किसान आंदोलन"
+        },
+        {
+          "key": "2",
+          "text": "नानक भील एवं देवीलाल गुर्जर — बीकानेर किसान आंदोलन"
+        },
+        {
+          "key": "3",
+          "text": "नानजी एवं ठाकरी पटेल — बूंदी किसान आंदोलन"
+        },
+        {
+          "key": "4",
+          "text": "देवा गुर्जर एवं भवानी शंकर — सीकर किसान आंदोलन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rupaji and Kripaji — Begun Peasant Movement"
+        },
+        {
+          "key": "2",
+          "text": "Nanak Bhil and Dev Lal Gujar — Bikaner Peasant Movement"
+        },
+        {
+          "key": "3",
+          "text": "Nanji and Thakari Patel — Bundi Peasant Movement"
+        },
+        {
+          "key": "4",
+          "text": "Deva Gujar and Bhawani Shankar — Sikar Peasant Movement"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — रूपाजी एवं कृपाजी — बेगूँ किसान आंदोलन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 28,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 142",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 142, PDF पृष्ठ 28",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=28",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "रूपाजी और कृपाजी बेगूँ किसान आंदोलन से जुड़े प्रमुख किसान नेता थे। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q143",
+      "concept_id": "catalog.rajasthan_history_freedom_movement_cases",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan History",
+      "canonical_subtopic": "बीकानेर राजद्रोह एवं षड्यंत्र प्रकरण",
+      "question_number": 143,
+      "question_text_hi": "निम्नलिखित व्यक्तियों पर विचार कीजिए: (i) गोपालदास, (ii) खुबराम, (iii) सत्यनारायण, (iv) मानमल जैन। इनमें से कौन बीकानेर राजद्रोह एवं षड्यंत्र मामले में सम्मिलित थे?",
+      "question_text_en": "Consider the following persons: (i) Gopal Das, (ii) Khub Ram, (iii) Satyanarain, (iv) Manmal Jain. Who among these were associated with the Bikaner sedition and conspiracy case?",
+      "original_question_text_en": "Consider the following persons: (i) Gopal Das, (ii) Khub Ram, (iii) Satyanarain, (iv) Manmal Jain. Who among these were associated with the Bikaner sedition and conspiracy case?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i), (ii), (iii) एवं (iv) सभी"
+        },
+        {
+          "key": "2",
+          "text": "(i), (ii) एवं (iii)"
+        },
+        {
+          "key": "3",
+          "text": "(ii) एवं (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(ii), (iii) एवं (iv)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i), (ii), (iii) and (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(i), (ii) and (iii)"
+        },
+        {
+          "key": "3",
+          "text": "(ii) and (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(ii), (iii) and (iv)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (i), (ii) एवं (iii)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 143",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 143, PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=29",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "आधिकारिक अंतिम उत्तर-कुंजी विकल्प 2 को सही मानती है: गोपालदास, खुबराम और सत्यनारायण इस प्रकरण से संबद्ध थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q144",
+      "concept_id": "catalog.rajasthan_history_integration",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan History",
+      "canonical_subtopic": "राजस्थान एकीकरण — संयुक्त राजस्थान का तृतीय चरण",
+      "question_number": 144,
+      "question_text_hi": "राजस्थान के एकीकरण के तृतीय चरण में किसे संयुक्त राजस्थान में शामिल किया गया?",
+      "question_text_en": "Which state was joined in United Rajasthan in the third phase of Rajasthan's integration?",
+      "original_question_text_en": "Which state was joined in United Rajasthan in the third phase of Rajasthan's integration?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अलवर"
+        },
+        {
+          "key": "2",
+          "text": "बाँसवाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "4",
+          "text": "जयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Banswara"
+        },
+        {
+          "key": "3",
+          "text": "Udaipur"
+        },
+        {
+          "key": "4",
+          "text": "Jaipur"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — उदयपुर",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 144",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 144, PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=29",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "राजस्थान के एकीकरण के तृतीय चरण में उदयपुर रियासत संयुक्त राजस्थान में सम्मिलित हुई। इसलिए विकल्प 3 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q145",
+      "concept_id": "catalog.rajasthan_art_architecture_temples",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan Art and Architecture",
+      "canonical_subtopic": "मंदिर स्थापत्य — गुर्जर-प्रतिहार शैली",
+      "question_number": 145,
+      "question_text_hi": "निम्नलिखित में से कौन-से मंदिर गुर्जर-प्रतिहार शैली के हैं? (i) चित्तौड़ दुर्ग का समाधीश्वर मंदिर, (ii) गोठ-मांगलोद का दधिमती माता मंदिर, (iii) किराडू का सोमेश्वर मंदिर, (iv) जगत का अंबिका माता मंदिर।",
+      "question_text_en": "Which of the following temples are of the Gurjar-Pratihara style? (i) Samadhishwar temple at Chittor Fort, (ii) Dadhimati Mata temple at Goth-Manglod, (iii) Someshwar temple at Kiradu, (iv) Ambika Mata temple at Jagat.",
+      "original_question_text_en": "Which of the following temples are of the Gurjar-Pratihara style? (i) Samadhishwar temple at Chittor Fort, (ii) Dadhimati Mata temple at Goth-Manglod, (iii) Someshwar temple at Kiradu, (iv) Ambika Mata temple at Jagat.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(ii), (iii) एवं (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(iii) एवं (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii), (iii) एवं (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(i), (ii) एवं (iv)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(ii), (iii) and (iv)"
+        },
+        {
+          "key": "2",
+          "text": "(iii) and (iv)"
+        },
+        {
+          "key": "3",
+          "text": "(i), (ii), (iii) and (iv)"
+        },
+        {
+          "key": "4",
+          "text": "(i), (ii) and (iv)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (ii), (iii) एवं (iv)",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 145",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 145, PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=29",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "प्रश्न की अंतिम कुंजी के अनुसार दधिमती माता (गोठ-मांगलोद), सोमेश्वर (किराडू) और अंबिका माता (जगत) मंदिर गुर्जर-प्रतिहार शैली के उदाहरण हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q146",
+      "concept_id": "catalog.rajasthan_history_tribal_movements",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan History",
+      "canonical_subtopic": "आदिवासी जागरण — गोविन्द गुरु एवं भील आंदोलन",
+      "question_number": 146,
+      "question_text_hi": "गोविन्द गुरु किस आंदोलन के नेता थे?",
+      "question_text_en": "Govind Guru was a leader of which movement?",
+      "original_question_text_en": "Govind Guru was a leader of which movement?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भील आंदोलन"
+        },
+        {
+          "key": "2",
+          "text": "किसान आंदोलन"
+        },
+        {
+          "key": "3",
+          "text": "प्रजामंडल आंदोलन"
+        },
+        {
+          "key": "4",
+          "text": "आर्य समाज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhil/tribal movement"
+        },
+        {
+          "key": "2",
+          "text": "Peasant movement"
+        },
+        {
+          "key": "3",
+          "text": "Praja Mandal movement"
+        },
+        {
+          "key": "4",
+          "text": "Arya Samaj"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भील आंदोलन",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 29,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 146",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 146, PDF पृष्ठ 29",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=29",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "गोविन्द गुरु ने भील समुदाय में सामाजिक-सांस्कृतिक जागरण और संगठित प्रतिरोध का नेतृत्व किया। उनका नाम भील आंदोलन और मानगढ़ आंदोलन से विशेष रूप से जुड़ा है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q147",
+      "concept_id": "catalog.rajasthan_art_culture_pichwai",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan Art and Culture",
+      "canonical_subtopic": "नाथद्वारा चित्रकला — पिछवाई",
+      "question_number": 147,
+      "question_text_hi": "नाथद्वारा में श्रीनाथजी की प्रतिमा के पीछे सज्जा के लिए प्रयुक्त चित्रित पर्दा क्या कहलाता है?",
+      "question_text_en": "What is the painted curtain used for decoration behind the idol of Shrinathji at Nathdwara called?",
+      "original_question_text_en": "What is the painted curtain used for decoration behind the idol of Shrinathji at Nathdwara called?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पिछवाई"
+        },
+        {
+          "key": "2",
+          "text": "रागमाला"
+        },
+        {
+          "key": "3",
+          "text": "बारहमासा"
+        },
+        {
+          "key": "4",
+          "text": "नल-दमयंती कथा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pichwai"
+        },
+        {
+          "key": "2",
+          "text": "Ragmala"
+        },
+        {
+          "key": "3",
+          "text": "Barahamasa"
+        },
+        {
+          "key": "4",
+          "text": "Nal-Damyanti Katha"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पिछवाई",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 30,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 147",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 147, PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=30",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "नाथद्वारा में श्रीनाथजी की प्रतिमा के पीछे लगाए जाने वाले बड़े, चित्रित वस्त्र-पर्दे को पिछवाई कहते हैं। इनमें श्रीकृष्ण की लीलाओं और उत्सवों के दृश्य चित्रित होते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q148",
+      "concept_id": "catalog.rajasthan_folk_music_instruments",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan Folk Music",
+      "canonical_subtopic": "लोक गायन — जोगियों के ख्याल एवं सारंगी",
+      "question_number": 148,
+      "question_text_hi": "मरुक्षेत्र में जोगी गोपीचंद, भरतरी और सुलतान निहाल दे आदि के ख्याल किस तंतु वाद्य की संगत में गाते हैं?",
+      "question_text_en": "With which stringed instrument do Jogis in the desert region sing Khayal compositions such as Gopichand, Bhartari and Sultan Nihal De?",
+      "original_question_text_en": "With which stringed instrument do Jogis in the desert region sing Khayal compositions such as Gopichand, Bhartari and Sultan Nihal De?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जंतर"
+        },
+        {
+          "key": "2",
+          "text": "सारंगी"
+        },
+        {
+          "key": "3",
+          "text": "एकतारा"
+        },
+        {
+          "key": "4",
+          "text": "रावणहत्था"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jantar"
+        },
+        {
+          "key": "2",
+          "text": "Sarangi"
+        },
+        {
+          "key": "3",
+          "text": "Ektara"
+        },
+        {
+          "key": "4",
+          "text": "Rawanhattha"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — सारंगी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 30,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 148",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 148, PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=30",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "इस प्रश्न की RPSC अंतिम कुंजी विकल्प 2 (सारंगी) बताती है। सारंगी राजस्थान के लोकगायन में प्रयुक्त प्रमुख तंतु वाद्यों में से है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q149",
+      "concept_id": "catalog.rajasthan_folk_deities_centres",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan Folk Deities",
+      "canonical_subtopic": "लोक देवता — पूजा-स्थल एवं प्रमुख केन्द्र",
+      "question_number": 149,
+      "question_text_hi": "सूची-I के लोक देवताओं को सूची-II के प्रमुख पूजा-केन्द्रों से सुमेलित कीजिए: (a) कल्लाजी, (b) हरभूजी, (c) पाबूजी, (d) गोगाजी। केन्द्र: (i) बैंगटी, (ii) रूणिडेला, (iii) ददरेवा, (iv) कोलू।",
+      "question_text_en": "Match the folk deities in List-I with their main centres in List-II: (a) Kallaji, (b) Harbhuji, (c) Pabuji, (d) Gogaji. Centres: (i) Bengti, (ii) Runidela, (iii) Dadreva, (iv) Kolu.",
+      "original_question_text_en": "Match the folk deities in List-I with their main centres in List-II: (a) Kallaji, (b) Harbhuji, (c) Pabuji, (d) Gogaji. Centres: (i) Bengti, (ii) Runidela, (iii) Dadreva, (iv) Kolu.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "a–ii, b–i, c–iv, d–iii"
+        },
+        {
+          "key": "2",
+          "text": "a–i, b–ii, c–iii, d–iv"
+        },
+        {
+          "key": "3",
+          "text": "a–iii, b–ii, c–i, d–iv"
+        },
+        {
+          "key": "4",
+          "text": "a–iv, b–i, c–ii, d–iii"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a–ii, b–i, c–iv, d–iii"
+        },
+        {
+          "key": "2",
+          "text": "a–i, b–ii, c–iii, d–iv"
+        },
+        {
+          "key": "3",
+          "text": "a–iii, b–ii, c–i, d–iv"
+        },
+        {
+          "key": "4",
+          "text": "a–iv, b–i, c–ii, d–iii"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — a–ii, b–i, c–iv, d–iii",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 30,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 149",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 149, PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=30",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "सही मिलान है: कल्लाजी—रूणिडेला, हरभूजी—बैंगटी, पाबूजी—कोलू और गोगाजी—ददरेवा। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-31-Q150",
+      "concept_id": "catalog.rajasthan_folk_deities_biographies",
+      "canonical_subject": "खाद्य सुरक्षा अधिकारी — संबद्ध विषय",
+      "canonical_topic": "Rajasthan Folk Deities",
+      "canonical_subtopic": "लोक देवता — मल्लीनाथजी एवं योग-साधना",
+      "question_number": 150,
+      "question_text_hi": "राजस्थान के किस लोकदेवता ने अपनी पत्नी की प्रेरणा से योग-साधना की दीक्षा ली?",
+      "question_text_en": "Which folk deity of Rajasthan took initiation into yoga practice under the inspiration of his wife?",
+      "original_question_text_en": "Which folk deity of Rajasthan took initiation into yoga practice under the inspiration of his wife?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पाबूजी"
+        },
+        {
+          "key": "2",
+          "text": "मल्लीनाथजी"
+        },
+        {
+          "key": "3",
+          "text": "रामदेवजी"
+        },
+        {
+          "key": "4",
+          "text": "हरभूजी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pabuji"
+        },
+        {
+          "key": "2",
+          "text": "Mallinathji"
+        },
+        {
+          "key": "3",
+          "text": "Ramdevji"
+        },
+        {
+          "key": "4",
+          "text": "Harbhuji"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मल्लीनाथजी",
+      "answer_review_flag": "",
+      "exam_name": "Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject",
+      "exam_year": 2022,
+      "exam_date": "2023-06-27",
+      "paper_name": "G.K. and Concerned Subject",
+      "paper_code": "00",
+      "booklet_code": "OSF-32",
+      "language": "Hindi",
+      "source_sha256": "117eb4c6dffb019f000883bfd28920889a708a140ed111838cd7a6b6af4cb135",
+      "answer_key_label": "RPSC Official Final Answer Key published 29-07-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-07-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF_IDENTIFIED; OSF-32 BOOKLET TRANSCRIPTION CHECKED; RPSC OFFICIAL FINAL ANSWER KEY",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "BILINGUAL BOOKLET TRANSCRIPTION CHECKED; ORIGINAL REPOSITORY PDF PAGE-IMAGE VISUAL REVIEW PENDING",
+      "answer_review_status": "RPSC OFFICIAL FINAL KEY MATCHED; QUESTION AND EXPLANATION INDEPENDENT REVIEW PENDING",
+      "pdf_page": 30,
+      "source_label": "SR-31 | Food Safety Officer Exam 2022 — प्रश्न 150",
+      "source_reference": "SR-31 — Food Safety Officer (Medical And Health Services Deptt.) Comp. Exam - 2022 — G.K. and Concerned Subject, OSF-32, प्रश्न 150, PDF पृष्ठ 30",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf#page=30",
+      "canonical_mapping_status": "NEW_SPECIALIST_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "प्रश्न की आधिकारिक उत्तर-कुंजी मल्लीनाथजी, विकल्प 2, को सही मानती है। लोक-परंपरा में उनकी पत्नी रूपादे के प्रभाव से वैराग्य और योग-साधना की दीक्षा का उल्लेख मिलता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9EAD9D7D-1B82-4FC5-8FFD-E3C1A8D69E21.pdf",
+        "https://raghavsir.com/pyq-files/undated/rpsc-food-safety-officer/rpsc-fso-paper-38e4819eae9f.pdf"
+      ]
+    }
+  ]
+}

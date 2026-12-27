@@ -1,5 +1,12 @@
 ## 2026-12-26 — SR-30 Rajasthan GK tail
 
+## 2026-12-27 — SR-31 Food Safety Officer Q131–Q150 intake complete
+- Added the final 20 valid questions Q131–Q150 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q131_150_candidates.json`: food storage, food-law history, allergens, aseptic packaging, HACCP/GHP/GMP, packaging science, and Rajasthan history/culture/folk traditions. Each record has four bilingual options, RPSC final-key answer and Hindi explanation draft.
+- Registered the asset in `pubspec.yaml` and `LocalPreviousPaperCandidates`, added regression coverage for all question numbers, key choices and source page references, and updated 20 tracker rows.
+- Combined SR-31 concerned-subject batches now cover Q29–Q42, Q44–Q49, Q51–Q71, Q73–Q79, Q80–Q105, Q107–Q129 and Q131–Q150; prior Rajasthan GK/Indian GK assets cover Q1–Q28 except official-deleted Q16. The only intentionally excluded booklet questions are Q16, Q43, Q50, Q72, Q106 and Q130, all marked deleted in the official final answer key.
+- All newly added candidates remain `NEEDS_REVIEW`, local-offline only and not written to the live database or learner-verified previous-exam bank. Uploaded-repository PDF page-image QA, independent Hindi explanations and specialist concept mapping still need their separate review pass.
+- Next exact paper work is SR-28 Statistics Q61–Q150, then reconcile SR-27 review/page-image QA and verify SR-26/SR-29/SR-30 tracker counts before marking the broader SR-26–SR-31 task done.
+
 ## 2026-12-27 — SR-31 Food Safety Officer Q107–Q129 intake
 - Added 23 valid concerned-subject questions Q107–Q129 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr31_food_safety_q107_129_candidates.json`, covering animal husbandry, veterinary microbiology, dairy, food standards, preservation and food chemistry. Each has four Hindi/English options, RPSC official final-key answer and Hindi explanation draft.
 - Registered in `pubspec.yaml` and `LocalPreviousPaperCandidates`; added regression test for all question numbers, final-key choices and page references; updated 23 tracker rows.
