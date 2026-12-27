@@ -1,3 +1,18 @@
+## 2026-12-27 — SR-26 to SR-35 Rajasthan GK Previous Exam visibility audit and UI repair
+
+- Reconciled the current main candidate loader and all Rajasthan-GK JSON asset batches for SR-26 through SR-35. The app already contains **420 Rajasthan GK/GS candidate appearances**, all with Hindi question stem, four Hindi options, Hindi answer and Hindi explanation:
+  - SR-26: 87; SR-27: 34; SR-28: 19; SR-29: 89; SR-30: 37; SR-31: 21; SR-32: 29; SR-33: 17; SR-34: 42; SR-35: 45.
+- Confirmed local candidates are wired through LocalPreviousPaperCandidates.loadAll()/loadForConcept(), topic discovery and TopicQuestionBankDetailScreen Previous Exam tab. The app renders these separately as review-pending source-paper cards; verified history and Quiz eligibility remain separate.
+- Found and repaired a UI bug: when answerReviewFlag was non-empty, the card displayed the review note but suppressed answerInHindi and explanationHindi. The candidate card now shows the review note, Hindi answer and Hindi explanation independently.
+- Added a widget regression case with a flagged candidate and non-empty explanation; it asserts all three pieces are rendered and the candidate is still not presented as verified.
+- Commits on main: UI fix 95130f509e795dadb4081d555efb51dbe3f3f56a; widget test d78b143181b9e8c86d78c427429771bf644e5b45.
+- No new question JSON was added because the full 420 Rajasthan-GK appearances were already present in the loader assets. Existing paper-specific regression tests cover SR-26 through SR-35. The global local-candidate loader test expects 2,820 rows across all papers; this aggregate expectation is not a newly run passing result in this checkpoint.
+- All 420 remain NEEDS_REVIEW, local candidate-only and live_database_write=false. No candidate was promoted to verified history or Quiz/Test. No live DB write, seed or migration occurred. SR-27 Q38 tracker status is stale (it is already present in the SR-27 Q31–Q40 asset).
+- Exact-head Flutter CI/APK verification after these two commits is pending; do not claim tests passed, a new APK exists, or the user's installed APK was runtime-verified until the workflow and device evidence are checked.
+
+**EXACT NEXT ACTION:** inspect GitHub Actions on the latest main HEAD for Dart analysis, Flutter tests and release APK build; repair any verified failure, then reconcile stale SR-26–SR-35 tracker app-asset statuses without duplicating existing question content.
+
+---
 ## 2026-12-26 — SR-30 remaining Rajasthan GK questions added
 
 - On `main`, added 13 source-attributed SR-30 Group-B Rajasthan GK candidates: Q80–Q87 and Q96–Q100, in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json`. The questions have Hindi/English stems and four options, RPSC final-key answer option, Hindi answer/explanation, existing canonical concept IDs, source PDF SHA and exact page locators. All remain `NEEDS_REVIEW`, offline candidate-only, `live_database_write=false`.
