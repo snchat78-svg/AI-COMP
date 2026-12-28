@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-27",
-  "description": "SR-28 Statistics/GK Q20-Q30: nine readable review candidates with Hindi answers/explanations; Q27 skipped because formula options contain an unresolved superscript/denominator conflict.",
-  "candidate_count": 9,
+  "description": "SR-28 Statistics/GK Q20-Q30: ten readable review candidates with Hindi answers/explanations; Q27 skipped because formula options contain an unresolved superscript/denominator conflict.",
+  "candidate_count": 10,
   "source_question_count": 11,
   "excluded_question_count": 0,
   "skipped_question_numbers": [
