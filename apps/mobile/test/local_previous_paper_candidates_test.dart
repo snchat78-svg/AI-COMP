@@ -12,7 +12,14 @@ void main() {
 
     expect(items, hasLength(3092));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(3092));
-    expect(items.every((item) => item.conceptId.isNotEmpty), isTrue);
+    expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
+    final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
+    expect(localOnlyMappings, hasLength(22));
+    expect(
+      localOnlyMappings.every((item) =>
+          item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING')),
+      isTrue,
+    );
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
     expect(
@@ -68,7 +75,9 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
-      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.conceptId, isEmpty);
+      expect(item.topicLookupId, startsWith('local-review:'));
+      expect(item.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
       final expectedPage = item.questionNumber <= 6
           ? 2
           : item.questionNumber <= 11

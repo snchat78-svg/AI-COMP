@@ -6,6 +6,7 @@ import 'package:ai_comp_mobile/models/preparation_models.dart';
 import 'package:ai_comp_mobile/screens/question_bank_screen.dart';
 import 'package:ai_comp_mobile/data/local_question_bank_drafts.dart';
 import 'package:ai_comp_mobile/data/local_previous_paper_candidates.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -45,6 +46,35 @@ void main() {
         'verified_one_liner_count': 0,
         'pending_one_liner_count': 0,
       };
+
+  Future<List<LocalPreviousPaperCandidate>> loadAndPrimeCandidateSamples({
+    required List<String> assetPaths,
+    required List<String> candidateIds,
+  }) async {
+    final wanted = candidateIds.toSet();
+    final found = <String, LocalPreviousPaperCandidate>{};
+    for (final assetPath in assetPaths) {
+      final decoded = jsonDecode(await rootBundle.loadString(assetPath));
+      if (decoded is! Map<String, dynamic> || decoded['items'] is! List) {
+        throw FormatException('Invalid candidate fixture asset: $assetPath');
+      }
+      for (final raw in decoded['items'] as List) {
+        if (raw is! Map) continue;
+        final item = LocalPreviousPaperCandidate.fromJson(
+          Map<String, dynamic>.from(raw),
+        );
+        if (wanted.contains(item.candidateId)) {
+          found[item.candidateId] = item;
+        }
+      }
+    }
+    if (found.length != wanted.length) {
+      throw StateError('Could not load all requested source candidate fixtures.');
+    }
+    final samples = candidateIds.map((id) => found[id]!).toList(growable: false);
+    LocalPreviousPaperCandidates.primeForTests(samples);
+    return samples;
+  }
 
   AiCompApiClient apiFor(MockClient client) => AiCompApiClient(
         baseUrl: 'https://api.example.test',
@@ -1171,24 +1201,22 @@ void main() {
     LocalPreviousPaperCandidates.resetForTests();
     addTearDown(LocalPreviousPaperCandidates.resetForTests);
 
-    final candidates = await LocalPreviousPaperCandidates.loadAll();
-    final samples = <LocalPreviousPaperCandidate>[
-      candidates.singleWhere(
-        (item) => item.candidateId == 'GK20DEC26-SR-11-Q001',
-      ),
-      candidates.singleWhere(
-        (item) => item.candidateId == 'GK20DEC26-SR-12-Q001',
-      ),
-      candidates.singleWhere(
-        (item) => item.candidateId == 'GK20DEC26-SR-13-Q014',
-      ),
-      candidates.singleWhere(
-        (item) => item.candidateId == 'GK20DEC26-SR-14-Q004',
-      ),
-      candidates.singleWhere(
-        (item) => item.candidateId == 'GK20DEC26-SR-15-Q001',
-      ),
-    ];
+    final samples = await loadAndPrimeCandidateSamples(
+      assetPaths: const [
+        'assets/question_bank/gk_20_dec_2026_sr11_q1_40_candidates.json',
+        'assets/question_bank/gk_20_dec_2026_sr12_q1_40_candidates.json',
+        'assets/question_bank/gk_20_dec_2026_sr13_q1_100_candidates.json',
+        'assets/question_bank/gk_20_dec_2026_sr14_q1_100_candidates.json',
+        'assets/question_bank/gk_20_dec_2026_sr15_q1_40_candidates.json',
+      ],
+      candidateIds: const [
+        'GK20DEC26-SR-11-Q001',
+        'GK20DEC26-SR-12-Q001',
+        'GK20DEC26-SR-13-Q014',
+        'GK20DEC26-SR-14-Q004',
+        'GK20DEC26-SR-15-Q001',
+      ],
+    );
 
     expect(samples.map((item) => item.conceptId).every((id) => id.isNotEmpty), isTrue);
     expect(samples.map((item) => item.topic).every((topic) => topic.isNotEmpty), isTrue);
@@ -1261,12 +1289,18 @@ void main() {
     LocalPreviousPaperCandidates.resetForTests();
     addTearDown(LocalPreviousPaperCandidates.resetForTests);
 
-    final candidates = await LocalPreviousPaperCandidates.loadAll();
-    final samples = <LocalPreviousPaperCandidate>[
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-16-Q001'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-17-Q001'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-18-Q001'),
-    ];
+    final samples = await loadAndPrimeCandidateSamples(
+      assetPaths: const [
+        'assets/question_bank/gk_20_dec_2026_sr16_q1_40_candidates.json',
+        'assets/question_bank/gk_20_dec_2026_sr17_q1_100_candidates.json',
+        'assets/question_bank/gk_20_dec_2026_sr18_q1_100_candidates.json',
+      ],
+      candidateIds: const [
+        'GK20DEC26-SR-16-Q001',
+        'GK20DEC26-SR-17-Q001',
+        'GK20DEC26-SR-18-Q001',
+      ],
+    );
 
     final mock = MockClient((request) async {
       if (request.url.path.endsWith('/question-bank/topics') ||
@@ -1328,24 +1362,88 @@ void main() {
 
 
   testWidgets(
+      'SR-30 Q59 opens in a clearly labelled local review group while canonical mapping is pending',
+      (tester) async {
+    LocalPreviousPaperCandidates.resetForTests();
+    addTearDown(LocalPreviousPaperCandidates.resetForTests);
+    final samples = await loadAndPrimeCandidateSamples(
+      assetPaths: const [
+        'assets/question_bank/gk_20_dec_2026_sr30_other_section_q58_79_candidates.json',
+      ],
+      candidateIds: const ['GK20DEC26-SR-30-Q059'],
+    );
+    final sample = samples.single;
+    expect(sample.conceptId, isEmpty);
+    expect(sample.topicLookupId, startsWith('local-review:'));
+
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/topics') ||
+          request.url.path.endsWith('/question-bank/previous-papers') ||
+          request.url.path.endsWith('/question-bank/one-liners') ||
+          request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0,
+            'total_count': 0, 'has_more': false,
+          },
+        });
+      }
+      return jsonResponse(
+        {'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}},
+        500,
+      );
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+    addTearDown(api.close);
+
+    await tester.pumpWidget(MaterialApp(
+      home: QuestionBankScreen(
+        api: api,
+        subjectId: sample.subject,
+        enableContentSync: false,
+        previousPapersOnly: true,
+      ),
+    ));
+    await tester.enterText(find.byType(TextField), sample.subtopic);
+    final mainTopic = find.text(questionBankHindiLabel(sample.topic)).first;
+    await pumpUntilFound(tester, mainTopic);
+    expect(mainTopic, findsOneWidget);
+    final subtopic = find.text(questionBankHindiLabel(sample.subtopic)).first;
+    await pumpUntilFound(tester, subtopic);
+    await tester.tap(subtopic);
+    await pumpUntilFound(tester, find.text(sample.questionTextHindi));
+
+    expect(find.byKey(ValueKey('pyq-candidate-${sample.candidateId}')), findsOneWidget);
+    expect(find.textContaining('विषय-उपविषय की स्थायी मैपिंग की समीक्षा बाकी है'), findsOneWidget);
+    expect(find.textContaining(sample.explanationHindi ?? ''), findsOneWidget);
+    expect(find.textContaining('सत्यापित उत्तर:'), findsNothing);
+  });
+
+  testWidgets(
       'SR-21 Q1-Q20 candidates open under their mapped Previous Exam topics and subtopics',
       (tester) async {
     LocalPreviousPaperCandidates.resetForTests();
     addTearDown(LocalPreviousPaperCandidates.resetForTests);
-    final candidates = await LocalPreviousPaperCandidates.loadAll();
-    final samples = <LocalPreviousPaperCandidate>[
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q002'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q003'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q006'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q011'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q012'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q013'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q014'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q016'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q018'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q019'),
-      candidates.singleWhere((item) => item.candidateId == 'GK20DEC26-SR-21-Q020'),
-    ];
+    final samples = await loadAndPrimeCandidateSamples(
+      assetPaths: const [
+        'assets/question_bank/gk_20_dec_2026_sr21_q1_20_candidates.json',
+      ],
+      candidateIds: const [
+        'GK20DEC26-SR-21-Q002',
+        'GK20DEC26-SR-21-Q003',
+        'GK20DEC26-SR-21-Q006',
+        'GK20DEC26-SR-21-Q011',
+        'GK20DEC26-SR-21-Q012',
+        'GK20DEC26-SR-21-Q013',
+        'GK20DEC26-SR-21-Q014',
+        'GK20DEC26-SR-21-Q016',
+        'GK20DEC26-SR-21-Q018',
+        'GK20DEC26-SR-21-Q019',
+        'GK20DEC26-SR-21-Q020',
+      ],
+    );
     final mock = MockClient((request) async {
       if (request.url.path.endsWith('/question-bank/topics') ||
           request.url.path.endsWith('/question-bank/previous-papers') ||

@@ -105,7 +105,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
 
         for (final item in candidates) {
           addLocalTopic(
-            conceptId: item.conceptId,
+            conceptId: item.topicLookupId,
             subject: item.subject,
             topic: item.topic,
             subtopic: item.subtopic,
@@ -1130,6 +1130,13 @@ class _TopicQuestionBankDetailScreenState
               style: Theme.of(context).textTheme.bodySmall,
             ),
             const SizedBox(height: 12),
+            if (item.conceptId.isEmpty) ...[
+              const SizedBox(height: 6),
+              Text(
+                'विषय-उपविषय की स्थायी मैपिंग की समीक्षा बाकी है। यह प्रश्न केवल स्थानीय समीक्षा समूह में दिखाया गया है।',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
             Text(
               item.questionTextHindi,
               style: Theme.of(context).textTheme.titleMedium,

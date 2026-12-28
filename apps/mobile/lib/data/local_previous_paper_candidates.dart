@@ -81,6 +81,7 @@ class LocalPreviousPaperCandidate {
     this.explanationHindi,
     this.answerReviewFlag = '',
     this.answerReviewStatus = '',
+    this.canonicalMappingStatus = '',
   });
 
   final String candidateId;
@@ -114,6 +115,22 @@ class LocalPreviousPaperCandidate {
   final String? explanationHindi;
   final String answerReviewFlag;
   final String answerReviewStatus;
+  final String canonicalMappingStatus;
+
+  /// Canonical IDs take precedence. When a source candidate has no canonical
+  /// ID but explicitly declares pending subtopic mapping, use a stable local
+  /// grouping key only for the offline review-only Previous Paper lane.
+  String get topicLookupId {
+    if (conceptId.isNotEmpty) return conceptId;
+    if (!canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') ||
+        subject.isEmpty ||
+        topic.isEmpty ||
+        subtopic.isEmpty) {
+      return '';
+    }
+    return 'local-review:${Uri.encodeComponent(subject)}:'
+        '${Uri.encodeComponent(topic)}:${Uri.encodeComponent(subtopic)}';
+  }
 
   String get modelKeyOptionText {
     final index = modelKeyOptionNumber - 1;
@@ -177,6 +194,7 @@ class LocalPreviousPaperCandidate {
       explanationHindi: _optionalString(json['explanation_hi']),
       answerReviewFlag: _readString(json['answer_review_flag']),
       answerReviewStatus: _readString(json['answer_review_status']),
+      canonicalMappingStatus: _readString(json['canonical_mapping_status']),
     );
   }
 }
@@ -330,7 +348,7 @@ class LocalPreviousPaperCandidates {
   ) async {
     final items = await loadAll();
     return items
-        .where((item) => item.conceptId == conceptId || item.relatedConceptIds.contains(conceptId))
+        .where((item) => item.topicLookupId == conceptId || item.relatedConceptIds.contains(conceptId))
         .toList(growable: false);
   }
 
@@ -358,7 +376,7 @@ class LocalPreviousPaperCandidates {
         ids.length != rows.length ||
         rows.any((item) =>
             item.candidateId.isEmpty ||
-            item.conceptId.isEmpty ||
+            item.topicLookupId.isEmpty ||
             item.questionTextHindi.isEmpty ||
             item.optionsHindi.length != 4 ||
             item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
