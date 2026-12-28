@@ -1,3 +1,17 @@
+## 2026-12-28 — SR-28 Q20–Q30 candidate-count regression repair
+
+- Retried supported page-image access for the official Rajasthan Economic Review 2024-25 English PDF (printed p.71 / PDF page 108); the supported PDF URL remains inaccessible. Searchable official text continues to corroborate the five existing urban-centre values only. No visual QA or independent review is claimed; RGEO-URB-001–005 remain NEEDS_REVIEW.
+- Exact-main CI on the pre-fix HEAD `997967c9728431f951711c9a53f1522487ddebde` exposed a deterministic SR-28 metadata mismatch: `gk_20_dec_2026_sr28_statistics_q20_30_candidates.json` contained ten item rows (Q20–Q26, Q28–Q30) but declared `candidate_count: 9`, while the loader and existing regression expected ten. The shared loader guard threw `SR-28 GK candidate asset review guard is invalid`, cascading into unrelated bundle/topic tests.
+- Corrected only the asset metadata to `candidate_count: 10` and description “ten readable”; Q27 remains skipped, no question rows or answers changed. Added a focused Flutter regression asserting the metadata count, item count and review-only safety fields.
+- Commits: asset [eba3626](https://github.com/snchat78-svg/AI-COMP/commit/eba36269aac20a559e4a4f25e1cb225be71891f2); regression [fc6ea31](https://github.com/snchat78-svg/AI-COMP/commit/fc6ea31a1f7500fd0a945dde9f996d9a362f9c2d). Current main after this work unit: `fc6ea31a1f7500fd0a945dde9f996d9a362f9c2d`.
+- Pre-fix exact-head Actions: Flutter [#52082139556](https://github.com/snchat78-svg/AI-COMP/actions/runs/52082139556) failed: 69 passed, 152 failed; first failure was the SR-28 metadata guard, followed by cascading candidate loader/topic screen failures and three 10-minute topic screen timeouts. Candidate-build workflow [#52082139649](https://github.com/snchat78-svg/AI-COMP/actions/runs/52082139649) validated its 240 tracker/key rows but its publish step failed because there was nothing new to commit (the generated files were already on main). Backend [#52082139524](https://github.com/snchat78-svg/AI-COMP/actions/runs/52082139524) passed. Scheduled official answer-key verification [#52094346788](https://github.com/snchat78-svg/AI-COMP/actions/runs/52094346788) and official paper processing [#52083588034](https://github.com/snchat78-svg/AI-COMP/actions/runs/52083588034) passed.
+- Newest available APK artifact at inspection: ID `17737045951`, SHA-256 `60fd4f182b0ca84dcebb973b52c2339ada2a37b0597db662576c651fd011d982`, run [#51507771152](https://github.com/snchat78-svg/AI-COMP/actions/runs/51507771152), built 2026-12-24 from older HEAD `70f711143449c71b3507463b70fbe3291071d705`. It is not a build of the repaired HEAD; Firebase-configured signed distributable status is not established.
+- Phases: 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on operational official-source reachability. No database writes, migrations, seeds, candidate promotion or security bypass. Rajasthan topic hierarchy and question-bank coverage counts unchanged.
+
+**NEXT EXACT ACTION:** inspect exact-HEAD Flutter and Backend Actions for `fc6ea31a1f7500fd0a945dde9f996d9a362f9c2d`; resolve the first remaining verified failure before any new content intake.
+ 
+---
+
 ## 2026-12-27 — Batch 18 Economic Review source-text corroboration
 
 - Official source opened: Government of Rajasthan, Finance Department, Economic Review 2024-25 English PDF, `https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf`.
