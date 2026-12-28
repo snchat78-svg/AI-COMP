@@ -3513,6 +3513,18 @@ void main() {
   });
 
 
+  test('SR-28 Q20-Q30 asset metadata matches its ten readable rows', () async {
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr28_statistics_q20_30_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 10);
+    expect((raw['items'] as List), hasLength(10));
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['previous_year_paper_lane'],
+        'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+  });
+
   test('SR-28 Q20-Q30 loads ten readable candidates and keeps Q27 OCR formula skip', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr28 = items
