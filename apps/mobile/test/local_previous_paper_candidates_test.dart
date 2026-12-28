@@ -5,7 +5,8 @@ import 'package:ai_comp_mobile/data/local_previous_paper_candidates.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  tearDown(LocalPreviousPaperCandidates.resetForTests);
+  // Bundled candidates are immutable; reuse the parsed cache across tests.
+  // Resetting after every test re-parses the full 3,092-record bank repeatedly.
 
   test('bundled RPSC previous-paper candidates contain 3092 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();

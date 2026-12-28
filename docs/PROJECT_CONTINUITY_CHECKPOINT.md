@@ -2386,3 +2386,13 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - The previous failure's Firebase distributable check was skipped because no real Firebase Android configuration secret was provided; any new uploaded APK from the workflow is therefore a CI/test APK, not a Firebase-configured production distributable.
 
 **NEXT ACTION — exact:** inspect exact-HEAD run #52268077658 first. If mobile tests pass, confirm release APK build, APK verification and artifact upload; then inspect the uploaded artifact and report its exact SHA/size. If it fails, repair only the newly evidenced failure and rerun on main. Keep the 22 SR-30 mapping-pending questions clearly local-review-only until their canonical subtopic mapping is independently resolved.
+
+
+## 2026-12-28 — Candidate-bank test cache performance repair
+
+- Review of the failing Flutter suite showed the candidate-bank unit-test file reset LocalPreviousPaperCandidates after every single test. The bundled data is immutable, so this forced repeated parsing of all 3,092 records across the test file and amplified the 10-minute widget-test timeouts.
+- Removed only the unconditional per-test cache reset from local_previous_paper_candidates_test.dart. The tests do not mutate the bundle; test-only widget cases that prime a candidate subset still keep their own explicit reset/teardown. All question, option, answer, explanation, source, review-status and no-live-write assertions remain active.
+- Previous bounded fix on this HEAD: canonical concept IDs are unchanged; the 22 SR-30 Q58–Q79 records with SUBTOPIC_REVIEW_PENDING use a deterministic local-only grouping key and are visibly labelled as awaiting permanent mapping review.
+- Exact-HEAD Flutter run #52268301320 on e6d12c2 was running mobile tests with Dart analysis successful; backend test run #52268301232 succeeded. The cache repair is committed as the next main increment; verify the newly-triggered exact-HEAD Flutter run before claiming tests or APK success.
+
+**NEXT ACTION — exact:** inspect the new Flutter run on this commit. Confirm mobile test completion, release APK build, APK verification and artifact upload. If any new test fails, use its exact log before further changes. Keep all review candidates NEEDS_REVIEW and do not promote unverified mapping candidates.
