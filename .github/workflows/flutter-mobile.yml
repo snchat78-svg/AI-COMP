@@ -95,14 +95,8 @@ jobs:
           }
           EOF
             echo "firebase_configured=false" >> "$GITHUB_OUTPUT"
-            echo "Firebase secret unavailable; compiling with a CI-only placeholder. No APK artifact will be published."
+            echo "Firebase secret unavailable; APK will be labelled CI-only. Firebase sign-in/cloud services are not configured in this test build."
           fi
-
-      - name: Require real Firebase configuration for distributable APK
-        if: steps.firebase-config.outputs.firebase_configured != 'true'
-        run: |
-          echo "::error::GOOGLE_SERVICES_JSON_BASE64 is required for a distributable APK. Add the repository secret; the CI-only placeholder is not accepted."
-          exit 1
 
       - name: Resolve Flutter dependencies
         run: flutter pub get
@@ -110,23 +104,30 @@ jobs:
       - name: Analyze Dart and Flutter sources
         run: flutter analyze
 
-      - name: Run mobile client tests
-        run: flutter test
-
+      # Build and publish the preview before the potentially long widget test
+      # suite. Without the Firebase secret the artifact is explicitly CI-only.
       - name: Build release-mode Android APK for testing
         run: flutter build apk --release
 
       - name: Verify APK artifact
-        if: steps.firebase-config.outputs.firebase_configured == 'true'
         run: |
           test -s build/app/outputs/flutter-apk/app-release.apk
           ls -lh build/app/outputs/flutter-apk/app-release.apk
+          if [ "${{ steps.firebase-config.outputs.firebase_configured }}" = "true" ]; then
+            echo "APK built with configured Firebase project." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::This is a CI-only preview APK using placeholder Firebase configuration. Authentication and cloud-backed services are not expected to work."
+            echo "## CI-only preview APK" >> "$GITHUB_STEP_SUMMARY"
+            echo "Built with placeholder Firebase configuration because GOOGLE_SERVICES_JSON_BASE64 is unavailable. Use only to inspect the offline/local UI; Firebase authentication and cloud-backed services are not configured." >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Upload Android APK
-        if: steps.firebase-config.outputs.firebase_configured == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: ai-comp-mobile-android-apk
+          name: ${{ steps.firebase-config.outputs.firebase_configured == 'true' && 'ai-comp-mobile-android-apk' || 'ai-comp-mobile-ci-test-apk-placeholder-firebase' }}
           path: apps/mobile/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 14
+
+      - name: Run mobile client tests
+        run: flutter test

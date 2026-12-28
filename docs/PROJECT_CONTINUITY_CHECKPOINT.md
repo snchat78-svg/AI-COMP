@@ -2396,3 +2396,13 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Exact-HEAD Flutter run #52268301320 on e6d12c2 was running mobile tests with Dart analysis successful; backend test run #52268301232 succeeded. The cache repair is committed as the next main increment; verify the newly-triggered exact-HEAD Flutter run before claiming tests or APK success.
 
 **NEXT ACTION — exact:** inspect the new Flutter run on this commit. Confirm mobile test completion, release APK build, APK verification and artifact upload. If any new test fails, use its exact log before further changes. Keep all review candidates NEEDS_REVIEW and do not promote unverified mapping candidates.
+
+
+## 2026-12-28 — Make preview APK available before the long mobile test suite
+
+- User needs a fresh APK to inspect the Previous Paper review-pending UI. The workflow previously stopped at a hard Firebase-secret gate and, with the secret absent, never built or published any APK; the latest Flutter job was also still executing the long mobile test command.
+- Updated .github/workflows/flutter-mobile.yml so the workflow performs dependency resolution and Dart analysis, then builds/verifies/uploads the release-mode APK before starting the full mobile test suite. Tests remain enabled and still determine the final workflow conclusion; a failed test does not erase the already-uploaded preview artifact.
+- When GOOGLE_SERVICES_JSON_BASE64 is present, the artifact retains the normal ai-comp-mobile-android-apk name. Without it, the artifact is explicitly named ai-comp-mobile-ci-test-apk-placeholder-firebase and the workflow summary warns that Firebase authentication and cloud-backed services are not configured. This is only for offline/local UI inspection, not a production/distributable APK. No secrets or Firebase config were changed.
+- Exact source HEAD before this change: b6d63b4d085f8b89d5d6ff17541c5667a2326e4d. The previous Flutter workflow run #52268834994 had passed Dart analysis but was still on the mobile test step, with no artifact. The independent backend test run on that HEAD passed.
+
+**NEXT ACTION — exact:** verify the new Flutter run for this workflow commit. Confirm APK build, artifact upload name/size/digest, then share the artifact. Report the mobile test status separately; do not call the placeholder-Firebase artifact production-ready.
