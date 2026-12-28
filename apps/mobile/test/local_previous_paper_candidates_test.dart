@@ -5082,7 +5082,10 @@ void main() {
       expect(item.liveDatabaseWrite, isFalse);
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/30.%20gk.pdf'));
       expect(item.sourceReference, startsWith('SR-30 — Sr. Teacher'));
-      expect(item.pdfPage, item.questionNumber == 58 ? 13 : isNull);
+      expect(item.pdfPage, item.questionNumber == 58 ? 13 : 0);
+      if (item.questionNumber > 58) {
+        expect(item.sourceReference, contains('PDF पृष्ठ सत्यापन लंबित'));
+      }
     }
     final raw = jsonDecode(await rootBundle.loadString(
       'assets/question_bank/gk_20_dec_2026_sr30_other_section_q58_79_candidates.json',

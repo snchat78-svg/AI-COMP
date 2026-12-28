@@ -3036,7 +3036,8 @@ class LocalPreviousPaperCandidates {
             item.answerInHindi.isEmpty ||
             item.explanationHindi == null ||
             item.explanationHindi!.isEmpty ||
-            item.pdfPage < 1 ||
+            (item.pdfPage < 1 &&
+                !item.sourceReference.contains('PDF पृष्ठ सत्यापन लंबित')) ||
             item.sourceReference.isEmpty ||
             !item.sourcePdfUrl.startsWith(sourcePathPrefix) ||
             item.answerKeyStatus != answerKeyStatus ||
@@ -3044,7 +3045,7 @@ class LocalPreviousPaperCandidates {
             item.previousYearPaperLane !=
                 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
             item.liveDatabaseWrite)) {
-      throw FormatException('$sourceId GK must be 40 unique Hindi four-option, source-located, final-key sourced and review-only candidates.');
+      throw FormatException('$sourceId GK candidates must be unique Hindi four-option, source-located or explicitly page-pending, final-key sourced and review-only.');
     }
     return rows;
   }
