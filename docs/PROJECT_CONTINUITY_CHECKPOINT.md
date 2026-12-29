@@ -2417,3 +2417,32 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - No question content, topic hierarchy, database, migration, secret, reviewer state or candidate status changed. Phase 6.56 remains IN_PROGRESS; Phase 6.57 PLANNED/GATED; Phase 6.58 BLOCKED; Phase 2.2 BLOCKED on official-source operational reachability. Existing candidates remain NEEDS_REVIEW; no PYQ promotion or live DB writes.
 
 **NEXT EXACT ACTION:** trace and fix the first SR-30 _readSeriesGkAsset rejection with a focused regression, then rerun the full Flutter suite and Backend tests on the resulting exact main HEAD; do not begin Phase 6.57.
+
+## 2026-12-29 — SR-2/SR-3/SR-4 review bundle and offline one-liner navigation repair
+
+- Current main HEAD at checkpoint: `4986c33ef9c9230e2cf10c621230edea67e583b2`. Key commits in this work unit:
+  - [332409a](https://github.com/snchat78-svg/AI-COMP/commit/332409a2e3edc3742dbbed8693114fe194d76ffd): offline library 8-subject/2,962-question integrity check and SR-30 22 local-review mapping repair.
+  - [26c3261](https://github.com/snchat78-svg/AI-COMP/commit/26c3261fc07a26ead2ebca23e29ea821328e09b2): SR-35 IND candidate-ID loader guard.
+  - [a381a4b](https://github.com/snchat78-svg/AI-COMP/commit/a381a4b5161561b3bdfa50ff8ee0c74cdc518e23): topic screen falls back to the bundled offline catalogue and its Hindi study notes when online topics are unavailable.
+  - [80d3c62](https://github.com/snchat78-svg/AI-COMP/commit/80d3c62b37477f40b8b4b3d579ec7faccda06e30): adds 149 SR-2 raw OCR records (Q25 deleted), SR-3 Q41–Q150 (110), SR-4 Q41–Q150 excluding Q139 (109), validators, source-state UI and regression tests.
+  - [5012a67](https://github.com/snchat78-svg/AI-COMP/commit/5012a673ee9fee8af9981f4e2b8121d009133a8f): updates SR-1–SR-5 import audit and WORK_LOG.
+  - [4986c33](https://github.com/snchat78-svg/AI-COMP/commit/4986c33ef9c9230e2cf10c621230edea67e583b2): treats an unchanged SR-16–SR-18 generated candidate set as a successful no-op rather than a failed git commit.
+- Previous Paper bundle now expects **3,460 records**: prior 3,092 + SR-2 149 + SR-3 110 + SR-4 109. All 368 new records remain `NEEDS_REVIEW`, local-review-only and `live_database_write=false`.
+- SR-2 is not yet answer-complete: 149 raw OCR records are visible, no segmented four-option choices or final-key option is shown; Q25 is excluded as officially deleted. Do not guess answers.
+- SR-3 Q41–Q150 and SR-4 Q41–Q150 except Q139 now have four bilingual choices and RPSC final-key option in the local review lane; Hindi explanations, permanent subtopic mapping, original page-image QA and independent specialist review remain pending.
+- SR-5 is still blocked because its actual PDF is absent from the source repository. SR-21 Q21–Q100 is still the known next gap in the SR-19–SR-25 sequence.
+- Offline one-liner navigation is now API-independent: catalogue topics with bundled notes can be listed when the topics service is offline. The library bundle integrity audit found eight available subjects and 2,962 study questions, with unique IDs/stems. Study notes remain NEEDS_REVIEW, not Previous Exam MCQs or Quiz material.
+- CI checkpoint when this section was authored:
+  - Flutter run [#52462125121](https://github.com/snchat78-svg/AI-COMP/actions/runs/52462125121) on the SR-2/SR-3/SR-4 code commit: Dart analysis SUCCESS; release APK build still running; no artifact or mobile-test result yet.
+  - Backend run [#52462125081](https://github.com/snchat78-svg/AI-COMP/actions/runs/52462125081) on the same code commit: SUCCESS.
+  - Backend run [#52462237969](https://github.com/snchat78-svg/AI-COMP/actions/runs/52462237969) for the audit/log docs increment: still in progress.
+  - No-op candidate publisher retry [#52462334408](https://github.com/snchat78-svg/AI-COMP/actions/runs/52462334408) after commit 4986c33: in progress; prior #52462125083 failed only because no staged diff existed.
+  - Do not share an older APK: artifact from #52448713184 predates SR-35 and one-liner fixes; #52462125121 must be checked for a fresh upload/digest and full mobile tests.
+
+**Exact next work**
+1. Inspect #52462125121 for APK build, verification, artifact upload and full Flutter tests. Repair only the first evidenced failure; rerun from the exact new main HEAD.
+2. Verify the 3,460 loader test, SR-2 Q25 deletion guard, SR-3/SR-4 sample questions and Previous Exam screens, plus the offline one-liner widget test.
+3. Continue SR-2 question-by-question from the original PDF: visually split the four printed choices, translate, reconcile option order to final key, explain and map; maintain skip/deleted log.
+4. Add question-specific Hindi explanations and permanent subject/topic/subtopic mapping for SR-3/SR-4 Q41–Q150, with source page visual QA. Do not use generic explanations.
+5. Continue SR-21 Q21–Q100 and the remaining SR-1–SR-35 tracker backlog without re-importing existing paper appearances. SR-5 requires its original PDF.
+6. Keep all content review-only until the source, answer and explanation gates pass; do not perform a live database write, VERIFIED promotion, Quiz admission, or Phase 6.57 transition.
