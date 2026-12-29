@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-26",
-  "description": "SR-34 Indian/World GK review-only candidates Q29-Q56. Twenty-five readable questions drafted; Q34 excluded by the RPSC final key, Q37/Q51/Q57 held due OCR loss. No verified learner PYQs.",
-  "candidate_count": 25,
-  "source_question_count": 28,
+  "description": "SR-34 Indian/World GK review-only candidates Q29-Q58. Twenty-seven readable questions are drafted; Q34 is officially deleted and Q37/Q51 remain OCR holds. Page-image inspection resolved the previous numbering/classification error: Q57-Q58 are UN Charter GK questions, and Educational Psychology begins at Q59.",
+  "candidate_count": 27,
+  "source_question_count": 30,
   "exam_total_question_count": 100,
   "excluded_question_count": 1,
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
   "live_database_write": false,
-  "note": "Stage-2 Indian/World GK intake: 25 readable questions Q29-Q56 have bilingual review candidates. Six earlier questions Q9,Q10,Q11,Q14,Q16,Q18 plus Q37,Q51,Q57 were recorded as SKIPPED_OCR_UNREADABLE because two-column OCR does not preserve complete stems/options and original page-image retrieval failed. Q34 is excluded because the official final answer key marks it deleted. All 25 candidates have key options matched to the official RPSC final-key text; original paper page visual QA and independent review remain pending.",
+  "note": "Stage-2 Indian/World GK intake: 27 readable review candidates Q29-Q58 are present with Hindi/English stems, four choices, official RPSC final-key options and Hindi explanations. Q57 and Q58 were transcribed from the original rendered PDF page 15: Q57 concerns Article 1 objectives; Q58 matches UN Charter chapters. The earlier tracker had Q57 incorrectly held for an OCR chapter-matching issue and Q58 incorrectly classified as Educational Psychology; those rows are corrected. The next Educational Psychology item is Q59. Q37/Q51 and earlier unreadable stems remain held; Q34 remains officially deleted. All candidates stay NEEDS_REVIEW and candidate-only.",
   "source_manifest": {
     "source_id": "SR-34",
     "file_name": "34. gk.pdf",
@@ -25,7 +25,7 @@
     "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
     "direct_pdf_visual_qa": "BLOCKED_INTERNAL_ERROR_2026-12-26",
     "official_key_pdf_access": "OFFICIAL_RPSC_SEARCH_INDEX_TEXT_AVAILABLE_2026-12-26; DIRECT_PDF_RENDER_INTERNAL_ERROR",
-    "final_key_match": "ALL_25_CANDIDATE_OPTIONS_MATCH_OFFICIAL_RPSC_FINAL_KEY_TEXT"
+    "final_key_match": "ALL_27_CANDIDATE_OPTIONS_MATCH_OFFICIAL_RPSC_FINAL_KEY_TEXT"
   },
   "deferred_question_numbers": [],
   "excluded_questions": [
@@ -46,8 +46,7 @@
     16,
     18,
     37,
-    51,
-    57
+    51
   ],
   "skipped_details": [
     {
@@ -89,11 +88,6 @@
       "question_number": 51,
       "pdf_page": 13,
       "reason": "OCR only preserves the tail of the question and answer choices; full stem/options cannot be reliably reconstructed."
-    },
-    {
-      "question_number": 57,
-      "pdf_page": 15,
-      "reason": "UNO Charter chapter-matching table and option code are corrupted in OCR; no matching sequence was guessed."
     }
   ],
   "items": [
@@ -2095,6 +2089,158 @@
       "supporting_source_urls": [
         "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
         "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=14"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q057",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 57,
+      "question_text_hi": "संयुक्त राष्ट्र संघ के चार्टर के अनुच्छेद 1 में वर्णित उद्देश्यों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "question_text_en": "With reference to the objectives mentioned in Article 1 of the Charter of the United Nations, consider the following statements:",
+      "original_question_text_en": "With reference to the objectives mentioned in Article 1 of the Charter of the United Nations, consider the following statements:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "I. अंतरराष्ट्रीय शांति व सुरक्षा बनाए रखना।"
+        },
+        {
+          "key": "2",
+          "text": "II. समान अधिकार और लोगों के आत्म-निर्णय के सिद्धांत के सम्मान के आधार पर विभिन्न राष्ट्रों के बीच मैत्रीपूर्ण संबंध विकसित करना।"
+        },
+        {
+          "key": "3",
+          "text": "III. इसके सभी सदस्य सार्वभौम एवं समान हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "I. To maintain international peace and security."
+        },
+        {
+          "key": "2",
+          "text": "II. To develop friendly relations among nations based on respect for the principle of equal rights and self-determination of peoples."
+        },
+        {
+          "key": "3",
+          "text": "III. All its members are sovereign and equal."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कथन I तथा II दोनों सत्य हैं।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_PAGE_15_RENDERED_AND_VISUALLY_INSPECTED; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED; FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_TRANSCRIBED; FOUR_HINDI_AND_ENGLISH_OPTIONS_PRESENT; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; ARTICLE_AND_CHAPTER_REFERENCE_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 57",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 57, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=15",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_BROAD_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "संयुक्त राष्ट्र चार्टर के अनुच्छेद 1 में अंतरराष्ट्रीय शांति और सुरक्षा बनाए रखना तथा समान अधिकार और आत्म-निर्णय के सम्मान पर आधारित मैत्रीपूर्ण संबंधों का विकास इसके उद्देश्य हैं। सभी सदस्य राज्यों की संप्रभु समानता अनुच्छेद 2(1) में दिया गया सिद्धांत है, अनुच्छेद 1 का उद्देश्य नहीं। इसलिए केवल I और II सत्य हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=15"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q058",
+      "concept_id": "catalog.indian_general_studies_misc",
+      "canonical_subject": "भारत सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
+      "canonical_subtopic": "सामान्य अध्ययन — अन्य",
+      "question_number": 58,
+      "question_text_hi": "संयुक्त राष्ट्र संघ के चार्टर के संबंध में सूची-I का सूची-II से मिलान कीजिए और दिए गए कूट में से सही उत्तर का चयन कीजिए:",
+      "question_text_en": "Match List-I with List-II with respect to the Charter of the United Nations and select the correct answer using the codes given below:",
+      "original_question_text_en": "Match List-I with List-II with respect to the Charter of the United Nations and select the correct answer using the codes given below:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सूची-I (विषय): A. सुरक्षा परिषद; B. सदस्यता; C. विवादों का शांतिपूर्ण निपटारा; D. आर्थिक एवं सामाजिक परिषद।"
+        },
+        {
+          "key": "2",
+          "text": "सूची-II (अध्याय): (i) अध्याय 10; (ii) अध्याय 5; (iii) अध्याय 6; (iv) अध्याय 2।"
+        },
+        {
+          "key": "3",
+          "text": "कूट: (1) A(ii), B(iv), C(iii), D(i)"
+        },
+        {
+          "key": "4",
+          "text": "(2) A(iii), B(iv), C(ii), D(i); (3) A(iv), B(ii), C(i), D(iii); (4) A(ii), B(iv), C(i), D(iii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "List-I (Subject): A. The Security Council; B. Membership; C. Pacific Settlement of Disputes; D. The Economic and Social Council."
+        },
+        {
+          "key": "2",
+          "text": "List-II (Chapter): (i) Chapter 10; (ii) Chapter 5; (iii) Chapter 6; (iv) Chapter 2."
+        },
+        {
+          "key": "3",
+          "text": "Codes: (1) A(ii), B(iv), C(iii), D(i)"
+        },
+        {
+          "key": "4",
+          "text": "(2) A(iii), B(iv), C(ii), D(i); (3) A(iv), B(ii), C(i), D(iii); (4) A(ii), B(iv), C(i), D(iii)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — A(ii), B(iv), C(iii), D(i)।",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from OCR; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_PAGE_15_RENDERED_AND_VISUALLY_INSPECTED; RPSC_OFFICIAL_FINAL_KEY_TEXT_MATCHED; FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_TRANSCRIBED; FOUR_HINDI_AND_ENGLISH_OPTIONS_PRESENT; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; ARTICLE_AND_CHAPTER_REFERENCE_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 58",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 58, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=15",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_BROAD_CONCEPT_REVIEW_REQUIRED",
+      "explanation_hi": "संयुक्त राष्ट्र चार्टर के अध्याय V में सुरक्षा परिषद, अध्याय II में सदस्यता, अध्याय VI में विवादों का शांतिपूर्ण निपटारा और अध्याय X में आर्थिक एवं सामाजिक परिषद का वर्णन है। इसलिए सही मिलान A(ii), B(iv), C(iii), D(i) है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=15"
       ]
     }
   ]
