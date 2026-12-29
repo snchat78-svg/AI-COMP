@@ -224,6 +224,26 @@ void main() {
   });
 
 
+  test('expanded offline catalogue loads eight subjects and all 2962 bundled questions', () async {
+    final data = await OfflineStudyLibraryScreen.loadLibraryData();
+    final labels = data.subjects
+        .map((subject) => subject['subject_label'] as String)
+        .toSet();
+
+    expect(labels, containsAll(const [
+      'राजस्थान इतिहास',
+      'राजस्थान भूगोल',
+      'राजस्थान राजव्यवस्था एवं प्रशासन',
+      'राजस्थान कला एवं संस्कृति',
+      'राजस्थान अर्थव्यवस्था',
+      'हिन्दी भाषा',
+      'अंग्रेज़ी भाषा',
+      'जनसंपर्क एवं पत्रकारिता',
+    ]));
+    expect(labels, hasLength(8));
+    expect(data.questions, hasLength(2962));
+  });
+
   test('main bundled offline library exposes all Rajasthan Ko Jano Class IX questions by concept', () async {
     final data = await OfflineStudyLibraryScreen.loadLibraryData();
     final koJanoRows = data.questions

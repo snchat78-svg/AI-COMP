@@ -131,8 +131,9 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
         .whereType<Map>()
         .map((row) => Map<String, dynamic>.from(row))
         .toList(growable: false);
-    // The offline Rajasthan study-space retains its five Rajasthan subjects.
-    // India GS and Educational Psychology are additional Previous Paper taxonomies.
+    // Keep the five core Rajasthan subjects and the additional Hindi,
+    // English and journalism subjects from the offline catalogue. India GS
+    // and Educational Psychology remain separate Previous Paper taxonomies.
     final subjects = allCatalogueSubjects
         .where((row) => !const <String>{
               'भारत सामान्य अध्ययन',
@@ -193,9 +194,41 @@ class OfflineStudyLibraryScreen extends StatefulWidget {
         .expand((group) => (group as Map)['subtopics'] as List)
         .map((subtopic) => (subtopic as Map)['concept_id'] as String)
         .toSet();
+    final subjectLabels = subjects
+        .map((subject) => (subject['subject_label'] as String? ?? '').trim())
+        .toSet();
+    const requiredRajasthanSubjects = <String>{
+      'राजस्थान इतिहास',
+      'राजस्थान भूगोल',
+      'राजस्थान राजव्यवस्था एवं प्रशासन',
+      'राजस्थान कला एवं संस्कृति',
+      'राजस्थान अर्थव्यवस्था',
+    };
+    final hasInvalidSubject = subjects.any((subject) {
+      final label = (subject['subject_label'] as String? ?? '').trim();
+      final topicGroups = subject['topic_groups'];
+      return label.isEmpty ||
+          topicGroups is! List ||
+          topicGroups.isEmpty ||
+          topicGroups.any((group) {
+            if (group is! Map) return true;
+            final subtopics = group['subtopics'];
+            return subtopics is! List ||
+                subtopics.isEmpty ||
+                subtopics.any((subtopic) =>
+                    subtopic is! Map ||
+                    (subtopic['concept_id'] as String? ?? '').trim().isEmpty);
+          });
+    });
     final questionIds = <String>{};
     final normalisedQuestionStems = <String>{};
-    if (subjects.length != 5 || questions.isEmpty || questions.length > 10000) {
+    // Subject count is catalogue-driven: newer Hindi/English and other
+    // offline subjects must not invalidate an otherwise healthy bundle.
+    if (!subjectLabels.containsAll(requiredRajasthanSubjects) ||
+        subjectLabels.length != subjects.length ||
+        hasInvalidSubject ||
+        questions.isEmpty ||
+        questions.length > 10000) {
       throw FormatException(
         'राजस्थान library integrity check failed: '
         '${subjects.length} विषय, ${questions.length} प्रश्न मिले।',

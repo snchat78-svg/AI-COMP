@@ -18,8 +18,17 @@ void main() {
     expect(localOnlyMappings, hasLength(22));
     expect(
       localOnlyMappings.every((item) =>
-          item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING')),
+          item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') &&
+          item.topicLookupId.startsWith('local-review:')),
       isTrue,
+    );
+    final sr30PendingMappingRows = localOnlyMappings
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-30-Q'))
+        .toList(growable: false);
+    expect(sr30PendingMappingRows, hasLength(22));
+    expect(
+      sr30PendingMappingRows.map((item) => item.questionNumber).toSet(),
+      Set<int>.from(List<int>.generate(22, (index) => index + 58)),
     );
     expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);

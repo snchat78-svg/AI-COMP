@@ -3045,7 +3045,9 @@ class LocalPreviousPaperCandidates {
             item.questionNumber < 1 ||
             item.questionNumber > expectedMaxQuestionNumber ||
             item.examName != examName ||
-            item.conceptId.isEmpty ||
+            // A permanent concept is preferred. An explicitly pending
+            // subtopic mapping may use its complete, stable local-only key.
+            item.topicLookupId.isEmpty ||
             item.questionTextHindi.isEmpty ||
             item.optionsHindi.length != 4 ||
             item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
