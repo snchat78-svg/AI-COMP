@@ -50,6 +50,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
     const pageSize = 100;
     const maximumTopics = 10000;
     final topicsById = <String, QuestionBankTopic>{};
+    ApiException? topicsApiError;
     var offset = 0;
 
     try {
@@ -67,9 +68,10 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
         offset += page.length;
         if (page.length < pageSize) break;
       }
-    } on ApiException {
-      if (!widget.previousPapersOnly) rethrow;
-      // The bundled, source-located review lane remains browsable offline.
+    } on ApiException catch (error) {
+      topicsApiError = error;
+      // Fall back to bundled topics below. Existing server topics still win
+      // when the API is available; local study-note topics fill the gaps.
     }
 
     if (widget.previousPapersOnly) {
@@ -124,6 +126,20 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
       } catch (_) {
         // Keep the API result if the local asset cannot be read.
       }
+    } else {
+      try {
+        final localTopics =
+            await LocalQuestionBankDrafts.loadTopicsForSubject(widget.subjectId);
+        for (final topic in localTopics) {
+          topicsById.putIfAbsent(topic.conceptId, () => topic);
+        }
+      } catch (_) {
+        // Online topics remain usable if an offline bundle is damaged.
+      }
+    }
+
+    if (topicsById.isEmpty && topicsApiError != null) {
+      throw topicsApiError;
     }
 
     final topics = topicsById.values.toList(growable: false);
@@ -293,7 +309,9 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                                 subtitle: Text(
                                   widget.previousPapersOnly
                                       ? 'पिछले परीक्षा प्रश्न और उत्तर देखें'
-                                      : 'उप-विषय खोलें',
+                                      : topic.pendingOneLinerCount > 0
+                                          ? '${topic.pendingOneLinerCount} अध्ययन प्रश्नोत्तर • समीक्षा लंबित'
+                                          : 'उप-विषय खोलें',
                                 ),
                                 trailing: const Icon(Icons.chevron_right),
                                 onTap: () {

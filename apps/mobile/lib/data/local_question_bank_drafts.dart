@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import '../models/preparation_models.dart';
+import '../localization/question_bank_labels.dart';
 
 /// Local, source-attributed Hindi study-note drafts bundled for offline reading.
 ///
@@ -87,6 +88,95 @@ class LocalQuestionBankDrafts {
     return items
         .where((item) => item.conceptId == conceptId)
         .toList(growable: false);
+  }
+
+  /// Returns catalogue topics that actually have bundled Hindi study notes.
+  ///
+  /// This keeps the subject → topic → subtopic route usable when the online
+  /// topic endpoint is unavailable or has not yet been populated.
+  static Future<List<QuestionBankTopic>> loadTopicsForSubject(
+    String subjectId,
+  ) async {
+    final decoded = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/rajasthan_offline_catalogue.json',
+    ));
+    if (decoded is! Map<String, dynamic> || decoded['subjects'] is! List) {
+      throw const FormatException(
+        'Offline question-bank catalogue has an invalid structure.',
+      );
+    }
+
+    final selectedLabel =
+        questionBankHindiLabel(subjectId).trim().toLowerCase();
+    final subjects = (decoded['subjects'] as List)
+        .whereType<Map>()
+        .map((value) => Map<String, dynamic>.from(value))
+        .where((subject) {
+          final id = (subject['subject_id'] as String? ?? '').trim();
+          final label = (subject['subject_label'] as String? ?? '').trim();
+          return questionBankHindiLabel(id).trim().toLowerCase() ==
+                  selectedLabel ||
+              questionBankHindiLabel(label).trim().toLowerCase() ==
+                  selectedLabel;
+        })
+        .toList(growable: false);
+    if (subjects.isEmpty) return const <QuestionBankTopic>[];
+
+    final items = await loadAll();
+    final countsByConcept = <String, int>{};
+    for (final item in items) {
+      countsByConcept.update(
+        item.conceptId,
+        (count) => count + 1,
+        ifAbsent: () => 1,
+      );
+    }
+
+    final topicsById = <String, QuestionBankTopic>{};
+    for (final subject in subjects) {
+      final subjectLabel =
+          (subject['subject_label'] as String? ?? '').trim();
+      final groups = subject['topic_groups'];
+      if (groups is! List) continue;
+      for (final rawGroup in groups.whereType<Map>()) {
+        final group = Map<String, dynamic>.from(rawGroup);
+        final topicName = (group['topic_name'] as String? ?? '').trim();
+        final rawSubtopics = group['subtopics'];
+        if (rawSubtopics is! List) continue;
+        for (final rawSubtopic in rawSubtopics.whereType<Map>()) {
+          final subtopic = Map<String, dynamic>.from(rawSubtopic);
+          final conceptId =
+              (subtopic['concept_id'] as String? ?? '').trim();
+          final label = (subtopic['label'] as String? ?? '').trim();
+          final count = countsByConcept[conceptId] ?? 0;
+          if (conceptId.isEmpty || label.isEmpty || count == 0) continue;
+          topicsById.putIfAbsent(
+            conceptId,
+            () => QuestionBankTopic(
+              conceptId: conceptId,
+              label: label,
+              subject: subjectLabel,
+              topic: topicName.isEmpty ? null : topicName,
+              subtopic: label,
+              verifiedOneLinerCount: 0,
+              pendingOneLinerCount: count,
+            ),
+          );
+        }
+      }
+    }
+
+    final topics = topicsById.values.toList(growable: false);
+    topics.sort((a, b) {
+      final topicCompare = (a.topic ?? '').toLowerCase().compareTo(
+            (b.topic ?? '').toLowerCase(),
+          );
+      if (topicCompare != 0) return topicCompare;
+      return (a.subtopic ?? a.label).toLowerCase().compareTo(
+            (b.subtopic ?? b.label).toLowerCase(),
+          );
+    });
+    return topics;
   }
 
   static Future<List<TopicOneLinerItem>> _readListAsset(String assetPath) async {

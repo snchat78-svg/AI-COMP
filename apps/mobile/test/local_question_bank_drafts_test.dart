@@ -80,6 +80,24 @@ void main() {
     expect(coinHoard.sourceEvidence.contains('printed p. 21'), isTrue);
   });
 
+  test('offline topic list exposes only catalogue subtopics with bundled question counts', () async {
+    final topics = await LocalQuestionBankDrafts.loadTopicsForSubject('Rajasthan History');
+    final kalibanga = topics.singleWhere(
+      (topic) => topic.conceptId ==
+          'catalog.rajasthan_history_ancient_history_kalibangan',
+    );
+    expect(kalibanga.subject, 'राजस्थान इतिहास');
+    expect(kalibanga.topic, 'राजस्थान के प्राचीन सभ्यता स्थल');
+    expect(kalibanga.subtopic, 'कालीबंगा');
+    expect(kalibanga.verifiedOneLinerCount, 0);
+    expect(kalibanga.pendingOneLinerCount, 319);
+    expect(topics.every((topic) => topic.pendingOneLinerCount > 0), isTrue);
+    expect(
+      await LocalQuestionBankDrafts.loadTopicsForSubject('Indian History'),
+      isEmpty,
+    );
+  });
+
   test('RBSE Class X Part 2 Chapter 1 drafts retain page locators and correct topic mappings', () async {
     final items = await LocalQuestionBankDrafts.loadAll();
     final classTen = items.where((item) {

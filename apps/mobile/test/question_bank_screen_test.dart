@@ -488,6 +488,72 @@ void main() {
   });
 
 
+  testWidgets('opens bundled one-liner topics when the online topic service is unavailable', (tester) async {
+    addTearDown(LocalQuestionBankDrafts.resetForTests);
+    final mock = MockClient((request) async {
+      if (request.url.path.endsWith('/question-bank/topics')) {
+        return jsonResponse(
+          {'error': {'code': 'TOPICS_UNAVAILABLE', 'message': 'Offline'}},
+          503,
+        );
+      }
+      if (request.url.path.endsWith('/question-bank/one-liners')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0, 'has_more': false,
+          },
+        });
+      }
+      if (request.url.path.endsWith('/question-bank/pending-one-liners')) {
+        return jsonResponse(
+          {'error': {'code': 'PENDING_UNAVAILABLE', 'message': 'Offline'}},
+          503,
+        );
+      }
+      if (request.url.path.endsWith('/question-bank/previous-papers')) {
+        return jsonResponse({
+          'items': [],
+          'pagination': {
+            'limit': 100, 'offset': 0, 'returned': 0,
+            'total_count': 0, 'has_more': false,
+          },
+        });
+      }
+      return jsonResponse(
+        {'error': {'code': 'UNEXPECTED', 'message': 'Unexpected request.'}},
+        500,
+      );
+    });
+    addTearDown(mock.close);
+    final api = apiFor(mock);
+
+    await tester.pumpWidget(MaterialApp(
+      home: QuestionBankScreen(
+        api: api,
+        subjectId: 'Rajasthan History',
+        enableContentSync: false,
+      ),
+    ));
+    await tester.enterText(find.byType(TextField), 'कालीबंगा');
+    final mainTopic = find.text('राजस्थान के प्राचीन सभ्यता स्थल');
+    await pumpUntilFound(tester, mainTopic);
+    expect(mainTopic, findsOneWidget);
+
+    final subtopic = find.text('कालीबंगा').last;
+    await pumpUntilFound(tester, subtopic);
+    await tester.tap(subtopic);
+    await pumpUntilFound(
+      tester,
+      find.text('कालीबंगा राजस्थान के किस जिले में स्थित है?'),
+    );
+
+    expect(find.text('अध्ययन नोट्स'), findsWidgets);
+    expect(find.text('उत्तर: हनुमानगढ़ जिले में।'), findsOneWidget);
+    expect(find.textContaining('समीक्षा लंबित'), findsWidgets);
+    expect(find.text('सत्यापित प्रश्न'), findsNothing);
+  });
+
   testWidgets('shows Chapter 2 study notes without publishing review status', (tester) async {
     final requests = <String>[];
     final mock = MockClient((request) async {
