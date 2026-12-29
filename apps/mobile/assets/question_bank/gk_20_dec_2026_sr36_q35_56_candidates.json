@@ -1,0 +1,1873 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-36 Q35-Q56: visually reviewed question and options from original rendered source pages 9-13; Hindi answers and explanation drafts, matched with RPSC official final key dated 26-12-2024. All remain review-only.",
+  "candidate_count": 22,
+  "source_question_count": 100,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "deferred_question_numbers": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "excluded_question_numbers": [],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-36",
+    "file_name": "36.pdf",
+    "path": "docs/sources/36.pdf",
+    "sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+    "pdf_pages": 24,
+    "total_questions": 100,
+    "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-12",
+    "paper_name": "GK and Education Psychology (Group-B)",
+    "paper_code": "02",
+    "booklet_code": "STS-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+    "final_key_published": "2024-12-26",
+    "visual_review_pages": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_22_CANDIDATE_OPTION_NUMBERS_MATCH_RPSC_OFFICIAL_FINAL_KEY",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q035",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं ग्रामीण विकास",
+      "canonical_subtopic": "राजीव गांधी किसान बीज उपहार योजना",
+      "question_number": 35,
+      "question_text_hi": "राजीव गांधी किसान बीज उपहार योजना (रबी 2022–23) के संबंध में सही कथन चुनिए: (1) यह योजना राजस्थान राज्य बीज निगम द्वारा क्रियान्वित की जा रही है। (2) प्रत्येक जिले में 111 किसानों को लॉटरी के माध्यम से उपहार दिए जाएँगे।",
+      "question_text_en": "Select the correct statement regarding Rajiv Gandhi Kisan Beej Uphaar Yojana Rabi 2022–23.",
+      "original_question_text_en": "Select the correct statement regarding Rajiv Gandhi Kisan Beej Uphaar Yojana Rabi 2022–23.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन 1 सही है।"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन 2 सही है।"
+        },
+        {
+          "key": "3",
+          "text": "कथन 1 और 2 दोनों सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "कथन 1 और 2 दोनों गलत हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement 1 is correct."
+        },
+        {
+          "key": "2",
+          "text": "Only statement 2 is correct."
+        },
+        {
+          "key": "3",
+          "text": "Both statements 1 and 2 are correct."
+        },
+        {
+          "key": "4",
+          "text": "Both statements 1 and 2 are incorrect."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल कथन 1 सही है।",
+      "answer_review_flag": "CHECK_RAJIV_GANDHI_SEED_SCHEME_SECOND_STATEMENT_DETAILS",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 35",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 35, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_RAJIV_GANDHI_SEED_SCHEME",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 बताती है। योजना का क्रियान्वयन राजस्थान राज्य बीज निगम से संबंधित है; प्रति जिले 111 किसानों को लॉटरी से उपहार दिए जाने वाला कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q036",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य स्तरीय संस्थान",
+      "canonical_subtopic": "राजस्थान ग्रामीण आजीविका विकास परिषद",
+      "question_number": 36,
+      "question_text_hi": "राजस्थान ग्रामीण आजीविका विकास परिषद की सशक्त समिति का अध्यक्ष कौन होता है?",
+      "question_text_en": "Who is the Chairman of the Empowered Committee of Rajasthan Grameen Aajeevika Vikas Parishad?",
+      "original_question_text_en": "Who is the Chairman of the Empowered Committee of Rajasthan Grameen Aajeevika Vikas Parishad?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मुख्यमंत्री, राजस्थान सरकार"
+        },
+        {
+          "key": "2",
+          "text": "मुख्य सचिव, राजस्थान सरकार"
+        },
+        {
+          "key": "3",
+          "text": "सचिव, सहकारिता विभाग, राजस्थान सरकार"
+        },
+        {
+          "key": "4",
+          "text": "मंत्री, ग्रामीण विकास विभाग, राजस्थान सरकार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chief Minister, Government of Rajasthan"
+        },
+        {
+          "key": "2",
+          "text": "Chief Secretary, Government of Rajasthan"
+        },
+        {
+          "key": "3",
+          "text": "Secretary, Cooperative Department, Government of Rajasthan"
+        },
+        {
+          "key": "4",
+          "text": "Minister, Rural Development Department, Government of Rajasthan"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मुख्य सचिव, राजस्थान सरकार",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 36",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 36, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_RAJASTHAN_GRAMEEN_AAJEEVIKA_PARISHAD",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। राजस्थान ग्रामीण आजीविका विकास परिषद की सशक्त समिति के अध्यक्ष के रूप में मुख्य सचिव का नाम दिया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q037",
+      "concept_id": "",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "विश्व का भौतिक भूगोल",
+      "canonical_subtopic": "दक्षिण अमेरिका का भौगोलिक विस्तार",
+      "question_number": 37,
+      "question_text_hi": "दक्षिण अमेरिकी देशों में से कौन सा एकमात्र देश है जिसकी अटलांटिक तथा प्रशांत दोनों महासागरों पर समुद्री तटरेखाएँ हैं?",
+      "question_text_en": "Which is the only South American country to have both Atlantic and Pacific coastlines?",
+      "original_question_text_en": "Which is the only South American country to have both Atlantic and Pacific coastlines?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोलंबिया"
+        },
+        {
+          "key": "2",
+          "text": "ब्राजील"
+        },
+        {
+          "key": "3",
+          "text": "वेनेजुएला"
+        },
+        {
+          "key": "4",
+          "text": "चिली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Colombia"
+        },
+        {
+          "key": "2",
+          "text": "Brazil"
+        },
+        {
+          "key": "3",
+          "text": "Venezuela"
+        },
+        {
+          "key": "4",
+          "text": "Chile"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कोलंबिया",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 37",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 37, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_SOUTH_AMERICAN_GEOGRAPHY",
+      "explanation_hi": "कोलंबिया के उत्तर में कैरिबियन सागर (अटलांटिक महासागर से संबद्ध) और पश्चिम में प्रशांत महासागर की तटरेखा है। इसलिए विकल्प 1 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q038",
+      "concept_id": "",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "जलवायु एवं वायुमंडलीय परिसंचरण",
+      "canonical_subtopic": "फेरेल का नियम एवं पवनों का विक्षेपण",
+      "question_number": 38,
+      "question_text_hi": "फेरेल के नियम के अनुसार ग्रहीय पवनों का विक्षेपण अधिकतम कहाँ होता है?",
+      "question_text_en": "As per Ferrel's law, where do planetary winds deflect maximum?",
+      "original_question_text_en": "As per Ferrel's law, where do planetary winds deflect maximum?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भूमध्य-रेखा के पास"
+        },
+        {
+          "key": "2",
+          "text": "30° उत्तरी तथा दक्षिणी अक्षांशों के पास"
+        },
+        {
+          "key": "3",
+          "text": "60° उत्तरी तथा दक्षिणी अक्षांशों के पास"
+        },
+        {
+          "key": "4",
+          "text": "ध्रुवों के पास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Near the Equator"
+        },
+        {
+          "key": "2",
+          "text": "Near 30° north and south latitudes"
+        },
+        {
+          "key": "3",
+          "text": "Near 60° north and south latitudes"
+        },
+        {
+          "key": "4",
+          "text": "Near the poles"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ध्रुवों के पास",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 38",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 38, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_FERRELS_LAW",
+      "explanation_hi": "फेरेल के नियम/कोरिऑलिस प्रभाव के अनुसार पृथ्वी के घूर्णन से पवनों का विक्षेपण भूमध्य रेखा पर न्यूनतम तथा ध्रुवों की ओर अधिकतम होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q039",
+      "concept_id": "catalog.general_science_environment_and_space_climate_change",
+      "canonical_subject": "सामान्य विज्ञान",
+      "canonical_topic": "पर्यावरण एवं अंतरिक्ष",
+      "canonical_subtopic": "जलवायु परिवर्तन",
+      "question_number": 39,
+      "question_text_hi": "निम्नलिखित में से कौन-से कारक जलवायु परिवर्तन के लिए उत्तरदायी हैं? (a) सौर धब्बे (b) एल नीनो व ला नीना (c) बाह्य अंतरिक्ष परिघटनाएँ (d) अनाच्छादन। सही समूह चुनिए।",
+      "question_text_en": "Which of the following factors are responsible for climate change? (a) Sun spots (b) El Niño and La Niña (c) Phenomena in outer space (d) Denudation. Select the correct group.",
+      "original_question_text_en": "Which of the following factors are responsible for climate change? (a) Sun spots (b) El Niño and La Niña (c) Phenomena in outer space (d) Denudation. Select the correct group.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a), (b), (d)"
+        },
+        {
+          "key": "2",
+          "text": "(a), (c), (d)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (b), (c)"
+        },
+        {
+          "key": "4",
+          "text": "(b), (c), (d)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a), (b), (d)"
+        },
+        {
+          "key": "2",
+          "text": "(a), (c), (d)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (b), (c)"
+        },
+        {
+          "key": "4",
+          "text": "(b), (c), (d)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (a), (b), (c)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 39",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 39, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम कुंजी विकल्प 3 बताती है। सौर गतिविधि, ENSO चक्र (एल नीनो/ला नीना) और बाह्य अंतरिक्ष की कुछ परिघटनाएँ पृथ्वी की जलवायु को प्रभावित कर सकती हैं। इस प्रश्न में अनाच्छादन को सही समूह में शामिल नहीं किया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q040",
+      "concept_id": "",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "विश्व के महाद्वीपों का जनसंख्या वितरण",
+      "question_number": 40,
+      "question_text_hi": "वर्ष 2021 में निम्नलिखित में से किस महाद्वीप की जनसंख्या सबसे कम थी?",
+      "question_text_en": "Which among the following was the least populated continent in the year 2021?",
+      "original_question_text_en": "Which among the following was the least populated continent in the year 2021?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यूरोप"
+        },
+        {
+          "key": "2",
+          "text": "उत्तरी अमेरिका"
+        },
+        {
+          "key": "3",
+          "text": "दक्षिणी अमेरिका"
+        },
+        {
+          "key": "4",
+          "text": "अफ्रीका"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Europe"
+        },
+        {
+          "key": "2",
+          "text": "North America"
+        },
+        {
+          "key": "3",
+          "text": "South America"
+        },
+        {
+          "key": "4",
+          "text": "Africa"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — दक्षिणी अमेरिका",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 40",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 40, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_WORLD_CONTINENT_POPULATION",
+      "explanation_hi": "दिए गए विकल्पों में 2021 में दक्षिणी अमेरिका की जनसंख्या यूरोप, उत्तरी अमेरिका और अफ्रीका से कम थी। RPSC की अंतिम कुंजी विकल्प 3 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q041",
+      "concept_id": "",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "आर्थिक एवं मानव भूगोल",
+      "canonical_subtopic": "अंतरराष्ट्रीय प्रवासन",
+      "question_number": 41,
+      "question_text_hi": "विश्व प्रवासन रिपोर्ट—2020 के अनुसार अंतरराष्ट्रीय प्रवासियों की जनसंख्या लगभग कितनी थी?",
+      "question_text_en": "As per World Migration Report 2020, the international migrants' population was about how much?",
+      "original_question_text_en": "As per World Migration Report 2020, the international migrants' population was about how much?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "121 मिलियन"
+        },
+        {
+          "key": "2",
+          "text": "281 मिलियन"
+        },
+        {
+          "key": "3",
+          "text": "581 मिलियन"
+        },
+        {
+          "key": "4",
+          "text": "1281 मिलियन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "121 million"
+        },
+        {
+          "key": "2",
+          "text": "281 million"
+        },
+        {
+          "key": "3",
+          "text": "581 million"
+        },
+        {
+          "key": "4",
+          "text": "1281 million"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 281 मिलियन",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 41",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 41, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_INTERNATIONAL_MIGRATION",
+      "explanation_hi": "विश्व प्रवासन रिपोर्ट 2020 के अनुसार वर्ष 2019 के आसपास अंतरराष्ट्रीय प्रवासियों की संख्या लगभग 281 मिलियन (28.1 करोड़) थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q042",
+      "concept_id": "catalog.indian_geography_physical_geography_indian_himalayan_region",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "भौतिक भूगोल",
+      "canonical_subtopic": "भारतीय हिमालयी क्षेत्र",
+      "question_number": 42,
+      "question_text_hi": "हिमालय की चोटियों/श्रेणियों का दक्षिण से उत्तर की ओर सही क्रम कौन-सा है?",
+      "question_text_en": "Which one of the following is the correct sequence of the Himalayan ranges from south to north?",
+      "original_question_text_en": "Which one of the following is the correct sequence of the Himalayan ranges from south to north?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "काराकोरम — लद्दाख — जास्कर — पीर पंजाल"
+        },
+        {
+          "key": "2",
+          "text": "लद्दाख — जास्कर — पीर पंजाल — काराकोरम"
+        },
+        {
+          "key": "3",
+          "text": "जास्कर — पीर पंजाल — काराकोरम — लद्दाख"
+        },
+        {
+          "key": "4",
+          "text": "पीर पंजाल — जास्कर — लद्दाख — काराकोरम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Karakoram — Ladakh — Zaskar — Pir Panjal"
+        },
+        {
+          "key": "2",
+          "text": "Ladakh — Zaskar — Pir Panjal — Karakoram"
+        },
+        {
+          "key": "3",
+          "text": "Zaskar — Pir Panjal — Karakoram — Ladakh"
+        },
+        {
+          "key": "4",
+          "text": "Pir Panjal — Zaskar — Ladakh — Karakoram"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — पीर पंजाल — जास्कर — लद्दाख — काराकोरम",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 42",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 42, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "दक्षिण से उत्तर की ओर हिमालयी श्रेणियों का क्रम पीर पंजाल, जास्कर, लद्दाख और फिर काराकोरम है। RPSC की अंतिम उत्तर-कुंजी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q043",
+      "concept_id": "catalog.indian_geography_climate_and_drainage_monsoon",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "जलवायु एवं अपवाह तंत्र",
+      "canonical_subtopic": "मानसून",
+      "question_number": 43,
+      "question_text_hi": "निम्नलिखित में से कौन-सा स्थान दक्षिण-पश्चिम मानसून से सबसे पहले वर्षा प्राप्त करता है?",
+      "question_text_en": "Which among the following places gets rainfall from the south-west monsoon at the earliest?",
+      "original_question_text_en": "Which among the following places gets rainfall from the south-west monsoon at the earliest?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोलकाता"
+        },
+        {
+          "key": "2",
+          "text": "मुंबई"
+        },
+        {
+          "key": "3",
+          "text": "राँची"
+        },
+        {
+          "key": "4",
+          "text": "अगरतला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kolkata"
+        },
+        {
+          "key": "2",
+          "text": "Mumbai"
+        },
+        {
+          "key": "3",
+          "text": "Ranchi"
+        },
+        {
+          "key": "4",
+          "text": "Agartala"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अगरतला",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 43",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 43, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=10",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 बताती है। दिए गए चार स्थानों में प्रश्न के संदर्भ में दक्षिण-पश्चिम मानसून से सर्वप्रथम वर्षा प्राप्त करने वाला स्थान अगरतला है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q044",
+      "concept_id": "catalog.indian_geography_climate_and_drainage_major_river_systems",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "जलवायु एवं अपवाह तंत्र",
+      "canonical_subtopic": "प्रमुख नदी प्रणालियाँ",
+      "question_number": 44,
+      "question_text_hi": "निम्नलिखित में से कौन-सी नदी ब्रह्मगिरि पहाड़ियों से निकलती है?",
+      "question_text_en": "Which of the following rivers originates from Brahmagiri hills?",
+      "original_question_text_en": "Which of the following rivers originates from Brahmagiri hills?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कावेरी"
+        },
+        {
+          "key": "2",
+          "text": "महानदी"
+        },
+        {
+          "key": "3",
+          "text": "कृष्णा"
+        },
+        {
+          "key": "4",
+          "text": "साबरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kaveri"
+        },
+        {
+          "key": "2",
+          "text": "Mahanadi"
+        },
+        {
+          "key": "3",
+          "text": "Krishna"
+        },
+        {
+          "key": "4",
+          "text": "Sabari"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कावेरी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 44",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 44, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कावेरी नदी का उद्गम कर्नाटक की ब्रह्मगिरि पहाड़ियों में स्थित तालकावेरी से होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q045",
+      "concept_id": "",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "जलवायु एवं अपवाह तंत्र",
+      "canonical_subtopic": "प्राकृतिक वनस्पति एवं वन प्रकार",
+      "question_number": 45,
+      "question_text_hi": "समुद्र तल से 500 से 1370 मीटर की ऊँचाई वाले पश्चिमी घाट के पश्चिमी भाग में कौन-सा वन पाया जाता है?",
+      "question_text_en": "Which forest type occurs in the western part of the Western Ghats between 500 and 1370 metres above sea level?",
+      "original_question_text_en": "Which forest type occurs in the western part of the Western Ghats between 500 and 1370 metres above sea level?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उष्णकटिबंधीय आर्द्र पर्णपाती वन"
+        },
+        {
+          "key": "2",
+          "text": "पर्वतीय आर्द्र शीतोष्ण वन"
+        },
+        {
+          "key": "3",
+          "text": "उपोष्ण शुष्क सदाबहार वन"
+        },
+        {
+          "key": "4",
+          "text": "उष्णकटिबंधीय आर्द्र सदाबहार वन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tropical moist deciduous forest"
+        },
+        {
+          "key": "2",
+          "text": "Montane wet temperate forest"
+        },
+        {
+          "key": "3",
+          "text": "Subtropical dry evergreen forest"
+        },
+        {
+          "key": "4",
+          "text": "Tropical wet evergreen forest"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — उष्णकटिबंधीय आर्द्र सदाबहार वन",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 45",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 45, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_WESTERN_GHATS_FORESTS",
+      "explanation_hi": "पश्चिमी घाट के अधिक वर्षा वाले पश्चिमी ढाल पर 500–1370 मीटर के क्षेत्र में उष्णकटिबंधीय आर्द्र सदाबहार वन पाए जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q046",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_wind_energy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "पवन ऊर्जा",
+      "question_number": 46,
+      "question_text_hi": "31 मार्च 2021 तक धरातल से 100 मीटर की ऊँचाई पर किस राज्य की पवन ऊर्जा क्षमता सर्वाधिक थी?",
+      "question_text_en": "Which State had the highest wind energy potential at 100 metres above ground level up to 31 March 2021?",
+      "original_question_text_en": "Which State had the highest wind energy potential at 100 metres above ground level up to 31 March 2021?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कर्नाटक"
+        },
+        {
+          "key": "2",
+          "text": "राजस्थान"
+        },
+        {
+          "key": "3",
+          "text": "महाराष्ट्र"
+        },
+        {
+          "key": "4",
+          "text": "गुजरात"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Karnataka"
+        },
+        {
+          "key": "2",
+          "text": "Rajasthan"
+        },
+        {
+          "key": "3",
+          "text": "Maharashtra"
+        },
+        {
+          "key": "4",
+          "text": "Gujarat"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गुजरात",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 46",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 46, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=11",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4, गुजरात, बताती है। प्रश्न 31 मार्च 2021 तक 100 मीटर ऊँचाई पर आकलित पवन ऊर्जा क्षमता की राज्यवार तुलना से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q047",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "उद्योग एवं आधारभूत क्षेत्र",
+      "canonical_subtopic": "आठ प्रमुख उद्योगों का सूचकांक",
+      "question_number": 47,
+      "question_text_hi": "निम्नलिखित में से कौन-सा उद्योग आठ प्रमुख उद्योगों के मासिक सूचकांक के निर्माण में शामिल नहीं है?",
+      "question_text_en": "Which industry is not included in the construction of the monthly index of eight core industries?",
+      "original_question_text_en": "Which industry is not included in the construction of the monthly index of eight core industries?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कच्चा तेल"
+        },
+        {
+          "key": "2",
+          "text": "प्राकृतिक गैस"
+        },
+        {
+          "key": "3",
+          "text": "उर्वरक"
+        },
+        {
+          "key": "4",
+          "text": "कपड़ा उद्योग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Crude oil"
+        },
+        {
+          "key": "2",
+          "text": "Natural gas"
+        },
+        {
+          "key": "3",
+          "text": "Fertilizers"
+        },
+        {
+          "key": "4",
+          "text": "Textiles"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — कपड़ा उद्योग",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 47",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 47, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_EIGHT_CORE_INDUSTRIES",
+      "explanation_hi": "भारत के आठ प्रमुख उद्योगों में कोयला, कच्चा तेल, प्राकृतिक गैस, रिफाइनरी उत्पाद, उर्वरक, इस्पात, सीमेंट और विद्युत शामिल हैं। कपड़ा उद्योग इस सूचकांक का घटक नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q048",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "व्यापार एवं वाणिज्य",
+      "canonical_subtopic": "भारत के निर्यात गंतव्य",
+      "question_number": 48,
+      "question_text_hi": "अप्रैल–नवम्बर 2021 के दौरान भारत के शीर्ष दस निर्यात गंतव्यों में मलेशिया का स्थान किस देश ने लिया?",
+      "question_text_en": "Which country replaced Malaysia and entered the top ten leading export destinations of India during April–November 2021?",
+      "original_question_text_en": "Which country replaced Malaysia and entered the top ten leading export destinations of India during April–November 2021?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हांगकांग"
+        },
+        {
+          "key": "2",
+          "text": "नीदरलैंड"
+        },
+        {
+          "key": "3",
+          "text": "सिंगापुर"
+        },
+        {
+          "key": "4",
+          "text": "बेल्जियम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hong Kong"
+        },
+        {
+          "key": "2",
+          "text": "Netherlands"
+        },
+        {
+          "key": "3",
+          "text": "Singapore"
+        },
+        {
+          "key": "4",
+          "text": "Belgium"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बेल्जियम",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 48",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 48, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_INDIA_EXPORT_DESTINATIONS",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 बताती है। अप्रैल–नवम्बर 2021 की अवधि में भारत के शीर्ष दस निर्यात गंतव्यों की सूची में मलेशिया के स्थान पर बेल्जियम आया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q049",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "व्यापार एवं वाणिज्य",
+      "canonical_subtopic": "भारत का विदेशी व्यापार",
+      "question_number": 49,
+      "question_text_hi": "भारत के विदेशी व्यापार के संबंध में कथनों पर विचार कीजिए: (A) अप्रैल–नवम्बर 2021 में संयुक्त राज्य अमेरिका भारत का शीर्ष निर्यात गंतव्य रहा। (B) वर्ष 2020–21 में पेट्रोलियम उत्पाद सर्वाधिक निर्यात की जाने वाली वस्तु रहे। सही विकल्प चुनिए।",
+      "question_text_en": "Consider the statements regarding India's foreign trade: (A) USA remained the top export destination in April–November 2021. (B) Petroleum products were the top export commodity in 2020–21. Which statement(s) is/are correct?",
+      "original_question_text_en": "Consider the statements regarding India's foreign trade: (A) USA remained the top export destination in April–November 2021. (B) Petroleum products were the top export commodity in 2020–21. Which statement(s) is/are correct?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B)"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (B) दोनों"
+        },
+        {
+          "key": "4",
+          "text": "न तो (A) और न ही (B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A)"
+        },
+        {
+          "key": "2",
+          "text": "Only (B)"
+        },
+        {
+          "key": "3",
+          "text": "Both (A) and (B)"
+        },
+        {
+          "key": "4",
+          "text": "Neither (A) nor (B)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) और (B) दोनों",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 49",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 49, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_INDIA_FOREIGN_TRADE",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 3 बताती है। निर्दिष्ट अवधि में अमेरिका भारत का प्रमुख निर्यात गंतव्य था और 2020–21 में पेट्रोलियम उत्पाद प्रमुख निर्यात वस्तु थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q050",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "कृषि अर्थव्यवस्था",
+      "canonical_subtopic": "न्यूनतम समर्थन मूल्य एवं CACP",
+      "question_number": 50,
+      "question_text_hi": "भारत में केन्द्र सरकार 22 अनिवार्य कृषि फसलों का न्यूनतम समर्थन मूल्य किसकी सिफारिशों के आधार पर निर्धारित करती है?",
+      "question_text_en": "On whose recommendations does the Central Government fix the minimum support price of 22 mandated agricultural crops in India?",
+      "original_question_text_en": "On whose recommendations does the Central Government fix the minimum support price of 22 mandated agricultural crops in India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कृषि लागत एवं मूल्य आयोग"
+        },
+        {
+          "key": "2",
+          "text": "कृषि सांख्यिकी ब्यूरो"
+        },
+        {
+          "key": "3",
+          "text": "स्वामीनाथन आयोग"
+        },
+        {
+          "key": "4",
+          "text": "नाबार्ड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Commission for Agricultural Costs and Prices"
+        },
+        {
+          "key": "2",
+          "text": "Bureau of Agricultural Statistics"
+        },
+        {
+          "key": "3",
+          "text": "Swaminathan Commission"
+        },
+        {
+          "key": "4",
+          "text": "NABARD"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कृषि लागत एवं मूल्य आयोग (CACP)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 50",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 50, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_MSP_CACP",
+      "explanation_hi": "कृषि लागत एवं मूल्य आयोग (CACP) विभिन्न फसलों के न्यूनतम समर्थन मूल्य के संबंध में केन्द्र सरकार को सिफारिशें देता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q051",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "उद्योग एवं आधारभूत क्षेत्र",
+      "canonical_subtopic": "वस्त्र उद्योग एवं PM MITRA पार्क",
+      "question_number": 51,
+      "question_text_hi": "भारत सरकार द्वारा अक्टूबर 2021 में अधिसूचित सात PM MITRA पार्क किस क्षेत्र के विकास से संबंधित हैं?",
+      "question_text_en": "The seven PM MITRA Parks notified by the Government of India in October 2021 are related to the development of which sector?",
+      "original_question_text_en": "The seven PM MITRA Parks notified by the Government of India in October 2021 are related to the development of which sector?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पर्यावरण-अनुकूल कृषि"
+        },
+        {
+          "key": "2",
+          "text": "सूचना प्रौद्योगिकी क्षेत्र का चहुँमुखी विकास"
+        },
+        {
+          "key": "3",
+          "text": "सेवा क्षेत्र के निर्यात"
+        },
+        {
+          "key": "4",
+          "text": "वस्त्र उद्योग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Environment-friendly agriculture"
+        },
+        {
+          "key": "2",
+          "text": "All-round development of information technology sector"
+        },
+        {
+          "key": "3",
+          "text": "Service sector exports"
+        },
+        {
+          "key": "4",
+          "text": "Textile industries"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — वस्त्र उद्योग",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 51",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 51, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_PM_MITRA_PARKS",
+      "explanation_hi": "PM MITRA पार्कों का उद्देश्य एकीकृत वस्त्र मूल्य-श्रृंखला और वस्त्र उद्योग के विकास को प्रोत्साहित करना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q052",
+      "concept_id": "",
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "आधुनिक भारत",
+      "canonical_subtopic": "भारत सरकार अधिनियम 1919",
+      "question_number": 52,
+      "question_text_hi": "भारत शासन अधिनियम, 1919 के प्रावधानों के अंतर्गत विधान सभा में गैर-निर्वाचित सरकारी सदस्यों की संख्या कितनी थी?",
+      "question_text_en": "Under the Government of India Act, 1919, what was the number of non-elected official members in the Legislative Assembly?",
+      "original_question_text_en": "Under the Government of India Act, 1919, what was the number of non-elected official members in the Legislative Assembly?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "40"
+        },
+        {
+          "key": "2",
+          "text": "26"
+        },
+        {
+          "key": "3",
+          "text": "28"
+        },
+        {
+          "key": "4",
+          "text": "32"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "40"
+        },
+        {
+          "key": "2",
+          "text": "26"
+        },
+        {
+          "key": "3",
+          "text": "28"
+        },
+        {
+          "key": "4",
+          "text": "32"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 28",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 52",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 52, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_GOVERNMENT_OF_INDIA_ACT_1919",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 3 बताती है। 1919 के अधिनियम के अंतर्गत केंद्रीय विधान सभा की संरचना में गैर-निर्वाचित सरकारी सदस्यों की संख्या 28 थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q053",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संविधान की अनुसूचियाँ एवं संघवाद",
+      "canonical_subtopic": "सातवीं अनुसूची",
+      "question_number": 53,
+      "question_text_hi": "भारत शासन अधिनियम, 1935 की किस अनुसूची में केन्द्र और प्रांतों के बीच शक्तियों के विभाजन हेतु तीन सूचियों का प्रावधान था?",
+      "question_text_en": "Which Schedule of the Government of India Act, 1935 had three lists providing for division of powers between the Centre and the Provinces?",
+      "original_question_text_en": "Which Schedule of the Government of India Act, 1935 had three lists providing for division of powers between the Centre and the Provinces?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुसूची V"
+        },
+        {
+          "key": "2",
+          "text": "अनुसूची VI"
+        },
+        {
+          "key": "3",
+          "text": "अनुसूची VII"
+        },
+        {
+          "key": "4",
+          "text": "अनुसूची VIII"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Schedule V"
+        },
+        {
+          "key": "2",
+          "text": "Schedule VI"
+        },
+        {
+          "key": "3",
+          "text": "Schedule VII"
+        },
+        {
+          "key": "4",
+          "text": "Schedule VIII"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अनुसूची VII",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 53",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 53, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_SEVENTH_SCHEDULE_GOI_ACT_1935",
+      "explanation_hi": "भारत शासन अधिनियम, 1935 की सातवीं अनुसूची में संघीय, प्रांतीय और समवर्ती विषयों की तीन सूचियाँ रखी गई थीं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q054",
+      "concept_id": "",
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "आधुनिक भारत",
+      "canonical_subtopic": "महात्मा गांधी एवं हरिजन आंदोलन",
+      "question_number": 54,
+      "question_text_hi": "गांधीजी ने ‘हरिजन यात्रा’ कब प्रारम्भ की?",
+      "question_text_en": "When did Gandhi start the Harijan Yatra?",
+      "original_question_text_en": "When did Gandhi start the Harijan Yatra?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "8 मई 1933"
+        },
+        {
+          "key": "2",
+          "text": "17 सितम्बर 1934"
+        },
+        {
+          "key": "3",
+          "text": "7 नवम्बर 1933"
+        },
+        {
+          "key": "4",
+          "text": "15 जनवरी 1918"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "8 May 1933"
+        },
+        {
+          "key": "2",
+          "text": "17 September 1934"
+        },
+        {
+          "key": "3",
+          "text": "7 November 1933"
+        },
+        {
+          "key": "4",
+          "text": "15 January 1918"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 7 नवम्बर 1933",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 54",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 54, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_GANDHI_HARIJAN_YATRA",
+      "explanation_hi": "गांधीजी ने 7 नवम्बर 1933 को हरिजन यात्रा आरम्भ की थी। यात्रा का उद्देश्य अस्पृश्यता-निवारण और सामाजिक समानता के संदेश का प्रसार था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q055",
+      "concept_id": "catalog.indian_polity_rights_and_duties_fundamental_duties",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "अधिकार एवं कर्तव्य",
+      "canonical_subtopic": "मौलिक कर्तव्य",
+      "question_number": 55,
+      "question_text_hi": "मौलिक कर्तव्यों को सिखाने संबंधी सुझावों को क्रियान्वित करने वाली समिति का अध्यक्ष निम्न में से कौन था?",
+      "question_text_en": "Who was the Chairman of the Committee to operationalize the suggestions to teach Fundamental Duties?",
+      "original_question_text_en": "Who was the Chairman of the Committee to operationalize the suggestions to teach Fundamental Duties?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "न्यायमूर्ति जे.एस. वर्मा"
+        },
+        {
+          "key": "2",
+          "text": "डॉ. कर्ण सिंह"
+        },
+        {
+          "key": "3",
+          "text": "जे.एम. लिंगदोह"
+        },
+        {
+          "key": "4",
+          "text": "टी.एन. शेषन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Justice J.S. Verma"
+        },
+        {
+          "key": "2",
+          "text": "Dr. Karan Singh"
+        },
+        {
+          "key": "3",
+          "text": "J.M. Lyngdoh"
+        },
+        {
+          "key": "4",
+          "text": "T.N. Seshan"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — न्यायमूर्ति जे.एस. वर्मा",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 55",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 55, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=13",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "मौलिक कर्तव्यों को प्रभावी ढंग से शिक्षित करने संबंधी सुझावों को लागू करने के लिए गठित समिति की अध्यक्षता न्यायमूर्ति जे.एस. वर्मा ने की थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q056",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संविधान एवं संशोधन",
+      "canonical_subtopic": "42वाँ संविधान संशोधन",
+      "question_number": 56,
+      "question_text_hi": "निम्नलिखित में से कौन-सा प्रावधान भारत के संविधान में 42वें संशोधन द्वारा अंतःस्थापित नहीं किया गया था?",
+      "question_text_en": "Which of the following was not inserted in the Constitution of India by the 42nd Amendment?",
+      "original_question_text_en": "Which of the following was not inserted in the Constitution of India by the 42nd Amendment?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रत्येक नागरिक का कर्तव्य है कि वह हमारी समग्र संस्कृति की समृद्ध विरासत का मूल्यांकन और संरक्षण करे।"
+        },
+        {
+          "key": "2",
+          "text": "राज्य पर्यावरण की रक्षा और सुधार तथा वन और वन्यजीवों की सुरक्षा का प्रयास करेगा।"
+        },
+        {
+          "key": "3",
+          "text": "राज्य सहकारी समितियों के स्वैच्छिक गठन को प्रोत्साहित करने का प्रयास करेगा।"
+        },
+        {
+          "key": "4",
+          "text": "राज्य यह सुनिश्चित करेगा कि विधिक तंत्र समान अवसर के आधार पर न्याय को बढ़ावा दे।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It is the duty of every citizen to value and preserve the rich heritage of our composite culture."
+        },
+        {
+          "key": "2",
+          "text": "The State shall endeavour to protect and improve the environment and safeguard forests and wildlife."
+        },
+        {
+          "key": "3",
+          "text": "The State shall endeavour to promote voluntary formation of co-operative societies."
+        },
+        {
+          "key": "4",
+          "text": "The State shall secure that the operation of the legal system promotes justice on a basis of equal opportunity."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राज्य सहकारी समितियों के स्वैच्छिक गठन को प्रोत्साहित करने का प्रयास करेगा।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_9_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 56",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 56, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_CONSTITUTIONAL_AMENDMENTS",
+      "explanation_hi": "सहकारी समितियों के स्वैच्छिक गठन को बढ़ावा देने वाला अनुच्छेद 43B 97वें संविधान संशोधन से जोड़ा गया था, 42वें संशोधन से नहीं। अन्य सूचीबद्ध प्रावधान 42वें संशोधन से जुड़े हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    }
+  ]
+}
