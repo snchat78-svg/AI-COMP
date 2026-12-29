@@ -8,11 +8,11 @@ void main() {
   // Bundled candidates are immutable; reuse the parsed cache across tests.
   // Resetting after every test re-parses the full 3,488-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3488 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3508 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3488));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3488));
+    expect(items, hasLength(3508));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3508));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
     expect(localOnlyMappings, hasLength(390));
