@@ -1527,6 +1527,39 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
     );
 
+    final sr37GkSecondRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr37_q38_53_candidates.json',
+      sourceId: 'SR-37',
+      examName: 'Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf',
+      expectedCount: 16,
+      expectedMaxQuestionNumber: 53,
+      expectedQuestionNumbers: const <int>{38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
+    );
+
+    final sr37GkThirdRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr37_q54_58_candidates.json',
+      sourceId: 'SR-37',
+      examName: 'Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf',
+      expectedCount: 5,
+      expectedMaxQuestionNumber: 58,
+      expectedQuestionNumbers: const <int>{54, 55, 56, 57, 58},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
+    );
+
+    final sr37GkFourthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr37_q59_89_candidates.json',
+      sourceId: 'SR-37',
+      examName: 'Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf',
+      expectedCount: 31,
+      expectedMaxQuestionNumber: 89,
+      expectedQuestionNumbers: const <int>{59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
+    );
+
     final sr30RajasthanGkSixthRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json',
       sourceId: 'SR-30',
@@ -3173,6 +3206,9 @@ class LocalPreviousPaperCandidates {
       ...sr36GkFourthRows,
       ...sr36GkFifthRows,
       ...sr37GkRows,
+      ...sr37GkSecondRows,
+      ...sr37GkThirdRows,
+      ...sr37GkFourthRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
