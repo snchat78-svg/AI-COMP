@@ -3046,7 +3046,7 @@ class LocalPreviousPaperCandidates {
         expectedNumbers.difference(numbers).isNotEmpty ||
         !hasValidCandidateIds ||
         rows.any((item) =>
-            item.questionNumber < 1 ||            item.questionNumber < 1 ||
+            item.questionNumber < 1 ||
             item.questionNumber > expectedMaxQuestionNumber ||
             item.examName != examName ||
             // A permanent concept is preferred. An explicitly pending

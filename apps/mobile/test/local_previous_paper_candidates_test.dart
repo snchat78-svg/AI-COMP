@@ -5480,42 +5480,6 @@ void main() {
           item.candidateId.startsWith('GK20DEC26-SR-35-IND-Q')),
       isTrue,
     );
-    for (final item in sr35) {
-      expect(item.questionTextHindi, isNotEmpty);
-      expect(item.originalQuestionTextEnglish, isNotEmpty);
-      expect(item.optionsHindi, hasLength(4));
-      expect(item.optionsEnglish, hasLength(4));
-      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
-      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
-      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
-      expect(item.answerInHindi, isNotEmpty);
-      expect(item.explanationHindi, isNotEmpty);
-      expect(item.conceptId, startsWith('catalog.indian_'));
-      expect(item.pdfPage, inInclusiveRange(3, 13));
-      expect(item.sourceReference, startsWith('SR-35 — Sr. Teacher'));
-      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf#page='));
-      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29');
-      expect(item.reviewStatus, 'NEEDS_REVIEW');
-      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
-      expect(item.liveDatabaseWrite, isFalse);
-    }
-    expect(sr35.any((item) => item.questionNumber == 9), isFalse);
-    expect(sr35.any((item) => item.questionNumber == 33), isFalse);
-    final raw = jsonDecode(await rootBundle.loadString(
-      'assets/question_bank/gk_20_dec_2026_sr35_indian_world_gk_q8_q30_57_candidates.json',
-    )) as Map<String, dynamic>;
-    expect(raw['candidate_count'], 28);
-    expect(raw['source_question_count'], 30);
-    expect(raw['review_status'], 'NEEDS_REVIEW');
-    expect(raw['live_database_write'], false);
-    expect(raw['skipped_question_numbers'], <int>[9, 33]);
-  });
-
-
-}
-).hasMatch(item.candidateId)),
-      isTrue,
-    );
     expect(sr35.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in sr35) {
       expect(item.questionTextHindi, isNotEmpty);
