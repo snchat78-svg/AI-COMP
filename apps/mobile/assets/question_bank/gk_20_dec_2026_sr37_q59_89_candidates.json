@@ -5,7 +5,7 @@
   "candidate_count": 31,
   "source_question_count": 150,
   "exam_total_question_count": 150,
-  "excluded_question_count": 0,
+  "excluded_question_count": 1,
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
   "live_database_write": false,
@@ -103,10 +103,11 @@
     146,
     147,
     148,
-    149,
+    149
+  ],
+  "excluded_question_numbers": [
     150
   ],
-  "excluded_question_numbers": [],
   "skipped_question_numbers": [],
   "source_manifest": {
     "source_id": "SR-37",
@@ -133,7 +134,10 @@
     ],
     "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_19_VISUALLY_INSPECTED",
     "final_key_match": "ALL_31_CANDIDATE_OPTION_NUMBERS_MATCH_OFFICIAL_RPSC_FINAL_KEY",
-    "live_database_write": false
+    "live_database_write": false,
+    "excluded_question_numbers": [
+      150
+    ]
   },
   "items": [
     {
