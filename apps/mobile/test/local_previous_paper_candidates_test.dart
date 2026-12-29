@@ -5604,6 +5604,22 @@ void main() {
       expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
       expect(item.liveDatabaseWrite, isFalse);
     }
+    final q57 = sr34.singleWhere((item) => item.questionNumber == 57);
+    expect(q57.questionTextHindi, contains('अनुच्छेद 1'));
+    expect(q57.optionsHindi.map((option) => option.text).toList(), <String>[
+      'केवल I सत्य है।',
+      'I तथा II दोनों सत्य हैं।',
+      'I तथा III दोनों सत्य हैं।',
+      'I, II तथा III सभी सत्य हैं।',
+    ]);
+    final q58 = sr34.singleWhere((item) => item.questionNumber == 58);
+    expect(q58.questionTextHindi, contains('अध्याय-10'));
+    expect(q58.optionsHindi.map((option) => option.text).toList(), <String>[
+      'A(ii), B(iv), C(iii), D(i)',
+      'A(iii), B(iv), C(ii), D(i)',
+      'A(iv), B(ii), C(i), D(iii)',
+      'A(ii), B(iv), C(i), D(iii)',
+    ]);
     expect(sr34.any((item) => item.questionNumber == 34), isFalse);
     expect(sr34.any((item) => item.questionNumber == 37), isFalse);
     expect(sr34.any((item) => item.questionNumber == 51), isFalse);
