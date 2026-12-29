@@ -1560,6 +1560,39 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
     );
 
+    final sr37GkFifthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr37_q90_100_candidates.json',
+      sourceId: 'SR-37',
+      examName: 'Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf',
+      expectedCount: 11,
+      expectedMaxQuestionNumber: 100,
+      expectedQuestionNumbers: const <int>{90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
+    );
+
+    final sr37GkSixthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr37_q101_105_candidates.json',
+      sourceId: 'SR-37',
+      examName: 'Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf',
+      expectedCount: 5,
+      expectedMaxQuestionNumber: 105,
+      expectedQuestionNumbers: const <int>{101, 102, 103, 104, 105},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
+    );
+
+    final sr37GkSeventhRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr37_q106_115_candidates.json',
+      sourceId: 'SR-37',
+      examName: 'Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf',
+      expectedCount: 10,
+      expectedMaxQuestionNumber: 115,
+      expectedQuestionNumbers: const <int>{106, 107, 108, 109, 110, 111, 112, 113, 114, 115},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
+    );
+
     final sr30RajasthanGkSixthRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json',
       sourceId: 'SR-30',
@@ -3209,6 +3242,9 @@ class LocalPreviousPaperCandidates {
       ...sr37GkSecondRows,
       ...sr37GkThirdRows,
       ...sr37GkFourthRows,
+      ...sr37GkFifthRows,
+      ...sr37GkSixthRows,
+      ...sr37GkSeventhRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
