@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-37 Q101-Q105: Hospital Care Taker hospital management, source PDF page 22 visually inspected, Hindi/English stems/options, RPSC final-key answers and Hindi explanation drafts. All review-only.",
+  "candidate_count": 5,
+  "source_question_count": 150,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "deferred_question_numbers": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "excluded_question_numbers": [
+    150
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-37",
+    "file_name": "37. gk.pdf",
+    "path": "docs/sources/37. gk.pdf",
+    "sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-10",
+    "paper_name": "G.K. & Hospital Management",
+    "paper_code": "00",
+    "booklet_code": "TCH-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+    "final_key_published": "2024-10-17",
+    "visual_review_pages": [
+      22
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_22_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_5_CANDIDATE_OPTION_NUMBERS_MATCH_OFFICIAL_RPSC_FINAL_KEY; QUESTION_150_DELETED",
+    "excluded_question_numbers": [
+      150
+    ],
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q101",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "अस्पताल सुविधाएँ एवं उपयोगिता सेवाएँ",
+      "canonical_subtopic": "HVAC प्रणाली",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 101,
+      "question_text_hi": "एचवीएसी (HVAC) किससे संबंधित है?",
+      "question_text_en": "HVAC pertains to:",
+      "original_question_text_en": "HVAC pertains to:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हीटिंग, वेंटिलेशन, एयर-कंडीशनिंग"
+        },
+        {
+          "key": "2",
+          "text": "हाई वोल्टेज, एयर-कंडीशनिंग"
+        },
+        {
+          "key": "3",
+          "text": "हीटिंग, वेंटिलेशन, एयर-कूलिंग"
+        },
+        {
+          "key": "4",
+          "text": "हाई वोल्टेज अल्टरनेटिंग करंट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Heating, Ventilation, Air-conditioning"
+        },
+        {
+          "key": "2",
+          "text": "High Voltage, Air-conditioning"
+        },
+        {
+          "key": "3",
+          "text": "Heating, Ventilation, Air-cooling"
+        },
+        {
+          "key": "4",
+          "text": "High Voltage Alternating Current"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — हीटिंग, वेंटिलेशन, एयर-कंडीशनिंग",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_22_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": "HVAC का पूरा नाम Heating, Ventilation and Air Conditioning है। यह भवन में तापमान, वायु-संचार और वायु-शीतलन/नियंत्रण की प्रणालियों को दर्शाता है।",
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 101",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 101, PDF पृष्ठ HVAC का पूरा नाम Heating, Ventilation and Air Conditioning है। यह भवन में तापमान, वायु-संचार और वायु-शीतलन/नियंत्रण की प्रणालियों को दर्शाता है।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=HVAC का पूरा नाम Heating, Ventilation and Air Conditioning है। यह भवन में तापमान, वायु-संचार और वायु-शीतलन/नियंत्रण की प्रणालियों को दर्शाता है।",
+      "explanation_hi": 22,
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q102",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "अस्पताल अपशिष्ट प्रबंधन",
+      "canonical_subtopic": "जैव-चिकित्सीय अपशिष्ट का स्रोत पर पृथक्करण",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 102,
+      "question_text_hi": "अस्पताल अपशिष्ट के निस्तारण में आवश्यक कदम है—",
+      "question_text_en": "The essential step in the disposal of waste is:",
+      "original_question_text_en": "The essential step in the disposal of waste is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नर्सिंग स्टाफ द्वारा दस्ताने पहनना"
+        },
+        {
+          "key": "2",
+          "text": "अस्पताल अपशिष्ट का स्रोत पर पृथक्करण"
+        },
+        {
+          "key": "3",
+          "text": "इन्सिनरेटर का उपयोग"
+        },
+        {
+          "key": "4",
+          "text": "सुई (नीडल) श्रेडर का उपयोग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Use of gloves by nursing staff"
+        },
+        {
+          "key": "2",
+          "text": "Segregation of hospital waste at source"
+        },
+        {
+          "key": "3",
+          "text": "Use of an incinerator"
+        },
+        {
+          "key": "4",
+          "text": "Use of needle shredder"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अस्पताल अपशिष्ट का स्रोत पर पृथक्करण",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_22_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": "जैव-चिकित्सीय अपशिष्ट प्रबंधन का मूल सिद्धांत है कि कचरे को उत्पन्न होने के स्थान पर ही श्रेणी के अनुसार अलग किया जाए।",
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 102",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 102, PDF पृष्ठ जैव-चिकित्सीय अपशिष्ट प्रबंधन का मूल सिद्धांत है कि कचरे को उत्पन्न होने के स्थान पर ही श्रेणी के अनुसार अलग किया जाए।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=जैव-चिकित्सीय अपशिष्ट प्रबंधन का मूल सिद्धांत है कि कचरे को उत्पन्न होने के स्थान पर ही श्रेणी के अनुसार अलग किया जाए।",
+      "explanation_hi": 22,
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q103",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "अस्पताल अपशिष्ट प्रबंधन",
+      "canonical_subtopic": "जैव-चिकित्सीय अपशिष्ट रंग कोड",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 103,
+      "question_text_hi": "BMWM नियमों के अनुसार मानव शारीरिक अपशिष्ट के पृथक्करण के लिए किस रंग कोड की सिफारिश की गई है?",
+      "question_text_en": "Which colour code is recommended for the segregation of human anatomical waste as per BMWM Rules?",
+      "original_question_text_en": "Which colour code is recommended for the segregation of human anatomical waste as per BMWM Rules?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पीला"
+        },
+        {
+          "key": "2",
+          "text": "काला"
+        },
+        {
+          "key": "3",
+          "text": "लाल"
+        },
+        {
+          "key": "4",
+          "text": "नीला"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Yellow"
+        },
+        {
+          "key": "2",
+          "text": "Black"
+        },
+        {
+          "key": "3",
+          "text": "Red"
+        },
+        {
+          "key": "4",
+          "text": "Blue"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पीला",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_22_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": "Bio-Medical Waste Management Rules के अनुसार मानव शारीरिक/एनाटॉमिकल अपशिष्ट को पीले रंग के बैग/कंटेनर में रखा जाता है।",
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 103",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 103, PDF पृष्ठ Bio-Medical Waste Management Rules के अनुसार मानव शारीरिक/एनाटॉमिकल अपशिष्ट को पीले रंग के बैग/कंटेनर में रखा जाता है।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=Bio-Medical Waste Management Rules के अनुसार मानव शारीरिक/एनाटॉमिकल अपशिष्ट को पीले रंग के बैग/कंटेनर में रखा जाता है।",
+      "explanation_hi": 22,
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q104",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "भंडार एवं सामग्री प्रबंधन",
+      "canonical_subtopic": "बफर स्टॉक एवं सुरक्षा स्टॉक",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 104,
+      "question_text_hi": "बफर स्टॉक के संबंध में निम्नलिखित में से किसे छोड़कर शेष कथन सही हैं?",
+      "question_text_en": "Following statements regarding buffer stock are correct except:",
+      "original_question_text_en": "Following statements regarding buffer stock are correct except:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "इसे सुरक्षा या बचाव स्टॉक भी कहा जाता है।"
+        },
+        {
+          "key": "2",
+          "text": "यह स्टॉक केवल आपातकाल में अप्रत्याशित माँग के समय ही उपयोग किया जाना चाहिए।"
+        },
+        {
+          "key": "3",
+          "text": "बफर स्टॉक को भंडारण और स्टॉक-आउट की समस्या का जोखिम न्यूनतम रखने के लिए रखा जाता है।"
+        },
+        {
+          "key": "4",
+          "text": "यह नियमित माँग की पूर्ति हेतु अतिरिक्त स्टॉक होता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It is also known as safety or rescue stock."
+        },
+        {
+          "key": "2",
+          "text": "This stock should be used only at the time of emergency for unforeseen demands."
+        },
+        {
+          "key": "3",
+          "text": "Buffer stock is kept in order to minimize the risk of shortage and stock-outs."
+        },
+        {
+          "key": "4",
+          "text": "It is extra stock in order to meet the routine demands."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — यह नियमित माँग की पूर्ति हेतु अतिरिक्त स्टॉक होता है।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_22_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": "बफर/सेफ्टी स्टॉक अप्रत्याशित माँग या आपूर्ति में देरी से होने वाली कमी से सुरक्षा देता है; इसका उद्देश्य सामान्य नियमित माँग को पूरा करने के लिए अतिरिक्त भंडार रखना नहीं है।",
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 104",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 104, PDF पृष्ठ बफर/सेफ्टी स्टॉक अप्रत्याशित माँग या आपूर्ति में देरी से होने वाली कमी से सुरक्षा देता है; इसका उद्देश्य सामान्य नियमित माँग को पूरा करने के लिए अतिरिक्त भंडार रखना नहीं है।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=बफर/सेफ्टी स्टॉक अप्रत्याशित माँग या आपूर्ति में देरी से होने वाली कमी से सुरक्षा देता है; इसका उद्देश्य सामान्य नियमित माँग को पूरा करने के लिए अतिरिक्त भंडार रखना नहीं है।",
+      "explanation_hi": 22,
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q105",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "अस्पताल क्रय एवं सामग्री प्रबंधन",
+      "canonical_subtopic": "निविदा प्रक्रिया एवं L1 वार्ता",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 105,
+      "question_text_hi": "मुख्य सतर्कता आयुक्त (CVC) के दिशा-निर्देशों के अनुसार निविदा प्रक्रिया में बातचीत (Negotiation) के बारे में क्या सत्य है?",
+      "question_text_en": "What is true regarding negotiations in the tender process as per Chief Vigilance Commissioner guidelines?",
+      "original_question_text_en": "What is true regarding negotiations in the tender process as per Chief Vigilance Commissioner guidelines?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नहीं किया जा सकता।"
+        },
+        {
+          "key": "2",
+          "text": "एल-1 (L1) के साथ किया जा सकता है।"
+        },
+        {
+          "key": "3",
+          "text": "एल-1 और एल-2 के साथ किया जा सकता है।"
+        },
+        {
+          "key": "4",
+          "text": "किसी भी विक्रेता के साथ किया जा सकता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cannot be done."
+        },
+        {
+          "key": "2",
+          "text": "Can be done with L1."
+        },
+        {
+          "key": "3",
+          "text": "Can be done with L1 and L2."
+        },
+        {
+          "key": "4",
+          "text": "Can be done with any vendor."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — एल-1 (L1) के साथ किया जा सकता है।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_22_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": "सामान्यतः निविदा के बाद बातचीत की अनुमति नहीं होती; अपवादस्वरूप अत्यावश्यक/विशेष परिस्थितियों में L1 निविदाकार से ही कारण दर्ज कर बातचीत की जा सकती है, L2 या सभी विक्रेताओं से नहीं।",
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 105",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 105, PDF पृष्ठ सामान्यतः निविदा के बाद बातचीत की अनुमति नहीं होती; अपवादस्वरूप अत्यावश्यक/विशेष परिस्थितियों में L1 निविदाकार से ही कारण दर्ज कर बातचीत की जा सकती है, L2 या सभी विक्रेताओं से नहीं।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=सामान्यतः निविदा के बाद बातचीत की अनुमति नहीं होती; अपवादस्वरूप अत्यावश्यक/विशेष परिस्थितियों में L1 निविदाकार से ही कारण दर्ज कर बातचीत की जा सकती है, L2 या सभी विक्रेताओं से नहीं।",
+      "explanation_hi": 22,
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    }
+  ]
+}
