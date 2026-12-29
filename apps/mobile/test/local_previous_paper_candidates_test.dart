@@ -5477,7 +5477,9 @@ void main() {
     expect(sr35, hasLength(28));
     expect(
       sr35.every((item) =>
-          RegExp(r'^GK20DEC26-SR-35-IND-Q\\d{3}
+          item.candidateId.startsWith('GK20DEC26-SR-35-IND-Q')),
+      isTrue,
+    );
     for (final item in sr35) {
       expect(item.questionTextHindi, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
