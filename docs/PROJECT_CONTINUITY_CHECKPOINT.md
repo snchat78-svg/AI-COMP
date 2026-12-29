@@ -2516,3 +2516,13 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - All 149 candidates remain `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`; no VERIFIED/Quiz promotion or live DB write occurred.
 - Next exact source-order work: verify main-head Backend/Flutter Actions after the Q1–Q149 loader integration; inspect/build a fresh APK only from the latest tested HEAD; then continue SR38 from its original source PDF and correct final key. SR38–SR40 question-level candidate import remains open.
 - Do not declare SR1–SR40 complete: earlier gaps remain in SR2, SR5, SR6–SR10, specialist SR11/12/15, SR19–SR25, and SR26–SR35.
+
+
+## 2026-12-29 — SR-37 final app integration and tracker reconciliation
+
+- Reconciled the SR-37 mobile candidate bundle to **Q1–Q149 active records + Q150 official deletion**. All eight sequential assets are intended to be registered in `pubspec.yaml` and `LocalPreviousPaperCandidates`: Q1–37, Q38–53, Q54–58, Q59–89, Q90–100, Q101–105, Q106–115 and Q116–149. Aggregate local offline review count expectation is **3,781**; explicit local-only topic-grouped records expected **578**.
+- SR-37's 150-row no-omission tracker is `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR37_QUESTION_TRACKER.csv`: 149 candidate records, Q150 deleted and excluded. Source pages pp.2–31 were visually inspected. No OCR-unreadable question was skipped in Q1–Q149.
+- Additional issue flags preserved: Q1 livestock-breed official-key/primary-source conflict; Q50 mean-deviation/dispersion conceptual conflict; Q118 OPD/IPD shop-window reference conflict; Q119 insufficient triage-protocol context for cardiac-arrest colour. These options are recorded from the RPSC final key but remain independently review-pending.
+- SR-37 questions remain NEEDS_REVIEW, review-lane only, live_database_write=false; permanent topic IDs have not been invented for the local-only mapping rows.
+- Final APK release condition: verify the Flutter workflow for the exact current main HEAD, including analysis, release APK build, artifact upload and full mobile test suite. No APK is to be called final or distributed from an older/failed run. If the current exact-HEAD workflow is still running or its result is unavailable, state that plainly and continue from the latest checkpoint.
+- Next content sequence after CI reconciliation: proceed to SR-38 from the source cover and official final key; then SR-39 and SR-40. The broader SR-1–SR-40 project remains incomplete due the previously logged gaps in SR-2, SR-5, SR-6–SR-10, specialist SR-11/12/15 and SR-19–SR-35.
