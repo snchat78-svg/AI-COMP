@@ -1,0 +1,1401 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-34 Educational Psychology Q59-Q78: twenty Hindi/English review-only candidates transcribed from visually inspected repository PDF pages 16-19, with four options, RPSC final-key options and Hindi explanation drafts. All remain NEEDS_REVIEW; no live database writes or verified learner-bank promotion.",
+  "candidate_count": 20,
+  "source_question_count": 20,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-34",
+    "file_name": "34. gk.pdf",
+    "path": "docs/sources/34. gk.pdf",
+    "sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+    "pdf_pages": 24,
+    "total_questions": 100,
+    "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+    "exam_date": "2023-04-30",
+    "paper_name": "GK and Others (Paper - I)",
+    "paper_code": "00",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+    "visual_review_pages": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "source_page_visual_review": "RENDERED_REPOSITORY_SOURCE_PDF_IMAGES_INSPECTED",
+    "final_key_match": "ALL_20_CANDIDATE_OPTIONS_MATCH_TRACKED_RPSC_OFFICIAL_FINAL_KEY_OPTIONS",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q059",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "स्वरूप एवं आधार",
+      "canonical_subtopic": "शिक्षा मनोविज्ञान की प्रकृति एवं विशेषताएँ",
+      "question_number": 59,
+      "question_text_hi": "शिक्षा मनोविज्ञान, मनोविज्ञान के किस पक्ष से संबंधित एक शाखा है?",
+      "question_text_en": "Educational Psychology is a branch related to which aspect of Psychology?",
+      "original_question_text_en": "Educational Psychology is a branch related to which aspect of Psychology?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सैद्धांतिक (शुद्ध) मनोविज्ञान"
+        },
+        {
+          "key": "2",
+          "text": "आधारभूत मनोविज्ञान"
+        },
+        {
+          "key": "3",
+          "text": "उपचारात्मक (चिकित्सात्मक) मनोविज्ञान"
+        },
+        {
+          "key": "4",
+          "text": "व्यावहारिक मनोविज्ञान"
+        }
+      ],
+      "options_en": [
+        "Pure Psychology",
+        "Basic Psychology",
+        "Clinical Psychology",
+        "Applied Psychology"
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — व्यावहारिक मनोविज्ञान",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 59",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 59, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "शिक्षा मनोविज्ञान, मनोवैज्ञानिक सिद्धांतों और अनुसंधान को शिक्षा एवं अधिगम की परिस्थितियों में लागू करता है। इसलिए इसे व्यावहारिक अथवा अनुप्रयुक्त मनोविज्ञान की शाखा माना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q060",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "शिक्षण-अधिगम प्रक्रिया",
+      "canonical_subtopic": "शैक्षिक मनोविज्ञान का क्षेत्र एवं भूमिका",
+      "question_number": 60,
+      "question_text_hi": "“शैक्षिक मनोविज्ञान किसी व्यक्ति के जन्म से लेकर वृद्धावस्था तक के सीखने के अनुभवों का वर्णन और व्याख्या करता है।” यह परिभाषा किसके द्वारा दी गई है?",
+      "question_text_en": "“Educational Psychology describes and explains the learning experiences of an individual from birth through old age.” Who gave this definition?",
+      "original_question_text_en": "“Educational Psychology describes and explains the learning experiences of an individual from birth through old age.” Who gave this definition?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्किनर"
+        },
+        {
+          "key": "2",
+          "text": "क्रो एवं क्रो"
+        },
+        {
+          "key": "3",
+          "text": "पील"
+        },
+        {
+          "key": "4",
+          "text": "क्राउडर"
+        }
+      ],
+      "options_en": [
+        "Skinner",
+        "Crow and Crow",
+        "Peel",
+        "Crowder"
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — क्रो एवं क्रो",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 60",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 60, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "यह परिभाषा क्रो एवं क्रो (Crow and Crow) से संबद्ध है। इसमें जन्म से वृद्धावस्था तक व्यक्ति के सीखने के अनुभवों का वर्णन और विश्लेषण शिक्षा मनोविज्ञान का विषय बताया गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q061",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "पियाजे का संज्ञानात्मक विकास सिद्धांत",
+      "question_number": 61,
+      "question_text_hi": "पियाजे के अनुसार, मौजूदा संज्ञानात्मक संरचना में नवीन सूचना को सम्मिलित करना कहलाता है—",
+      "question_text_en": "According to Piaget, the incorporation of new information into an existing cognitive structure is known as—",
+      "original_question_text_en": "According to Piaget, the incorporation of new information into an existing cognitive structure is known as—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्कीमा"
+        },
+        {
+          "key": "2",
+          "text": "आत्मसात्करण"
+        },
+        {
+          "key": "3",
+          "text": "समंजन"
+        },
+        {
+          "key": "4",
+          "text": "संतुलनीकरण"
+        }
+      ],
+      "options_en": [
+        "Schema",
+        "Assimilation",
+        "Accommodation",
+        "Equilibration"
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — आत्मसात्करण",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 61",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 61, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "आत्मसात्करण (Assimilation) में व्यक्ति नई सूचना को अपनी पहले से मौजूद मानसिक संरचना या स्कीमा के अनुरूप समझता और उसमें समाहित करता है। मौजूदा स्कीमा को बदलना समंजन (Accommodation) कहलाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q062",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "विकास के सिद्धांत",
+      "question_number": 62,
+      "question_text_hi": "“विकास अनुदैर्ध्य दिशा (सिर से पैर की ओर) का अनुसरण करता है।” विकास का यह सिद्धांत क्या कहलाता है?",
+      "question_text_en": "“Development follows the longitudinal direction (from head to toe).” What is this principle of development called?",
+      "original_question_text_en": "“Development follows the longitudinal direction (from head to toe).” What is this principle of development called?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मस्तकाधोमुखी (सिफेलो-कॉडल)"
+        },
+        {
+          "key": "2",
+          "text": "केंद्र से परिधि (प्रॉक्सिमोडिस्टल)"
+        },
+        {
+          "key": "3",
+          "text": "वर्तुलाकार (स्पाइरल)"
+        },
+        {
+          "key": "4",
+          "text": "रेखिक (लीनियर)"
+        }
+      ],
+      "options_en": [
+        "Cephalo-caudal",
+        "Proximodistal",
+        "Spiral",
+        "Linear"
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मस्तकाधोमुखी (सिफेलो-कॉडल)",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 62",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 62, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "मस्तकाधोमुखी (Cephalocaudal) सिद्धांत के अनुसार विकास सिर से नीचे की ओर अर्थात गर्दन, धड़ और पैरों की दिशा में आगे बढ़ता है। Proximodistal विकास शरीर के केंद्र से बाहरी अंगों की ओर होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q063",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "विकास एवं वृद्धि",
+      "canonical_subtopic": "कोहलबर्ग का नैतिक विकास सिद्धांत",
+      "question_number": 63,
+      "question_text_hi": "कोहलबर्ग के सिद्धांत के अनुसार, “व्यक्तिगत आवश्यकताएँ एवं दूसरों के नियम सही और गलत का निर्धारण करते हैं।” यह नैतिक विकास के किस स्तर का प्रतिनिधित्व करता है?",
+      "question_text_en": "According to Kohlberg’s theory, “personal needs and others’ rules determine right and wrong.” Which level of moral development does this represent?",
+      "original_question_text_en": "According to Kohlberg’s theory, “personal needs and others’ rules determine right and wrong.” Which level of moral development does this represent?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पूर्व-परंपरागत"
+        },
+        {
+          "key": "2",
+          "text": "परंपरागत"
+        },
+        {
+          "key": "3",
+          "text": "पश्च-परंपरागत"
+        },
+        {
+          "key": "4",
+          "text": "औपचारिक परंपरागत"
+        }
+      ],
+      "options_en": [
+        "Pre-conventional",
+        "Conventional",
+        "Post-conventional",
+        "Formal conventional"
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — पूर्व-परंपरागत",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 63",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 63, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "पूर्व-परंपरागत स्तर पर नैतिक निर्णय मुख्यतः व्यक्तिगत आवश्यकताओं, दंड-लाभ तथा बाहरी परिणामों से प्रभावित होते हैं। इसलिए दिए गए कथन का संबंध पूर्व-परंपरागत स्तर से है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q064",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "स्किनर का क्रियाप्रसूत अनुबंधन",
+      "question_number": 64,
+      "question_text_hi": "स्किनर के क्रियाप्रसूत अनुबंधन सिद्धांत में किस पुनर्बलन अनुसूची के अंतर्गत एक निश्चित समय के पश्चात पुनर्बलन प्रदान किया जाता है?",
+      "question_text_en": "Under Skinner’s operant conditioning theory, in which reinforcement schedule is reinforcement given after a fixed time?",
+      "original_question_text_en": "Under Skinner’s operant conditioning theory, in which reinforcement schedule is reinforcement given after a fixed time?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सतत"
+        },
+        {
+          "key": "2",
+          "text": "निश्चित अंतराल"
+        },
+        {
+          "key": "3",
+          "text": "परिवर्तनशील"
+        },
+        {
+          "key": "4",
+          "text": "निश्चित अनुपात"
+        }
+      ],
+      "options_en": [
+        "Continuous",
+        "Fixed interval",
+        "Variable",
+        "Fixed ratio"
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — निश्चित अंतराल",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 64",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 64, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "निश्चित अंतराल (Fixed Interval) अनुसूची में एक निश्चित समय-अवधि पूरी होने के बाद पहली उपयुक्त प्रतिक्रिया पर पुनर्बलन दिया जाता है। निश्चित अनुपात अनुसूची प्रतिक्रियाओं की संख्या पर आधारित होती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=16"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q065",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "अधिगम की प्रकृति एवं विशेषताएँ",
+      "question_number": 65,
+      "question_text_hi": "निम्नलिखित में से कौन-सा कथन अधिगम के लिए सही नहीं है?",
+      "question_text_en": "Which one of the following statements is not correct for learning?",
+      "original_question_text_en": "Which one of the following statements is not correct for learning?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अधिगम उद्देश्यपूर्ण एवं लक्ष्य-निर्देशित होता है।"
+        },
+        {
+          "key": "2",
+          "text": "अधिगम समायोजन में सहायक है।"
+        },
+        {
+          "key": "3",
+          "text": "अधिगम अस्थानान्तरणीय है।"
+        },
+        {
+          "key": "4",
+          "text": "अधिगम में अनुभवों का पुनर्गठन शामिल है।"
+        }
+      ],
+      "options_en": [
+        "Learning is purposive and goal directed.",
+        "Learning helps in adjustment.",
+        "Learning is non-transferable.",
+        "Learning involves reconstruction of experiences."
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अधिगम अस्थानान्तरणीय है।",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 65",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 65, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "अधिगम का स्थानान्तरण संभव है; एक परिस्थिति में सीखी गई जानकारी या कौशल दूसरी परिस्थिति में भी उपयोगी हो सकता है। इसलिए “अधिगम अस्थानान्तरणीय है” कथन सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q066",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अधिगम",
+      "canonical_subtopic": "क्रियाप्रसूत अनुबंधन एवं रूपण",
+      "question_number": 66,
+      "question_text_hi": "निम्नलिखित में से कौन-सा क्रियाप्रसूत अनुबंधन में प्रयुक्त तंत्र है?",
+      "question_text_en": "Which of the following is a mechanism used in operant conditioning?",
+      "original_question_text_en": "Which of the following is a mechanism used in operant conditioning?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्कैफोल्डिंग"
+        },
+        {
+          "key": "2",
+          "text": "रूपण (शेपिंग)"
+        },
+        {
+          "key": "3",
+          "text": "धारण"
+        },
+        {
+          "key": "4",
+          "text": "उद्भवन"
+        }
+      ],
+      "options_en": [
+        "Scaffolding",
+        "Shaping",
+        "Retention",
+        "Incubation"
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — रूपण (शेपिंग)",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 66",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 66, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "रूपण (Shaping) में वांछित व्यवहार के क्रमिक निकटवर्ती रूपों को पुनर्बलित किया जाता है, जिससे धीरे-धीरे लक्ष्य व्यवहार विकसित होता है। यह क्रियाप्रसूत अनुबंधन की प्रमुख तकनीक है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q067",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "व्यक्तित्व मापन की प्रक्षेपी विधियाँ",
+      "question_number": 67,
+      "question_text_hi": "निम्नलिखित में से कौन-सी व्यक्तित्व आकलन की प्रक्षेपी विधियाँ हैं?\n\n(a) वाक्य पूर्ति\n(b) समाजमिति\n(c) शब्द साहचर्य\n(d) क्रम निर्धारण मापनी\n\nसही कूट का चयन कीजिए:",
+      "question_text_en": "Which of the following are projective methods of personality assessment?\n\n(a) Sentence Completion\n(b) Sociometry\n(c) Word Association\n(d) Rating Scale\n\nSelect the correct code:",
+      "original_question_text_en": "Which of the following are projective methods of personality assessment?\n\n(a) Sentence Completion\n(b) Sociometry\n(c) Word Association\n(d) Rating Scale\n\nSelect the correct code:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a) एवं (c)"
+        },
+        {
+          "key": "2",
+          "text": "(a), (c) एवं (d)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (b) एवं (c)"
+        },
+        {
+          "key": "4",
+          "text": "(b) एवं (d)"
+        }
+      ],
+      "options_en": [
+        "(a) and (c)",
+        "(a), (c) and (d)",
+        "(a), (b) and (c)",
+        "(b) and (d)"
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (a) एवं (c)",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 67",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 67, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "वाक्य पूर्ति और शब्द साहचर्य प्रक्षेपी तकनीकें हैं, जिनमें व्यक्ति अस्पष्ट या अधूरे उद्दीपकों के प्रति अपनी प्रतिक्रियाएँ देता है। समाजमिति समूह में सामाजिक संबंधों का आकलन करती है और रेटिंग स्केल मूल्यांकन की विधि है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q068",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "मनोविश्लेषणात्मक रक्षा युक्तियाँ",
+      "question_number": 68,
+      "question_text_hi": "जब कोई व्यक्ति अपने कार्य या व्यवहार को किसी युक्ति का सहारा लेकर उचित सिद्ध करने का प्रयास करता है, तो इस रक्षात्मक युक्ति को क्या कहते हैं?",
+      "question_text_en": "When a person tries to justify his work or behaviour by resorting to some strategy, what is this defence mechanism called?",
+      "original_question_text_en": "When a person tries to justify his work or behaviour by resorting to some strategy, what is this defence mechanism called?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "तर्कसंगतीकरण"
+        },
+        {
+          "key": "2",
+          "text": "प्रतिक्रिया निर्माण"
+        },
+        {
+          "key": "3",
+          "text": "प्रतिगमन"
+        },
+        {
+          "key": "4",
+          "text": "उदात्तीकरण"
+        }
+      ],
+      "options_en": [
+        "Rationalization",
+        "Reaction formation",
+        "Regression",
+        "Sublimation"
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — तर्कसंगतीकरण",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 68",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 68, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "तर्कसंगतीकरण (Rationalization) में व्यक्ति अपने व्यवहार या असफलता के वास्तविक कारणों के स्थान पर ऐसे तर्क प्रस्तुत करता है जिनसे उसका व्यवहार उचित प्रतीत हो।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q069",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "ऑलपोर्ट का व्यक्तित्व सिद्धांत",
+      "question_number": 69,
+      "question_text_hi": "ऑलपोर्ट के अनुसार, व्यक्तित्व गतिशील संगठन है—",
+      "question_text_en": "According to Allport, personality is the dynamic organization of—",
+      "original_question_text_en": "According to Allport, personality is the dynamic organization of—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सामाजिक तंत्र का"
+        },
+        {
+          "key": "2",
+          "text": "मनोदैहिक तंत्र का"
+        },
+        {
+          "key": "3",
+          "text": "मनोवैज्ञानिक तंत्र का"
+        },
+        {
+          "key": "4",
+          "text": "दैहिक तंत्र का"
+        }
+      ],
+      "options_en": [
+        "Social system",
+        "Psycho-physical system",
+        "Psychological system",
+        "Physical system"
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मनोदैहिक तंत्र का",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 69",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 69, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "गॉर्डन ऑलपोर्ट ने व्यक्तित्व को व्यक्ति के भीतर मनोदैहिक (psychophysical) तंत्रों का गतिशील संगठन बताया, जो उसके विशिष्ट व्यवहार और विचारों को निर्धारित करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=17"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q070",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "गिलफोर्ड का बुद्धि का त्रिआयामी सिद्धांत",
+      "question_number": 70,
+      "question_text_hi": "निम्नलिखित में से कौन-सा गिलफोर्ड द्वारा प्रतिपादित बुद्धि के ‘त्रिआयामी सिद्धांत’ की विमाओं और उनके तत्त्वों का सही मिलान नहीं है?",
+      "question_text_en": "Which of the following is not a correct matching of the dimensions and their elements of Guilford’s Three-Dimensional Theory of intelligence?",
+      "original_question_text_en": "Which of the following is not a correct matching of the dimensions and their elements of Guilford’s Three-Dimensional Theory of intelligence?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विषयवस्तु — प्रतीक"
+        },
+        {
+          "key": "2",
+          "text": "संक्रिया — मूल्यांकन"
+        },
+        {
+          "key": "3",
+          "text": "उत्पाद — अर्थगत"
+        },
+        {
+          "key": "4",
+          "text": "संक्रिया — संज्ञान"
+        }
+      ],
+      "options_en": [
+        "Content — Symbol",
+        "Operation — Evaluation",
+        "Product — Semantic",
+        "Operation — Cognition"
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — उत्पाद — अर्थगत",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 70",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 70, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "गिलफोर्ड के मॉडल में विषयवस्तु (Contents), संक्रियाएँ (Operations) और उत्पाद (Products) तीन विमाएँ हैं। प्रतीक विषयवस्तु का प्रकार है, जबकि अर्थगत (Semantic) भी विषयवस्तु का प्रकार है, उत्पाद का नहीं। इसलिए विकल्प 3 गलत मिलान है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q071",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "बुद्धि परीक्षणों का वर्गीकरण",
+      "question_number": 71,
+      "question_text_hi": "निम्नलिखित में से कौन-सा एक सामूहिक शाब्दिक बुद्धि परीक्षण का उदाहरण है?",
+      "question_text_en": "Which of the following is an example of a group verbal intelligence test?",
+      "original_question_text_en": "Which of the following is an example of a group verbal intelligence test?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आर्मी बीटा परीक्षण"
+        },
+        {
+          "key": "2",
+          "text": "रेवेन्स प्रोग्रेसिव मैट्रिसेस परीक्षण"
+        },
+        {
+          "key": "3",
+          "text": "आर्मी अल्फा परीक्षण"
+        },
+        {
+          "key": "4",
+          "text": "वेक्सलर-बेलेव्यू बुद्धि परीक्षण"
+        }
+      ],
+      "options_en": [
+        "Army Beta Test",
+        "Raven’s Progressive Matrices Test",
+        "Army Alpha Test",
+        "Wechsler-Bellevue Intelligence Test"
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — आर्मी अल्फा परीक्षण",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 71",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 71, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "आर्मी अल्फा परीक्षण समूह में प्रशासित किया जाने वाला शाब्दिक/भाषा-आधारित बुद्धि परीक्षण है। आर्मी बीटा और रेवेन्स प्रोग्रेसिव मैट्रिसेस अशाब्दिक परीक्षणों के उदाहरण हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q072",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "सृजनात्मकता",
+      "canonical_subtopic": "बाकर मेहदी का सृजनात्मक चिंतन परीक्षण",
+      "question_number": 72,
+      "question_text_hi": "निम्नलिखित में से कौन-सा बाकर मेहदी सृजनात्मकता परीक्षण का एक उप-परीक्षण नहीं है?",
+      "question_text_en": "Which of the following is not a sub-test of Baqer Mehdi’s Creativity Test?",
+      "original_question_text_en": "Which of the following is not a sub-test of Baqer Mehdi’s Creativity Test?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परिणाम परीक्षण"
+        },
+        {
+          "key": "2",
+          "text": "अप्रचलित उपयोग परीक्षण"
+        },
+        {
+          "key": "3",
+          "text": "पूछना और अनुमान लगाना परीक्षण"
+        },
+        {
+          "key": "4",
+          "text": "नवीन संबंध परीक्षण"
+        }
+      ],
+      "options_en": [
+        "Consequence Test",
+        "Unusual Uses Test",
+        "Ask and Guess Test",
+        "New Relationship Test"
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — पूछना और अनुमान लगाना परीक्षण",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 72",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 72, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "बाकर मेहदी के सृजनात्मक चिंतन परीक्षण में विभिन्न मौलिकता और विचार-प्रवाह आधारित उप-परीक्षण शामिल हैं। दिए गए प्रश्न में आधिकारिक उत्तर-कुंजी के अनुसार ‘पूछना और अनुमान लगाना’ विकल्प इस परीक्षण का उप-परीक्षण नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q073",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "प्राथमिक अभिप्रेरकों की विशेषताएँ",
+      "question_number": 73,
+      "question_text_hi": "निम्नलिखित में से कौन-सी एक प्राथमिक अभिप्रेरक की विशेषता नहीं है?",
+      "question_text_en": "Which of the following is not a characteristic of a primary motive?",
+      "original_question_text_en": "Which of the following is not a characteristic of a primary motive?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अंतर्जात"
+        },
+        {
+          "key": "2",
+          "text": "सार्वभौमिक"
+        },
+        {
+          "key": "3",
+          "text": "जन्मजात"
+        },
+        {
+          "key": "4",
+          "text": "अर्जित"
+        }
+      ],
+      "options_en": [
+        "Innate",
+        "Universal",
+        "Inborn",
+        "Acquired"
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अर्जित",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 73",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 73, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "प्राथमिक अभिप्रेरक जैविक आवश्यकताओं से जुड़े होते हैं और सामान्यतः जन्मजात तथा सार्वभौमिक माने जाते हैं। अर्जित अभिप्रेरक अनुभव और सामाजिक-सांस्कृतिक अधिगम से विकसित होते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q074",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "अभिप्रेरणा",
+      "canonical_subtopic": "अभिप्रेरणा चक्र",
+      "question_number": 74,
+      "question_text_hi": "निम्नलिखित में से कौन-सा तत्त्व ‘अभिप्रेरणा चक्र’ से संबंधित नहीं है?",
+      "question_text_en": "Which of the following components is not related to the Motivation Cycle?",
+      "original_question_text_en": "Which of the following components is not related to the Motivation Cycle?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अंतर्नोद"
+        },
+        {
+          "key": "2",
+          "text": "आवश्यकता"
+        },
+        {
+          "key": "3",
+          "text": "संवेग"
+        },
+        {
+          "key": "4",
+          "text": "प्रोत्साहन"
+        }
+      ],
+      "options_en": [
+        "Drive",
+        "Need",
+        "Emotion",
+        "Incentive"
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — संवेग",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 74",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 74, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "अभिप्रेरणा चक्र को सामान्यतः आवश्यकता, अंतर्नोद/चालक और लक्ष्य या प्रोत्साहन की प्राप्ति से समझाया जाता है। दिए गए पारंपरिक क्रम में संवेग इस चक्र का मूल घटक नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=18"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q075",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "अन्तःवैयक्तिक भिन्नताएँ",
+      "question_number": 75,
+      "question_text_hi": "“एक बालक की गणित विषय में उपलब्धि उच्च स्तर की, खेलों में रुचि औसत स्तर की तथा सृजनात्मकता निम्न स्तर की है।” यह किसका उदाहरण है?",
+      "question_text_en": "“A child has a high level of achievement in Mathematics, an average level of interest in sports and a low level of creativity.” This is an example of—",
+      "original_question_text_en": "“A child has a high level of achievement in Mathematics, an average level of interest in sports and a low level of creativity.” This is an example of—",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अपेक्षित वैयक्तिक भिन्नताओं का"
+        },
+        {
+          "key": "2",
+          "text": "अन्तर्वैयक्तिक भिन्नताओं का"
+        },
+        {
+          "key": "3",
+          "text": "अन्तःवैयक्तिक भिन्नताओं का"
+        },
+        {
+          "key": "4",
+          "text": "सामान्य वैयक्तिक भिन्नताओं का"
+        }
+      ],
+      "options_en": [
+        "Expected Individual Differences",
+        "Inter-Individual Differences",
+        "Intra-Individual Differences",
+        "Common Individual Differences"
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अन्तःवैयक्तिक भिन्नताओं का",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 75",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 75, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "जब एक ही व्यक्ति की अलग-अलग क्षमताओं, रुचियों या उपलब्धियों के स्तर में अंतर होता है, तो उसे अन्तःवैयक्तिक भिन्नता कहते हैं। यहाँ उसी बालक की गणितीय उपलब्धि, खेल-रुचि और सृजनात्मकता में अंतर है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q076",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "प्रतिभाशाली बालक एवं उनकी विशेषताएँ",
+      "question_number": 76,
+      "question_text_hi": "‘वर्ग त्वरण’ (Grade Acceleration) विशेष आवश्यकता वाले किस प्रकार के बालकों के शैक्षिक विकास का एक उपाय है?",
+      "question_text_en": "‘Grade Acceleration’ is a measure for the educational development of which type of children with special needs?",
+      "original_question_text_en": "‘Grade Acceleration’ is a measure for the educational development of which type of children with special needs?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रतिभाशाली"
+        },
+        {
+          "key": "2",
+          "text": "धीमी गति से सीखने वाले"
+        },
+        {
+          "key": "3",
+          "text": "अपचारी"
+        },
+        {
+          "key": "4",
+          "text": "अधिगम असमर्थ (निर्योग्य)"
+        }
+      ],
+      "options_en": [
+        "Gifted",
+        "Slow learner",
+        "Delinquent",
+        "Learning disabled"
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — प्रतिभाशाली",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 76",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 76, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "वर्ग त्वरण में प्रतिभाशाली विद्यार्थियों को उनकी उच्च अधिगम गति और क्षमता के अनुरूप अपेक्षाकृत उच्च कक्षा या तेज शैक्षिक प्रगति का अवसर दिया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q077",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "व्यक्तित्व",
+      "canonical_subtopic": "अभिवृत्ति का स्वरूप एवं घटक",
+      "question_number": 77,
+      "question_text_hi": "अभिवृत्ति के संबंध में कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which statement is not correct regarding Attitude?",
+      "original_question_text_en": "Which statement is not correct regarding Attitude?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अभिवृत्ति किसी व्यक्ति, वस्तु अथवा घटना के प्रति अनुक्रिया की मानसिक तत्परता है।"
+        },
+        {
+          "key": "2",
+          "text": "अभिवृत्तियों में अभिप्रेरणात्मक विशेषता पाई जाती है।"
+        },
+        {
+          "key": "3",
+          "text": "अभिवृत्ति अंतर्जात होती है।"
+        },
+        {
+          "key": "4",
+          "text": "अभिवृत्ति में संज्ञानात्मक, भावात्मक एवं व्यवहारात्मक घटक होते हैं।"
+        }
+      ],
+      "options_en": [
+        "Attitude is a mental readiness to respond towards any person, object or event.",
+        "Attitudes have motivational characteristics.",
+        "Attitude is innate.",
+        "Attitude has cognitive, affective and behavioural components."
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अभिवृत्ति अंतर्जात होती है।",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 77",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 77, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "अभिवृत्तियाँ सामान्यतः अनुभव, सामाजिक अंतःक्रिया और अधिगम से अर्जित होती हैं; वे जन्मजात नहीं मानी जातीं। अभिवृत्ति का संज्ञानात्मक, भावात्मक और व्यवहारात्मक पक्ष होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-34-Q078",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "बुद्धि एवं वैयक्तिक भिन्नताएँ",
+      "canonical_subtopic": "विशिष्ट अभिक्षमता परीक्षण (DAT)",
+      "question_number": 78,
+      "question_text_hi": "डिफरेंशियल एप्टीट्यूड टेस्ट (D.A.T.) में निम्नलिखित में से किसके अतिरिक्त सभी उप-मापनियाँ सम्मिलित हैं?",
+      "question_text_en": "The Differential Aptitude Test (DAT) includes all the sub-scales except which one of the following?",
+      "original_question_text_en": "The Differential Aptitude Test (DAT) includes all the sub-scales except which one of the following?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आंकिक क्षमता"
+        },
+        {
+          "key": "2",
+          "text": "अमूर्त तर्कना"
+        },
+        {
+          "key": "3",
+          "text": "चित्र निर्माण"
+        },
+        {
+          "key": "4",
+          "text": "भाषा उपयोग"
+        }
+      ],
+      "options_en": [
+        "Numerical Ability",
+        "Abstract Reasoning",
+        "Picture Construction",
+        "Language Usage"
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — चित्र निर्माण",
+      "answer_review_flag": "",
+      "exam_name": "Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-04-30",
+      "paper_name": "GK and Others (Paper - I)",
+      "paper_code": "00",
+      "booklet_code": "Not reliably confirmed from source; not inferred",
+      "language": "Hindi and English",
+      "source_sha256": "29906ce52fd060d585ac7a255b16c7a9db8e036f6bec666610118d229f8c1ff0",
+      "answer_key_label": "RPSC Official Final Answer Key published 24-01-2025",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_16_TO_19_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "ORIGINAL_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_AND_ENGLISH_STEMS_AND_FOUR_OPTIONS_TRANSCRIBED; INDEPENDENT_PROOFREAD_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_2025-01-24_OPTION_MATCHED; PAGE_IMAGE_VISUAL_CHECKED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-34 | Senior Physical Education Teacher Exam 2022 — प्रश्न 78",
+      "source_reference": "SR-34 — Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022, GK and Others (Paper-I), प्रश्न 78, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19",
+      "canonical_mapping_status": "MAPPED_TO_EDUCATION_PSYCHOLOGY_TOPIC; INDEPENDENT_TAXONOMY_REVIEW_PENDING",
+      "explanation_hi": "डिफरेंशियल एप्टीट्यूड टेस्ट में संख्यात्मक क्षमता, अमूर्त तर्कना और भाषा उपयोग जैसी अभिक्षमता मापनियाँ शामिल हैं। ‘चित्र निर्माण’ इस परीक्षण की मानक उप-मापनी नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/9C91FCB4-6BE2-4E0E-AC23-EA0962477439.pdf",
+        "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page=19"
+      ]
+    }
+  ]
+}
