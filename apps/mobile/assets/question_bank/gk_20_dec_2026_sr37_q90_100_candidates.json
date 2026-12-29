@@ -1,0 +1,989 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-37 Q90-Q100: rendered source PDF pages 20-21 visually reviewed, Hindi-English questions/four options, RPSC official final-key answers and Hindi explanation drafts. All review-only.",
+  "candidate_count": 11,
+  "source_question_count": 150,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "deferred_question_numbers": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "excluded_question_numbers": [
+    150
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-37",
+    "file_name": "37. gk.pdf",
+    "path": "docs/sources/37. gk.pdf",
+    "sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-10",
+    "paper_name": "G.K. & Hospital Management",
+    "paper_code": "00",
+    "booklet_code": "TCH-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+    "final_key_published": "2024-10-17",
+    "visual_review_pages": [
+      20,
+      21
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_11_CANDIDATE_OPTION_NUMBERS_MATCH_OFFICIAL_RPSC_FINAL_KEY; QUESTION_150_DELETED",
+    "excluded_question_numbers": [
+      150
+    ],
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q090",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "स्वास्थ्य सेवा प्रणाली",
+      "canonical_subtopic": "केंद्रीय सरकारी स्वास्थ्य योजना (CGHS)",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 90,
+      "question_text_hi": "केंद्रीय सरकारी स्वास्थ्य योजना (CGHS) में शामिल होने के लिए कौन पात्र है?",
+      "question_text_en": "Who is eligible for joining CGHS?",
+      "original_question_text_en": "Who is eligible for joining CGHS?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राज्य सरकार के पेंशनभोगी"
+        },
+        {
+          "key": "2",
+          "text": "रक्षा विभाग के नागरिक कर्मचारी जिन्हें रक्षा सेवा अनुमानों से भुगतान किया जाता है"
+        },
+        {
+          "key": "3",
+          "text": "पूरे भारत में राज्य पुलिस के कर्मचारी और परिवार"
+        },
+        {
+          "key": "4",
+          "text": "सशस्त्र बलों के पेंशनभोगी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pensioners of State Governments"
+        },
+        {
+          "key": "2",
+          "text": "Civilian employees of Defence paid from Defence Service Estimates"
+        },
+        {
+          "key": "3",
+          "text": "State Police personnel and families throughout India"
+        },
+        {
+          "key": "4",
+          "text": "Pensioners of Armed Forces"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — रक्षा विभाग के वे नागरिक कर्मचारी जिन्हें Defence Service Estimates से भुगतान होता है",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 90",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 90, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=20",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। CGHS की पात्रता में रक्षा सेवा अनुमानों से वेतन पाने वाले रक्षा विभाग के नागरिक कर्मचारी शामिल हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q091",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "आपातकालीन एवं आपदा प्रबंधन",
+      "canonical_subtopic": "अस्पताल ट्राइएज रंग कोड",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 91,
+      "question_text_hi": "ट्राइएज (Triage) के अनुसार पीला रंग इंगित करता है—",
+      "question_text_en": "As per triage, yellow indicates:",
+      "original_question_text_en": "As per triage, yellow indicates:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उच्च प्राथमिकता उपचार"
+        },
+        {
+          "key": "2",
+          "text": "चलने-फिरने योग्य मरीज"
+        },
+        {
+          "key": "3",
+          "text": "मृत"
+        },
+        {
+          "key": "4",
+          "text": "मध्यम प्राथमिकता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "High priority treatment"
+        },
+        {
+          "key": "2",
+          "text": "Ambulatory patients"
+        },
+        {
+          "key": "3",
+          "text": "Dead"
+        },
+        {
+          "key": "4",
+          "text": "Medium priority"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — मध्यम प्राथमिकता",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 91",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 91, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=20",
+      "explanation_hi": "ट्राइएज में पीला टैग उन रोगियों को दिया जाता है जिन्हें उपचार चाहिए, लेकिन तत्काल लाल श्रेणी जितनी प्राथमिकता नहीं होती; इन्हें medium/delayed priority माना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q092",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "राष्ट्रीय स्वास्थ्य योजनाएँ",
+      "canonical_subtopic": "आयुष्मान भारत — PM-JAY",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 92,
+      "question_text_hi": "विश्व की सबसे बड़ी स्वास्थ्य बीमा/आश्वासन योजना, जो पूर्णतः सरकार द्वारा वित्तपोषित है, कौन-सी है?",
+      "question_text_en": "Which is the World's largest Health insurance/assurance scheme fully funded by the Government?",
+      "original_question_text_en": "Which is the World's largest Health insurance/assurance scheme fully funded by the Government?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ओबामा केयर"
+        },
+        {
+          "key": "2",
+          "text": "PM-JAY — आयुष्मान भारत"
+        },
+        {
+          "key": "3",
+          "text": "CGHS"
+        },
+        {
+          "key": "4",
+          "text": "ESI"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Obama Care"
+        },
+        {
+          "key": "2",
+          "text": "PMJAY — Ayushman Bharat"
+        },
+        {
+          "key": "3",
+          "text": "CGHS"
+        },
+        {
+          "key": "4",
+          "text": "ESI"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — PM-JAY — आयुष्मान भारत",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 92",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 92, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=20",
+      "explanation_hi": "प्रधानमंत्री जन आरोग्य योजना (PM-JAY), आयुष्मान भारत का स्वास्थ्य आश्वासन घटक है और इसे सरकार द्वारा वित्तपोषित किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q093",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "स्वास्थ्य सेवा प्रणाली",
+      "canonical_subtopic": "CGHS के अंतर्गत चिकित्सा प्रणालियाँ",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 93,
+      "question_text_hi": "CGHS चिकित्सा में निम्नलिखित में से किस चिकित्सा प्रणाली के माध्यम से स्वास्थ्य सेवा प्रदान नहीं करता है?",
+      "question_text_en": "CGHS doesn't provide healthcare through which of the following system of medicine?",
+      "original_question_text_en": "CGHS doesn't provide healthcare through which of the following system of medicine?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एलोपैथिक"
+        },
+        {
+          "key": "2",
+          "text": "आयुर्वेद"
+        },
+        {
+          "key": "3",
+          "text": "योग"
+        },
+        {
+          "key": "4",
+          "text": "प्राकृतिक चिकित्सा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Allopathic"
+        },
+        {
+          "key": "2",
+          "text": "Ayurveda"
+        },
+        {
+          "key": "3",
+          "text": "Yoga"
+        },
+        {
+          "key": "4",
+          "text": "Naturopathy"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — प्राकृतिक चिकित्सा",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 93",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 93, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=20",
+      "explanation_hi": "प्रश्न में दिए विकल्पों में CGHS की सेवा प्रणालियों से अलग रखी गई प्रणाली प्राकृतिक चिकित्सा है। RPSC की अंतिम कुंजी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q094",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "स्वास्थ्य अर्थशास्त्र",
+      "canonical_subtopic": "स्वास्थ्य वित्तपोषण के मॉडल",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 94,
+      "question_text_hi": "स्वास्थ्य देखभाल वित्तपोषण का बेवरिज मॉडल किस देश में प्रचलित है?",
+      "question_text_en": "Beveridge model of healthcare financing is prevalent in:",
+      "original_question_text_en": "Beveridge model of healthcare financing is prevalent in:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यूनाइटेड किंगडम (UK)"
+        },
+        {
+          "key": "2",
+          "text": "जर्मनी"
+        },
+        {
+          "key": "3",
+          "text": "ऑस्ट्रिया"
+        },
+        {
+          "key": "4",
+          "text": "नीदरलैंड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "UK"
+        },
+        {
+          "key": "2",
+          "text": "Germany"
+        },
+        {
+          "key": "3",
+          "text": "Austria"
+        },
+        {
+          "key": "4",
+          "text": "Netherlands"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — यूनाइटेड किंगडम (UK)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 94",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 94, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=20",
+      "explanation_hi": "Beveridge मॉडल में स्वास्थ्य सेवाओं का वित्तपोषण मुख्यतः सामान्य करों से होता है। यूनाइटेड किंगडम इसका प्रमुख उदाहरण है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q095",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "आपदा प्रबंधन",
+      "canonical_subtopic": "आपदाओं के प्रभाव एवं चोट-मृत्यु अनुपात",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 95,
+      "question_text_hi": "निम्नलिखित में से किस आपदा में सामान्यतः चोटें मृत्यु से अधिक होती हैं?",
+      "question_text_en": "In which of the following disasters, injuries usually exceed death?",
+      "original_question_text_en": "In which of the following disasters, injuries usually exceed death?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भूकंप"
+        },
+        {
+          "key": "2",
+          "text": "भूस्खलन"
+        },
+        {
+          "key": "3",
+          "text": "हिमस्खलन"
+        },
+        {
+          "key": "4",
+          "text": "बाढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Earthquakes"
+        },
+        {
+          "key": "2",
+          "text": "Landslide"
+        },
+        {
+          "key": "3",
+          "text": "Avalanches"
+        },
+        {
+          "key": "4",
+          "text": "Floods"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भूकंप",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 95",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 95, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=21",
+      "explanation_hi": "भूकंप में बड़ी संख्या में लोग घायल हो सकते हैं जबकि मृत्यु की संख्या अपेक्षाकृत कम रह सकती है; इसलिए प्रश्न की आधिकारिक कुंजी भूकंप बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q096",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "आपातकालीन एवं आपदा प्रबंधन",
+      "canonical_subtopic": "अस्पताल आपदा प्रबंधन योजना",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 96,
+      "question_text_hi": "एक अस्पताल में आपदा प्रबंधन किसका विस्तार है?",
+      "question_text_en": "In a hospital the Disaster management is an extension of:",
+      "original_question_text_en": "In a hospital the Disaster management is an extension of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मेंटेनेंस प्रबंधन"
+        },
+        {
+          "key": "2",
+          "text": "आपातकाल (Emergency)"
+        },
+        {
+          "key": "3",
+          "text": "फार्मेसी"
+        },
+        {
+          "key": "4",
+          "text": "मानवशक्ति प्रबंधन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Maintenance management"
+        },
+        {
+          "key": "2",
+          "text": "Emergency"
+        },
+        {
+          "key": "3",
+          "text": "Pharmacy"
+        },
+        {
+          "key": "4",
+          "text": "Manpower management"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — आपातकालीन प्रबंधन",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 96",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 96, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=21",
+      "explanation_hi": "अस्पताल में आपदा प्रबंधन, आपातकालीन तैयारी और प्रतिक्रिया तंत्र का विस्तृत रूप है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q097",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "आपदा प्रबंधन",
+      "canonical_subtopic": "प्रथम उत्तरदाता एवं सामुदायिक तैयारी",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 97,
+      "question_text_hi": "आपदा प्रबंधन की स्थिति में पहला उत्तरदाता (First Responder) किसे होना चाहिए?",
+      "question_text_en": "Who shall be the first responder in a Disaster Management situation?",
+      "original_question_text_en": "Who shall be the first responder in a Disaster Management situation?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्थानीय शासन"
+        },
+        {
+          "key": "2",
+          "text": "समुदाय"
+        },
+        {
+          "key": "3",
+          "text": "राज्य सरकार"
+        },
+        {
+          "key": "4",
+          "text": "केंद्र सरकार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Local Government"
+        },
+        {
+          "key": "2",
+          "text": "Community"
+        },
+        {
+          "key": "3",
+          "text": "State Government"
+        },
+        {
+          "key": "4",
+          "text": "Central Government"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — समुदाय",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 97",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 97, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=21",
+      "explanation_hi": "आपदा के तुरंत बाद सबसे पहले प्रभावित स्थल पर मौजूद स्थानीय समुदाय के लोग सहायता और बचाव आरम्भ करते हैं; इसलिए समुदाय first responder होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q098",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "आपातकालीन एवं आपदा प्रबंधन",
+      "canonical_subtopic": "अस्पताल आपदा प्रबंधन योजना का दृष्टिकोण",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 98,
+      "question_text_hi": "अस्पताल आपदा प्रबंधन योजना का दृष्टिकोण (Vision) क्या है?",
+      "question_text_en": "What is the vision of hospital disaster management plan?",
+      "original_question_text_en": "What is the vision of hospital disaster management plan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सबसे बड़ी संख्या में मरीजों का अधिकतम भला करना"
+        },
+        {
+          "key": "2",
+          "text": "आपदा पीड़ितों को सर्वोत्तम देखभाल प्रदान करना"
+        },
+        {
+          "key": "3",
+          "text": "अस्पताल में रिपोर्ट करने वाले सभी रोगियों को भर्ती करना"
+        },
+        {
+          "key": "4",
+          "text": "सभी रोगियों को सभी देखभाल सेवाएँ प्रदान करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "To do greater good to the greatest number of patients"
+        },
+        {
+          "key": "2",
+          "text": "To provide best care to the disaster victims"
+        },
+        {
+          "key": "3",
+          "text": "To admit all the patients reporting to the hospital"
+        },
+        {
+          "key": "4",
+          "text": "To provide all the patient care services"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सबसे बड़ी संख्या में मरीजों का अधिकतम भला करना",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 98",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 98, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=21",
+      "explanation_hi": "आपदा की स्थिति में सीमित संसाधनों का उपयोग इस प्रकार करना होता है कि अधिकतम संख्या में लोगों को सर्वाधिक लाभ मिल सके।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q099",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "आपदा प्रबंधन",
+      "canonical_subtopic": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 99,
+      "question_text_hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) का नेतृत्व किसके द्वारा किया जाता है?",
+      "question_text_en": "National Disaster Management Authority is headed by:",
+      "original_question_text_en": "National Disaster Management Authority is headed by:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रधानमंत्री"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रपति"
+        },
+        {
+          "key": "3",
+          "text": "गृहमंत्री"
+        },
+        {
+          "key": "4",
+          "text": "रक्षामंत्री"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Prime Minister"
+        },
+        {
+          "key": "2",
+          "text": "President"
+        },
+        {
+          "key": "3",
+          "text": "Home Minister"
+        },
+        {
+          "key": "4",
+          "text": "Defence Minister"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — प्रधानमंत्री",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 99",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 99, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=21",
+      "explanation_hi": "भारत के राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) के अध्यक्ष प्रधानमंत्री होते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q100",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "अस्पताल सुविधाएँ एवं उपयोगिता सेवाएँ",
+      "canonical_subtopic": "भवन संरचनात्मक एवं गैर-संरचनात्मक घटक",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 100,
+      "question_text_hi": "निम्नलिखित में से कौन-सा भवन का गैर-संरचनात्मक (Non-structural) तत्व है?",
+      "question_text_en": "Which of the following is a non-structural element of a building?",
+      "original_question_text_en": "Which of the following is a non-structural element of a building?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीम"
+        },
+        {
+          "key": "2",
+          "text": "स्तंभ"
+        },
+        {
+          "key": "3",
+          "text": "स्लैब"
+        },
+        {
+          "key": "4",
+          "text": "उपकरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Beam"
+        },
+        {
+          "key": "2",
+          "text": "Column"
+        },
+        {
+          "key": "3",
+          "text": "Slabs"
+        },
+        {
+          "key": "4",
+          "text": "Equipment"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — उपकरण",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_20_TO_21_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 100",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 100, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=21",
+      "explanation_hi": "बीम, स्तंभ और स्लैब भवन के संरचनात्मक घटक हैं। उपकरण भवन में रखा जाता है, पर भवन का संरचनात्मक हिस्सा नहीं है; इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    }
+  ]
+}
