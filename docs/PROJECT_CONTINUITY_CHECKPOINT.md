@@ -2446,3 +2446,32 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 4. Add question-specific Hindi explanations and permanent subject/topic/subtopic mapping for SR-3/SR-4 Q41–Q150, with source page visual QA. Do not use generic explanations.
 5. Continue SR-21 Q21–Q100 and the remaining SR-1–SR-35 tracker backlog without re-importing existing paper appearances. SR-5 requires its original PDF.
 6. Keep all content review-only until the source, answer and explanation gates pass; do not perform a live database write, VERIFIED promotion, Quiz admission, or Phase 6.57 transition.
+
+
+## 2026-12-29 — SR-1–SR-40 full-scope reconciliation and APK preview repair
+
+- Exact main HEAD for this checkpoint: `4d2481f8e7f7502402dc258b1012b9aa4390b7e6`.
+- CI repair: the new SR-34 Educational Psychology Q59–Q78 regression used a nonexistent model getter `canonicalSubject`. The model's parsed canonical subject property is `subject`. Changed only the two stale test assertions in `apps/mobile/test/local_previous_paper_candidates_test.dart`; no question content, mapping, answers, explanations, status, Firebase config, database or learner-publish policy changed.
+- Backend test run #52536461903 on this exact HEAD completed SUCCESS. Flutter run #52536461988: Dart analysis SUCCESS; Android release-mode APK build was still in progress at the time this checkpoint was recorded; no artifact upload or full Flutter test result was yet established. Do not claim a final build/test pass until the run finishes. The workflow is configured to produce an explicitly CI-only placeholder-Firebase APK when `GOOGLE_SERVICES_JSON_BASE64` is absent; that artifact is for offline/local UI inspection, not Firebase authentication, cloud services, production signing or store distribution.
+- Current source/tracker reconciliation (all candidate records remain review-only):
+  - SR-1: 99 active candidates; Q52 officially deleted. Page/image and four-option Hindi/English transcription, answer and explanation draft, and canonical topic mapping are recorded; independent approval remains pending.
+  - SR-2: 149 rows are raw OCR only (Q25 deleted); options, Hindi translation, answer-key reconciliation, explanation and permanent topic mapping are not complete.
+  - SR-3: 150 candidate rows (GK Q1–40 and subject Q41–150); subject batch still lacks complete Hindi explanations, permanent subtopic mapping and original-page QA.
+  - SR-4: 149 active candidate rows, Q139 deleted; subject batch still lacks complete Hindi explanations, permanent subtopic mapping and original-page QA.
+  - SR-5: blocked; original source PDF is not in the repository.
+  - SR-6–SR-10: 600 paper appearances have persisted OCR/page extraction, but the extraction audit explicitly says question-level candidate assets, answer/options, Hindi explanations and topic mapping are not yet built.
+  - SR-11–SR-15: 318 GK/GS review candidates are present (SR13 Q31/Q88 deleted). The additional 110 specialist Ayurveda questions each for SR11, SR12 and SR15 are outside that GK import; final-key/independent QA gaps remain for some papers.
+  - SR-16–SR-18: 240 candidates have Hindi options, key and explanation drafts plus canonical mapping; all remain NEEDS_REVIEW and original-page/specialist QA pending.
+  - SR-19–SR-25: tracker/audit still records outstanding items, notably SR21 Q61–Q100 and deferred/held material. Do not treat this range as complete.
+  - SR-26–SR-35 tracker status: SR26 100 candidates; SR27 146 candidate-ID rows (includes held/deleted/skip distinctions); SR28 103 candidates, 40 OCR skips and 7 deleted; SR29 119 candidates and 1 deleted; SR30 88 candidate-ID rows (75 added + 13 review-only, plus OCR/deleted/deferred entries); SR31 144 candidates and 6 deleted; SR32 33 candidates, 6 OCR skips, 8 deleted, 103 concerned-subject deferred; SR33 30 candidates, 10 OCR skips, 2 deleted, 78 concerned-subject deferred; SR34 89 candidates, 10 OCR skips, 1 deleted; SR35 73 candidates, 2 OCR skips, 6 deleted, 19 Educational Psychology deferred. All candidate-only; page image / explanation / taxonomy independent QA is not uniformly complete.
+  - SR-36–SR-40: original PDFs and persisted page-wise extraction exist; no per-paper candidate assets/trackers are present in the current candidate bank, so these questions are not yet in the app.
+- No candidate was promoted to VERIFIED/learner Previous Exam or Quiz, and no live DB write/migration was performed. The user's Previous Paper preview can display local review candidates, but a review-pending candidate is not a verified question.
+- Exact next work:
+  1. Finish SR-2 by page-wise option segmentation, Hindi question/options, official final-key reconciliation, question-specific explanation and canonical mapping; keep Q25 deleted.
+  2. Obtain the original SR-5 paper PDF.
+  3. Build/import SR-6–SR-10 from the already persisted extraction; don't rerun extraction unnecessarily.
+  4. Complete the SR11/SR12/SR15 specialist Ayurveda section where required; repair SR3/SR4 explanations/topic mapping and page QA.
+  5. Continue SR21 Q61–Q100 and remaining SR19–SR25 tracker gaps.
+  6. Close SR26–SR35 per-question tracker, page-image, answer/explanation and canonical-subtopic review; then build SR36–SR40 candidate assets from existing raw extraction.
+  7. Run candidate loader/data/UI tests, produce a fresh APK from exact main, inspect uploaded artifact and report CI-only vs Firebase-configured status distinctly.
+- This is an accurate continuity checkpoint, **not a declaration that SR-1–SR-40 is complete**.
