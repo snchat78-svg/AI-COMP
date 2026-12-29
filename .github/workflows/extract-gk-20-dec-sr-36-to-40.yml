@@ -52,7 +52,6 @@ jobs:
           import hashlib
           import json
           import os
-          import re
           import subprocess
           from pathlib import Path
           from pypdf import PdfReader
@@ -109,9 +108,8 @@ jobs:
               embedded_pages = ocr_pages = 0
               for page_no, page in enumerate(reader.pages, start=1):
                   embedded = (page.extract_text() or "").strip()
-                  devanagari = len(re.findall(r"[\\u0900-\\u097F]", embedded))
                   selected, method, ocr_text = embedded, "embedded-text", ""
-                  if len(embedded) < 160 or devanagari < 35:
+                  if len(embedded) < 160:
                       proc = subprocess.run(
                           ["tesseract", str(rendered[page_no - 1]), "stdout",
                            "-l", "hin+eng", "--psm", "3"],
@@ -129,15 +127,14 @@ jobs:
                       "pdf_page": page_no,
                       "method": method,
                       "text_layer_characters": len(embedded),
-                      "text_layer_devanagari_characters": devanagari,
                       "ocr_characters": len(ocr_text),
                       "selected_characters": len(selected),
                       "rendered_image": image_rel,
                       "needs_visual_review": True,
                   })
                   chunks.append(
-                      f"\\n\\n===== {source_id} | PDF PAGE {page_no} | "
-                      f"{method} | {len(selected)} chars =====\\n{selected}"
+                      f"\n\n===== {source_id} | PDF PAGE {page_no} | "
+                      f"{method} | {len(selected)} chars =====\n{selected}"
                   )
                   page_rows.append({
                       "source_id": source_id,
@@ -145,7 +142,6 @@ jobs:
                       "pdf_page": page_no,
                       "method": method,
                       "text_layer_characters": len(embedded),
-                      "text_layer_devanagari_characters": devanagari,
                       "ocr_characters": len(ocr_text),
                       "selected_characters": len(selected),
                       "rendered_image": image_rel,
