@@ -8,14 +8,14 @@ void main() {
   // Bundled candidates are immutable; reuse the parsed cache across tests.
   // Resetting after every test re-parses the full 3,488-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3508 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3531 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3508));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3508));
+    expect(items, hasLength(3531));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3531));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
-    expect(localOnlyMappings, hasLength(390));
+    expect(localOnlyMappings, hasLength(392));
     expect(
       localOnlyMappings.every((item) =>
           item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') &&
@@ -30,6 +30,10 @@ void main() {
       sr30PendingMappingRows.map((item) => item.questionNumber).toSet(),
       Set<int>.from(List<int>.generate(22, (index) => index + 58)),
     );
+    final sr36Rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-36-Q')).toList();
+    expect(sr36Rows, hasLength(23));
+    expect(sr36Rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(23, (index) => index + 1)));
+    expect(sr36Rows.where((item) => item.conceptId.isEmpty), hasLength(2));
     expect(items.every((item) => item.optionsHindi.length == 4 || item.answerReviewFlag.contains('RAW_OCR_BLOCK')), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
     expect(
@@ -5737,6 +5741,53 @@ void main() {
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
     expect(raw['skipped_question_numbers'], <int>[9, 33]);
+  });
+
+  test('SR-36 GK and Education Psychology Q1-Q23 loads Hindi final-key candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-36-Q'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      1: 3, 2: 3, 3: 1, 4: 3, 5: 2, 6: 1, 7: 3, 8: 2,
+      9: 2, 10: 2, 11: 4, 12: 3, 13: 2, 14: 1, 15: 3,
+      16: 4, 17: 2, 18: 1, 19: 3, 20: 2, 21: 3, 22: 2, 23: 2,
+    };
+    expect(rows, hasLength(23));
+    expect(rows.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in rows) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, inInclusiveRange(2, 5));
+      expect(item.sourceReference, startsWith('SR-36 — Sr. Teacher'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page='));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-12-26');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    final q10 = rows.singleWhere((item) => item.questionNumber == 10);
+    final q21 = rows.singleWhere((item) => item.questionNumber == 21);
+    expect(q10.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
+    expect(q21.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
+    expect(q10.topicLookupId, startsWith('local-review:'));
+    expect(q21.topicLookupId, startsWith('local-review:'));
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr36_q1_23_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 23);
+    expect(raw['source_question_count'], 100);
+    expect(raw['deferred_question_numbers'], List<int>.generate(77, (index) => index + 24));
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
   });
 
 
