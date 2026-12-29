@@ -35,20 +35,6 @@
     56
   ],
   "deferred_question_numbers": [
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
     71,
     72,
     73,
@@ -1869,5 +1855,6 @@
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
       ]
     }
-  ]
+  ],
+  "note": " SR-36 Q57-Q70 have now been imported in a following batch; deferred question range now begins at Q71."
 }
