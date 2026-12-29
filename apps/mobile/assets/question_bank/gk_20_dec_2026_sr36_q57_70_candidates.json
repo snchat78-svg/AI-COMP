@@ -1,0 +1,1210 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-36 Q57-Q70: source page images 14-17 visually reviewed; Hindi/English question/options, RPSC final-key option, Hindi answer and explanation drafts. All remain local review candidates.",
+  "candidate_count": 14,
+  "source_question_count": 100,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "deferred_question_numbers": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "excluded_question_numbers": [],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-36",
+    "file_name": "36.pdf",
+    "path": "docs/sources/36.pdf",
+    "sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+    "pdf_pages": 24,
+    "total_questions": 100,
+    "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-12",
+    "paper_name": "GK and Education Psychology (Group-B)",
+    "paper_code": "02",
+    "booklet_code": "STS-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+    "final_key_published": "2024-12-26",
+    "visual_review_pages": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_14_CANDIDATE_OPTION_NUMBERS_MATCH_RPSC_OFFICIAL_FINAL_KEY",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q057",
+      "concept_id": "catalog.indian_polity_union_government_president_and_vice_president",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संघ सरकार",
+      "canonical_subtopic": "राष्ट्रपति एवं उपराष्ट्रपति",
+      "question_number": 57,
+      "question_text_hi": "भारत के संविधान के किस अनुच्छेद में यह उल्लेख है कि राष्ट्रपति कोई अन्य लाभ का पद धारण नहीं करेगा?",
+      "question_text_en": "In which Article of the Constitution of India is it mentioned that the President shall not hold any other office of profit?",
+      "original_question_text_en": "In which Article of the Constitution of India is it mentioned that the President shall not hold any other office of profit?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 59(1)"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 59(2)"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 59(3)"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 59(4)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 59(1)"
+        },
+        {
+          "key": "2",
+          "text": "Article 59(2)"
+        },
+        {
+          "key": "3",
+          "text": "Article 59(3)"
+        },
+        {
+          "key": "4",
+          "text": "Article 59(4)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अनुच्छेद 59(2)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 57",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 57, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=14",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "अनुच्छेद 59(2) राष्ट्रपति के पद की शर्तों में यह प्रावधान करता है कि राष्ट्रपति संसद या किसी राज्य के विधानमंडल का सदस्य नहीं होगा और कोई अन्य लाभ का पद धारण नहीं करेगा।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q058",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संविधान एवं राजनीतिक दल",
+      "canonical_subtopic": "राजनीतिक दल और संवैधानिक प्रावधान",
+      "question_number": 58,
+      "question_text_hi": "भारत के संविधान के निम्नलिखित में से किस अनुच्छेद में ‘राजनीतिक दल’ शब्दावली का उल्लेख है?",
+      "question_text_en": "In which Article of the Constitution of India is the terminology 'Political Party' mentioned?",
+      "original_question_text_en": "In which Article of the Constitution of India is the terminology 'Political Party' mentioned?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 74(1)"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 75(1)"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 75(1-A)"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 75(1-B)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 74(1)"
+        },
+        {
+          "key": "2",
+          "text": "Article 75(1)"
+        },
+        {
+          "key": "3",
+          "text": "Article 75(1-A)"
+        },
+        {
+          "key": "4",
+          "text": "Article 75(1-B)"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अनुच्छेद 75(1-B)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 58",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 58, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=14",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_POLITICAL_PARTY_CONSTITUTIONAL_REFERENCE",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 बताती है। अनुच्छेद 75(1-B) दलबदल के आधार पर अयोग्य ठहराए गए सदस्य के मंत्री पद से संबंधित है और इसमें राजनीतिक दल की शब्दावली आती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q059",
+      "concept_id": "catalog.indian_polity_union_government_prime_minister_and_council_of_ministers",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संघ सरकार",
+      "canonical_subtopic": "प्रधानमंत्री एवं मंत्रिपरिषद",
+      "question_number": 59,
+      "question_text_hi": "भारत के निम्नलिखित पूर्व प्रधानमंत्रियों के कार्यकाल का सही आरोही कालानुक्रमिक क्रम चुनिए: A. पी.वी. नरसिम्हा राव, B. वी.पी. सिंह, C. इन्द्र कुमार गुजराल, D. चन्द्रशेखर, E. अटल बिहारी वाजपेयी, F. एच.डी. देवगौड़ा।",
+      "question_text_en": "Choose the correct ascending chronological order of the tenure of the following former Prime Ministers of India.",
+      "original_question_text_en": "Choose the correct ascending chronological order of the tenure of the following former Prime Ministers of India.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "B-A-D-E-C-F"
+        },
+        {
+          "key": "2",
+          "text": "B-D-A-E-F-C"
+        },
+        {
+          "key": "3",
+          "text": "D-A-B-F-C-E"
+        },
+        {
+          "key": "4",
+          "text": "D-B-C-E-F-A"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "B-A-D-E-C-F"
+        },
+        {
+          "key": "2",
+          "text": "B-D-A-E-F-C"
+        },
+        {
+          "key": "3",
+          "text": "D-A-B-F-C-E"
+        },
+        {
+          "key": "4",
+          "text": "D-B-C-E-F-A"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — B-D-A-E-F-C",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 59",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 59, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=14",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "कार्यकाल के क्रम में वी.पी. सिंह, चन्द्रशेखर, पी.वी. नरसिम्हा राव, अटल बिहारी वाजपेयी, एच.डी. देवगौड़ा और इन्द्र कुमार गुजराल आते हैं। इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q060",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "लोकतंत्र एवं राजनीतिक दल",
+      "canonical_subtopic": "राजनीतिक दलों की स्थापना",
+      "question_number": 60,
+      "question_text_hi": "निम्नलिखित राजनीतिक दलों का उनके स्थापना-वर्ष से मिलान कीजिए: (i) बहुजन समाज पार्टी (ii) द्रविड़ मुनेत्र कड़गम (iii) भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) (iv) जम्मू और कश्मीर नेशनल कॉन्फ्रेंस।",
+      "question_text_en": "Match the following political parties with their years of foundation.",
+      "original_question_text_en": "Match the following political parties with their years of foundation.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i) 1949, (ii) 1984, (iii) 1939, (iv) 1964"
+        },
+        {
+          "key": "2",
+          "text": "(i) 1984, (ii) 1949, (iii) 1939, (iv) 1964"
+        },
+        {
+          "key": "3",
+          "text": "(i) 1984, (ii) 1949, (iii) 1964, (iv) 1939"
+        },
+        {
+          "key": "4",
+          "text": "(i) 1964, (ii) 1984, (iii) 1939, (iv) 1949"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i) 1949, (ii) 1984, (iii) 1939, (iv) 1964"
+        },
+        {
+          "key": "2",
+          "text": "(i) 1984, (ii) 1949, (iii) 1939, (iv) 1964"
+        },
+        {
+          "key": "3",
+          "text": "(i) 1984, (ii) 1949, (iii) 1964, (iv) 1939"
+        },
+        {
+          "key": "4",
+          "text": "(i) 1964, (ii) 1984, (iii) 1939, (iv) 1949"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (i) 1984, (ii) 1949, (iii) 1964, (iv) 1939",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 14,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 60",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 60, PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=14",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_POLITICAL_PARTY_FOUNDATION_YEARS",
+      "explanation_hi": "बहुजन समाज पार्टी की स्थापना 1984, DMK की 1949, भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) की 1964 और जम्मू-कश्मीर नेशनल कॉन्फ्रेंस की स्थापना 1939 में हुई थी। सही मिलान विकल्प 3 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q061",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "उद्योग एवं व्यापार संगठन",
+      "canonical_subtopic": "FICCI की स्थापना",
+      "question_number": 61,
+      "question_text_hi": "फेडरेशन ऑफ इंडियन चैम्बर्स ऑफ कॉमर्स एंड इंडस्ट्री (FICCI) की स्थापना किस वर्ष की गई थी?",
+      "question_text_en": "The Federation of Indian Chambers of Commerce and Industry (FICCI) was established in which year?",
+      "original_question_text_en": "The Federation of Indian Chambers of Commerce and Industry (FICCI) was established in which year?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1925"
+        },
+        {
+          "key": "2",
+          "text": "1926"
+        },
+        {
+          "key": "3",
+          "text": "1927"
+        },
+        {
+          "key": "4",
+          "text": "1949"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1925"
+        },
+        {
+          "key": "2",
+          "text": "1926"
+        },
+        {
+          "key": "3",
+          "text": "1927"
+        },
+        {
+          "key": "4",
+          "text": "1949"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 1927",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 61",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 61, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=15",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_FICCI_FOUNDATION",
+      "explanation_hi": "FICCI की स्थापना 1927 में हुई थी। RPSC की अंतिम उत्तर-कुंजी विकल्प 3 बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q062",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "लोकतंत्र एवं राजनीतिक दल",
+      "canonical_subtopic": "राजनीतिक दल एवं संस्थापक",
+      "question_number": 62,
+      "question_text_hi": "निम्नलिखित में से कौन-सा राजनीतिक दल और उसके संस्थापक का युग्म सुमेलित नहीं है?",
+      "question_text_en": "Which of the following political party and founder pairs is incorrectly matched?",
+      "original_question_text_en": "Which of the following political party and founder pairs is incorrectly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) — एम.एन. रॉय"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रवादी कांग्रेस पार्टी — शरद पवार, पी.ए. संगमा और तारिक अनवर"
+        },
+        {
+          "key": "3",
+          "text": "अखिल भारतीय तृणमूल कांग्रेस — ममता बनर्जी"
+        },
+        {
+          "key": "4",
+          "text": "नेशनल पीपुल्स पार्टी — पूर्णो ए. संगमा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Communist Party of India (Marxist) — M.N. Roy"
+        },
+        {
+          "key": "2",
+          "text": "Nationalist Congress Party — Sharad Pawar, P.A. Sangma and Tariq Anwar"
+        },
+        {
+          "key": "3",
+          "text": "All India Trinamool Congress — Mamata Banerjee"
+        },
+        {
+          "key": "4",
+          "text": "National People's Party — Purno A. Sangma"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) — एम.एन. रॉय",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 62",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 62, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=15",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_POLITICAL_PARTY_FOUNDERS",
+      "explanation_hi": "एम.एन. रॉय भारतीय कम्युनिस्ट आंदोलन के आरंभिक संस्थापकों में थे, लेकिन भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) की स्थापना 1964 में हुई थी; उसे एम.एन. रॉय का संस्थापक बताना गलत युग्म है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q063",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "अंतरराष्ट्रीय संगठन",
+      "canonical_subtopic": "संयुक्त राष्ट्र शांति स्थापना",
+      "question_number": 63,
+      "question_text_hi": "संयुक्त राष्ट्र शांति अभियान के संबंध में निम्न कथनों पर विचार कीजिए: I. 29 मई को अंतरराष्ट्रीय संयुक्त राष्ट्र शांति सैनिक दिवस मनाया जाता है। II. UN चार्टर का अध्याय VI विवादों के शांतिपूर्ण समाधान से संबंधित है। III. अध्याय VII शांति के लिए खतरे, शांति-भंग और आक्रमण संबंधी कार्रवाई से संबंधित है। IV. UN चार्टर में शांति स्थापना अभियान का स्पष्ट उल्लेख नहीं है। सही विकल्प चुनिए।",
+      "question_text_en": "Which of the following statements are correct with reference to UN Peacekeeping?",
+      "original_question_text_en": "Which of the following statements are correct with reference to UN Peacekeeping?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "I, II और III सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "II और III सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "I, II और IV सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "I, II, III और IV सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "I, II and III are correct."
+        },
+        {
+          "key": "2",
+          "text": "II and III are correct."
+        },
+        {
+          "key": "3",
+          "text": "I, II and IV are correct."
+        },
+        {
+          "key": "4",
+          "text": "I, II, III and IV are correct."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — I, II, III और IV सभी सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 15,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 63",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 63, PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=15",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_UN_PEACEKEEPING",
+      "explanation_hi": "29 मई को UN Peacekeepers का अंतरराष्ट्रीय दिवस मनाया जाता है। चार्टर का अध्याय VI विवादों के शांतिपूर्ण समाधान तथा अध्याय VII शांति के लिए खतरे और शांति-भंग की स्थिति में कार्रवाई से संबंधित है। चार्टर में ‘peacekeeping’ शब्द का स्पष्ट उल्लेख नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q064",
+      "concept_id": "",
+      "canonical_subject": "भारतीय समाज एवं अर्थव्यवस्था",
+      "canonical_topic": "वैश्वीकरण",
+      "canonical_subtopic": "वैश्वीकरण की विशेषताएँ",
+      "question_number": 64,
+      "question_text_hi": "निम्नलिखित में से कौन-सी वैश्वीकरण की विशेषताएँ हैं? I. विस्थानीकरण (Deterritorialization) II. उपभोक्तावाद III. एकरूपता। सही उत्तर चुनिए।",
+      "question_text_en": "Which of the following are characteristics of globalization: I. Deterritorialization, II. Consumerism, III. Homogenization?",
+      "original_question_text_en": "Which of the following are characteristics of globalization: I. Deterritorialization, II. Consumerism, III. Homogenization?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "I, II और III सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल I और II सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल I और III सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "केवल II और III सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "I, II and III are correct."
+        },
+        {
+          "key": "2",
+          "text": "Only I and II are correct."
+        },
+        {
+          "key": "3",
+          "text": "Only I and III are correct."
+        },
+        {
+          "key": "4",
+          "text": "Only II and III are correct."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — I, II और III सभी सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 64",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 64, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=16",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_GLOBALIZATION",
+      "explanation_hi": "वैश्वीकरण के साथ भौगोलिक सीमाओं का प्रभाव कम होना (विस्थानीकरण), उपभोक्तावाद और विभिन्न समाजों/बाजारों में एकरूपता जैसी प्रवृत्तियाँ जुड़ी हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q065",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "संयुक्त राष्ट्र सुरक्षा परिषद एवं भारत",
+      "question_number": 65,
+      "question_text_hi": "संयुक्त राष्ट्र सुरक्षा परिषद में अस्थायी सदस्य के रूप में भारत के 2021–22 के दो-वर्षीय कार्यकाल का समग्र उद्देश्य N.O.R.M.S. की उपलब्धि था। इसका अर्थ है—",
+      "question_text_en": "India's overall objective during its two-year term (2021–22) as a non-permanent member of the UN Security Council was achievement of N.O.R.M.S., which means:",
+      "original_question_text_en": "India's overall objective during its two-year term (2021–22) as a non-permanent member of the UN Security Council was achievement of N.O.R.M.S., which means:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "New Orientation and Reformation in Multilevel Securities"
+        },
+        {
+          "key": "2",
+          "text": "New Organisation for Realignment of Multifactorial Securities"
+        },
+        {
+          "key": "3",
+          "text": "New Orientation for a Reformed Multilateral System"
+        },
+        {
+          "key": "4",
+          "text": "New Organisation for a Reactionary Multilateral System"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "New Orientation and Reformation in Multilevel Securities"
+        },
+        {
+          "key": "2",
+          "text": "New Organisation for Realignment of Multifactorial Securities"
+        },
+        {
+          "key": "3",
+          "text": "New Orientation for a Reformed Multilateral System"
+        },
+        {
+          "key": "4",
+          "text": "New Organisation for a Reactionary Multilateral System"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — New Orientation for a Reformed Multilateral System",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 65",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 65, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=16",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_NORMS_UNSC",
+      "explanation_hi": "N.O.R.M.S. का विस्तार ‘New Orientation for a Reformed Multilateral System’ है। यह संयुक्त राष्ट्र सुरक्षा परिषद में भारत की 2021–22 अवधि की व्यापक प्राथमिकता को व्यक्त करता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q066",
+      "concept_id": "",
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "भारत के अंतरराष्ट्रीय संबंध",
+      "canonical_subtopic": "सिंधु जल संधि",
+      "question_number": 66,
+      "question_text_hi": "सिंधु जल संधि, 1960 पर निम्नलिखित में से किन व्यक्तियों ने हस्ताक्षर किए थे?",
+      "question_text_en": "Who of the following signed the Indus Waters Treaty, 1960?",
+      "original_question_text_en": "Who of the following signed the Indus Waters Treaty, 1960?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जवाहरलाल नेहरू — मोहम्मद अयूब खान"
+        },
+        {
+          "key": "2",
+          "text": "एस. राधाकृष्णन — मोहम्मद अयूब खान"
+        },
+        {
+          "key": "3",
+          "text": "वी.के. कृष्ण मेनन — मोहम्मद अली"
+        },
+        {
+          "key": "4",
+          "text": "जवाहरलाल नेहरू — हुसैन शहीद सुहरावर्दी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jawaharlal Nehru — Mohammad Ayub Khan"
+        },
+        {
+          "key": "2",
+          "text": "S. Radhakrishnan — Mohammad Ayub Khan"
+        },
+        {
+          "key": "3",
+          "text": "V.K. Krishna Menon — Mohammad Ali"
+        },
+        {
+          "key": "4",
+          "text": "Jawaharlal Nehru — Huseyn Shaheed Suhrawardy"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — जवाहरलाल नेहरू — मोहम्मद अयूब खान",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 16,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 66",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 66, PDF पृष्ठ 16",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=16",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_INDUS_WATERS_TREATY",
+      "explanation_hi": "सिंधु जल संधि पर भारत की ओर से प्रधानमंत्री जवाहरलाल नेहरू और पाकिस्तान की ओर से राष्ट्रपति अयूब खान ने हस्ताक्षर किए थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q067",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
+      "question_number": 67,
+      "question_text_hi": "अरावली पर्वत शिखरों को ऊँचाई के अनुसार घटते क्रम में व्यवस्थित कीजिए: (A) गुरु शिखर (B) अचलगढ़ (C) कुंभलगढ़ (D) सेर (E) दिलवाड़ा।",
+      "question_text_en": "Arrange the following Aravalli mountain peaks in descending order according to their heights.",
+      "original_question_text_en": "Arrange the following Aravalli mountain peaks in descending order according to their heights.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A), (D), (E), (B), (C)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C), (D), (E)"
+        },
+        {
+          "key": "3",
+          "text": "(E), (D), (C), (B), (A)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (D), (B), (C), (E)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A), (D), (E), (B), (C)"
+        },
+        {
+          "key": "2",
+          "text": "(A), (B), (C), (D), (E)"
+        },
+        {
+          "key": "3",
+          "text": "(E), (D), (C), (B), (A)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (D), (B), (C), (E)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — (A), (D), (E), (B), (C)",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 67",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 67, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 बताती है। गुरु शिखर सबसे ऊँचा शिखर है; इसके बाद प्रश्न में दिए गए शिखरों का क्रम A-D-E-B-C है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q068",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rainfall",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "वर्षा",
+      "question_number": 68,
+      "question_text_hi": "राजस्थान के दक्षिण-पूर्वी पठारी भाग में औसत वार्षिक वर्षा कितनी होती है?",
+      "question_text_en": "What is the average annual rainfall in the south-east plateau region of Rajasthan?",
+      "original_question_text_en": "What is the average annual rainfall in the south-east plateau region of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "40 सेमी से 70 सेमी के मध्य"
+        },
+        {
+          "key": "2",
+          "text": "80 सेमी से 120 सेमी के मध्य"
+        },
+        {
+          "key": "3",
+          "text": "70 सेमी से 80 सेमी के मध्य"
+        },
+        {
+          "key": "4",
+          "text": "10 सेमी से 20 सेमी के मध्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Between 40 cm and 70 cm"
+        },
+        {
+          "key": "2",
+          "text": "Between 80 cm and 120 cm"
+        },
+        {
+          "key": "3",
+          "text": "Between 70 cm and 80 cm"
+        },
+        {
+          "key": "4",
+          "text": "Between 10 cm and 20 cm"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 80 सेमी से 120 सेमी के मध्य",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 68",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 68, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। राजस्थान के दक्षिण-पूर्वी पठारी भाग में अपेक्षाकृत अधिक वर्षा होती है; दिए गए विकल्पों में 80–120 सेमी का वर्ग सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q069",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_number": 69,
+      "question_text_hi": "राजस्थान की मुख्य नदियों को उनकी सहायक नदियों से सुमेलित कीजिए: (i) चम्बल (ii) माही (iii) साबरमती (iv) बनास; (a) खारी, बांडी (b) सिवान, परवन (c) अनास, चाप (d) वाकल, हाथमती।",
+      "question_text_en": "Match the following rivers of Rajasthan with their tributaries.",
+      "original_question_text_en": "Match the following rivers of Rajasthan with their tributaries.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)"
+        },
+        {
+          "key": "2",
+          "text": "(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d)"
+        },
+        {
+          "key": "3",
+          "text": "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)"
+        },
+        {
+          "key": "4",
+          "text": "(i)-(c), (ii)-(d), (iii)-(a), (iv)-(b)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)"
+        },
+        {
+          "key": "2",
+          "text": "(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d)"
+        },
+        {
+          "key": "3",
+          "text": "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)"
+        },
+        {
+          "key": "4",
+          "text": "(i)-(c), (ii)-(d), (iii)-(a), (iv)-(b)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चम्बल—सिवान/परवन; माही—अनास/चाप; साबरमती—वाकल/हाथमती; बनास—खारी/बांडी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 69",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 69, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "सही मिलान विकल्प 1 है। इसमें प्रत्येक मुख्य नदी के साथ प्रश्न में दी गई उसकी सहायक नदियों का युग्म जोड़ा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q070",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_tribes_and_distribution",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनजातियाँ एवं वितरण",
+      "question_number": 70,
+      "question_text_hi": "2011 की जनगणना के अनुसार राजस्थान की कुल जनजातीय जनसंख्या में 90% से अधिक किस समूह की जनजातियाँ सम्मिलित हैं?",
+      "question_text_en": "As per Census 2011, more than 90% of the total tribal population of Rajasthan comprises which groups?",
+      "original_question_text_en": "As per Census 2011, more than 90% of the total tribal population of Rajasthan comprises which groups?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मीणा तथा गरासिया"
+        },
+        {
+          "key": "2",
+          "text": "मीणा तथा भील"
+        },
+        {
+          "key": "3",
+          "text": "भील तथा सहरिया"
+        },
+        {
+          "key": "4",
+          "text": "मीणा तथा सहरिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Meena and Garasia"
+        },
+        {
+          "key": "2",
+          "text": "Meena and Bhil"
+        },
+        {
+          "key": "3",
+          "text": "Bhil and Saharia"
+        },
+        {
+          "key": "4",
+          "text": "Meena and Saharia"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मीणा तथा भील",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_14_TO_17_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 17,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 70",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 70, PDF पृष्ठ 17",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=17",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "explanation_hi": "राजस्थान की अनुसूचित जनजातियों में भील और मीणा समुदायों की जनसंख्या का हिस्सा सबसे अधिक है; दोनों मिलकर कुल जनजातीय जनसंख्या के 90% से अधिक हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    }
+  ]
+}
