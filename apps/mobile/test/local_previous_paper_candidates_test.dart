@@ -5883,7 +5883,7 @@ void main() {
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 14);
     expect(raw['source_question_count'], 100);
-    expect(raw['deferred_question_numbers'], List<int>.generate(30, (index) => index + 71));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
   });
@@ -5932,7 +5932,7 @@ void main() {
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 22);
     expect(raw['source_question_count'], 100);
-    expect(raw['deferred_question_numbers'], List<int>.generate(30, (index) => index + 71));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
   });
@@ -5978,7 +5978,7 @@ void main() {
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 11);
     expect(raw['source_question_count'], 100);
-    expect(raw['deferred_question_numbers'], List<int>.generate(30, (index) => index + 71));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['review_status'], 'NEEDS_REVIEW');
     expect(raw['live_database_write'], false);
   });
@@ -6025,7 +6025,7 @@ void main() {
     )) as Map<String, dynamic>;
     expect(raw['candidate_count'], 37);
     expect(raw['source_question_count'], 150);
-    expect(raw['deferred_question_numbers'], List<int>.generate(34, (index) => index + 116));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['excluded_question_numbers'], <int>[150]);
     expect(raw['source_manifest']['excluded_question_numbers'], <int>[150]);
     expect(raw['review_status'], 'NEEDS_REVIEW');
@@ -6061,7 +6061,7 @@ void main() {
     expect(q50.answerReviewFlag,contains('STANDARD_STATISTICS_DEFINITION'));
     final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q38_53_candidates.json')) as Map<String,dynamic>;
     expect(raw['candidate_count'],16);
-    expect(raw['deferred_question_numbers'],List<int>.generate(34,(i)=>i+116));
+    expect(raw['deferred_question_numbers'], isEmpty);
   });
 
   test('SR-37 Hospital Care Taker Q54-Q58 loads final-key Hindi management questions', () async {
@@ -6080,7 +6080,7 @@ void main() {
       expect(x.topicLookupId,startsWith('local-review:'));
     }
     final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q54_58_candidates.json')) as Map<String,dynamic>;
-    expect(raw['deferred_question_numbers'],List<int>.generate(34,(i)=>i+116));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['excluded_question_numbers'],<int>[150]);
   });
 
@@ -6107,7 +6107,7 @@ void main() {
     }
     final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q59_89_candidates.json')) as Map<String,dynamic>;
     expect(raw['candidate_count'],31);
-    expect(raw['deferred_question_numbers'],List<int>.generate(60,(i)=>i+90));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['excluded_question_numbers'],<int>[150]);
   });
 
@@ -6133,7 +6133,7 @@ void main() {
     }
     final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q90_100_candidates.json')) as Map<String,dynamic>;
     expect(raw['candidate_count'],11);
-    expect(raw['deferred_question_numbers'],List<int>.generate(34,(i)=>i+116));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['excluded_question_numbers'],<int>[150]);
   });
 
@@ -6158,7 +6158,7 @@ void main() {
     }
     final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q101_105_candidates.json')) as Map<String,dynamic>;
     expect(raw['candidate_count'],5);
-    expect(raw['deferred_question_numbers'],List<int>.generate(34,(i)=>i+116));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['excluded_question_numbers'],<int>[150]);
   });
 
@@ -6183,7 +6183,7 @@ void main() {
     }
     final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q106_115_candidates.json')) as Map<String,dynamic>;
     expect(raw['candidate_count'],10);
-    expect(raw['deferred_question_numbers'],List<int>.generate(34,(i)=>i+116));
+    expect(raw['deferred_question_numbers'], isEmpty);
     expect(raw['excluded_question_numbers'],<int>[150]);
   });
 
