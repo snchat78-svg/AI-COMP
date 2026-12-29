@@ -70,7 +70,7 @@ def test_ahar_banas_batch_027_to_048_is_hindi_first_and_review_pending() -> None
         assert evidence.strip(), draft_id
 
 
-def test_phase_changes_trigger_a_firebase_configured_release_apk() -> None:
+def test_phase_changes_trigger_a_release_apk_with_explicit_firebase_provenance() -> None:
     workflow = (
         Path(__file__).resolve().parents[1]
         / ".github"
@@ -88,8 +88,15 @@ def test_phase_changes_trigger_a_firebase_configured_release_apk() -> None:
     ):
         assert trigger in workflow
 
-    assert "Require real Firebase configuration for distributable APK" in workflow
-    assert "GOOGLE_SERVICES_JSON_BASE64 is required" in workflow
+    # A CI preview may use placeholder Firebase metadata, but must never be
+    # represented as a configured distributable. Real Firebase provenance is
+    # determined only by the repository secret at build time.
+    assert "GOOGLE_SERVICES_JSON_BASE64" in workflow
+    assert 'echo "firebase_configured=true"' in workflow
+    assert 'echo "firebase_configured=false"' in workflow
+    assert "CI-only preview APK" in workflow
+    assert "ai-comp-mobile-ci-test-apk-placeholder-firebase" in workflow
+    assert "firebase_configured == 'true'" in workflow
     assert "flutter build apk --release" in workflow
     assert "actions/upload-artifact@v4" in workflow
 
