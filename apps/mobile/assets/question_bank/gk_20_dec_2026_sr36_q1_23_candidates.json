@@ -36,20 +36,6 @@
     23
   ],
   "deferred_question_numbers": [
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
     71,
     72,
     73,
@@ -1950,5 +1936,5 @@
       ]
     }
   ],
-  "note": " After subsequent source-order imports, Q24-Q56 are now candidate records; remaining deferred segment begins at Q57."
+  "note": " After subsequent source-order imports, Q24-Q56 are now candidate records; remaining deferred segment begins at Q57. SR-36 Q57-Q70 have now been imported in a following batch; deferred question range now begins at Q71."
 }
