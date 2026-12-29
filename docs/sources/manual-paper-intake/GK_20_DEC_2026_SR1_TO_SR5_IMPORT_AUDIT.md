@@ -10,8 +10,8 @@
 |---|---|---:|---:|---:|
 | SR-1 | RPSC Assistant Statistical Officer (Economics & Statistics), Exam 2024; Paper 39 / SOA-25 | 100 | 99 (Q52 deleted) | **99 / 99 active** |
 | SR-2 | RPSC Veterinary Officer (Animal Husbandry), Exam 2025; Paper 06 / OAV-26 | 150 | 149 active (Q25 deleted) | 149 raw OCR review records visible; options/key matching pending |
-| SR-3 | RPSC Lecturer (Ayush), Shalakya Tantra, 2025 | 150 | 150 | 40 (Q1-Q40 GK) |
-| SR-4 | RPSC Lecturer (Ayush), Swasthvritta, 2025 | 150 source records | 149 (Q139 deleted) | 40 (Q1-Q40 GK) |
+| SR-3 | RPSC Lecturer (Ayush), Shalakya Tantra, 2025 | 150 | 150 | 150 (Q1-Q40 GK + Q41-Q150 subject review) |
+| SR-4 | RPSC Lecturer (Ayush), Swasthvritta, 2025 | 150 source records | 149 (Q139 deleted) | 149 (Q1-Q40 GK + Q41-Q150 subject review, less Q139) |
 | SR-5 | Source PDF absent from current main source tree | — | unknown | 0 |
 
 Source PDF files currently present for SR-1–SR-4 are in docs/sources/. No SR-5 PDF or SR-5 candidate inventory was found in the current main tree. The structured SR-1–SR-4 inventory and hashes are in GK_20_DEC_2026_SR1_TO_SR4_CANDIDATES.json.
@@ -55,12 +55,14 @@ No SR-5 PDF is present in the current main source tree. Do not infer its paper i
 
 ## Exact next work
 
-1. Continue with SR-2 Q1-Q10: visually inspect the source page images, segment four printed options, translate into Hindi, and map the final-key answer by answer content rather than reusing the provisional letter/option index. Keep pending status wherever the answer cannot be matched unambiguously.
-2. Continue SR-2 in strict question order through Q150 and update the candidate asset, loader, tests and per-question tracker.
-3. Then continue SR-3 Q41-Q150 and SR-4 Q41-Q150 (excluding deleted Q139), each with technical explanations and canonical subject/topic/subtopic.
-4. SR-5 is blocked until its actual PDF appears in docs/sources.
+1. SR-2: continue in question order Q1-Q150. For each active question, inspect the original page, split the four printed options, translate into Hindi, reconcile the semantic answer against the RPSC final key (not the provisional position), write a fact-specific Hindi explanation, and map to a canonical subject/topic/subtopic. Keep Q25 excluded.
+2. SR-3: complete technical explanations, repair OCR Hindi, inspect the original page for each question Q41-Q150 and replace temporary group mapping with the right permanent Shalakya Tantra subtopic. The RPSC final-key option is present but still needs subject-expert review.
+3. SR-4: complete the same review for Q41-Q150, explicitly excluding deleted Q139. Q104 needs a reviewed Hindi transcription of the question and its options.
+4. Obtain and verify the actual SR-5 PDF before creating any candidate rows; the current repository does not contain that source.
+5. Continue SR-21 Q21-Q100 sequentially after these current candidate-import fixes, following its 100-row tracker and existing model-key caveat.
+6. Continue all remaining SR-1–SR-35 tracker backlogs in source order. Preserve separate paper appearances, exclude official deletions, log unreadable questions instead of guessing, and keep all rows review-only until source/answer/explanation/topic gates pass.
 
-**Do not redo SR-1 Q1-Q100, SR-3 Q1-Q40 or SR-4 Q1-Q40. Do not claim the full SR-1–SR-5 series is complete.**
+**Do not redo SR-1 Q1-Q100, SR-3/SR-4 Q1-Q40, SR-2 candidate insertion, or the newly inserted SR-3/SR-4 Q41+ candidate rows. The full SR-1–SR-35 content project is not complete.**
 
 
 ## 29 December 2026 — APK review-lane content import and one-liner fallback
