@@ -2098,35 +2098,43 @@
       "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
       "canonical_subtopic": "सामान्य अध्ययन — अन्य",
       "question_number": 57,
-      "question_text_hi": "संयुक्त राष्ट्र संघ के चार्टर के अनुच्छेद 1 में वर्णित उद्देश्यों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
-      "question_text_en": "With reference to the objectives mentioned in Article 1 of the Charter of the United Nations, consider the following statements:",
-      "original_question_text_en": "With reference to the objectives mentioned in Article 1 of the Charter of the United Nations, consider the following statements:",
+      "question_text_hi": "संयुक्त राष्ट्र संघ के चार्टर के अनुच्छेद 1 में वर्णित उद्देश्यों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n\nI. अंतरराष्ट्रीय शांति व सुरक्षा बनाए रखना।\nII. समान अधिकार और लोगों के आत्म-निर्णय के सिद्धांत के सम्मान के आधार पर विभिन्न राष्ट्रों के बीच मैत्रीपूर्ण संबंध विकसित करना।\nIII. इसके सभी सदस्य सार्वभौम एवं समान हैं।",
+      "question_text_en": "With reference to the objectives mentioned in Article 1 of the Charter of the United Nations, consider the following statements:\n\nI. To maintain international peace and security.\nII. To develop friendly relations among nations based on respect for the principle of equal rights and self-determination of peoples.\nIII. All its members are sovereign and equal.",
+      "original_question_text_en": "With reference to the objectives mentioned in Article 1 of the Charter of the United Nations, consider the following statements:\n\nI. To maintain international peace and security.\nII. To develop friendly relations among nations based on respect for the principle of equal rights and self-determination of peoples.\nIII. All its members are sovereign and equal.",
       "options_hi": [
         {
           "key": "1",
-          "text": "I. अंतरराष्ट्रीय शांति व सुरक्षा बनाए रखना।"
+          "text": "केवल I सत्य है।"
         },
         {
           "key": "2",
-          "text": "II. समान अधिकार और लोगों के आत्म-निर्णय के सिद्धांत के सम्मान के आधार पर विभिन्न राष्ट्रों के बीच मैत्रीपूर्ण संबंध विकसित करना।"
+          "text": "I तथा II दोनों सत्य हैं।"
         },
         {
           "key": "3",
-          "text": "III. इसके सभी सदस्य सार्वभौम एवं समान हैं।"
+          "text": "I तथा III दोनों सत्य हैं।"
+        },
+        {
+          "key": "4",
+          "text": "I, II तथा III सभी सत्य हैं।"
         }
       ],
       "options_en": [
         {
           "key": "1",
-          "text": "I. To maintain international peace and security."
+          "text": "Only I is true."
         },
         {
           "key": "2",
-          "text": "II. To develop friendly relations among nations based on respect for the principle of equal rights and self-determination of peoples."
+          "text": "I and II both are true."
         },
         {
           "key": "3",
-          "text": "III. All its members are sovereign and equal."
+          "text": "I and III both are true."
+        },
+        {
+          "key": "4",
+          "text": "I, II and III are all true."
         }
       ],
       "model_key_option_number": 2,
@@ -2170,43 +2178,43 @@
       "canonical_topic": "समसामयिक घटनाएँ एवं विविध",
       "canonical_subtopic": "सामान्य अध्ययन — अन्य",
       "question_number": 58,
-      "question_text_hi": "संयुक्त राष्ट्र संघ के चार्टर के संबंध में सूची-I का सूची-II से मिलान कीजिए और दिए गए कूट में से सही उत्तर का चयन कीजिए:",
-      "question_text_en": "Match List-I with List-II with respect to the Charter of the United Nations and select the correct answer using the codes given below:",
-      "original_question_text_en": "Match List-I with List-II with respect to the Charter of the United Nations and select the correct answer using the codes given below:",
+      "question_text_hi": "संयुक्त राष्ट्र संघ के चार्टर के संबंध में सूची-I का सूची-II से मेल कीजिए और दिए गए कूट में से सही उत्तर का चयन कीजिए:\n\nसूची-I (विषय)\nA. सुरक्षा परिषद\nB. सदस्यता\nC. विवादों का शांतिपूर्ण निपटारा\nD. आर्थिक एवं सामाजिक परिषद\n\nसूची-II (अध्याय)\n(i) अध्याय-10\n(ii) अध्याय-5\n(iii) अध्याय-6\n(iv) अध्याय-2",
+      "question_text_en": "Match List-I with List-II with respect to the Charter of the United Nations and select the correct answer using the codes given below:\n\nList-I (Subject)\nA. The Security Council\nB. Membership\nC. Pacific Settlement of Disputes\nD. The Economic and Social Council\n\nList-II (Chapter)\n(i) Chapter-10\n(ii) Chapter-5\n(iii) Chapter-6\n(iv) Chapter-2",
+      "original_question_text_en": "Match List-I with List-II with respect to the Charter of the United Nations and select the correct answer using the codes given below:\n\nList-I (Subject)\nA. The Security Council\nB. Membership\nC. Pacific Settlement of Disputes\nD. The Economic and Social Council\n\nList-II (Chapter)\n(i) Chapter-10\n(ii) Chapter-5\n(iii) Chapter-6\n(iv) Chapter-2",
       "options_hi": [
         {
           "key": "1",
-          "text": "सूची-I (विषय): A. सुरक्षा परिषद; B. सदस्यता; C. विवादों का शांतिपूर्ण निपटारा; D. आर्थिक एवं सामाजिक परिषद।"
+          "text": "A(ii), B(iv), C(iii), D(i)"
         },
         {
           "key": "2",
-          "text": "सूची-II (अध्याय): (i) अध्याय 10; (ii) अध्याय 5; (iii) अध्याय 6; (iv) अध्याय 2।"
+          "text": "A(iii), B(iv), C(ii), D(i)"
         },
         {
           "key": "3",
-          "text": "कूट: (1) A(ii), B(iv), C(iii), D(i)"
+          "text": "A(iv), B(ii), C(i), D(iii)"
         },
         {
           "key": "4",
-          "text": "(2) A(iii), B(iv), C(ii), D(i); (3) A(iv), B(ii), C(i), D(iii); (4) A(ii), B(iv), C(i), D(iii)"
+          "text": "A(ii), B(iv), C(i), D(iii)"
         }
       ],
       "options_en": [
         {
           "key": "1",
-          "text": "List-I (Subject): A. The Security Council; B. Membership; C. Pacific Settlement of Disputes; D. The Economic and Social Council."
+          "text": "A(ii), B(iv), C(iii), D(i)"
         },
         {
           "key": "2",
-          "text": "List-II (Chapter): (i) Chapter 10; (ii) Chapter 5; (iii) Chapter 6; (iv) Chapter 2."
+          "text": "A(iii), B(iv), C(ii), D(i)"
         },
         {
           "key": "3",
-          "text": "Codes: (1) A(ii), B(iv), C(iii), D(i)"
+          "text": "A(iv), B(ii), C(i), D(iii)"
         },
         {
           "key": "4",
-          "text": "(2) A(iii), B(iv), C(ii), D(i); (3) A(iv), B(ii), C(i), D(iii); (4) A(ii), B(iv), C(i), D(iii)"
+          "text": "A(ii), B(iv), C(i), D(iii)"
         }
       ],
       "model_key_option_number": 1,
