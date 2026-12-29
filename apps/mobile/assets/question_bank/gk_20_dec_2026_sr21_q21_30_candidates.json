@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "source_id": "SR-21",
+  "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+  "source_pdf": "docs/sources/21. gk.pdf",
+  "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+  "candidate_count": 6,
+  "expected_question_numbers": [
+    22,
+    23,
+    25,
+    27,
+    29,
+    30
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "held_or_skipped_questions": [
+    {
+      "question_number": 21,
+      "pdf_page": 5,
+      "status": "HOLD_ANSWER_KEY_CONFLICT",
+      "reason": "RPSC model key says Pur-Banera, while the Rajasthan Department of Mines & Geology lists Pur-Banera as an iron-ore deposit. Hold until original paper/key conflict is independently resolved; do not assert an answer."
+    },
+    {
+      "question_number": 24,
+      "pdf_page": 6,
+      "status": "SKIPPED_OCR_OPTIONS_AMBIGUOUS",
+      "reason": "Mountain-peak matching pair and option-code sequence are corrupted in OCR; original page image is required."
+    },
+    {
+      "question_number": 26,
+      "pdf_page": 6,
+      "status": "SKIPPED_OCR_OPTIONS_INCOMPLETE",
+      "reason": "Industry/location matching option is incomplete in OCR; do not reconstruct the missing content."
+    },
+    {
+      "question_number": 28,
+      "pdf_page": 7,
+      "status": "SKIPPED_OCR_MATCH_LIST_AMBIGUOUS",
+      "reason": "Irrigation project/location matching and coded options are corrupted in OCR; original page image is required."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q022",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_river_basin_classification",
+      "related_concept_ids": [
+        "catalog.rajasthan_geography_rivers_and_drainage_luni_river"
+      ],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "अपवाह बेसिन एवं नदी वर्गीकरण",
+      "question_number": 22,
+      "pdf_page": 5,
+      "question_text_hi": "निम्नलिखित कथनों पर विचार कीजिए तथा नीचे दिए गए कूट का उपयोग करके सही उत्तर का चयन कीजिए—\n(A) काला भरा डूंगर, लूणी बेसिन की पश्चिमी सीमा बनाता है।\n(B) सालासर, जस्सूसर और मलसीसर शेखावाटी प्रदेश में स्थित हैं।\n(C) हनुमानगढ़ के निकट घग्घर नदी का तल ‘नाली’ कहलाता है।",
+      "original_question_text_en": "Consider the following statements and select the correct answer using the code given below — (A) Kalabhara Dungar forms the western boundary of Luni Basin. (B) Salisar, Jassusar and Malsisar are located in Shekhawati region. (C) The Ghaggar river bed near Hanumangarh is known as ‘Nali’.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (B) और (C) सही हैं।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (A) और (C) सही हैं।"
+        },
+        {
+          "key": "3",
+          "text": "केवल (C) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (A) सही है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (B) and (C) are correct."
+        },
+        {
+          "key": "2",
+          "text": "Only (A) and (C) are correct."
+        },
+        {
+          "key": "3",
+          "text": "Only (C) is correct."
+        },
+        {
+          "key": "4",
+          "text": "Only (A) is correct."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल (B) और (C) सही हैं।",
+      "explanation_hi": "RPSC की मॉडल उत्तर-कुंजी में विकल्प 1 दिया गया है। इस विकल्प के अनुसार शेखावाटी क्षेत्र वाला कथन (B) तथा हनुमानगढ़ के निकट घग्घर नदी-पथ को ‘नाली’ कहने वाला कथन (C) सही हैं; कथन (A) सही नहीं माना गया है। नदी-बेसिन की सीमा वाले कथन का स्वतंत्र मानचित्र-आधारित मिलान बाकी है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; INDEPENDENT_GEOGRAPHY_AND_MAP_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 22, PDF पृष्ठ 5",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 22; PDF पृष्ठ 5; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=5",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; OFFICIAL_OR_SECONDARY_FACT_CHECK_WHERE_NOTED",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q023",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 23,
+      "pdf_page": 6,
+      "question_text_hi": "निम्नलिखित में से राजस्थान का कौनसा जिला अवनालिका अपरदन से सर्वाधिक ग्रसित है?",
+      "original_question_text_en": "Among the following, which district of Rajasthan is highly suffering from gully erosion?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "झालावाड़"
+        },
+        {
+          "key": "2",
+          "text": "दौसा"
+        },
+        {
+          "key": "3",
+          "text": "टोंक"
+        },
+        {
+          "key": "4",
+          "text": "करौली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jhalawar"
+        },
+        {
+          "key": "2",
+          "text": "Dausa"
+        },
+        {
+          "key": "3",
+          "text": "Tonk"
+        },
+        {
+          "key": "4",
+          "text": "Karauli"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — करौली।",
+      "explanation_hi": "अवनालिका अपरदन में बहता सतही जल मिट्टी को काटकर गहरी नालियाँ बना देता है। RPSC की उपलब्ध मॉडल उत्तर-कुंजी इस प्रश्न के लिए करौली (विकल्प 4) बताती है। क्षेत्रीय स्थलाकृति तथा मूल प्रश्न-पृष्ठ का स्वतंत्र मिलान अभी लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; INDEPENDENT_GEOGRAPHY_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 23, PDF पृष्ठ 6",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 23; PDF पृष्ठ 6; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=6",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; OFFICIAL_OR_SECONDARY_FACT_CHECK_WHERE_NOTED",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q025",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "related_concept_ids": [
+        "catalog.indian_geography_population"
+      ],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "question_number": 25,
+      "pdf_page": 6,
+      "question_text_hi": "2011 की जनगणना के अनुसार, निम्न में से किस जिला समूह में महिला साक्षरता 40% से कम है?",
+      "original_question_text_en": "Which of the following district groups has female literacy less than 40% as per 2011 Census?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बाड़मेर — प्रतापगढ़ — सिरोही"
+        },
+        {
+          "key": "2",
+          "text": "बाँसवाड़ा — डूंगरपुर — जालौर"
+        },
+        {
+          "key": "3",
+          "text": "जैसलमेर — जालौर — सिरोही"
+        },
+        {
+          "key": "4",
+          "text": "जैसलमेर — जालौर — डूंगरपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Barmer — Pratapgarh — Sirohi"
+        },
+        {
+          "key": "2",
+          "text": "Banswara — Dungarpur — Jalore"
+        },
+        {
+          "key": "3",
+          "text": "Jaisalmer — Jalore — Sirohi"
+        },
+        {
+          "key": "4",
+          "text": "Jaisalmer — Jalore — Dungarpur"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जैसलमेर, जालौर और सिरोही।",
+      "explanation_hi": "राजस्थान सरकार के Census 2011 जिला-वार आँकड़ों में जैसलमेर की महिला साक्षरता 39.71%, जालौर की 38.47% और सिरोही की 39.73% दर्ज है। तीनों 40% से कम हैं, इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_CENSUS_TABLE_CROSSCHECKED; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; CENSUS_2011_OFFICIAL_TABLE_CHECKED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 25, PDF पृष्ठ 6",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 25; PDF पृष्ठ 6; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=6",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; OFFICIAL_OR_SECONDARY_FACT_CHECK_WHERE_NOTED",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q027",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_rajasthan_state_environment_policy",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राजस्थान राज्य पर्यावरण नीति",
+      "question_number": 27,
+      "pdf_page": 6,
+      "question_text_hi": "राजस्थान सरकार ने ‘स्टेट वेटलैण्ड अथॉरिटी’ की स्थापना हेतु अधिसूचना किस वर्ष में जारी की थी?",
+      "original_question_text_en": "In which year did the Rajasthan Government issue notification for the ‘State Wetland Authority’ to be set up?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2017"
+        },
+        {
+          "key": "2",
+          "text": "2019"
+        },
+        {
+          "key": "3",
+          "text": "2016"
+        },
+        {
+          "key": "4",
+          "text": "2018"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2017"
+        },
+        {
+          "key": "2",
+          "text": "2019"
+        },
+        {
+          "key": "3",
+          "text": "2016"
+        },
+        {
+          "key": "4",
+          "text": "2018"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 2018।",
+      "explanation_hi": "राजस्थान पर्यावरण विभाग की अधिसूचना सूची में राज्य वेटलैण्ड प्राधिकरण से संबंधित 10 अप्रैल 2018 की अधिसूचना दर्ज है। विभाग की सूची में 27 नवम्बर 2019 की बाद की ‘Constitution’ अधिसूचना भी अलग से है। प्रश्न प्रारंभिक अधिसूचना का वर्ष पूछता है, इसलिए मॉडल-कुंजी का विकल्प 4 (2018) है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_ENVIRONMENT_NOTIFICATION_DATE_CROSSCHECKED; INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; OFFICIAL_ENVIRONMENT_NOTIFICATION_LIST_CHECKED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 27, PDF पृष्ठ 6",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 27; PDF पृष्ठ 6; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=6",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; OFFICIAL_OR_SECONDARY_FACT_CHECK_WHERE_NOTED",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q029",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_major_crops",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "प्रमुख फसलें",
+      "question_number": 29,
+      "pdf_page": 7,
+      "question_text_hi": "निम्नलिखित में से कौनसा राजस्थान में सरसों का प्रमुख उत्पादक क्षेत्र नहीं है?",
+      "original_question_text_en": "Which among the following is not a prominent mustard producing area of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "दक्षिणी क्षेत्र"
+        },
+        {
+          "key": "2",
+          "text": "उत्तर-पूर्वी क्षेत्र"
+        },
+        {
+          "key": "3",
+          "text": "पूर्वी क्षेत्र"
+        },
+        {
+          "key": "4",
+          "text": "उत्तरी क्षेत्र"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Southern Region"
+        },
+        {
+          "key": "2",
+          "text": "North-Eastern Region"
+        },
+        {
+          "key": "3",
+          "text": "Eastern Region"
+        },
+        {
+          "key": "4",
+          "text": "Northern Region"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — दक्षिणी क्षेत्र।",
+      "explanation_hi": "राजस्थान में सरसों की प्रमुख खेती के क्षेत्र सामान्यतः उत्तरी, उत्तर-पूर्वी और पूर्वी कृषि पट्टियों से जुड़े हैं। इस प्रश्न की RPSC मॉडल उत्तर-कुंजी दक्षिणी क्षेत्र (विकल्प 1) को प्रमुख उत्पादक क्षेत्र नहीं बताती। जिला/क्षेत्रवार कृषि उत्पादन आँकड़ों से स्वतंत्र मिलान अभी बाकी है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; AGRICULTURE_DATA_INDEPENDENT_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 29, PDF पृष्ठ 7",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 29; PDF पृष्ठ 7; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=7",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; OFFICIAL_OR_SECONDARY_FACT_CHECK_WHERE_NOTED",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q030",
+      "concept_id": "catalog.rajasthan_geography_rivers_and_drainage_mahi_river",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "माही नदी",
+      "question_number": 30,
+      "pdf_page": 7,
+      "question_text_hi": "मोरन, चाप और इराऊ सहायक नदियाँ हैं —",
+      "original_question_text_en": "Moran, Chap and Erau are the tributaries of —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साबरमती नदी"
+        },
+        {
+          "key": "2",
+          "text": "माही नदी"
+        },
+        {
+          "key": "3",
+          "text": "बनास नदी"
+        },
+        {
+          "key": "4",
+          "text": "काली सिंध नदी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sabarmati River"
+        },
+        {
+          "key": "2",
+          "text": "Mahi River"
+        },
+        {
+          "key": "3",
+          "text": "Banas River"
+        },
+        {
+          "key": "4",
+          "text": "Kali Sindh River"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — माही नदी।",
+      "explanation_hi": "मोरन, चाप और एरू/इराऊ को माही नदी तंत्र की सहायक नदियों में गिना गया है। माही दक्षिणी राजस्थान के वागड़ क्षेत्र का प्रमुख नदी तंत्र है। मूल पुस्तिका में नदी-नाम की वर्तनी तथा मॉडल-कुंजी का अंतिम मिलान अभी लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; RIVER_NAME_SPELLING_AND_SOURCE_PAGE_CHECK_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 30, PDF पृष्ठ 7",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 30; PDF पृष्ठ 7; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=7",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; OFFICIAL_OR_SECONDARY_FACT_CHECK_WHERE_NOTED",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    }
+  ]
+}

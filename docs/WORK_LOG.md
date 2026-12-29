@@ -1769,3 +1769,17 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 3. Finish SR-3 Q41-Q150 and SR-4 Q41-Q150 except Q139: subject-expert fact-check, create question-specific Hindi explanations, repair Hindi OCR where needed, perform original-page visual QA, map to permanent topic/subtopic IDs and add targeted tests.
 4. Obtain the actual SR-5 PDF before creating its questions.
 5. Continue from exact trackers for SR-21 Q21-Q100 and remaining SR-1..SR-35 backlog; avoid repeating already-added appearances.
+
+## 2026-12-29 — SR-21 Q21–Q30 source-order batch
+
+- Exact starting main HEAD: `f921390373357f29222ecd0a76c7f5b92dc8eb99`.
+- Added six review-only candidates in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr21_q21_30_candidates.json`: Q22, Q23, Q25, Q27, Q29 and Q30. Each has four Hindi/English options, a source-page reference, an existing canonical concept, an RPSC model-key option and a Hindi explanation draft.
+- Q21 is held because its RPSC model-key option conflicts with the Rajasthan Department of Mines & Geology listing Pur-Banera as an iron-ore deposit. Q24/Q26/Q28 are skipped because OCR damaged their option/match-list text. The tracker records the exact reason and PDF page for each.
+- Updated loader, pubspec, aggregate test (3,466 expected records), SR-21-specific regression, tracker, SR19–SR25 audit and WORK_LOG. All six added records remain NEEDS_REVIEW and no-live-write.
+- SR-21 candidate count is now 26 (Q1–Q20 plus six Q21–Q30); Q31–Q100 are the next pending paper segment.
+
+**Exact next actions**
+1. Verify Flutter analysis, full unit/widget tests and fresh APK build for this batch; correct only evidenced failures.
+2. Process SR-21 Q31–Q40 sequentially, preserving page locators, answer-key caveats and unreadable skips; then continue Q41–Q100.
+3. Finish explanation and canonical subtopic reviews for SR-2, SR-3 and SR-4. SR-5 remains blocked until the actual PDF is provided.
+4. Verify exact APK artifact name/size/SHA and full mobile-test result before calling the build successful.

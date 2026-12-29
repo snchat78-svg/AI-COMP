@@ -88,3 +88,12 @@ The page-wise extraction workflow [#51577217771](https://github.com/snchat78-svg
 - Supporting references used for the explanation drafts include: Rajasthan Tourism Ranakpur Temple page; Rajasthan Board Class X History & Culture; VMOU Rajasthan history / journalism material; RajRAS/Rajasthan Gyan subject notes; Rajasthan Tourism Policy 2020; IGNOU Ek Bharat Shreshtha Bharat Rajasthan section; and RISE Civil Services exact-paper key. The RPSC official model key remains the answer-option source.
 
 **Exact next action:** process **SR-21 Q21-Q30** sequentially from source PDF p.5 onward. Visually verify stems/four options/page locators, cross-check official model-key options, research answer/explanation facts, add canonical subject/topic/subtopic mappings, then synchronize asset, loader, tracker, tests and QA log. Do not redo Q1-Q20 or promote candidates.
+
+
+## SR-21 Batch D — Q21–Q30 reviewed; six candidates added — 2026-12-29
+
+- Added six readable review candidates Q22, Q23, Q25, Q27, Q29 and Q30 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr21_q21_30_candidates.json`. Each has Hindi/English stem/options, source page, canonical concept, RPSC official model-key option and a Hindi explanation draft. All remain NEEDS_REVIEW and candidate-only.
+- Q21 (PDF p.5) is **held**, not answered: the RPSC model-key option names Pur-Banera as the “not an iron-ore mining area”, but the Rajasthan Department of Mines & Geology lists Pur-Banera among iron-ore deposits. Resolve the source/key conflict before any answer is shown.
+- Q24 (p.6), Q26 (p.6) and Q28 (p.7) are explicitly skipped because OCR corrupted/incompletely extracted the mountain-peak match, industry-location options and irrigation-project matching/options. Do not reconstruct missing text.
+- The tracker now contains page, source, candidate/status, hold and skip details for every Q21–Q30 number. SR-21 has **26 app review candidates** (Q1–Q20 plus six Q21–Q30 entries); Q31–Q100 remain pending.
+- Aggregate offline Previous Paper loader expected total: **3,466**. The six new records are review-only; no live database write, VERIFIED promotion or Quiz admission. Original page-image verification and independent answer/explanation proofing remain pending.
