@@ -23,38 +23,7 @@
     33,
     34
   ],
-  "deferred_question_numbers": [
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100
-  ],
+  "deferred_question_numbers": [],
   "excluded_question_numbers": [],
   "skipped_question_numbers": [],
   "source_manifest": {
@@ -963,5 +932,5 @@
       ]
     }
   ],
-  "note": " SR-36 Q35-Q56 are now present in a subsequent candidate asset; remaining deferred segment begins at Q57. SR-36 Q57-Q70 have now been imported in a following batch; deferred question range now begins at Q71."
+  "note": " SR-36 Q35-Q56 are now present in a subsequent candidate asset; remaining deferred segment begins at Q57. SR-36 Q57-Q70 have now been imported in a following batch; deferred question range now begins at Q71. SR-36 Q1-Q100 are now represented across the four sequential review assets; no question number remains deferred in this paper. All candidates remain review-only."
 }
