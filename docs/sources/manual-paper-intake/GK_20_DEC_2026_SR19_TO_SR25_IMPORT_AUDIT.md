@@ -105,3 +105,11 @@ The page-wise extraction workflow [#51577217771](https://github.com/snchat78-svg
 - Q36 (PDF p.8) was skipped because OCR corrupted the forest-type features/options; no answer was guessed.
 - SR-21 app candidates now total **35** (Q1–Q20 + Q22/Q23/Q25/Q27/Q29/Q30 + Q31–Q35/Q37–Q40). Q21 remains held for source/key conflict; Q24/Q26/Q28/Q36 are skipped/held. Q41–Q100 remain pending.
 - Aggregate offline Previous Paper loader expected total: **3,475**. New questions remain NEEDS_REVIEW and local review-only, with no live database write.
+
+
+## SR-21 Batch F — Q41–Q50 reviewed — 2026-12-29
+
+- Added four source-mapped, bilingual review candidates Q41, Q42, Q43 and Q50 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr21_q41_50_candidates.json`; each has four Hindi/English options, PDF page, canonical concept, RPSC official model-key option and a Hindi explanation draft.
+- Q44–Q46, Q48 and Q49 remain pending page/option/key or answer-source verification. Q47 is explicitly held because the OCR/model-key reading appears inconsistent with Article 164(2), which makes the State Council of Ministers collectively responsible to the Legislative Assembly. These are not silently dropped.
+- SR-21 now has **39 app review candidates** (20 + 6 + 9 + 4); Q51–Q100 remain the next sequence, subject to existing paper tracker states. All imported records are NEEDS_REVIEW and candidate-only.
+- Aggregate offline Previous Paper loader expected total: **3,479**. No live DB write or VERIFIED/Quiz promotion.

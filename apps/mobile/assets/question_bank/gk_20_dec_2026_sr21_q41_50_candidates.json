@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "source_id": "SR-21",
+  "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+  "source_pdf": "docs/sources/21. gk.pdf",
+  "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+  "candidate_count": 4,
+  "expected_question_numbers": [
+    41,
+    42,
+    43,
+    50
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "pending_questions": [
+    {
+      "question_number": 44,
+      "pdf_page": 9,
+      "status": "PENDING_OCR_OPTION_DIGIT_REVIEW",
+      "reason": "Year digits/options in OCR are damaged; verify against page image before adding."
+    },
+    {
+      "question_number": 45,
+      "pdf_page": 10,
+      "status": "PENDING_STATEMENT_AND_OPTION_CODE_REVIEW",
+      "reason": "Lokayukta statement numbering/options are badly garbled; needs visual page verification."
+    },
+    {
+      "question_number": 46,
+      "pdf_page": 10,
+      "status": "PENDING_ASSEMBLY_SITTING_COUNT_REVIEW",
+      "reason": "OCR mismatch in Eighth Assembly sitting count and model-key mapping; verify printed page."
+    },
+    {
+      "question_number": 47,
+      "pdf_page": 10,
+      "status": "HOLD_MODEL_KEY_CONFLICT",
+      "reason": "OCR/model key appears inconsistent with Article 164(2) collective responsibility of the State Council of Ministers to the Legislative Assembly; hold pending source and key review."
+    },
+    {
+      "question_number": 48,
+      "pdf_page": 10,
+      "status": "PENDING_OPTION_KEY_REVIEW",
+      "reason": "Panel of Chairmen option order/value requires visual page verification."
+    },
+    {
+      "question_number": 49,
+      "pdf_page": 11,
+      "status": "PENDING_AUTHOR_SOURCE_VERIFICATION",
+      "reason": "Book-author answer requires a reliable independent bibliographic source."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q041",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_rajasthan_high_court",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राजस्थान उच्च न्यायालय एवं वाणिज्यिक न्यायालय",
+      "question_number": 41,
+      "pdf_page": 9,
+      "question_text_hi": "निम्नांकित कथनों पर विचार कीजिए—\n(I) राजस्थान में 4 वाणिज्यिक न्यायालय हैं।\n(II) जोधपुर एवं कोटा में दो वाणिज्यिक अपीलीय संभाग भी हैं।\nसही विकल्प का चयन कीजिए।",
+      "original_question_text_en": "Consider the following statements — (I) There are 4 Commercial Courts in Rajasthan. (II) There are two Commercial Appellate Divisions at Jodhpur and Kota. Choose the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "न तो (I) और न ही (II) सही है।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (I) सही है।"
+        },
+        {
+          "key": "3",
+          "text": "(I) और (II) दोनों सही हैं।"
+        },
+        {
+          "key": "4",
+          "text": "केवल (II) सही है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Neither (I) nor (II) is correct."
+        },
+        {
+          "key": "2",
+          "text": "Only (I) is correct."
+        },
+        {
+          "key": "3",
+          "text": "Both (I) and (II) are correct."
+        },
+        {
+          "key": "4",
+          "text": "Only (II) is correct."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — केवल कथन (II) सही है।",
+      "explanation_hi": "RPSC की उपलब्ध मॉडल उत्तर-कुंजी के अनुसार केवल कथन (II) सही है। अर्थात जोधपुर और कोटा में वाणिज्यिक अपीलीय संभाग बताए गए हैं; राज्य में वाणिज्यिक न्यायालयों की संख्या वाला कथन (I) मॉडल-कुंजी के अनुसार सही नहीं है। वर्तमान अधिसूचनाओं से स्वतंत्र मिलान लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; COMMERCIAL_COURT_NOTIFICATION_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 41, PDF पृष्ठ 9",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 41; PDF पृष्ठ 9; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=9",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q042",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_rti_and_citizen_services",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "प्रशासन एवं कानून",
+      "canonical_subtopic": "सूचना का अधिकार एवं नागरिक सेवाएँ — राजस्थान सम्पर्क",
+      "question_number": 42,
+      "pdf_page": 9,
+      "question_text_hi": "राजस्थान सम्पर्क पोर्टल पर परिवाद दर्ज कराते समय यदि परिवादी को संबंधित विभाग की जानकारी न हो, तो किस विभाग/कार्यालय को अंकित करना चाहिए?",
+      "original_question_text_en": "While filing a complaint on Rajasthan Sampark Portal, if the concerned department is not known to the complainant, which department/office should be referred to?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मुख्यमंत्री कार्यालय"
+        },
+        {
+          "key": "2",
+          "text": "कलेक्ट्रेट"
+        },
+        {
+          "key": "3",
+          "text": "कार्मिक विभाग"
+        },
+        {
+          "key": "4",
+          "text": "सामान्य प्रशासन विभाग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chief Minister’s Office"
+        },
+        {
+          "key": "2",
+          "text": "Collectorate"
+        },
+        {
+          "key": "3",
+          "text": "Department of Personnel"
+        },
+        {
+          "key": "4",
+          "text": "General Administration Department"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कलेक्ट्रेट।",
+      "explanation_hi": "प्रश्न में उस स्थिति के बारे में पूछा गया है जब परिवादी संबंधित विभाग नहीं पहचान पाता। RPSC की मॉडल उत्तर-कुंजी में ऐसे परिवाद के लिए कलेक्ट्रेट (विकल्प 2) अंकित करने का उत्तर दिया गया है। पोर्टल के वर्तमान संचालन-निर्देश से स्वतंत्र पुष्टि लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; CURRENT_PORTAL_INSTRUCTIONS_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 42, PDF पृष्ठ 9",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 42; PDF पृष्ठ 9; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=9",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q043",
+      "concept_id": "catalog.rajasthan_polity_and_administration_administration_and_law_district_administration",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "प्रशासन एवं कानून",
+      "canonical_subtopic": "जिला प्रशासन — नए जिलों का गठन",
+      "question_number": 43,
+      "pdf_page": 9,
+      "question_text_hi": "राजस्थान में नए जिलों के निर्माण से संबंधित निम्नलिखित में से कौनसा समूह समयानुक्रम के अनुसार सही है?",
+      "original_question_text_en": "With regard to the formation of new districts in Rajasthan, which of the following groups is correct chronologically?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजसमंद, धौलपुर, करौली, प्रतापगढ़"
+        },
+        {
+          "key": "2",
+          "text": "करौली, प्रतापगढ़, राजसमंद, धौलपुर"
+        },
+        {
+          "key": "3",
+          "text": "धौलपुर, राजसमंद, करौली, प्रतापगढ़"
+        },
+        {
+          "key": "4",
+          "text": "करौली, राजसमंद, प्रतापगढ़, धौलपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rajsamand, Dholpur, Karauli, Pratapgarh"
+        },
+        {
+          "key": "2",
+          "text": "Karauli, Pratapgarh, Rajsamand, Dholpur"
+        },
+        {
+          "key": "3",
+          "text": "Dholpur, Rajsamand, Karauli, Pratapgarh"
+        },
+        {
+          "key": "4",
+          "text": "Karauli, Rajsamand, Pratapgarh, Dholpur"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — धौलपुर, राजसमंद, करौली, प्रतापगढ़।",
+      "explanation_hi": "उपलब्ध RPSC मॉडल उत्तर-कुंजी के अनुसार सही कालक्रम धौलपुर → राजसमंद → करौली → प्रतापगढ़ (विकल्प 3) है। जिला-गठन की अधिसूचनाओं/वर्षों से स्वतंत्र पुनर्मिलान अभी लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; DISTRICT_NOTIFICATION_CHRONOLOGY_RECHECK_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 43, PDF पृष्ठ 9",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 43; PDF पृष्ठ 9; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=9",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q050",
+      "concept_id": "catalog.rajasthan_polity_and_administration_state_government_governor",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राज्य सरकार",
+      "canonical_subtopic": "राज्यपाल — एक से अधिक राज्यों का अतिरिक्त प्रभार",
+      "question_number": 50,
+      "pdf_page": 11,
+      "question_text_hi": "जब कोई राज्यपाल एक राज्य के राज्यपाल का पद धारण करने के साथ-साथ किसी अन्य राज्य के राज्यपाल का पद भी धारण करता है, तो उसके उपलब्धियों एवं भत्तों के विषय में निर्णय कौन करता है?",
+      "original_question_text_en": "When a Governor, along with holding the post of Governor of a State, also holds the post of Governor of another State, who decides regarding his emoluments and allowances?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उस राज्य की विधानसभा जिसका वह मूलतः राज्यपाल नियुक्त हुआ है।"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रपति आदेश द्वारा अवधारित करेंगे।"
+        },
+        {
+          "key": "3",
+          "text": "नये राज्य की विधानसभा जिसे राज्यपाल का अतिरिक्त भार दिया गया है।"
+        },
+        {
+          "key": "4",
+          "text": "दोनों राज्यों की सिफारिश पर उच्चतम न्यायालय निर्णय करेगा।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The Legislative Assembly of the State for which he was originally appointed Governor."
+        },
+        {
+          "key": "2",
+          "text": "The President may determine by order."
+        },
+        {
+          "key": "3",
+          "text": "The Legislative Assembly of the new State to which the additional charge is given."
+        },
+        {
+          "key": "4",
+          "text": "The Supreme Court will decide on the recommendation of both States."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राष्ट्रपति आदेश द्वारा अवधारित करेंगे।",
+      "explanation_hi": "भारतीय संविधान के अनुच्छेद 158(3A) के अनुसार यदि एक ही व्यक्ति दो या अधिक राज्यों का राज्यपाल नियुक्त/कार्यरत है, तो उसके वेतन-भत्तों का आवंटन राष्ट्रपति आदेश द्वारा निर्धारित करते हैं। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; CONSTITUTIONAL_ARTICLE_158_3A_CROSSCHECKED",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 50, PDF पृष्ठ 11",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 50; PDF पृष्ठ 11; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=11",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    }
+  ]
+}

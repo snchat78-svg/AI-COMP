@@ -1795,3 +1795,11 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 2. Continue SR-21 Q41–Q50 from source pages and tracker; skip OCR-damaged items with exact reason.
 3. Continue SR-2 OCR segmentation/final-key reconciliation and SR-3/SR-4 explanation/topic QA.
 4. SR-5 remains blocked pending the original paper PDF.
+
+## 2026-12-29 — SR-21 Q41–Q50 review batch
+
+- Added four clear paper appearances Q41, Q42, Q43 and Q50 with bilingual options, RPSC model-key answers, source pages and permanent catalogue concepts. Q44–Q46, Q48 and Q49 remain explicitly pending visual/key/author verification; Q47 is held because the model key/OCR read may conflict with Article 164(2).
+- Updated candidate loader, pubspec, aggregate tests to 3,479, Q41–Q50 regression test, tracker, SR19–SR25 audit and WORK_LOG. All new records remain NEEDS_REVIEW and no-live-write.
+- SR-21 has 39 app review candidates. Q51–Q100 remain pending.
+
+**Next**: verify Flutter analyze/APK/mobile tests for this HEAD, then continue SR-21 Q51–Q60 and the other SR-1–SR-35 tracker gaps without repeating IDs.

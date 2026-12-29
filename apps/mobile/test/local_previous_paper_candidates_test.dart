@@ -6,13 +6,13 @@ import 'package:ai_comp_mobile/data/local_previous_paper_candidates.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   // Bundled candidates are immutable; reuse the parsed cache across tests.
-  // Resetting after every test re-parses the full 3,475-record bank repeatedly.
+  // Resetting after every test re-parses the full 3,479-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3475 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3479 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3475));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3475));
+    expect(items, hasLength(3479));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3479));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
     expect(localOnlyMappings, hasLength(390));
@@ -344,6 +344,35 @@ void main() {
       expect(item.liveDatabaseWrite, isFalse);
     }
     expect(sr21.any((item) => item.questionNumber == 36), isFalse);
+  });
+
+  test('SR-21 Q41, Q42, Q43 and Q50 are source-mapped model-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr21 = items.where((item) =>
+        item.candidateId.startsWith('GK20DEC26-SR-21-Q') &&
+        item.questionNumber >= 41 &&
+        item.questionNumber <= 50).toList(growable: false);
+    const expectedKeys = <int,int>{41: 4, 42: 2, 43: 3, 50: 2};
+    expect(sr21, hasLength(4));
+    expect(sr21.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in sr21) {
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.pdfPage, inInclusiveRange(9, 11));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    expect(sr21.any((item) => item.questionNumber == 44), isFalse);
+    expect(sr21.any((item) => item.questionNumber == 45), isFalse);
+    expect(sr21.any((item) => item.questionNumber == 46), isFalse);
+    expect(sr21.any((item) => item.questionNumber == 47), isFalse);
+    expect(sr21.any((item) => item.questionNumber == 48), isFalse);
+    expect(sr21.any((item) => item.questionNumber == 49), isFalse);
   });
 
   test('SR-6 GK Q1-Q10 are Hindi four-option model-key review candidates', () async {
