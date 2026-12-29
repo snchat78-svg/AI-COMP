@@ -230,6 +230,8 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr21_q31_40_candidates.json';
   static const String _sr21Q41To50GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr21_q41_50_candidates.json';
+  static const String _sr21Q44To60GkAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr21_q44_60_candidates.json';
   static const String _sr22GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr22_q1_100_candidates.json';
   static const String _sr23GkAssetPath =
@@ -576,6 +578,17 @@ class LocalPreviousPaperCandidates {
       expectedMaxQuestionNumber: 50,
       answerKeyStatus: 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING',
       expectedQuestionNumbers: const <int>{41, 42, 43, 50},
+    );
+
+    final sr21Q44To60Rows = await _readSeriesGkAsset(
+      _sr21Q44To60GkAssetPath,
+      sourceId: 'SR-21',
+      examName: 'RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf',
+      expectedCount: 9,
+      expectedMaxQuestionNumber: 60,
+      answerKeyStatus: 'RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING',
+      expectedQuestionNumbers: const <int>{44, 45, 48, 51, 52, 53, 54, 55, 60},
     );
 
     final sr22Rows = await _readSeriesGkAsset(
@@ -2995,6 +3008,7 @@ class LocalPreviousPaperCandidates {
       ...sr21Q21To30Rows,
       ...sr21Q31To40Rows,
       ...sr21Q41To50Rows,
+      ...sr21Q44To60Rows,
       ...sr22Rows,
       ...sr23Rows,
       ...sr24Rows,

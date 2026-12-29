@@ -61,8 +61,8 @@
       "canonical_subtopic": "राजस्थान उच्च न्यायालय एवं वाणिज्यिक न्यायालय",
       "question_number": 41,
       "pdf_page": 9,
-      "question_text_hi": "निम्नांकित कथनों पर विचार कीजिए—\n(I) राजस्थान में 4 वाणिज्यिक न्यायालय हैं।\n(II) जोधपुर एवं कोटा में दो वाणिज्यिक अपीलीय संभाग भी हैं।\nसही विकल्प का चयन कीजिए।",
-      "original_question_text_en": "Consider the following statements — (I) There are 4 Commercial Courts in Rajasthan. (II) There are two Commercial Appellate Divisions at Jodhpur and Kota. Choose the correct option.",
+      "question_text_hi": "निम्नांकित कथनों पर विचार कीजिए—\n(I) राजस्थान में 14 वाणिज्यिक न्यायालय हैं।\n(II) जोधपुर एवं कोटा में दो वाणिज्यिक अपीलीय संभाग भी हैं।\nसही विकल्प का चयन कीजिए।",
+      "original_question_text_en": "Consider the following statements — (I) There are 14 Commercial Courts in Rajasthan. (II) There are two Commercial Appellate Divisions at Jodhpur and Kota. Choose the correct option.",
       "options_hi": [
         {
           "key": "1",
@@ -70,7 +70,7 @@
         },
         {
           "key": "2",
-          "text": "केवल (I) सही है।"
+          "text": "केवल (II) सही है।"
         },
         {
           "key": "3",
@@ -78,7 +78,7 @@
         },
         {
           "key": "4",
-          "text": "केवल (II) सही है।"
+          "text": "केवल (I) सही है।"
         }
       ],
       "options_en": [
@@ -88,7 +88,7 @@
         },
         {
           "key": "2",
-          "text": "Only (I) is correct."
+          "text": "Only (II) is correct."
         },
         {
           "key": "3",
@@ -96,14 +96,14 @@
         },
         {
           "key": "4",
-          "text": "Only (II) is correct."
+          "text": "Only (I) is correct."
         }
       ],
       "model_key_option_number": 4,
-      "answer_in_hindi": "विकल्प 4 — केवल कथन (II) सही है।",
-      "explanation_hi": "RPSC की उपलब्ध मॉडल उत्तर-कुंजी के अनुसार केवल कथन (II) सही है। अर्थात जोधपुर और कोटा में वाणिज्यिक अपीलीय संभाग बताए गए हैं; राज्य में वाणिज्यिक न्यायालयों की संख्या वाला कथन (I) मॉडल-कुंजी के अनुसार सही नहीं है। वर्तमान अधिसूचनाओं से स्वतंत्र मिलान लंबित है।",
-      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; COMMERCIAL_COURT_NOTIFICATION_REVIEW_PENDING",
-      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "answer_in_hindi": "विकल्प 4 — केवल कथन (I) सही है।",
+      "explanation_hi": "मूल स्रोत-पाठ में वाणिज्यिक न्यायालयों की संख्या 14 है; OCR में शुरुआती अंक ‘1’ छूट गया था। RISE के paper-specific answer index में प्रश्न 41 का model-key विकल्प D (विकल्प 4) दिया गया है। इसलिए कथन (I) सही और कथन (II) गलत माना गया है। Commercial Appellate Divisions की अधिसूचना से स्वतंत्र जाँच लंबित है।",
+      "answer_review_flag": "OCR_DIGIT_1_RESTORED_FROM_PAPER_SPECIFIC_REFERENCE; MODEL_KEY_ONLY; COMMERCIAL_COURT_NOTIFICATION_REVIEW_PENDING",
+      "transcription_status": "BILINGUAL_SOURCE_TEXT_CORRECTED_14_NOT_4; FOUR_OPTIONS_REORDERED_TO_SOURCE; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
       "related_topics": [],
       "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
       "exam_year": 2024,

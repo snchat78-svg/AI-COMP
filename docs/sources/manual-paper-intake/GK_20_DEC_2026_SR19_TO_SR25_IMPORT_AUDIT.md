@@ -113,3 +113,12 @@ The page-wise extraction workflow [#51577217771](https://github.com/snchat78-svg
 - Q44–Q46, Q48 and Q49 remain pending page/option/key or answer-source verification. Q47 is explicitly held because the OCR/model-key reading appears inconsistent with Article 164(2), which makes the State Council of Ministers collectively responsible to the Legislative Assembly. These are not silently dropped.
 - SR-21 now has **39 app review candidates** (20 + 6 + 9 + 4); Q51–Q100 remain the next sequence, subject to existing paper tracker states. All imported records are NEEDS_REVIEW and candidate-only.
 - Aggregate offline Previous Paper loader expected total: **3,479**. No live DB write or VERIFIED/Quiz promotion.
+
+
+## SR-21 Batch G — Q44–Q60 source-order intake — 2026-12-29
+
+- Added nine readable review candidates Q44, Q45, Q48, Q51, Q52, Q53, Q54, Q55 and Q60 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr21_q44_60_candidates.json`. Each has four Hindi/English options, page locator, canonical catalogue concept, RPSC model-key option and Hindi explanation draft.
+- Corrected Q41 in the Q41–Q50 asset: original number is 14 commercial courts (not 4; OCR dropped the leading digit); the source-order option D is option 4 (“only statement I”), matching the RPSC model key.
+- Q46 is held because English OCR says 180 Assembly sittings but Hindi OCR says 80; Q47 is held due possible Article 164(2) conflict; Q49 needs a bibliographic author source; Q56 needs statutory appeal-period verification; Q57–Q59 are skipped/pending because option digits, matching pairs and tenure years are corrupted by OCR.
+- SR-21 app review candidates now total **48**: earlier 39 + nine new questions. Q21 remains held, Q24/Q26/Q28/Q36 and Q57–Q59 skipped, Q46/Q47/Q49/Q56 pending/held. Q61–Q100 remain to process.
+- Aggregate offline Previous Paper loader expected count: **3,488**. All additions remain NEEDS_REVIEW, candidate-only; no live DB write or VERIFIED/Quiz promotion.

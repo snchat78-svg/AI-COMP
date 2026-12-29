@@ -1803,3 +1803,17 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - SR-21 has 39 app review candidates. Q51–Q100 remain pending.
 
 **Next**: verify Flutter analyze/APK/mobile tests for this HEAD, then continue SR-21 Q51–Q60 and the other SR-1–SR-35 tracker gaps without repeating IDs.
+
+## 2026-12-29 — SR-21 Q44–Q60 batch and Q41 correction
+
+- Added nine SR-21 review candidates Q44, Q45, Q48, Q51, Q52, Q53, Q54, Q55 and Q60. All have four bilingual options, RPSC model-key option, source PDF page, canonical catalogue concept and Hindi explanation draft.
+- Corrected SR-21 Q41 from “4 Commercial Courts” to “14 Commercial Courts” (leading OCR digit 1 was dropped), restored source option order, and made the source-model answer D/option 4.
+- Q46/Q47/Q49/Q56 remain pending/held for transcription/source/legal review; Q57–Q59 are OCR skip/hold entries, with exact page/reasons in tracker.
+- Updated loader, pubspec, aggregate count test to 3,488, focused SR-21 test, paper tracker, audit and WORK_LOG. SR-21 now has 48 app review candidates; Q61–Q100 remain.
+- All imported questions remain NEEDS_REVIEW and no-live-write.
+
+**Exact next actions**
+1. Verify current Flutter analyze/build/APK artifact and mobile test suite on this commit.
+2. Continue SR-21 Q61–Q70 in sequence after source-page/OCR and model-key checks.
+3. Finish SR-2 answer-option segmentation/final-key reconciliation; add question-specific Hindi explanations for SR-3/SR-4 and permanent specialist topic mappings.
+4. SR-5 remains blocked until the real PDF is in the source repository; do not invent candidates.
