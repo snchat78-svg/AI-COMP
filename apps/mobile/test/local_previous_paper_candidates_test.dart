@@ -8,14 +8,14 @@ void main() {
   // Bundled candidates are immutable; reuse the parsed cache across tests.
   // Resetting after every test re-parses the full 3,488-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3632 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3669 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3632));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3632));
+    expect(items, hasLength(3669));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3669));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
-    expect(localOnlyMappings, hasLength(440));
+    expect(localOnlyMappings, hasLength(466));
     expect(
       localOnlyMappings.every((item) =>
           item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') &&
@@ -5983,6 +5983,53 @@ void main() {
     expect(raw['live_database_write'], false);
   });
 
+  test('SR-37 Hospital Care Taker Q1-Q37 loads Hindi official-final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-37-Q'))
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      1: 2, 2: 2, 3: 3, 4: 3, 5: 2, 6: 2, 7: 2, 8: 4, 9: 1, 10: 4,
+      11: 2, 12: 2, 13: 1, 14: 3, 15: 3, 16: 2, 17: 1, 18: 2, 19: 2, 20: 2,
+      21: 2, 22: 3, 23: 1, 24: 2, 25: 3, 26: 2, 27: 2, 28: 4, 29: 2, 30: 3,
+      31: 3, 32: 3, 33: 2, 34: 3, 35: 4, 36: 3, 37: 2,
+    };
+    expect(rows, hasLength(37));
+    expect(rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(37, (index) => index + 1)));
+    for (final item in rows) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.key.isNotEmpty && option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, inInclusiveRange(2, 10));
+      expect(item.sourceReference, startsWith('SR-37 — Hospital Care Taker'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page='));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    final q1 = rows.singleWhere((item) => item.questionNumber == 1);
+    expect(q1.answerReviewFlag, contains('OFFICIAL_KEY_OPTION_2_CONFLICTS'));
+    expect(q1.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
+    expect(q1.topicLookupId, startsWith('local-review:'));
+    expect(rows.where((item) => item.conceptId.isEmpty), hasLength(26));
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr37_q1_40_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 37);
+    expect(raw['source_question_count'], 150);
+    expect(raw['deferred_question_numbers'], List<int>.generate(113, (index) => index + 38));
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+    expect(raw['source_manifest']['excluded_question_numbers'], <int>[150]);
+  });
 
 
 }
