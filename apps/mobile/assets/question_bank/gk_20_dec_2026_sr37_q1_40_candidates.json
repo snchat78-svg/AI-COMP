@@ -5,7 +5,7 @@
   "candidate_count": 37,
   "source_question_count": 150,
   "exam_total_question_count": 150,
-  "excluded_question_count": 0,
+  "excluded_question_count": 1,
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
   "live_database_write": false,
@@ -161,10 +161,11 @@
     146,
     147,
     148,
-    149,
+    149
+  ],
+  "excluded_question_numbers": [
     150
   ],
-  "excluded_question_numbers": [],
   "skipped_question_numbers": [],
   "source_manifest": {
     "source_id": "SR-37",
@@ -193,7 +194,10 @@
     ],
     "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED",
     "final_key_match": "ALL_37_CANDIDATE_OPTION_NUMBERS_MATCH_OFFICIAL_RPSC_FINAL_KEY; Q1_INDEPENDENT_PRIMARY_SOURCE_CONFLICT_FLAGGED",
-    "live_database_write": false
+    "live_database_write": false,
+    "excluded_question_numbers": [
+      150
+    ]
   },
   "items": [
     {
@@ -3157,5 +3161,6 @@
         "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
       ]
     }
-  ]
+  ],
+  "note": " Question 150 is excluded because the RPSC final answer key marks it deleted; current not-yet-imported active range begins at Q38."
 }
