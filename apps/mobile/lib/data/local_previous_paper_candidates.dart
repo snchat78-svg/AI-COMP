@@ -1433,9 +1433,9 @@ class LocalPreviousPaperCandidates {
       sourceId: 'SR-34',
       examName: 'Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022',
       sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf',
-      expectedCount: 25,
-      expectedMaxQuestionNumber: 57,
-      expectedQuestionNumbers: const <int>{29, 30, 31, 32, 33, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 55, 56},
+      expectedCount: 27,
+      expectedMaxQuestionNumber: 58,
+      expectedQuestionNumbers: const <int>{29, 30, 31, 32, 33, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 55, 56, 57, 58},
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24',
     );
 
