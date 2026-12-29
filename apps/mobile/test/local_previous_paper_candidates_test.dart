@@ -5644,6 +5644,49 @@ void main() {
 
 
 
+  test('SR-34 Educational Psychology Q59-Q78 loads 20 Hindi final-key review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-34-Q') &&
+            item.canonicalSubject == 'Education Psychology')
+        .toList()
+      ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
+    const expectedKeys = <int, int>{
+      59: 4, 60: 2, 61: 2, 62: 1, 63: 1,
+      64: 2, 65: 3, 66: 2, 67: 1, 68: 1,
+      69: 2, 70: 3, 71: 3, 72: 3, 73: 4,
+      74: 3, 75: 3, 76: 1, 77: 3, 78: 3,
+    };
+    expect(rows, hasLength(20));
+    expect(rows.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
+    for (final item in rows) {
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.originalQuestionTextEnglish, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
+      expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
+      expect(item.answerInHindi, isNotEmpty);
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.canonicalSubject, 'Education Psychology');
+      expect(item.pdfPage, inInclusiveRange(16, 19));
+      expect(item.sourceReference, startsWith('SR-34 — Senior Physical Education Teacher'));
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page='));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+    final raw = jsonDecode(await rootBundle.loadString(
+      'assets/question_bank/gk_20_dec_2026_sr34_educational_psychology_q59_78_candidates.json',
+    )) as Map<String, dynamic>;
+    expect(raw['candidate_count'], 20);
+    expect(raw['source_question_count'], 20);
+    expect(raw['review_status'], 'NEEDS_REVIEW');
+    expect(raw['live_database_write'], false);
+  });
+
   test('SR-35 Indian GK Q8 and Q30-Q57 loads 28 Hindi final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr35 = items
