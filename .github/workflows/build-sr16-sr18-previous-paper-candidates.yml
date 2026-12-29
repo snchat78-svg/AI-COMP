@@ -94,6 +94,10 @@ jobs:
           git add apps/mobile/assets/question_bank/rajasthan_offline_catalogue.json
           git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_IMPORT_AUDIT.md
           git add docs/sources/manual-paper-intake/GK_20_DEC_2026_SR16_TO_SR18_QUESTION_TRACKER.csv
+          if git diff --cached --quiet; then
+            echo "No generated SR-16 to SR-18 changes; the validated candidate set is already current on main."
+            exit 0
+          fi
           git commit -m "Add 240 topic-mapped SR-16 to SR-18 review candidates"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
