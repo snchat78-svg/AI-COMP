@@ -3041,7 +3041,59 @@ class LocalPreviousPaperCandidates {
         numbers.difference(expectedNumbers).isNotEmpty ||
         expectedNumbers.difference(numbers).isNotEmpty ||
         rows.any((item) =>
-            !item.candidateId.startsWith('GK20DEC26-$sourceId-Q') ||
+            // Some cross-paper national GK batches use the explicit IND
+            // segment in their stable paper/question ID (for example,
+            // GK20DEC26-SR-35-IND-Q008). Keep the paper ID strict while
+            // allowing that documented subject-lane segment.
+            !RegExp(
+              '^GK20DEC26-${RegExp.escape(sourceId)}-(?:IND-)?Q\\d{3}
+            item.questionNumber > expectedMaxQuestionNumber ||
+            item.examName != examName ||
+            // A permanent concept is preferred. An explicitly pending
+            // subtopic mapping may use its complete, stable local-only key.
+            item.topicLookupId.isEmpty ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) => option.key.isEmpty || option.text.isEmpty) ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi == null ||
+            item.explanationHindi!.isEmpty ||
+            (item.pdfPage < 1 &&
+                !item.sourceReference.contains('PDF पृष्ठ सत्यापन लंबित')) ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith(sourcePathPrefix) ||
+            item.answerKeyStatus != answerKeyStatus ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw FormatException('$sourceId GK candidates must be unique Hindi four-option, source-located or explicitly page-pending, final-key sourced and review-only.');
+    }
+    return rows;
+  }
+
+}
+
+String _readString(Object? value) => value is String ? value.trim() : '';
+
+List<String> _readStringList(Object? value) => value is List
+    ? value.whereType<String>().map((item) => item.trim()).where((item) => item.isNotEmpty).toList(growable: false)
+    : const <String>[];
+
+List<Map<String, dynamic>> _readMapList(Object? value) => value is List
+    ? value.whereType<Map>().map((item) => Map<String, dynamic>.from(item)).toList(growable: false)
+    : const <Map<String, dynamic>>[];
+
+String? _optionalString(Object? value) {
+  if (value is! String || value.trim().isEmpty) return null;
+  return value.trim();
+}
+
+int _readInt(Object? value) => value is int ? value : int.tryParse('${value ?? ''}') ?? 0;
+,
+            ).hasMatch(item.candidateId) ||
             item.questionNumber < 1 ||
             item.questionNumber > expectedMaxQuestionNumber ||
             item.examName != examName ||
