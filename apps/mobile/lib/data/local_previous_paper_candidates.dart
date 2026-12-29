@@ -1461,6 +1461,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
     );
 
+    final sr36GkRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr36_q1_23_candidates.json',
+      sourceId: 'SR-36',
+      examName: 'Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf',
+      expectedCount: 23,
+      expectedMaxQuestionNumber: 23,
+      expectedQuestionNumbers: const <int>{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-12-26',
+    );
+
     final sr30RajasthanGkSixthRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json',
       sourceId: 'SR-30',
@@ -3101,6 +3112,7 @@ class LocalPreviousPaperCandidates {
       ...sr33RajasthanGkRows,
       ...sr34RajasthanGkRows,
       ...sr35RajasthanGkRows,
+      ...sr36GkRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
