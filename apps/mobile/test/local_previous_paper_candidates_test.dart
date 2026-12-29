@@ -5569,7 +5569,7 @@ void main() {
         'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
   });
 
-  test('SR-34 Indian and World GK Q29-Q56 loads 25 Hindi final-key review candidates', () async {
+  test('SR-34 Indian and World GK Q29-Q58 loads 27 Hindi final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr34 = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-34-Q') &&
@@ -5581,9 +5581,9 @@ void main() {
       35: 3, 36: 2, 38: 4, 39: 3, 40: 1,
       41: 4, 42: 3, 43: 2, 44: 1, 45: 4,
       46: 2, 47: 3, 48: 4, 49: 2, 50: 4,
-      52: 2, 53: 3, 54: 4, 55: 3, 56: 3,
+      52: 2, 53: 3, 54: 4, 55: 3, 56: 3, 57: 2, 58: 1,
     };
-    expect(sr34, hasLength(25));
+    expect(sr34, hasLength(27));
     expect(sr34.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in sr34) {
       expect(item.questionTextHindi, isNotEmpty);
@@ -5596,7 +5596,7 @@ void main() {
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
       expect(item.conceptId, startsWith('catalog.indian_'));
-      expect(item.pdfPage, inInclusiveRange(8, 14));
+      expect(item.pdfPage, inInclusiveRange(8, 15));
       expect(item.sourceReference, startsWith('SR-34 — Senior Physical Education Teacher'));
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page='));
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24');
@@ -5607,7 +5607,8 @@ void main() {
     expect(sr34.any((item) => item.questionNumber == 34), isFalse);
     expect(sr34.any((item) => item.questionNumber == 37), isFalse);
     expect(sr34.any((item) => item.questionNumber == 51), isFalse);
-    expect(sr34.any((item) => item.questionNumber == 57), isFalse);
+    expect(sr34.any((item) => item.questionNumber == 57), isTrue);
+    expect(sr34.any((item) => item.questionNumber == 58), isTrue);
     expect(sr34.any((item) => item.questionNumber == 9), isFalse);
     expect(sr34.any((item) => item.questionNumber == 10), isFalse);
     expect(sr34.any((item) => item.questionNumber == 11), isFalse);
@@ -5618,9 +5619,11 @@ void main() {
       'assets/question_bank/gk_20_dec_2026_sr34_indian_world_gk_q29_57_candidates.json',
     )) as Map<String, dynamic>;
     expect(raw['deferred_question_numbers'], isEmpty);
-    expect(raw['skipped_question_numbers'], <int>[9, 10, 11, 14, 16, 18, 37, 51, 57]);
+    expect(raw['candidate_count'], 27);
+    expect(raw['source_question_count'], 30);
+    expect(raw['skipped_question_numbers'], <int>[9, 10, 11, 14, 16, 18, 37, 51]);
     final manifest = raw['source_manifest'] as Map<String, dynamic>;
-    expect(manifest['final_key_match'], 'ALL_25_CANDIDATE_OPTIONS_MATCH_OFFICIAL_RPSC_FINAL_KEY_TEXT');
+    expect(manifest['final_key_match'], 'ALL_27_CANDIDATE_OPTIONS_MATCH_OFFICIAL_RPSC_FINAL_KEY_TEXT');
   });
 
 
