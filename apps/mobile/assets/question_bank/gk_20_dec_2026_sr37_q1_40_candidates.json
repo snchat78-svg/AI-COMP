@@ -1,0 +1,3161 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-37 Q1-Q37: RPSC Hospital Care Taker (Medical and Health Services Department) Comp. Exam 2022, G.K. & Hospital Management. Source pages 2-10 visually reviewed; Hindi/English options and final-key answers included. Q1 carries a primary-source conflict flag. All review-only.",
+  "candidate_count": 37,
+  "source_question_count": 150,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "deferred_question_numbers": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "excluded_question_numbers": [],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-37",
+    "file_name": "37. gk.pdf",
+    "path": "docs/sources/37. gk.pdf",
+    "sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-10",
+    "paper_name": "G.K. & Hospital Management",
+    "paper_code": "00",
+    "booklet_code": "TCH-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+    "visual_review_pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_37_CANDIDATE_OPTION_NUMBERS_MATCH_OFFICIAL_RPSC_FINAL_KEY; Q1_INDEPENDENT_PRIMARY_SOURCE_CONFLICT_FLAGGED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q001",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "पशुधन नस्लें",
+      "canonical_mapping_status": "RPSC_OFFICIAL_KEY_OPTION_2_CONFLICTS_WITH_PRIMARY_BREED_EVIDENCE_FOR_OPTION_4",
+      "question_number": 1,
+      "question_text_hi": "निम्न में से कौन-सा पशुधन और नस्ल का युग्म सुमेलित नहीं है?",
+      "question_text_en": "Which is not a correct match?",
+      "original_question_text_en": "Which is not a correct match?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ऊँट — नाचना"
+        },
+        {
+          "key": "2",
+          "text": "भेड़ — लोही"
+        },
+        {
+          "key": "3",
+          "text": "गोवंश — मेवाती"
+        },
+        {
+          "key": "4",
+          "text": "बकरियाँ — बड़वारी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Camel — Nachna"
+        },
+        {
+          "key": "2",
+          "text": "Sheep — Lohi"
+        },
+        {
+          "key": "3",
+          "text": "Cattle — Mewati"
+        },
+        {
+          "key": "4",
+          "text": "Goats — Badwari"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — RPSC अंतिम कुंजी में विकल्प 2 दिया गया है; स्वतंत्र नस्ल-सत्यापन लंबित",
+      "answer_review_flag": "RPSC_OFFICIAL_KEY_OPTION_2_CONFLICTS_WITH_PRIMARY_BREED_EVIDENCE_FOR_OPTION_4",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RECORDED; PRIMARY_BREED_SOURCE_CONFLICT_REQUIRES_INDEPENDENT_REVIEW",
+      "pdf_page": 2,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 1",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 1, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=2",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। लेकिन प्रश्न के विकल्प 4 में ‘बकरियाँ—बड़वारी’ भी जाँच योग्य है: भारत सरकार की ICAR अधिसूचना में भदावरी (Bhadawari) को भैंस की नस्ल के रूप में दर्ज किया गया है, बकरी की नहीं। इसलिए इस प्रश्न में आधिकारिक कुंजी और पशु-नस्ल के प्राथमिक स्रोत में संभावित विसंगति है। इसे समीक्षा लंबित रखें; बिना विशेषज्ञ निर्णय के सत्यापित उत्तर न मानें।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+        "https://www.icar.org.in/sites/default/files/inline-files/Gazette_notification-112019.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q002",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "राष्ट्रीय उद्यान एवं अभयारण्य",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 2,
+      "question_text_hi": "निम्नलिखित वन्यजीव अभयारण्यों को उनके स्थान से सुमेलित कीजिए: A. रामगढ़ विषधारी, B. सज्जनगढ़, C. सीतामाता, D. वन विहार; (i) बूंदी, (ii) उदयपुर, (iii) प्रतापगढ़, (iv) धौलपुर।",
+      "question_text_en": "Match the following wildlife sanctuaries with their locations.",
+      "original_question_text_en": "Match the following wildlife sanctuaries with their locations.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A-(i), B-(iii), C-(ii), D-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "A-(i), B-(ii), C-(iii), D-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "A-(ii), B-(i), C-(iii), D-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "A-(i), B-(ii), C-(iv), D-(iii)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A-(i), B-(iii), C-(ii), D-(iv)"
+        },
+        {
+          "key": "2",
+          "text": "A-(i), B-(ii), C-(iii), D-(iv)"
+        },
+        {
+          "key": "3",
+          "text": "A-(ii), B-(i), C-(iii), D-(iv)"
+        },
+        {
+          "key": "4",
+          "text": "A-(i), B-(ii), C-(iv), D-(iii)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — A-(i), B-(ii), C-(iii), D-(iv)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 2",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 2, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=2",
+      "explanation_hi": "रामगढ़ विषधारी बूंदी, सज्जनगढ़ उदयपुर, सीतामाता प्रतापगढ़ और वन विहार धौलपुर से संबंधित है। इसलिए सही कूट विकल्प 2 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q003",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "चित्रकला एवं हस्तशिल्प",
+      "canonical_subtopic": "कोटा की मसूरिया हस्तकला",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_KOTA_MASURIA_HANDICRAFT",
+      "question_number": 3,
+      "question_text_hi": "‘मसूरिया’ प्रसिद्ध हस्तकला किस स्थान की है?",
+      "question_text_en": "'Masuria' is the famous handicraft of which place?",
+      "original_question_text_en": "'Masuria' is the famous handicraft of which place?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सीकर"
+        },
+        {
+          "key": "2",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "3",
+          "text": "कोटा"
+        },
+        {
+          "key": "4",
+          "text": "जोधपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sikar"
+        },
+        {
+          "key": "2",
+          "text": "Bikaner"
+        },
+        {
+          "key": "3",
+          "text": "Kota"
+        },
+        {
+          "key": "4",
+          "text": "Jodhpur"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — कोटा",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 3",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 3, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=2",
+      "explanation_hi": "मसूरिया कोटा क्षेत्र की प्रसिद्ध पारंपरिक हस्तकला/वस्त्र-परंपरा से जुड़ी है। RPSC की अंतिम कुंजी विकल्प 3 बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q004",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "योजना एवं विकास",
+      "canonical_subtopic": "मेवात क्षेत्र विकास कार्यक्रम",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_MEWAT_AREA_DEVELOPMENT_PROGRAMME",
+      "question_number": 4,
+      "question_text_hi": "‘मेवात क्षेत्र विकास कार्यक्रम’ के अंतर्गत कौन-से क्षेत्र सम्मिलित हैं?",
+      "question_text_en": "Which areas have been covered under the Mewat Area Development Programme?",
+      "original_question_text_en": "Which areas have been covered under the Mewat Area Development Programme?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भरतपुर जिले के समस्त ब्लॉक"
+        },
+        {
+          "key": "2",
+          "text": "धौलपुर और करौली जिले"
+        },
+        {
+          "key": "3",
+          "text": "अलवर और भरतपुर जिलों के चिह्नित ब्लॉक"
+        },
+        {
+          "key": "4",
+          "text": "भरतपुर और धौलपुर जिलों के 20 ब्लॉक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "All blocks of Bharatpur district"
+        },
+        {
+          "key": "2",
+          "text": "Dholpur and Karauli districts"
+        },
+        {
+          "key": "3",
+          "text": "Selected blocks of Alwar and Bharatpur districts"
+        },
+        {
+          "key": "4",
+          "text": "20 blocks of Bharatpur and Dholpur districts"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अलवर और भरतपुर जिलों के चिह्नित ब्लॉक",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 4",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 4, PDF पृष्ठ 2",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=2",
+      "explanation_hi": "मेवात क्षेत्र विकास कार्यक्रम राजस्थान के मेवात क्षेत्र के चयनित/चिह्नित ब्लॉकों पर केंद्रित रहा है। RPSC की अंतिम कुंजी विकल्प 3 बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q005",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_power_projects",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "विद्युत परियोजनाएँ",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 5,
+      "question_text_hi": "निम्नलिखित में से कौन-सी राजस्थान की कोयला-आधारित ताप विद्युत परियोजना नहीं है?",
+      "question_text_en": "Which of the following is not a coal-based thermal power project of Rajasthan?",
+      "original_question_text_en": "Which of the following is not a coal-based thermal power project of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कालीसिंध"
+        },
+        {
+          "key": "2",
+          "text": "अंता"
+        },
+        {
+          "key": "3",
+          "text": "सूरतगढ़"
+        },
+        {
+          "key": "4",
+          "text": "छबड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kalisindh"
+        },
+        {
+          "key": "2",
+          "text": "Anta"
+        },
+        {
+          "key": "3",
+          "text": "Suratgarh"
+        },
+        {
+          "key": "4",
+          "text": "Chhabra"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अंता",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 5",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 5, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=3",
+      "explanation_hi": "अंता ताप विद्युत परियोजना प्राकृतिक गैस आधारित है, जबकि कालीसिंध, सूरतगढ़ और छबड़ा कोयला-आधारित ताप विद्युत परियोजनाएँ हैं। इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q006",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 6,
+      "question_text_hi": "2011 की जनगणना के अनुसार 400 से अधिक जनसंख्या घनत्व वाले जिलों का चयन कीजिए: A. दौसा, B. सीकर, C. झुंझुनूँ, D. भरतपुर।",
+      "question_text_en": "According to the 2011 Census, select districts having a population density of more than 400.",
+      "original_question_text_en": "According to the 2011 Census, select districts having a population density of more than 400.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B और C"
+        },
+        {
+          "key": "2",
+          "text": "A और D"
+        },
+        {
+          "key": "3",
+          "text": "C और D"
+        },
+        {
+          "key": "4",
+          "text": "B और C"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A, B and C"
+        },
+        {
+          "key": "2",
+          "text": "A and D"
+        },
+        {
+          "key": "3",
+          "text": "C and D"
+        },
+        {
+          "key": "4",
+          "text": "B and C"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — A और D — दौसा और भरतपुर",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 6",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 6, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=3",
+      "explanation_hi": "2011 की जनगणना में दौसा और भरतपुर का जनसंख्या घनत्व 400 व्यक्ति प्रति वर्ग किमी से अधिक था। सीकर और झुंझुनूँ इस सीमा से कम थे।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q007",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्राचीन सभ्यता स्थल",
+      "canonical_subtopic": "ओझियाणा पुरातात्विक स्थल",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_OJHIYANA_ARCHAEOLOGICAL_SITE",
+      "question_number": 7,
+      "question_text_hi": "‘ओझियाणा’ पुरास्थल राजस्थान में कहाँ स्थित है?",
+      "question_text_en": "The ancient site of Ojhiyana in Rajasthan is situated at which place?",
+      "original_question_text_en": "The ancient site of Ojhiyana in Rajasthan is situated at which place?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "2",
+          "text": "भीलवाड़ा"
+        },
+        {
+          "key": "3",
+          "text": "बाँसवाड़ा"
+        },
+        {
+          "key": "4",
+          "text": "सीकर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Udaipur"
+        },
+        {
+          "key": "2",
+          "text": "Bhilwara"
+        },
+        {
+          "key": "3",
+          "text": "Banswara"
+        },
+        {
+          "key": "4",
+          "text": "Sikar"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भीलवाड़ा",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 7",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 7, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=3",
+      "explanation_hi": "ओझियाणा पुरातात्विक स्थल राजस्थान के भीलवाड़ा जिले में स्थित है। RPSC की अंतिम कुंजी विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q008",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "लोक संगीत एवं नृत्य",
+      "canonical_subtopic": "कालबेलिया नृत्य एवं लोक परंपराएँ",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_KALBELIYA_DANCE",
+      "question_number": 8,
+      "question_text_hi": "निम्न में से कौन-सा नृत्य कालबेलियों द्वारा नहीं किया जाता है?",
+      "question_text_en": "Which of the following dances is not performed by the Kalbeliyas?",
+      "original_question_text_en": "Which of the following dances is not performed by the Kalbeliyas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पणिहारी"
+        },
+        {
+          "key": "2",
+          "text": "शंकरिया"
+        },
+        {
+          "key": "3",
+          "text": "इण्डोणी"
+        },
+        {
+          "key": "4",
+          "text": "चरी नृत्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Panihari"
+        },
+        {
+          "key": "2",
+          "text": "Sankariya"
+        },
+        {
+          "key": "3",
+          "text": "Indoni"
+        },
+        {
+          "key": "4",
+          "text": "Chari Dance"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — चरी नृत्य",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 8",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 8, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=3",
+      "explanation_hi": "शंकरिया और इण्डोणी कालबेलिया समुदाय से जुड़े नृत्य हैं। चरी नृत्य किशनगढ़/गुर्जर-समुदाय की परंपरा से संबंधित है, इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q009",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "धर्म एवं दर्शन",
+      "canonical_subtopic": "जैन मंदिर एवं तीर्थ",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SATBEES_DEVARI_JAIN_TEMPLE",
+      "question_number": 9,
+      "question_text_hi": "‘सात बीस देवरी जैन मंदिर’ स्थित है—",
+      "question_text_en": "'Sat Bees Devari Jain Temple' is situated in which fort?",
+      "original_question_text_en": "'Sat Bees Devari Jain Temple' is situated in which fort?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चित्तौड़गढ़ दुर्ग में"
+        },
+        {
+          "key": "2",
+          "text": "रणथम्भौर दुर्ग में"
+        },
+        {
+          "key": "3",
+          "text": "मेहरानगढ़ दुर्ग में"
+        },
+        {
+          "key": "4",
+          "text": "कुम्भलगढ़ दुर्ग में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chittorgarh Fort"
+        },
+        {
+          "key": "2",
+          "text": "Ranthambore Fort"
+        },
+        {
+          "key": "3",
+          "text": "Mehrangarh Fort"
+        },
+        {
+          "key": "4",
+          "text": "Kumbhalgarh Fort"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चित्तौड़गढ़ दुर्ग",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 9",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 9, PDF पृष्ठ 3",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=3",
+      "explanation_hi": "सात बीस देवरी जैन मंदिर चित्तौड़गढ़ दुर्ग परिसर में स्थित है। RPSC की अंतिम कुंजी विकल्प 1 बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q010",
+      "concept_id": "catalog.rajasthan_art_and_culture_religion_and_philosophy_bhakti_and_nirgun_saints",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "धर्म एवं दर्शन",
+      "canonical_subtopic": "भक्ति आंदोलन एवं निर्गुण संत",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 10,
+      "question_text_hi": "दादूजी के गुरु कौन थे?",
+      "question_text_en": "Who was the Guru of Daduji?",
+      "original_question_text_en": "Who was the Guru of Daduji?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रूप गोस्वामी"
+        },
+        {
+          "key": "2",
+          "text": "शुकदेव मुनि"
+        },
+        {
+          "key": "3",
+          "text": "कृपाराम"
+        },
+        {
+          "key": "4",
+          "text": "ब्रह्मानंद"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Roop Goswami"
+        },
+        {
+          "key": "2",
+          "text": "Sukhdev Muni"
+        },
+        {
+          "key": "3",
+          "text": "Kriparam"
+        },
+        {
+          "key": "4",
+          "text": "Brahmanand"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ब्रह्मानंद",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 10",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 10, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=4",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4, ब्रह्मानंद, बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q011",
+      "concept_id": "catalog.rajasthan_art_and_culture_social_life_ornaments_and_crafts",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "आभूषण एवं पारंपरिक शिल्प",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 11,
+      "question_text_hi": "‘खीवण’ आभूषण स्त्रियों द्वारा कहाँ पहना जाता है?",
+      "question_text_en": "Where is the 'Khivan' ornament worn by women?",
+      "original_question_text_en": "Where is the 'Khivan' ornament worn by women?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कान"
+        },
+        {
+          "key": "2",
+          "text": "नाक"
+        },
+        {
+          "key": "3",
+          "text": "हाथ"
+        },
+        {
+          "key": "4",
+          "text": "पैर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ear"
+        },
+        {
+          "key": "2",
+          "text": "Nose"
+        },
+        {
+          "key": "3",
+          "text": "Hand"
+        },
+        {
+          "key": "4",
+          "text": "Leg"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — नाक",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 11",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 11, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=4",
+      "explanation_hi": "खीवण नाक में पहना जाने वाला पारंपरिक स्त्री-आभूषण है। RPSC की अंतिम कुंजी विकल्प 2 बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q012",
+      "concept_id": "catalog.rajasthan_art_and_culture_fairs_and_festivals_beneshwar_fair",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "मेले एवं त्योहार",
+      "canonical_subtopic": "बेणेश्वर मेला",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 12,
+      "question_text_hi": "बेणेश्वर का मेला डूंगरपुर जिले के किस स्थान पर लगता है?",
+      "question_text_en": "In which place in Dungarpur District is the Beneshwar Fair held?",
+      "original_question_text_en": "In which place in Dungarpur District is the Beneshwar Fair held?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "साबला"
+        },
+        {
+          "key": "2",
+          "text": "नवातापुरा"
+        },
+        {
+          "key": "3",
+          "text": "बागड़"
+        },
+        {
+          "key": "4",
+          "text": "अमलिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sabla"
+        },
+        {
+          "key": "2",
+          "text": "Navatpura"
+        },
+        {
+          "key": "3",
+          "text": "Bagad"
+        },
+        {
+          "key": "4",
+          "text": "Amlia"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — नवातापुरा",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 12",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 12, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=4",
+      "explanation_hi": "बेणेश्वर धाम डूंगरपुर जिले में नवातापुरा क्षेत्र के पास माही, सोम और जाखम नदियों के संगम पर स्थित है। RPSC की अंतिम कुंजी विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q013",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "ऐतिहासिक स्रोत एवं दुर्ग",
+      "canonical_subtopic": "जयगढ़ दुर्ग एवं तोप ढलाई",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_JAIGARH_CANNON_FOUNDRY",
+      "question_number": 13,
+      "question_text_hi": "निम्न में से किस दुर्ग में तोपें ढालने का कार्य होता था?",
+      "question_text_en": "In which of the following forts was the work of casting cannons done?",
+      "original_question_text_en": "In which of the following forts was the work of casting cannons done?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयगढ़ दुर्ग"
+        },
+        {
+          "key": "2",
+          "text": "नाहरगढ़ दुर्ग"
+        },
+        {
+          "key": "3",
+          "text": "तारागढ़ दुर्ग"
+        },
+        {
+          "key": "4",
+          "text": "मेहरानगढ़ दुर्ग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaigarh Fort"
+        },
+        {
+          "key": "2",
+          "text": "Nahargarh Fort"
+        },
+        {
+          "key": "3",
+          "text": "Taragarh Fort"
+        },
+        {
+          "key": "4",
+          "text": "Mehrangarh Fort"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — जयगढ़ दुर्ग",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 13",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 13, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=4",
+      "explanation_hi": "जयगढ़ दुर्ग में प्रसिद्ध तोप ढलाई केंद्र/कारखाना था। यहाँ विशाल जयवाण तोप का निर्माण भी किया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q014",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "महत्वपूर्ण पर्यटन स्थल",
+      "canonical_subtopic": "जोधपुर की हवेलियाँ",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_JODHPUR_HAVELIS",
+      "question_number": 14,
+      "question_text_hi": "बड़े मियाँ, राखी और पाल हवेलियाँ कहाँ स्थित हैं?",
+      "question_text_en": "Where are the Bade-Miya, Rakhi and Pal Havelis situated?",
+      "original_question_text_en": "Where are the Bade-Miya, Rakhi and Pal Havelis situated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "2",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "3",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "4",
+          "text": "झुंझुनूँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bikaner"
+        },
+        {
+          "key": "2",
+          "text": "Jaisalmer"
+        },
+        {
+          "key": "3",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "4",
+          "text": "Jhunjhunu"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जोधपुर",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 14",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 14, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=4",
+      "explanation_hi": "RPSC की अंतिम कुंजी विकल्प 3, जोधपुर, बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q015",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "महत्वपूर्ण पर्यटन स्थल",
+      "canonical_subtopic": "जिलावार पर्यटन स्थल",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37",
+      "question_number": 15,
+      "question_text_hi": "निम्न में से कौन-सा पर्यटन स्थल जयपुर में नहीं है?",
+      "question_text_en": "Which of the following tourist sites is not located in Jaipur?",
+      "original_question_text_en": "Which of the following tourist sites is not located in Jaipur?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जन्तर-मन्तर"
+        },
+        {
+          "key": "2",
+          "text": "हवा महल"
+        },
+        {
+          "key": "3",
+          "text": "जग निवास महल"
+        },
+        {
+          "key": "4",
+          "text": "सरगासूली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jantar Mantar"
+        },
+        {
+          "key": "2",
+          "text": "Hawa Mahal"
+        },
+        {
+          "key": "3",
+          "text": "Jag Niwas Palace"
+        },
+        {
+          "key": "4",
+          "text": "Sargasuli"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जग निवास महल",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 15",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 15, PDF पृष्ठ 4",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=4",
+      "explanation_hi": "जग निवास महल उदयपुर की पिछोला झील में स्थित है; शेष तीन स्थल जयपुर में हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q016",
+      "concept_id": "catalog.rajasthan_art_and_culture_social_life_traditional_clothing",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "सामाजिक जीवन एवं परंपराएँ",
+      "canonical_subtopic": "पारंपरिक वेशभूषा एवं पगड़ियाँ",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 16,
+      "question_text_hi": "‘तख्त-ए-शाही’ पगड़ी कहाँ पहनी जाती है?",
+      "question_text_en": "Where is the 'Takht-e-Shahi' turban worn?",
+      "original_question_text_en": "Where is the 'Takht-e-Shahi' turban worn?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयपुर"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "4",
+          "text": "कोटा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaipur"
+        },
+        {
+          "key": "2",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "Udaipur"
+        },
+        {
+          "key": "4",
+          "text": "Kota"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जोधपुर",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 16",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 16, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=5",
+      "explanation_hi": "तख्त-ए-शाही जोधपुर की पारंपरिक पगड़ी शैली/नाम से संबंधित है। RPSC अंतिम कुंजी विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q017",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान सामान्य अध्ययन",
+      "canonical_topic": "समसामयिक घटनाएँ",
+      "canonical_subtopic": "राष्ट्रीय जम्बूरी एवं युवा कार्यक्रम",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_NATIONAL_JAMBOREE_2023",
+      "question_number": 17,
+      "question_text_hi": "जनवरी 2023 में सम्पन्न 18वीं राष्ट्रीय जम्बूरी की थीम क्या थी?",
+      "question_text_en": "The theme of the 18th National Jamboree held in January 2023 was:",
+      "original_question_text_en": "The theme of the 18th National Jamboree held in January 2023 was:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शांति के साथ प्रगति"
+        },
+        {
+          "key": "2",
+          "text": "विविधता में एकता"
+        },
+        {
+          "key": "3",
+          "text": "हाथ में हाथ"
+        },
+        {
+          "key": "4",
+          "text": "जियो और जीने दो"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Progress with Peace"
+        },
+        {
+          "key": "2",
+          "text": "Unity in Diversity"
+        },
+        {
+          "key": "3",
+          "text": "Hand in Hand"
+        },
+        {
+          "key": "4",
+          "text": "Live and Let Live"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — शांति के साथ प्रगति",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 17",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 17, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=5",
+      "explanation_hi": "18वीं राष्ट्रीय जम्बूरी की थीम ‘Progress with Peace’ थी। RPSC की अंतिम कुंजी विकल्प 1 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q018",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान कला एवं संस्कृति",
+      "canonical_topic": "शिक्षा एवं साहित्य",
+      "canonical_subtopic": "राजस्थानी साहित्यिक पुरस्कार",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_RAJASTHANI_BAL_SAHITYA_AWARD_2022",
+      "question_number": 18,
+      "question_text_hi": "निम्नलिखित में से किसे राजस्थानी भाषा के लिए साहित्य अकादमी बाल साहित्य पुरस्कार—2022 प्रदान किया गया?",
+      "question_text_en": "Who among the following is awarded the Sahitya Akademi Bal Sahitya Puraskar — 2022 for Rajasthani language?",
+      "original_question_text_en": "Who among the following is awarded the Sahitya Akademi Bal Sahitya Puraskar — 2022 for Rajasthani language?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कुलदीप शर्मा"
+        },
+        {
+          "key": "2",
+          "text": "विश्वामित्र दाधीच"
+        },
+        {
+          "key": "3",
+          "text": "मनोहर निहलानी"
+        },
+        {
+          "key": "4",
+          "text": "क्षमा शर्मा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kuldeep Sharma"
+        },
+        {
+          "key": "2",
+          "text": "Vishwamitra Dadhich"
+        },
+        {
+          "key": "3",
+          "text": "Manohar Nihalani"
+        },
+        {
+          "key": "4",
+          "text": "Kshama Sharma"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — विश्वामित्र दाधीच",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 18",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 18, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=5",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2, विश्वामित्र दाधीच, बताती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q019",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "राजस्थान ई-वाहन नीति",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_RAJASTHAN_E_VEHICLE_POLICY_2022",
+      "question_number": 19,
+      "question_text_hi": "राजस्थान ई-व्हीकल पॉलिसी—2022 के बारे में कथन पढ़िए: (A) यह नीति अधिसूचना की तिथि से 10 वर्ष की अवधि के लिए प्रभावी/वैध होगी। (B) आगामी 5 वर्षों में प्रति वर्ष 35 लाख यूनिट निर्माण का लक्ष्य रखा गया है। सही कूट चुनिए।",
+      "question_text_en": "Read the statements about Rajasthan E-vehicle Policy 2022 and choose the correct code.",
+      "original_question_text_en": "Read the statements about Rajasthan E-vehicle Policy 2022 and choose the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (A) सही है।"
+        },
+        {
+          "key": "2",
+          "text": "केवल (B) सही है।"
+        },
+        {
+          "key": "3",
+          "text": "न तो (A) न ही (B) सही है।"
+        },
+        {
+          "key": "4",
+          "text": "(A) तथा (B) दोनों सही हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only (A) is true."
+        },
+        {
+          "key": "2",
+          "text": "Only (B) is true."
+        },
+        {
+          "key": "3",
+          "text": "Neither (A) nor (B) is true."
+        },
+        {
+          "key": "4",
+          "text": "Both (A) and (B) are true."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (B) सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 5,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 19",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 19, PDF पृष्ठ 5",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=5",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। नीति की अधिसूचना से दस वर्ष की वैधता वाला कथन (A) इस प्रश्न के संदर्भ में सही नहीं माना गया; सही कथन (B) है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q020",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राजस्थान के राज्य स्तरीय संस्थान",
+      "canonical_subtopic": "डिजिटल संस्थान एवं नवाचार",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_RAJIV_GANDHI_FINTECH_DIGITAL_INSTITUTE",
+      "question_number": 20,
+      "question_text_hi": "राजस्थान में राजीव गांधी फिनटेक डिजिटल संस्थान की स्थापना कहाँ की जा रही है?",
+      "question_text_en": "In Rajasthan, the Rajiv Gandhi Fintech Digital Institute is to be established at:",
+      "original_question_text_en": "In Rajasthan, the Rajiv Gandhi Fintech Digital Institute is to be established at:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जयपुर"
+        },
+        {
+          "key": "2",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "3",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "4",
+          "text": "पाली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jaipur"
+        },
+        {
+          "key": "2",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "3",
+          "text": "Udaipur"
+        },
+        {
+          "key": "4",
+          "text": "Pali"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जोधपुर",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 20",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 20, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=6",
+      "explanation_hi": "राजीव गांधी फिनटेक डिजिटल संस्थान जोधपुर में स्थापित करने की योजना थी। RPSC की अंतिम कुंजी विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q021",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान राजव्यवस्था एवं प्रशासन",
+      "canonical_topic": "राजस्थान के राज्य स्तरीय संस्थान",
+      "canonical_subtopic": "राज्य के विभाग एवं निदेशालय",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_RAjasthan_DIRECTORATE_DIGITAL_AWARD",
+      "question_number": 21,
+      "question_text_hi": "राजस्थान सरकार के किस निदेशालय को वर्ष 2022 के लिए डिजिटल ट्रांसफॉर्मेशन हेतु राष्ट्रीय पुरस्कार दिया गया?",
+      "question_text_en": "Which Directorate of Government of Rajasthan was awarded the National Award for digital transformation for the year 2022?",
+      "original_question_text_en": "Which Directorate of Government of Rajasthan was awarded the National Award for digital transformation for the year 2022?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कॉलेज शिक्षा निदेशालय"
+        },
+        {
+          "key": "2",
+          "text": "आर्थिक एवं सांख्यिकी निदेशालय"
+        },
+        {
+          "key": "3",
+          "text": "शांति एवं अहिंसा निदेशालय"
+        },
+        {
+          "key": "4",
+          "text": "सूचना एवं जनसम्पर्क निदेशालय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Directorate of College Education"
+        },
+        {
+          "key": "2",
+          "text": "Directorate of Economics and Statistics"
+        },
+        {
+          "key": "3",
+          "text": "Directorate of Peace and Nonviolence"
+        },
+        {
+          "key": "4",
+          "text": "Directorate of Information and Public Relations"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — आर्थिक एवं सांख्यिकी निदेशालय",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 21",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 21, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=6",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। पुरस्कार डिजिटल परिवर्तन के लिए राजस्थान के आर्थिक एवं सांख्यिकी निदेशालय को दिया गया था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q022",
+      "concept_id": "",
+      "canonical_subject": "भारतीय सामान्य अध्ययन",
+      "canonical_topic": "विश्व धरोहर एवं संस्कृति",
+      "canonical_subtopic": "यूनेस्को अस्थायी सूची",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_UNESCO_TENTATIVE_LIST_2022",
+      "question_number": 22,
+      "question_text_hi": "दिसम्बर 2022 में भारत के निम्न स्थलों में से कौन-सा यूनेस्को विश्व धरोहर स्थलों की अस्थायी सूची में शामिल नहीं किया गया था?",
+      "question_text_en": "In December 2022, which of the following sites of India was not added to the tentative list of UNESCO World Heritage Sites?",
+      "original_question_text_en": "In December 2022, which of the following sites of India was not added to the tentative list of UNESCO World Heritage Sites?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गुजरात का वडनगर नगर"
+        },
+        {
+          "key": "2",
+          "text": "मोढेरा का सूर्य मंदिर"
+        },
+        {
+          "key": "3",
+          "text": "लेपाक्षी नंदी मंदिर"
+        },
+        {
+          "key": "4",
+          "text": "त्रिपुरा की उनाकोटी की शैल-कट मूर्तियाँ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Vadnagar town of Gujarat"
+        },
+        {
+          "key": "2",
+          "text": "Sun Temple at Modhera"
+        },
+        {
+          "key": "3",
+          "text": "Lepakshi Nandi temple"
+        },
+        {
+          "key": "4",
+          "text": "Rock-cut sculptures of Unakoti in Tripura"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — लेपाक्षी नंदी मंदिर",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 22",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 22, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=6",
+      "explanation_hi": "दिसम्बर 2022 में वडनगर, मोढेरा सूर्य मंदिर और उनाकोटी की शैल-कट मूर्तियाँ यूनेस्को की tentative list में शामिल हुईं; लेपाक्षी नंदी मंदिर उस सूची में नहीं था।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q023",
+      "concept_id": "",
+      "canonical_subject": "सामान्य विज्ञान",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "ब्लॉकचेन एवं क्रिप्टोकरेंसी",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_BLOCKCHAIN_CRYPTOCURRENCY",
+      "question_number": 23,
+      "question_text_hi": "क्रिप्टोकरेंसी निम्नलिखित में से किस तकनीक पर काम करती है?",
+      "question_text_en": "Cryptocurrency works on which of the following technology?",
+      "original_question_text_en": "Cryptocurrency works on which of the following technology?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ब्लॉकचेन"
+        },
+        {
+          "key": "2",
+          "text": "एज कम्प्यूटिंग"
+        },
+        {
+          "key": "3",
+          "text": "क्वांटम टेक्नोलॉजी"
+        },
+        {
+          "key": "4",
+          "text": "ऑगमेंटेड रियलिटी टेक्नोलॉजी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Blockchain"
+        },
+        {
+          "key": "2",
+          "text": "Edge Computing"
+        },
+        {
+          "key": "3",
+          "text": "Quantum Technology"
+        },
+        {
+          "key": "4",
+          "text": "Augmented Reality Technology"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — ब्लॉकचेन",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 23",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 23, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=6",
+      "explanation_hi": "अधिकांश क्रिप्टोकरेंसी लेन-देन का रिकॉर्ड वितरित डिजिटल लेजर अर्थात ब्लॉकचेन पर रखती हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q024",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "नवाचार एवं विकास सूचकांक",
+      "canonical_subtopic": "वैश्विक नवाचार सूचकांक",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_GLOBAL_INNOVATION_INDEX",
+      "question_number": 24,
+      "question_text_hi": "ग्लोबल इनोवेशन इंडेक्स (GII) के अनुसार 2022 में भारत की रैंकिंग थी:",
+      "question_text_en": "As per Global Innovation Index (GII), India's ranking in 2022 was:",
+      "original_question_text_en": "As per Global Innovation Index (GII), India's ranking in 2022 was:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "31वीं"
+        },
+        {
+          "key": "2",
+          "text": "40वीं"
+        },
+        {
+          "key": "3",
+          "text": "41वीं"
+        },
+        {
+          "key": "4",
+          "text": "30वीं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "31st"
+        },
+        {
+          "key": "2",
+          "text": "40th"
+        },
+        {
+          "key": "3",
+          "text": "41st"
+        },
+        {
+          "key": "4",
+          "text": "30th"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 40वीं",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 6,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 24",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 24, PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=6",
+      "explanation_hi": "वैश्विक नवाचार सूचकांक 2022 में भारत की रैंक 40वीं थी। RPSC की अंतिम कुंजी विकल्प 2 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q025",
+      "concept_id": "catalog.rajasthan_geography_location_and_physical_features_aravalli_range",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "स्थिति एवं भौतिक स्वरूप",
+      "canonical_subtopic": "अरावली पर्वतमाला",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 25,
+      "question_text_hi": "निम्नलिखित में से कौन-सा कथन अरावली पर्वतश्रेणी के लिए सही नहीं है?",
+      "question_text_en": "Which one of the following is not correct for the Aravalli ranges?",
+      "original_question_text_en": "Which one of the following is not correct for the Aravalli ranges?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आज अरावली पर्वतश्रेणी केवल अवशिष्ट पर्वत हैं।"
+        },
+        {
+          "key": "2",
+          "text": "अरावली पर्वतश्रेणी भारत में महान जल-विभाजक का भाग बनाती है।"
+        },
+        {
+          "key": "3",
+          "text": "अरावली पर्वतश्रेणी की उत्पत्ति मेसोजोइक कल्प के उत्तरार्द्ध में हुई है।"
+        },
+        {
+          "key": "4",
+          "text": "अरावली पर्वतश्रेणी का दक्षिण-पश्चिमी भाग उत्तर-पूर्वी भाग की तुलना में चौड़ा है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Today Aravalli ranges are only residual mountains."
+        },
+        {
+          "key": "2",
+          "text": "Aravalli mountains form part of the great water divide in India."
+        },
+        {
+          "key": "3",
+          "text": "Aravallis originated in the late Mesozoic era."
+        },
+        {
+          "key": "4",
+          "text": "The south-west part of Aravallis is broader than the north-east part."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — अरावली पर्वतश्रेणी की उत्पत्ति मेसोजोइक कल्प के उत्तरार्द्ध में हुई है।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 25",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 25, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=7",
+      "explanation_hi": "अरावली विश्व की अत्यंत प्राचीन पर्वत प्रणालियों में है; इसकी उत्पत्ति मेसोजोइक कल्प में नहीं हुई। इसलिए कथन 3 गलत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q026",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 26,
+      "question_text_hi": "सालार वन निम्नलिखित में से किन जिलों में मिलते हैं?",
+      "question_text_en": "Salar forests are found in which of the following districts?",
+      "original_question_text_en": "Salar forests are found in which of the following districts?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोटा, बूंदी, झालावाड़"
+        },
+        {
+          "key": "2",
+          "text": "अलवर, चित्तौड़गढ़, उदयपुर"
+        },
+        {
+          "key": "3",
+          "text": "सिरोही, पाली, डूंगरपुर"
+        },
+        {
+          "key": "4",
+          "text": "टोंक, नागौर, करौली"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kota, Bundi, Jhalawar"
+        },
+        {
+          "key": "2",
+          "text": "Alwar, Chittorgarh, Udaipur"
+        },
+        {
+          "key": "3",
+          "text": "Sirohi, Pali, Dungarpur"
+        },
+        {
+          "key": "4",
+          "text": "Tonk, Nagaur, Karauli"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अलवर, चित्तौड़गढ़ और उदयपुर",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 26",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 26, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=7",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है; सालार वन के प्रमुख क्षेत्र अलवर, चित्तौड़गढ़ और उदयपुर माने गए हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q027",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 27,
+      "question_text_hi": "डूंगरपुर और बाँसवाड़ा जिलों में किस प्रकार की मृदा मिलती है?",
+      "question_text_en": "Which type of soil is found in Dungarpur and Banswara districts?",
+      "original_question_text_en": "Which type of soil is found in Dungarpur and Banswara districts?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "काली मृदा"
+        },
+        {
+          "key": "2",
+          "text": "लाल-लोम मृदा"
+        },
+        {
+          "key": "3",
+          "text": "पीली-भूरी मृदा"
+        },
+        {
+          "key": "4",
+          "text": "जलोढ़ मृदा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Black soil"
+        },
+        {
+          "key": "2",
+          "text": "Red loam soil"
+        },
+        {
+          "key": "3",
+          "text": "Yellowish brown soil"
+        },
+        {
+          "key": "4",
+          "text": "Alluvial soil"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — लाल-लोम मृदा",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 27",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 27, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=7",
+      "explanation_hi": "दक्षिणी राजस्थान के डूंगरपुर और बाँसवाड़ा जिलों में लाल-लोम मृदा प्रमुख रूप से पाई जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q028",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज एवं उद्योग",
+      "canonical_subtopic": "तांबा खनन क्षेत्र",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_RAJASTHAN_COPPER_MINING_AREAS",
+      "question_number": 28,
+      "question_text_hi": "निम्नलिखित में से कौन-से तांबा खनन क्षेत्र हैं? A. खेतड़ी–सिंघाना पेटी, B. खो–दरीबा पेटी, C. चौमू–मोरिया–बनोल पेटी, D. पुर–बनेड़ा क्षेत्र। सही कूट चुनिए।",
+      "question_text_en": "Which of the following are copper mining areas?",
+      "original_question_text_en": "Which of the following are copper mining areas?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "A, B एवं C"
+        },
+        {
+          "key": "2",
+          "text": "A, C एवं D"
+        },
+        {
+          "key": "3",
+          "text": "B, C एवं D"
+        },
+        {
+          "key": "4",
+          "text": "A, B एवं D"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "A, B and C"
+        },
+        {
+          "key": "2",
+          "text": "A, C and D"
+        },
+        {
+          "key": "3",
+          "text": "B, C and D"
+        },
+        {
+          "key": "4",
+          "text": "A, B and D"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — A, B एवं D",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 28",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 28, PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=7",
+      "explanation_hi": "RPSC की अंतिम कुंजी विकल्प 4 बताती है। खेतड़ी–सिंघाना, खो–दरीबा और पुर–बनेड़ा क्षेत्र तांबा खनन/भंडारों से संबंधित हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q029",
+      "concept_id": "",
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "सेवा क्षेत्र एवं डिजिटल अर्थव्यवस्था",
+      "canonical_subtopic": "IT-BPM उद्योग",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_IT_BPM_GDP_SHARE",
+      "question_number": 29,
+      "question_text_hi": "इंडिया ब्रांड इक्विटी फाउंडेशन (IBEF) के अनुसार वित्तीय वर्ष 2022 में भारत के सकल घरेलू उत्पाद में IT-BPM क्षेत्र की भागीदारी थी:",
+      "question_text_en": "As per India Brand Equity Foundation (IBEF), the share of the IT-BPM sector in India's GDP in financial year 2022 was:",
+      "original_question_text_en": "As per India Brand Equity Foundation (IBEF), the share of the IT-BPM sector in India's GDP in financial year 2022 was:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10.4%"
+        },
+        {
+          "key": "2",
+          "text": "7.4%"
+        },
+        {
+          "key": "3",
+          "text": "12.6%"
+        },
+        {
+          "key": "4",
+          "text": "6.2%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10.4%"
+        },
+        {
+          "key": "2",
+          "text": "7.4%"
+        },
+        {
+          "key": "3",
+          "text": "12.6%"
+        },
+        {
+          "key": "4",
+          "text": "6.2%"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 7.4%",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 29",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 29, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=8",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। प्रश्न में IBEF के FY2022 संदर्भ में IT-BPM क्षेत्र की GDP हिस्सेदारी पूछी गई है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q030",
+      "concept_id": "",
+      "canonical_subject": "सामान्य विज्ञान",
+      "canonical_topic": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_subtopic": "क्लाउड कम्प्यूटिंग",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_CLOUD_IAAS",
+      "question_number": 30,
+      "question_text_hi": "क्लाउड कम्प्यूटिंग के संदर्भ में ‘IaaS’ किसका संक्षिप्तीकरण है?",
+      "question_text_en": "In the context of cloud computing, 'IaaS' is abbreviated for:",
+      "original_question_text_en": "In the context of cloud computing, 'IaaS' is abbreviated for:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Internet as a Service"
+        },
+        {
+          "key": "2",
+          "text": "Information as a Service"
+        },
+        {
+          "key": "3",
+          "text": "Infrastructure as a Service"
+        },
+        {
+          "key": "4",
+          "text": "Information and Advertising System"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Internet as a Service"
+        },
+        {
+          "key": "2",
+          "text": "Information as a Service"
+        },
+        {
+          "key": "3",
+          "text": "Infrastructure as a Service"
+        },
+        {
+          "key": "4",
+          "text": "Information and Advertising System"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — Infrastructure as a Service",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 30",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 30, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=8",
+      "explanation_hi": "IaaS का पूरा नाम Infrastructure as a Service है। इसमें क्लाउड प्रदाता सर्वर, स्टोरेज और नेटवर्क जैसे कंप्यूटिंग संसाधन सेवा के रूप में उपलब्ध कराता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q031",
+      "concept_id": "",
+      "canonical_subject": "सामान्य अध्ययन",
+      "canonical_topic": "विपणन के मूल सिद्धांत",
+      "canonical_subtopic": "आवश्यकता, चाहत और मांग",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_MARKETING_NEEDS_WANTS_DEMANDS",
+      "question_number": 31,
+      "question_text_hi": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "question_text_en": "Which of the following statement is false?",
+      "original_question_text_en": "Which of the following statement is false?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आवश्यकताएँ बुनियादी मानव जरूरतों का वर्णन करती हैं।"
+        },
+        {
+          "key": "2",
+          "text": "एक व्यक्ति को भोजन की जरूरत है लेकिन आम चाहता है।"
+        },
+        {
+          "key": "3",
+          "text": "विपणक आवश्यकताएँ बनाते हैं।"
+        },
+        {
+          "key": "4",
+          "text": "माँग भुगतान करने की क्षमता द्वारा समर्थित विशिष्ट उत्पादों के लिए इच्छाएँ हैं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Needs describe basic human requirements."
+        },
+        {
+          "key": "2",
+          "text": "A person needs food but wants mangoes."
+        },
+        {
+          "key": "3",
+          "text": "Marketers create needs."
+        },
+        {
+          "key": "4",
+          "text": "Demands are wants for specific products backed by ability to pay."
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — विपणक आवश्यकताएँ बनाते हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 31",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 31, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=8",
+      "explanation_hi": "विपणक मौजूदा जरूरतों को पहचानकर उन्हें पूरा करने के लिए उत्पाद/सेवाएँ प्रस्तुत करते हैं; वे मूल मानवीय आवश्यकताएँ पैदा नहीं करते। विकल्प 3 असत्य है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q032",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "स्वास्थ्य सेवाओं का विपणन",
+      "canonical_subtopic": "सार्वजनिक अस्पताल एवं सामाजिक विपणन",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_HOSPITAL_SOCIAL_MARKETING",
+      "question_number": 32,
+      "question_text_hi": "सार्वजनिक चिकित्सालय मूलतः किस प्रकार के विपणन से संबंधित होते हैं?",
+      "question_text_en": "Public hospitals are basically engaged with:",
+      "original_question_text_en": "Public hospitals are basically engaged with:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कॉर्पोरेट मार्केटिंग"
+        },
+        {
+          "key": "2",
+          "text": "वाणिज्यिक मार्केटिंग"
+        },
+        {
+          "key": "3",
+          "text": "सामाजिक (सोशल) मार्केटिंग"
+        },
+        {
+          "key": "4",
+          "text": "उत्पाद (प्रोडक्ट) मार्केटिंग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Corporate marketing"
+        },
+        {
+          "key": "2",
+          "text": "Commercial marketing"
+        },
+        {
+          "key": "3",
+          "text": "Social marketing"
+        },
+        {
+          "key": "4",
+          "text": "Product marketing"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सामाजिक (सोशल) मार्केटिंग",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 32",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 32, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=8",
+      "explanation_hi": "सार्वजनिक अस्पतालों का मूल उद्देश्य जनस्वास्थ्य और सामाजिक कल्याण है; इसलिए उनका कार्य सामाजिक विपणन से जुड़ता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q033",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "वित्तीय प्रबंधन",
+      "canonical_subtopic": "बैलेंस शीट",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_HOSPITAL_FINANCIAL_MANAGEMENT",
+      "question_number": 33,
+      "question_text_hi": "किसी व्यवसाय के एक निश्चित दिन पर संपत्तियों और दायित्वों का विवरण कहलाता है—",
+      "question_text_en": "Statement containing assets and liabilities of a business on a particular date is called:",
+      "original_question_text_en": "Statement containing assets and liabilities of a business on a particular date is called:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ट्रायल बैलेंस"
+        },
+        {
+          "key": "2",
+          "text": "बैलेंस शीट"
+        },
+        {
+          "key": "3",
+          "text": "जर्नल"
+        },
+        {
+          "key": "4",
+          "text": "जर्नलाइजिंग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Trial balance"
+        },
+        {
+          "key": "2",
+          "text": "Balance sheet"
+        },
+        {
+          "key": "3",
+          "text": "Journal"
+        },
+        {
+          "key": "4",
+          "text": "Journalising"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बैलेंस शीट",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 33",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 33, PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=8",
+      "explanation_hi": "बैलेंस शीट किसी निश्चित तिथि पर संस्था की परिसंपत्तियों, देनदारियों और पूँजी/इक्विटी की स्थिति दर्शाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q034",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "राष्ट्रीय स्वास्थ्य मिशन एवं प्राथमिक स्वास्थ्य",
+      "canonical_subtopic": "ग्राम स्वास्थ्य योजना एवं VHNSC",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_VHSNC_NHM",
+      "question_number": 34,
+      "question_text_hi": "राष्ट्रीय स्वास्थ्य मिशन के अंतर्गत ग्राम स्वास्थ्य योजना बनाने के लिए कौन-सी समिति उत्तरदायी है?",
+      "question_text_en": "Under the National Health Mission, which committee is responsible for making the plan for village health?",
+      "original_question_text_en": "Under the National Health Mission, which committee is responsible for making the plan for village health?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पंचायत स्वास्थ्य समिति (PHC)"
+        },
+        {
+          "key": "2",
+          "text": "ग्राम स्वास्थ्य योजना एवं प्रबंधन समिति (VHPMC)"
+        },
+        {
+          "key": "3",
+          "text": "ग्राम स्वास्थ्य स्वच्छता एवं पोषण समिति (VHSNC)"
+        },
+        {
+          "key": "4",
+          "text": "रोगी कल्याण समिति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Panchayat Health Committee (PHC)"
+        },
+        {
+          "key": "2",
+          "text": "Village Health Planning and Management Committee (VHPMC)"
+        },
+        {
+          "key": "3",
+          "text": "Village Health Sanitation and Nutrition Committee (VHSNC)"
+        },
+        {
+          "key": "4",
+          "text": "Rogi Kalyan Samiti"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — ग्राम स्वास्थ्य स्वच्छता एवं पोषण समिति (VHSNC)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 34",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 34, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=9",
+      "explanation_hi": "ग्राम स्तर पर स्वास्थ्य, स्वच्छता और पोषण संबंधी योजना एवं सामुदायिक भागीदारी के लिए Village Health Sanitation and Nutrition Committee (VHSNC) कार्य करती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q035",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "राष्ट्रीय स्वास्थ्य नीति",
+      "canonical_subtopic": "राष्ट्रीय स्वास्थ्य नीति 2017 के लक्ष्य",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_NATIONAL_HEALTH_POLICY_2017",
+      "question_number": 35,
+      "question_text_hi": "राष्ट्रीय स्वास्थ्य नीति, 2017 के निम्नलिखित सभी लक्ष्य हैं, सिवाय—",
+      "question_text_en": "All of the following are goals of National Health Policy, 2017 except:",
+      "original_question_text_en": "All of the following are goals of National Health Policy, 2017 except:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जन्म के समय जीवन प्रत्याशा को 2025 तक 67.5 से 70 वर्ष तक बढ़ाना।"
+        },
+        {
+          "key": "2",
+          "text": "2025 तक कुल प्रजनन दर 2.1 तक लाना।"
+        },
+        {
+          "key": "3",
+          "text": "2025 तक पाँच वर्ष से कम आयु की मृत्यु दर को 23 तक घटाना।"
+        },
+        {
+          "key": "4",
+          "text": "2025 तक नवजात मृत्यु दर को 6 तक घटाना।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Increase life expectancy at birth from 67.5 to 70 by 2025."
+        },
+        {
+          "key": "2",
+          "text": "Reduce total fertility rate to 2.1 by 2025."
+        },
+        {
+          "key": "3",
+          "text": "Reduce under-five mortality to 23 by 2025."
+        },
+        {
+          "key": "4",
+          "text": "Reduce neonatal mortality to 6 by 2025."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 2025 तक नवजात मृत्यु दर को 6 तक घटाना।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 35",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 35, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=9",
+      "explanation_hi": "राष्ट्रीय स्वास्थ्य नीति 2017 में नवजात मृत्यु दर के लिए 2025 तक 16 प्रति 1,000 जीवित जन्म का लक्ष्य था, 6 नहीं। अतः कथन 4 दिए गए प्रश्न में अपवाद है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q036",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "स्वास्थ्य सेवा प्रणाली",
+      "canonical_subtopic": "द्वितीयक स्तर की स्वास्थ्य सेवाएँ",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SECONDARY_HEALTH_CARE",
+      "question_number": 36,
+      "question_text_hi": "द्वितीय स्तर की स्वास्थ्य सेवा सामान्यतः कहाँ प्रदान की जाती है?",
+      "question_text_en": "Secondary level of health care is generally provided in:",
+      "original_question_text_en": "Secondary level of health care is generally provided in:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्राथमिक स्वास्थ्य केंद्र (PHC)"
+        },
+        {
+          "key": "2",
+          "text": "उपकेन्द्रों में"
+        },
+        {
+          "key": "3",
+          "text": "जिला चिकित्सालयों में"
+        },
+        {
+          "key": "4",
+          "text": "आयुर्विज्ञान महाविद्यालयों में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "PHC"
+        },
+        {
+          "key": "2",
+          "text": "Sub-centres"
+        },
+        {
+          "key": "3",
+          "text": "District Hospitals"
+        },
+        {
+          "key": "4",
+          "text": "Medical Colleges"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जिला चिकित्सालयों में",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 36",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 36, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=9",
+      "explanation_hi": "स्वास्थ्य सेवा के द्वितीयक स्तर पर सामान्य विशेषज्ञ सेवाएँ उपलब्ध होती हैं, जो सामान्यतः जिला चिकित्सालयों में प्रदान की जाती हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q037",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "स्वास्थ्य सेवा प्रणाली",
+      "canonical_subtopic": "अस्पतालों में बिस्तर का अनुपात",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_PUBLIC_HOSPITAL_BED_RATIO",
+      "question_number": 37,
+      "question_text_hi": "राष्ट्रीय स्वास्थ्य नीति, 2017 क्या सिफारिश करती है?",
+      "question_text_en": "National Health Policy, 2017 recommends:",
+      "original_question_text_en": "National Health Policy, 2017 recommends:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रति 1,000 की आबादी पर 1 बिस्तर"
+        },
+        {
+          "key": "2",
+          "text": "प्रति 1,000 की आबादी पर 2 बिस्तर"
+        },
+        {
+          "key": "3",
+          "text": "प्रति 1,000 की आबादी पर 3 बिस्तर"
+        },
+        {
+          "key": "4",
+          "text": "प्रति 1,000 की आबादी पर 4 बिस्तर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1 bed per 1000 population"
+        },
+        {
+          "key": "2",
+          "text": "2 beds per 1000 population"
+        },
+        {
+          "key": "3",
+          "text": "3 beds per 1000 population"
+        },
+        {
+          "key": "4",
+          "text": "4 beds per 1000 population"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रति 1,000 की आबादी पर 2 बिस्तर",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_2_TO_10_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 37",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 37, PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=9",
+      "explanation_hi": "राष्ट्रीय स्वास्थ्य नीति 2017 का लक्ष्य सार्वजनिक स्वास्थ्य संस्थानों में 2 बिस्तर प्रति 1,000 जनसंख्या का प्रावधान करना है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    }
+  ]
+}
