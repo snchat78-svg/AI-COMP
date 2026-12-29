@@ -1593,6 +1593,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
     );
 
+    final sr37GkEighthRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr37_q116_149_candidates.json',
+      sourceId: 'SR-37',
+      examName: 'Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf',
+      expectedCount: 34,
+      expectedMaxQuestionNumber: 149,
+      expectedQuestionNumbers: const <int>{116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-10-17',
+    );
+
     final sr30RajasthanGkSixthRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr30_rj_gk_q80_87_q96_100_candidates.json',
       sourceId: 'SR-30',
@@ -3245,6 +3256,7 @@ class LocalPreviousPaperCandidates {
       ...sr37GkFifthRows,
       ...sr37GkSixthRows,
       ...sr37GkSeventhRows,
+      ...sr37GkEighthRows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {
