@@ -1858,3 +1858,21 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 - Exact current main HEAD at this note: `3c49c34fdca644e8a90e72ef24f148f6c365e114`. Backend run #52536461903 passed on parent `4d2481f`; exact-head backend run #52537602317 and Flutter run #52537602335 were still in progress at checkout when this note was written. Do not claim new Flutter tests or APK success until those exact-head runs complete.
 - The previous failed run's APK artifact #18142374170 was downloaded and inspected only to diagnose provenance: ZIP 28,037,620 bytes; APK 57,793,837 bytes; APK SHA-256 `1a004187277285c1c6c93654c08aba8c105785cc93c3189fc9c2703bca60b3eb`. Do not distribute it: it predates this fix and its own Flutter test suite failed.
 - Next: check exact-head backend/Flutter results and the new release APK artifact, then continue the remaining SR-1–SR-40 question-content backlog from the project continuity checkpoint. No claim of SR-1–SR-40 completion.
+
+## 2026-12-29 — SR-36 Q1–Q100 complete as Previous Paper review candidates
+
+- Source verified from original cover: RPSC Sr. Teacher (Sanskrit Education Department) Competitive Examination 2022, GK and Education Psychology (Group-B), date **12-02-2023**, booklet **STS-32**, paper code **02**, 100 questions. Source: `docs/sources/36.pdf`; SHA-256 `f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6`.
+- Answer source: RPSC official final answer key dated **26-12-2024**, direct PDF: https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf. Candidate answer positions Q1–Q100 are matched against this key.
+- Added five sequential offline Previous Paper assets:
+  - `gk_20_dec_2026_sr36_q1_23_candidates.json`
+  - `gk_20_dec_2026_sr36_q24_34_candidates.json`
+  - `gk_20_dec_2026_sr36_q35_56_candidates.json`
+  - `gk_20_dec_2026_sr36_q57_70_candidates.json`
+  - `gk_20_dec_2026_sr36_q71_100_candidates.json`
+- All source question pages PDF pp.2–23 were visually inspected from the rendered page images. **100/100** question appearances now have Hindi and English stems, four Hindi and English options, official final-key option, Hindi answer, a question-specific Hindi explanation draft, source PDF page/link/hash, paper identity, and subject/topic/subtopic labels.
+- No question was skipped for OCR unreadability in SR-36 Q1–Q100. There are no deleted questions in the tracked final-key range.
+- Added complete 100-question tracker: `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR36_QUESTION_TRACKER.csv`. It records all 100 consecutive question numbers with exact page locators and candidate assets.
+- App integration: registered all five assets in `apps/mobile/pubspec.yaml`, loaded them through `LocalPreviousPaperCandidates`, added loader guard checks, aggregate count and per-batch regression tests. Offline review candidate total is now **3,632** unique records; **440** have explicit local-only subject/topic/subtopic grouping because a permanent canonical concept ID still needs taxonomy review. In SR-36 itself, **50** are local-only grouping candidates; complete Hindi labels are present and no canonical ID was invented.
+- Candidate lane remains `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`. Independent answer/explanation and permanent topic review are still needed; do not promote to VERIFIED or Quiz.
+- New latest-main CI runs triggered by these updates must be checked for exact-HEAD Backend tests, Flutter analysis/build, APK upload and full mobile tests. Do not call the APK ready until all corresponding steps are verified; if Firebase secret is unavailable the CI artifact is only an offline/local preview.
+- Next source in sequence: **SR-37**. Verify its original cover and the correct RPSC final answer key before importing any question. Continue question-by-question from rendered pages; record unreadable questions as skipped with exact page/reason, never guess.
