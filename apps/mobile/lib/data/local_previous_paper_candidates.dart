@@ -1439,6 +1439,17 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24',
     );
 
+    final sr34EducationalPsychologyRows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr34_educational_psychology_q59_78_candidates.json',
+      sourceId: 'SR-34',
+      examName: 'Senior Physical Education Teacher (Sec. Edu. Dept.) Comp. Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf',
+      expectedCount: 20,
+      expectedMaxQuestionNumber: 78,
+      expectedQuestionNumbers: const <int>{59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78},
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2025-01-24',
+    );
+
     final sr35IndianWorldGkRows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr35_indian_world_gk_q8_q30_57_candidates.json',
       sourceId: 'SR-35',
@@ -3075,6 +3086,7 @@ class LocalPreviousPaperCandidates {
       ...sr33ScienceRows,
       ...jloPaperIvRows,
       ...sr34IndianWorldGkRows,
+      ...sr34EducationalPsychologyRows,
       ...sr35IndianWorldGkRows,
       ...sr31RajasthanGkRows,
       ...sr31FoodSafetyRows,
