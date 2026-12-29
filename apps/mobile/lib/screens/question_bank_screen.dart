@@ -1126,8 +1126,11 @@ class _TopicQuestionBankDetailScreenState
     final answerMessage = hasOfficialFinalKey
         ? 'RPSC की आधिकारिक अंतिम उत्तर-कुंजी के अनुसार सही उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption'
         : hasFinalKeyAvailablePending
-            ? 'RPSC की अंतिम उत्तर-कुंजी उपलब्ध है; इस प्रश्न का विकल्प-मिलान लंबित है। संभावित उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption'
+            ? item.modelKeyOptionNumber > 0
+                ? 'RPSC की अंतिम उत्तर-कुंजी उपलब्ध है; इस प्रश्न का विकल्प-मिलान लंबित है। संभावित उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption'
+                : 'RPSC की अंतिम उत्तर-कुंजी उपलब्ध है; मूल पुस्तिका के चार विकल्पों से इसका मिलान लंबित है। अभी कोई उत्तर विकल्प नहीं दिखाया गया है।'
             : 'RPSC मॉडल उत्तर-कुंजी के अनुसार अस्थायी उत्तर: विकल्प ${item.modelKeyOptionNumber}. $answerOption';
+    final hasRawOcrBlock = item.answerReviewFlag.contains('RAW_OCR_BLOCK');
     return Card(
       key: ValueKey('pyq-candidate-${item.candidateId}'),
       child: Padding(
@@ -1179,7 +1182,16 @@ class _TopicQuestionBankDetailScreenState
             if (item.originalQuestionTextEnglish != null) ...[
               const SizedBox(height: 8),
               Text(
-                'मूल अंग्रेज़ी प्रश्न: ${item.originalQuestionTextEnglish}',
+                hasRawOcrBlock
+                    ? 'मूल स्रोत OCR पाठ: ${item.originalQuestionTextEnglish}'
+                    : 'मूल अंग्रेज़ी प्रश्न: ${item.originalQuestionTextEnglish}',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+            if (hasRawOcrBlock) ...[
+              const SizedBox(height: 6),
+              Text(
+                'यह OCR-आधारित स्रोत-पाठ है। चार विकल्पों का अलग-अलग विभाजन, हिंदी प्रतिलेखन और अंतिम-कुंजी का विकल्प-मिलान अभी बाकी है।',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -1228,6 +1240,14 @@ class _TopicQuestionBankDetailScreenState
               const SizedBox(height: 5),
               Text(
                 'व्याख्या: ${item.explanationHindi!}',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+            if (item.explanationHindi == null ||
+                item.explanationHindi!.isEmpty) ...[
+              const SizedBox(height: 5),
+              Text(
+                'हिंदी व्याख्या उपलब्ध नहीं है; विषय-विशेषज्ञ द्वारा व्याख्या लिखना और जाँचना बाकी है।',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -1337,9 +1357,12 @@ class _PreviousExamSubjectsScreenState extends State<PreviousExamSubjectsScreen>
       final localConceptsBySubject = <String, Set<String>>{};
 
       for (final item in candidates) {
-        localConceptsBySubject
-            .putIfAbsent(item.subject, () => <String>{})
-            .add(item.conceptId);
+        final topicLookupId = item.topicLookupId;
+        if (topicLookupId.isNotEmpty) {
+          localConceptsBySubject
+              .putIfAbsent(item.subject, () => <String>{})
+              .add(topicLookupId);
+        }
         for (final related in item.relatedTopics) {
           localConceptsBySubject
               .putIfAbsent(related.subject, () => <String>{})

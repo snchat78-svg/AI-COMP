@@ -6,16 +6,16 @@ import 'package:ai_comp_mobile/data/local_previous_paper_candidates.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   // Bundled candidates are immutable; reuse the parsed cache across tests.
-  // Resetting after every test re-parses the full 3,092-record bank repeatedly.
+  // Resetting after every test re-parses the full 3,460-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3092 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3460 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3092));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3092));
+    expect(items, hasLength(3460));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3460));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
-    expect(localOnlyMappings, hasLength(22));
+    expect(localOnlyMappings, hasLength(390));
     expect(
       localOnlyMappings.every((item) =>
           item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') &&
@@ -30,7 +30,7 @@ void main() {
       sr30PendingMappingRows.map((item) => item.questionNumber).toSet(),
       Set<int>.from(List<int>.generate(22, (index) => index + 58)),
     );
-    expect(items.every((item) => item.optionsHindi.length == 4), isTrue);
+    expect(items.every((item) => item.optionsHindi.length == 4 || item.answerReviewFlag.contains('RAW_OCR_BLOCK')), isTrue);
     expect(items.every((item) => item.reviewStatus == 'NEEDS_REVIEW'), isTrue);
     expect(
       items.every((item) =>
@@ -44,6 +44,53 @@ void main() {
   });
 
 
+
+  test('SR-2 exposes 149 raw OCR questions and excludes final-key-deleted Q25', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr2 = items
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-2-Q'))
+        .toList(growable: false);
+    expect(sr2, hasLength(149));
+    expect(
+      sr2.map((item) => item.questionNumber).toSet(),
+      Set<int>.from(List<int>.generate(150, (index) => index + 1)..remove(25)),
+    );
+    expect(sr2.every((item) =>
+        item.optionsHindi.isEmpty &&
+        item.modelKeyOptionNumber == 0 &&
+        item.answerKeyStatus == 'FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING' &&
+        item.answerReviewFlag.contains('RAW_OCR_BLOCK') &&
+        item.originalQuestionTextEnglish?.isNotEmpty == true &&
+        item.topicLookupId.startsWith('local-review:')), isTrue);
+    expect(sr2.every((item) => item.questionNumber != 25), isTrue);
+  });
+
+  test('SR-3 Q41-Q150 and SR-4 Q41-Q150 except deleted Q139 load as review-only bilingual candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final sr3 = items.where((item) =>
+        item.candidateId.startsWith('GK20DEC26-SR-3-Q') &&
+        item.questionNumber >= 41).toList(growable: false);
+    final sr4 = items.where((item) =>
+        item.candidateId.startsWith('GK20DEC26-SR-4-Q') &&
+        item.questionNumber >= 41).toList(growable: false);
+    expect(sr3, hasLength(110));
+    expect(sr4, hasLength(109));
+    expect(sr3.every((item) =>
+        item.optionsHindi.length == 4 &&
+        item.optionsEnglish.length == 4 &&
+        item.modelKeyOptionNumber >= 1 &&
+        item.explanationHindi == null &&
+        item.reviewStatus == 'NEEDS_REVIEW' &&
+        item.topicLookupId.startsWith('local-review:')), isTrue);
+    expect(sr4.every((item) =>
+        item.optionsHindi.length == 4 &&
+        item.optionsEnglish.length == 4 &&
+        item.modelKeyOptionNumber >= 1 &&
+        item.explanationHindi == null &&
+        item.reviewStatus == 'NEEDS_REVIEW' &&
+        item.topicLookupId.startsWith('local-review:') &&
+        item.questionNumber != 139), isTrue);
+  });
 
   test('SR-1 Q1-Q100 are page-image matched and reconciled to the official 2026 final key; deleted Q52 is excluded', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();

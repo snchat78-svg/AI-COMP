@@ -258,6 +258,12 @@ class LocalPreviousPaperCandidates {
       'assets/question_bank/gk_20_dec_2026_sr33_rj_gk_q1_40_candidates.json';
   static const String _sr1GkAssetPath =
       'assets/question_bank/sr1_gk_q1_100_candidates.json';
+  static const String _sr2RawReviewAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr2_raw_ocr_q1_150_candidates.json';
+  static const String _sr3AyushReviewAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr3_ayush_q41_150_candidates.json';
+  static const String _sr4AyushReviewAssetPath =
+      'assets/question_bank/gk_20_dec_2026_sr4_ayush_q41_150_candidates.json';
   static const String _sr3GkAssetPath =
       'assets/question_bank/gk_20_dec_2026_sr3_q1_40_candidates.json';
   static const String _sr4GkAssetPath =
@@ -2869,7 +2875,37 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_FINAL_ANSWER_KEY_WITH_Q139_DELETED',
     );
 
+    final sr2RawReviewRows = await _readRawOcrReviewAsset(
+      _sr2RawReviewAssetPath,
+      expectedCount: 149,
+      expectedMaxQuestionNumber: 150,
+      excludedQuestionNumbers: const <int>{25},
+      sourcePathPrefix:
+          'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/2.%20gk%20%20RPSC%2020%20Dec%202026.pdf',
+    );
+    final sr3AyushReviewRows = await _readAyushSubjectReviewAsset(
+      _sr3AyushReviewAssetPath,
+      sourceId: 'SR-3',
+      paperName: 'Lecturer Shalakya Tantra',
+      expectedCount: 110,
+      excludedQuestionNumbers: const <int>{},
+      sourcePathPrefix:
+          'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/3.%20gk%2020%20dec%2026.pdf',
+    );
+    final sr4AyushReviewRows = await _readAyushSubjectReviewAsset(
+      _sr4AyushReviewAssetPath,
+      sourceId: 'SR-4',
+      paperName: 'Lecturer Swasthvritta',
+      expectedCount: 109,
+      excludedQuestionNumbers: const <int>{139},
+      sourcePathPrefix:
+          'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/4.gk%2020%20Dec%2026%20.pdf',
+    );
+
     final allRows = <LocalPreviousPaperCandidate>[
+      ...sr2RawReviewRows,
+      ...sr3AyushReviewRows,
+      ...sr4AyushReviewRows,
       ...rows,
       ...sr1GkRows,
       ...sr3GkRows,
@@ -3004,6 +3040,140 @@ class LocalPreviousPaperCandidates {
     }
     return List.unmodifiable(allRows);
   }
+  static Future<List<LocalPreviousPaperCandidate>> _readRawOcrReviewAsset(
+    String assetPath, {
+    required int expectedCount,
+    required int expectedMaxQuestionNumber,
+    required Set<int> excludedQuestionNumbers,
+    required String sourcePathPrefix,
+  }) async {
+    final decoded = jsonDecode(await rootBundle.loadString(assetPath));
+    if (decoded is! Map<String, dynamic> ||
+        decoded['items'] is! List ||
+        decoded['candidate_count'] != expectedCount ||
+        decoded['review_status'] != 'NEEDS_REVIEW' ||
+        decoded['live_database_write'] != false ||
+        decoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw const FormatException('Raw OCR review asset metadata is invalid.');
+    }
+    final rows = (decoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    final numbers = rows.map((item) => item.questionNumber).toSet();
+    final expectedNumbers = Set<int>.from(
+      List<int>.generate(expectedMaxQuestionNumber, (index) => index + 1),
+    )..removeAll(excludedQuestionNumbers);
+    if (rows.length != expectedCount ||
+        rows.map((item) => item.candidateId).toSet().length != expectedCount ||
+        numbers.length != expectedCount ||
+        numbers.difference(expectedNumbers).isNotEmpty ||
+        expectedNumbers.difference(numbers).isNotEmpty ||
+        rows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-SR-2-Q') ||
+            item.conceptId.isNotEmpty ||
+            !item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') ||
+            item.topicLookupId.isEmpty ||
+            item.questionNumber < 1 ||
+            item.questionNumber > expectedMaxQuestionNumber ||
+            excludedQuestionNumbers.contains(item.questionNumber) ||
+            item.questionTextHindi.isEmpty ||
+            (item.originalQuestionTextEnglish ?? '').trim().isEmpty ||
+            item.optionsHindi.isNotEmpty ||
+            item.optionsEnglish.isNotEmpty ||
+            item.modelKeyOptionNumber != 0 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi != null ||
+            item.pdfPage < 1 ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith(sourcePathPrefix) ||
+            item.answerKeyStatus != 'FINAL_KEY_AVAILABLE_RECONCILIATION_PENDING' ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw const FormatException(
+        'SR-2 raw OCR candidates must be source-located, unique, locally grouped, '
+        'option-unsegmented and final-key-reconciliation-pending.',
+      );
+    }
+    return rows;
+  }
+
+  static Future<List<LocalPreviousPaperCandidate>> _readAyushSubjectReviewAsset(
+    String assetPath, {
+    required String sourceId,
+    required String paperName,
+    required int expectedCount,
+    required Set<int> excludedQuestionNumbers,
+    required String sourcePathPrefix,
+  }) async {
+    final decoded = jsonDecode(await rootBundle.loadString(assetPath));
+    if (decoded is! Map<String, dynamic> ||
+        decoded['items'] is! List ||
+        decoded['candidate_count'] != expectedCount ||
+        decoded['review_status'] != 'NEEDS_REVIEW' ||
+        decoded['live_database_write'] != false ||
+        decoded['previous_year_paper_lane'] !=
+            'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM') {
+      throw FormatException('$sourceId Ayush review asset metadata is invalid.');
+    }
+    final rows = (decoded['items'] as List)
+        .whereType<Map>()
+        .map((value) => LocalPreviousPaperCandidate.fromJson(
+              Map<String, dynamic>.from(value),
+            ))
+        .toList(growable: false);
+    final numbers = rows.map((item) => item.questionNumber).toSet();
+    final expectedNumbers = Set<int>.from(
+      List<int>.generate(110, (index) => index + 41),
+    )..removeAll(excludedQuestionNumbers);
+    if (rows.length != expectedCount ||
+        rows.map((item) => item.candidateId).toSet().length != expectedCount ||
+        numbers.length != expectedCount ||
+        numbers.difference(expectedNumbers).isNotEmpty ||
+        expectedNumbers.difference(numbers).isNotEmpty ||
+        rows.any((item) =>
+            !item.candidateId.startsWith('GK20DEC26-$sourceId-Q') ||
+            item.conceptId.isNotEmpty ||
+            !item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') ||
+            item.topicLookupId.isEmpty ||
+            item.subject.isEmpty ||
+            item.topic.isEmpty ||
+            item.subtopic.isEmpty ||
+            item.questionNumber < 41 ||
+            item.questionNumber > 150 ||
+            excludedQuestionNumbers.contains(item.questionNumber) ||
+            item.questionTextHindi.isEmpty ||
+            item.optionsHindi.length != 4 ||
+            item.optionsHindi.any((option) =>
+                option.key.isEmpty || option.text.isEmpty) ||
+            item.optionsEnglish.length != 4 ||
+            item.modelKeyOptionNumber < 1 ||
+            item.modelKeyOptionNumber > 4 ||
+            item.answerInHindi.isEmpty ||
+            item.explanationHindi != null ||
+            item.examName != 'RPSC Lecturer (Ayush Department) CBRT Examination 2025' ||
+            item.paperName != paperName ||
+            item.pdfPage < 1 ||
+            item.sourceReference.isEmpty ||
+            !item.sourcePdfUrl.startsWith(sourcePathPrefix) ||
+            !item.answerKeyStatus.contains('OFFICIAL_FINAL_ANSWER_KEY') ||
+            item.reviewStatus != 'NEEDS_REVIEW' ||
+            item.previousYearPaperLane !=
+                'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM' ||
+            item.liveDatabaseWrite)) {
+      throw FormatException(
+        '$sourceId Ayush candidates must be source-located, unique, four-option, '
+        'official-final-key review rows with pending explanation and taxonomy.',
+      );
+    }
+    return rows;
+  }
+
   static Future<List<LocalPreviousPaperCandidate>> _readSeriesGkAsset(
     String assetPath, {
     required String sourceId,
