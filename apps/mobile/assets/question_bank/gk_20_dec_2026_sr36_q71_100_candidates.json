@@ -1,0 +1,2477 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-36 Q71-Q100: Rajasthan GK Q71-Q80 and Educational Psychology Q81-Q100. Original source pages 18-23 visually inspected; four bilingual options, Hindi answer/explanation draft and RPSC official final-key position. All remain review-only.",
+  "candidate_count": 30,
+  "source_question_count": 100,
+  "exam_total_question_count": 100,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-36",
+    "file_name": "36.pdf",
+    "path": "docs/sources/36.pdf",
+    "sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+    "pdf_pages": 24,
+    "total_questions": 100,
+    "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-12",
+    "paper_name": "GK and Education Psychology (Group-B)",
+    "paper_code": "02",
+    "booklet_code": "STS-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+    "final_key_published": "2024-12-26",
+    "visual_review_pages": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_30_CANDIDATE_OPTION_NUMBERS_MATCH_RPSC_OFFICIAL_FINAL_KEY",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q071",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_natural_vegetation",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "प्राकृतिक वनस्पति",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 71,
+      "question_text_hi": "शुष्क सागवान वन के लिए सबसे उपयुक्त जिला कौन-सा है?",
+      "question_text_en": "Which district is most suitable for the dry teak forest?",
+      "original_question_text_en": "Which district is most suitable for the dry teak forest?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भरतपुर"
+        },
+        {
+          "key": "2",
+          "text": "श्रीगंगानगर"
+        },
+        {
+          "key": "3",
+          "text": "जालौर"
+        },
+        {
+          "key": "4",
+          "text": "बाँसवाड़ा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bharatpur"
+        },
+        {
+          "key": "2",
+          "text": "Sri Ganganagar"
+        },
+        {
+          "key": "3",
+          "text": "Jalore"
+        },
+        {
+          "key": "4",
+          "text": "Banswara"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बाँसवाड़ा",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 71",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 71, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=18",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 4 बताती है। दक्षिणी राजस्थान का बाँसवाड़ा क्षेत्र सागवान वनस्पति के लिए अनुकूल है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q072",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_animal_husbandry",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "पशुपालन",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 72,
+      "question_text_hi": "राजस्थान पशुपालन विभाग द्वारा गोवंश प्रजनन हेतु दक्षिण-पूर्वी दस जिलों में ‘गोपाल’ कार्यक्रम किस वर्ष प्रारम्भ किया गया?",
+      "question_text_en": "When was the Gopal programme implemented in ten south-eastern districts of Rajasthan for intensive cattle breeding?",
+      "original_question_text_en": "When was the Gopal programme implemented in ten south-eastern districts of Rajasthan for intensive cattle breeding?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1991–92"
+        },
+        {
+          "key": "2",
+          "text": "1990–91"
+        },
+        {
+          "key": "3",
+          "text": "1989–90"
+        },
+        {
+          "key": "4",
+          "text": "1987–88"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1991–92"
+        },
+        {
+          "key": "2",
+          "text": "1990–91"
+        },
+        {
+          "key": "3",
+          "text": "1989–90"
+        },
+        {
+          "key": "4",
+          "text": "1987–88"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 1990–91",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 72",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 72, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=18",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। ‘गोपाल’ कार्यक्रम दक्षिण-पूर्वी राजस्थान के दस जिलों में गोवंश प्रजनन/पशुधन सुधार के उद्देश्य से 1990–91 में प्रारम्भ हुआ।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q073",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 73,
+      "question_text_hi": "2011 की जनगणना के अनुसार राजस्थान के शहरी क्षेत्रों में महिला साक्षरता दर कितनी थी?",
+      "question_text_en": "As per Census 2011, what was the female literacy rate in urban areas of Rajasthan?",
+      "original_question_text_en": "As per Census 2011, what was the female literacy rate in urban areas of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "70.73%"
+        },
+        {
+          "key": "2",
+          "text": "79.61%"
+        },
+        {
+          "key": "3",
+          "text": "72.52%"
+        },
+        {
+          "key": "4",
+          "text": "67.91%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "70.73%"
+        },
+        {
+          "key": "2",
+          "text": "79.61%"
+        },
+        {
+          "key": "3",
+          "text": "72.52%"
+        },
+        {
+          "key": "4",
+          "text": "67.91%"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 70.73%",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 73",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 73, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=18",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 बताती है। प्रश्न में 2011 जनगणना के अनुसार राजस्थान की शहरी महिला साक्षरता दर पूछी गई है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q074",
+      "concept_id": "catalog.indian_geography_economic_and_human_geography_transport_networks",
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "आर्थिक एवं मानव भूगोल",
+      "canonical_subtopic": "परिवहन तंत्र",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 74,
+      "question_text_hi": "लोको एवं कैरिज वर्कशॉप कहाँ स्थित है?",
+      "question_text_en": "Where is the Loco and Carriage Workshop located?",
+      "original_question_text_en": "Where is the Loco and Carriage Workshop located?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भरतपुर"
+        },
+        {
+          "key": "2",
+          "text": "अलवर"
+        },
+        {
+          "key": "3",
+          "text": "कोटा"
+        },
+        {
+          "key": "4",
+          "text": "अजमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bharatpur"
+        },
+        {
+          "key": "2",
+          "text": "Alwar"
+        },
+        {
+          "key": "3",
+          "text": "Kota"
+        },
+        {
+          "key": "4",
+          "text": "Ajmer"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अजमेर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 74",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 74, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=18",
+      "explanation_hi": "अजमेर में रेलवे का लोको एवं कैरिज वर्कशॉप स्थित है; RPSC की अंतिम कुंजी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q075",
+      "concept_id": "catalog.rajasthan_economy_agriculture_and_livestock_agriculture_patterns",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "कृषि एवं पशुपालन",
+      "canonical_subtopic": "कृषि के प्रतिरूप",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 75,
+      "question_text_hi": "निम्नलिखित में से कौन-से राजस्थान के अफीम उत्पादक जिले हैं?",
+      "question_text_en": "Among the following, which are the opium-producing districts of Rajasthan?",
+      "original_question_text_en": "Among the following, which are the opium-producing districts of Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चित्तौड़गढ़, झालावाड़"
+        },
+        {
+          "key": "2",
+          "text": "जयपुर, दौसा"
+        },
+        {
+          "key": "3",
+          "text": "धौलपुर, भरतपुर"
+        },
+        {
+          "key": "4",
+          "text": "अजमेर, नागौर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chittorgarh, Jhalawar"
+        },
+        {
+          "key": "2",
+          "text": "Jaipur, Dausa"
+        },
+        {
+          "key": "3",
+          "text": "Dholpur, Bharatpur"
+        },
+        {
+          "key": "4",
+          "text": "Ajmer, Nagaur"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चित्तौड़गढ़ और झालावाड़",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 18,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 75",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 75, PDF पृष्ठ 18",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=18",
+      "explanation_hi": "चित्तौड़गढ़ और झालावाड़ राजस्थान के प्रमुख अफीम उत्पादक जिलों में सम्मिलित हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q076",
+      "concept_id": "catalog.rajasthan_economy_tourism_and_services_tourism_economy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "पर्यटन एवं सेवाएँ",
+      "canonical_subtopic": "पर्यटन अर्थव्यवस्था",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 76,
+      "question_text_hi": "राजस्थान के ग्रामीण पर्यटन स्थलों को उनके संबंधित प्रदेशों से सुमेलित कीजिए: (i) मेवाड़ (ii) हाड़ौती (iii) मारवाड़ (iv) शेखावाटी; (a) तालछापर, जीणमाता (b) ओसियां, किराडू मंदिर (c) हल्दीघाटी, मेनाल (d) रामेश्वर महादेव, सीताबाड़ी।",
+      "question_text_en": "Match the rural tourism centres of Rajasthan with their locations.",
+      "original_question_text_en": "Match the rural tourism centres of Rajasthan with their locations.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(i)-(d), (ii)-(b), (iii)-(c), (iv)-(a)"
+        },
+        {
+          "key": "2",
+          "text": "(i)-(c), (ii)-(a), (iii)-(d), (iv)-(b)"
+        },
+        {
+          "key": "3",
+          "text": "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)"
+        },
+        {
+          "key": "4",
+          "text": "(i)-(b), (ii)-(c), (iii)-(a), (iv)-(d)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(i)-(d), (ii)-(b), (iii)-(c), (iv)-(a)"
+        },
+        {
+          "key": "2",
+          "text": "(i)-(c), (ii)-(a), (iii)-(d), (iv)-(b)"
+        },
+        {
+          "key": "3",
+          "text": "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)"
+        },
+        {
+          "key": "4",
+          "text": "(i)-(b), (ii)-(c), (iii)-(a), (iv)-(d)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — मेवाड़—हल्दीघाटी/मेनाल; हाड़ौती—रामेश्वर महादेव/सीताबाड़ी; मारवाड़—ओसियां/किराडू; शेखावाटी—तालछापर/जीणमाता",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 76",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 76, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=19",
+      "explanation_hi": "सही मिलान विकल्प 3 है। प्रत्येक ग्रामीण पर्यटन केन्द्र को उसके ऐतिहासिक-सांस्कृतिक क्षेत्र से जोड़ा गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q077",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_gurjara_pratihara",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्रमुख राजवंश",
+      "canonical_subtopic": "गुर्जर-प्रतिहार वंश",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 77,
+      "question_text_hi": "प्रतिहारों की 26 शाखाओं में से सबसे प्राचीन शाखा कौन-सी है?",
+      "question_text_en": "Out of 26 branches of the Pratihars, which is the most ancient branch?",
+      "original_question_text_en": "Out of 26 branches of the Pratihars, which is the most ancient branch?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ग्वालियर"
+        },
+        {
+          "key": "2",
+          "text": "मंडोर"
+        },
+        {
+          "key": "3",
+          "text": "उज्जैन"
+        },
+        {
+          "key": "4",
+          "text": "कन्नौज"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gwalior"
+        },
+        {
+          "key": "2",
+          "text": "Mandore"
+        },
+        {
+          "key": "3",
+          "text": "Ujjain"
+        },
+        {
+          "key": "4",
+          "text": "Kannauj"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मंडोर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 77",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 77, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=19",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है। प्रतिहारों की प्राचीन शाखाओं में मंडोर शाखा को सबसे पुरानी माना गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q078",
+      "concept_id": "catalog.rajasthan_history_ancient_history_ahar_banas_culture",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के प्राचीन सभ्यता स्थल",
+      "canonical_subtopic": "आहड़-बनास संस्कृति",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 78,
+      "question_text_hi": "आहड़ के उत्खनन का कार्य सर्वप्रथम 1953 ई. में किसके नेतृत्व में हुआ?",
+      "question_text_en": "In 1953, under whose leadership was the work of excavation at Ahar taken up for the first time?",
+      "original_question_text_en": "In 1953, under whose leadership was the work of excavation at Ahar taken up for the first time?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अक्षय कीर्ति व्यास"
+        },
+        {
+          "key": "2",
+          "text": "रतनचन्द्र अग्रवाल"
+        },
+        {
+          "key": "3",
+          "text": "एच.डी. सांकलिया"
+        },
+        {
+          "key": "4",
+          "text": "वी.एन. मिश्रा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Akshay Kirti Vyas"
+        },
+        {
+          "key": "2",
+          "text": "Ratan Chandra Agarwal"
+        },
+        {
+          "key": "3",
+          "text": "H.D. Sankalia"
+        },
+        {
+          "key": "4",
+          "text": "V.N. Misra"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अक्षय कीर्ति व्यास",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 78",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 78, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=19",
+      "explanation_hi": "आहड़ के उत्खनन कार्य की प्रथम शुरुआत 1953 में अक्षय कीर्ति व्यास के नेतृत्व में हुई थी; RPSC अंतिम कुंजी विकल्प 1 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q079",
+      "concept_id": "catalog.rajasthan_history_major_dynasties_chauhan",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्रमुख राजवंश",
+      "canonical_subtopic": "चौहान वंश",
+      "canonical_mapping_status": "MAPPED_TO_EXISTING_EXACT_CONCEPT",
+      "question_number": 79,
+      "question_text_hi": "अजमेर की स्थापना से पूर्व चौहानों की राजधानी कौन-सी थी?",
+      "question_text_en": "Where was the capital of the Chauhans before the foundation of Ajmer?",
+      "original_question_text_en": "Where was the capital of the Chauhans before the foundation of Ajmer?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मंडोर"
+        },
+        {
+          "key": "2",
+          "text": "दिल्ली"
+        },
+        {
+          "key": "3",
+          "text": "सांभर"
+        },
+        {
+          "key": "4",
+          "text": "जालौर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mandore"
+        },
+        {
+          "key": "2",
+          "text": "Delhi"
+        },
+        {
+          "key": "3",
+          "text": "Sambhar"
+        },
+        {
+          "key": "4",
+          "text": "Jalore"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सांभर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 79",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 79, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=19",
+      "explanation_hi": "अजमेर की स्थापना से पहले शाकंभरी/सांभर चौहानों की प्रारंभिक राजधानी थी।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q080",
+      "concept_id": "",
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "जालौर के सोनगरा चौहान",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_JALORE_SONGARA_CHAUHANS",
+      "question_number": 80,
+      "question_text_hi": "अलाउद्दीन खिलजी ने जालौर के किस राजपूत वंश का अंत कर दिया था?",
+      "question_text_en": "Which Rajput dynasty of Jalore was ended by Alauddin Khilji?",
+      "original_question_text_en": "Which Rajput dynasty of Jalore was ended by Alauddin Khilji?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गुहिल वंश"
+        },
+        {
+          "key": "2",
+          "text": "राठौड़ वंश"
+        },
+        {
+          "key": "3",
+          "text": "कछवाहा वंश"
+        },
+        {
+          "key": "4",
+          "text": "सोनगरा चौहान वंश"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Guhil dynasty"
+        },
+        {
+          "key": "2",
+          "text": "Rathore dynasty"
+        },
+        {
+          "key": "3",
+          "text": "Kachhwaha dynasty"
+        },
+        {
+          "key": "4",
+          "text": "Songara Chauhan dynasty"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — सोनगरा चौहान वंश",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 19,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 80",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 80, PDF पृष्ठ 19",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=19",
+      "explanation_hi": "जालौर पर अलाउद्दीन खिलजी के अभियान के समय वहाँ सोनगरा चौहान वंश का शासन था; RPSC की अंतिम उत्तर-कुंजी विकल्प 4 देती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q081",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Human Development",
+      "canonical_subtopic": "Social Development — Group Formation",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_SOCIAL_DEVELOPMENT",
+      "question_number": 81,
+      "question_text_hi": "सामाजिक विकास की प्रक्रिया में बालक समूह बनाता है; यह किस अवस्था की विशेषता है?",
+      "question_text_en": "In his process of social development, a child forms a group; that stage is —",
+      "original_question_text_en": "In his process of social development, a child forms a group; that stage is —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "किशोरावस्था"
+        },
+        {
+          "key": "2",
+          "text": "प्रौढ़ावस्था"
+        },
+        {
+          "key": "3",
+          "text": "बाल्यावस्था"
+        },
+        {
+          "key": "4",
+          "text": "शैशवावस्था"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Adolescent"
+        },
+        {
+          "key": "2",
+          "text": "Adulthood"
+        },
+        {
+          "key": "3",
+          "text": "Childhood"
+        },
+        {
+          "key": "4",
+          "text": "Infancy"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बाल्यावस्था",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 81",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 81, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=20",
+      "explanation_hi": "समूह बनाना, साथियों के साथ खेलना और सामाजिक भूमिकाएँ सीखना बाल्यावस्था के सामाजिक विकास की महत्वपूर्ण विशेषताएँ हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q082",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Learning",
+      "canonical_subtopic": "Reinforcement and Operant Conditioning",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_REINFORCEMENT",
+      "question_number": 82,
+      "question_text_hi": "‘प्राणी के वांछित व्यवहारों के लिए पुनर्बलन महत्वपूर्ण है।’ यह कथन किस मनोवैज्ञानिक से संबंधित है?",
+      "question_text_en": "“Reinforcement is important for desired behaviour of animal.” This is related to which psychologist?",
+      "original_question_text_en": "“Reinforcement is important for desired behaviour of animal.” This is related to which psychologist?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जीन पियाजे"
+        },
+        {
+          "key": "2",
+          "text": "बी.एफ. स्किनर"
+        },
+        {
+          "key": "3",
+          "text": "लॉरेन्स कोहलबर्ग"
+        },
+        {
+          "key": "4",
+          "text": "ई.एच. एरिक्सन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jean Piaget"
+        },
+        {
+          "key": "2",
+          "text": "B.F. Skinner"
+        },
+        {
+          "key": "3",
+          "text": "Lawrence Kohlberg"
+        },
+        {
+          "key": "4",
+          "text": "E.H. Erikson"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बी.एफ. स्किनर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 82",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 82, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=20",
+      "explanation_hi": "बी.एफ. स्किनर के क्रियाप्रसूत अनुबंधन सिद्धांत में पुनर्बलन वांछित व्यवहार की पुनरावृत्ति बढ़ाने का प्रमुख साधन है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q083",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Learning",
+      "canonical_subtopic": "Thorndike's Learning Theory",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_THORNDIKE",
+      "question_number": 83,
+      "question_text_hi": "‘अधिगम धीरे-धीरे होता है, न कि अन्तर्दृष्टि से’—यह कथन किस मनोवैज्ञानिक से संबंधित है?",
+      "question_text_en": "‘Learning is gradual, not insightful.’ This is related to which psychologist?",
+      "original_question_text_en": "‘Learning is gradual, not insightful.’ This is related to which psychologist?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आई.पी. पावलॉव"
+        },
+        {
+          "key": "2",
+          "text": "ई.एल. थॉर्नडाइक"
+        },
+        {
+          "key": "3",
+          "text": "जे.बी. वाटसन"
+        },
+        {
+          "key": "4",
+          "text": "बी.एफ. स्किनर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "I.P. Pavlov"
+        },
+        {
+          "key": "2",
+          "text": "E.L. Thorndike"
+        },
+        {
+          "key": "3",
+          "text": "J.B. Watson"
+        },
+        {
+          "key": "4",
+          "text": "B.F. Skinner"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ई.एल. थॉर्नडाइक",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 83",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 83, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=20",
+      "explanation_hi": "थॉर्नडाइक का अधिगम सिद्धांत प्रयास एवं त्रुटि तथा क्रमिक अधिगम पर बल देता है; अन्तर्दृष्टि द्वारा अधिगम वोल्फगैंग कोहलर से जुड़ा है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q084",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Learning",
+      "canonical_subtopic": "Insight Learning",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_INSIGHT_LEARNING",
+      "question_number": 84,
+      "question_text_hi": "‘अन्तर्दृष्टि द्वारा अधिगम’ के प्रवर्तक कौन हैं?",
+      "question_text_en": "Who is the profounder of ‘Learning by insight’?",
+      "original_question_text_en": "Who is the profounder of ‘Learning by insight’?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोहलर"
+        },
+        {
+          "key": "2",
+          "text": "बंडूरा"
+        },
+        {
+          "key": "3",
+          "text": "वायगोत्स्की"
+        },
+        {
+          "key": "4",
+          "text": "गैने"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kohler"
+        },
+        {
+          "key": "2",
+          "text": "Bandura"
+        },
+        {
+          "key": "3",
+          "text": "Vygotsky"
+        },
+        {
+          "key": "4",
+          "text": "Gagne"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — वोल्फगैंग कोहलर",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 84",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 84, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=20",
+      "explanation_hi": "अन्तर्दृष्टि द्वारा अधिगम का सिद्धांत गेस्टाल्ट मनोवैज्ञानिक वोल्फगैंग कोहलर से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q085",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Personality",
+      "canonical_subtopic": "Cattell's 16 Personality Factors",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_CATTELL_16PF",
+      "question_number": 85,
+      "question_text_hi": "व्यक्तित्व का ‘16 व्यक्तित्व कारक सिद्धांत’ देने वाले मनोवैज्ञानिक कौन हैं?",
+      "question_text_en": "The psychologist who gave the ‘16 Personality Factor Theory’ of personality is —",
+      "original_question_text_en": "The psychologist who gave the ‘16 Personality Factor Theory’ of personality is —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ऑलपोर्ट"
+        },
+        {
+          "key": "2",
+          "text": "फ्रायड"
+        },
+        {
+          "key": "3",
+          "text": "कैटल"
+        },
+        {
+          "key": "4",
+          "text": "एडलर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Allport"
+        },
+        {
+          "key": "2",
+          "text": "Freud"
+        },
+        {
+          "key": "3",
+          "text": "Cattell"
+        },
+        {
+          "key": "4",
+          "text": "Adler"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — रेमंड कैटल",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 85",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 85, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=20",
+      "explanation_hi": "रेमंड बी. कैटल ने व्यक्तित्व के 16 प्राथमिक कारकों पर आधारित 16PF सिद्धांत विकसित किया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q086",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Personality",
+      "canonical_subtopic": "Jung's Personality Types",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_JUNG",
+      "question_number": 86,
+      "question_text_hi": "जुंग के अनुसार व्यक्तित्व के प्रकार कौन-से हैं?",
+      "question_text_en": "According to Jung, the types of personality are —",
+      "original_question_text_en": "According to Jung, the types of personality are —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अन्तर्मुखी और बहिर्मुखी"
+        },
+        {
+          "key": "2",
+          "text": "एन्डोमॉर्फिक और एक्टोमॉर्फिक"
+        },
+        {
+          "key": "3",
+          "text": "पिकनिक और एथलेटिक"
+        },
+        {
+          "key": "4",
+          "text": "कोलेरिक और फ्लेग्मेटिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Introvert and Extrovert"
+        },
+        {
+          "key": "2",
+          "text": "Endomorphic and Ectomorphic"
+        },
+        {
+          "key": "3",
+          "text": "Pyknic and Athletic"
+        },
+        {
+          "key": "4",
+          "text": "Choleric and Phlegmatic"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अन्तर्मुखी और बहिर्मुखी",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 20,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 86",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 86, PDF पृष्ठ 20",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=20",
+      "explanation_hi": "कार्ल जुंग ने व्यक्तित्व के दो प्रमुख अभिविन्यास अन्तर्मुखी (Introvert) और बहिर्मुखी (Extrovert) बताए।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q087",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Personality Assessment",
+      "canonical_subtopic": "Projective Tests — TAT",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_PROJECTIVE_TESTS",
+      "question_number": 87,
+      "question_text_hi": "थीमैटिक एपर्सेप्शन टेस्ट (T.A.T.) किस प्रकार के परीक्षण का उदाहरण है?",
+      "question_text_en": "The Thematic Apperception Test (TAT) is an example of which type of test?",
+      "original_question_text_en": "The Thematic Apperception Test (TAT) is an example of which type of test?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वस्तुनिष्ठ परीक्षण"
+        },
+        {
+          "key": "2",
+          "text": "प्रक्षेपी परीक्षण"
+        },
+        {
+          "key": "3",
+          "text": "मापनी (रेटिंग स्केल)"
+        },
+        {
+          "key": "4",
+          "text": "अप्रक्षेपी परीक्षण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Objective Test"
+        },
+        {
+          "key": "2",
+          "text": "Projective Test"
+        },
+        {
+          "key": "3",
+          "text": "Rating Scale"
+        },
+        {
+          "key": "4",
+          "text": "Non-projective Test"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रक्षेपी परीक्षण",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 87",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 87, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=21",
+      "explanation_hi": "TAT में व्यक्ति अस्पष्ट चित्रों के आधार पर कहानी बनाता है। इन कथाओं से उसकी जरूरतों, भावनाओं और व्यक्तित्व के पहलुओं का आकलन किया जाता है; इसलिए यह प्रक्षेपी परीक्षण है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q088",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Intelligence",
+      "canonical_subtopic": "Thorndike's Multifactor Theory",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_THORNDIKE_INTELLIGENCE",
+      "question_number": 88,
+      "question_text_hi": "ई.एल. थॉर्नडाइक ने बुद्धि का कौन-सा सिद्धांत प्रतिपादित किया?",
+      "question_text_en": "Which theory of intelligence was propounded by E.L. Thorndike?",
+      "original_question_text_en": "Which theory of intelligence was propounded by E.L. Thorndike?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "द्विकारक सिद्धांत"
+        },
+        {
+          "key": "2",
+          "text": "बहुकारक सिद्धांत"
+        },
+        {
+          "key": "3",
+          "text": "समूह कारक सिद्धांत"
+        },
+        {
+          "key": "4",
+          "text": "एक कारक सिद्धांत"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Two-factor theory"
+        },
+        {
+          "key": "2",
+          "text": "Multi-factor theory"
+        },
+        {
+          "key": "3",
+          "text": "Group factor theory"
+        },
+        {
+          "key": "4",
+          "text": "Uni-factor theory"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बहुकारक सिद्धांत",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 88",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 88, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=21",
+      "explanation_hi": "थॉर्नडाइक ने बुद्धि को अनेक विशिष्ट और परस्पर संबंधित क्षमताओं का समूह माना; इसे बहुकारक सिद्धांत कहा जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q089",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Intelligence",
+      "canonical_subtopic": "Intelligence Quotient and Stern",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_IQ",
+      "question_number": 89,
+      "question_text_hi": "बुद्धि मापन के लिए ‘बुद्धि-लब्धि’ (Intelligence Quotient) शब्द का प्रयोग सर्वप्रथम किस मनोवैज्ञानिक ने किया?",
+      "question_text_en": "Which psychologist first used the term ‘Intelligence Quotient’ for the measurement of intelligence?",
+      "original_question_text_en": "Which psychologist first used the term ‘Intelligence Quotient’ for the measurement of intelligence?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "स्टर्न"
+        },
+        {
+          "key": "2",
+          "text": "गिलफोर्ड"
+        },
+        {
+          "key": "3",
+          "text": "वेक्षलर"
+        },
+        {
+          "key": "4",
+          "text": "स्पीयरमैन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Stern"
+        },
+        {
+          "key": "2",
+          "text": "Guilford"
+        },
+        {
+          "key": "3",
+          "text": "Wechsler"
+        },
+        {
+          "key": "4",
+          "text": "Spearman"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — विलियम स्टर्न",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 89",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 89, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=21",
+      "explanation_hi": "विलियम स्टर्न ने बुद्धि-लब्धि (IQ) की अवधारणा और शब्द का प्रयोग किया; पारंपरिक सूत्र मानसिक आयु/वास्तविक आयु × 100 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q090",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Intelligence",
+      "canonical_subtopic": "Terman's Intelligence Classification",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_INTELLIGENCE_LEVELS",
+      "question_number": 90,
+      "question_text_hi": "यदि किसी बालक की वास्तविक आयु 12 वर्ष 6 माह तथा मानसिक आयु 18 वर्ष है, तो टरमन के अनुसार उसकी बुद्धिमत्ता का स्तर क्या होगा?",
+      "question_text_en": "If the chronological age of a child is 12 years and 6 months and his mental age is 18 years, then according to Terman, what would be his level of intelligence?",
+      "original_question_text_en": "If the chronological age of a child is 12 years and 6 months and his mental age is 18 years, then according to Terman, what would be his level of intelligence?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रतिभाशाली"
+        },
+        {
+          "key": "2",
+          "text": "पिछड़ा"
+        },
+        {
+          "key": "3",
+          "text": "सीमा पर (सीमावर्ती)"
+        },
+        {
+          "key": "4",
+          "text": "औसत बुद्धि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gifted"
+        },
+        {
+          "key": "2",
+          "text": "Backward"
+        },
+        {
+          "key": "3",
+          "text": "Borderline"
+        },
+        {
+          "key": "4",
+          "text": "Average intelligence"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — प्रतिभाशाली",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 90",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 90, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=21",
+      "explanation_hi": "टरमन के सूत्र से IQ = (मानसिक आयु ÷ वास्तविक आयु) × 100 = (18 ÷ 12.5) × 100 = 144। यह प्रतिभाशाली स्तर में आता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q091",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Motivation",
+      "canonical_subtopic": "Achievement Motivation",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_ACHIEVEMENT_MOTIVATION",
+      "question_number": 91,
+      "question_text_hi": "यदि कोई बालक अपने निष्पादन में श्रेष्ठता प्राप्त करना चाहता है, तो उसमें कौन-सा अभिप्रेरणात्मक बल कार्य करता है?",
+      "question_text_en": "If a child wants to achieve excellence in his performance, which motivational force works in him?",
+      "original_question_text_en": "If a child wants to achieve excellence in his performance, which motivational force works in him?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उपलब्धि अभिप्रेरणा"
+        },
+        {
+          "key": "2",
+          "text": "शक्ति अभिप्रेरणा"
+        },
+        {
+          "key": "3",
+          "text": "परोपकारिता अभिप्रेरणा"
+        },
+        {
+          "key": "4",
+          "text": "संबंध बनाने की अभिप्रेरणा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Achievement motivation"
+        },
+        {
+          "key": "2",
+          "text": "Power motivation"
+        },
+        {
+          "key": "3",
+          "text": "Altruistic motivation"
+        },
+        {
+          "key": "4",
+          "text": "Affiliation motivation"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — उपलब्धि अभिप्रेरणा",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 21,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 91",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 91, PDF पृष्ठ 21",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=21",
+      "explanation_hi": "किसी कार्य में उत्कृष्ट निष्पादन, लक्ष्य प्राप्ति और सफलता की आकांक्षा उपलब्धि अभिप्रेरणा (Achievement Motivation) को दर्शाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q092",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Motivation",
+      "canonical_subtopic": "Motivation Process and Needs",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_MOTIVATION_PROCESS",
+      "question_number": 92,
+      "question_text_hi": "अभिप्रेरणा की प्रक्रिया का आरम्भ किससे होता है?",
+      "question_text_en": "The process of motivation starts from —",
+      "original_question_text_en": "The process of motivation starts from —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अभिप्रेरकों से"
+        },
+        {
+          "key": "2",
+          "text": "उद्दीपनों से"
+        },
+        {
+          "key": "3",
+          "text": "आवश्यकताओं से"
+        },
+        {
+          "key": "4",
+          "text": "चालकों से"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Motives"
+        },
+        {
+          "key": "2",
+          "text": "Incentives"
+        },
+        {
+          "key": "3",
+          "text": "Needs"
+        },
+        {
+          "key": "4",
+          "text": "Drives"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — आवश्यकताओं से",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 92",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 92, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=22",
+      "explanation_hi": "अभिप्रेरणा की प्रक्रिया सामान्यतः किसी आवश्यकता या कमी की अनुभूति से प्रारम्भ होती है; आवश्यकता व्यक्ति में प्रेरक तनाव उत्पन्न करती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q093",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Intelligence",
+      "canonical_subtopic": "Gifted Children",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_GIFTED_CHILDREN",
+      "question_number": 93,
+      "question_text_hi": "कक्षा आठवीं के एक बालक को निम्न में से किस मुख्य विशेषता के आधार पर प्रतिभाशाली कहा जाएगा?",
+      "question_text_en": "On the basis of which of the following characteristics will a child of Class VIII be called gifted?",
+      "original_question_text_en": "On the basis of which of the following characteristics will a child of Class VIII be called gifted?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विभिन्न पाठ्य-सहगामी क्रियाओं में सहभागिता"
+        },
+        {
+          "key": "2",
+          "text": "उच्च बुद्धि-लब्धि"
+        },
+        {
+          "key": "3",
+          "text": "सामान्य से अधिक लंबाई-चौड़ाई"
+        },
+        {
+          "key": "4",
+          "text": "सभी के साथ सहयोगात्मक व्यवहार"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Participation in various co-curricular activities"
+        },
+        {
+          "key": "2",
+          "text": "High IQ"
+        },
+        {
+          "key": "3",
+          "text": "Above average height and width"
+        },
+        {
+          "key": "4",
+          "text": "Co-operative behaviour with all"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — उच्च बुद्धि-लब्धि",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 93",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 93, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=22",
+      "explanation_hi": "प्रतिभाशाली बालक की पहचान के प्रमुख आधारों में उच्च बुद्धि-लब्धि (High IQ) सम्मिलित है। केवल सह-पाठ्य गतिविधियों में भागीदारी या शारीरिक आकार प्रतिभाशाली होने का निर्णायक मापदंड नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q094",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Individual Differences",
+      "canonical_subtopic": "Psychological Basis of Individual Differences",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_INDIVIDUAL_DIFFERENCES",
+      "question_number": 94,
+      "question_text_hi": "निम्न में से कौन-सा मनोवैज्ञानिक रूप से व्यक्तिगत भिन्नता का आधार है?",
+      "question_text_en": "Which among the following is the psychological basis of individual differences?",
+      "original_question_text_en": "Which among the following is the psychological basis of individual differences?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आर्थिक भिन्नता"
+        },
+        {
+          "key": "2",
+          "text": "जातिगत भिन्नता"
+        },
+        {
+          "key": "3",
+          "text": "धार्मिक भिन्नता"
+        },
+        {
+          "key": "4",
+          "text": "बौद्धिक भिन्नता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Economic difference"
+        },
+        {
+          "key": "2",
+          "text": "Caste difference"
+        },
+        {
+          "key": "3",
+          "text": "Religious difference"
+        },
+        {
+          "key": "4",
+          "text": "Intellectual difference"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बौद्धिक भिन्नता",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 94",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 94, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=22",
+      "explanation_hi": "बौद्धिक क्षमता, रुचि, अभिक्षमता और व्यक्तित्व जैसे मनोवैज्ञानिक कारक व्यक्तियों के बीच भिन्नताएँ उत्पन्न करते हैं। इसलिए विकल्प 4 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q095",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Individual Differences",
+      "canonical_subtopic": "Interest",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_INTEREST",
+      "question_number": 95,
+      "question_text_hi": "किसी वस्तु या घटना पर ध्यान देने और उसे पसंद करने का गुण क्या कहलाता है?",
+      "question_text_en": "The characteristic of giving attention to and liking anything or phenomenon is —",
+      "original_question_text_en": "The characteristic of giving attention to and liking anything or phenomenon is —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अभिरुचि"
+        },
+        {
+          "key": "2",
+          "text": "अभिवृत्ति"
+        },
+        {
+          "key": "3",
+          "text": "अभिक्षमता"
+        },
+        {
+          "key": "4",
+          "text": "सृजनात्मकता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Interest"
+        },
+        {
+          "key": "2",
+          "text": "Attitude"
+        },
+        {
+          "key": "3",
+          "text": "Aptitude"
+        },
+        {
+          "key": "4",
+          "text": "Creativity"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अभिरुचि",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 95",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 95, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=22",
+      "explanation_hi": "किसी विषय या वस्तु की ओर ध्यान आकर्षित होना और उसे पसंद करना अभिरुचि (Interest) कहलाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q096",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Individual Differences",
+      "canonical_subtopic": "Aptitude",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_APTITUDE",
+      "question_number": 96,
+      "question_text_hi": "अभिक्षमता के लिए निम्न में से कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which one of the following statements is not correct for aptitude?",
+      "original_question_text_en": "Which one of the following statements is not correct for aptitude?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह भावात्मक पक्ष से संबंधित है।"
+        },
+        {
+          "key": "2",
+          "text": "यह एक जन्मजात गुण है।"
+        },
+        {
+          "key": "3",
+          "text": "यह एक विशिष्ट योग्यता है।"
+        },
+        {
+          "key": "4",
+          "text": "यह भावी सफलताओं की ओर संकेत करती है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It is related to the affective domain."
+        },
+        {
+          "key": "2",
+          "text": "It is an innate quality."
+        },
+        {
+          "key": "3",
+          "text": "It is a special ability."
+        },
+        {
+          "key": "4",
+          "text": "It indicates towards future successes."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — यह भावात्मक पक्ष से संबंधित है।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 22,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 96",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 96, PDF पृष्ठ 22",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=22",
+      "explanation_hi": "अभिक्षमता किसी विशिष्ट क्षेत्र में भविष्य की संभावित सफलता का संकेत देने वाली क्षमता है; इसे भावात्मक पक्ष से सीधे संबंधित बताना सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q097",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Nature and Scope",
+      "canonical_subtopic": "Nature of Educational Psychology",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_SCOPE",
+      "question_number": 97,
+      "question_text_hi": "शिक्षा मनोविज्ञान के संदर्भ में निम्न में से कौन-सा कथन सर्वाधिक उपयुक्त है?",
+      "question_text_en": "Which statement among the following is most appropriate in reference to Educational Psychology?",
+      "original_question_text_en": "Which statement among the following is most appropriate in reference to Educational Psychology?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शिक्षा मनोविज्ञान अधिगमकर्ता के व्यवहार के साथ कार्य करता है।"
+        },
+        {
+          "key": "2",
+          "text": "शिक्षा मनोविज्ञान बालक की वृद्धि एवं विकास का अध्ययन है।"
+        },
+        {
+          "key": "3",
+          "text": "शिक्षा मनोविज्ञान व्यक्ति के अधिगम अनुभवों की व्याख्या करता है।"
+        },
+        {
+          "key": "4",
+          "text": "शिक्षा मनोविज्ञान शैक्षिक परिस्थितियों के मनोवैज्ञानिक आयामों का अध्ययन है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Educational Psychology deals with behaviour of learner."
+        },
+        {
+          "key": "2",
+          "text": "Educational Psychology is the study of growth and development of child."
+        },
+        {
+          "key": "3",
+          "text": "Educational Psychology explains the learning experiences of an individual."
+        },
+        {
+          "key": "4",
+          "text": "Educational Psychology is the study of psychological aspects of educational situations."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — शिक्षा मनोविज्ञान शैक्षिक परिस्थितियों के मनोवैज्ञानिक आयामों का अध्ययन है।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 97",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 97, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=23",
+      "explanation_hi": "शिक्षा मनोविज्ञान की व्यापक परिभाषा शैक्षिक परिस्थितियों में होने वाले व्यवहार और प्रक्रियाओं के मनोवैज्ञानिक पक्षों के वैज्ञानिक अध्ययन से संबंधित है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q098",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Nature and Scope",
+      "canonical_subtopic": "Educational Psychology as Applied Psychology",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_APPLIED_NATURE",
+      "question_number": 98,
+      "question_text_hi": "निम्नलिखित में से कौन-सा उत्तर शिक्षा मनोविज्ञान की प्रकृति को सर्वाधिक सही दर्शाता है?",
+      "question_text_en": "Among the following, which is the most correct answer showing the nature of Educational Psychology?",
+      "original_question_text_en": "Among the following, which is the most correct answer showing the nature of Educational Psychology?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुप्रयुक्त (एप्लाइड) मनोविज्ञान"
+        },
+        {
+          "key": "2",
+          "text": "जन्तु मनोविज्ञान"
+        },
+        {
+          "key": "3",
+          "text": "विकासात्मक मनोविज्ञान"
+        },
+        {
+          "key": "4",
+          "text": "संज्ञानात्मक मनोविज्ञान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Applied Psychology"
+        },
+        {
+          "key": "2",
+          "text": "Animal Psychology"
+        },
+        {
+          "key": "3",
+          "text": "Developmental Psychology"
+        },
+        {
+          "key": "4",
+          "text": "Cognitive Psychology"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अनुप्रयुक्त (एप्लाइड) मनोविज्ञान",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 98",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 98, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=23",
+      "explanation_hi": "शिक्षा मनोविज्ञान मनोवैज्ञानिक सिद्धांतों को शिक्षण-अधिगम की वास्तविक शैक्षिक परिस्थितियों में लागू करता है, इसलिए इसे अनुप्रयुक्त मनोविज्ञान की शाखा माना जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q099",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Growth and Development",
+      "canonical_subtopic": "Growth as Quantitative Change",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_GROWTH",
+      "question_number": 99,
+      "question_text_hi": "व्यवहार में ______ परिवर्तन वृद्धि कहलाता है।",
+      "question_text_en": "______ changes in behaviour is growth.",
+      "original_question_text_en": "______ changes in behaviour is growth.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मात्रात्मक"
+        },
+        {
+          "key": "2",
+          "text": "गुणात्मक"
+        },
+        {
+          "key": "3",
+          "text": "संज्ञानात्मक"
+        },
+        {
+          "key": "4",
+          "text": "मनोचालात्मक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Quantitative"
+        },
+        {
+          "key": "2",
+          "text": "Qualitative"
+        },
+        {
+          "key": "3",
+          "text": "Cognitive"
+        },
+        {
+          "key": "4",
+          "text": "Psychomotor"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मात्रात्मक",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 99",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 99, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=23",
+      "explanation_hi": "वृद्धि मुख्यतः आकार, मात्रा, भार और संख्या जैसे मात्रात्मक परिवर्तनों को दर्शाती है; गुणात्मक परिवर्तन सामान्यतः विकास से संबंधित माने जाते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-36-Q100",
+      "concept_id": "",
+      "canonical_subject": "Education Psychology",
+      "canonical_topic": "Growth and Development",
+      "canonical_subtopic": "Relationship between Growth and Development",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_EDUCATION_PSYCHOLOGY_GROWTH_DEVELOPMENT",
+      "question_number": 100,
+      "question_text_hi": "वृद्धि के संबंध में कौन-सा तथ्य सही नहीं है?",
+      "question_text_en": "Which fact is not correct in relation to growth?",
+      "original_question_text_en": "Which fact is not correct in relation to growth?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वृद्धि मात्रात्मक परिवर्तन है।"
+        },
+        {
+          "key": "2",
+          "text": "वृद्धि के कारण कार्य क्षमता में परिवर्तन होता है।"
+        },
+        {
+          "key": "3",
+          "text": "वृद्धि परिपक्वता के बाद रुक जाती है।"
+        },
+        {
+          "key": "4",
+          "text": "सामान्यतया वृद्धि विकास में योगदान देती है, पर हमेशा नहीं।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Growth is quantitative change."
+        },
+        {
+          "key": "2",
+          "text": "Changes in functional efficiency due to growth."
+        },
+        {
+          "key": "3",
+          "text": "Growth stops after maturity."
+        },
+        {
+          "key": "4",
+          "text": "Usually growth contributes to development, but not always."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — वृद्धि के कारण कार्य क्षमता में परिवर्तन होता है।",
+      "answer_review_flag": "",
+      "exam_name": "Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-12",
+      "paper_name": "GK and Education Psychology (Group-B)",
+      "paper_code": "02",
+      "booklet_code": "STS-32",
+      "language": "Hindi and English",
+      "source_sha256": "f25aef2d6d14d9576ade1e2a676f6bce6049f70f7ecd0666e7a51d6790bce7d6",
+      "answer_key_label": "RPSC Official Final Answer Key published 26-12-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-12-26",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_18_TO_23_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED_AND_HINDI_CORRECTED; RPSC_OFFICIAL_FINAL_KEY_2024-12-26_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 23,
+      "source_label": "SR-36 | Sr. Teacher (Sanskrit Education) 2022 — प्रश्न 100",
+      "source_reference": "SR-36 — Sr. Teacher (Sans. Edu. Deptt.) Comp. Exam - 2022, GK and Education Psychology (Group-B), प्रश्न 100, PDF पृष्ठ 23",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/36.pdf#page=23",
+      "explanation_hi": "वृद्धि मुख्यतः शारीरिक/मात्रात्मक परिवर्तन है, जबकि कार्यक्षमता में परिवर्तन विकास से संबंधित गुणात्मक पक्ष है। इसलिए विकल्प 2 को वृद्धि का सही तथ्य नहीं माना गया है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
+      ]
+    }
+  ]
+}
