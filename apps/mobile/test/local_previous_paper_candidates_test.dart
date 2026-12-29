@@ -8,14 +8,14 @@ void main() {
   // Bundled candidates are immutable; reuse the parsed cache across tests.
   // Resetting after every test re-parses the full 3,488-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3747 mapped review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3781 mapped review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3747));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3747));
+    expect(items, hasLength(3781));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(3781));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
-    expect(localOnlyMappings, hasLength(544));
+    expect(localOnlyMappings, hasLength(578));
     expect(
       localOnlyMappings.every((item) =>
           item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') &&
@@ -5996,7 +5996,7 @@ void main() {
       31: 3, 32: 3, 33: 2, 34: 3, 35: 4, 36: 3, 37: 2,
     };
     expect(rows, hasLength(37));
-    expect(rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(115, (index) => index + 1)));
+    expect(rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(149, (index) => index + 1)));
     for (final item in rows) {
       expect(item.questionTextHindi, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
@@ -6185,6 +6185,44 @@ void main() {
     expect(raw['candidate_count'],10);
     expect(raw['deferred_question_numbers'],List<int>.generate(34,(i)=>i+116));
     expect(raw['excluded_question_numbers'],<int>[150]);
+  });
+
+
+  test('SR-37 Hospital Care Taker Q116-Q149 loads final-key Hindi hospital management candidates', () async {
+    final items=await LocalPreviousPaperCandidates.loadAll();
+    final rows=items.where((x)=>x.candidateId.startsWith('GK20DEC26-SR-37-Q') && x.questionNumber>=116 && x.questionNumber<=149).toList()
+      ..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
+    const expected=<int,int>{
+      116:2,117:3,118:2,119:3,120:1,121:1,122:3,123:2,124:2,125:2,126:1,
+      127:2,128:3,129:1,130:3,131:4,132:1,133:4,134:1,135:2,136:2,137:1,
+      138:1,139:3,140:1,141:2,142:3,143:2,144:1,145:4,146:1,147:3,148:3,149:1,
+    };
+    expect(rows,hasLength(34));
+    expect(rows.map((x)=>x.questionNumber).toSet(),expected.keys.toSet());
+    for(final x in rows){
+      expect(x.optionsHindi,hasLength(4));
+      expect(x.optionsEnglish,hasLength(4));
+      expect(x.modelKeyOptionNumber,expected[x.questionNumber]);
+      expect(x.questionTextHindi,isNotEmpty);
+      expect(x.answerInHindi,isNotEmpty);
+      expect(x.explanationHindi,isNotEmpty);
+      expect(x.pdfPage,inInclusiveRange(25,31));
+      expect(x.answerKeyStatus,'RPSC_OFFICIAL_FINAL_KEY_2024-10-17');
+      expect(x.reviewStatus,'NEEDS_REVIEW');
+      expect(x.liveDatabaseWrite,isFalse);
+      expect(x.topicLookupId,startsWith('local-review:'));
+    }
+    final q118=rows.singleWhere((x)=>x.questionNumber==118);
+    final q119=rows.singleWhere((x)=>x.questionNumber==119);
+    expect(q118.answerReviewFlag,contains('OPD_SHOP_WINDOW'));
+    expect(q119.answerReviewFlag,contains('TRIAGE_PROTOCOL_CONTEXT'));
+    final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q116_149_candidates.json')) as Map<String,dynamic>;
+    expect(raw['candidate_count'],34);
+    expect(raw['source_question_count'],150);
+    expect(raw['deferred_question_numbers'],isEmpty);
+    expect(raw['excluded_question_numbers'],<int>[150]);
+    expect(raw['review_status'],'NEEDS_REVIEW');
+    expect(raw['live_database_write'],false);
   });
 
 
