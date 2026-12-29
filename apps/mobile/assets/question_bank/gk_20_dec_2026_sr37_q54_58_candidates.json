@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-37 Q54-Q58: original rendered PDF page 13 visually inspected; Hindi/English options, RPSC final-key options and Hindi explanation drafts. All review-only.",
+  "candidate_count": 5,
+  "source_question_count": 150,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    54,
+    55,
+    56,
+    57,
+    58
+  ],
+  "deferred_question_numbers": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "excluded_question_numbers": [],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-37",
+    "file_name": "37. gk.pdf",
+    "path": "docs/sources/37. gk.pdf",
+    "sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-10",
+    "paper_name": "G.K. & Hospital Management",
+    "paper_code": "00",
+    "booklet_code": "TCH-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+    "final_key_published": "2024-10-17",
+    "visual_review_pages": [
+      13
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_13_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_5_CANDIDATE_OPTION_NUMBERS_MATCH_OFFICIAL_RPSC_FINAL_KEY",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q054",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "मानव संसाधन प्रबंधन",
+      "canonical_subtopic": "कार्य रूपांकन — नौकरी विस्तार",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 54,
+      "question_text_hi": "नौकरी (कार्य) का क्षैतिज प्रसार कहलाता है—",
+      "question_text_en": "Horizontal expansion of a job is called:",
+      "original_question_text_en": "Horizontal expansion of a job is called:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नौकरी संवर्धन (Job Enrichment)"
+        },
+        {
+          "key": "2",
+          "text": "नौकरी साझेदारी (Job Sharing)"
+        },
+        {
+          "key": "3",
+          "text": "नौकरी विस्तार (Job Enlargement)"
+        },
+        {
+          "key": "4",
+          "text": "नौकरी संलिप्तता (Job Involvement)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Job enrichment"
+        },
+        {
+          "key": "2",
+          "text": "Job sharing"
+        },
+        {
+          "key": "3",
+          "text": "Job enlargement"
+        },
+        {
+          "key": "4",
+          "text": "Job involvement"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — नौकरी विस्तार (Job Enlargement)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 54",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 54, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=13",
+      "explanation_hi": "Job enlargement में उसी स्तर पर कर्मचारी के कार्यों/जिम्मेदारियों की क्षैतिज संख्या बढ़ाई जाती है। Job enrichment में कार्य को अधिक गहराई और स्वायत्तता दी जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q055",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "मानव संसाधन प्रबंधन",
+      "canonical_subtopic": "कार्य मूल्यांकन — रैंकिंग विधि",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 55,
+      "question_text_hi": "कौन-सी विधि नौकरियों को कर्तव्यों एवं उत्तरदायित्वों के आधार पर उच्चतम कोटि से निम्नतम कोटि तक क्रम में व्यवस्थित करती है?",
+      "question_text_en": "Which method arranges jobs in numerical order from highest rank to lowest rank on the basis of duties and responsibilities?",
+      "original_question_text_en": "Which method arranges jobs in numerical order from highest rank to lowest rank on the basis of duties and responsibilities?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रैंकिंग विधि"
+        },
+        {
+          "key": "2",
+          "text": "ग्रेडिंग विधि"
+        },
+        {
+          "key": "3",
+          "text": "पॉइंट रेटिंग विधि"
+        },
+        {
+          "key": "4",
+          "text": "फैक्टर तुलना विधि"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ranking method"
+        },
+        {
+          "key": "2",
+          "text": "Grading method"
+        },
+        {
+          "key": "3",
+          "text": "Point rating method"
+        },
+        {
+          "key": "4",
+          "text": "Factor comparison method"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — रैंकिंग विधि",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 55",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 55, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=13",
+      "explanation_hi": "Ranking method में पदों का उनके कर्तव्यों और उत्तरदायित्वों के आधार पर उच्च से निम्न क्रम में मूल्यांकन/रैंक निर्धारण किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q056",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "संगठनात्मक व्यवहार एवं परिवर्तन",
+      "canonical_subtopic": "फोर्स फील्ड विश्लेषण",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 56,
+      "question_text_hi": "फोर्स फील्ड एनालिसिस तकनीक किसने विकसित की?",
+      "question_text_en": "Who developed Force Field Analysis technique?",
+      "original_question_text_en": "Who developed Force Field Analysis technique?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कर्ट लेविन"
+        },
+        {
+          "key": "2",
+          "text": "फिडलर"
+        },
+        {
+          "key": "3",
+          "text": "व्रूम"
+        },
+        {
+          "key": "4",
+          "text": "टैनेनबाम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kurt Lewin"
+        },
+        {
+          "key": "2",
+          "text": "Fiedler"
+        },
+        {
+          "key": "3",
+          "text": "Vroom"
+        },
+        {
+          "key": "4",
+          "text": "Tannenbaum"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कर्ट लेविन",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 56",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 56, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=13",
+      "explanation_hi": "Force Field Analysis परिवर्तन के पक्ष में सहायक बलों और परिवर्तन का विरोध करने वाले बलों का विश्लेषण करती है। इसे कर्ट लेविन ने विकसित किया।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q057",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "मानव संसाधन प्रबंधन",
+      "canonical_subtopic": "टीम विकास के चरण",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 57,
+      "question_text_hi": "जब टीम सक्षम और इच्छुक होती है, तो इसे किस स्तर पर माना जाता है?",
+      "question_text_en": "When the team is able and willing, it is regarded as the level of:",
+      "original_question_text_en": "When the team is able and willing, it is regarded as the level of:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परफॉर्म (Perform)"
+        },
+        {
+          "key": "2",
+          "text": "नॉर्म (Norm)"
+        },
+        {
+          "key": "3",
+          "text": "स्टॉर्म (Storm)"
+        },
+        {
+          "key": "4",
+          "text": "फॉर्म (Form)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Perform"
+        },
+        {
+          "key": "2",
+          "text": "Norm"
+        },
+        {
+          "key": "3",
+          "text": "Storm"
+        },
+        {
+          "key": "4",
+          "text": "Form"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — परफॉर्म (Perform)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 57",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 57, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=13",
+      "explanation_hi": "टीम विकास के चरणों में performing stage वह अवस्था है जिसमें टीम के सदस्य सक्षम, आत्मनिर्भर और लक्ष्य-उन्मुख होकर प्रभावी ढंग से कार्य करते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q058",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "मानव संसाधन प्रबंधन",
+      "canonical_subtopic": "कर्मचारी मूल्यांकन में हेलो एवं हॉर्न्स प्रभाव",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 58,
+      "question_text_hi": "निम्नलिखित में से कौन-सा हेलो प्रभाव (Halo Effect) का विपरीत है?",
+      "question_text_en": "Which of the following is opposite of the Halo effect?",
+      "original_question_text_en": "Which of the following is opposite of the Halo effect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कॉन्ट्रास्ट प्रभाव"
+        },
+        {
+          "key": "2",
+          "text": "हॉर्न्स प्रभाव"
+        },
+        {
+          "key": "3",
+          "text": "डायडी प्रभाव"
+        },
+        {
+          "key": "4",
+          "text": "पैराडॉक्स प्रभाव"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Contrast effect"
+        },
+        {
+          "key": "2",
+          "text": "Horns effect"
+        },
+        {
+          "key": "3",
+          "text": "Dyadie effect"
+        },
+        {
+          "key": "4",
+          "text": "Paradox effect"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — हॉर्न्स प्रभाव (Horns Effect)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGE_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 58",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 58, PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=13",
+      "explanation_hi": "Halo effect में किसी व्यक्ति की एक सकारात्मक विशेषता के आधार पर उसके अन्य गुणों का भी सकारात्मक आकलन किया जाता है। इसके विपरीत Horns effect में एक नकारात्मक गुण के कारण समग्र मूल्यांकन नकारात्मक हो जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    }
+  ]
+}
