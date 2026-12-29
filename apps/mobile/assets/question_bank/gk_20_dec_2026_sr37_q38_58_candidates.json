@@ -1,0 +1,1438 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-29",
+  "description": "SR-37 Q38-Q53: source pages 10-12 visually reviewed, Hindi/English stems/options, RPSC official final-key answers and Hindi explanation drafts. Q50 has a standard-statistics conflict flag. All review-only.",
+  "candidate_count": 16,
+  "source_question_count": 150,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 0,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+  ],
+  "deferred_question_numbers": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "excluded_question_numbers": [],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-37",
+    "file_name": "37. gk.pdf",
+    "path": "docs/sources/37. gk.pdf",
+    "sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+    "exam_date": "2023-02-10",
+    "paper_name": "G.K. & Hospital Management",
+    "paper_code": "00",
+    "booklet_code": "TCH-32",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+    "final_key_published": "2024-10-17",
+    "visual_review_pages": [
+      10,
+      11,
+      12
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_12_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_16_CANDIDATE_OPTIONS_MATCH_OFFICIAL_RPSC_FINAL_KEY; Q50_CONCEPTUAL_CONFLICT_FLAGGED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q038",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "क्लिनिकल एवं महामारी-विज्ञान अनुसंधान",
+      "canonical_subtopic": "कोहोर्ट अध्ययन",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 38,
+      "question_text_hi": "कोहोर्ट अध्ययन के विषय में कौन-सा कथन सही नहीं है?",
+      "question_text_en": "Which of the following is not true about Cohort Study?",
+      "original_question_text_en": "Which of the following is not true about Cohort Study?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह अनुदैर्ध्य अध्ययन का प्रकार है।"
+        },
+        {
+          "key": "2",
+          "text": "कारण से प्रभाव की ओर बढ़ता है।"
+        },
+        {
+          "key": "3",
+          "text": "विशाल नमूने और लंबा समय अपेक्षित होते हैं।"
+        },
+        {
+          "key": "4",
+          "text": "यह सदैव प्रॉस्पेक्टिव (आगामी) होता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It is a type of longitudinal study."
+        },
+        {
+          "key": "2",
+          "text": "Proceeds from cause to effect."
+        },
+        {
+          "key": "3",
+          "text": "Requires a large sample and takes a long time."
+        },
+        {
+          "key": "4",
+          "text": "It is always prospective."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — यह सदैव प्रॉस्पेक्टिव होता है।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 38",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 38, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=10",
+      "explanation_hi": "कोहोर्ट अध्ययन प्रॉस्पेक्टिव भी हो सकता है और रेट्रोस्पेक्टिव भी। इसलिए इसे सदैव प्रॉस्पेक्टिव कहना गलत है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q039",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "क्लिनिकल एवं महामारी-विज्ञान अनुसंधान",
+      "canonical_subtopic": "डबल-ब्लाइंड क्लिनिकल ट्रायल",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 39,
+      "question_text_hi": "क्लिनिकल ट्रायल्स में डबल ब्लाइंडिंग का उद्देश्य है—",
+      "question_text_en": "The purpose of double blinding in clinical trials is to:",
+      "original_question_text_en": "The purpose of double blinding in clinical trials is to:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रेक्षक के पूर्वाग्रह को टालना।"
+        },
+        {
+          "key": "2",
+          "text": "प्रेक्षक और विषय के पूर्वाग्रह को टालना।"
+        },
+        {
+          "key": "3",
+          "text": "विषय और मूल्यांकन के पूर्वाग्रह को टालना।"
+        },
+        {
+          "key": "4",
+          "text": "विषय के पूर्वाग्रह को टालना।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Avoid observer bias."
+        },
+        {
+          "key": "2",
+          "text": "Avoid observer and subject bias."
+        },
+        {
+          "key": "3",
+          "text": "Avoid subject and evaluation bias."
+        },
+        {
+          "key": "4",
+          "text": "Avoid subject bias."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रेक्षक और विषय के पूर्वाग्रह को टालना।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 39",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 39, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=10",
+      "explanation_hi": "डबल-ब्लाइंड परीक्षण में प्रतिभागी और परिणाम का मूल्यांकन करने वाला व्यक्ति उपचार-समूह से अनजान रहते हैं। इससे subject तथा observer bias कम होता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q040",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "महामारी विज्ञान",
+      "canonical_subtopic": "महामारी, स्थानिक एवं छिटपुट रोग",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 40,
+      "question_text_hi": "विशिष्ट भौगोलिक क्षेत्र में रोग के मामलों में अप्रत्याशित बढ़ोतरी को कहते हैं—",
+      "question_text_en": "An unexpected increase in the number of disease cases in a specific geographical area is called:",
+      "original_question_text_en": "An unexpected increase in the number of disease cases in a specific geographical area is called:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पैन्डेमिक"
+        },
+        {
+          "key": "2",
+          "text": "एन्डेमिक"
+        },
+        {
+          "key": "3",
+          "text": "एपिडेमिक"
+        },
+        {
+          "key": "4",
+          "text": "स्पोरेडिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pandemic"
+        },
+        {
+          "key": "2",
+          "text": "Endemic"
+        },
+        {
+          "key": "3",
+          "text": "Epidemic"
+        },
+        {
+          "key": "4",
+          "text": "Sporadic"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — एपिडेमिक",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 40",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 40, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=10",
+      "explanation_hi": "किसी निश्चित क्षेत्र में अपेक्षित स्तर से अधिक रोग-प्रसार या मामलों में अचानक वृद्धि को महामारी/एपिडेमिक कहते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q041",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "महामारी विज्ञान",
+      "canonical_subtopic": "पशु-जनित रोग प्रकोप की संज्ञाएँ",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 41,
+      "question_text_hi": "पशुओं में ब्रुसेलोसिस का प्रकोप मानव जनसंख्या के स्वास्थ्य के लिए खतरनाक है। यह प्रकोप कहलाता है—",
+      "question_text_en": "An outbreak of brucellosis in cattle is reported, threatening the health of human population. This outbreak is:",
+      "original_question_text_en": "An outbreak of brucellosis in cattle is reported, threatening the health of human population. This outbreak is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एपिज़ूटिक"
+        },
+        {
+          "key": "2",
+          "text": "एपॉर्निथिक"
+        },
+        {
+          "key": "3",
+          "text": "एन्ज़ूटिक"
+        },
+        {
+          "key": "4",
+          "text": "एक्ज़ॉटिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Epizootic"
+        },
+        {
+          "key": "2",
+          "text": "Epornithic"
+        },
+        {
+          "key": "3",
+          "text": "Enzootic"
+        },
+        {
+          "key": "4",
+          "text": "Exotic"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — एपिज़ूटिक",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 41",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 41, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=10",
+      "explanation_hi": "जब पशुओं की आबादी में किसी रोग का प्रकोप असामान्य रूप से फैलता है तो उसे एपिज़ूटिक कहते हैं। किसी क्षेत्र में रोग का नियमित/स्थानिक रूप से बना रहना एन्ज़ूटिक है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q042",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "महामारी विज्ञान",
+      "canonical_subtopic": "रोग-विशिष्ट मृत्यु एवं आक्रमण दरें",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 42,
+      "question_text_hi": "किसी रोग की मारक क्षमता का सर्वोत्तम प्रकटीकरण (बेस्ट एक्सप्रेस्ड) है—",
+      "question_text_en": "Killing power of a disease is best expressed by:",
+      "original_question_text_en": "Killing power of a disease is best expressed by:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "आक्रमण दर (अटैक रेट)"
+        },
+        {
+          "key": "2",
+          "text": "द्वितीयक आक्रमण दर"
+        },
+        {
+          "key": "3",
+          "text": "प्रकरण मृत्यु दर (केस फैटेलिटी रेट)"
+        },
+        {
+          "key": "4",
+          "text": "उत्तरजीविता सूचकांक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Attack rate"
+        },
+        {
+          "key": "2",
+          "text": "Secondary attack rate"
+        },
+        {
+          "key": "3",
+          "text": "Case fatality rate"
+        },
+        {
+          "key": "4",
+          "text": "Survival index"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — प्रकरण मृत्यु दर (Case Fatality Rate)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 42",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 42, PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=10",
+      "explanation_hi": "किसी रोग से ग्रस्त पहचाने गए व्यक्तियों में उस रोग के कारण मृत्यु का अनुपात case fatality rate कहलाता है; यह रोग की गंभीरता/मारकता दर्शाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q043",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "राष्ट्रीय स्वास्थ्य कार्यक्रम",
+      "canonical_subtopic": "वेक्टर जनित रोग नियंत्रण कार्यक्रम",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 43,
+      "question_text_hi": "निम्नलिखित रोगों में से कौन राष्ट्रीय वेक्टर जनित रोग नियंत्रण कार्यक्रम के तहत कवर नहीं किया गया है?",
+      "question_text_en": "The following disease is not covered under National Vector Borne Disease Control Programme:",
+      "original_question_text_en": "The following disease is not covered under National Vector Borne Disease Control Programme:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "काला-आजार"
+        },
+        {
+          "key": "2",
+          "text": "गिनी वर्म (मिनी-कृमि) रोग"
+        },
+        {
+          "key": "3",
+          "text": "जापानी एन्सेफलाइटिस"
+        },
+        {
+          "key": "4",
+          "text": "चिकनगुनिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kala-azar"
+        },
+        {
+          "key": "2",
+          "text": "Guinea worm disease"
+        },
+        {
+          "key": "3",
+          "text": "Japanese encephalitis"
+        },
+        {
+          "key": "4",
+          "text": "Chikungunya"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — गिनी वर्म रोग",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 43",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 43, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=11",
+      "explanation_hi": "गिनी वर्म रोग वेक्टर-जनित रोग नियंत्रण कार्यक्रम की सूची में शामिल नहीं है। काला-आजार, जापानी एन्सेफलाइटिस और चिकनगुनिया कार्यक्रम के अंतर्गत आने वाले रोग हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q044",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "स्वास्थ्य सांख्यिकी एवं अनुसंधान",
+      "canonical_subtopic": "मीट्रिक एवं गैर-मीट्रिक डेटा",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 44,
+      "question_text_hi": "गैर-मीट्रिक (नॉन-मीट्रिक) डेटा को इससे भी जाना जाता है?",
+      "question_text_en": "Non-metric data is also known as:",
+      "original_question_text_en": "Non-metric data is also known as:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सतत (कंटिन्यूअस) डेटा"
+        },
+        {
+          "key": "2",
+          "text": "परिमाणात्मक (क्वांटिटेटिव) डेटा"
+        },
+        {
+          "key": "3",
+          "text": "आंकिक (न्यूमेरिकल) डेटा"
+        },
+        {
+          "key": "4",
+          "text": "सुस्पष्ट/श्रेणीबद्ध (कैटेगॉरिकल) डेटा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Continuous data"
+        },
+        {
+          "key": "2",
+          "text": "Quantitative data"
+        },
+        {
+          "key": "3",
+          "text": "Numerical data"
+        },
+        {
+          "key": "4",
+          "text": "Categorical data"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — श्रेणीबद्ध (Categorical) डेटा",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 44",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 44, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=11",
+      "explanation_hi": "गैर-मीट्रिक डेटा संख्यात्मक माप के बजाय वर्गों/श्रेणियों में व्यक्त होता है; इसलिए इसे categorical data कहते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q045",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "स्वास्थ्य सांख्यिकी एवं अनुसंधान",
+      "canonical_subtopic": "लाइकर्ट मापन पैमाना",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 45,
+      "question_text_hi": "लाइकर्ट पैमाने के संबंध में निम्नलिखित में से कौन-सा सही नहीं है?",
+      "question_text_en": "Which of the following is not true about Likert scale?",
+      "original_question_text_en": "Which of the following is not true about Likert scale?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह रेंसिस लाइकर्ट द्वारा 1932 में विकसित किया गया।"
+        },
+        {
+          "key": "2",
+          "text": "यह सामान्यतः अभिवृत्तियों को परिमाणित करने के लिए प्रयुक्त होता है।"
+        },
+        {
+          "key": "3",
+          "text": "यह योगात्मक पैमाना (Summative Scale) के नाम से भी जाना जाता है।"
+        },
+        {
+          "key": "4",
+          "text": "यह संचयी (Cumulative) पैमाना है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It was developed in 1932 by Rensis Likert."
+        },
+        {
+          "key": "2",
+          "text": "It is generally used to quantify attitudes."
+        },
+        {
+          "key": "3",
+          "text": "It is also known as summative scale."
+        },
+        {
+          "key": "4",
+          "text": "It is a cumulative scale."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — यह संचयी (Cumulative) पैमाना है।",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 45",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 45, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=11",
+      "explanation_hi": "लाइकर्ट स्केल 1932 में रेंसिस लाइकर्ट द्वारा विकसित attitude-rating scale है और इसे summated rating scale भी कहा जाता है। इसे संचयी स्केल कहना सही नहीं है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q046",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "स्वास्थ्य सांख्यिकी एवं अनुसंधान",
+      "canonical_subtopic": "पैरामीट्रिक एवं गैर-पैरामीट्रिक परीक्षण",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 46,
+      "question_text_hi": "निम्नलिखित में से कौन-सा पैरामीट्रिक परीक्षण है?",
+      "question_text_en": "Which of the following is a parametric test?",
+      "original_question_text_en": "Which of the following is a parametric test?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "एनोवा (ANOVA)"
+        },
+        {
+          "key": "2",
+          "text": "मैन व्हिटनी टेस्ट"
+        },
+        {
+          "key": "3",
+          "text": "विलकॉक्सन टेस्ट"
+        },
+        {
+          "key": "4",
+          "text": "कृस्कल-वॉलिस टेस्ट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "ANOVA"
+        },
+        {
+          "key": "2",
+          "text": "Mann Whitney test"
+        },
+        {
+          "key": "3",
+          "text": "Wilcoxon test"
+        },
+        {
+          "key": "4",
+          "text": "Kruskal-Wallis test"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — एनोवा (ANOVA)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 46",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 46, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=11",
+      "explanation_hi": "ANOVA सामान्यतः पैरामीट्रिक परीक्षण है। Mann–Whitney, Wilcoxon और Kruskal–Wallis गैर-पैरामीट्रिक परीक्षण हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q047",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "स्वास्थ्य सांख्यिकी एवं अनुसंधान",
+      "canonical_subtopic": "केन्द्रीय प्रवृत्ति — बहुलक",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 47,
+      "question_text_hi": "निम्नलिखित श्रृंखला का बहुलक क्या है? 1, 10, 20, 30, 40, 47, 47, 50",
+      "question_text_en": "What is the mode in the following series: 1, 10, 20, 30, 40, 47, 47, 50?",
+      "original_question_text_en": "What is the mode in the following series: 1, 10, 20, 30, 40, 47, 47, 50?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "35"
+        },
+        {
+          "key": "2",
+          "text": "30"
+        },
+        {
+          "key": "3",
+          "text": "40"
+        },
+        {
+          "key": "4",
+          "text": "47"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "35"
+        },
+        {
+          "key": "2",
+          "text": "30"
+        },
+        {
+          "key": "3",
+          "text": "40"
+        },
+        {
+          "key": "4",
+          "text": "47"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 47",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 47",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 47, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=11",
+      "explanation_hi": "बहुलक वह मान है जिसकी आवृत्ति सबसे अधिक होती है। इस श्रृंखला में 47 दो बार आया है और अन्य संख्याएँ एक-एक बार; इसलिए बहुलक 47 है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q048",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "स्वास्थ्य सांख्यिकी एवं अनुसंधान",
+      "canonical_subtopic": "वितरण का सममित रूप एवं विषमता",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 48,
+      "question_text_hi": "जब माध्य, माध्यिका एवं बहुलक समरूप होते हैं तब वितरण होता है—",
+      "question_text_en": "When mean, median and mode are identical the distribution is:",
+      "original_question_text_en": "When mean, median and mode are identical the distribution is:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सममितीय वितरण"
+        },
+        {
+          "key": "2",
+          "text": "सकारात्मक रूप से विषम"
+        },
+        {
+          "key": "3",
+          "text": "नकारात्मक रूप से विषम"
+        },
+        {
+          "key": "4",
+          "text": "असममितीय वितरण"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Symmetrical distribution"
+        },
+        {
+          "key": "2",
+          "text": "Positively skewed"
+        },
+        {
+          "key": "3",
+          "text": "Negatively skewed"
+        },
+        {
+          "key": "4",
+          "text": "Unsymmetrical distribution"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सममितीय वितरण",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 48",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 48, PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=11",
+      "explanation_hi": "सममितीय वितरण में माध्य, माध्यिका और बहुलक एक ही केंद्रीय मान पर होते हैं।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q049",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "मानव संसाधन प्रबंधन",
+      "canonical_subtopic": "कर्मचारी निष्पादन मूल्यांकन",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 49,
+      "question_text_hi": "निम्नलिखित में से कौन-सी निष्पादन मूल्यांकन (Performance Appraisal) की विधियाँ हैं? (a) 45 डिग्री मूल्यांकन (b) 360 डिग्री प्रतिपुष्टि (c) उद्देश्यों द्वारा प्रबंधन (d) युग्मित तुलना। सही कूट चुनिए।",
+      "question_text_en": "Which of the following are methods of performance appraisal?",
+      "original_question_text_en": "Which of the following are methods of performance appraisal?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a), (b) और (c)"
+        },
+        {
+          "key": "2",
+          "text": "(b), (c) और (d)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (c) और (d)"
+        },
+        {
+          "key": "4",
+          "text": "(a) तथा (b)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(a), (b) and (c)"
+        },
+        {
+          "key": "2",
+          "text": "(b), (c) and (d)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (c) and (d)"
+        },
+        {
+          "key": "4",
+          "text": "(a) and (b)"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — (b), (c) और (d)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 49",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 49, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=12",
+      "explanation_hi": "360-degree feedback, Management by Objectives और paired comparison प्रदर्शन मूल्यांकन की मान्य विधियाँ हैं। प्रश्न में दिया गया 45-degree appraisal मानक विधि नहीं है; इसलिए विकल्प 2 सही है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q050",
+      "concept_id": "",
+      "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
+      "canonical_topic": "स्वास्थ्य सांख्यिकी एवं अनुसंधान",
+      "canonical_subtopic": "परिवर्तनशीलता एवं प्रसरण के माप",
+      "canonical_mapping_status": "OFFICIAL_KEY_OPTION_1_CONFLICTS_WITH_STANDARD_STATISTICS_DEFINITION",
+      "question_number": 50,
+      "question_text_hi": "परिवर्तनशीलता (Variability) के प्रमुख मापकों में सम्मिलित नहीं है—",
+      "question_text_en": "The important measures of variability are all except:",
+      "original_question_text_en": "The important measures of variability are all except:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मीन डिविएशन"
+        },
+        {
+          "key": "2",
+          "text": "रेंज"
+        },
+        {
+          "key": "3",
+          "text": "वैरिएंस"
+        },
+        {
+          "key": "4",
+          "text": "स्टैंडर्ड डिविएशन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mean deviation"
+        },
+        {
+          "key": "2",
+          "text": "Range"
+        },
+        {
+          "key": "3",
+          "text": "Variance"
+        },
+        {
+          "key": "4",
+          "text": "Standard deviation"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — RPSC अंतिम कुंजी में विकल्प 1 दिया गया है; अवधारणा-समीक्षा लंबित",
+      "answer_review_flag": "OFFICIAL_KEY_OPTION_1_CONFLICTS_WITH_STANDARD_STATISTICS_DEFINITION",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_FINAL_KEY_OPTION_RECORDED; CONCEPTUAL_CONFLICT_REQUIRES_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 50",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 50, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=12",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 1 बताती है। हालांकि सांख्यिकी में mean deviation, range, variance और standard deviation — सभी प्रसरण/परिवर्तनशीलता के प्रचलित माप हैं। इसलिए प्रश्न या कुंजी में संभावित अवधारणात्मक त्रुटि है; इसे समीक्षा लंबित रखें और विकल्प 1 को निर्विवाद वैज्ञानिक तथ्य न मानें।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q051",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "मानव संसाधन प्रबंधन",
+      "canonical_subtopic": "कार्य विश्लेषण एवं कार्य विनिर्देश",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 51,
+      "question_text_hi": "वह प्रक्रिया जिसके माध्यम से पदों के कर्तव्यों और उन पदों पर नियुक्त किए जाने वाले व्यक्तियों की विशेषताओं का निर्धारण किया जाता है, कहलाती है—",
+      "question_text_en": "Procedure through which one determines the duties of positions and the characteristics of people to hire for these positions is called:",
+      "original_question_text_en": "Procedure through which one determines the duties of positions and the characteristics of people to hire for these positions is called:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नौकरी विवरण (Job Description)"
+        },
+        {
+          "key": "2",
+          "text": "नौकरी विश्लेषण (Job Analysis)"
+        },
+        {
+          "key": "3",
+          "text": "नौकरी विनिर्देश (Job Specification)"
+        },
+        {
+          "key": "4",
+          "text": "नौकरी पोस्टिंग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Job description"
+        },
+        {
+          "key": "2",
+          "text": "Job analysis"
+        },
+        {
+          "key": "3",
+          "text": "Job specification"
+        },
+        {
+          "key": "4",
+          "text": "Job posting"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — नौकरी विश्लेषण (Job Analysis)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 51",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 51, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=12",
+      "explanation_hi": "Job analysis में किसी पद के कार्यों/जिम्मेदारियों तथा उसे करने के लिए आवश्यक योग्यताओं और विशेषताओं का व्यवस्थित अध्ययन किया जाता है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q052",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "अस्पताल एवं श्रम प्रशासन",
+      "canonical_subtopic": "कारखाना अधिनियम एवं श्रम कानून",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 52,
+      "question_text_hi": "कारखाना अधिनियम (Factories Act) कब अस्तित्व में आया?",
+      "question_text_en": "The Factories Act came into existence in:",
+      "original_question_text_en": "The Factories Act came into existence in:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1947"
+        },
+        {
+          "key": "2",
+          "text": "1948"
+        },
+        {
+          "key": "3",
+          "text": "1848"
+        },
+        {
+          "key": "4",
+          "text": "1971"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1947"
+        },
+        {
+          "key": "2",
+          "text": "1948"
+        },
+        {
+          "key": "3",
+          "text": "1848"
+        },
+        {
+          "key": "4",
+          "text": "1971"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 1948",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 52",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 52, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=12",
+      "explanation_hi": "भारत का Factories Act, 1948 कारखानों में स्वास्थ्य, सुरक्षा, कल्याण और कार्य-स्थितियों को विनियमित करने वाला प्रमुख अधिनियम है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-37-Q053",
+      "concept_id": "",
+      "canonical_subject": "अस्पताल प्रबंधन",
+      "canonical_topic": "मानव संसाधन प्रबंधन",
+      "canonical_subtopic": "मानव संसाधन योजना",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_CARE_TAKER",
+      "question_number": 53,
+      "question_text_hi": "किसी फर्म के लिए भविष्य की माँग (Demand) तथा आपूर्ति (Supply) के लिए सही व्यक्तियों की सही संख्या में पूर्वानुमान लगाने की प्रक्रिया कहलाती है—",
+      "question_text_en": "The process of forecasting a firm's future demand for, and supply of, the right type of people in the right number is called:",
+      "original_question_text_en": "The process of forecasting a firm's future demand for, and supply of, the right type of people in the right number is called:",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मार्केट पूर्वानुमान"
+        },
+        {
+          "key": "2",
+          "text": "मानव संसाधन योजना"
+        },
+        {
+          "key": "3",
+          "text": "मानव संसाधन ऑडिट"
+        },
+        {
+          "key": "4",
+          "text": "मानव संसाधन प्रोसेसिंग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Market forecasting"
+        },
+        {
+          "key": "2",
+          "text": "Human Resource Planning"
+        },
+        {
+          "key": "3",
+          "text": "Human Resource Audit"
+        },
+        {
+          "key": "4",
+          "text": "Human Resource Processing"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मानव संसाधन योजना (Human Resource Planning)",
+      "answer_review_flag": "",
+      "exam_name": "Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-02-10",
+      "paper_name": "G.K. & Hospital Management",
+      "paper_code": "00",
+      "booklet_code": "TCH-32",
+      "language": "Hindi and English",
+      "source_sha256": "68497f0e4b29ddc5bfe5951c64f3a6d9262efc317c47598a8f54bc81c35a7512",
+      "answer_key_label": "RPSC Official Final Answer Key published 17-10-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-10-17",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_13_VISUALLY_INSPECTED; FOUR_OPTIONS_TRANSCRIBED; OFFICIAL_RPSC_FINAL_KEY_2024-10-17_MATCHED",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "explanation_status": "HINDI_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_REVIEWED; HINDI_AND_ENGLISH_STEM_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; ORIGINAL_PAGE_IMAGE_MATCHED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-37 | Hospital Care Taker 2022 — प्रश्न 53",
+      "source_reference": "SR-37 — Hospital Care Taker (Medical and Health Services Deptt.) Comp. Exam - 2022, G.K. & Hospital Management, प्रश्न 53, PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/37.%20gk.pdf#page=12",
+      "explanation_hi": "Human Resource Planning में संगठन की भविष्य की मानव-शक्ति आवश्यकता तथा उपलब्धता का आकलन कर सही कौशल वाले लोगों की सही संख्या सुनिश्चित की जाती है।",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/answerkeys/F6058E30-EE97-425C-9DF4-8D9674CBA3AA.pdf"
+      ]
+    }
+  ]
+}
