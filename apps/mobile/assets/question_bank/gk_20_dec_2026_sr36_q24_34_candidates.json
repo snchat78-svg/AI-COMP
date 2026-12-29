@@ -24,28 +24,6 @@
     34
   ],
   "deferred_question_numbers": [
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
     57,
     58,
     59,
@@ -998,5 +976,6 @@
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
       ]
     }
-  ]
+  ],
+  "note": " SR-36 Q35-Q56 are now present in a subsequent candidate asset; remaining deferred segment begins at Q57."
 }
