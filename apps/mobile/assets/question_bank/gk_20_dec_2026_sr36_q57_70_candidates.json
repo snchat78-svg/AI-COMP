@@ -26,38 +26,7 @@
     69,
     70
   ],
-  "deferred_question_numbers": [
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100
-  ],
+  "deferred_question_numbers": [],
   "excluded_question_numbers": [],
   "skipped_question_numbers": [],
   "source_manifest": {
@@ -1206,5 +1175,6 @@
         "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D6ABDAB4-9CA9-4C06-B4E4-6C3CEB3FDD41.pdf"
       ]
     }
-  ]
+  ],
+  "note": " SR-36 Q1-Q100 are now represented across the four sequential review assets; no question number remains deferred in this paper. All candidates remain review-only."
 }
