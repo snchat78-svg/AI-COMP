@@ -959,6 +959,8 @@ void main() {
     expect(sr10.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in sr10) {
       expect(item.subject, 'Education Psychology');
+      expect(item.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
+      expect(item.topicLookupId, startsWith('local-review:'));
       expect(item.conceptId, isNotEmpty);
       expect(item.questionTextHindi, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
