@@ -1753,3 +1753,19 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 2. Verify the 3,092-record `LocalPreviousPaperCandidates.loadAll()` count and the newly added SR-30 local-review regression; verify the new 8-subject/2,962-question offline test.
 3. Continue the content backlog from audit/tracker without duplicate work: SR-2 Q1–Q150 after option segmentation/final-key reconciliation; SR-3 Q41–Q150; SR-4 Q41–Q150 excluding deleted Q139; obtain the missing SR-5 PDF; SR-21 Q21–Q100; then continue the precise unfinished SR-26–SR-35 tracker ranges.
 4. Keep every question review-only until source transcription, four choices, answer/key, Hindi explanation, page citation and subject/topic/subtopic mapping are supported. Do not begin Phase 6.57 or relax publication gates.
+
+## 2026-12-29 — SR-2/SR-3/SR-4 Previous Paper review bundle import
+
+- Exact parent main HEAD: `80d3c62b37477f40b8b4b3d579ec7faccda06e30`. Content/code commit: [80d3c62b37477f40b8b4b3d579ec7faccda06e30](https://github.com/snchat78-svg/AI-COMP/commit/80d3c62b37477f40b8b4b3d579ec7faccda06e30).
+- New local review-only records: SR-2 149 raw OCR candidates (Q25 deleted by RPSC final key); SR-3 Q41-Q150 110 bilingual subject-knowledge candidates; SR-4 Q41-Q150 109 bilingual subject-knowledge candidates (Q139 deleted). Total +368; candidate loader expected aggregate now 3,460.
+- SR-2 remains deliberately unsegmented: no four options or answer option are asserted because its source OCR blocks have not been reconciled against the printed option order and official final key. Its card shows raw OCR and says answer matching is pending.
+- SR-3/SR-4 records have four bilingual options and the RPSC final-key option, but no Hindi explanations yet and no permanent topic mapping. They are visible only in local review groups and remain NEEDS_REVIEW. Q139 in SR-4 is absent.
+- Updated loader validators, pubspec asset registrations, aggregate/data regression tests, Previous Exam topic subject grouping via `topicLookupId`, and UI source-state explanations. No live DB writes, verified Previous Exam promotion or Quiz admission.
+- Prior one-liner fallback commit [a381a4b](https://github.com/snchat78-svg/AI-COMP/commit/a381a4b5161561b3bdfa50ff8ee0c74cdc518e23) exposes bundled topics through the local catalogue when the online topics API is unavailable, with the count of pending offline study notes on each topic tile.
+
+**Exact next actions**
+1. Inspect Flutter Actions run for exact code HEAD `80d3c62b37477f40b8b4b3d579ec7faccda06e30`: Dart analysis, release APK, APK verification/upload and full mobile tests. Fix any first real failure using its exact log.
+2. Finish SR-2 Q1-Q150 sequentially: visually proof each source page, segment four actual choices into Hindi and English, reconcile every answer text against the RPSC final-key PDF, exclude deleted Q25, write explanations and map each question to canonical subject/topic/subtopic. Do not expose guessed answer options.
+3. Finish SR-3 Q41-Q150 and SR-4 Q41-Q150 except Q139: subject-expert fact-check, create question-specific Hindi explanations, repair Hindi OCR where needed, perform original-page visual QA, map to permanent topic/subtopic IDs and add targeted tests.
+4. Obtain the actual SR-5 PDF before creating its questions.
+5. Continue from exact trackers for SR-21 Q21-Q100 and remaining SR-1..SR-35 backlog; avoid repeating already-added appearances.
