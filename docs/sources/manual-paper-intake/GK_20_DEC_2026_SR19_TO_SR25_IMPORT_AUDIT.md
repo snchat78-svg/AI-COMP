@@ -97,3 +97,11 @@ The page-wise extraction workflow [#51577217771](https://github.com/snchat78-svg
 - Q24 (p.6), Q26 (p.6) and Q28 (p.7) are explicitly skipped because OCR corrupted/incompletely extracted the mountain-peak match, industry-location options and irrigation-project matching/options. Do not reconstruct missing text.
 - The tracker now contains page, source, candidate/status, hold and skip details for every Q21–Q30 number. SR-21 has **26 app review candidates** (Q1–Q20 plus six Q21–Q30 entries); Q31–Q100 remain pending.
 - Aggregate offline Previous Paper loader expected total: **3,466**. The six new records are review-only; no live database write, VERIFIED promotion or Quiz admission. Original page-image verification and independent answer/explanation proofing remain pending.
+
+
+## SR-21 Batch E — Q31–Q40 source-order intake — 2026-12-29
+
+- Added nine readable review-only candidates Q31–Q35 and Q37–Q40 in `apps/mobile/assets/question_bank/gk_20_dec_2026_sr21_q31_40_candidates.json`, with four Hindi/English options, PDF page and existing canonical concepts. RPSC official model-key positions are recorded; final-key reconciliation and independent review remain pending.
+- Q36 (PDF p.8) was skipped because OCR corrupted the forest-type features/options; no answer was guessed.
+- SR-21 app candidates now total **35** (Q1–Q20 + Q22/Q23/Q25/Q27/Q29/Q30 + Q31–Q35/Q37–Q40). Q21 remains held for source/key conflict; Q24/Q26/Q28/Q36 are skipped/held. Q41–Q100 remain pending.
+- Aggregate offline Previous Paper loader expected total: **3,475**. New questions remain NEEDS_REVIEW and local review-only, with no live database write.

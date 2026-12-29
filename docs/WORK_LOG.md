@@ -1783,3 +1783,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
 2. Process SR-21 Q31–Q40 sequentially, preserving page locators, answer-key caveats and unreadable skips; then continue Q41–Q100.
 3. Finish explanation and canonical subtopic reviews for SR-2, SR-3 and SR-4. SR-5 remains blocked until the actual PDF is provided.
 4. Verify exact APK artifact name/size/SHA and full mobile-test result before calling the build successful.
+
+## 2026-12-29 — SR-21 Q31–Q40 batch
+
+- Added nine readable question candidates Q31–Q35 and Q37–Q40 with Hindi/English options, RPSC model-key positions, source pages and canonical geography concepts. Q36 is withheld because the OCR does not preserve the full forest-type features/options.
+- Updated the SR-21 loader, asset registration, aggregate test count to 3,475, focused Q31–Q40 regression, source tracker and SR19–SR25 audit. All rows remain NEEDS_REVIEW and no-live-write.
+- SR-21 total is now 35 app review candidates; Q41–Q100 remain to be processed. Do not redo Q1–Q20, Q22/Q23/Q25/Q27/Q29/Q30 or Q31–Q35/Q37–Q40.
+
+**Exact next actions**
+1. Verify Flutter analysis, APK build/verification/upload and full mobile suite after this change.
+2. Continue SR-21 Q41–Q50 from source pages and tracker; skip OCR-damaged items with exact reason.
+3. Continue SR-2 OCR segmentation/final-key reconciliation and SR-3/SR-4 explanation/topic QA.
+4. SR-5 remains blocked pending the original paper PDF.

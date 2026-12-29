@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "source_id": "SR-21",
+  "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+  "source_pdf": "docs/sources/21. gk.pdf",
+  "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+  "candidate_count": 9,
+  "expected_question_numbers": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39,
+    40
+  ],
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "held_or_skipped_questions": [
+    {
+      "question_number": 36,
+      "pdf_page": 8,
+      "status": "SKIPPED_OCR_UNCLEAR",
+      "reason": "Forest-type characteristics and option text are corrupted by OCR (elevation/rainfall fragments and answer option names); original page image needed."
+    }
+  ],
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q031",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_soils",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "मृदाएँ",
+      "question_number": 31,
+      "pdf_page": 7,
+      "question_text_hi": "लवणीय मृदा मुख्यतः किन जिला-युग्मों में पाई जाती है?",
+      "original_question_text_en": "Saline soil is mainly found in which of the district pairs?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भरतपुर — धौलपुर"
+        },
+        {
+          "key": "2",
+          "text": "जालौर — बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "दौसा — सवाई माधोपुर"
+        },
+        {
+          "key": "4",
+          "text": "चूरू — झुंझुनूं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bharatpur — Dholpur"
+        },
+        {
+          "key": "2",
+          "text": "Jalore — Barmer"
+        },
+        {
+          "key": "3",
+          "text": "Dausa — Sawai Madhopur"
+        },
+        {
+          "key": "4",
+          "text": "Churu — Jhunjhunu"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जालौर और बाड़मेर।",
+      "explanation_hi": "RPSC की उपलब्ध मॉडल उत्तर-कुंजी जालौर–बाड़मेर (विकल्प 2) को लवणीय मृदा वाला जिला-युग्म बताती है। मृदा-वितरण के मूल मानचित्र/सरकारी आँकड़ों से स्वतंत्र जाँच बाकी है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 31, PDF पृष्ठ 7",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 31; PDF पृष्ठ 7; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=7",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q032",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_climate_regions",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "जलवायु प्रदेश",
+      "question_number": 32,
+      "pdf_page": 7,
+      "question_text_hi": "कोपेन के जलवायु वर्गीकरण के अनुसार कौनसा जिला-युग्म उष्ण आर्द्र प्रदेश में सम्मिलित है?",
+      "original_question_text_en": "Which pair of districts is included in the Tropical Humid Region according to Köppen’s climate classification?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सिरोही और पाली"
+        },
+        {
+          "key": "2",
+          "text": "धौलपुर और करौली"
+        },
+        {
+          "key": "3",
+          "text": "अजमेर और टोंक"
+        },
+        {
+          "key": "4",
+          "text": "बाँसवाड़ा और डूंगरपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sirohi and Pali"
+        },
+        {
+          "key": "2",
+          "text": "Dholpur and Karauli"
+        },
+        {
+          "key": "3",
+          "text": "Ajmer and Tonk"
+        },
+        {
+          "key": "4",
+          "text": "Banswara and Dungarpur"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — बाँसवाड़ा और डूंगरपुर।",
+      "explanation_hi": "दक्षिणी राजस्थान के बाँसवाड़ा और डूंगरपुर अपेक्षाकृत अधिक वर्षा वाले आर्द्र जलवायु क्षेत्र में आते हैं। RPSC मॉडल-कुंजी विकल्प 4 देती है; कोपेन के मूल जलवायु मानचित्र से स्वतंत्र मिलान लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 32, PDF पृष्ठ 7",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 32; PDF पृष्ठ 7; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=7",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q033",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_non_metallic_minerals",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "अधात्विक खनिज — मुल्तानी मिट्टी",
+      "question_number": 33,
+      "pdf_page": 7,
+      "question_text_hi": "राजस्थान में मुल्तानी मिट्टी का निम्नलिखित में से कौनसा खनन क्षेत्र नहीं है?",
+      "original_question_text_en": "Which of the following is not a mining area of Fuller’s Earth in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कपूरडी"
+        },
+        {
+          "key": "2",
+          "text": "मोकासर"
+        },
+        {
+          "key": "3",
+          "text": "पलाना"
+        },
+        {
+          "key": "4",
+          "text": "केसरदेसर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kapurdi"
+        },
+        {
+          "key": "2",
+          "text": "Mokasar"
+        },
+        {
+          "key": "3",
+          "text": "Palana"
+        },
+        {
+          "key": "4",
+          "text": "Kesardesar"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मोकासर।",
+      "explanation_hi": "प्रश्न राजस्थान में फुलर्स अर्थ/मुल्तानी मिट्टी के खनन-क्षेत्रों की पहचान पर आधारित है। RPSC मॉडल-कुंजी मोकासर (विकल्प 2) को सही उत्तर बताती है; खनिज विभाग की खदान-वार सूची से स्वतंत्र सत्यापन लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 33, PDF पृष्ठ 7",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 33; PDF पृष्ठ 7; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=7",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q034",
+      "concept_id": "catalog.rajasthan_geography_population_and_human_geography_census_2011_basics",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या एवं मानव भूगोल",
+      "canonical_subtopic": "जनगणना 2011 की मूल बातें — ग्रामीण एवं नगरीय लिंगानुपात",
+      "question_number": 34,
+      "pdf_page": 8,
+      "question_text_hi": "2011 की जनगणना के अनुसार राजस्थान के किन जिलों में न्यूनतम ग्रामीण एवं नगरीय लिंगानुपात दर्ज किया गया?",
+      "original_question_text_en": "According to the 2011 Census, which districts of Rajasthan recorded the lowest rural and urban sex ratio?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धौलपुर — जैसलमेर"
+        },
+        {
+          "key": "2",
+          "text": "सीकर — प्रतापगढ़"
+        },
+        {
+          "key": "3",
+          "text": "भीलवाड़ा — डूंगरपुर"
+        },
+        {
+          "key": "4",
+          "text": "नागौर — जोधपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Dholpur — Jaisalmer"
+        },
+        {
+          "key": "2",
+          "text": "Sikar — Pratapgarh"
+        },
+        {
+          "key": "3",
+          "text": "Bhilwara — Dungarpur"
+        },
+        {
+          "key": "4",
+          "text": "Nagaur — Jodhpur"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — धौलपुर और जैसलमेर।",
+      "explanation_hi": "प्रश्न में ग्रामीण और नगरीय लिंगानुपात के सबसे कम जिला-युग्म की पहचान करनी है। RPSC की मॉडल-कुंजी धौलपुर–जैसलमेर (विकल्प 1) बताती है; जिला-वार Census 2011 तालिकाओं से पुनर्गणना/स्वतंत्र मिलान लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 34, PDF पृष्ठ 8",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 34; PDF पृष्ठ 8; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=8",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q035",
+      "concept_id": "catalog.rajasthan_geography_climate_and_environment_national_parks_and_sanctuaries",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जलवायु एवं पर्यावरण",
+      "canonical_subtopic": "वन्यजीव संरक्षण — प्रोजेक्ट लैपर्ड",
+      "question_number": 35,
+      "pdf_page": 8,
+      "question_text_hi": "राजस्थान में ‘प्रोजेक्ट लैपर्ड’ के अंतर्गत सर्वप्रथम किस अभयारण्य का चयन किया गया?",
+      "original_question_text_en": "Which sanctuary was first selected for Project Leopard in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "झालाना"
+        },
+        {
+          "key": "2",
+          "text": "जवाई बाँध"
+        },
+        {
+          "key": "3",
+          "text": "शेरगढ़"
+        },
+        {
+          "key": "4",
+          "text": "रावली-टॉडगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jhalana"
+        },
+        {
+          "key": "2",
+          "text": "Jawai Dam"
+        },
+        {
+          "key": "3",
+          "text": "Shergarh"
+        },
+        {
+          "key": "4",
+          "text": "Raoli-Todgarh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — झालाना।",
+      "explanation_hi": "प्रोजेक्ट लैपर्ड के लिए राजस्थान में प्रारंभिक चयन झालाना वन क्षेत्र का किया गया था। उपलब्ध RPSC मॉडल-कुंजी विकल्प 1 (झालाना) बताती है; कार्यक्रम के मूल सरकारी आदेश से स्वतंत्र पुष्टि लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 35, PDF पृष्ठ 8",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 35; PDF पृष्ठ 8; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=8",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q037",
+      "concept_id": "catalog.rajasthan_geography_agriculture_and_resources_livestock",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि एवं संसाधन",
+      "canonical_subtopic": "पशुधन — राठी नस्ल",
+      "question_number": 37,
+      "pdf_page": 8,
+      "question_text_hi": "पश्चिमी गंगानगर, उत्तर-पूर्वी जैसलमेर और पश्चिमी बीकानेर जिलों में गौवंश की कौनसी नस्ल सामान्यतः मिलती है?",
+      "original_question_text_en": "Which cattle breed is commonly found in western Ganganagar, north-eastern Jaisalmer and western Bikaner districts?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राठी"
+        },
+        {
+          "key": "2",
+          "text": "मालवी"
+        },
+        {
+          "key": "3",
+          "text": "गिर"
+        },
+        {
+          "key": "4",
+          "text": "सांचोरी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rathi"
+        },
+        {
+          "key": "2",
+          "text": "Malwi"
+        },
+        {
+          "key": "3",
+          "text": "Gir"
+        },
+        {
+          "key": "4",
+          "text": "Sanchori"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — राठी।",
+      "explanation_hi": "राठी राजस्थान की प्रमुख देशी गौवंश नस्लों में से एक है और इसका प्रमुख क्षेत्र उत्तर-पश्चिमी राजस्थान से जुड़ा है। RPSC मॉडल-कुंजी विकल्प 1 बताती है; नस्ल-वितरण के पशुपालन विभागीय स्रोत से स्वतंत्र मिलान लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 37, PDF पृष्ठ 8",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 37; PDF पृष्ठ 8; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=8",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q038",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_wind_energy",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "पवन ऊर्जा",
+      "question_number": 38,
+      "pdf_page": 8,
+      "question_text_hi": "निम्नलिखित में से राजस्थान में कौनसा स्थल पवन ऊर्जा का स्थल नहीं है?",
+      "original_question_text_en": "Which among the following is not a wind-energy site in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "फलोदी"
+        },
+        {
+          "key": "2",
+          "text": "पथमेड़ा — सांचौर"
+        },
+        {
+          "key": "3",
+          "text": "खोडल"
+        },
+        {
+          "key": "4",
+          "text": "हर्षनाथ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Phalodi"
+        },
+        {
+          "key": "2",
+          "text": "Pathmeda — Sanchore"
+        },
+        {
+          "key": "3",
+          "text": "Khodal"
+        },
+        {
+          "key": "4",
+          "text": "Harshnath"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — पथमेड़ा–सांचौर।",
+      "explanation_hi": "प्रश्न राजस्थान के पवन ऊर्जा स्थलों की पहचान से संबंधित है। उपलब्ध RPSC मॉडल-कुंजी पथमेड़ा–सांचौर (विकल्प 2) को ऐसा स्थल नहीं बताती; परियोजना-वार सरकारी सूची से स्वतंत्र जाँच लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 38, PDF पृष्ठ 8",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 38; PDF पृष्ठ 8; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=8",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q039",
+      "concept_id": "catalog.rajasthan_geography_lakes_dams_and_canals_other_major_lakes",
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "झीलें, बाँध एवं नहरें",
+      "canonical_subtopic": "थार मरुस्थल की अस्थायी झीलें",
+      "question_number": 39,
+      "pdf_page": 9,
+      "question_text_hi": "‘ढांड’ किसे संदर्भित करता है?",
+      "original_question_text_en": "‘Dhand’ is referred to as —",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सरस्वती नदी का आधार तल"
+        },
+        {
+          "key": "2",
+          "text": "थार मरुस्थल के चारागाह क्षेत्र"
+        },
+        {
+          "key": "3",
+          "text": "नागौरी उच्च भूमि में स्थायी बालुका स्तूप"
+        },
+        {
+          "key": "4",
+          "text": "थार मरुस्थल में अस्थायी झील"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Base level of the Saraswati River"
+        },
+        {
+          "key": "2",
+          "text": "Grazing areas in the Thar Desert"
+        },
+        {
+          "key": "3",
+          "text": "Permanent sand dunes in the Nagori highland"
+        },
+        {
+          "key": "4",
+          "text": "Temporary lake in the Thar Desert"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — थार मरुस्थल में अस्थायी झील।",
+      "explanation_hi": "राजस्थान के मरुस्थलीय भू-आकृतिक संदर्भ में ‘ढांड’ अस्थायी जल-संचय/झील को कहा जाता है। RPSC मॉडल-कुंजी विकल्प 4 देती है; भूगोल संदर्भ-पुस्तक से स्वतंत्र शब्दार्थ-जाँच लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 39, PDF पृष्ठ 9",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 39; PDF पृष्ठ 9; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=9",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-21-Q040",
+      "concept_id": "catalog.rajasthan_economy_energy_and_infrastructure_renewable_energy_capacity",
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "ऊर्जा एवं आधारभूत संरचना",
+      "canonical_subtopic": "अक्षय ऊर्जा क्षमता एवं राज्य लक्ष्य",
+      "question_number": 40,
+      "pdf_page": 9,
+      "question_text_hi": "राजस्थान अक्षय ऊर्जा नीति, 2023 में वर्ष 2029–30 तक गैर-परंपरागत ऊर्जा उत्पादन का लक्ष्य कितना निर्धारित किया गया है?",
+      "original_question_text_en": "What target for non-conventional energy production by 2029–30 was set in the Rajasthan Renewable Energy Policy 2023?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "8,500 मेगावाट"
+        },
+        {
+          "key": "2",
+          "text": "25,000 मेगावाट"
+        },
+        {
+          "key": "3",
+          "text": "90,000 मेगावाट"
+        },
+        {
+          "key": "4",
+          "text": "65,000 मेगावाट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "8,500 MW"
+        },
+        {
+          "key": "2",
+          "text": "25,000 MW"
+        },
+        {
+          "key": "3",
+          "text": "90,000 MW"
+        },
+        {
+          "key": "4",
+          "text": "65,000 MW"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 90,000 मेगावाट।",
+      "explanation_hi": "Rajasthan Renewable Energy Policy 2023 के इस प्रश्न में 2029–30 तक गैर-परंपरागत ऊर्जा उत्पादन के लक्ष्य के बारे में पूछा गया है। RPSC की उपलब्ध मॉडल-कुंजी 90,000 MW (विकल्प 3) बताती है; नीति के मूल लक्ष्य-पत्र से स्वतंत्र सत्यापन लंबित है।",
+      "answer_review_flag": "HINDI_EXPLANATION_DRAFT; MODEL_KEY_ONLY; OFFICIAL_SOURCE_REVIEW_PENDING",
+      "transcription_status": "OCR_HINDI_ENGLISH_TRANSCRIBED; FOUR_OPTIONS_EXTRACTED; ORIGINAL_PAGE_IMAGE_PROOFREAD_PENDING",
+      "related_topics": [],
+      "exam_name": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan",
+      "exam_year": 2024,
+      "exam_date": "2025-05-03",
+      "paper_name": "PTI and Librarian (Sanskrit College Education) Exam 2024 — Paper-III General Studies of Rajasthan",
+      "paper_code": "40",
+      "booklet_code": "SPL-25",
+      "language": "Hindi",
+      "source_label": "SR-21 — प्रश्न 40, PDF पृष्ठ 9",
+      "source_reference": "RPSC PTI and Librarian (Sanskrit College Education Department) Competitive Exam 2024 — Paper-III General Studies of Rajasthan; प्रश्न 40; PDF पृष्ठ 9; पेपर कोड 40; पुस्तिका SPL-25; मूल पृष्ठ का स्वतंत्र मिलान लंबित।",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/21. gk.pdf#page=9",
+      "source_sha256": "b7f797e21475e325b6ff3a9207e21074d39546ea694057e2fd162c87d95388fe",
+      "answer_key_label": "RPSC official Model Answer Key issued 15-05-2025; final-key reconciliation pending",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/answerkeys/2EDF7267-B6C7-4340-8797-0BA184FCFA1E.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_MODEL_ANSWER_KEY_2025-05-15_FINAL_KEY_RECONCILIATION_PENDING",
+      "review_status": "NEEDS_REVIEW",
+      "canonical_mapping_status": "OFFLINE_CANONICAL_CONCEPT_MAPPED; INDEPENDENT_TOPIC_REVIEW_PENDING",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "answer_review_status": "RPSC_OFFICIAL_MODEL_KEY_OPTION_MATCHED; FINAL_KEY_RECONCILIATION_PENDING; INDEPENDENT_REVIEW_PENDING",
+      "source_provenance": "REPOSITORY_PDF_OCR; RPSC_OFFICIAL_MODEL_ANSWER_KEY; REFERENCE_CHECKS_PENDING",
+      "reference_page_url": "https://risecivils.com/pyq/librarian-pti/2024/gs-rajasthan/"
+    }
+  ]
+}
