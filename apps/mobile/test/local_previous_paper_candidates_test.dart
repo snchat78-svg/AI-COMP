@@ -5648,7 +5648,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final rows = items
         .where((item) => item.candidateId.startsWith('GK20DEC26-SR-34-Q') &&
-            item.canonicalSubject == 'Education Psychology')
+            item.subject == 'Education Psychology')
         .toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedKeys = <int, int>{
@@ -5669,7 +5669,7 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
-      expect(item.canonicalSubject, 'Education Psychology');
+      expect(item.subject, 'Education Psychology');
       expect(item.pdfPage, inInclusiveRange(16, 19));
       expect(item.sourceReference, startsWith('SR-34 — Senior Physical Education Teacher'));
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/34.%20gk.pdf#page='));
