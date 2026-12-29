@@ -1846,3 +1846,15 @@ No production database write, verified Previous Exam promotion, or Quiz promotio
   6. Close SR26–SR35 per-question tracker, page-image, answer/explanation and canonical-subtopic review; then build SR36–SR40 candidate assets from existing raw extraction.
   7. Run candidate loader/data/UI tests, produce a fresh APK from exact main, inspect uploaded artifact and report CI-only vs Firebase-configured status distinctly.
 - This is an accurate continuity checkpoint, **not a declaration that SR-1–SR-40 is complete**.
+
+
+## 2026-12-29 — SR-34 Previous Paper loader validation repair
+
+- Reproduced the old APK's test failure from Flutter run #52516617385: `LocalPreviousPaperCandidates.loadAll()` threw `SR-34 GK candidates must be unique Hindi four-option, source-located or explicitly page-pending, final-key sourced and review-only.` This one loader exception cascaded into many SR-29–SR-35 and Previous Paper screen test failures. The APK artifact was built/uploaded before the test step, but the run ended with 78 passed / 154 failed; it is not approved for user preview.
+- Root cause isolated to the newly added SR-34 Educational Psychology Q59–Q78 asset: the records carried subject/topic/subtopic labels but had neither a permanent `concept_id` nor explicit `SUBTOPIC_REVIEW_PENDING` metadata. The loader intentionally rejects unclassified empty concept IDs.
+- Corrected the 20 records by setting `canonical_mapping_status=SUBTOPIC_REVIEW_PENDING_LOCAL_ONLY_EDUCATIONAL_PSYCHOLOGY_GROUPING`. Their complete Hindi subject/topic/subtopic labels are preserved and the app can group them in its local review-only lane; no permanent taxonomy ID was invented and the UI must continue to show the pending-mapping notice.
+- Updated the SR-34 psychology regression to assert `canonicalMappingStatus` and `topicLookupId` local-review behavior. Also corrected the aggregate review-bank test expectation from 3,488 to **3,508** after adding these 20 records.
+- Commits: model-getter test repair `4d2481f8e7f7502402dc258b1012b9aa4390b7e6`; local-only grouping metadata `b9d1d9edb813f28c108800302f3ae8490f1ca8e9`; regression assertions `02c995164ee0cde0d3a5f870d8c2b5783bdd119b`; aggregate count correction `3c49c34fdca644e8a90e72ef24f148f6c365e114`.
+- Exact current main HEAD at this note: `3c49c34fdca644e8a90e72ef24f148f6c365e114`. Backend run #52536461903 passed on parent `4d2481f`; exact-head backend run #52537602317 and Flutter run #52537602335 were still in progress at checkout when this note was written. Do not claim new Flutter tests or APK success until those exact-head runs complete.
+- The previous failed run's APK artifact #18142374170 was downloaded and inspected only to diagnose provenance: ZIP 28,037,620 bytes; APK 57,793,837 bytes; APK SHA-256 `1a004187277285c1c6c93654c08aba8c105785cc93c3189fc9c2703bca60b3eb`. Do not distribute it: it predates this fix and its own Flutter test suite failed.
+- Next: check exact-head backend/Flutter results and the new release APK artifact, then continue the remaining SR-1–SR-40 question-content backlog from the project continuity checkpoint. No claim of SR-1–SR-40 completion.
