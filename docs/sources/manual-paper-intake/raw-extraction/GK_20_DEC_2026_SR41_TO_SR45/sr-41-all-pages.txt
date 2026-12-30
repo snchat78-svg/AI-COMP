@@ -1,0 +1,935 @@
+
+
+===== SR-41 | PDF PAGE 1 | tesseract-hin+eng | 5560 chars =====
+i > (5.2002 |
+
+इस परीक्षा पुस्तिका को तब तक न खोलें जब तक कहा न जाए ।/00॥0 open this Test Booklet until you are asked to do so.
+
+पुस्तिका में पृष्ठों की संख्या : 6
+No. of Pages in Booklet: 46
+पुस्तिका में प्रश्नों की संख्या : 75
+No. of Questions in Booklet : 75
+Paper Code : 00
+
+SUBJECT :G.A. & G.S.
+
+LSK-22
+
+3
+2
+
+8
+
+&
+58
+Zz
+
+é
+
+=
+
+समय : णः७ घण्टे पाशा० : 0:30 सझ्तए/०....... अधिकतम अंक : 50 Maximum Marks: 50
+
+अधिकतम अंक : 450 Maximum Marks: 50
+
+प्रश्न पुस्तिका के पेपर की सील, पॉलिथिन बैग को खोलने पर प्रश्न पत्र हल करने से पूर्व परीक्षार्थी यह सुनिश्चित कर लें कि :-
+© प्रश्न पुस्तिका संख्या तथा ओ.एम.आर. उत्तर-पत्रक पर अंकित बारकोड संख्यां समान है।
+# प्रश्न पुस्तिका एवं ओ.एमआर. उत्तर-पत्रक के सभी पृष्ठ व सभी प्रश्न सही मुद्रित हैं। समस्त प्रश्न, जैसा कि ऊपर वर्णित है, उपलब्ध हैं तथा कोई भी
+
+पृष्ठ कम नहीं है, मुद्रण त्रुटि नहीं है।
+
+किसी भी प्रकार की विसंगति या दोषपूर्ण होने पर परीक्षार्थी वीक्षक से दूसरा प्रश्न पत्र प्राप्त कर लें। यह सुनिश्चित करने की जिम्मेदारी अभ्यर्थी की होगी। परीक्षा
+प्रारम्भ होने के 5 मिनट पश्चात्‌ ऐसे किसी दावे,”आपत्ति पर कोई विचार नहीं किया जायेगा।
+
+‘On opening the paper seal/polythene bag of the Question Booklet before attempting the question paper the candidate should ensure that:-
+
+© Question Booklet Number and Barcode Number of OMR Answer Sheet are same.
+
+© Allpages & Question of Question booklet and OMR answer sheet are properly printed. All question as mentioned above are available
+
+and no page is missing/misprinted.
+
+If there is any discrepancy/defect, candidate must obtain another Question Booklet from Invigilator. Candidate himself shall be responsible for
+ensuring this, No claim/objection in this regard will be entertained after five minutes of start of examination.
+
+परीक्षार्थियों के लिए निर्देश
+
+सभी प्रश्नों के उत्तर दीजिए।
+
+सभी प्रश्नों के अंक समान हैं।
+
+प्रत्येक प्रश्श का केवल एक ही उत्तर दीजिए।
+
+एक से अधिक उत्तर देने की दशा में प्रश्न के उत्तर को गलत माना
+
+जाएगा।
+
+5. OMR उत्तर-पत्रक इस परीक्षा पुस्तिका के अन्दर रखा है। जब आपको
+परीक्षा पुस्तिका खोलने को कहा जाए, तो उत्तर-पत्रक निकाल कर ध्यान
+से केवल नीले बॉल प्वॉइंट पेन से विवरण भरें।
+
+6. कृपया अपना रोल नम्बर ओ.एम.आर. उत्तर-पत्रक पर सावधानी पूर्वक सही
+भरें। गलत रोल नम्बर भरने पर परीक्षार्थी स्वयं उत्तरदायी होगा।
+
+7. प्रत्येक गलत उत्तर के लिए प्रश्न अंक का /3 भाग काटा जायेगा।
+गलत उत्तर से तात्पर्य अशुद्ध उत्तर अथवा किसी भी प्रश्न के एक से
+अधिक उत्तर से है।
+
+8. प्रत्येक प्रश्न के चार वैकल्पिक उत्तर दिये गये हैं, जिन्हें क्रमशः
+4, 2, 3, 4 अंकित किया गया है। अभ्यर्थी को सही उत्तर निर्दिष्ट करते
+हुए उनमें से केवल एक गोले अथवा बबल को उत्तर-पत्रक पर नीले बॉल
+प्वॉइंट पेन से गहरा करना है।
+
+9. यदि किसी प्रश्न में किसी प्रकार की कोई मुद्रण या तथ्यात्मक प्रकार की
+त्रुटि हो, तो प्रश्न के हिन्दी तथा अंग्रेजी रूपान्तरों में से अंग्रेजी रूपान्तर
+मान्य होगा।
+
+40. मोबाइल फोन अथवा इलेक्ट्रॉनिक यंत्र का परीक्षा हॉल में प्रयोग पूर्णतया
+वर्जित हैं। यदि किसी अभ्यर्थी के पास ऐसी कोई वर्जित सामग्री मिलती
+है, तो उसके विरुद्ध आयोग द्वारा नियमानुसार कार्यवाही की जायेगी।
+
+चेतावनी : अगर कोई अभ्यर्थी नकल करते पकड़ा जाता है या उसके पास से
+
+कोई अनधिकृत सामग्री पाई जाती है, तो उस अम्यर्थी के विरुद्ध पुलिस में
+प्राथमिकी दर्ज कराते हुए और राजस्थान सार्वजनिक परीक्षा (अनुचित साधनों
+
+@ रोकथाम) अधिनियम, 2022 तथा अन्य प्रभावी कानून एवं आयोग के
+
+'नियमों--प्रावधानों के तहत कार्यवाही की जाएगी। साथ ही आयोग ऐसे अभ्यर्थी
+
+4 भविष्य में होने वाली आयोग की समस्त परीक्षाओं से विवर्जित कर सकता
+
+!
+
+INSTRUCTIONS FOR CANDIDATES
+
+Answer all questions.
+
+All questions carry equal marks.
+
+Only one answer is to be given for each question.
+
+If more than one answers are marked, it would be treated as wrong
+
+answer.
+
+5... The OMR Answer Sheet is inside this Test Booklet. When you
+are directed to open the Test Booklet, take out the Answer Sheet
+and fill in the particulars carefully with blue ball point pen only.
+
+6. Please correctly fill your Roll Number in O.M.R. Answer Sheet
+Candidate will themselves be responsible for filling wrong Roll
+Number.
+
+7. 8 part of the mark(s) of each question will be deducted for
+each wrong answer. A wrong answer means an incorrect answer
+or more than one answers for any question.
+
+8. Each question has four alternative responses marked serially as
+, 2, 3, 4. You have to darken only one circle or bubble indicating
+the correct answer on the Answer Sheet using BLUE BALL
+POINT PEN.
+
+9. If there is any sort of ambiguity/mistake either of printing or
+factual nature, then out of Hindi and English Version. of the
+question, the English Version will be treated as standard
+
+0. Mobile Phone or any other electronic gadget in the examination
+hall is strictly prohibited. A candidate found with any of such
+objectionable material with him/her will be strictly dealt as per
+rules.
+
+Warning : If a candidate is found copying or if any unauthorized
+
+material is found in his/her possession, F.LR. would be lodged against
+
+him/her in the Police Station and he/she would liable to be prosecuted
+under Rajasthan Public Examination (Prevention of Unfair
+means) Act, 2022 & any other law applicable and Commission’s
+
+Regulations. Commission may also debar him/her permanently from
+
+all future examinations.
+
+उत्तर पत्रक में दो प्रतियां हैं - मूल प्रति और कार्बन प्रति, परीक्षा समाप्ति पर परीक्षा कक्ष छोड़ने से पूर्व परीक्षार्थी उत्तर पत्रक की दोनों प्रतियां
+वीक्षक को सौंपेंगे, परीक्षार्थी स्वयं कार्बन प्रति अलग नहीं करें। वीक्षक उत्तर पत्रक की मूल प्रति को अपने पास AT ae, Grad प्रति को मूल
+प्रति से कट लाईन से मोड़कर सावधानी पूर्वक अलग कर परीक्षार्थी को सौंपेंगे। परीक्षार्थी कार्बन प्रति को अपने साथ ले जायेंगे।
+
+ली Se हे ध्व Page I of 6
+
+io}
+
+===== SR-41 | PDF PAGE 2 | tesseract-hin+eng | 1840 chars =====
+yr Ths पं ड
+
+I. Identify the newspaper with which either . उस समाचार पत्र को चिन्हित कीजिए, जिससे राजा
+Raja Ram Mohan Roy or his institution राम मोहन राय अथवा उनकी संस्था आत्मीय सभा
+Atmiya Sabha was not associated - संबद्ध नहीं थी —
+(0) Bengal Gazette of Bangla Language Q) बांग्ला भाषा का बंगाल गजट
+(2). Samachar andrika of Bangla नि चंद्रिका
+Language’ (2) बांग्ला भाषा का समाचार चंद्रिका
+8) Sambad Kaumudi of Bangla: (3) बांग्ला भाषा का संबाद कौमुदी
+Language
+(4), Mirat-ul Akhbar « of Persian @ फारसी ae का मिरात-उल अखबर
+Language
+2... Which of the following rulers was given the 2. निम्न 4 से किस शासक को (पृथ्वीराज विजय' ने
+title ‘Vairigharatta’ in the ‘Prithviraja "वैशीघरट्ट' की पद्‌वी दीं गयी थी?
+‘Vijaya’? हा
+() Durlabharaja I. @ geri वा
+(2) Govinda पा (2) गोविन्द गा
+8) -Amoraja हि (3) अर्गोराज
+(4) Vigraharaja IV (4) विग्रहराज IV
+३... Match the following List-I with List-Il and 3. निम्नलिखित सूची-ा को सूची-ना से सुमेलित
+select the correct answer using the code given कीजिए और नीचे दिए गए कूट का उपयोग. करते
+below the list - हुए सही उत्तर का चयन कीजिए -
+List-I List-II सूची-ा सूचीना
+Prajamandal. हे ५" Leader प्रजामंडल नेता
+डर paisalmer i Mi ca A जैसलमेर i मीठा लाल व्यास
+Ojha छ. बांसवाड़ा मे रमेश- चन्द्र ओझा
+
+© Alvar at peieeotre “@ अलवर, ii भूपेन्द्र त्रिवेदी
+
+9. Shahpurd iv Kunj Bihari Lal D शाहपुरा iv कुंज बिहारी लाल
+Modi मोदी
+
+Code - Ge -
+
+A B ९० D A B ९० D
+
+@i ii iii iv, Mi ii iii iv
+
+@ i यो wv i @ i ii wi i
+
+@) i ii iv ii 98) i ii iv i
+
+@) i ii iv iff @ i i iv iff
+
+4... Inacertain.code language, DEAF is written 4. किसी निश्चित कूट भाषा में, DEAF को 3587 लिखा
+as 3587 and FILE is written as 7465. How जाता है-तथा FILE को 7465 लिखां जाता है| उसी
+IDEAL is written in that code language? ag WA IDEAL को कैसे लिखा जाएगा?
+
+6) 48356 0) 48356
+
+(2) 45683 (2) 45683
+
+@) 46583 @) 46583
+
+@) 43586 (4) 43586
+o0- ध्य्व Page 2 of 6
+
+===== SR-41 | PDF PAGE 3 | tesseract-hin+eng | 1811 chars =====
+5. Arrange the following political organisations 5. मारवाड़ के अधोलिखित राजनैतिक संगठनों को
+of Marwar in chronological order — कालक्रमानुसार व्यवस्थित कीजिए -
+6). Marwar Hitkarini Sabha @ मारवाड़ हितकारिणी सभा
+| (i) | Marwar Youth League () मारवाड़
+(iif) Marwar Prajatnandal Gi) मारवोड़
+(iv) Marwar Lok Parishad, Gv) मारवाड़ लोक प्ररिषद्‌
+। Choose the correct code - . सही कूट का चयन कीजिए -
+| Oo (४७) Gi) (9) 6) 60) @ Gi) 09४ -
+४ ७) 00 0४० di 09. ७) 0. 0० 0७) Ww
+७8) 009 00) 0० 00 8) @®@ (00 Ww (9)
+| ७) 60 (७0 09 (४) 4 6९0 (४9 Gi) (9)
+। 6. The-Gurjar Pratihar ruler who adopted 88... 6... वह गुर्जर प्रतिहार शासक जिसने “रत्नहस्तिन” का
+| title “Ratna Hastin” was - विरुद धारण किया था -
+| (0). Vatsaraj 60 'कसराज
+0) ‘Nagbhatt—I (2) नागभट्ट -ा
+हि ७8) Nagbhatt — IF (3) arg -0
+| ६ Mihir Bhoj (४) मिहिंर भोज
+| ये. 0 whose advice did Dayananda Saraswati 7, निम्न में से किंसकी सलाह पर दयानन्द सरस्वती ने.
+| decide to propagate his ideas in Hindi हिन्दी भाषा में अपने विचारों के प्रचार का निर्णय
+language? किया था?
+(0). Bhartendu Harishchandra *. @ भारतेन्दु हरिश्चन्द्र
+(2) Mahadev Govind Ranade (2) महादेव गोविन्द रानाडे
+(3) Keshav Chandra Sen (3) केशव चन्द्र सेन
+(4) Bankim Chandra : (4) ahi चन्द्र
+8. Which of the following ruler of Jaiprr 8 निम्न में से जयंपुर के किस शासक ने सर्वप्रथम नागा
+recriited the Naga Dadupanthis in the Army दादूपंथियों को सेना में भर्ती किया था?
+cm the first time?
+(0). Sawai Jai Singh (0) सवाई जय सिंह
+(2) Ishwari Singh (2) ईश्वरी सिंह
+(3) Madho Singh I (3) माधो सिंह प्रथम हि
+(4) Pratap Singh z (4) vas सिंह
+9, ‘The Soul of India’ was written by - ° 9. ‘a Wet ऑफ इण्डिया" लिखी गयी थी -
+0) VD. Savarkar @ GS. सावरकर द्वारा
+(2) Lala Lajpat Rai Q) लाला लाजपत राय द्वारा
+8) Bipin Chandra Pal (3) बिपिन चंद्र ret द्वारा
+(@); Rash Behent Bose ७) रास बिहारी बोस द्वारा
+00- (2-4 Page 3 of 6
+
+===== SR-41 | PDF PAGE 4 | tesseract-hin+eng | 1421 chars =====
+40. Mandalesa temple at Arthuna was built by-  0.. अर्थुना का मंडलेसा मंदिर बनवाया था -
+
+() Kankadev Parmar @) कंकदेव परमार ने
+(2) Satyaraja Parmar (2) सत्यराज परमार ने
+(3) Mandalika Parmar (3) मण्डलिका परमार ने
+(4). Chamundaraja Parmar (4) चामुण्डराज परमार ने
+
+i. The next term of the following number series i. निम्न संख्या श्रेणी का अगला पद है -
+is-
+
+4430422 .442 26S cones व है, 2टू, 4 5, 6% --
+@ 2 6) 20.
+@ 49 ao 09 वढटँ
+59
+@ 5 कि छटु
+9 oO 9
+(4) 30 ~ @) 30
+42. The sides of a cube are increased by 00%. 2. घन की भुजाओं में 00% की वृद्धि की जाती है|
+The percent increase in the volume of the घन के आयतन में प्रतिशत वृद्धि है -
+cube is -
+(@® 500 : o> 0 500
+@y 700 ,.. 8. 0०0) 700
+@) 800 S 08) 800
+(4) ॥00 7. (4) = 200
+3. Which of the following is not a stone 23. _ निम्नलिखित में से कौनसी गुप्तकालीन पाषाण प्रतिमा
+
+sculpture of Gupta period? नहीं है?
+(J) Sheshashayi Vishnu at Deogarh @) देवगढ़ की शेषशायी विष्णु
+
+far)
+(2) Dharmachakra Pravartan Mudra at परे Q) सारनाथ की धर्मचक्र प्रवर्तन मुद्रा
+Sarnath ed
+8 :
+(3) Sultanganj Buddha 2 8) सुल्तानगंज बुद्ध
+(4) Varaha at Udayagiri cave @ उदयगिरी गुहा के वराह
+व... Ifaandb are two rational numbers such that 4. aff a तथा 9 दो परिमेय संख्याएं इस तरह हो, कि ैढ
+328 = a+ bV5, then the value of a and 9 are 3 268 = at 0, तो a तथा ७ के क्रमानुसार मान ;
+respectively - es :
+c=)
+Hn 57 57
+बी = एउड
+(2) 53 53
+Oa @ #2
+3) 28 75
+(3) 555 @ 28
+4) 23 73
+@ 23 @ 23 |
+
+o0- EZ Page 4 of 6
+
+===== SR-41 | PDF PAGE 5 | tesseract-hin+eng | 2012 chars =====
+EE
+
+What are the missing frequencies fi and fz in
+the following frequency distribution, if it is
+known that the mean of the distribution is
+
+व5.
+
+निम्न बारंबारता बंटन में छूठी हुई बारंबारताएँ-॥ तथा
+£ क्या हैं, यदि यह ज्ञात हो कि बंटन का माध्य 46
+है?
+
+46? .
+Lee | | 2 |] 4 ॥ oe | I" | 2/3 * | 5 "|
+accidents (x) : है if संख्यां ७0) :
+
+Frequency (0: | 46 | ॥ | & [5 | 0 [5[ 200 बारंबारता, (0) : [46 | fi 82 [25 [20 | 5 | 200 |
+(0) fi=86 ;.f=28 0) 8-86 ; 9-28
+(2) 566 ; 29-46 (2) 8566: 2648
+(3) fi=76 ; 9-38 8) ॥-76 ; 9-38
+(4) f=56 ; 9558 (७) 8-56 ; 9-58
+
+46. From the following table, the modeis- og) 6. निम्न सारणी से बहुलक है -
+
+Class Interval | .0-0 | 0-20 | 20-30 | 30-40 [वर्ग अंतराल | अंतराल | 00 | 0-20 | 20-30 | 30-40
+
+Frequency | 9 | 45 a | 8S | बर्बारता | | 5 | 45 श्र [|
+=
+
+@) 46.50 0) 6.50
+
+(2) 6.25 (2) 6.25
+
+(3) 6.75 @) 6.75
+
+(4) 6.00 हे (4) 6.00
+
+47. Which of the following archaeological site 7. निम्नलिखित में से fea पुरातत्व स्थल का
+was excavated by N. R. Banerjee 962-63 में एन. आर. बनर्जी एवं के. एन. दीक्षित ने
+K.N. Dixit in 962-63? es उत्खनन किया था?
+
+() Kalibangan, = (0) कालीबंगा
+(2) .Ahar Q) aes
+(3) Ganeshwar (3) गणेश्वर
+(4). Bairath @ we
+
+48. Which of the following pairs of Princely 8. निम्नलिखित में देशी रियासतों एवं संबंधित
+States and respective Political Agents (at 2 पॉलिटिकल wre (857% विद्रोह के प्रारंभ के
+time of outbreak of the 857 revolt) 8 समय) का कौनसा BH area है?
+incorrect? =) पॉलिटिकल
+
+Princely State Political Agent देशी रियासत पॉलिटिकल Wre
+(2) Bharatpur - Captain J.D. Hall (0) भरतपुर - कैप्टन जे.डी. हॉल
+(2) Jaipur - Colonel Eden @ जयपुर - कर्नल ईडन
+3) Mewar - CLL. Showers @ मेवाड़ - सी.एल. 'शॉवर्स
+(4) Marwar "= Mac Mason (4) मारवाड़ - मैक मेसन
+
+49. ‘Dharma Jahaj’, ‘Bhakti-Padarath’ and 9, ‘ef जहाज', “भक्ति पदारथ' एवं “नासकेत लीला'
+‘Nasket Leela’ are the compositions of which रचनाएं निम्न 'में से किस संत की हैं?
+
+‘of the following saint?
+
+(0) Laldas (0) लालदास
+
+(2) Ram Charan है (2) रामचरण
+
+(3). Sundardas (3) सुन्दरदास
+
+७). Charandas @ चरणदास
+0० >4 Page 5 of 6
+
+===== SR-41 | PDF PAGE 6 | tesseract-hin+eng | 2077 chars =====
+एक शंकक्‍्वाकार तम्बू के ap भाग को बनाने में 5
+
+20. How many meters of cloth whichis 5 meters 20.
+wide will be required to make curved surface मीटर चौड़ाई वाला कितनी लम्बाई का कपड़ा
+of conical tent? The radius and height of this लगेगा? इस त्तम्बू के आधार की त्रिज्या 7 मीटर है
+tent are ey 7m and 24m. तथा ऊँचाई 24 मीटर है। (n= 2 a
+(Use वा = =)
+(0). 37 metre (0) 37 मीटर
+(2) 77 metre (2): 47 मीटर
+(3) 20 metre (3) ll0atex
+@ 97 metre @ 97 मीटर *
+20. Which of: the following building is not in 2. निम्नलिखित में से कौनसा भवन फतेहपुर सीकरी में
+Fatehpur Sikri? नहीं है?
+(0) Turkish Sultana’s House 0) तुर्की सुल्ताना की कोठी
+7 (2) Jodha Bai’s Palace (2) जोधाबाई का महल
+(3) Tomb of Salim Chishti (3) सलीम चिश्ती का मकबरा
+(4) Jahangiri Palace (4) जहांगीरी महल
+22. If a, B be the zeros of the polynomial 22. यदि बहुपद 2x7+5xik के YRS ७, $ इस प्रकार
+2x24Sxtie such thet. a? + B* + of = हैँ; 8 fo +p? +08 =3 तो k=
+thenk=......... हे
+@ 7 @ 7
+0) -7 y ०) -7
+@) -2 @) -2
+(4) 2 कर ७) 2
+23.. Who among the following rulers played an 23... निम्नलिखिंत शासकों में से किसने अकबर के शासन
+important role in crushing Baloch revolt के दौरान बलूच विद्रोह के दमन में एक महत्त्वपूर्ण
+during the reign of Akbar? भूमिका निभाई?
+(0) Kalyanmal of Bikaner ‘@ बीकानेर के कल्याणमल ने
+(2) Rai Singh of Bikaner Q) बीकानेर के राय 'सिंह ने
+(3) Bharmal of Amber (3) आमेर के भारमल. ने
+(4) Jagannath Kachhwaha of Amber (4) आमेर के जगन्नाथ कच्छावा ने
+24... cand are two positive intégers such thatthe 24. a तथा Ba धनात्मक .यूर्णांकों में ७ का न्यूनतम
+least prime factor of a is 3 and the least prime अभाज्य गुणनखण्ड़ 3 तथा BST RA अभाज्य
+factor of B is 5, then the least prime factor of गुणनखण्ड 5 हो, तो a+ B) का न्यूनतम अभाज्य
+(a+ 9) is - गुणनखण्ड होगा -
+ela @ 2
+Q) 3 @ 3
+@) li 6 ॥ .
+@) 7 - @ 7 5
+25. Acylinder whose radius is7 cm and the total 25. एक बेलन जिसकी त्रिज्या 7 से.मी. और सम्पूर्ण पृष्ठीय
+surface area is 968 cm’, then the height of this क्षेत्रफल 968 Sa? हो, तो इस बेलन की ऊँचाई
+c¥linder is - होगी -
+@) शाद्रा 0) 2 से.मी.
+(2) 9 ८ (2) 9 से.मी. i
+(3), I7om @ 7से.मी.
+@) Sem (4) 35 से.मी.
+00- >-4 Page 6 of 6
+
+===== SR-41 | PDF PAGE 7 | tesseract-hin+eng | 1637 chars =====
+26. किस शब्द में 'कु' उपसर्ग का प्रयोग नहीं हुआ है?
+
+(0) कुफल (2) wart
+(3) कुरूप ® कुसुम
+27. किस विकल्प का विलोम शब्द BH असंगत है?
+@ अनुराग - विराग (2) उचित - अनुचित
+(3) श्वेत - श्याम (4) अमल - विमल
+28. किस विकल्प में सही संधि-विच्छेद किया गया: है? 3
+@ सच्चित्‌ = aq + चित्‌ (2) अनुच्छेद # अनु + छेद
+(3) निरोग 5 नि +e (4) भानूदय-- भानू + उदय
+29. व्याकरण कीं दृष्टि से' किस शब्द की वर्तत्ती अशुद्ध है?
+(0) अतिश्योक्रति (2) दम्पती
+(3) सरोजिनी @ प्रदर्शनी
+30. किस विकल्प में अंग्रेजी पारिभांषिक शब्द का हिन्दी समानार्थक सही नहीं है?
+(0) Equipment = उपस्कर (2) Contingencies = निरंतरता
+(3) <Abrogation = निराकरण .. (4) Imposition = अधिरोपण
+
+.3I. Choose the correct option -
+
+The Sage said to me, “We are mortals:” (Change into Indirect Speech)
+
+_ GQ) The sage says to me that we are mortals, (2) The sage said to me that they are mortals.
+(3) The sage said io mé that we are mortals. (4) The sage said to me that they were mortals.
+== Fill in the blank with the correct option -
+
+Twent to the 2... store to buy a notebook.
+(4) | stationery (2) stationary
+(3) _ stetionary (4). stetionery
+33. Which of the following words can be made a plural by adding the suffix - ‘es’?
+() Photo 2) Potato |
+(3) Piano (4) Plank
+34. Choose the correct passive form of the given sentence -
+Tell her to make coffee for me.
+
+) She was told to make coffee for her. (2) She was asked make coffee for me.
+हु (3) Let her be told to make coffee forme. (4) Let she be told to make coffee for ता. _
+35. Fill in the blank with the correct option given below -
+.. him in New York in 986. That was many years ago.
+(2) have met
+(3). met (4) had meeted
+
+o0- ध्व Page 7 of 6
+
+===== SR-41 | PDF PAGE 8 | tesseract-hin+eng | 2385 chars =====
+ae के लिए भारत बायोटेक द्वारा विकसित
+
+36. What is the name of intranasal vaccine for 36.
+Covid -I9 developed by Bharat Biotech? अंतर्नासा टीके का नाम है —
+0) कु 6) eta (LATV)
+(2) NaBrac-s (2) नेसोवैक-एस. (Nasovac-S)
+७) BBYIS4 (3) बी.बी.वी.54 (BBVI54)
+(4) AdcovID (4) एड. कोविड (Ad COVID)
+
+37. Recently, the State Cabinet has approved the 37. हाल ही में, राज्य मंत्रिमंडल ने एक प्राधिकरण
+proposal to setup an authority which will (अथॉरिटी) गठन करने के प्रस्ताव को मंजूरी दी है जो
+ensure transparency, public participation, राजस्थान राज्य .सरकार की जनकंल्याणकारी
+public satisfaction and quality along with the योजनाओं में जवाबदेही के साथ ही पारदर्शिता, जन
+accountalfity in public welfare schemes of सहभागिता, जनसंतुष्टि एवं गुणवत्ता सुनिश्चित करेगा।
+the RajasGign State Government. The name इस प्राधिकरण का नाम है -
+of the autfiority is - (0) राजस्थान जनकल्याणकारी योजना अंकैक्षण
+
+(0). Rajasthan Public Welfare Scheme - aR हि
+‘Andit Authonty (2) राजस्थान सामाजिक एवं निष्पादन अंकेक्षणं
+हे (2) Rajasthan Social and Performance — E
+Audit Authority + निष्पादन
+(3) Rajasthan Social and Performance 8) re meds एवं Peres
+Acéguntability Authority जवाबदली प्रा| कर |
+७). Rafiithan Public Welfare Scheme @ राजस्थान ' जनकल्याणकारी योजना
+Acoountability जल जवाबदेही प्राधिकरण
+
+38. Who makes rules for regulating generally 38. उच्चतम न्यायालय की पद्धति एवं प्रक्रिया के
+the practi€B and procedure of the Supreme साधारणतया विनियमन के लिए नियम कौंन बनाता
+Court? छ : है?
+
+a) Pail} ent with the approval of @) संसद द्वारा राष्ट्रपति के अनुमोदन से
+lent
+(2) Suen Court with the approval of @ age = द्वारा राष्ट्रपति के
+(3) एकल (3) संसद
+(4) Civil and Judicial Authorities @) सिविल और न्यायिक प्राधिकारी
+
+39. According to “The Right of Childrento Free 39. “निःशुल्क और अनिवार्य बाल शिक्षा अधिकार
+and Compulsory Education Act, 2009”, अधिनियम, 2009" के अनुसार “बालकों के अधिकार
+under the “Protection of Right of Children”, का संरक्षण” के अन्तर्गत अधिकारों के सुरक्षा उपायों
+whose function is to examine and review the की जाँच और समीक्षा एवं उनके प्रभावी क्रियान्वयन
+safeguards for rights and recommend की अनुशंसा .का कार्य किसका है?
+measures for effective implementation? (0) राष्ट्रीय सलाहकार परिषद्‌
+
+०) जलाकर गत जा (2) राज्य सलाहंकार परिषद्‌
+( te Advisory Counci +
+(3) National or State Commission for ® pet aI बाल अधिकार bi
+Protection of Child Rights ‘ :
+(4) State Government @) wa wal
+0०- DX) Page 8 of व6
+
+===== SR-41 | PDF PAGE 9 | tesseract-hin+eng | 2032 chars =====
+40. Which one of the following is the correct. 40. निम्नलिखित चोटियों को उनकी ऊँचाई के अनुसार
+sequence if arranged in ascending order of सही आरोही क्रम में सजाएं -
+height of the following peaks? (A). बैराठ
+i ei 4 पु (8) wae
+.C] art
+© Kumbhalgarh (५2. कुम्भलगढ़
+() Ser (0) सेर
+@ ABCD @ ABCD fo)
+७2) ACBD 20) ACBD is)
+७) CABD ‘ 8) CABD S
+@ DCBA @ DCBA =
+बा, According to census 20], the districts with 4I. जनगणना 20Il 4 अनुसार, राजस्थान में अधिकतम
+highest urban and rural sex ratio in the शहरी एवं ग्रामीण लिंगानुपात वाले जिले क्रमशः
+Rajasthan are respectively - #-
+() Pali and Dholpur (0) पाली और धौलपुर .
+(2) Tonk and Pali (2) टोंक और पाली
+(3) Pali and Jaisalmer @ पाली और जैसलमेर
+(4) Tonk and Jaisalmer @ टॉक और जैसलमेर
+42. Recently, Para-Shooter Avani Lekhara won 42, हाल ही में, पैरा शूटर अवनी लेखरा ने पैरा wey
+gold medal in Para Shooting World Cup with aes कप में 0 मीटर एयर राइफल स्टैडिंगू)
+world record in 0m air rifle standing झत-] Waive. स्पर्धा में विश्व रिकॉर्ड के साथ गोल्ड A
+EI Where was this competition held? जीता। यह प्रतियोगिता कहाँ आयोजित की गई? ०»,
+() France ' dQ) फ्रांस 2
+(2) Japan (2) जापान co
+@) China @ चीन S
+(4) Germany (4) जर्मनी
+43. First cement industry in Rajasthan was 43. राजस्थान में प्रथम सीमेंट उद्योग स्थापित किया गया
+established at - था-
+(0) (००७८ @ मोडक में
+(2) Lakheri (2) लाखेरी में
+(3) Beawar (3) ब्यावर में.
+(4) Kharia (4) खारिया में
+44, The ‘number of sportspersons participating 44. राजीव गाँधी ग्रामीण ओलम्पिक खेलों में भाग लेने वाले
+(expected) in Rajiv Gandhi Rural Olympic खिलाड़ियों की संख्या (अनुमानित) लगभग
+Games is around - है.- fon
+(6) 2Lakh @ 2लाख 3
+(0) I0Lakh (2) loa 8
+8) 5ाता (3) sara _
+(4) 30Lakh (4) 30 लाख
+45. The part of brain responsible for precisionof 45. मस्तिष्क का वह भाग जो स्वैच्छिक क्रियाओं. की
+voluntary actions -ब्ात maintaining the परिशुद्धि तथा शरीर की संस्थिति तथा संतुलन के लिए
+‘posture and balance of the body is - उत्तरदायी है -
+() Spinal cord @) मेरुरज्जु
+(2) Cerebrum (2) प्रमस्तिष्क
+(3) Cerebellum (3) अनुमस्तिष्क
+(4). Medulla (4) aga
+00- Dd Page 9 of 6
+
+===== SR-41 | PDF PAGE 10 | tesseract-hin+eng | 2126 chars =====
+46. The current Director General of Council of 46. वैज्ञानिक और अनुसंधान परिषद्‌ के वर्तमान,
+
+Scientific and Industrial Research is - महानिदेशक हैं -
+(0). Rajesh Gokhle (0) राजेश गोखले
+(2) T.Ramasami  ~ (2) टी. रामासामी
+(3). Ashutosh Sharma (3) आशुतोष शर्मा
+(4) N. Kalaiselvi (4) एन. कलाइसेल्वी
+47. In Indian Constitution there are some 47. भारतीय संविधान में कुछ लोकतांत्रिक विशेषताएं
+Democratic features - हैं -
+(A) Article 75 (3) - The Council of
+Ministers shall be (४) अनुच्छेद 75(3) - मंत्रीपरिषद्‌ लोकसभा के प्रति
+collectively सामूहिक रूप से उत्तरदायी
+responsible to the ‘
+House of People (8) अनुच्छेद 756) - मंत्री बनने हेतु संसद के *
+* (B) Article 75(6) - TobeaMinister किसी. एक सदन की
+one must be a
+member of either सदस्यता .की अनिवार्यता
+House of © wees - वयस्क मताधिकार
+Parliament
+(©) Article326.  - Adult suffrage (०0) अनुच्छेद 325. - धर्म, मूलवंश, जाति और लिंग
+(0) Article325  - No-persontobe के! oe प्र fata
+ineligible for
+inclusion in नामावली के लिए किसी भी
+electoral roll on the हि व्यक्ति का अपात्र नहीं होना
+grounds of religion,
+race, caste or sex
+Noté: Select ‘the correct answer from the नोट : निम्न में से सही उत्तर का चयन कीजिए -
+following - P
+(6) AIA,B,C, Dare true @ ABCD सभी सत्य हैं
+(2) Only-A,.B, Care true Q) केवल A,B,C सत्य a
+(3) Only A and B are true (3) केवल A और 9 सत्य हैं
+(4) Only A and C are true (4) केवल A और ८ सत्य हैं,
+48. Select the proper sequence of the steps 48. एक विंद्यालय के सुधार हेतु संस्थागत योजना तैयार
+. needed in preparation of an institutional plan करने में आवश्यक सोपानों के उपयुक्त क्रम का चयन
+for improvement of a school - कर कीजिए - .
+(i) Preparing the plan @ योजना निर्माण
+Gi) Assessing the different sources and Gi) विभिन्‍न संसाधनों एवं सामग्री का आंकलन
+materials Gi) योजना की क्रियान्विति
+Gif) Execution of the plan (iv) आवश्यकताओं का सर्वेक्षण
+(iv) Survey the needs श्र योजचा .
+(v) Evaluating the plan 60. योजना का मूल्यांकन
+OM 06)-२ Wi) 0४)-२ (७ * 6) @> (9) > Git) > 60 > (९)
+७2) WO -२ (व) -२ M>™ ७) ७) - 6) > (2-२ 6४
+(3) 69) -२ G) > 6) > GD) > (४) ७). (vy) > Gi) -२6) > Gi) > (९)
+(4) 6) -२ 60) -२ @ > Gi) > (४) @ 6) -२ 6४) > (8) > Gi) > WW)
+
+00- 2-3 Page 0 of 6
+
+===== SR-41 | PDF PAGE 11 | tesseract-hin+eng | 2687 chars =====
+EG According to “The Right of ChildrentoFree 49... “निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार
+“and Compulsory Education Act, 2009”, अधिनियम, 2000" के अनुसार, निम्नलिखित में से
+which one of the following duties do not fall कौनसा कर्त्तव्य au चित सरकार का नहीं है?
+under the-appropriate Government? Q प्राथमिक में अनिवार्य प्रवेश और
+(0). Ensure compulsory admission and 'उसको पूरा करने की. सुनिश्चितता
+completion of elementary education (2) शिक्षकों -हेतु, प्रशिक्षण सुविधा उपलब्ध
+(2) Provide training facility for teachers करवाना ह
+(3) Develop a framework of national (3) राष्ट्रीय पाठ्यचर्या की रूपरेखा विकसित ,
+curriculum करना
+(4) Ensure availability of a (4) आसपास (पड़ोस) में विद्यालय की
+neighbourhood school उपलब्धता सुनिश्चित "करना
+50. Select the group of districts having highest 50. 20l] की जनगणना के अनुसार, अधिकतम लिंगानुपात
+sex ratio, as per 20[] Census - वाले जिलों का समूह हैं -
+(0. Dungarpur, Karauli and Bharatpur @ डूंगरपुर, करौली तथा भरतपुर
+@) Dungarpur, Pali and Pratapgath | Q) डूंगरपुर, पाली cer wares
+छ) alow aud! iSawat (3) पाली, गंगानगर तथा सवाई माधोपुर
+(4५). Pratapgarh, Barmer and Karauli @ प्रतापगढ़, बाड़मेर तथा करौली
+5i. The Government of India has set atarget of 5, भारत सरकार ने वर्ष 2030 तक गैर-जीवाश्म ईंधन
+achieving how much installed electricity स्त्रोतों से किंतनी संस्थापित बिजली क्षमता प्राप्त करने
+capacity from non-fossil fuel sources by the का लक्ष्य रखा है?
+year 2030? —s
+0) 250GW @ 250 गीगावॉट
+(0) 350GW (2) 350 गीगावॉट
+0) 500GW (3) 500 गीगावॉट
+(६) 650GW (4) 650 गीगावॉट
+52. The main objective of: ‘RISE-DIKSHA’ 52. “राइज-दीक्षा” पोर्टल का मुख्य उद्देश्य एक उच्च
+portal is to provide a high quality platform गुणवत्ता वाला प्लेटफॉर्म year करना है, जो
+that empowers which one of the following? निम्नलिखित में से किसे सशक्त we?
+0 To etm for solving the @ प्रधानाध्यापक को - विद्यालयी समस्याओं
+problems के समाधान हेतु
+(2) ToHducation  - _ for monitoring (2) शिक्षा अधिकारियों - विद्यालयी प्रगति की
+Officers’ the school को निगरानी हेतु
+progress तु
+(3) ToTeachers _ - for enriching (3) अध्यापकों को. - उनके व्यक्तिगत एवं
+their personal व्यावसायिक विकास
+and
+professional के उन्नयन हेतु
+development (४) विद्यार्थियों को - पाठ्यवस्तु के
+(4) ToStudents = fot learning the अधिगम- हेतु
+content
+53. Which one of the following schemes 53. समग्र शिक्षा में निम्नलिखित में से कौनसी योजनाएँ
+subsumes in Samagra Shiksha? सम्मिलित की गई हैं?
+() S.S.A.andR.MS.A. (0) एस.एस.ए. एवं आर.एम.एस.ए. -
+(2) S.S.A., R.M.S.A. and Teacher (2) एस.एस.ए., आर.एम.एस.ए. एवं अध्यापक
+Education शिक्षा
+(3) $.5.4., D.P.EP. and R.M.S.A. (3) एस.एस.ए., डी.पी.ई.पी. एवं आर.एम.एस.ए.
+(@) DP.EP., R.M.S.A. and School (4) डी.पी.ई.पी,, आर.एम.एस.ए. एवं विद्यालय
+Education शिक्षा
+00- 2-3 Page 4 776
+
+===== SR-41 | PDF PAGE 12 | tesseract-hin+eng | 2383 chars =====
+54, Which three rivers make confluence 54... बिगोद, जिला भीलवाड़ा में किन तीन नदियों का संगम
+Bigod, district Bhilwara? स्थित है?
+(0) Berach - Menal - Khari (3) asa - मेनाल - खारी
+(2) Banas - Berach - Menal @ बनास - बेड़च - मेनाल.-
+(3) Banas - Menal - Dai (3) बनास - मेनांल - डाई
+(4) Banas - Dai - ‘Khari @ बनास - डाई - खारी
+
+55. Which one of the following is notabreedof 55. निम्नलिखित में से कौनसी भेड़ की नस्ल राजस्थान में
+
+sheep in Rajasthan? o हीं है?
+0) Magra 62 (७) मगरा
+(2) Marwari 8 0) मारवाड़ी
+(3) Malpura So (63) मालपुरा
+(4). Malvi = (4) मालवी
+
+56. In which one of the following functions of 56. शैक्षिक प्रबन्धन के निम्नलिखित में से कौनसे कार्य में,
+educational management, the authority ग्रभारी अधिकारी को अपेक्षित उद्देश्यों की प्रभावी और
+incharge is requiréd to take decisions दक्षतापूर्ण रूप में प्राप्ति हेतु विधियों एवं रणनीतियों
+regarding methods and strategies for का निर्णय लेना आवश्यक होता हैं?
+achieving required objectives effectively 3
+and efficiently? —
+
+6) कार &8 Oa
+2) Organisation = @ संगठन
+@) Direction (3) निर्देशन
+(4) Evaluation (4) मूल्यांकन
+
+57... 38 per the National Family Health Survey-5 57. राष्ट्रीय परिवार स्वास्थ्य सर्वेक्षण-5 (2020-27) के
+(2020-2), the total.percentage of women in 5... अनुसार, राजस्थान में महिलाओं का कुल प्रतिशत
+Rajasthan having a bank or saving account 9 जिनके पास बैंक अथवा बचत खाता जिसका वे स्वयं
+that they themselves use is - (5 उपयोग करती हैं,/ है -
+
+6) 58.8% = 0 588%
+Q) 65.5% Q) 65.5%
+(3) 79.6% GB) 79.6%
+(4) 8.9% a ५4 श.9%
+
+58. Web Radio ‘Hello Voters’ is an initiativeof 58 भारत निर्वाचन आयोग की पहल “हेलो वोटर्स' वेब
+Indian Election Commission. Which one list. 93 URet 2) निम्न में से कार्यक्रमों की कौनसी ww सूची
+of the programs from the following is S गलत है?
+incorrect?
+
+(@) Chunav Ki Kahaniya, Mat Evam QM चुनाव की कहानियाँ, aa एवं मूल्य, हम किसी
+Mulya, Hum Kisi Se Kam. Nahi,
+se a ene से कम नहीं, मतदान में विश्वास
+
+(2 Mat Evam Matdaan, Loktantra @ sa एवं मतदान, लोकतंत्र एक्सप्रेस, हम
+Express, Hum Kisi Se Kam Nahi, Ek fret से कम नहीं, एक भी वोटर छूटे ना
+Bhi Voter Choote Na कहानियाँ, के
+
+(3) Chunav Ki Kahaniya, Masti Dosti (3) चुनाव की , मस्ती दोस्ती मतदान,
+Matdaan, Hum Kisi Se Kam Nahi, हम किसी से कम नहीं, मतदान में विश्वास
+Matdaan Mein Vishwas
+
+(4) Chunay Ki Kahaniya, Loktantra @ चुनाव की कहानियाँ, लोकतंत्र एक्सप्रेस, हम
+Ses = waist Se Kam Nahi, fart से कम नहीं, मतदान में विश्वास
+
+00- bd छड०2 of I6
+
+===== SR-41 | PDF PAGE 13 | tesseract-hin+eng | 2318 chars =====
+|
+|
+|
+|
+
+59.
+
+60.
+
+Consider the following Nuclear Power 59.
+Plants - 5
+(A) NAPS-2, Narora, Uttar Pradesh
+(8) TAPS-I, Tarapur, Maharashtra
+(C) KKNPP-2, Kudankulam,
+Tamil Nadu
+(0) RAPS-, Rawatbhata, Rajasthan
+
+” ‘These plants in the increasing order of
+
+capacity are -
+७) A,B,C,D
+(2) D,B,A,C
+(3) B,D,C,A
+(4) D,C,B,A
+Within a five year period, how many 60.
+chances does a candidate got to pass his/her
+examination in Rajasthan State Open
+
+703589
+
+निम्न परमाणु ऊर्ज़ा संयंत्रों पर विचार कीजिए -
+(७) एन.ए.पी.एस.-2, Re, उत्तरप्रदेश
+(8) टी.ए.पी.एस.-, तारापुर, महाराष्ट्र
+© के,के.एन.पी.पी.-2, कुडनकुलम, तमिलनाडु
+(0) आर.ए.पी.एस.-, Waar, राजस्थान
+क्षमता के बढ़ते हुए क्रम में ये संयंत्र हैं -
+@ A,B,C,D
+७) D,B,A,C
+@) B,D,C,A
+(4) D,C,B,A
+राजस्थान राज्य ओपन स्कूल, पांच वर्ष की अवधि में
+
+एक अभ्यर्थी को अपनी परीक्षा को उत्तीर्ण करने हेतु
+कितने अवसर देता है?
+
+School? @ पाँच
+@) Five नि
+@) Six Q 0) सात
+(3) Seven 777५ छ)
+fa Nine BH (4) नौ
+6... Hydrogenation of vegetable oils in presence 6[.._ निकंल उत्प्रेक की उपस्थिति में वनस्पति तेलों का
+of nickel.catalyst is an example of - हाइड्रोजनीकरण एक उदाहरण है —
+(0) _ substitution reaction. (0) प्रतिस्थापन अभिक्रिया का
+(2) addition reaction (2) संकलन अभिक्रिया का
+(3) oxidation reaction (3) ऑक्सीकरण अभिक्रिया का
+(4) elimination reaction (4) विलोपन अभिक्रिया .का
+62. ‘Central Institute for Arid Horticulture’ कि 62. “Osta शुष्क बागवानी tem स्थित है -
+situated at - 8
+() Bharatpur 5 (7) भरतपुर
+(2) Jodhpur = (2) जोधपुर
+(3) Bikaner (3) बीकानेर
+(4) Jaisalmer @ जैसलमेर
+63. The motto line of the logo of Board of 63. माध्यमिक शिक्षा बोर्ड राजस्थान के प्रतीक चिंह्न (लोगो)
+Secondary Editcation, Rajasthan is - का ध्येय वाक्य है -
+(0)  #एए्रश्ाक्ा (7) अभ्युत्थानम
+(2) Gyan Sheel Ekta a (2) ज्ञान शील एकता
+(3) Siddhirbhavati Karmaja ne (3) सिद्धिर्भवति कर्मजा
+(4) Gyan-Vigyan Vimuktaye छठ (4) ज्ञान-विज्ञान विमुक्तये
+64, Inthe first edition of State Ranking Index for 64... एन.एफ.एस.ए. (राष्ट्रीय खाद्य सुरक्षा अधिनियम) के
+NFSA (National Food Security Act), the लिए राज्य सूचकांक के पहले संस्करण में सामान्य
+tank of Rajasthan in the country amongst the श्रेणी के राज्यों और केन्द्रशासित प्रदेशों में राजस्थान
+general. category States and Union का देश में स्थान है -
+Territories is -
+(0) Third en) तीसरा
+0) Bighth (2) आठवां
+8) Twelfth @) बारहवां
+(4) Fifteenth (4) पन्द्रहवां
+00- I Page 3 of 6
+
+===== SR-41 | PDF PAGE 14 | tesseract-hin+eng | 2372 chars =====
+TS “Tndian Constitution is too long, too rigid, 65. “भारत का संविधान aga लंबा, बहुत कठोर, बहुत
+too prolix.” Who said this? आगे है|” ae किसने कहा?
+(0) Iwor Jennings @ आइवर जेनिंग्स
+(2) Morris Jones (2) मॉरिस जोन्स
+(3) Granville Austin: (3) ग्रानविले ऑस्टिन
+(६) ६. ८. Wheare (4) के.सी. व्हेयर
+66. According to Koeppen's climatic regions of 66. कोपेन के राजस्थान के जलवायु प्रदेशों के अनुसार,
+Rajasthan, “Aw” climate is found in - “Aw? जलवायु पाई जाती है -
+(0). Jaipur district (0) जयपुर जिले में
+(2) Bharatpur district (2) भरतपुर. जिले में
+(3) Nagaur district (3) नागौर जिले में
+(4) Dungarpur district न (4) डूंगरपुर जिले में
+67... When a sailor jumps out of arowing boat in 67. जब एक नाविक नाव से आगे की aie aT है, तब
+forward direction, . the boat moves नाव पीछे की ओर चली जाती है।
+Beckwarts: यह एक उदाहरण है -
+‘Tae arcane ot 0) EAS गति के प्रथम नियम का
+(70) Newton’s First Law of Motion
+(2) -Newton’s.Second Law i Motion @ च्यूहन को गति के द्वितीय नियम का
+(3) Newton's Third Law of Motion @) च्यूटन के गति के तृतीय नियम का
+(६). Conservation of Momentum . ६) संवेंग संरक्षण का
+68. ‘SMILE’ programme prepared for which 68. राजस्थान में ‘orga कार्यक्रम किस प्रकार के
+type of schools in Rajasthan? विद्यालयों के लिए तैयार किया गया. है?..
+() Government schools (0) सरकारी विद्यालय:
+(2) Private schools (2) निजी विद्यालय
+(3) Aided schools (3) अनुदानित विद्यालय
+(4) Boarding schools (4) आवासीय (बोर्डिंग) विद्यालय
+69... Which one of the following organization is 69. निम्नलिखित में से कौनसी संस्था से जिला स्तर पर
+... छ०कुण्त to play a pace setting role for other अन्य शैक्षिक संस्थानों के लिए कुशल और प्रभावी
+educational institutions at the district evel in योजना एवं कार्यो के निष्पादन में गति निर्धारक भूमिका
+terms of efficient and effective planning and निभाने की अपेक्षा की ज़ाती है?
+execution of functions?
+(@) SCERT ' ” (0 एस.सी.ई.आर.टी.
+(2) BSER (2) बी.एस.ई.आर.
+(3) IASE (3) आई.ए.एस.ई.
+(4) DIET @ se
+70. Intotal quality management. 70. सम्पूर्ण गुणवत्ता प्रबन्धन में एक शैक्षिक संस्थान की
+an Secational —— is indicated by the ............_.योजना को पाठयचर्या, शिक्षण-अधिगम
+currict feaching-learnin; rocesses,
+evaluation and discousses canst te faculty प्रक्रिया, अल्याक्न Ga UST और छात्रों के बीच
+and students. संभाषण द्वारा इंगित किया जाता है।
+() physical (7) भौतिक
+(2) emotional (2) संवेगात्मक
+(3)  श्ंपंधगे (3) आध्यात्मिक
+(4) intellectual (७) बौद्धिक
+00- 22 88०३4 of 6
+
+===== SR-41 | PDF PAGE 15 | tesseract-hin+eng | 2818 chars =====
+ड््‌ According to the “Right of Children to Free 74, “निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार
+and Compulsory Education Act,.2009” in the अधिनियम, 2009” के अनुसार, विद्यालय प्रबन्धन
+दाम कक एम आह हा समिति में विद्यालय के वर्तमान बालकों के माता-पिता
+children currently in school should be ~ अथवा संरक्षकों का प्रतिनिधित्व होना चाहिए —
+(i) at "लव three-quarter of the (0 समिति सदस्यों का कम से कम
+committee members =
+
+(2) at least two-third of the committee तीन-चौथाई, सदस्यों x
+members (2) समिति सदस्यों का कम से कम दो-तिहाई
+(3) at least half of the committee (3) समिति सदस्यों के कम से कम आधे
+members -
+(4) at least one-third of the committee (4) समिति सदस्यों- का कम से oF एक-तिहाई
+members
+
+72. ‘Devgath Wind Energy Power Project’ is 72. राजस्थान के किस जिले में “देवगढ़ पवन ऊर्जा
+located in which district of Rajasthan? पेरियोजना' स्थित है?
+
+(i) Banswara (awa
+
+(2) Jaipur (2) जयपुर
+
+(3) Pratapgarh (3) प्रतापगढ़
+
+(4) Kota @ कोटा
+
+73. ‘The main objective of establishing, 73. “उच्च अध्ययन शिक्षा: संस्थान” (आई.ए.एस.ई.)
+“Institute of Advance Studies in Education” स्थापित करने का मुख्य उद्देश्य था -
+(IASE) was -
+
+(A) To conduct educational research on (A) माध्यमिक शिक्षा हेतु महत्त्वपूर्ण विषयों पर
+हे the Pate subjects for शैक्षिक शोध सम्पन्न करना।
+secondary education. नवाचारों
+(B) To aware the teachers about (8) माध्यमिक: शिक्षा में शैक्षिक 5 हेतु
+educational innovations in शिक्षकों को जागरूक PT!
+secondary education C) सेवारत शिक्षकों की गुणवत्ता.में सुधार हेतु -
+(C) To organize training programmes © प्रशिक्षण कार्यक्रम आयोजित ¥ हेतु
+for educational ‘ quality. प्रशिक्षण कार्यक्रम आयोजित करना।
+improvement of in-service teachers. सही विकल्प का चयन कीजिए -
+Choose the correct option - fa y ic
+() AandB @Q) Band @ AWB ७) BC
+@) Onlyc @) A,Bandc (3) daac 4) A,BYEC
+74, In ‘State Initiative for Quality Education’ 74. ‘we’ इनिशिएटिव फॉर क्वालिटी एजुकेशन'
+project, the academic support, training and परियोजना में शैक्षिक, समर्थन, प्रशिक्षण एवं कार्यक्रम
+= of programme framework is की रूपरेखा तैयार करने का कार्य.........द्वारा किया
+(0) Board of Secondary Education, जाता है।
+
+Rajasthan (0) माध्यमिक शिक्षा बोर्ड, राजस्थान
+(2) Rajasthan. Council of Secondary (2) राजस्थान माध्यमिक शिक्षा परिषद्‌
+lucation
+
+(3) Government of India @) भारत सरकार
+
+(4) Directorate School Education (4) निदेशालय स्कूल शिक्षा
+75. का which type of inspection, inspecting 75. किस प्रकार के निरीक्षण में, निरीक्षण अधिकारी शिक्षण
+‘officers visit schools with aim to find faults की विधियों, विद्यार्थियों की प्रगति, अभिलेख संधारण
+in the methods of teaching, progress of एवं इसी प्रकार के अन्य कार्यों, के दोषों को निकालने
+students, maintenance of records and so on? कें लक्ष्य से विद्यालयों का दौंरा करते हैं?
+(i) Creative 2) Corrective (0) wee (2) संशोधात्मक
+(3) Preventive (क. Collaborative (3) निरोधात्मक (५) सहयोगात्मक
+o0- व Page ॥5 of 6
+
+===== SR-41 | PDF PAGE 16 | tesseract-hin+eng | 91 chars =====
+403589
+
+403589 403589
+
+403589
+
+Space for Rough Work / रफ- कार्य के लिये जगह
+
+00-
+
+a 6 of I6
