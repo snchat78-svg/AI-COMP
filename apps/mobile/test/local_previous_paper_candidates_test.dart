@@ -6059,6 +6059,8 @@ void main() {
     }
     final q50=rows.singleWhere((x)=>x.questionNumber==50);
     expect(q50.answerReviewFlag,contains('STANDARD_STATISTICS_DEFINITION'));
+    expect(q50.canonicalMappingStatus,contains('SUBTOPIC_REVIEW_PENDING'));
+    expect(q50.topicLookupId,startsWith('local-review:'));
     final raw=jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr37_q38_53_candidates.json')) as Map<String,dynamic>;
     expect(raw['candidate_count'],16);
     expect(raw['deferred_question_numbers'], isEmpty);
@@ -6143,6 +6145,7 @@ void main() {
       ..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
     const expected=<int,int>{101:1,102:2,103:1,104:4,105:2};
     expect(rows,hasLength(5));
+    expect(rows.first.explanationHindi,contains('HVAC का पूरा नाम'));
     expect(rows.map((x)=>x.questionNumber).toSet(),expected.keys.toSet());
     for(final x in rows){
       expect(x.optionsHindi,hasLength(4));
@@ -6151,6 +6154,8 @@ void main() {
       expect(x.answerInHindi,isNotEmpty);
       expect(x.explanationHindi,isNotEmpty);
       expect(x.pdfPage,22);
+      expect(x.sourceReference,contains('PDF पृष्ठ 22'));
+      expect(x.sourcePdfUrl,endsWith('#page=22'));
       expect(x.answerKeyStatus,'RPSC_OFFICIAL_FINAL_KEY_2024-10-17');
       expect(x.reviewStatus,'NEEDS_REVIEW');
       expect(x.liveDatabaseWrite,isFalse);

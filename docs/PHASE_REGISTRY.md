@@ -1,3 +1,19 @@
+## 2026-12-30 — SR-37 loader metadata repair after exact-main Flutter failure
+
+- Verified main parent before repair: `8833824d7c2cba5b24ce1a076f557095eec0ed37`. Exact-HEAD Backend run [#52547628117](https://github.com/snchat78-svg/AI-COMP/actions/runs/52547628117) completed SUCCESS. Exact-HEAD Flutter run [#52547627923](https://github.com/snchat78-svg/AI-COMP/actions/runs/52547627923) completed FAILURE: dependency resolution, Dart analysis, release-mode APK build, APK verification and upload all succeeded; `flutter test` failed with **78 passed, 168 failed**.
+- The test run uploaded artifact [#18165551895](https://github.com/snchat78-svg/AI-COMP/actions/runs/52547627923/artifacts/18165551895), 28,159,862 bytes, GitHub digest `sha256:0ed9d01c467282d320fb4d488dee79e1a0574bc2c46f4f526a37e6f8bee44c2c`. This run is not an approved final APK because the full mobile suite failed; the CI artifact is for preview/testing only.
+- First common loader failure was the SR-37 guard in `LocalPreviousPaperCandidates._readSeriesGkAsset`. Two underlying source-data defects were isolated:
+  - Q50 had blank `concept_id` and a conflict-only `canonical_mapping_status`, so it had no permissible local review topic lookup. Kept the permanent concept ID blank and set an explicit `SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_MANAGEMENT_STATISTICS` mapping status. The official-key/statistics conflict flags and answer position remain unchanged.
+  - Q101–Q105 had a field transposition: the Hindi explanations were in `pdf_page`, integer 22 was in `explanation_hi`, and source page references/anchors included the explanation text. The canonical SR-37 tracker records all five on PDF page 22. Restored each existing Hindi explanation to `explanation_hi`, set `pdf_page=22`, and corrected the source-reference and PDF-page URL locators to page 22.
+- Added regression assertions for Q50's local-only review mapping and Q101–Q105's Hindi explanation, page number and page locators. No question stem, option, final-key option, answer, source PDF, permanent concept ID, reviewer state or learner publish state was changed.
+- SR-37 remains 149 active review-only candidates (Q1–Q149); Q150 remains officially deleted/excluded. All stay `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, `live_database_write=false`. Expected local review total remains 3,781.
+- The failed run also showed Question Bank widget timeouts and one offline one-liner topic assertion failure. Reassess them after the shared candidate-loader exception is fixed; they are not yet classified as independent product defects.
+- No live database write, migration, VERIFIED/Quiz promotion or secret change occurred. Phase 6.56 remains **IN_PROGRESS**; Phase 6.57 remains **PLANNED/GATED**; Phase 6.58 and Phase 2.2 retain their prior blockers.
+
+**NEXT EXACT ACTION:** inspect Backend and Flutter Actions for this repair commit at its exact main SHA. If Flutter has any remaining failures, isolate and fix the first evidenced issue, then rerun full mobile tests and Backend CI. Only after exact-head validation, continue SR-38 from its original source PDF and RPSC final answer key, then SR-39 and SR-40. Keep the earlier SR-1–SR-35 content gaps visible; do not declare SR-1–SR-40 complete.
+
+---
+
 ## 2026-12-28 — SR-28 Q20–Q30 candidate-count regression repair
 
 - Retried supported page-image access for the official Rajasthan Economic Review 2024-25 English PDF (printed p.71 / PDF page 108); the supported PDF URL remains inaccessible. Searchable official text continues to corroborate the five existing urban-centre values only. No visual QA or independent review is claimed; RGEO-URB-001–005 remain NEEDS_REVIEW.

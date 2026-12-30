@@ -1027,7 +1027,7 @@
       "canonical_subject": "Hospital Care Taker — सामान्य अध्ययन",
       "canonical_topic": "स्वास्थ्य सांख्यिकी एवं अनुसंधान",
       "canonical_subtopic": "परिवर्तनशीलता एवं प्रसरण के माप",
-      "canonical_mapping_status": "OFFICIAL_KEY_OPTION_1_CONFLICTS_WITH_STANDARD_STATISTICS_DEFINITION",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_LOCAL_SR37_HOSPITAL_MANAGEMENT_STATISTICS",
       "question_number": 50,
       "question_text_hi": "परिवर्तनशीलता (Variability) के प्रमुख मापकों में सम्मिलित नहीं है—",
       "question_text_en": "The important measures of variability are all except:",
