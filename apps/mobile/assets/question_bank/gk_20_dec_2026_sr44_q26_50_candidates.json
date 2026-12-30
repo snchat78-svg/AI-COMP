@@ -1,0 +1,1582 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-30",
+  "description": "SR-44 Group-C Q26-Q50. Source pages 6-9 visually inspected; Q35 deleted by RPSC final key. Q27,Q34,Q45,Q47 carry independent review flags. All candidates remain offline NEEDS_REVIEW.",
+  "candidate_count": 24,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    35
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-44",
+    "file_name": "44. gk.pdf",
+    "path": "docs/sources/44. gk.pdf",
+    "sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+    "exam_date": "2022-10-17",
+    "paper_name": "General Awareness & General Studies (Group-C)",
+    "paper_code": "OC",
+    "booklet_code": "LS-22",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+    "final_key_published": "2024-01-29",
+    "visual_review_pages": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_6_TO_9_VISUALLY_INSPECTED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q026",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिन्दी भाषा एवं व्याकरण",
+      "canonical_topic": "उपसर्ग",
+      "canonical_subtopic": "‘प्र’ उपसर्ग",
+      "question_number": 26,
+      "question_text_hi": "किस शब्द में ‘प्र’ उपसर्ग नहीं है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अप्रकाशित"
+        },
+        {
+          "key": "2",
+          "text": "प्रीति"
+        },
+        {
+          "key": "3",
+          "text": "प्रेक्षक"
+        },
+        {
+          "key": "4",
+          "text": "प्रारंभ"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रीति",
+      "explanation_hi": "‘प्रीति’ मूल शब्द है; इसमें ‘प्र’ उपसर्ग अलग से नहीं जुड़ा है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 6,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 26",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 26, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=6",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q027",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिन्दी भाषा एवं व्याकरण",
+      "canonical_topic": "संधि",
+      "canonical_subtopic": "एकाधिक संधि",
+      "question_number": 27,
+      "question_text_hi": "किस शब्द में एक से अधिक बार संधि प्रयुक्त हुई है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सद्गति"
+        },
+        {
+          "key": "2",
+          "text": "अत्याचार"
+        },
+        {
+          "key": "3",
+          "text": "अधिकाधिक"
+        },
+        {
+          "key": "4",
+          "text": "प्रोत्साहन"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — प्रोत्साहन",
+      "explanation_hi": "RPSC कुंजी विकल्प 4 बताती है। शब्द-रचना की व्याकरणिक व्याख्या स्वतंत्र समीक्षा हेतु चिह्नित है।",
+      "answer_review_flag": "LANGUAGE/FACT DETAIL REVIEW REQUIRED",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 6,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 27",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 27, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=6",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q028",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिन्दी भाषा एवं व्याकरण",
+      "canonical_topic": "शब्दार्थ",
+      "canonical_subtopic": "परुष-पुरुष शब्द-युग्म",
+      "question_number": 28,
+      "question_text_hi": "किस विकल्प में ‘परुष—पुरुष’ शब्द-युग्म का अर्थ-भेद सही नहीं है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कर्णकटु—मनुष्य"
+        },
+        {
+          "key": "2",
+          "text": "ठोस—ईश्वर"
+        },
+        {
+          "key": "3",
+          "text": "श्रेष्ठ—नाप-तोल"
+        },
+        {
+          "key": "4",
+          "text": "रूखा—आत्मा"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — श्रेष्ठ—नाप-तोल",
+      "explanation_hi": "‘परुष’ का अर्थ कठोर/रूखा और ‘पुरुष’ का अर्थ व्यक्ति/मानव है। ‘श्रेष्ठ—नाप-तोल’ इस अर्थ-भेद से मेल नहीं खाता।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 6,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 28",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 28, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=6",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q029",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिन्दी भाषा एवं व्याकरण",
+      "canonical_topic": "पारिभाषिक शब्दावली",
+      "canonical_subtopic": "अंग्रेजी-हिन्दी समानार्थक",
+      "question_number": 29,
+      "question_text_hi": "अंग्रेजी के किस पारिभाषिक शब्द का हिन्दी समानार्थक सही नहीं है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Rehabilitation—पुनर्वास"
+        },
+        {
+          "key": "2",
+          "text": "Temperamental—कलहप्रिय"
+        },
+        {
+          "key": "3",
+          "text": "Title—उपाधि"
+        },
+        {
+          "key": "4",
+          "text": "Periphery—परिधि"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Temperamental—कलहप्रिय",
+      "explanation_hi": "‘Temperamental’ का अर्थ स्वभाव/मिजाज से संबंधित है, न कि ‘कलहप्रिय’।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 6,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 29",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 29, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=6",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q030",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिन्दी भाषा एवं व्याकरण",
+      "canonical_topic": "वाक्य शुद्धि",
+      "canonical_subtopic": "व्याकरणिक अशुद्ध वाक्य",
+      "question_number": 30,
+      "question_text_hi": "व्याकरणिक दृष्टि से अशुद्ध वाक्य चुनिए।",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वह जानते हैं कि ऐसा हो सकता है।"
+        },
+        {
+          "key": "2",
+          "text": "मैं आपकी ही प्रतीक्षा कर रहा था।"
+        },
+        {
+          "key": "3",
+          "text": "सभी छात्रों में सोहन श्रेष्ठ है।"
+        },
+        {
+          "key": "4",
+          "text": "सभा में सभी वर्गों के लोग उपस्थित थे।"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — वह जानते हैं कि ऐसा हो सकता है।",
+      "explanation_hi": "‘वह’ एकवचन है जबकि ‘जानते हैं’ के साथ वचन/पुरुष का मेल नहीं बैठता। सामान्य वाक्य ‘वह जानता है’ होगा।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 6,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 30",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 30, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=6",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q031",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "English Language",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Connectives",
+      "question_number": 31,
+      "question_text_hi": "रिक्त स्थान भरें: “वह अच्छा व्यवहार नहीं करता। ____, वह वोट मिलने की आशा करता है।”",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वास्तव में (In fact)"
+        },
+        {
+          "key": "2",
+          "text": "अन्यथा (Else)"
+        },
+        {
+          "key": "3",
+          "text": "इसके बावजूद (Nevertheless)"
+        },
+        {
+          "key": "4",
+          "text": "इसलिए (So)"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — इसके बावजूद (Nevertheless)",
+      "explanation_hi": "पहले कथन और दूसरे कथन में विरोधाभास है, इसलिए ‘Nevertheless’ (इसके बावजूद) सही connective है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 6,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 31",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 31, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=6",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q032",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "English Language",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Indirect Speech",
+      "question_number": 32,
+      "question_text_hi": "“She said, ‘Who’s the best player?’” का सही अप्रत्यक्ष कथन चुनिए।",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उसने कहा कि सबसे अच्छा खिलाड़ी कौन है।"
+        },
+        {
+          "key": "2",
+          "text": "उसने मुझसे पूछा कि सबसे अच्छा खिलाड़ी कौन था।"
+        },
+        {
+          "key": "3",
+          "text": "उसने पूछा कि क्या वह सबसे अच्छा खिलाड़ी था।"
+        },
+        {
+          "key": "4",
+          "text": "उसने बताया कि सबसे अच्छा खिलाड़ी कौन है।"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — उसने मुझसे पूछा कि सबसे अच्छा खिलाड़ी कौन था।",
+      "explanation_hi": "प्रत्यक्ष प्रश्न को अप्रत्यक्ष प्रश्न में बदलते समय ‘asked’ और प्रश्नवाचक शब्द ‘who’ प्रयुक्त होते हैं। विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 6,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 32",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 32, मूल PDF पृष्ठ 6",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=6",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q033",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "English Language",
+      "canonical_topic": "Grammar",
+      "canonical_subtopic": "Passive Voice",
+      "question_number": 33,
+      "question_text_hi": "“People consider that he got more than what he deserved.” का सही कर्मवाच्य चुनिए।",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लोग मानते हैं कि लोगों को उनके हक से अधिक मिलता है।"
+        },
+        {
+          "key": "2",
+          "text": "यह माना गया कि उसे उसके हक से अधिक मिल चुका था।"
+        },
+        {
+          "key": "3",
+          "text": "यह माना गया कि उसे उसके हक से अधिक मिला।"
+        },
+        {
+          "key": "4",
+          "text": "लोग मानते हैं कि उसे उसके हक से अधिक मिल चुका था।"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — यह माना गया कि उसे उसके हक से अधिक मिला।",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 3 बताती है: “It was considered that he got more than what he deserved.”",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 7,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 33",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 33, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q034",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "English Language",
+      "canonical_topic": "Vocabulary",
+      "canonical_subtopic": "Suffix recognition",
+      "question_number": 34,
+      "question_text_hi": "कौन-सा शब्द शेष तीन से अलग प्रत्यय/शब्द-अंत रखता है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "harm"
+        },
+        {
+          "key": "2",
+          "text": "colour"
+        },
+        {
+          "key": "3",
+          "text": "noise"
+        },
+        {
+          "key": "4",
+          "text": "thank"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — noise",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 3 (‘noise’) बताती है। प्रत्यय-वर्गीकरण की व्याकरणिक समीक्षा आवश्यक है।",
+      "answer_review_flag": "LANGUAGE/FACT DETAIL REVIEW REQUIRED",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 7,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 34",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 34, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q036",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "रसायन विज्ञान",
+      "canonical_topic": "भौतिक गुण",
+      "canonical_subtopic": "कार्बन यौगिकों का गलनांक",
+      "question_number": 36,
+      "question_text_hi": "निम्नलिखित कार्बन यौगिकों में किसका गलनांक अधिकतम है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मीथेन"
+        },
+        {
+          "key": "2",
+          "text": "क्लोरोफॉर्म"
+        },
+        {
+          "key": "3",
+          "text": "एथेनॉल"
+        },
+        {
+          "key": "4",
+          "text": "ऐसिटिक अम्ल"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ऐसिटिक अम्ल",
+      "explanation_hi": "दिए गए यौगिकों में ऐसिटिक अम्ल का गलनांक सबसे अधिक (लगभग 16.6°C) है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 7,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 36",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 36, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q037",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "रक्षा एवं समसामयिकी",
+      "canonical_topic": "संयुक्त सैन्य अभ्यास",
+      "canonical_subtopic": "अल-नजह अभ्यास",
+      "question_number": 37,
+      "question_text_hi": "भारतीय सेना ने राजस्थान में ‘अल-नजह’ संयुक्त सैन्य अभ्यास किस देश की सेना के साथ किया?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सऊदी अरब"
+        },
+        {
+          "key": "2",
+          "text": "कतर"
+        },
+        {
+          "key": "3",
+          "text": "तुर्कमेनिस्तान"
+        },
+        {
+          "key": "4",
+          "text": "ओमान"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ओमान",
+      "explanation_hi": "‘अल-नजह’ भारत और ओमान की सेनाओं के बीच संयुक्त सैन्य अभ्यास है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 7,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 37",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 37, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q038",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "रसायन विज्ञान",
+      "canonical_topic": "रासायनिक संरचना",
+      "canonical_subtopic": "कार्बन डाइऑक्साइड का द्रव्यमान अनुपात",
+      "question_number": 38,
+      "question_text_hi": "कार्बन डाइऑक्साइड में कार्बन और ऑक्सीजन के द्रव्यमान का अनुपात क्या है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1:2"
+        },
+        {
+          "key": "2",
+          "text": "2:1"
+        },
+        {
+          "key": "3",
+          "text": "3:8"
+        },
+        {
+          "key": "4",
+          "text": "6:8"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 3:8",
+      "explanation_hi": "CO₂ में 12 भाग कार्बन और 32 भाग ऑक्सीजन हैं। अतः अनुपात 12:32=3:8 है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 7,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 38",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 38, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q039",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "लोकसभा",
+      "canonical_subtopic": "लोकसभा अध्यक्षों का कालक्रम",
+      "question_number": 39,
+      "question_text_hi": "लोकसभा अध्यक्षों का सही कालक्रम चुनिए।",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रबी राय—बलीराम भगत—के.एस. हेगड़े—सरदार हुकुम सिंह"
+        },
+        {
+          "key": "2",
+          "text": "के.एस. हेगड़े—रबी राय—सरदार हुकुम सिंह—बलीराम भगत"
+        },
+        {
+          "key": "3",
+          "text": "सरदार हुकुम सिंह—बलीराम भगत—के.एस. हेगड़े—रबी राय"
+        },
+        {
+          "key": "4",
+          "text": "बलीराम भगत—के.एस. हेगड़े—रबी राय—सरदार हुकुम सिंह"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सरदार हुकुम सिंह—बलीराम भगत—के.एस. हेगड़े—रबी राय",
+      "explanation_hi": "कालक्रम: सरदार हुकुम सिंह (1962–67), बलीराम भगत (1969–70), के.एस. हेगड़े (1977–80), रबी राय (1989–91)।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 7,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 39",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 39, मूल PDF पृष्ठ 7",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q040",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शिक्षा का अधिकार अधिनियम",
+      "canonical_subtopic": "अभिभावक का कर्तव्य",
+      "question_number": 40,
+      "question_text_hi": "RTE अधिनियम 2009 की कौन-सी धारा माता-पिता/अभिभावक को बच्चे का पड़ोस के विद्यालय में प्रवेश कराने का कर्तव्य देती है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "धारा 6"
+        },
+        {
+          "key": "2",
+          "text": "धारा 9"
+        },
+        {
+          "key": "3",
+          "text": "धारा 10"
+        },
+        {
+          "key": "4",
+          "text": "धारा 8"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — धारा 10",
+      "explanation_hi": "अधिनियम की धारा 10 में माता-पिता/अभिभावक का यह कर्तव्य निर्धारित है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 40",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 40, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q041",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "कृषि एवं राजस्थान भूगोल",
+      "canonical_topic": "फसलें",
+      "canonical_subtopic": "खरीफ फसलें",
+      "question_number": 41,
+      "question_text_hi": "मोठ, ग्वार और बाजरा किस प्रकार की फसलें हैं?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "खरीफ"
+        },
+        {
+          "key": "2",
+          "text": "रबी"
+        },
+        {
+          "key": "3",
+          "text": "जायद"
+        },
+        {
+          "key": "4",
+          "text": "नकदी"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — खरीफ",
+      "explanation_hi": "मोठ, ग्वार और बाजरा राजस्थान की प्रमुख खरीफ फसलें हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 41",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 41, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q042",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान सामान्य ज्ञान",
+      "canonical_topic": "स्वास्थ्य योजनाएँ",
+      "canonical_subtopic": "निक्षय संबल योजना",
+      "question_number": 42,
+      "question_text_hi": "टीबी रोगियों को वित्तीय, पोषण और शैक्षिक सहायता देने के लिए राजस्थान सरकार ने कौन-सी योजना शुरू की?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजस्थान टीबी संबल योजना"
+        },
+        {
+          "key": "2",
+          "text": "राजस्थान निक्षय संबल योजना"
+        },
+        {
+          "key": "3",
+          "text": "टीबी भगाओ, राजस्थान बचाओ"
+        },
+        {
+          "key": "4",
+          "text": "राजस्थान टीबी निदान योजना"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — राजस्थान निक्षय संबल योजना",
+      "explanation_hi": "टीबी रोगियों को सहायता देने वाली योजना ‘राजस्थान निक्षय संबल योजना’ है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 42",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 42, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q043",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "पशुपालन",
+      "canonical_topic": "पशुधन गणना",
+      "canonical_subtopic": "राजस्थान की कुल पशुधन संख्या",
+      "question_number": 43,
+      "question_text_hi": "20वीं पशुधन गणना 2019 के अनुसार राजस्थान की कुल पशुधन संख्या कितनी थी?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "468.01 लाख"
+        },
+        {
+          "key": "2",
+          "text": "568.01 लाख"
+        },
+        {
+          "key": "3",
+          "text": "668.01 लाख"
+        },
+        {
+          "key": "4",
+          "text": "768.01 लाख"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 568.01 लाख",
+      "explanation_hi": "प्रश्न में उद्धृत 20वीं पशुधन गणना के अनुसार कुल पशुधन संख्या 568.01 लाख थी।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 43",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 43, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q044",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान सामान्य ज्ञान",
+      "canonical_topic": "विधिक सेवा एवं डिजिटल पहल",
+      "canonical_subtopic": "न्याय रो साथी ऐप",
+      "question_number": 44,
+      "question_text_hi": "जुलाई 2022 के अखिल भारतीय विधिक सेवा प्राधिकरण सम्मेलन में कौन-सा मोबाइल ऐप शुरू किया गया?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "न्याय रो साथी"
+        },
+        {
+          "key": "2",
+          "text": "न्याय मेरे द्वार"
+        },
+        {
+          "key": "3",
+          "text": "सबका न्याय सबका विकास"
+        },
+        {
+          "key": "4",
+          "text": "न्याय का साथ"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — न्याय रो साथी",
+      "explanation_hi": "सम्मेलन में ‘न्याय रो साथी’ मोबाइल ऐप का शुभारम्भ किया गया था।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 44",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 44, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q045",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शैक्षिक संस्थान",
+      "canonical_subtopic": "राजस्थान राज्य पाठ्य पुस्तक मंडल",
+      "question_number": 45,
+      "question_text_hi": "राजस्थान राज्य पाठ्य पुस्तक मंडल किन कक्षाओं की पुस्तकों का मुद्रण एवं वितरण करता है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कक्षा 1 से 8"
+        },
+        {
+          "key": "2",
+          "text": "कक्षा 1 से 12"
+        },
+        {
+          "key": "3",
+          "text": "कक्षा 1 से 5"
+        },
+        {
+          "key": "4",
+          "text": "कक्षा 6 से 8"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — कक्षा 1 से 12",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 2 बताती है। कक्षा-सीमा की संस्थागत दस्तावेज़ से स्वतंत्र पुष्टि बाकी है।",
+      "answer_review_flag": "LANGUAGE/FACT DETAIL REVIEW REQUIRED",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 8,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 45",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 45, मूल PDF पृष्ठ 8",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q046",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "पर्यावरण",
+      "canonical_topic": "पर्यावरण संरक्षण",
+      "canonical_subtopic": "पाँच R",
+      "question_number": 46,
+      "question_text_hi": "पर्यावरण की रक्षा के लिए बताए गए पाँच R में से एक कौन-सा है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Refine"
+        },
+        {
+          "key": "2",
+          "text": "Refuse"
+        },
+        {
+          "key": "3",
+          "text": "Repay"
+        },
+        {
+          "key": "4",
+          "text": "Recharge"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Refuse",
+      "explanation_hi": "Refuse का अर्थ अनावश्यक वस्तु/प्लास्टिक लेने से मना करना है; यह पर्यावरण संरक्षण के 5R में शामिल है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 46",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 46, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q047",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संवैधानिक आयोग",
+      "canonical_subtopic": "आयोगों की स्थापना का वर्ष",
+      "question_number": 47,
+      "question_text_hi": "वित्त आयोग, विधि आयोग, सतर्कता आयोग और योजना आयोग का स्थापना-वर्ष से मिलान कीजिए।",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "iii, ii, i, iv"
+        },
+        {
+          "key": "2",
+          "text": "ii, iii, i, iv"
+        },
+        {
+          "key": "3",
+          "text": "iv, i, ii, iii"
+        },
+        {
+          "key": "4",
+          "text": "iv, iii, i, ii"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — iv, iii, i, ii",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 4 बताती है। आयोगों के स्थापना-वर्ष के ऐतिहासिक विवरण की स्वतंत्र समीक्षा शेष है।",
+      "answer_review_flag": "LANGUAGE/FACT DETAIL REVIEW REQUIRED",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 47",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 47, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q048",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "खनिज तेल",
+      "canonical_subtopic": "कच्चे तेल में राजस्थान का योगदान",
+      "question_number": 48,
+      "question_text_hi": "भारत के कच्चे तेल उत्पादन में राजस्थान का हिस्सा कितना है?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "20% से अधिक"
+        },
+        {
+          "key": "2",
+          "text": "30% से अधिक"
+        },
+        {
+          "key": "3",
+          "text": "10% से कम"
+        },
+        {
+          "key": "4",
+          "text": "15% से कम"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 20% से अधिक",
+      "explanation_hi": "परीक्षा के समय राजस्थान का देश के कुल कच्चे तेल उत्पादन में हिस्सा 20% से अधिक बताया गया था।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 48",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 48, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q049",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "निवेश एवं उद्योग",
+      "canonical_subtopic": "इन्वेस्ट राजस्थान 2022",
+      "question_number": 49,
+      "question_text_hi": "‘इन्वेस्ट राजस्थान 2022’ सम्मेलन कहाँ आयोजित किया गया?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कोटा"
+        },
+        {
+          "key": "2",
+          "text": "जयपुर"
+        },
+        {
+          "key": "3",
+          "text": "अलवर"
+        },
+        {
+          "key": "4",
+          "text": "जोधपुर"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जयपुर",
+      "explanation_hi": "‘इन्वेस्ट राजस्थान 2022’ निवेश सम्मेलन जयपुर में आयोजित हुआ था।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 49",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 49, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-44-Q050",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं प्रबंधन",
+      "canonical_topic": "प्रबंधन के सिद्धांत",
+      "canonical_subtopic": "प्रबंधन की विशेषताएँ",
+      "question_number": 50,
+      "question_text_hi": "प्रबंधन की विशेषताओं में कौन-से कथन शामिल हैं: (a) लक्ष्यपरक (b) सार्वभौमिक (c) सामाजिक प्रक्रिया (d) सत्तात्मक व्यवस्था?",
+      "question_text_en": "",
+      "original_question_text_en": "",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(a) और (b)"
+        },
+        {
+          "key": "2",
+          "text": "(c) और (d)"
+        },
+        {
+          "key": "3",
+          "text": "(a), (b) और (c)"
+        },
+        {
+          "key": "4",
+          "text": "(a), (b), (c) और (d)"
+        }
+      ],
+      "options_en": [],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — (a), (b), (c) और (d)",
+      "explanation_hi": "प्रबंधन लक्ष्य-उन्मुख, सार्वभौमिक, सामाजिक प्रक्रिया और अधिकार-व्यवस्था से संबंधित है। चारों कथन सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-17",
+      "paper_name": "General Awareness & General Studies (Group-C)",
+      "paper_code": "OC",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "cba93bd5b7d7922c79bbb44ec3d46bf8d4c3349d77b0d732db4dcd7d5a7ec1ce",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; Hindi question and four options transcribed; official RPSC key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; HINDI_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 9,
+      "source_label": "SR-44 | Lecturer Secondary Education 2022 Group-C — प्रश्न 50",
+      "source_reference": "SR-44 — Lecturer Secondary Education 2022 Group-C, प्रश्न 50, मूल PDF पृष्ठ 9",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR44",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/9F86B8E8-DEFE-4DC7-A0F1-96659ABC0F65.pdf"
+      ]
+    }
+  ]
+}
