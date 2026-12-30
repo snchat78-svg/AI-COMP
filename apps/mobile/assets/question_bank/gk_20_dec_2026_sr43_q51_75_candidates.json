@@ -1,0 +1,1993 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-30",
+  "description": "SR-43 Group-B Q51-Q75. Original PDF pages 10-15 visually inspected; four Hindi/English options reconciled to RPSC final key. Q71 is officially deleted. Flagged exam-date-specific or disputed factual claims retain independent review flags. All active records are offline NEEDS_REVIEW candidates.",
+  "candidate_count": 24,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 1,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    72,
+    73,
+    74,
+    75
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    71
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-43",
+    "file_name": "43. gk.pdf",
+    "path": "docs/sources/43. gk.pdf",
+    "sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+    "exam_date": "2022-10-15",
+    "paper_name": "General Awareness & General Studies (Group-B)",
+    "paper_code": "OB",
+    "booklet_code": "LS-22",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+    "final_key_published": "2024-01-29",
+    "visual_review_pages": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "source_page_visual_review": "REPOSITORY_SOURCE_PDF_RENDERED_PAGES_10_TO_15_VISUALLY_INSPECTED",
+    "final_key_match": "ALL_24_CANDIDATE_OPTION_NUMBERS_MATCH_RPSC_OFFICIAL_FINAL_KEY; Q71_DELETED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q051",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शैक्षिक पर्यवेक्षण",
+      "canonical_subtopic": "शैक्षिक पर्यवेक्षण की विशेषताएँ",
+      "question_number": 51,
+      "question_text_hi": "निम्नलिखित में से कौन-सी शैक्षिक पर्यवेक्षण की विशेषता नहीं है?",
+      "question_text_en": "Which of the following is not a characteristic of Educational Supervision?",
+      "original_question_text_en": "Which of the following is not a characteristic of Educational Supervision?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मैत्रीपूर्ण एवं प्रजातांत्रिक"
+        },
+        {
+          "key": "2",
+          "text": "औपचारिक मात्र"
+        },
+        {
+          "key": "3",
+          "text": "शिक्षण-अधिगम प्रक्रिया में सुधार"
+        },
+        {
+          "key": "4",
+          "text": "सम्पूर्ण शैक्षिक संरचना का विकास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Friendly and Democratic"
+        },
+        {
+          "key": "2",
+          "text": "Formal only"
+        },
+        {
+          "key": "3",
+          "text": "Improvement of Teaching-Learning process"
+        },
+        {
+          "key": "4",
+          "text": "Development of whole Educational Structure"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — औपचारिक मात्र",
+      "explanation_hi": "शैक्षिक पर्यवेक्षण सहयोगात्मक, लोकतांत्रिक और शिक्षण-अधिगम सुधारोन्मुख होता है। इसे केवल औपचारिक कार्य तक सीमित करना इसकी विशेषता नहीं है।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 51",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 51, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q052",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संविधान",
+      "canonical_subtopic": "राज्य सभा सीटों का राज्यवार आवंटन",
+      "question_number": 52,
+      "question_text_hi": "संविधान की किस अनुसूची में राज्य सभा की सीटों का राज्यवार आवंटन दिया गया है?",
+      "question_text_en": "In which Schedule of the Constitution is the State-wise allocation of Rajya Sabha seats mentioned?",
+      "original_question_text_en": "In which Schedule of the Constitution is the State-wise allocation of Rajya Sabha seats mentioned?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चौथी अनुसूची"
+        },
+        {
+          "key": "2",
+          "text": "आठवीं अनुसूची"
+        },
+        {
+          "key": "3",
+          "text": "दसवीं अनुसूची"
+        },
+        {
+          "key": "4",
+          "text": "तीसरी अनुसूची"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Fourth Schedule"
+        },
+        {
+          "key": "2",
+          "text": "Eighth Schedule"
+        },
+        {
+          "key": "3",
+          "text": "Tenth Schedule"
+        },
+        {
+          "key": "4",
+          "text": "Third Schedule"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — चौथी अनुसूची",
+      "explanation_hi": "चौथी अनुसूची में राज्य सभा में राज्यों और कुछ केंद्रशासित प्रदेशों के प्रतिनिधित्व/सीटों का आवंटन दिया गया है।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 52",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 52, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q053",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शैक्षिक संस्थान",
+      "canonical_subtopic": "SIERT स्थापना तिथि",
+      "question_number": 53,
+      "question_text_hi": "राजस्थान राज्य शैक्षिक अनुसंधान एवं प्रशिक्षण संस्थान (SIERT), जिसे अब RSCERT कहा जाता है, की स्थापना कब हुई?",
+      "question_text_en": "On which date and year was the State Institute of Educational Research and Training (SIERT), now RSCERT, established?",
+      "original_question_text_en": "On which date and year was the State Institute of Educational Research and Training (SIERT), now RSCERT, established?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "10 अक्टूबर 1977"
+        },
+        {
+          "key": "2",
+          "text": "11 नवम्बर 1978"
+        },
+        {
+          "key": "3",
+          "text": "11 नवम्बर 1987"
+        },
+        {
+          "key": "4",
+          "text": "10 अक्टूबर 1987"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "10 October 1977"
+        },
+        {
+          "key": "2",
+          "text": "11 November 1978"
+        },
+        {
+          "key": "3",
+          "text": "11 November 1987"
+        },
+        {
+          "key": "4",
+          "text": "10 October 1987"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 11 नवम्बर 1978",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2, 11 नवम्बर 1978, बताती है। स्थापना तिथि की संस्थागत अभिलेख से स्वतंत्र पुष्टि समीक्षा में की जानी है।",
+      "answer_review_flag": "ESTABLISHMENT_DATE_REQUIRES_PRIMARY_INSTITUTIONAL_SOURCE",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 53",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 53, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q054",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थानी साहित्य",
+      "canonical_topic": "आधुनिक साहित्य",
+      "canonical_subtopic": "असगर वजाहत का व्यास सम्मान 2021",
+      "question_number": 54,
+      "question_text_hi": "लेखक असगर वजाहत को व्यास सम्मान 2021 किस रचना के लिए मिला?",
+      "question_text_en": "For which work was writer Asghar Wajahat honoured with Vyas Samman 2021?",
+      "original_question_text_en": "For which work was writer Asghar Wajahat honoured with Vyas Samman 2021?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "नाटक ‘महाबली’"
+        },
+        {
+          "key": "2",
+          "text": "नाटक ‘फिरंगी लौट आई’"
+        },
+        {
+          "key": "3",
+          "text": "नाटक ‘वीरगति’"
+        },
+        {
+          "key": "4",
+          "text": "नाटक ‘पाक नापाक’"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Play “Mahabali”"
+        },
+        {
+          "key": "2",
+          "text": "Play “Firangi Laut Aai”"
+        },
+        {
+          "key": "3",
+          "text": "Play “Veergati”"
+        },
+        {
+          "key": "4",
+          "text": "Play “Paak Napaak”"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — नाटक ‘महाबली’",
+      "explanation_hi": "असगर वजाहत को उनके नाटक ‘महाबली’ के लिए व्यास सम्मान 2021 प्रदान किया गया था।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 54",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 54, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q055",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शिक्षा का अधिकार अधिनियम",
+      "canonical_subtopic": "RTE अधिनियम अध्याय 4",
+      "question_number": 55,
+      "question_text_hi": "RTE अधिनियम 2009 का अध्याय 4 किस क्षेत्र से संबंधित है?",
+      "question_text_en": "Chapter 4 of the RTE Act 2009 is related to which area?",
+      "original_question_text_en": "Chapter 4 of the RTE Act 2009 is related to which area?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "समुचित सरकार, स्थानीय प्राधिकारी और माता-पिता के कर्तव्य"
+        },
+        {
+          "key": "2",
+          "text": "विद्यालयों और शिक्षकों के उत्तरदायित्व"
+        },
+        {
+          "key": "3",
+          "text": "बालकों के अधिकार का संरक्षण"
+        },
+        {
+          "key": "4",
+          "text": "प्रारंभिक शिक्षा का पाठ्यक्रम और उसकी पूर्णता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Duties of Appropriate Government, Local Authority and Parents"
+        },
+        {
+          "key": "2",
+          "text": "Responsibilities of Schools and Teachers"
+        },
+        {
+          "key": "3",
+          "text": "Protection of Right of Children"
+        },
+        {
+          "key": "4",
+          "text": "Curriculum of Elementary Education and its completion"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — विद्यालयों और शिक्षकों के उत्तरदायित्व",
+      "explanation_hi": "RTE अधिनियम का अध्याय IV विद्यालयों और शिक्षकों के उत्तरदायित्व से संबंधित है। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 10,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 55",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 55, मूल PDF पृष्ठ 10",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q056",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान जनसांख्यिकी",
+      "canonical_topic": "जनगणना 2011",
+      "canonical_subtopic": "ग्रामीण और शहरी जनसंख्या प्रतिशत",
+      "question_number": 56,
+      "question_text_hi": "जनगणना 2011 के अनुसार राजस्थान की कुल जनसंख्या में शहरी और ग्रामीण जनसंख्या का प्रतिशत क्रमशः कितना था?",
+      "question_text_en": "According to Census 2011, what were the urban and rural population percentages of Rajasthan respectively?",
+      "original_question_text_en": "According to Census 2011, what were the urban and rural population percentages of Rajasthan respectively?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "24.9% — 75.1%"
+        },
+        {
+          "key": "2",
+          "text": "29.4% — 70.6%"
+        },
+        {
+          "key": "3",
+          "text": "42.9% — 51.7%"
+        },
+        {
+          "key": "4",
+          "text": "29.2% — 70.8%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "24.9% — 75.1%"
+        },
+        {
+          "key": "2",
+          "text": "29.4% — 70.6%"
+        },
+        {
+          "key": "3",
+          "text": "42.9% — 51.7%"
+        },
+        {
+          "key": "4",
+          "text": "29.2% — 70.8%"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 24.9% — 75.1%",
+      "explanation_hi": "जनगणना 2011 के अनुसार राजस्थान की लगभग 24.9% जनसंख्या शहरी और 75.1% ग्रामीण थी।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 56",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 56, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q057",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शैक्षिक संस्थान",
+      "canonical_subtopic": "SIQE के अंतर्गत SIERT की भूमिका",
+      "question_number": 57,
+      "question_text_hi": "स्टेट इनिशिएटिव फॉर क्वालिटी एजुकेशन (SIQE) में SIERT की निर्धारित भूमिका/जिम्मेदारी कौन-सी नहीं थी?",
+      "question_text_en": "Which was not a prescribed role and responsibility of SIERT under the State Initiative for Quality Education (SIQE) programme?",
+      "original_question_text_en": "Which was not a prescribed role and responsibility of SIERT under the State Initiative for Quality Education (SIQE) programme?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजकीय पदाधिकारियों की भागीदारी सुनिश्चित एवं मॉनिटर करना"
+        },
+        {
+          "key": "2",
+          "text": "DIET की सक्रिय भागीदारी तथा क्षमता संवर्धन सुनिश्चित करना"
+        },
+        {
+          "key": "3",
+          "text": "कार्यक्रम लागू करने हेतु तकनीकी सहायता देना"
+        },
+        {
+          "key": "4",
+          "text": "अकादमिक निवेश की नियमित समीक्षा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ensure and monitor participation of government functionaries"
+        },
+        {
+          "key": "2",
+          "text": "Ensure active participation of DIETs and build their capacity"
+        },
+        {
+          "key": "3",
+          "text": "Provide technical support for effective programme implementation"
+        },
+        {
+          "key": "4",
+          "text": "Regular review of academic inputs"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — राजकीय पदाधिकारियों की भागीदारी सुनिश्चित एवं मॉनिटर करना",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 1 बताती है। कार्यक्रम की संस्थागत भूमिका-विभाजन और मूल SIQE दस्तावेज़ से स्वतंत्र पुष्टि आवश्यक है; इसलिए इसे समीक्षा-लंबित रखा गया है।",
+      "answer_review_flag": "SIQE_ROLE_REQUIRES_PRIMARY_DOCUMENT_REVIEW",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 57",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 57, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q058",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय भूगोल",
+      "canonical_topic": "लोकसभा निर्वाचन क्षेत्र",
+      "canonical_subtopic": "राज्यों और लोकसभा सीटों का मिलान",
+      "question_number": 58,
+      "question_text_hi": "कर्नाटक, आंध्र प्रदेश, गुजरात और ओडिशा का लोकसभा सीटों की संख्या से मिलान कीजिए।",
+      "question_text_en": "Match Karnataka, Andhra Pradesh, Gujarat and Odisha with their Lok Sabha seat counts.",
+      "original_question_text_en": "Match Karnataka, Andhra Pradesh, Gujarat and Odisha with their Lok Sabha seat counts.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "iv, ii, i, iii"
+        },
+        {
+          "key": "2",
+          "text": "iv, i, ii, iii"
+        },
+        {
+          "key": "3",
+          "text": "i, ii, iii, iv"
+        },
+        {
+          "key": "4",
+          "text": "ii, iii, i, iv"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "iv, ii, i, iii"
+        },
+        {
+          "key": "2",
+          "text": "iv, i, ii, iii"
+        },
+        {
+          "key": "3",
+          "text": "i, ii, iii, iv"
+        },
+        {
+          "key": "4",
+          "text": "ii, iii, i, iv"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — iv, i, ii, iii",
+      "explanation_hi": "दिए गए क्रम में कर्नाटक 28 (iv), आंध्र प्रदेश 25 (i), गुजरात 26 (ii) और ओडिशा 21 (iii) सीटों से मेल खाते हैं। विकल्प 2।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 58",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 58, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q059",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "विज्ञान एवं प्रौद्योगिकी",
+      "canonical_topic": "रक्षा प्रौद्योगिकी",
+      "canonical_subtopic": "अग्नि-4 मिसाइल",
+      "question_number": 59,
+      "question_text_hi": "भारत द्वारा हाल में परीक्षण की गई ‘अग्नि-4’ क्या है?",
+      "question_text_en": "What is Agni-4, recently tested by India?",
+      "original_question_text_en": "What is Agni-4, recently tested by India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मध्यम दूरी की बैलिस्टिक मिसाइल"
+        },
+        {
+          "key": "2",
+          "text": "अगली पीढ़ी का कॉर्वेट"
+        },
+        {
+          "key": "3",
+          "text": "पनडुब्बी-रोधी मिसाइल"
+        },
+        {
+          "key": "4",
+          "text": "अंतरमहाद्वीपीय बैलिस्टिक मिसाइल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Intermediate Range Ballistic Missile"
+        },
+        {
+          "key": "2",
+          "text": "Next Generation Corvette"
+        },
+        {
+          "key": "3",
+          "text": "Anti-Submarine Missile"
+        },
+        {
+          "key": "4",
+          "text": "Inter-Continental Ballistic Missile"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मध्यम दूरी की बैलिस्टिक मिसाइल",
+      "explanation_hi": "अग्नि-4 भारत की मध्यम दूरी की सतह से सतह पर मार करने वाली बैलिस्टिक मिसाइल है।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 11,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 59",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 59, मूल PDF पृष्ठ 11",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q060",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "मरुस्थलीय स्थलाकृति",
+      "canonical_subtopic": "तारा बालुका स्तूप",
+      "question_number": 60,
+      "question_text_hi": "राजस्थान के किन क्षेत्रों में तारा बालुका स्तूप पाए जाते हैं?",
+      "question_text_en": "In which regions of Rajasthan are star sand dunes found?",
+      "original_question_text_en": "In which regions of Rajasthan are star sand dunes found?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मोहनगढ़ (जैसलमेर) और सूरतगढ़ (गंगानगर)"
+        },
+        {
+          "key": "2",
+          "text": "सरदारशहर (चूरू) और शेखावाटी (सीकर)"
+        },
+        {
+          "key": "3",
+          "text": "सिवाना (बाड़मेर) और फलोदी (जोधपुर)"
+        },
+        {
+          "key": "4",
+          "text": "मोहनगढ़ (जैसलमेर) और कोलायत (बीकानेर)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mohangarh (Jaisalmer) and Suratgarh (Ganganagar)"
+        },
+        {
+          "key": "2",
+          "text": "Sardarshahar (Churu) and Shekhawati (Sikar)"
+        },
+        {
+          "key": "3",
+          "text": "Siwana (Barmer) and Phalodi (Jodhpur)"
+        },
+        {
+          "key": "4",
+          "text": "Mohangarh (Jaisalmer) and Kolayat (Bikaner)"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — मोहनगढ़ (जैसलमेर) और सूरतगढ़ (गंगानगर)",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 1 बताती है: मोहनगढ़ और सूरतगढ़ क्षेत्र। बालुका स्तूपों के क्षेत्रीय वर्गीकरण की स्वतंत्र पुष्टि समीक्षा में शेष है।",
+      "answer_review_flag": "OFFICIAL_KEY_OPTION_1; DUNE_LOCATION_FACT_CHECK_PENDING",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 60",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 60, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q061",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शिक्षक प्रशिक्षण",
+      "canonical_subtopic": "राजस्थान में DIET की संख्या",
+      "question_number": 61,
+      "question_text_hi": "राजस्थान में वर्तमान में कितने DIET उपलब्ध हैं?",
+      "question_text_en": "At present, how many DIETs are available in Rajasthan?",
+      "original_question_text_en": "At present, how many DIETs are available in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "30"
+        },
+        {
+          "key": "2",
+          "text": "31"
+        },
+        {
+          "key": "3",
+          "text": "32"
+        },
+        {
+          "key": "4",
+          "text": "33"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "30"
+        },
+        {
+          "key": "2",
+          "text": "31"
+        },
+        {
+          "key": "3",
+          "text": "32"
+        },
+        {
+          "key": "4",
+          "text": "33"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 33",
+      "explanation_hi": "प्रश्न की परीक्षा-अवधि में राजस्थान में 33 जिला शिक्षा एवं प्रशिक्षण संस्थान (DIET) बताए गए थे।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 61",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 61, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q062",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय अर्थव्यवस्था",
+      "canonical_topic": "सरकारी लेखा व्यवस्था",
+      "canonical_subtopic": "भारत सरकार का प्रधान लेखा सलाहकार",
+      "question_number": 62,
+      "question_text_hi": "भारत सरकार का प्रधान लेखा सलाहकार कौन है?",
+      "question_text_en": "Who is the Principal Account Advisor to the Government of India?",
+      "original_question_text_en": "Who is the Principal Account Advisor to the Government of India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भारत के नियंत्रक एवं महालेखा परीक्षक"
+        },
+        {
+          "key": "2",
+          "text": "वित्त आयोग"
+        },
+        {
+          "key": "3",
+          "text": "व्यय विभाग"
+        },
+        {
+          "key": "4",
+          "text": "लेखा महानियंत्रक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Comptroller and Auditor General of India"
+        },
+        {
+          "key": "2",
+          "text": "Finance Commission"
+        },
+        {
+          "key": "3",
+          "text": "Department of Expenditure"
+        },
+        {
+          "key": "4",
+          "text": "Controller General of Accounts"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लेखा महानियंत्रक",
+      "explanation_hi": "भारत सरकार की केंद्रीय लेखा व्यवस्था का प्रमुख पद Controller General of Accounts (CGA) है। इसलिए विकल्प 4।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 62",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 62, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q063",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "पर्यावरण",
+      "canonical_topic": "जैवमंडल आरक्षित क्षेत्र",
+      "canonical_subtopic": "भारत का जैवमंडल आरक्षित क्षेत्र",
+      "question_number": 63,
+      "question_text_hi": "निम्नलिखित में से कौन भारत का जैवमंडल आरक्षित क्षेत्र नहीं है?",
+      "question_text_en": "Which of the following is not a Biosphere Reserve of India?",
+      "original_question_text_en": "Which of the following is not a Biosphere Reserve of India?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "पचमढ़ी"
+        },
+        {
+          "key": "2",
+          "text": "कच्छ"
+        },
+        {
+          "key": "3",
+          "text": "पन्ना"
+        },
+        {
+          "key": "4",
+          "text": "फूलों की घाटी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pachmarhi"
+        },
+        {
+          "key": "2",
+          "text": "Kachchh"
+        },
+        {
+          "key": "3",
+          "text": "Panna"
+        },
+        {
+          "key": "4",
+          "text": "Valley of Flowers"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — फूलों की घाटी",
+      "explanation_hi": "फूलों की घाटी राष्ट्रीय उद्यान/विश्व धरोहर स्थल है, पर भारत के जैवमंडल आरक्षित क्षेत्रों की सूची में शामिल नहीं है। विकल्प 4।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 63",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 63, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q064",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "ऊर्जा एवं पर्यावरण",
+      "canonical_topic": "नवीकरणीय ऊर्जा",
+      "canonical_subtopic": "जैसलमेर का पवन-सौर हाइब्रिड संयंत्र",
+      "question_number": 64,
+      "question_text_hi": "जैसलमेर में भारत का पहला 390 मेगावाट पवन-सौर हाइब्रिड पावर प्लांट किस कंपनी ने शुरू किया?",
+      "question_text_en": "Which company commissioned India's first 390 MW wind-solar hybrid power plant in Jaisalmer?",
+      "original_question_text_en": "Which company commissioned India's first 390 MW wind-solar hybrid power plant in Jaisalmer?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रिलायंस पावर लिमिटेड"
+        },
+        {
+          "key": "2",
+          "text": "सुजलॉन एनर्जी"
+        },
+        {
+          "key": "3",
+          "text": "टाटा पावर कंपनी लिमिटेड"
+        },
+        {
+          "key": "4",
+          "text": "अदाणी ग्रीन एनर्जी की सहायक कंपनी AHEJOL"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Reliance Power Limited"
+        },
+        {
+          "key": "2",
+          "text": "Suzlon Energy"
+        },
+        {
+          "key": "3",
+          "text": "Tata Power Co. Ltd."
+        },
+        {
+          "key": "4",
+          "text": "Adani Green Energy subsidiary AHEJOL"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अदाणी ग्रीन एनर्जी की सहायक कंपनी AHEJOL",
+      "explanation_hi": "प्रश्न में उल्लिखित परियोजना अदाणी ग्रीन एनर्जी की सहायक कंपनी AHEJOL से संबंधित है। विकल्प 4।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 64",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 64, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q065",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ",
+      "canonical_subtopic": "राजस्थान का सबसे बड़ा नदी अपवाह क्षेत्र",
+      "question_number": 65,
+      "question_text_hi": "राजस्थान में किस नदी का अपवाह क्षेत्र सबसे बड़ा है?",
+      "question_text_en": "Which river has the largest river basin area in Rajasthan?",
+      "original_question_text_en": "Which river has the largest river basin area in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चम्बल"
+        },
+        {
+          "key": "2",
+          "text": "लूनी"
+        },
+        {
+          "key": "3",
+          "text": "बनास"
+        },
+        {
+          "key": "4",
+          "text": "माही"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chambal"
+        },
+        {
+          "key": "2",
+          "text": "Luni"
+        },
+        {
+          "key": "3",
+          "text": "Banas"
+        },
+        {
+          "key": "4",
+          "text": "Mahi"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बनास",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 3 (बनास) बताती है। सामान्य संदर्भों में चम्बल के अपवाह क्षेत्र को भी बड़ा बताया जाता है; इसलिए प्रश्न/कुंजी की स्वतंत्र भूगोल-समीक्षा आवश्यक है।",
+      "answer_review_flag": "OFFICIAL_KEY_OPTION_3_CONFLICTS_WITH_GENERAL_REFERENCE; FACT_CHECK_REQUIRED",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 12,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 65",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 65, मूल PDF पृष्ठ 12",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q066",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान जनसांख्यिकी",
+      "canonical_topic": "जनगणना 2011",
+      "canonical_subtopic": "सर्वाधिक लिंगानुपात वाला जिला",
+      "question_number": 66,
+      "question_text_hi": "जनगणना 2011 के अनुसार राजस्थान में किस जिले का लिंगानुपात सर्वाधिक था?",
+      "question_text_en": "According to Census 2011, which district of Rajasthan had the highest sex ratio?",
+      "original_question_text_en": "According to Census 2011, which district of Rajasthan had the highest sex ratio?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राजसमंद"
+        },
+        {
+          "key": "2",
+          "text": "पाली"
+        },
+        {
+          "key": "3",
+          "text": "डूंगरपुर"
+        },
+        {
+          "key": "4",
+          "text": "प्रतापगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rajsamand"
+        },
+        {
+          "key": "2",
+          "text": "Pali"
+        },
+        {
+          "key": "3",
+          "text": "Dungarpur"
+        },
+        {
+          "key": "4",
+          "text": "Pratapgarh"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — डूंगरपुर",
+      "explanation_hi": "जनगणना 2011 के जिला-स्तरीय आँकड़ों में डूंगरपुर का लिंगानुपात इन विकल्पों में सर्वाधिक था।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 66",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 66, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q067",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "राष्ट्रपति",
+      "canonical_subtopic": "राष्ट्रपति की निषेधाधिकार शक्ति",
+      "question_number": 67,
+      "question_text_hi": "भारत के राष्ट्रपति की निषेधाधिकार शक्ति के बारे में कौन-सा कथन गलत है?",
+      "question_text_en": "Which statement about the veto power of the President of India is incorrect?",
+      "original_question_text_en": "Which statement about the veto power of the President of India is incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रपति राज्यपाल द्वारा आरक्षित राज्य विधेयक पर स्वीकृति रोक सकते हैं"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रपति राज्यपाल को विधेयक पुनर्विचार हेतु लौटाने का निर्देश दे सकते हैं"
+        },
+        {
+          "key": "3",
+          "text": "राज्य विधानमंडल विधेयक राष्ट्रपति को लौटाए तो राष्ट्रपति के पास हस्ताक्षर के अलावा विकल्प नहीं रहता"
+        },
+        {
+          "key": "4",
+          "text": "राज्य विधेयक को सीधे अस्वीकृत करने की शक्ति राज्यपाल के माध्यम से राष्ट्रपति को मिलती है"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "President may withhold assent to State bills reserved by Governor"
+        },
+        {
+          "key": "2",
+          "text": "President may direct Governor to return a bill for reconsideration"
+        },
+        {
+          "key": "3",
+          "text": "If State Legislature returns the bill to the President, the latter has no option but to sign it"
+        },
+        {
+          "key": "4",
+          "text": "Power of direct disallowance is available through the Governor"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राज्य विधानमंडल विधेयक राष्ट्रपति को लौटाए तो राष्ट्रपति के पास हस्ताक्षर के अलावा विकल्प नहीं रहता",
+      "explanation_hi": "राज्य विधेयक पर राष्ट्रपति की स्वीकृति संबंधी विकल्प संवैधानिक प्रावधानों में निर्धारित हैं। कथन 3 गलत है क्योंकि राष्ट्रपति के पास केवल हस्ताक्षर करने की बाध्यता नहीं मानी जाती। विकल्प 3।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 67",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 67, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q068",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "रसायन विज्ञान",
+      "canonical_topic": "रासायनिक अभिक्रियाएँ",
+      "canonical_subtopic": "कैल्शियम ऑक्साइड और जल",
+      "question_number": 68,
+      "question_text_hi": "कैल्शियम ऑक्साइड की जल से अभिक्रिया के संबंध में कौन-सा कथन असत्य है?",
+      "question_text_en": "Which statement is incorrect when calcium oxide reacts with water?",
+      "original_question_text_en": "Which statement is incorrect when calcium oxide reacts with water?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "यह बुझा हुआ चूना बनाता है"
+        },
+        {
+          "key": "2",
+          "text": "इसमें अधिक मात्रा में ऊष्मा निकलती है"
+        },
+        {
+          "key": "3",
+          "text": "यह वियोजन अभिक्रिया का उदाहरण है"
+        },
+        {
+          "key": "4",
+          "text": "संतुलित समीकरण में कैल्शियम ऑक्साइड, जल और उत्पाद के गुणांक 1:1:1 हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "It produces slaked lime"
+        },
+        {
+          "key": "2",
+          "text": "It releases a large amount of heat"
+        },
+        {
+          "key": "3",
+          "text": "It is an example of decomposition reaction"
+        },
+        {
+          "key": "4",
+          "text": "The balanced coefficients of calcium oxide, water and product are 1:1:1"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — यह वियोजन अभिक्रिया का उदाहरण है",
+      "explanation_hi": "CaO + H₂O → Ca(OH)₂ एक संयोजन तथा ऊष्माक्षेपी अभिक्रिया है, वियोजन अभिक्रिया नहीं। इसलिए कथन 3 असत्य है।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 68",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 68, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q069",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "वन्यजीव संरक्षण",
+      "canonical_subtopic": "रामगढ़ विषधारी टाइगर रिजर्व",
+      "question_number": 69,
+      "question_text_hi": "मई 2022 में टाइगर रिजर्व बने रामगढ़ विषधारी अभयारण्य का स्थान किस जिले में है?",
+      "question_text_en": "Ramgarh Vishdhari Sanctuary, converted into a tiger reserve in May 2022, is in which district?",
+      "original_question_text_en": "Ramgarh Vishdhari Sanctuary, converted into a tiger reserve in May 2022, is in which district?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सवाई माधोपुर"
+        },
+        {
+          "key": "2",
+          "text": "करौली"
+        },
+        {
+          "key": "3",
+          "text": "बूँदी"
+        },
+        {
+          "key": "4",
+          "text": "कोटा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sawai Madhopur"
+        },
+        {
+          "key": "2",
+          "text": "Karauli"
+        },
+        {
+          "key": "3",
+          "text": "Bundi"
+        },
+        {
+          "key": "4",
+          "text": "Kota"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — बूँदी",
+      "explanation_hi": "रामगढ़ विषधारी टाइगर रिजर्व राजस्थान के बूँदी जिले में स्थित है।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 13,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 69",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 69, मूल PDF पृष्ठ 13",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q070",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "पशुपालन",
+      "canonical_topic": "भेड़ पालन",
+      "canonical_subtopic": "20वीं पशुधन गणना में भेड़ों की संख्या",
+      "question_number": 70,
+      "question_text_hi": "राजस्थान की 20वीं पशुधन गणना 2019 के अनुसार सर्वाधिक भेड़ें किस जिले में पाई गईं?",
+      "question_text_en": "According to Rajasthan's 20th Livestock Census 2019, in which district were maximum sheep found?",
+      "original_question_text_en": "According to Rajasthan's 20th Livestock Census 2019, in which district were maximum sheep found?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अलवर"
+        },
+        {
+          "key": "2",
+          "text": "बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "4",
+          "text": "गंगानगर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Alwar"
+        },
+        {
+          "key": "2",
+          "text": "Barmer"
+        },
+        {
+          "key": "3",
+          "text": "Bikaner"
+        },
+        {
+          "key": "4",
+          "text": "Ganganagar"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बाड़मेर",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 2 (बाड़मेर) बताती है। जिला-वार पशुधन तालिका से स्वतंत्र तथ्य-जाँच आवश्यक है।",
+      "answer_review_flag": "OFFICIAL_KEY_OPTION_2; DISTRICT_LIVESTOCK_DATA_REVIEW_REQUIRED",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 14,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 70",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 70, मूल PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=14",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q072",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान अर्थव्यवस्था",
+      "canonical_topic": "उद्योग",
+      "canonical_subtopic": "उद्योगों एवं स्थानों का मिलान",
+      "question_number": 72,
+      "question_text_hi": "लेयलैंड ट्रक फैक्ट्री, इंस्ट्रूमेंटेशन लिमिटेड, स्टेट टेनरीज लिमिटेड और राजस्थान एक्सप्लोसिव्स एंड केमिकल्स लिमिटेड का स्थानों से मिलान कीजिए।",
+      "question_text_en": "Match the industries: Leyland Truck Factory, Instrumentation Ltd., State Tanneries Ltd. and Rajasthan Explosives & Chemicals Ltd. with their locations.",
+      "original_question_text_en": "Match the industries: Leyland Truck Factory, Instrumentation Ltd., State Tanneries Ltd. and Rajasthan Explosives & Chemicals Ltd. with their locations.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ii, iii, iv, i"
+        },
+        {
+          "key": "2",
+          "text": "iii, ii, i, iv"
+        },
+        {
+          "key": "3",
+          "text": "i, ii, iii, iv"
+        },
+        {
+          "key": "4",
+          "text": "ii, iii, i, iv"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "ii, iii, iv, i"
+        },
+        {
+          "key": "2",
+          "text": "iii, ii, i, iv"
+        },
+        {
+          "key": "3",
+          "text": "i, ii, iii, iv"
+        },
+        {
+          "key": "4",
+          "text": "ii, iii, i, iv"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ii, iii, i, iv",
+      "explanation_hi": "लेयलैंड ट्रक फैक्ट्री—अलवर (ii), इंस्ट्रूमेंटेशन लिमिटेड—कोटा (iii), स्टेट टेनरीज—टोंक (i), राजस्थान एक्सप्लोसिव्स—धौलपुर (iv)। सही क्रम ii, iii, i, iv है, विकल्प 4।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 14,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 72",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 72, मूल PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=14",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q073",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शैक्षिक नेतृत्व",
+      "canonical_subtopic": "लोकतांत्रिक नेतृत्व की विशेषताएँ",
+      "question_number": 73,
+      "question_text_hi": "निम्नलिखित में से कौन लोकतांत्रिक नेतृत्व की विशेषता नहीं है?",
+      "question_text_en": "Which is not a characteristic of democratic leadership?",
+      "original_question_text_en": "Which is not a characteristic of democratic leadership?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "परोपकारी उद्देश्य तथा बिना पुरस्कार की अपेक्षा कार्य"
+        },
+        {
+          "key": "2",
+          "text": "अन्य व्यक्तियों का कल्याण मुख्य लक्ष्य"
+        },
+        {
+          "key": "3",
+          "text": "नेता समूह के कर्ता/प्रतिनिधि के बजाय मालिक के रूप में कार्य करता है"
+        },
+        {
+          "key": "4",
+          "text": "अप्रत्यक्ष सुझाव और उदाहरण से निर्णय लागू करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Altruistic motive and work without reward"
+        },
+        {
+          "key": "2",
+          "text": "Welfare of others is its main goal"
+        },
+        {
+          "key": "3",
+          "text": "Leader serves as master rather than agent of the group"
+        },
+        {
+          "key": "4",
+          "text": "Decisions through indirect suggestion and example"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — नेता समूह के कर्ता/प्रतिनिधि के बजाय मालिक के रूप में कार्य करता है",
+      "explanation_hi": "लोकतांत्रिक नेता समूह का सहभागी/प्रतिनिधि होता है, मालिक नहीं। इसलिए विकल्प 3 लोकतांत्रिक नेतृत्व की विशेषता नहीं है।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 14,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 73",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 73, मूल PDF पृष्ठ 14",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=14",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q074",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "शिक्षा एवं शिक्षाशास्त्र",
+      "canonical_topic": "शिक्षा का अधिकार अधिनियम",
+      "canonical_subtopic": "प्रारंभिक शिक्षा का पाठ्यक्रम एवं मूल्यांकन",
+      "question_number": 74,
+      "question_text_hi": "RTE अधिनियम की धारा 29(1) के अंतर्गत प्रारंभिक शिक्षा के पाठ्यक्रम और मूल्यांकन प्रक्रिया निर्धारित करने हेतु केंद्र सरकार ने किस संस्था को अधिकृत किया?",
+      "question_text_en": "Under Section 29(1) of the RTE Act, which institute was authorized by the Central Government to lay down curriculum and evaluation procedure for elementary education?",
+      "original_question_text_en": "Under Section 29(1) of the RTE Act, which institute was authorized by the Central Government to lay down curriculum and evaluation procedure for elementary education?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "NCTE"
+        },
+        {
+          "key": "2",
+          "text": "NCERT"
+        },
+        {
+          "key": "3",
+          "text": "NIEPA"
+        },
+        {
+          "key": "4",
+          "text": "NIOS"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "NCTE"
+        },
+        {
+          "key": "2",
+          "text": "NCERT"
+        },
+        {
+          "key": "3",
+          "text": "NIEPA"
+        },
+        {
+          "key": "4",
+          "text": "NIOS"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — NCERT",
+      "explanation_hi": "प्रारंभिक शिक्षा के पाठ्यक्रम और मूल्यांकन प्रविधि के लिए केंद्र सरकार द्वारा NCERT को अकादमिक प्राधिकारी के रूप में अधिकृत किया गया था। विकल्प 2।",
+      "answer_review_flag": "",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 15,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 74",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 74, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=15",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-43-Q075",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "लोकसभा",
+      "canonical_subtopic": "लोकसभा की संरचना",
+      "question_number": 75,
+      "question_text_hi": "लोकसभा की संरचना के बारे में दिए गए कथनों में से कौन-से सही हैं?",
+      "question_text_en": "Which statements about the composition of the House of the People are true?",
+      "original_question_text_en": "Which statements about the composition of the House of the People are true?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल A सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल B और C सही हैं"
+        },
+        {
+          "key": "3",
+          "text": "केवल A और C सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "केवल A और D सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only A is true"
+        },
+        {
+          "key": "2",
+          "text": "Only B and C are true"
+        },
+        {
+          "key": "3",
+          "text": "Only A and C are true"
+        },
+        {
+          "key": "4",
+          "text": "Only A and D are true"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — केवल A और C सही हैं",
+      "explanation_hi": "RPSC अंतिम कुंजी विकल्प 3 (केवल A और C) बताती है। प्रश्न में पुरानी संवैधानिक सदस्य-संख्या और आरक्षित सीटों के आँकड़े हैं; इसे वर्तमान तथ्यों से न मिलाकर परीक्षा-समय के संदर्भ में रखा गया है।",
+      "answer_review_flag": "HISTORICAL_CONSTITUTIONAL_COMPOSITION; FACT_CHECK_CONTEXT_REQUIRED",
+      "exam_name": "School Lecturer (School Education) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-15",
+      "paper_name": "General Awareness & General Studies (Group-B)",
+      "paper_code": "OB",
+      "booklet_code": "LS-22",
+      "language": "Hindi and English",
+      "source_sha256": "da4b29ced6dce25fcb5f9c6eb6784b0dcfda8e080fc43ce75881518cde6e54ed",
+      "answer_key_label": "RPSC Official Final Answer Key issued 29-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-29",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Original source PDF page image visually inspected; English/Hindi question and four options reconciled; official RPSC final-key option recorded; independent review pending.",
+      "transcription_status": "SOURCE_PAGE_IMAGE_VISUALLY_INSPECTED; FOUR_OPTIONS_RECONCILED",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_MATCHED; INDEPENDENT_EXPLANATION_AND_TOPIC_REVIEW_PENDING",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "pdf_page": 15,
+      "source_label": "SR-43 | School Lecturer 2022 Group-B — प्रश्न 75",
+      "source_reference": "SR-43 — School Lecturer 2022 Group-B General Awareness & General Studies, प्रश्न 75, मूल PDF पृष्ठ 15",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf#page=15",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR43",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/DEFE8E8C-4B74-4D90-B817-B20E9F94B1EC.pdf"
+      ]
+    }
+  ]
+}
