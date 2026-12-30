@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-30",
-  "description": "SR-44 Group-C Q51-Q75. Source pages 10-15 visually inspected; Q58 deleted by official key. All remaining 24 questions have Hindi answers/explanations as drafts. Disputed or time-sensitive claims carry review flags; all remain offline NEEDS_REVIEW.",
+  "description": "SR-44 Group-C Q51-Q75. Source pages 10-15 visually inspected; Q58 deleted by official key. All remaining 24 questions have Hindi answers/explanations as drafts. Disputed or time-sensitive claims carry review flags; all remain offline NEEDS_REVIEW. Q66 key option corrected to official answer-key option 2 on recheck.",
   "candidate_count": 24,
   "source_question_count": 75,
   "exam_total_question_count": 75,
@@ -981,10 +981,10 @@
         }
       ],
       "options_en": [],
-      "model_key_option_number": 3,
-      "answer_in_hindi": "विकल्प 3 — Tata Hydro Electric Power Company",
-      "explanation_hi": "RPSC की अंतिम कुंजी विकल्प 3 बताती है। समझौते के संस्थागत नाम/परियोजना का स्वतंत्र मूल स्रोत सत्यापन आवश्यक है।",
-      "answer_review_flag": "HISTORICAL/POLICY/FACT REVIEW REQUIRED",
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — Tehri Hydro Development Corporation",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी विकल्प 2 बताती है: टिहरी हाइड्रो डेवलपमेंट कॉर्पोरेशन (THDC)। समझौते/परियोजना के संस्थागत विवरण की स्वतंत्र प्राथमिक-स्रोत पुष्टि समीक्षा में शेष है।",
+      "answer_review_flag": "OFFICIAL_KEY_OPTION_2; MOU_PARTNER_NAME_PRIMARY_SOURCE_REVIEW_REQUIRED",
       "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
       "exam_year": 2022,
       "exam_date": "2022-10-17",
