@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-45 source-attributed candidates with Hindi answers and explanations; RPSC final-key option match; visual QA and independent review pending.",
+  "candidate_count": 5,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    68,
+    71
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-45",
+    "path": "docs/sources/45.%20gk.pdf",
+    "sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+    "exam_date": "2022-10-20",
+    "paper_name": "General Studies - Coach (Group-D), Paper-I",
+    "paper_code": "OD (cover OCR; visual confirmation pending)",
+    "booklet_code": "Not confirmed",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+    "final_key_published": "RPSC Official Final Answer Key issued 13-02-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q052",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान सामान्य ज्ञान",
+      "canonical_topic": "सौर ऊर्जा एवं सरकारी योजनाएँ",
+      "canonical_subtopic": "प्रथम फार्म आधारित कुसुम सौर ऊर्जा परियोजना",
+      "question_number": 52,
+      "question_text_hi": "देश की प्रथम फार्म आधारित कुसुम सौर ऊर्जा परियोजना कहाँ स्थापित की गई?",
+      "question_text_en": "Where was the country's first farm-based Kusum Solar Power Project established?",
+      "original_question_text_en": "Where was the country's first farm-based Kusum Solar Power Project established?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "2",
+          "text": "बाड़मेर"
+        },
+        {
+          "key": "3",
+          "text": "जैसलमेर"
+        },
+        {
+          "key": "4",
+          "text": "जयपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "2",
+          "text": "Barmer"
+        },
+        {
+          "key": "3",
+          "text": "Jaisalmer"
+        },
+        {
+          "key": "4",
+          "text": "Jaipur"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — जयपुर",
+      "explanation_hi": "प्रश्न में संदर्भित प्रथम फार्म आधारित कुसुम सौर ऊर्जा परियोजना राजस्थान के जयपुर जिले के कोटपूतली क्षेत्र में स्थापित की गई थी। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with RPSC official final key. Original page image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 52",
+      "source_reference": "SR-45 original question paper, प्रश्न 52, PDF पृष्ठ 11; OCR and published text cross-check; image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q053",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय सामान्य ज्ञान",
+      "canonical_topic": "अंतरिक्ष एवं विज्ञान संस्थान",
+      "canonical_subtopic": "इसरो के अध्यक्ष (2022)",
+      "question_number": 53,
+      "question_text_hi": "वर्ष 2022 में इसरो के नए अध्यक्ष के रूप में किसे नियुक्त किया गया था?",
+      "question_text_en": "Who was appointed as the new Chairman of ISRO in 2022?",
+      "original_question_text_en": "Who was appointed as the new Chairman of ISRO in 2022?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "के. सिवन"
+        },
+        {
+          "key": "2",
+          "text": "एस. सोमनाथ"
+        },
+        {
+          "key": "3",
+          "text": "तपन मिश्रा"
+        },
+        {
+          "key": "4",
+          "text": "जी. माधवन नायर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "K. Sivan"
+        },
+        {
+          "key": "2",
+          "text": "S. Somnath"
+        },
+        {
+          "key": "3",
+          "text": "Tapan Mishra"
+        },
+        {
+          "key": "4",
+          "text": "G. Madhavan Nair"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — एस. सोमनाथ",
+      "explanation_hi": "एस. सोमनाथ ने जनवरी 2022 में इसरो के अध्यक्ष का पदभार संभाला। वे के. सिवन के उत्तराधिकारी बने। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with RPSC official final key. Original page image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 53",
+      "source_reference": "SR-45 original question paper, प्रश्न 53, PDF पृष्ठ 11; OCR and published text cross-check; image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q054",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "विश्व सामान्य ज्ञान",
+      "canonical_topic": "अंतरराष्ट्रीय सम्मेलन",
+      "canonical_subtopic": "सतत विकास पर विश्व शिखर सम्मेलन (2002)",
+      "question_number": 54,
+      "question_text_hi": "दक्षिण अफ्रीका के जोहान्सबर्ग में सतत विकास पर विश्व शिखर सम्मेलन किस वर्ष आयोजित हुआ था?",
+      "question_text_en": "In which year was the World Summit on Sustainable Development held in Johannesburg, South Africa?",
+      "original_question_text_en": "In which year was the World Summit on Sustainable Development held in Johannesburg, South Africa?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "2022"
+        },
+        {
+          "key": "2",
+          "text": "2002"
+        },
+        {
+          "key": "3",
+          "text": "2001"
+        },
+        {
+          "key": "4",
+          "text": "2020"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "2022"
+        },
+        {
+          "key": "2",
+          "text": "2002"
+        },
+        {
+          "key": "3",
+          "text": "2001"
+        },
+        {
+          "key": "4",
+          "text": "2020"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 2002",
+      "explanation_hi": "जोहान्सबर्ग में सतत विकास पर विश्व शिखर सम्मेलन (World Summit on Sustainable Development), जिसे Rio+10 भी कहा जाता है, वर्ष 2002 में आयोजित हुआ था। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with RPSC official final key. Original page image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 54",
+      "source_reference": "SR-45 original question paper, प्रश्न 54, PDF पृष्ठ 11; OCR and published text cross-check; image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q055",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "सामान्य विज्ञान",
+      "canonical_topic": "रसायन विज्ञान",
+      "canonical_subtopic": "विस्थापन अभिक्रिया",
+      "question_number": 55,
+      "question_text_hi": "Pb(s) + CuCl₂(aq) → PbCl₂(aq) + Cu(s) अभिक्रिया किस प्रकार की है?",
+      "question_text_en": "The reaction Pb(s) + CuCl₂(aq) → PbCl₂(aq) + Cu(s) is an example of which type of reaction?",
+      "original_question_text_en": "The reaction Pb(s) + CuCl₂(aq) → PbCl₂(aq) + Cu(s) is an example of which type of reaction?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "द्विविस्थापन अभिक्रिया"
+        },
+        {
+          "key": "2",
+          "text": "विस्थापन अभिक्रिया"
+        },
+        {
+          "key": "3",
+          "text": "वियोजन (अपघटन) अभिक्रिया"
+        },
+        {
+          "key": "4",
+          "text": "संयोजन अभिक्रिया"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Double displacement reaction"
+        },
+        {
+          "key": "2",
+          "text": "Displacement reaction"
+        },
+        {
+          "key": "3",
+          "text": "Decomposition reaction"
+        },
+        {
+          "key": "4",
+          "text": "Combination reaction"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — विस्थापन अभिक्रिया",
+      "explanation_hi": "सीसा (Pb), ताँबे (Cu) से अधिक क्रियाशील है। इसलिए यह कॉपर क्लोराइड से ताँबे को विस्थापित कर लेता है और लेड क्लोराइड बनता है। एक तत्व दूसरे तत्व को उसके यौगिक से हटाता है, इसलिए यह विस्थापन अभिक्रिया है। विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with RPSC official final key. Original page image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 55",
+      "source_reference": "SR-45 original question paper, प्रश्न 55, PDF पृष्ठ 11; OCR and published text cross-check; image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q056",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान के दुर्ग",
+      "canonical_subtopic": "तारागढ़ दुर्ग का स्थान",
+      "question_number": 56,
+      "question_text_hi": "तारागढ़ दुर्ग कहाँ स्थित है?",
+      "question_text_en": "Taragarh Fort is located in which city?",
+      "original_question_text_en": "Taragarh Fort is located in which city?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजमेर"
+        },
+        {
+          "key": "2",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "3",
+          "text": "सवाई माधोपुर"
+        },
+        {
+          "key": "4",
+          "text": "झालावाड़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ajmer"
+        },
+        {
+          "key": "2",
+          "text": "Bikaner"
+        },
+        {
+          "key": "3",
+          "text": "Sawai Madhopur"
+        },
+        {
+          "key": "4",
+          "text": "Jhalawar"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — अजमेर",
+      "explanation_hi": "प्रश्न के विकल्पों में दिया गया तारागढ़ (अजयमेरु) दुर्ग अजमेर में स्थित है। बूंदी में भी तारागढ़ नाम का प्रसिद्ध दुर्ग है, पर वह विकल्पों में नहीं है। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with RPSC official final key. Original page image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 56",
+      "source_reference": "SR-45 original question paper, प्रश्न 56, PDF पृष्ठ 11; OCR and published text cross-check; image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    }
+  ]
+}
