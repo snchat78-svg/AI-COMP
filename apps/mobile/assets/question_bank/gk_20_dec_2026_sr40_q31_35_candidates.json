@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-40 review candidates with official final-key option match and Hindi explanation draft; NEEDS_REVIEW pending visual and independent review.",
+  "candidate_count": 5,
+  "source_question_count": 150,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    6,
+    85
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-40",
+    "path": "docs/sources/40%20gk.pdf",
+    "sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+    "exam_date": "2023-01-28",
+    "paper_name": "Paper-I General Studies",
+    "paper_code": "II (cover OCR; visual confirmation pending)",
+    "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+    "final_key_published": "RPSC Official Final Answer Key issued 10-01-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q031",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भूगोल",
+      "canonical_topic": "विश्व का परिवहन एवं व्यापार",
+      "canonical_subtopic": "उत्तरी प्रशांत महासागरीय मार्ग",
+      "question_number": 31,
+      "question_text_hi": "निम्नलिखित में से कौनसे दो बंदरगाह उत्तरी प्रशांत महासागरीय मार्ग से जुड़े हुए हैं?",
+      "question_text_en": "Which two ports are connected with the North Pacific Ocean Route?",
+      "original_question_text_en": "Which two ports are connected with the North Pacific Ocean Route?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हैलिफैक्स तथा लंदन"
+        },
+        {
+          "key": "2",
+          "text": "मोंटेवीडियो तथा लिस्बन"
+        },
+        {
+          "key": "3",
+          "text": "सैन फ्रांसिस्को तथा कोबे"
+        },
+        {
+          "key": "4",
+          "text": "न्यूयॉर्क तथा लुआंडा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Halifax and London"
+        },
+        {
+          "key": "2",
+          "text": "Montevideo and Lisbon"
+        },
+        {
+          "key": "3",
+          "text": "San Francisco and Kobe"
+        },
+        {
+          "key": "4",
+          "text": "New York and Luanda"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — सैन फ्रांसिस्को तथा कोबे",
+      "explanation_hi": "उत्तरी प्रशांत महासागरीय मार्ग उत्तरी अमेरिका के पश्चिमी तट के बंदरगाहों को पूर्वी एशिया के बंदरगाहों से जोड़ता है। सैन फ्रांसिस्को (अमेरिका) और कोबे (जापान) इस मार्ग के प्रमुख बंदरगाह हैं। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options checked against repository OCR and published question text; selected option reconciled to RPSC official final answer key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 31",
+      "source_reference": "SR-40 original question paper, प्रश्न 31, PDF पृष्ठ 10; OCR and published text cross-check; page-image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q032",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय सामान्य ज्ञान",
+      "canonical_topic": "विश्व की प्रमुख कम्पनियाँ",
+      "canonical_subtopic": "जनरल मोटर्स का मुख्यालय",
+      "question_number": 32,
+      "question_text_hi": "विश्व प्रसिद्ध वाहन निर्माता कंपनी जनरल मोटर्स (GM) का मुख्यालय किस शहर में स्थित है?",
+      "question_text_en": "Identify the city which is headquarters of the world-famous automobile manufacturer General Motors (GM).",
+      "original_question_text_en": "Identify the city which is headquarters of the world-famous automobile manufacturer General Motors (GM).",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "न्यूयॉर्क"
+        },
+        {
+          "key": "2",
+          "text": "पिट्सबर्ग"
+        },
+        {
+          "key": "3",
+          "text": "डेट्रॉयट"
+        },
+        {
+          "key": "4",
+          "text": "बोस्टन"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "New York"
+        },
+        {
+          "key": "2",
+          "text": "Pittsburgh"
+        },
+        {
+          "key": "3",
+          "text": "Detroit"
+        },
+        {
+          "key": "4",
+          "text": "Boston"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — डेट्रॉयट",
+      "explanation_hi": "जनरल मोटर्स का मुख्यालय अमेरिका के मिशिगन राज्य के डेट्रॉयट शहर में स्थित है। डेट्रॉयट को अमेरिकी मोटर उद्योग का प्रमुख केन्द्र माना जाता है। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options checked against repository OCR and published question text; selected option reconciled to RPSC official final answer key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 32",
+      "source_reference": "SR-40 original question paper, प्रश्न 32, PDF पृष्ठ 10; OCR and published text cross-check; page-image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q033",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भूगोल",
+      "canonical_topic": "हिमालय का प्रादेशिक विभाजन",
+      "canonical_subtopic": "धौलाधार श्रेणी",
+      "question_number": 33,
+      "question_text_hi": "धौलाधार पर्वत श्रेणी किस हिमालयी विभाग में स्थित है?",
+      "question_text_en": "The Dhauladhar Range lies in which division of the Himalaya?",
+      "original_question_text_en": "The Dhauladhar Range lies in which division of the Himalaya?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "शिवालिक हिमालय"
+        },
+        {
+          "key": "2",
+          "text": "पूर्वांचल हिमालय"
+        },
+        {
+          "key": "3",
+          "text": "वृहद हिमालय"
+        },
+        {
+          "key": "4",
+          "text": "लघु हिमालय"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Shivalik Himalaya"
+        },
+        {
+          "key": "2",
+          "text": "Purvanchal Himalaya"
+        },
+        {
+          "key": "3",
+          "text": "Greater Himalaya"
+        },
+        {
+          "key": "4",
+          "text": "Lesser Himalaya"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लघु हिमालय",
+      "explanation_hi": "धौलाधार श्रेणी हिमाचल प्रदेश में धर्मशाला के निकट स्थित है और मध्य/लघु हिमालय का भाग है। शिवालिक बाहरी निम्न श्रेणी है, जबकि वृहद हिमालय इससे उत्तर में ऊँची श्रेणी है। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options checked against repository OCR and published question text; selected option reconciled to RPSC official final answer key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 33",
+      "source_reference": "SR-40 original question paper, प्रश्न 33, PDF पृष्ठ 10; OCR and published text cross-check; page-image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q034",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भूगोल",
+      "canonical_topic": "भारत के खनिज संसाधन",
+      "canonical_subtopic": "कोरापुट की खदान",
+      "question_number": 34,
+      "question_text_hi": "ओडिशा में स्थित कोरापुट की खदान किस खनिज के लिए प्रसिद्ध है?",
+      "question_text_en": "The Koraput mine located in Odisha is famous for which mineral?",
+      "original_question_text_en": "The Koraput mine located in Odisha is famous for which mineral?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लौह-अयस्क"
+        },
+        {
+          "key": "2",
+          "text": "बॉक्साइट"
+        },
+        {
+          "key": "3",
+          "text": "ताँबा"
+        },
+        {
+          "key": "4",
+          "text": "जस्ता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Iron ore"
+        },
+        {
+          "key": "2",
+          "text": "Bauxite"
+        },
+        {
+          "key": "3",
+          "text": "Copper"
+        },
+        {
+          "key": "4",
+          "text": "Zinc"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — बॉक्साइट",
+      "explanation_hi": "ओडिशा के कोरापुट जिले की पंचपटमाली पहाड़ियों में बॉक्साइट के विशाल निक्षेप हैं। बॉक्साइट एल्युमिनियम का प्रमुख अयस्क है। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options checked against repository OCR and published question text; selected option reconciled to RPSC official final answer key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 34",
+      "source_reference": "SR-40 original question paper, प्रश्न 34, PDF पृष्ठ 10; OCR and published text cross-check; page-image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q035",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भूगोल",
+      "canonical_topic": "भारत के राष्ट्रीय जलमार्ग",
+      "canonical_subtopic": "जुआरी नदी का राष्ट्रीय जलमार्ग",
+      "question_number": 35,
+      "question_text_hi": "गोवा राज्य की जुआरी नदी में कौनसा राष्ट्रीय जलमार्ग स्थित है?",
+      "question_text_en": "Which National Waterway is located in the Zuari River of Goa?",
+      "original_question_text_en": "Which National Waterway is located in the Zuari River of Goa?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "राष्ट्रीय जलमार्ग 10"
+        },
+        {
+          "key": "2",
+          "text": "राष्ट्रीय जलमार्ग 91"
+        },
+        {
+          "key": "3",
+          "text": "राष्ट्रीय जलमार्ग 100"
+        },
+        {
+          "key": "4",
+          "text": "राष्ट्रीय जलमार्ग 111"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "National Waterway 10"
+        },
+        {
+          "key": "2",
+          "text": "National Waterway 91"
+        },
+        {
+          "key": "3",
+          "text": "National Waterway 100"
+        },
+        {
+          "key": "4",
+          "text": "National Waterway 111"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — राष्ट्रीय जलमार्ग 111",
+      "explanation_hi": "जुआरी नदी का जलमार्ग राष्ट्रीय जलमार्ग 111 (NW-111) है। यह गोवा राज्य में स्थित है। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options checked against repository OCR and published question text; selected option reconciled to RPSC official final answer key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 10,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 35",
+      "source_reference": "SR-40 original question paper, प्रश्न 35, PDF पृष्ठ 10; OCR and published text cross-check; page-image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=10",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    }
+  ]
+}

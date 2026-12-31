@@ -1,3 +1,14 @@
+## 2026-12-31 — SR-40/SR-45 fourth intake tranche
+
+- Added 10 more review-only candidates: SR-40 Q31–Q35 (5; source PDF p.10) and SR-45 Q47–Q51 (5; source PDF p.10). Cumulative loader candidates for the two papers: SR-40 34, SR-45 50, combined 84.
+- Question stems/options were cross-checked with the source PDF OCR and published question text; each selected option matches the official RPSC final key. Official deleted Qs remain excluded (SR-40 Q6/Q85; SR-45 Q68/Q71); SR-45 Q28 stays deferred due diagram/key disagreement.
+- Registered assets in pubspec and offline loader; added exact-range regression tests; aggregate bundle assertions updated to 3,865 candidates and 662 pending local topic mappings. All rows remain NEEDS_REVIEW, candidate-only, concept mapping pending and live_database_write=false.
+- Original scan page-image visual QA and independent review have not happened. These rows are not yet in the verified learner Previous Exam API. Current commit still needs exact-HEAD tests, Dart analysis, release APK build/verification/upload.
+
+**NEXT EXACT ACTION:** verify exact-head CI for this tranche, then continue contiguous SR-40 Q36 onward and SR-45 Q52 onward, keeping Q28 deferred.
+
+---
+
 ## 2026-12-31 — SR-40/SR-45 third intake tranche
 
 - Added 17 question candidates: SR-40 Q20–Q30 (11; original PDF pp.7–9) and SR-45 Q41–Q46 (6; original PDF p.9). Cumulative local loader candidates: SR-40 29, SR-45 45, combined 74.

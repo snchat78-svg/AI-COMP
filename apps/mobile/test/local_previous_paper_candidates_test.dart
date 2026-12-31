@@ -8,14 +8,14 @@ void main() {
   // Bundled candidates are immutable; reuse the parsed cache across tests.
   // Resetting after every test re-parses the full 3,488-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3855 review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 3865 review-only MCQs', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3855));
+    expect(items, hasLength(3865));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(3815));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
-    expect(localOnlyMappings, hasLength(652));
+    expect(localOnlyMappings, hasLength(662));
     expect(
       localOnlyMappings.every((item) =>
           item.canonicalMappingStatus.contains('SUBTOPIC_REVIEW_PENDING') &&
@@ -6358,6 +6358,44 @@ void main() {
       expect(item.answerInHindi, 'विकल्प ${item.modelKeyOptionNumber} — ${item.modelKeyOptionText}');
       expect(item.explanationHindi, isNotEmpty);
       expect(item.pdfPage, 9);
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-13');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
+  test('SR-40 Q31-Q35 load five official-key Hindi review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-40-Q') && item.questionNumber >= 31 && item.questionNumber <= 35).toList();
+    expect(rows, hasLength(5));
+    expect(rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(5, (i) => i + 31)));
+    for (final item in rows) {
+      expect(item.canonicalMappingStatus, 'SUBTOPIC_REVIEW_PENDING_SR40');
+      expect(item.topicLookupId, startsWith('local-review:'));
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.answerInHindi, 'विकल्प ${item.modelKeyOptionNumber} — ${item.modelKeyOptionText}');
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, 10);
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-01-10');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
+  test('SR-45 Q47-Q51 load five official-key Hindi review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-45-Q') && item.questionNumber >= 47 && item.questionNumber <= 51).toList();
+    expect(rows, hasLength(5));
+    expect(rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(5, (i) => i + 47)));
+    for (final item in rows) {
+      expect(item.canonicalMappingStatus, 'SUBTOPIC_REVIEW_PENDING_SR45');
+      expect(item.topicLookupId, startsWith('local-review:'));
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.answerInHindi, 'विकल्प ${item.modelKeyOptionNumber} — ${item.modelKeyOptionText}');
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, 10);
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-13');
       expect(item.reviewStatus, 'NEEDS_REVIEW');
       expect(item.liveDatabaseWrite, isFalse);
