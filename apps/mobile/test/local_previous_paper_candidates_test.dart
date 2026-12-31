@@ -6237,6 +6237,53 @@ void main() {
 
 
 
+  test('SR-45 Q1-Q27 and Q29-Q30 load 29 official-key Hindi review candidates; Q28 is deferred', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-45-Q')).toList();
+    expect(rows, hasLength(29));
+    expect(rows.map((item) => item.questionNumber).toSet(), <int>{...List<int>.generate(27, (i) => i + 1), 29, 30});
+    for (final item in rows) {
+      expect(item.conceptId, isEmpty);
+      expect(item.canonicalMappingStatus, 'SUBTOPIC_REVIEW_PENDING_SR45');
+      expect(item.topicLookupId, startsWith('local-review:'));
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((o) => o.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.modelKeyOptionNumber, inInclusiveRange(1, 4));
+      expect(item.answerInHindi, 'विकल्प ${item.modelKeyOptionNumber} — ${item.modelKeyOptionText}');
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page='));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-13');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
+  test('SR-40 Q1-Q5 load five official-key Hindi review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-40-Q')).toList();
+    expect(rows, hasLength(5));
+    expect(rows.map((item) => item.questionNumber).toSet(), <int>{1, 2, 3, 4, 5});
+    for (final item in rows) {
+      expect(item.canonicalMappingStatus, 'SUBTOPIC_REVIEW_PENDING_SR40');
+      expect(item.topicLookupId, startsWith('local-review:'));
+      expect(item.questionTextHindi, isNotEmpty);
+      expect(item.optionsHindi, hasLength(4));
+      expect(item.optionsHindi.every((o) => o.text.isNotEmpty), isTrue);
+      expect(item.optionsEnglish, hasLength(4));
+      expect(item.answerInHindi, 'विकल्प ${item.modelKeyOptionNumber} — ${item.modelKeyOptionText}');
+      expect(item.explanationHindi, isNotEmpty);
+      expect(item.pdfPage, 2);
+      expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=2'));
+      expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-01-10');
+      expect(item.reviewStatus, 'NEEDS_REVIEW');
+      expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+      expect(item.liveDatabaseWrite, isFalse);
+    }
+  });
+
   test('SR-41 to SR-44 load all 289 Hindi official-final-key local review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     const counts = <String, int>{'SR-41': 74, 'SR-42': 72, 'SR-43': 70, 'SR-44': 73};

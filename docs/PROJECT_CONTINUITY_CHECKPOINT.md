@@ -1,3 +1,15 @@
+## 2026-12-31 — SR-40/SR-45 first source-question intake tranche
+
+- At main HEAD 607c9ca187303b280fb38eeff45827000190f417, added 34 candidate records to the existing offline local Previous Paper review loader: SR-45 Q1–Q27 and Q29–Q30 (29 records; Q28 deferred because its Venn-diagram image cannot be reliably reconstructed from OCR and the available transcription conflicts with the official key); SR-40 Q1–Q5 (5 records). SR-40 Q6 and Q85 are official-key deletions; SR-45 Q68 and Q71 are official-key deletions. The other questions are not represented as complete papers yet.
+- Each record has Hindi stem, four Hindi options, English stem/options, selected option, Hindi answer and explanation, original paper URL/page, source file SHA-256, RPSC final-key URL/status, topic/subtopic labels, and an explicitly pending canonical-mapping status. The existing local loader groups pending mappings; no concept IDs were assigned. All stay NEEDS_REVIEW, candidate-only and live_database_write=false.
+- SR-45 source PDF SHA-256: 7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995; key issued 2024-02-13. SR-40 source PDF SHA-256: 5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e; key issued 2024-01-10. OCR manifests mark every source page for original-image visual review; this intake records that blocker and does not claim image QA.
+- Added the two JSON assets to `pubspec.yaml`, registered them in the offline loader, and added focused regression tests. No server DB writes, migrations, or candidate promotion.
+- The parent SR-1 field repair commit `607c9ca` had Backend tests success and Dart analysis success, while its release APK build was still in progress when this content batch was prepared. This content commit must be treated as provisional until its own exact-HEAD Flutter analysis, release APK, APK verification/upload, and mobile tests complete successfully.
+
+**NEXT EXACT ACTION:** verify exact-HEAD CI for this 34-record integration; if any Flutter tests fail, fix the relevant schema/content mismatch before extending extraction into the remaining SR-40 and SR-45 question numbers.
+
+---
+
 ## 2026-12-31 — SR-1 Q61–Q70 answer/explanation field repair
 
 - Start-of-work `main` was revalidated at 4f6fe8e8fafa55d92880ac00b6b465bfa7de1689; no branch or PR was created.

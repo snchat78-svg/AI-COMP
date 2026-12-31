@@ -1,0 +1,2422 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-45 initial offline review intake: 29 source-attributed bilingual MCQs with Hindi answer and explanation. Candidate-only, NEEDS_REVIEW; original scanned page visual QA and independent reviewer mapping remain pending.",
+  "candidate_count": 29,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30
+  ],
+  "deferred_question_numbers": [
+    28
+  ],
+  "excluded_question_numbers": [
+    68,
+    71
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-45",
+    "path": "docs/sources/45.%20gk.pdf",
+    "file_name": "45. gk.pdf",
+    "sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+    "exam_date": "2022-10-20",
+    "paper_name": "General Studies - Coach (Group-D), Paper-I",
+    "paper_code": "OD (cover OCR; visual confirmation pending)",
+    "booklet_code": "Not confirmed",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+    "final_key_published": "RPSC Official Final Answer Key issued 13-02-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "transcription_crosscheck": "PUBLISHED_QUESTION_TRANSCRIPTION_CROSSCHECKED; FINAL_KEY_OPTION_NUMBERS_MATCHED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q001",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "मुगलकालीन स्थापत्य",
+      "canonical_subtopic": "दोहरा गुम्बद निर्माण शैली",
+      "question_number": 1,
+      "question_text_hi": "मुगलकालीन किस इमारत में पहली बार दोहरे गुम्बद के निर्माण की शैली देखने को मिलती है?",
+      "question_text_en": "In which building of the Mughal period was the style of double-dome construction first seen?",
+      "original_question_text_en": "In which building of the Mughal period was the style of double-dome construction first seen?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सहसराम का मकबरा"
+        },
+        {
+          "key": "2",
+          "text": "एतमादुद्दौला का मकबरा"
+        },
+        {
+          "key": "3",
+          "text": "मोती मस्जिद"
+        },
+        {
+          "key": "4",
+          "text": "हुमायूँ का मकबरा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Tomb of Sahasram"
+        },
+        {
+          "key": "2",
+          "text": "Tomb of Itmad-ud-Daulah"
+        },
+        {
+          "key": "3",
+          "text": "Moti Masjid"
+        },
+        {
+          "key": "4",
+          "text": "Tomb of Humayun"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — हुमायूँ का मकबरा",
+      "explanation_hi": "मुगलकाल में दोहरे गुम्बद का प्रारम्भिक प्रमुख उदाहरण दिल्ली का हुमायूँ का मकबरा माना जाता है। दोहरे गुम्बद में बाहरी और भीतरी गुम्बद के बीच खाली स्थान रहता है, जिससे बाहर से ऊँचाई और भीतर से संतुलित अनुपात मिलता है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 1",
+      "source_reference": "SR-45 original question paper, प्रश्न 1, PDF पृष्ठ 2; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=2",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q002",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "बीजगणित",
+      "canonical_subtopic": "परिमेय व्यंजकों की सर्वसमिका",
+      "question_number": 2,
+      "question_text_hi": "यदि a, b, c अशून्य परिमेय संख्याएँ हैं तथा abc = 1 है, तो 1/(1+a+1/b) + 1/(1+c+1/a) + 1/(1+b+1/c) का मान क्या होगा?",
+      "question_text_en": "If a, b, c are non-zero rational numbers such that abc = 1, find 1/(1+a+1/b) + 1/(1+c+1/a) + 1/(1+b+1/c).",
+      "original_question_text_en": "If a, b, c are non-zero rational numbers such that abc = 1, find 1/(1+a+1/b) + 1/(1+c+1/a) + 1/(1+b+1/c).",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "0"
+        },
+        {
+          "key": "2",
+          "text": "1"
+        },
+        {
+          "key": "3",
+          "text": "a + b + c"
+        },
+        {
+          "key": "4",
+          "text": "1/a + 1/b + 1/c"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "0"
+        },
+        {
+          "key": "2",
+          "text": "1"
+        },
+        {
+          "key": "3",
+          "text": "a + b + c"
+        },
+        {
+          "key": "4",
+          "text": "1/a + 1/b + 1/c"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — 1",
+      "explanation_hi": "abc = 1 से 1/b = ac, 1/a = bc और 1/c = ab प्राप्त होता है। इसलिए प्रत्येक हर को समान रूप में लिखकर तीनों भिन्नों का योग सरल करने पर 1 प्राप्त होता है। अतः विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 2",
+      "source_reference": "SR-45 original question paper, प्रश्न 2, PDF पृष्ठ 2; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=2",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q003",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "प्राचीन सभ्यताएँ",
+      "canonical_subtopic": "गणेश्वर संस्कृति के मृद्भाण्ड",
+      "question_number": 3,
+      "question_text_hi": "गणेश्वर से प्राप्त मृद्भाण्ड किस प्रकार के थे?",
+      "question_text_en": "The ceramics found at Ganeshwar belonged to which type?",
+      "original_question_text_en": "The ceramics found at Ganeshwar belonged to which type?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गैरिक मृद्भाण्ड"
+        },
+        {
+          "key": "2",
+          "text": "लाल मृद्भाण्ड"
+        },
+        {
+          "key": "3",
+          "text": "उत्तरी कृष्ण मार्जित मृद्भाण्ड"
+        },
+        {
+          "key": "4",
+          "text": "चित्रित धूसर मृद्भाण्ड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ochre Coloured Pottery"
+        },
+        {
+          "key": "2",
+          "text": "Red Ware"
+        },
+        {
+          "key": "3",
+          "text": "Northern Black Polished Ware"
+        },
+        {
+          "key": "4",
+          "text": "Painted Grey Ware"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — गैरिक मृद्भाण्ड",
+      "explanation_hi": "गणेश्वर-जोधपुरा ताम्रयुगीन संस्कृति से गैरिक मृद्भाण्ड (Ochre Coloured Pottery) जुड़े हैं। गणेश्वर क्षेत्र ताम्र उपकरणों तथा प्राचीन बस्ती के पुरातात्त्विक साक्ष्यों के लिए जाना जाता है। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 3",
+      "source_reference": "SR-45 original question paper, प्रश्न 3, PDF पृष्ठ 2; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=2",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q004",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "राजस्थान का एकीकरण",
+      "canonical_subtopic": "मत्स्य/राजस्थान संघ का गठन",
+      "question_number": 4,
+      "question_text_hi": "25 मार्च 1948 को उद्घाटित ‘राजस्थान संघ’ का प्रधानमंत्री किसे बनाया गया था?",
+      "question_text_en": "Who was the Prime Minister of the Rajasthan Union inaugurated on 25 March 1948?",
+      "original_question_text_en": "Who was the Prime Minister of the Rajasthan Union inaugurated on 25 March 1948?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गोकुल लाल असावा"
+        },
+        {
+          "key": "2",
+          "text": "गोकुल भाई भट्ट"
+        },
+        {
+          "key": "3",
+          "text": "शोभाराम चौधरी"
+        },
+        {
+          "key": "4",
+          "text": "टीकाराम पालीवाल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Gokul Lal Asawa"
+        },
+        {
+          "key": "2",
+          "text": "Gokul Bhai Bhatt"
+        },
+        {
+          "key": "3",
+          "text": "Shobharam Choudhary"
+        },
+        {
+          "key": "4",
+          "text": "Teekaram Paliwal"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — गोकुल लाल असावा",
+      "explanation_hi": "25 मार्च 1948 को बने राजस्थान संघ के प्रधानमंत्री गोकुल लाल असावा थे। यह राजस्थान के एकीकरण की प्रारम्भिक अवस्था का महत्वपूर्ण चरण था। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 4",
+      "source_reference": "SR-45 original question paper, प्रश्न 4, PDF पृष्ठ 2; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=2",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q005",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय कला एवं संस्कृति",
+      "canonical_topic": "गुप्तकालीन स्थापत्य",
+      "canonical_subtopic": "दशावतार मंदिर",
+      "question_number": 5,
+      "question_text_hi": "गुप्तकालीन दशावतार मंदिर कहाँ स्थित है?",
+      "question_text_en": "Where is the Gupta-era Dashavatara Temple situated?",
+      "original_question_text_en": "Where is the Gupta-era Dashavatara Temple situated?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अजंता"
+        },
+        {
+          "key": "2",
+          "text": "एलोरा"
+        },
+        {
+          "key": "3",
+          "text": "देवगढ़"
+        },
+        {
+          "key": "4",
+          "text": "एलीफेंटा"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ajanta"
+        },
+        {
+          "key": "2",
+          "text": "Ellora"
+        },
+        {
+          "key": "3",
+          "text": "Deogarh"
+        },
+        {
+          "key": "4",
+          "text": "Elephanta"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — देवगढ़",
+      "explanation_hi": "गुप्तकालीन दशावतार मंदिर उत्तर प्रदेश के ललितपुर क्षेत्र में देवगढ़ स्थित है। यह गुप्तकालीन मंदिर स्थापत्य और विष्णु से संबंधित मूर्तिकला का प्रसिद्ध उदाहरण है। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 2,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 5",
+      "source_reference": "SR-45 original question paper, प्रश्न 5, PDF पृष्ठ 2; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=2",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q006",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "संस्कृत साहित्य",
+      "canonical_subtopic": "कालिदास के नाटक",
+      "question_number": 6,
+      "question_text_hi": "निम्नलिखित में से कौनसा नाटक कालिदास का नहीं माना जाता?",
+      "question_text_en": "Which of the following plays is not attributed to Kalidasa?",
+      "original_question_text_en": "Which of the following plays is not attributed to Kalidasa?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अभिज्ञान शाकुन्तलम्"
+        },
+        {
+          "key": "2",
+          "text": "मालविकाग्निमित्रम्"
+        },
+        {
+          "key": "3",
+          "text": "हयग्रीव वध"
+        },
+        {
+          "key": "4",
+          "text": "विक्रमोर्वशीयम्"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Abhijnana Shakuntalam"
+        },
+        {
+          "key": "2",
+          "text": "Malavikagnimitra"
+        },
+        {
+          "key": "3",
+          "text": "Hayagriva Vadha"
+        },
+        {
+          "key": "4",
+          "text": "Vikramorvashiya"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — हयग्रीव वध",
+      "explanation_hi": "कालिदास के प्रसिद्ध नाटकों में अभिज्ञान शाकुन्तलम्, मालविकाग्निमित्रम् और विक्रमोर्वशीयम् शामिल हैं। हयग्रीव वध कालिदास की मान्य नाट्य-रचनाओं में नहीं आता। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 6",
+      "source_reference": "SR-45 original question paper, प्रश्न 6, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q007",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "1857 का विद्रोह",
+      "canonical_subtopic": "समोड के रावल शिवसिंह",
+      "question_number": 7,
+      "question_text_hi": "1857 की क्रान्ति के दौरान मुगल सम्राट के प्रति निष्ठा के पारम्परिक प्रतीक ‘नज़र’ की भेंट निम्न में से किसने दी थी?",
+      "question_text_en": "During the Revolution of 1857, who offered the traditional symbol of allegiance, Nazar, to the Mughal emperor?",
+      "original_question_text_en": "During the Revolution of 1857, who offered the traditional symbol of allegiance, Nazar, to the Mughal emperor?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "समोड के रावल शिवसिंह"
+        },
+        {
+          "key": "2",
+          "text": "आऊवा के राव राजा कुशलसिंह"
+        },
+        {
+          "key": "3",
+          "text": "कोटा के लाला जयदयाल"
+        },
+        {
+          "key": "4",
+          "text": "करौली के पठान मेहराब खान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Rawal Shiv Singh of Samode"
+        },
+        {
+          "key": "2",
+          "text": "Rao Raja Khushal Singh of Auwa"
+        },
+        {
+          "key": "3",
+          "text": "Lala Jai Dayal of Kota"
+        },
+        {
+          "key": "4",
+          "text": "Pathan Mehrab Khan of Karauli"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — समोड के रावल शिवसिंह",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी के अनुसार 1857 में मुगल सम्राट को नज़र समोड के रावल शिवसिंह ने भेंट की थी। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 7",
+      "source_reference": "SR-45 original question paper, प्रश्न 7, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q008",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "1857 का विद्रोह",
+      "canonical_subtopic": "1857 में गवर्नर-जनरल",
+      "question_number": 8,
+      "question_text_hi": "1857 के विद्रोह के समय भारत के गवर्नर-जनरल कौन थे?",
+      "question_text_en": "Who was the Governor-General during the Revolt of 1857?",
+      "original_question_text_en": "Who was the Governor-General during the Revolt of 1857?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "लॉर्ड लिटन"
+        },
+        {
+          "key": "2",
+          "text": "लॉर्ड क्लाइव"
+        },
+        {
+          "key": "3",
+          "text": "लॉर्ड कर्जन"
+        },
+        {
+          "key": "4",
+          "text": "लॉर्ड कैनिंग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Lord Lytton"
+        },
+        {
+          "key": "2",
+          "text": "Lord Clive"
+        },
+        {
+          "key": "3",
+          "text": "Lord Curzon"
+        },
+        {
+          "key": "4",
+          "text": "Lord Canning"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — लॉर्ड कैनिंग",
+      "explanation_hi": "1857 के विद्रोह के समय लॉर्ड कैनिंग भारत के गवर्नर-जनरल थे। 1858 में शासन ईस्ट इंडिया कंपनी से ब्रिटिश क्राउन को स्थानांतरित होने के बाद वे भारत के प्रथम वायसराय बने। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 8",
+      "source_reference": "SR-45 original question paper, प्रश्न 8, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q009",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "आयु सम्बन्धी प्रश्न",
+      "canonical_subtopic": "विवाह के समय आयु ज्ञात करना",
+      "question_number": 9,
+      "question_text_hi": "शिखर अपनी माता के विवाह के दो वर्ष बाद पैदा हुआ। उसकी माता अपने पिता से पाँच वर्ष छोटी है। शिखर की आयु 10 वर्ष और उसकी माता की आयु उससे 20 वर्ष अधिक है। विवाह के समय उसके पिता की आयु कितनी थी?",
+      "question_text_en": "Shikhar was born two years after his mother's marriage. His mother is five years younger than his father. Shikhar is 10 and his mother is 20 years older than him. What was his father's age at the time of marriage?",
+      "original_question_text_en": "Shikhar was born two years after his mother's marriage. His mother is five years younger than his father. Shikhar is 10 and his mother is 20 years older than him. What was his father's age at the time of marriage?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "37 वर्ष"
+        },
+        {
+          "key": "2",
+          "text": "35 वर्ष"
+        },
+        {
+          "key": "3",
+          "text": "25 वर्ष"
+        },
+        {
+          "key": "4",
+          "text": "23 वर्ष"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "37 years"
+        },
+        {
+          "key": "2",
+          "text": "35 years"
+        },
+        {
+          "key": "3",
+          "text": "25 years"
+        },
+        {
+          "key": "4",
+          "text": "23 years"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 23 वर्ष",
+      "explanation_hi": "शिखर की आयु 10 वर्ष है और माता उससे 20 वर्ष बड़ी है, इसलिए माता की वर्तमान आयु 30 वर्ष है। पिता माता से 5 वर्ष बड़े अर्थात 35 वर्ष के हैं। विवाह शिखर के जन्म से 2 वर्ष पहले हुआ था, यानी 12 वर्ष पहले। अतः विवाह के समय पिता की आयु 35 − 12 = 23 वर्ष थी।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 9",
+      "source_reference": "SR-45 original question paper, प्रश्न 9, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q010",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "गांधीवादी आंदोलन",
+      "canonical_subtopic": "अहमदाबाद मिल मजदूर हड़ताल",
+      "question_number": 10,
+      "question_text_hi": "1918 के अहमदाबाद कपड़ा मिल मजदूरों की हड़ताल में गांधीजी को किसने आमंत्रित किया था?",
+      "question_text_en": "Who invited Gandhi to the Ahmedabad Textile Mill strike of 1918?",
+      "original_question_text_en": "Who invited Gandhi to the Ahmedabad Textile Mill strike of 1918?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जी.के. गोखले"
+        },
+        {
+          "key": "2",
+          "text": "अनसूया साराभाई"
+        },
+        {
+          "key": "3",
+          "text": "रामकरण जोशी"
+        },
+        {
+          "key": "4",
+          "text": "राजकुमार शुक्ल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "G.K. Gokhale"
+        },
+        {
+          "key": "2",
+          "text": "Anasuya Sarabhai"
+        },
+        {
+          "key": "3",
+          "text": "Ramkaran Joshi"
+        },
+        {
+          "key": "4",
+          "text": "Rajkumar Shukla"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अनसूया साराभाई",
+      "explanation_hi": "अहमदाबाद में कपड़ा मिल मजदूरों की 1918 की हड़ताल में गांधीजी को अनसूया साराभाई ने आमंत्रित किया था। उन्होंने मजदूरों के पक्ष में आंदोलन के संगठन में महत्वपूर्ण भूमिका निभाई। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 10",
+      "source_reference": "SR-45 original question paper, प्रश्न 10, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q011",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "गांधीवादी आंदोलन",
+      "canonical_subtopic": "चंपारण सत्याग्रह",
+      "question_number": 11,
+      "question_text_hi": "चंपारण के किसान असंतुष्ट क्यों थे?",
+      "question_text_en": "Why were the peasants of Champaran discontented?",
+      "original_question_text_en": "Why were the peasants of Champaran discontented?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वे अकाल का सामना कर रहे थे"
+        },
+        {
+          "key": "2",
+          "text": "स्थानीय नेतृत्व का अभाव था"
+        },
+        {
+          "key": "3",
+          "text": "जागीरदार उन्हें शारीरिक रूप से प्रताड़ित कर रहे थे"
+        },
+        {
+          "key": "4",
+          "text": "यूरोपीय नील बागान मालिक उन्हें नील उगाने के लिए बाध्य कर रहे थे"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "They were facing famine"
+        },
+        {
+          "key": "2",
+          "text": "Local leadership was absent"
+        },
+        {
+          "key": "3",
+          "text": "The Jagirdars were physically torturing them"
+        },
+        {
+          "key": "4",
+          "text": "European planters were forcing them to grow indigo"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — यूरोपीय नील बागान मालिक उन्हें नील उगाने के लिए बाध्य कर रहे थे",
+      "explanation_hi": "चंपारण में यूरोपीय नील बागान मालिक किसानों को ‘तीनकठिया’ व्यवस्था के अंतर्गत भूमि के एक हिस्से पर नील उगाने के लिए बाध्य करते थे। इसी शोषण के विरोध में किसान असंतुष्ट थे और गांधीजी ने 1917 में सत्याग्रह किया। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 11",
+      "source_reference": "SR-45 original question paper, प्रश्न 11, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q012",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "बीजगणित",
+      "canonical_subtopic": "बहुपद के गुणनखण्ड एवं गुणांक",
+      "question_number": 12,
+      "question_text_hi": "यदि ax³ + bx² + 4x − 3, (x + 1) तथा (x − 2) से विभाज्य है, तो a और b के मान क्या हैं?",
+      "question_text_en": "If ax³ + bx² + 4x − 3 is divisible by (x + 1) and (x − 2), find a and b.",
+      "original_question_text_en": "If ax³ + bx² + 4x − 3 is divisible by (x + 1) and (x − 2), find a and b.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "a = −11/4, b = 17/4"
+        },
+        {
+          "key": "2",
+          "text": "a = 17/4, b = −11/4"
+        },
+        {
+          "key": "3",
+          "text": "a = 2, b = 3"
+        },
+        {
+          "key": "4",
+          "text": "ज्ञात नहीं किया जा सकता"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a = −11/4, b = 17/4"
+        },
+        {
+          "key": "2",
+          "text": "a = 17/4, b = −11/4"
+        },
+        {
+          "key": "3",
+          "text": "a = 2, b = 3"
+        },
+        {
+          "key": "4",
+          "text": "Cannot be determined"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — a = −11/4, b = 17/4",
+      "explanation_hi": "यदि बहुपद (x + 1) से विभाज्य है तो x = −1 रखने पर −a + b − 7 = 0, अर्थात b − a = 7 मिलता है। x = 2 रखने पर 8a + 4b + 5 = 0 मिलता है। दोनों समीकरण हल करने पर a = −11/4 तथा b = 17/4 प्राप्त होते हैं। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 12",
+      "source_reference": "SR-45 original question paper, प्रश्न 12, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q013",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "सांख्यिकी",
+      "canonical_subtopic": "भारित अंकगणितीय माध्य",
+      "question_number": 13,
+      "question_text_hi": "एक कारखाने में 10 श्रमिकों को ₹13.50 प्रतिदिन, 18 श्रमिकों को ₹12 प्रतिदिन, 5 श्रमिकों को ₹25 प्रतिदिन और 2 श्रमिकों को ₹42 प्रतिदिन मजदूरी मिलती है। एक श्रमिक की प्रतिदिन औसत मजदूरी कितनी है?",
+      "question_text_en": "A factory employed 10 labourers at ₹13.50 per day, 18 at ₹12, 5 at ₹25 and 2 at ₹42. What is the average daily wage?",
+      "original_question_text_en": "A factory employed 10 labourers at ₹13.50 per day, 18 at ₹12, 5 at ₹25 and 2 at ₹42. What is the average daily wage?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "₹14"
+        },
+        {
+          "key": "2",
+          "text": "₹16"
+        },
+        {
+          "key": "3",
+          "text": "₹20"
+        },
+        {
+          "key": "4",
+          "text": "₹22"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "₹14"
+        },
+        {
+          "key": "2",
+          "text": "₹16"
+        },
+        {
+          "key": "3",
+          "text": "₹20"
+        },
+        {
+          "key": "4",
+          "text": "₹22"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — ₹16",
+      "explanation_hi": "कुल मजदूरी = 10×13.50 + 18×12 + 5×25 + 2×42 = 135 + 216 + 125 + 84 = ₹560। कुल श्रमिक = 10 + 18 + 5 + 2 = 35। औसत मजदूरी = 560/35 = ₹16 प्रतिदिन। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 13",
+      "source_reference": "SR-45 original question paper, प्रश्न 13, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q014",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "सिन्धु सभ्यता एवं पुरातत्त्व",
+      "canonical_subtopic": "कालीबंगा से प्राप्त पुरावशेष",
+      "question_number": 14,
+      "question_text_hi": "कालीबंगा के उत्खनित प्राचीन स्थल से निम्नलिखित में से किसके साक्ष्य प्राप्त नहीं हुए हैं?",
+      "question_text_en": "Which of the following has not been found from the excavated ancient site of Kalibangan?",
+      "original_question_text_en": "Which of the following has not been found from the excavated ancient site of Kalibangan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गेहूँ"
+        },
+        {
+          "key": "2",
+          "text": "बाजरा"
+        },
+        {
+          "key": "3",
+          "text": "चावल"
+        },
+        {
+          "key": "4",
+          "text": "हाथीदाँत की कंघी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Wheat"
+        },
+        {
+          "key": "2",
+          "text": "Bajra"
+        },
+        {
+          "key": "3",
+          "text": "Rice"
+        },
+        {
+          "key": "4",
+          "text": "Ivory comb"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — चावल",
+      "explanation_hi": "RPSC की अंतिम उत्तर-कुंजी के अनुसार कालीबंगा से चावल के साक्ष्य प्राप्त नहीं हुए थे। गेहूँ और हाथीदाँत की कंघी जैसे पुरावशेषों के साक्ष्य मिले हैं। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 14",
+      "source_reference": "SR-45 original question paper, प्रश्न 14, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q015",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "सांख्यिकी",
+      "canonical_subtopic": "बहुलक, माध्यिका एवं माध्य का सम्बन्ध",
+      "question_number": 15,
+      "question_text_hi": "यदि किसी आँकड़ा-समूह के बहुलक और माध्यिका का अंतर 24 है, तो माध्यिका और माध्य का अंतर कितना होगा?",
+      "question_text_en": "If the difference between the mode and median of a data set is 24, find the difference between the median and mean.",
+      "original_question_text_en": "If the difference between the mode and median of a data set is 24, find the difference between the median and mean.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "12"
+        },
+        {
+          "key": "2",
+          "text": "24"
+        },
+        {
+          "key": "3",
+          "text": "36"
+        },
+        {
+          "key": "4",
+          "text": "6"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "12"
+        },
+        {
+          "key": "2",
+          "text": "24"
+        },
+        {
+          "key": "3",
+          "text": "36"
+        },
+        {
+          "key": "4",
+          "text": "6"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 12",
+      "explanation_hi": "अनुभवजन्य सम्बन्ध है: बहुलक = 3×माध्यिका − 2×माध्य। अतः बहुलक − माध्यिका = 2×(माध्यिका − माध्य)। दिया गया अंतर 24 है, इसलिए माध्यिका और माध्य का अंतर 24/2 = 12 होगा। विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 15",
+      "source_reference": "SR-45 original question paper, प्रश्न 15, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q016",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "संख्या पद्धति",
+      "canonical_subtopic": "अंकों के उलटने से बनने वाली अभाज्य संख्याएँ",
+      "question_number": 16,
+      "question_text_hi": "यदि A दो अंकों की अभाज्य संख्या है और उसके अंकों को उलटने पर दूसरी अभाज्य संख्या B बनती है। A > B तथा A − B = 36 है, तो A + B कितना होगा?",
+      "question_text_en": "If A is a two-digit prime and reversing its digits forms another prime B, with A > B and A − B = 36, find A + B.",
+      "original_question_text_en": "If A is a two-digit prime and reversing its digits forms another prime B, with A > B and A − B = 36, find A + B.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "110"
+        },
+        {
+          "key": "2",
+          "text": "113"
+        },
+        {
+          "key": "3",
+          "text": "115"
+        },
+        {
+          "key": "4",
+          "text": "117"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "110"
+        },
+        {
+          "key": "2",
+          "text": "113"
+        },
+        {
+          "key": "3",
+          "text": "115"
+        },
+        {
+          "key": "4",
+          "text": "117"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — 110",
+      "explanation_hi": "अंकों को उलटने पर दो अंकों की संख्याओं का अंतर 9 गुना अंकों के अंतर के बराबर होता है। 36/9 = 4, इसलिए अंकों का अंतर 4 है। 73 और 37 दोनों अभाज्य हैं तथा 73 − 37 = 36। अतः A + B = 73 + 37 = 110। विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 16",
+      "source_reference": "SR-45 original question paper, प्रश्न 16, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q017",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "पृथ्वीराज विजय के रचयिता",
+      "question_number": 17,
+      "question_text_hi": "‘पृथ्वीराज विजय’ के लेखक कौन थे?",
+      "question_text_en": "Who was the author of Prithviraj Vijaya?",
+      "original_question_text_en": "Who was the author of Prithviraj Vijaya?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "चंदबरदाई"
+        },
+        {
+          "key": "2",
+          "text": "जयानक"
+        },
+        {
+          "key": "3",
+          "text": "नयनचन्द सूरी"
+        },
+        {
+          "key": "4",
+          "text": "मलिक मुहम्मद जायसी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chand Bardai"
+        },
+        {
+          "key": "2",
+          "text": "Jayanak"
+        },
+        {
+          "key": "3",
+          "text": "Nayanchand Suri"
+        },
+        {
+          "key": "4",
+          "text": "Malik Mohammad Jayasi"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — जयानक",
+      "explanation_hi": "‘पृथ्वीराज विजय’ संस्कृत महाकाव्य कश्मीरी कवि जयानक द्वारा रचा गया था। चंदबरदाई को ‘पृथ्वीराज रासो’ से जोड़ा जाता है। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 17",
+      "source_reference": "SR-45 original question paper, प्रश्न 17, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q018",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "महाराणा प्रताप एवं मुगल संघर्ष",
+      "canonical_subtopic": "हल्दीघाटी युद्ध की हरावल सेना",
+      "question_number": 18,
+      "question_text_hi": "हल्दीघाटी के युद्ध में महाराणा प्रताप की सेना की हरावल (अग्रिम टुकड़ी) का नेतृत्व किसने किया था?",
+      "question_text_en": "Who led the Harawal (advance guard) of Maharana Pratap's army in the Battle of Haldighati?",
+      "original_question_text_en": "Who led the Harawal (advance guard) of Maharana Pratap's army in the Battle of Haldighati?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अब्दुल लाहौरी"
+        },
+        {
+          "key": "2",
+          "text": "महमूद खिलजी"
+        },
+        {
+          "key": "3",
+          "text": "बिरदी मल"
+        },
+        {
+          "key": "4",
+          "text": "हकीम खान सूर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Abdul Lahori"
+        },
+        {
+          "key": "2",
+          "text": "Mahmud Khilji"
+        },
+        {
+          "key": "3",
+          "text": "Birdi Mal"
+        },
+        {
+          "key": "4",
+          "text": "Hakim Khan Sur"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — हकीम खान सूर",
+      "explanation_hi": "हल्दीघाटी के युद्ध (1576) में महाराणा प्रताप की सेना की हरावल अर्थात अग्रिम टुकड़ी का नेतृत्व हकीम खान सूर ने किया था। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 18",
+      "source_reference": "SR-45 original question paper, प्रश्न 18, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q019",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "क्षेत्रमिति",
+      "canonical_subtopic": "बेलन के आयतन में प्रतिशत वृद्धि",
+      "question_number": 19,
+      "question_text_hi": "यदि किसी समवृत्त बेलन की त्रिज्या और ऊँचाई दोनों में 10% की वृद्धि कर दी जाए, तो उसके आयतन में कितने प्रतिशत वृद्धि होगी?",
+      "question_text_en": "If the radius and height of a right circular cylinder are each increased by 10%, what is the percentage increase in its volume?",
+      "original_question_text_en": "If the radius and height of a right circular cylinder are each increased by 10%, what is the percentage increase in its volume?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "121%"
+        },
+        {
+          "key": "2",
+          "text": "24%"
+        },
+        {
+          "key": "3",
+          "text": "33.1%"
+        },
+        {
+          "key": "4",
+          "text": "72.8%"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "121%"
+        },
+        {
+          "key": "2",
+          "text": "24%"
+        },
+        {
+          "key": "3",
+          "text": "33.1%"
+        },
+        {
+          "key": "4",
+          "text": "72.8%"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 33.1%",
+      "explanation_hi": "बेलन का आयतन V = πr²h होता है। नई त्रिज्या और ऊँचाई 1.1 गुना होंगी, इसलिए नया आयतन 1.1²×1.1 = 1.331 गुना होगा। वृद्धि = (1.331 − 1)×100 = 33.1%। विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 19",
+      "source_reference": "SR-45 original question paper, प्रश्न 19, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q020",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय इतिहास",
+      "canonical_topic": "मुगलकालीन कला एवं प्रशासन",
+      "canonical_subtopic": "पाण्डुलिपि निर्माण केन्द्र",
+      "question_number": 20,
+      "question_text_hi": "मुगलकाल में पाण्डुलिपियों के निर्माण का केन्द्र क्या कहलाता था?",
+      "question_text_en": "What was the Mughal centre of manuscript production called?",
+      "original_question_text_en": "What was the Mughal centre of manuscript production called?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "महावतखाना"
+        },
+        {
+          "key": "2",
+          "text": "इबादतखाना"
+        },
+        {
+          "key": "3",
+          "text": "कारखाना"
+        },
+        {
+          "key": "4",
+          "text": "किताबखाना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Mahavatkhana"
+        },
+        {
+          "key": "2",
+          "text": "Ibadatkhana"
+        },
+        {
+          "key": "3",
+          "text": "Karkhana"
+        },
+        {
+          "key": "4",
+          "text": "Kitabkhana"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — किताबखाना",
+      "explanation_hi": "मुगल दरबार में पाण्डुलिपियों की नकल, सज्जा और पुस्तक-निर्माण से जुड़ा विभाग/केन्द्र किताबखाना कहलाता था। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 3,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 20",
+      "source_reference": "SR-45 original question paper, प्रश्न 20, PDF पृष्ठ 3; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=3",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q021",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "क्षेत्रमिति",
+      "canonical_subtopic": "शंकु के रिक्त भाग का आयतन",
+      "question_number": 21,
+      "question_text_hi": "एक समवृत्त शंकु आकार के बर्तन का कुल आयतन V है और उसका शीर्ष नीचे की ओर है। बर्तन में उसकी ऊँचाई के आधे तक पानी भरा है। रिक्त भाग का आयतन कितना है?",
+      "question_text_en": "A right circular conical vessel of capacity V has its vertex downward and is filled with water to half its height. What is the volume of the empty part?",
+      "original_question_text_en": "A right circular conical vessel of capacity V has its vertex downward and is filled with water to half its height. What is the volume of the empty part?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "V/2"
+        },
+        {
+          "key": "2",
+          "text": "3V/4"
+        },
+        {
+          "key": "3",
+          "text": "5V/8"
+        },
+        {
+          "key": "4",
+          "text": "7V/8"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "V/2"
+        },
+        {
+          "key": "2",
+          "text": "3V/4"
+        },
+        {
+          "key": "3",
+          "text": "5V/8"
+        },
+        {
+          "key": "4",
+          "text": "7V/8"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 7V/8",
+      "explanation_hi": "पानी नीचे शीर्ष पर समान आकार का छोटा शंकु बनाता है। छोटे शंकु की ऊँचाई मूल शंकु की आधी है, इसलिए समानता के आधार पर उसका आयतन (1/2)³V = V/8 होगा। रिक्त भाग = V − V/8 = 7V/8। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 21",
+      "source_reference": "SR-45 original question paper, प्रश्न 21, PDF पृष्ठ 4; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=4",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q022",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय साहित्य एवं संस्कृति",
+      "canonical_topic": "संस्कृत साहित्य",
+      "canonical_subtopic": "किरातार्जुनीय के रचयिता",
+      "question_number": 22,
+      "question_text_hi": "‘किरातार्जुनीय’ के लेखक कौन हैं?",
+      "question_text_en": "Who was the author of Kiratarjuniya?",
+      "original_question_text_en": "Who was the author of Kiratarjuniya?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भास"
+        },
+        {
+          "key": "2",
+          "text": "भारवि"
+        },
+        {
+          "key": "3",
+          "text": "शूद्रक"
+        },
+        {
+          "key": "4",
+          "text": "कालिदास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhasa"
+        },
+        {
+          "key": "2",
+          "text": "Bharavi"
+        },
+        {
+          "key": "3",
+          "text": "Shudraka"
+        },
+        {
+          "key": "4",
+          "text": "Kalidasa"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भारवि",
+      "explanation_hi": "‘किरातार्जुनीय’ संस्कृत का प्रसिद्ध महाकाव्य है, जिसकी रचना कवि भारवि ने की थी। इसमें अर्जुन और किरात रूपधारी शिव के प्रसंग का वर्णन है। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 22",
+      "source_reference": "SR-45 original question paper, प्रश्न 22, PDF पृष्ठ 4; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=4",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q023",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मध्यकालीन राजस्थान",
+      "canonical_subtopic": "रणथम्भौर के हम्मीर एवं मंत्री",
+      "question_number": 23,
+      "question_text_hi": "हम्मीर के किन दो मंत्रियों की गद्दारी से रणथम्भौर के पतन की प्रक्रिया तेज हुई?",
+      "question_text_en": "Which two ministers betrayed Hammir and accelerated the fall of Ranthambore?",
+      "original_question_text_en": "Which two ministers betrayed Hammir and accelerated the fall of Ranthambore?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रणवीर एवं रिपुदमन"
+        },
+        {
+          "key": "2",
+          "text": "महेन्द्रपाल एवं विग्रहपाल"
+        },
+        {
+          "key": "3",
+          "text": "मानवेन्द्र एवं महीपाल"
+        },
+        {
+          "key": "4",
+          "text": "रणमल एवं रतिपाल"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ranveer and Ripudaman"
+        },
+        {
+          "key": "2",
+          "text": "Mahendrapal and Vigrahapal"
+        },
+        {
+          "key": "3",
+          "text": "Manvendra and Mahipal"
+        },
+        {
+          "key": "4",
+          "text": "Ranmal and Ratipal"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — रणमल एवं रतिपाल",
+      "explanation_hi": "रणथम्भौर के शासक हम्मीर देव के विरुद्ध अलाउद्दीन खिलजी के आक्रमण (1301) के समय रणमल और रतिपाल की गद्दारी का उल्लेख मिलता है। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 23",
+      "source_reference": "SR-45 original question paper, प्रश्न 23, PDF पृष्ठ 4; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=4",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q024",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "सामाजिक सुधार आंदोलन",
+      "canonical_subtopic": "डूंगरपुर हरिजन सेवा समिति",
+      "question_number": 24,
+      "question_text_hi": "1935 में डूंगरपुर में ‘हरिजन सेवा समिति’ की स्थापना किसने की थी?",
+      "question_text_en": "Who established the Harijan Sewa Samiti in Dungarpur in 1935?",
+      "original_question_text_en": "Who established the Harijan Sewa Samiti in Dungarpur in 1935?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भोगीलाल पंड्या"
+        },
+        {
+          "key": "2",
+          "text": "माणिक्यलाल वर्मा"
+        },
+        {
+          "key": "3",
+          "text": "गोविन्दगिरि"
+        },
+        {
+          "key": "4",
+          "text": "सूरमल दास"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bhogilal Pandya"
+        },
+        {
+          "key": "2",
+          "text": "Manikya Lal Verma"
+        },
+        {
+          "key": "3",
+          "text": "Govindgiri"
+        },
+        {
+          "key": "4",
+          "text": "Surmal Das"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — भोगीलाल पंड्या",
+      "explanation_hi": "डूंगरपुर में 1935 में हरिजन सेवा समिति की स्थापना भोगीलाल पंड्या ने की थी। वे वागड़ क्षेत्र में सामाजिक जागृति और जनसेवा के लिए जाने जाते हैं। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 24",
+      "source_reference": "SR-45 original question paper, प्रश्न 24, PDF पृष्ठ 4; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=4",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q025",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय कला एवं संस्कृति",
+      "canonical_topic": "मुगल चित्रकला",
+      "canonical_subtopic": "ईरानी चित्रकारों का मुगल दरबार आगमन",
+      "question_number": 25,
+      "question_text_hi": "मीर सैय्यद अली और अब्दुस समद नामक ईरानी चित्रकारों को मुगल दरबार में कौन लाया था?",
+      "question_text_en": "Who brought the Iranian painters Mir Sayyid Ali and Abdus Samad to the Mughal Court?",
+      "original_question_text_en": "Who brought the Iranian painters Mir Sayyid Ali and Abdus Samad to the Mughal Court?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बाबर"
+        },
+        {
+          "key": "2",
+          "text": "जहाँगीर"
+        },
+        {
+          "key": "3",
+          "text": "हुमायूँ"
+        },
+        {
+          "key": "4",
+          "text": "औरंगज़ेब"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Babur"
+        },
+        {
+          "key": "2",
+          "text": "Jahangir"
+        },
+        {
+          "key": "3",
+          "text": "Humayun"
+        },
+        {
+          "key": "4",
+          "text": "Aurangzeb"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — हुमायूँ",
+      "explanation_hi": "हुमायूँ अपने निर्वासन के बाद फारस से लौटते समय मीर सैय्यद अली और अब्दुस समद जैसे चित्रकारों को मुगल दरबार में लाया। इन कलाकारों ने मुगल चित्रकला की प्रारम्भिक शैली को विकसित करने में योगदान दिया। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 25",
+      "source_reference": "SR-45 original question paper, प्रश्न 25, PDF पृष्ठ 4; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=4",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q026",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय इतिहास एवं संस्कृति",
+      "canonical_topic": "आधुनिक धार्मिक आंदोलन",
+      "canonical_subtopic": "रामकृष्ण मिशन की स्थापना",
+      "question_number": 26,
+      "question_text_hi": "स्वामी विवेकानन्द ने रामकृष्ण मिशन की स्थापना कब की थी?",
+      "question_text_en": "When was the Ramakrishna Mission founded by Vivekananda?",
+      "original_question_text_en": "When was the Ramakrishna Mission founded by Vivekananda?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1895"
+        },
+        {
+          "key": "2",
+          "text": "1896"
+        },
+        {
+          "key": "3",
+          "text": "1897"
+        },
+        {
+          "key": "4",
+          "text": "1898"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1895"
+        },
+        {
+          "key": "2",
+          "text": "1896"
+        },
+        {
+          "key": "3",
+          "text": "1897"
+        },
+        {
+          "key": "4",
+          "text": "1898"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 1897",
+      "explanation_hi": "स्वामी विवेकानन्द ने 1 मई 1897 को रामकृष्ण मिशन की स्थापना की थी। मिशन का उद्देश्य सेवा, शिक्षा और आध्यात्मिक उन्नति को बढ़ावा देना था। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 26",
+      "source_reference": "SR-45 original question paper, प्रश्न 26, PDF पृष्ठ 4; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=4",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q027",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान इतिहास",
+      "canonical_topic": "मेवाड़ का इतिहास",
+      "canonical_subtopic": "खानवा युद्ध में झाला अज्जा",
+      "question_number": 27,
+      "question_text_hi": "खानवा के युद्ध में राणा सांगा के गंभीर रूप से घायल होने पर उनका स्थान किसने लिया था?",
+      "question_text_en": "Who took Rana Sanga's place when he was severely wounded in the Battle of Khanwa?",
+      "original_question_text_en": "Who took Rana Sanga's place when he was severely wounded in the Battle of Khanwa?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "हसन खाँ मेवाती"
+        },
+        {
+          "key": "2",
+          "text": "सिलहदी तोमर"
+        },
+        {
+          "key": "3",
+          "text": "राजा अज्जा झाला"
+        },
+        {
+          "key": "4",
+          "text": "महमूद लोदी"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Hasan Khan Mewati"
+        },
+        {
+          "key": "2",
+          "text": "Silhadi Tomar"
+        },
+        {
+          "key": "3",
+          "text": "Raja Ajja Jhala"
+        },
+        {
+          "key": "4",
+          "text": "Mahmud Lodi"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — राजा अज्जा झाला",
+      "explanation_hi": "खानवा के युद्ध (1527) में राणा सांगा के घायल होने पर झाला अज्जा ने राजचिह्न धारण कर सेना का नेतृत्व किया, जिससे युद्ध में राणा की उपस्थिति का भ्रम बना रहा। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 4,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 27",
+      "source_reference": "SR-45 original question paper, प्रश्न 27, PDF पृष्ठ 4; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=4",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q029",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "भारतीय संविधान का ऐतिहासिक विकास",
+      "canonical_subtopic": "26 जनवरी 1950 को राजस्थान की श्रेणी",
+      "question_number": 29,
+      "question_text_hi": "26 जनवरी 1950 को भारतीय संविधान के अंतर्गत राजस्थान को किस श्रेणी का राज्य माना गया था?",
+      "question_text_en": "On 26 January 1950, Rajasthan was categorised under which part of the Indian Constitution?",
+      "original_question_text_en": "On 26 January 1950, Rajasthan was categorised under which part of the Indian Constitution?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "भाग ‘A’ राज्य"
+        },
+        {
+          "key": "2",
+          "text": "भाग ‘B’ राज्य"
+        },
+        {
+          "key": "3",
+          "text": "भाग ‘C’ राज्य"
+        },
+        {
+          "key": "4",
+          "text": "भाग ‘D’ राज्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Part A State"
+        },
+        {
+          "key": "2",
+          "text": "Part B State"
+        },
+        {
+          "key": "3",
+          "text": "Part C State"
+        },
+        {
+          "key": "4",
+          "text": "Part D State"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — भाग ‘B’ राज्य",
+      "explanation_hi": "26 जनवरी 1950 को संविधान लागू होने पर राजस्थान को भाग ‘B’ राज्य की श्रेणी में रखा गया था। भाग B में पूर्व रियासतों के संघ तथा कुछ रियासतें शामिल थीं। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 29",
+      "source_reference": "SR-45 original question paper, प्रश्न 29, PDF पृष्ठ 7; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q030",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "गणित एवं तर्कशक्ति",
+      "canonical_topic": "क्षेत्रमिति",
+      "canonical_subtopic": "गोले के आयतन एवं भरने की दर",
+      "question_number": 30,
+      "question_text_hi": "एक गोलाकार गुब्बारे का प्रारम्भिक व्यास 28 सेमी है। प्रारम्भिक व्यास का 2.5 गुना व्यास होने पर गुब्बारा फट सकता है। उसमें 88 सेमी³/सेकंड की दर से हवा भरी जाती है। गुब्बारा कितने सेकंड में फटेगा?",
+      "question_text_en": "A spherical balloon initially has a diameter of 28 cm. It bursts when its diameter becomes 2.5 times the initial diameter. Air is blown into it at 88 cm³ per second. In how many seconds will it burst?",
+      "original_question_text_en": "A spherical balloon initially has a diameter of 28 cm. It bursts when its diameter becomes 2.5 times the initial diameter. Air is blown into it at 88 cm³ per second. In how many seconds will it burst?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "1902 सेकंड"
+        },
+        {
+          "key": "2",
+          "text": "1905 सेकंड"
+        },
+        {
+          "key": "3",
+          "text": "1908 सेकंड"
+        },
+        {
+          "key": "4",
+          "text": "1911 सेकंड"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "1902 sec"
+        },
+        {
+          "key": "2",
+          "text": "1905 sec"
+        },
+        {
+          "key": "3",
+          "text": "1908 sec"
+        },
+        {
+          "key": "4",
+          "text": "1911 sec"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — 1911 सेकंड",
+      "explanation_hi": "प्रारम्भिक त्रिज्या 14 सेमी और फटने के समय त्रिज्या 35 सेमी होगी। आवश्यक हवा का आयतन-वृद्धि = (4/3)π(35³ − 14³)। π = 22/7 रखने पर यह 88×1911 सेमी³ आता है। 88 सेमी³/सेकंड की दर से समय = 1911 सेकंड। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and Hindi/English options transcribed from the repository OCR text and cross-checked against the published question transcription; the correct option number was reconciled with the RPSC official final answer key. Original scanned-page visual QA and independent reviewer approval remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 30",
+      "source_reference": "SR-45 original question paper, प्रश्न 30, PDF पृष्ठ 7; OCR transcription cross-checked against published question text; original page-image visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    }
+  ]
+}
