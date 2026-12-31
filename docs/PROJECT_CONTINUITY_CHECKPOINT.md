@@ -1,3 +1,12 @@
+## 2026-12-31 — update aggregate local-loader test after SR-40/SR-45 intake
+
+- Reconciled the aggregate Flutter test with the 34 new SR-40/SR-45 review candidates: total rows 3,815 (from 3,781); pending local-only topic mappings 612 (from 578). This is a count-only assertion update; it does not change question content or promote any candidate.
+- Exact-head CI on the immediately preceding intake commit c4c39c98c319a3a2437b7383878703531cd61680 is still running at the time of this update. Re-run and require exact-head Flutter tests, release APK build/verification/upload and backend tests on this commit before calling the intake validated.
+
+**NEXT EXACT ACTION:** verify exact-head CI and inspect any failing candidate guard before expanding to further SR-40/SR-45 question numbers.
+
+---
+
 ## 2026-12-31 — SR-40/SR-45 first source-question intake tranche
 
 - At main HEAD 607c9ca187303b280fb38eeff45827000190f417, added 34 candidate records to the existing offline local Previous Paper review loader: SR-45 Q1–Q27 and Q29–Q30 (29 records; Q28 deferred because its Venn-diagram image cannot be reliably reconstructed from OCR and the available transcription conflicts with the official key); SR-40 Q1–Q5 (5 records). SR-40 Q6 and Q85 are official-key deletions; SR-45 Q68 and Q71 are official-key deletions. The other questions are not represented as complete papers yet.
