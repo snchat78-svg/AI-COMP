@@ -1,3 +1,17 @@
+## 2026-12-31 — SR-41 to SR-44 local Previous Paper loader integration
+
+- Main-only implementation; starting HEAD `0596cf075e21f2fd19468ae0bd2e5cad451c83fb`. App integration commit [ccc66d5](https://github.com/snchat78-svg/AI-COMP/commit/ccc66d59c0d32dd693d26003872407539a3d1eb9); tracker status commit [e8a4cdd](https://github.com/snchat78-svg/AI-COMP/commit/e8a4cddafe110da41a335b55d511924ef1ebcfd5). No branch or PR created.
+- Registered 11 existing SR-41–SR-44 candidate JSON assets in Flutter `pubspec.yaml` and `LocalPreviousPaperCandidates.loadAll()`: SR-41 **74/75** (Q75 deleted), SR-42 **72/75** (Q20/Q34/Q71 deleted), SR-43 **70/75** (Q7/Q13/Q30/Q42/Q71 deleted), SR-44 **73/75** (Q35/Q58 deleted). Total **289** local review candidates.
+- Every integrated record has subject/topic/subtopic labels, Hindi stem, four Hindi and four English options, answer option, Hindi answer/explanation, PDF page/source URL and matching RPSC official-final-key status. Permanent `concept_id` remains blank and each item preserves its `SUBTOPIC_REVIEW_PENDING_SR41`–`SR44` state; the app uses the pre-existing `local-review:` grouping key. This is not a permanent taxonomy assignment or independent syllabus approval.
+- All 289 remain `NEEDS_REVIEW`, `CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM`, and `live_database_write=false`. No verified/PYQ/Quiz promotion, production DB write, migration, seed, secret or security change. Canonical Rajasthan hierarchy remains 5 subjects / 28 topic groups / 137 concepts.
+- Focused Flutter regression added for candidate IDs/counts, question-number exclusions, supplied topics/subtopics, Hindi and bilingual options, answers/explanations, source provenance, final-key status and review-only safeguards. SR-41–SR-44 tracker statuses now say `REVIEW_ASSET_REGISTERED_IN_LOCAL_PREVIOUS_PAPER_LOADER` for all 289 active rows; official deletions remain excluded.
+- SR-40 and SR-45 already have raw page OCR/render outputs. Preliminary cover OCR: SR-40 is a 150-question General Studies Paper-I (Paper Code II, booklet WEPO-32); SR-45 is a 75-question General Studies-Coach paper (Paper Code OD). These cover details still require image verification; no question-level candidates or verified official final-key match is claimed for these two papers.
+- Exact-HEAD Flutter/backend Actions for the integration commit are being checked. No new-head APK or Firebase-configured signed distributable is claimed until Actions verifies it. Phase state unchanged: 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on official-source operational reachability.
+
+**NEXT EXACT ACTION:** verify the SR-40/SR-45 rendered covers and locate matching official RPSC final keys, then transcribe SR-40 first in question-number order while holding any unreadable stems/options.
+
+---
+
 ## 2026-12-31 — Phase 6.56 evidence recheck; official page-image gate still blocked
 
 - Reconciled live `main` at start: `90a4538b629381b2f010377501405c2a0074c9e6` (commit “Correct SR-44 Q1-Q75 tracker against final key”). No branch or PR was created. Existing open PRs #129, #145 and #146 were inspected for awareness only; none was used as an implementation lane.
