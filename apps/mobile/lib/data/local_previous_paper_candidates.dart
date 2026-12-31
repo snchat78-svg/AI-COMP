@@ -1615,6 +1615,112 @@ class LocalPreviousPaperCandidates {
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29',
     );
 
+
+    // These rows keep complete supplied topic labels, but no permanent
+    // concept ID has been independently approved yet. Use local-review keys.
+    Set<int> srQuestionRange(int start, int end, {Set<int> excluded = const <int>{}}) =>
+        <int>{for (var n = start; n <= end; n++) if (!excluded.contains(n)) n};
+
+    final sr41Q1To25Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr41_q1_25_candidates.json',
+      sourceId: 'SR-41',
+      examName: 'Lecturer (Sanskrit Education Deptt.) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/41.%20gk.pdf',
+      expectedCount: 25, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(1, 25),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-23',
+    );
+    final sr41Q26To74Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr41_q26_74_candidates.json',
+      sourceId: 'SR-41',
+      examName: 'Lecturer (Sanskrit Education Deptt.) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/41.%20gk.pdf',
+      expectedCount: 49, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(26, 74),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-23',
+    );
+    final sr42Q1To25Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr42_q1_25_candidates.json',
+      sourceId: 'SR-42',
+      examName: 'School Lecturer (School Education) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/42.%20gk.pdf',
+      expectedCount: 24, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(1, 25, excluded: const <int>{20}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr42Q26To50Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr42_q26_50_candidates.json',
+      sourceId: 'SR-42',
+      examName: 'School Lecturer (School Education) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/42.%20gk.pdf',
+      expectedCount: 24, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(26, 50, excluded: const <int>{34}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr42Q51To75Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr42_q51_75_candidates.json',
+      sourceId: 'SR-42',
+      examName: 'School Lecturer (School Education) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/42.%20gk.pdf',
+      expectedCount: 24, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(51, 75, excluded: const <int>{71}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr43Q1To25Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr43_q1_25_candidates.json',
+      sourceId: 'SR-43',
+      examName: 'School Lecturer (School Education) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf',
+      expectedCount: 23, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(1, 25, excluded: const <int>{7, 13}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr43Q26To50Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr43_q26_50_candidates.json',
+      sourceId: 'SR-43',
+      examName: 'School Lecturer (School Education) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf',
+      expectedCount: 23, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(26, 50, excluded: const <int>{30, 42}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr43Q51To75Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr43_q51_75_candidates.json',
+      sourceId: 'SR-43',
+      examName: 'School Lecturer (School Education) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/43.%20gk.pdf',
+      expectedCount: 24, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(51, 75, excluded: const <int>{71}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr44Q1To25Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr44_q1_25_candidates.json',
+      sourceId: 'SR-44',
+      examName: 'Lecturer (Secondary Education Deptt.) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf',
+      expectedCount: 25, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(1, 25),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr44Q26To50Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr44_q26_50_candidates.json',
+      sourceId: 'SR-44',
+      examName: 'Lecturer (Secondary Education Deptt.) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf',
+      expectedCount: 24, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(26, 50, excluded: const <int>{35}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+    final sr44Q51To75Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr44_q51_75_candidates.json',
+      sourceId: 'SR-44',
+      examName: 'Lecturer (Secondary Education Deptt.) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/44.%20gk.pdf',
+      expectedCount: 24, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(51, 75, excluded: const <int>{58}),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    );
+
     final sr8SubjectDecoded =
         jsonDecode(await rootBundle.loadString(_sr8SubjectAssetPath));
     if (sr8SubjectDecoded is! Map<String, dynamic> ||
@@ -3257,6 +3363,17 @@ class LocalPreviousPaperCandidates {
       ...sr37GkSixthRows,
       ...sr37GkSeventhRows,
       ...sr37GkEighthRows,
+      ...sr41Q1To25Rows,
+      ...sr41Q26To74Rows,
+      ...sr42Q1To25Rows,
+      ...sr42Q26To50Rows,
+      ...sr42Q51To75Rows,
+      ...sr43Q1To25Rows,
+      ...sr43Q26To50Rows,
+      ...sr43Q51To75Rows,
+      ...sr44Q1To25Rows,
+      ...sr44Q26To50Rows,
+      ...sr44Q51To75Rows,
     ];
     final allIds = allRows.map((item) => item.candidateId).toSet();
     if (allIds.length != allRows.length) {

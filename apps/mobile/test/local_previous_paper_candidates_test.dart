@@ -6231,4 +6231,62 @@ void main() {
   });
 
 
+
+  test('SR-41 to SR-44 load all 289 Hindi official-final-key local review candidates', () async {
+    final items = await LocalPreviousPaperCandidates.loadAll();
+    const counts = <String, int>{'SR-41': 74, 'SR-42': 72, 'SR-43': 70, 'SR-44': 73};
+    const keyStatuses = <String, String>{
+      'SR-41': 'RPSC_OFFICIAL_FINAL_KEY_2024-01-23',
+      'SR-42': 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+      'SR-43': 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+      'SR-44': 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
+    };
+    const excluded = <String, Set<int>>{
+      'SR-41': <int>{75},
+      'SR-42': <int>{20, 34, 71},
+      'SR-43': <int>{7, 13, 30, 42, 71},
+      'SR-44': <int>{35, 58},
+    };
+    final rows = items.where((item) => counts.keys.any(
+      (source) => item.candidateId.startsWith('GK20DEC26-$source-Q'),
+    )).toList(growable: false);
+    expect(rows, hasLength(289));
+    expect(rows.map((item) => item.candidateId).toSet(), hasLength(289));
+    for (final source in counts.keys) {
+      final sourceRows = rows.where((item) =>
+        item.candidateId.startsWith('GK20DEC26-$source-Q')).toList();
+      final expected = <int>{
+        for (var n = 1; n <= 75; n++) if (!excluded[source]!.contains(n)) n,
+      };
+      expect(sourceRows, hasLength(counts[source]!));
+      expect(sourceRows.map((item) => item.questionNumber).toSet(), expected);
+      for (final item in sourceRows) {
+        expect(item.conceptId, isEmpty);
+        expect(item.canonicalMappingStatus, 'SUBTOPIC_REVIEW_PENDING_${source.replaceAll('-', '')}');
+        expect(item.subject, isNotEmpty);
+        expect(item.topic, isNotEmpty);
+        expect(item.subtopic, isNotEmpty);
+        expect(item.topicLookupId, startsWith('local-review:'));
+        expect(item.questionTextHindi, isNotEmpty);
+        expect(item.optionsHindi, hasLength(4));
+        expect(item.optionsHindi.every((o) => o.key.isNotEmpty && o.text.isNotEmpty), isTrue);
+        expect(item.optionsEnglish, hasLength(4));
+        expect(item.modelKeyOptionNumber, inInclusiveRange(1, 4));
+        expect(item.answerInHindi, isNotEmpty);
+        expect(item.explanationHindi, isNotEmpty);
+        expect(item.pdfPage, greaterThan(1));
+        expect(item.sourceReference, isNotEmpty);
+        expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/'));
+        expect(item.answerKeyStatus, keyStatuses[source]);
+        expect(item.reviewStatus, 'NEEDS_REVIEW');
+        expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
+        expect(item.liveDatabaseWrite, isFalse);
+      }
+    }
+    final sr41Q1=rows.singleWhere((item)=>item.candidateId=='GK20DEC26-SR-41-Q001');
+    expect(sr41Q1.subject, 'भारतीय इतिहास');
+    expect(sr41Q1.topic, 'सामाजिक सुधार एवं प्रेस');
+    expect(sr41Q1.subtopic, 'राजा राममोहन राय से संबंधित समाचार-पत्र');
+  });
+
 }
