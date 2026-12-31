@@ -1,0 +1,862 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-45 review candidate batch: 10 source-attributed bilingual MCQs with Hindi answer and explanation; pending original-page visual QA and independent topic/reviewer approval.",
+  "candidate_count": 10,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    68,
+    71
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-45",
+    "path": "docs/sources/45.%20gk.pdf",
+    "file_name": "45. gk.pdf",
+    "sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+    "exam_date": "2022-10-20",
+    "paper_name": "General Studies - Coach (Group-D), Paper-I",
+    "paper_code": "OD (cover OCR; visual confirmation pending)",
+    "booklet_code": "Not confirmed",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+    "final_key_published": "RPSC Official Final Answer Key issued 13-02-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "transcription_crosscheck": "PUBLISHED_QUESTION_TRANSCRIPTION_CROSSCHECKED; FINAL_KEY_OPTION_NUMBERS_MATCHED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q031",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिंदी",
+      "canonical_topic": "शब्द-रचना",
+      "canonical_subtopic": "उपसर्ग और प्रत्यय",
+      "question_number": 31,
+      "question_text_hi": "उपसर्ग और प्रत्यय दोनों के योग से निर्मित शब्द कौनसा है?",
+      "question_text_en": "Which word is formed by the combination of both a prefix and a suffix?",
+      "original_question_text_en": "Which word is formed by the combination of both a prefix and a suffix?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कुटिलता"
+        },
+        {
+          "key": "2",
+          "text": "सुन्दरता"
+        },
+        {
+          "key": "3",
+          "text": "वैश्विक"
+        },
+        {
+          "key": "4",
+          "text": "विधायक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Kutilata"
+        },
+        {
+          "key": "2",
+          "text": "Sundarta"
+        },
+        {
+          "key": "3",
+          "text": "Vaishvik"
+        },
+        {
+          "key": "4",
+          "text": "Vidhayak"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — विधायक",
+      "explanation_hi": "‘विधायक’ शब्द में ‘वि’ उपसर्ग, ‘धा’ मूल धातु और ‘यक/अक’ प्रत्यय का प्रयोग माना जाता है। अन्य विकल्पों में मुख्यतः प्रत्यय द्वारा शब्द-निर्माण है। इसलिए आधिकारिक उत्तर-कुंजी के अनुसार विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 31",
+      "source_reference": "SR-45 original question paper, प्रश्न 31, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q032",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिंदी",
+      "canonical_topic": "शब्दार्थ एवं भिन्नार्थक शब्द",
+      "canonical_subtopic": "भिन्नार्थक शब्द-युग्म का अर्थ-भेद",
+      "question_number": 32,
+      "question_text_hi": "निम्नलिखित भिन्नार्थक शब्द-युग्मों में से किसका अर्थ-भेद असुमेलित है?",
+      "question_text_en": "Which of the following pairs of similar-sounding words has an incorrectly matched difference in meaning?",
+      "original_question_text_en": "Which of the following pairs of similar-sounding words has an incorrectly matched difference in meaning?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "वर्ण — व्रण = रंग — घाव"
+        },
+        {
+          "key": "2",
+          "text": "चपल — चपला = बिजली — चंचल"
+        },
+        {
+          "key": "3",
+          "text": "देव — दैव = देवता — भाग्य"
+        },
+        {
+          "key": "4",
+          "text": "तर्क — तक्र = हेतुपूर्ण युक्ति — छाछ"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Varna — Vrana = colour — wound"
+        },
+        {
+          "key": "2",
+          "text": "Chapal — Chapala = lightning — restless"
+        },
+        {
+          "key": "3",
+          "text": "Dev — Daiv = deity — fate"
+        },
+        {
+          "key": "4",
+          "text": "Tarka — Takra = reasoned argument — buttermilk"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — चपल — चपला = बिजली — चंचल",
+      "explanation_hi": "‘चपल’ का अर्थ चंचल या अस्थिर होता है, जबकि ‘चपला’ का अर्थ बिजली है। विकल्प 2 में दोनों अर्थ उलटे क्रम में दिए गए हैं, इसलिए वही असुमेलित है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 32",
+      "source_reference": "SR-45 original question paper, प्रश्न 32, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q033",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिंदी",
+      "canonical_topic": "संधि",
+      "canonical_subtopic": "व्यंजन संधि की अशुद्धि",
+      "question_number": 33,
+      "question_text_hi": "किस विकल्प में सही संधि नहीं है?",
+      "question_text_en": "In which option is the sandhi formation incorrect?",
+      "original_question_text_en": "In which option is the sandhi formation incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सत् + मति = सम्मति"
+        },
+        {
+          "key": "2",
+          "text": "सु + अल्प = स्वल्प"
+        },
+        {
+          "key": "3",
+          "text": "लघु + उत्तर = लघूत्तर"
+        },
+        {
+          "key": "4",
+          "text": "उत् + शिष्ट = उच्छिष्ट"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "sat + mati = sammati"
+        },
+        {
+          "key": "2",
+          "text": "su + alpa = svalpa"
+        },
+        {
+          "key": "3",
+          "text": "laghu + uttara = laghuttara"
+        },
+        {
+          "key": "4",
+          "text": "ut + shishta = uchchhishta"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सत् + मति = सम्मति",
+      "explanation_hi": "‘सत् + मति’ का सही संधि-रूप ‘सन्मति’ होता है, ‘सम्मति’ नहीं। अन्य विकल्पों में दिए गए संधि-रूप मान्य हैं। इसलिए विकल्प 1 सही उत्तर है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 33",
+      "source_reference": "SR-45 original question paper, प्रश्न 33, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q034",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिंदी",
+      "canonical_topic": "शुद्ध वर्तनी",
+      "canonical_subtopic": "शुद्ध शब्द-समूह",
+      "question_number": 34,
+      "question_text_hi": "किस विकल्प में सभी शब्द शुद्ध हैं?",
+      "question_text_en": "Which option contains all correctly spelled words?",
+      "original_question_text_en": "Which option contains all correctly spelled words?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "प्रव्रज्या, मृगमरीचिका, अविच्छिन्न"
+        },
+        {
+          "key": "2",
+          "text": "कार्यकारणी, उल्लेखित, हतोत्साह"
+        },
+        {
+          "key": "3",
+          "text": "चर्मोत्कर्ष, माननीय, भवन्निष्ठ"
+        },
+        {
+          "key": "4",
+          "text": "पूर्वग्रह, महत्ती, एकांतिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Pravrajya, Mrigamarichika, Avichchhinna"
+        },
+        {
+          "key": "2",
+          "text": "Karyakarani, Ullekhit, Hatotsah"
+        },
+        {
+          "key": "3",
+          "text": "Charmotkarsh, Mananiya, Bhavannishtha"
+        },
+        {
+          "key": "4",
+          "text": "Purvagraha, Mahatti, Ekantika"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — प्रव्रज्या, मृगमरीचिका, अविच्छिन्न",
+      "explanation_hi": "विकल्प 1 के तीनों शब्द—प्रव्रज्या, मृगमरीचिका और अविच्छिन्न—शुद्ध वर्तनी में हैं। शेष विकल्पों में कम-से-कम एक शब्द अशुद्ध रूप में दिया गया है। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 34",
+      "source_reference": "SR-45 original question paper, प्रश्न 34, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q035",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "हिंदी",
+      "canonical_topic": "पारिभाषिक शब्दावली",
+      "canonical_subtopic": "अंग्रेजी पारिभाषिक शब्द का हिंदी समानार्थक",
+      "question_number": 35,
+      "question_text_hi": "किस विकल्प में अंग्रेजी पारिभाषिक शब्द का हिंदी समानार्थक सही नहीं है?",
+      "question_text_en": "In which option is the Hindi equivalent of the English technical term incorrect?",
+      "original_question_text_en": "In which option is the Hindi equivalent of the English technical term incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Ratification = अनुसमर्थन"
+        },
+        {
+          "key": "2",
+          "text": "Verbatim = शब्दशः"
+        },
+        {
+          "key": "3",
+          "text": "Percentile = प्रतिशतांश"
+        },
+        {
+          "key": "4",
+          "text": "Statutory = सांविधिक"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ratification = Anusamarthan"
+        },
+        {
+          "key": "2",
+          "text": "Verbatim = Shabdashah"
+        },
+        {
+          "key": "3",
+          "text": "Percentile = Pratishatansh"
+        },
+        {
+          "key": "4",
+          "text": "Statutory = Sanvidhik"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — Percentile = प्रतिशतांश",
+      "explanation_hi": "‘Percentile’ का मानक हिंदी पारिभाषिक रूप ‘शततमक’ है; ‘प्रतिशतांश’ इसका सही समानार्थक नहीं है। इसलिए विकल्प 3 में दिया गया युग्म गलत है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 35",
+      "source_reference": "SR-45 original question paper, प्रश्न 35, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q036",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण — काल",
+      "canonical_subtopic": "भविष्य के अर्थ वाला समय उपवाक्य",
+      "question_number": 36,
+      "question_text_hi": "सही वाक्य चुनिए।",
+      "question_text_en": "Choose the correct sentence (Tenses).",
+      "original_question_text_en": "Choose the correct sentence (Tenses).",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "Before you know it, your children will have grown up."
+        },
+        {
+          "key": "2",
+          "text": "Before you will know it, your children will have grown up."
+        },
+        {
+          "key": "3",
+          "text": "Before you knew it, your children will have grown up."
+        },
+        {
+          "key": "4",
+          "text": "Before you shall know it, your children will have grown up."
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Before you know it, your children will have grown up."
+        },
+        {
+          "key": "2",
+          "text": "Before you will know it, your children will have grown up."
+        },
+        {
+          "key": "3",
+          "text": "Before you knew it, your children will have grown up."
+        },
+        {
+          "key": "4",
+          "text": "Before you shall know it, your children will have grown up."
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — Before you know it, your children will have grown up.",
+      "explanation_hi": "भविष्य के संदर्भ में ‘before’ जैसे समयवाचक उपवाक्य में सामान्यतः Simple Present का प्रयोग होता है, ‘will’ का नहीं। इसलिए ‘Before you know it’ सही है और मुख्य वाक्य में ‘will have grown up’ भविष्य पूर्ण काल दर्शाता है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 36",
+      "source_reference": "SR-45 original question paper, प्रश्न 36, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q037",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण — विशेषण",
+      "canonical_subtopic": "दो वस्तुओं की तुलना",
+      "question_number": 37,
+      "question_text_hi": "रिक्त स्थान में सही comparative degree भरिए: Of the two languages I am learning, I find English the ______.",
+      "question_text_en": "Fill in the blank using the correct comparative: Of the two languages I am learning, I find English the ______.",
+      "original_question_text_en": "Fill in the blank using the correct comparative: Of the two languages I am learning, I find English the ______.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "easiest"
+        },
+        {
+          "key": "2",
+          "text": "easier"
+        },
+        {
+          "key": "3",
+          "text": "easy"
+        },
+        {
+          "key": "4",
+          "text": "very easy"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "easiest"
+        },
+        {
+          "key": "2",
+          "text": "easier"
+        },
+        {
+          "key": "3",
+          "text": "easy"
+        },
+        {
+          "key": "4",
+          "text": "very easy"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — easier",
+      "explanation_hi": "दो भाषाओं की तुलना की जा रही है, इसलिए comparative degree ‘easier’ का प्रयोग होगा। ‘The’ के बाद भी comparative रूप ‘the easier’ सही है। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 37",
+      "source_reference": "SR-45 original question paper, प्रश्न 37, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q038",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण — वाच्य",
+      "canonical_subtopic": "Passive से Active Voice",
+      "question_number": 38,
+      "question_text_hi": "दिए गए Passive वाक्य का सही Active रूप चुनिए: These doors must be shut.",
+      "question_text_en": "Choose the correct active sentence for the passive sentence: These doors must be shut.",
+      "original_question_text_en": "Choose the correct active sentence for the passive sentence: These doors must be shut.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "You are requested to shut these doors."
+        },
+        {
+          "key": "2",
+          "text": "You must shut these doors."
+        },
+        {
+          "key": "3",
+          "text": "You will shut the doors."
+        },
+        {
+          "key": "4",
+          "text": "You are ordered to shut the doors."
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "You are requested to shut these doors."
+        },
+        {
+          "key": "2",
+          "text": "You must shut these doors."
+        },
+        {
+          "key": "3",
+          "text": "You will shut the doors."
+        },
+        {
+          "key": "4",
+          "text": "You are ordered to shut the doors."
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — You must shut these doors.",
+      "explanation_hi": "Passive वाक्य ‘These doors must be shut’ में modal verb ‘must’ है। Active रूप में कर्ता ‘you’ और मूल क्रिया ‘shut’ आएगी: ‘You must shut these doors.’ इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 38",
+      "source_reference": "SR-45 original question paper, प्रश्न 38, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q039",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "व्याकरण — Prepositions",
+      "canonical_subtopic": "Along का प्रयोग",
+      "question_number": 39,
+      "question_text_hi": "सही विकल्प चुनिए: His chamber is ______ the corridor.",
+      "question_text_en": "Identify the correct option: His chamber is ______ the corridor.",
+      "original_question_text_en": "Identify the correct option: His chamber is ______ the corridor.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "along"
+        },
+        {
+          "key": "2",
+          "text": "about"
+        },
+        {
+          "key": "3",
+          "text": "into"
+        },
+        {
+          "key": "4",
+          "text": "among"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "along"
+        },
+        {
+          "key": "2",
+          "text": "about"
+        },
+        {
+          "key": "3",
+          "text": "into"
+        },
+        {
+          "key": "4",
+          "text": "among"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — along",
+      "explanation_hi": "‘Along the corridor’ का अर्थ गलियारे के साथ-साथ या उसकी दिशा में होता है। वाक्य में स्थान-संबंध बताने के लिए ‘along’ उपयुक्त preposition है। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 39",
+      "source_reference": "SR-45 original question paper, प्रश्न 39, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q040",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "अंग्रेज़ी",
+      "canonical_topic": "शब्द-रचना",
+      "canonical_subtopic": "Antonym बनाने वाला prefix",
+      "question_number": 40,
+      "question_text_hi": "‘Appropriated’ शब्द का विलोम बनाने के लिए कौनसा prefix लगाया जाएगा?",
+      "question_text_en": "Choose the prefix that indicates the antonym of the word ‘appropriated’.",
+      "original_question_text_en": "Choose the prefix that indicates the antonym of the word ‘appropriated’.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "in-"
+        },
+        {
+          "key": "2",
+          "text": "un-"
+        },
+        {
+          "key": "3",
+          "text": "dis-"
+        },
+        {
+          "key": "4",
+          "text": "mis-"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "in-"
+        },
+        {
+          "key": "2",
+          "text": "un-"
+        },
+        {
+          "key": "3",
+          "text": "dis-"
+        },
+        {
+          "key": "4",
+          "text": "mis-"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — mis-",
+      "explanation_hi": "‘Appropriated’ के साथ prefix ‘mis-’ लगाने पर ‘misappropriated’ बनता है, जिसका अर्थ अनुचित रूप से अपने उपयोग में लेना है। इसलिए विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with a published question transcription; selected option reconciled against the RPSC official final answer key. The original scanned-page visual review and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 40",
+      "source_reference": "SR-45 original question paper, प्रश्न 40, PDF पृष्ठ 8; OCR and published question transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    }
+  ]
+}

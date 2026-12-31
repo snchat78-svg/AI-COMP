@@ -1,3 +1,15 @@
+## 2026-12-31 — SR-40/SR-45 second intake tranche
+
+- Added 23 more source-attributed review candidates: SR-40 Q7–Q19 (13; original PDF pp.3–6) and SR-45 Q31–Q40 (10; original PDF p.8). Cumulative locally loaded candidates for these two papers: SR-40 18, SR-45 39, total 57.
+- Existing official deletions remain excluded (SR-40 Q6/Q85; SR-45 Q68/Q71). SR-45 Q28 stays deferred pending original Venn-diagram image inspection and key/transcription reconciliation. Other question ranges are not yet extracted in the app.
+- Registered the new JSON assets in pubspec and the offline review loader; regression tests assert the added ranges and review-only flags. Updated aggregate local loader assertions to 3,838 records and 635 pending local taxonomy mappings.
+- All records preserve the original paper SHA-256 and exact PDF page locators, official final-key URLs/status, four options, Hindi answers and explanations. Canonical concept IDs and reviewer approval remain pending; no learner verified-PYQ promotion or DB write occurred. Original page-image QA remains pending in the raw extraction manifests.
+- Exact-head CI for previous content commits had not completed when this update was prepared; this commit also requires a complete green CI/APK cycle before validation.
+
+**NEXT EXACT ACTION:** run exact-head CI for this second tranche; after it passes, continue the next contiguous SR-40 paper questions and remaining SR-45 question ranges without duplicating Q1–Q40.
+
+---
+
 ## 2026-12-31 — update aggregate local-loader test after SR-40/SR-45 intake
 
 - Reconciled the aggregate Flutter test with the 34 new SR-40/SR-45 review candidates: total rows 3,815 (from 3,781); pending local-only topic mappings 612 (from 578). This is a count-only assertion update; it does not change question content or promote any candidate.
