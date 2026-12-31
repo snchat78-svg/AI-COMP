@@ -1,3 +1,14 @@
+## 2026-12-31 — SR-40/SR-45 third intake tranche
+
+- Added 17 question candidates: SR-40 Q20–Q30 (11; original PDF pp.7–9) and SR-45 Q41–Q46 (6; original PDF p.9). Cumulative local loader candidates: SR-40 29, SR-45 45, combined 74.
+- Official deletions remain excluded (SR-40 Q6/Q85; SR-45 Q68/Q71). SR-45 Q28 is still deferred due the diagram-source conflict. Remaining ranges are not yet extracted.
+- Added new JSON assets, loader registrations and focused tests; aggregate candidate assertions now expect 3,855 total rows and 652 pending local taxonomy mappings. All candidates remain NEEDS_REVIEW, candidate-only and live DB false; canonical concept approval and original-page visual QA remain pending.
+- Exact-head CI on this commit must complete before the integrated candidate bank is considered validated.
+
+**NEXT EXACT ACTION:** inspect exact-head CI and then continue SR-40 Q31 onward and SR-45 Q47 onward.
+
+---
+
 ## 2026-12-31 — SR-40/SR-45 second intake tranche
 
 - Added 23 more source-attributed review candidates: SR-40 Q7–Q19 (13; original PDF pp.3–6) and SR-45 Q31–Q40 (10; original PDF p.8). Cumulative locally loaded candidates for these two papers: SR-40 18, SR-45 39, total 57.

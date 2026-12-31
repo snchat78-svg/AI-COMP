@@ -1,0 +1,943 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-40 source-attributed review-only candidates with Hindi answers and explanations; canonical review and original-page visual QA pending.",
+  "candidate_count": 11,
+  "source_question_count": 150,
+  "exam_total_question_count": 150,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    6,
+    85
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-40",
+    "path": "docs/sources/40%20gk.pdf",
+    "sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+    "pdf_pages": 32,
+    "total_questions": 150,
+    "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+    "exam_date": "2023-01-28",
+    "paper_name": "Paper-I General Studies",
+    "paper_code": "II (cover OCR; visual confirmation pending)",
+    "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+    "final_key_published": "RPSC Official Final Answer Key issued 10-01-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "transcription_crosscheck": "PUBLISHED_QUESTION_TRANSCRIPTION_CROSSCHECKED; FINAL_KEY_OPTION_NUMBERS_MATCHED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q020",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान राजव्यवस्था",
+      "canonical_topic": "राज्य मानवाधिकार आयोग",
+      "canonical_subtopic": "राज्य मानवाधिकार आयोग की संरचना",
+      "question_number": 20,
+      "question_text_hi": "राजस्थान राज्य मानवाधिकार आयोग के संबंध में कथनों पर विचार कीजिए: (I) यह मानव अधिकार संरक्षण अधिनियम, 1993 के अंतर्गत एक स्वायत्त मानवाधिकार निगरानी संस्था है। (II) इसकी स्वायत्तता नियुक्ति-पद्धति, निश्चित कार्यकाल और वित्तीय स्वायत्तता में निहित है। (III) किसी प्रतिष्ठित विधिवेत्ता को अध्यक्ष नियुक्त किया जा सकता है। सही विकल्प चुनिए।",
+      "question_text_en": "Consider statements about Rajasthan State Human Rights Commission: (I) it derives authority from Protection of Human Rights Act 1993; (II) autonomy lies in appointment method, fixed tenure and financial autonomy; (III) a distinguished jurist may be appointed Chairperson. Select the correct option.",
+      "original_question_text_en": "Consider statements about Rajasthan State Human Rights Commission: (I) it derives authority from Protection of Human Rights Act 1993; (II) autonomy lies in appointment method, fixed tenure and financial autonomy; (III) a distinguished jurist may be appointed Chairperson. Select the correct option.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "कथन I और II सत्य हैं"
+        },
+        {
+          "key": "2",
+          "text": "कथन II और III सत्य हैं"
+        },
+        {
+          "key": "3",
+          "text": "कथन I और III सत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "कथन I, II और III सभी सत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Statements I and II are true"
+        },
+        {
+          "key": "2",
+          "text": "Statements II and III are true"
+        },
+        {
+          "key": "3",
+          "text": "Statements I and III are true"
+        },
+        {
+          "key": "4",
+          "text": "Statements I, II and III are all true"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — कथन I और II सत्य हैं",
+      "explanation_hi": "राज्य मानवाधिकार आयोग मानव अधिकार संरक्षण अधिनियम, 1993 के तहत वैधानिक संस्था है। इसकी स्वायत्तता नियुक्ति की पद्धति, निश्चित कार्यकाल और वित्तीय स्वतंत्रता से जुड़ी है। अध्यक्ष के लिए केवल प्रतिष्ठित विधिवेत्ता होना पर्याप्त नहीं; कानून में उच्च न्यायालय के मुख्य न्यायाधीश/न्यायाधीश की अर्हता निर्धारित है। इसलिए केवल कथन I और II सत्य हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 20",
+      "source_reference": "SR-40 original question paper, प्रश्न 20, PDF पृष्ठ 7; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q021",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "नगरपालिका एवं स्थानीय स्वशासन",
+      "canonical_subtopic": "नगरपालिकाओं की कर लगाने की शक्ति",
+      "question_number": 21,
+      "question_text_hi": "भारतीय संविधान का कौनसा अनुच्छेद नगरपालिकाओं को कर, शुल्क, पथकर और फीस लगाने, एकत्र करने तथा विनियोजित करने के लिए अधिकृत करता है?",
+      "question_text_en": "Which Article authorises municipalities to levy, collect and appropriate taxes, duties, tolls and fees?",
+      "original_question_text_en": "Which Article authorises municipalities to levy, collect and appropriate taxes, duties, tolls and fees?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 243W"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 243X"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 243Y"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 243Z"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 243W"
+        },
+        {
+          "key": "2",
+          "text": "Article 243X"
+        },
+        {
+          "key": "3",
+          "text": "Article 243Y"
+        },
+        {
+          "key": "4",
+          "text": "Article 243Z"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अनुच्छेद 243X",
+      "explanation_hi": "अनुच्छेद 243X राज्य विधानमंडल को नगरपालिकाओं को कर, शुल्क, पथकर और फीस लगाने, एकत्र करने तथा विनियोजित करने का अधिकार देने की शक्ति देता है। अनुच्छेद 243W नगरपालिकाओं के कार्यों और उत्तरदायित्वों से संबंधित है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 21",
+      "source_reference": "SR-40 original question paper, प्रश्न 21, PDF पृष्ठ 7; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q022",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान राजव्यवस्था",
+      "canonical_topic": "सूचना का अधिकार",
+      "canonical_subtopic": "राजस्थान सूचना आयोग के नियम एवं दण्ड",
+      "question_number": 22,
+      "question_text_hi": "निम्न कथनों पर विचार कीजिए: (I) राजस्थान सूचना आयोग (प्रबंधन) विनियम, 2007 सूचना का अधिकार अधिनियम, 2005 की धारा 15(4) के तहत बनाए गए थे। (II) आयोग लोक सूचना अधिकारी पर ₹250 प्रतिदिन और अधिकतम ₹50,000 का दण्ड लगा सकता है। सही विकल्प चुनिए।",
+      "question_text_en": "Consider: (I) Rajasthan Information Commission (Management) Regulations 2007 were framed under Section 15(4) of RTI Act 2005; (II) the Commission may impose ₹250 per day up to ₹50,000 on a Public Information Officer.",
+      "original_question_text_en": "Consider: (I) Rajasthan Information Commission (Management) Regulations 2007 were framed under Section 15(4) of RTI Act 2005; (II) the Commission may impose ₹250 per day up to ₹50,000 on a Public Information Officer.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल कथन I सत्य है"
+        },
+        {
+          "key": "2",
+          "text": "केवल कथन II सत्य है"
+        },
+        {
+          "key": "3",
+          "text": "कथन I और II दोनों सत्य हैं"
+        },
+        {
+          "key": "4",
+          "text": "कथन I और II दोनों असत्य हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only statement I is true"
+        },
+        {
+          "key": "2",
+          "text": "Only statement II is true"
+        },
+        {
+          "key": "3",
+          "text": "Both statements I and II are true"
+        },
+        {
+          "key": "4",
+          "text": "Both statements I and II are false"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — केवल कथन I सत्य है",
+      "explanation_hi": "धारा 15(4) के तहत राज्य सूचना आयोग के प्रबंधन संबंधी विनियम बनाए जा सकते हैं, इसलिए कथन I सही है। सूचना का अधिकार अधिनियम की धारा 20 में अधिकतम दण्ड ₹25,000 है, ₹50,000 नहीं; इसलिए कथन II गलत है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 7,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 22",
+      "source_reference": "SR-40 original question paper, प्रश्न 22, PDF पृष्ठ 7; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=7",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q023",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "मानवाधिकार संरक्षण अधिनियम",
+      "canonical_subtopic": "राज्य मानवाधिकार आयोग का अध्याय",
+      "question_number": 23,
+      "question_text_hi": "मानव अधिकार संरक्षण अधिनियम, 1993 के किस अध्याय में राज्य मानवाधिकार आयोग से संबंधित प्रावधान किए गए हैं?",
+      "question_text_en": "In which Chapter of the Protection of Human Rights Act 1993 are State Human Rights Commission provisions made?",
+      "original_question_text_en": "In which Chapter of the Protection of Human Rights Act 1993 are State Human Rights Commission provisions made?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अध्याय IV"
+        },
+        {
+          "key": "2",
+          "text": "अध्याय V"
+        },
+        {
+          "key": "3",
+          "text": "अध्याय VIII"
+        },
+        {
+          "key": "4",
+          "text": "अध्याय VII"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Chapter IV"
+        },
+        {
+          "key": "2",
+          "text": "Chapter V"
+        },
+        {
+          "key": "3",
+          "text": "Chapter VIII"
+        },
+        {
+          "key": "4",
+          "text": "Chapter VII"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अध्याय V",
+      "explanation_hi": "मानव अधिकार संरक्षण अधिनियम, 1993 का अध्याय V (धारा 21 से 29) राज्य मानवाधिकार आयोगों से संबंधित है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 23",
+      "source_reference": "SR-40 original question paper, प्रश्न 23, PDF पृष्ठ 8; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q024",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान राजव्यवस्था",
+      "canonical_topic": "मुख्यमंत्री एवं मंत्रिपरिषद",
+      "canonical_subtopic": "अनुच्छेद 163 और 164",
+      "question_number": 24,
+      "question_text_hi": "निम्न कथनों पर विचार कीजिए: I. अनुच्छेद 163 के अनुसार राज्यपाल को सहायता और सलाह देने के लिए मंत्रिपरिषद होगी। II. अनुच्छेद 164(1) के अनुसार मुख्यमंत्री की नियुक्ति राज्यपाल करता है। III. अनुच्छेद 164(1) के अनुसार मंत्री राज्यपाल के प्रसादपर्यंत पद धारण करते हैं। सही कूट चुनिए।",
+      "question_text_en": "Consider: Article 163 provides a Council of Ministers to aid and advise Governor; under Article 164(1) the Chief Minister is appointed by Governor; ministers hold office during Governor's pleasure.",
+      "original_question_text_en": "Consider: Article 163 provides a Council of Ministers to aid and advise Governor; under Article 164(1) the Chief Minister is appointed by Governor; ministers hold office during Governor's pleasure.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल I सही है"
+        },
+        {
+          "key": "2",
+          "text": "केवल II सही है"
+        },
+        {
+          "key": "3",
+          "text": "केवल I और III सही हैं"
+        },
+        {
+          "key": "4",
+          "text": "I, II और III सभी सही हैं"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Only I is correct"
+        },
+        {
+          "key": "2",
+          "text": "Only II is correct"
+        },
+        {
+          "key": "3",
+          "text": "Only I and III are correct"
+        },
+        {
+          "key": "4",
+          "text": "I, II and III are all correct"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — I, II और III सभी सही हैं",
+      "explanation_hi": "अनुच्छेद 163 राज्यपाल को सहायता और सलाह देने वाली मंत्रिपरिषद का प्रावधान करता है। अनुच्छेद 164(1) मुख्यमंत्री की नियुक्ति राज्यपाल द्वारा और मंत्रियों का पद राज्यपाल के प्रसादपर्यंत बताता है। तीनों कथन सही हैं।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 24",
+      "source_reference": "SR-40 original question paper, प्रश्न 24, PDF पृष्ठ 8; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q025",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "सूचना का अधिकार",
+      "canonical_subtopic": "RTI अधिनियम की धारा 4 के दायित्व",
+      "question_number": 25,
+      "question_text_hi": "सूचना का अधिकार अधिनियम, 2005 की धारा 4 के अनुसार लोक प्राधिकारी के दायित्व में निम्न में से क्या शामिल नहीं है?",
+      "question_text_en": "Which is not included in the obligations of a public authority under Section 4 of the RTI Act 2005?",
+      "original_question_text_en": "Which is not included in the obligations of a public authority under Section 4 of the RTI Act 2005?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अपने संगठन के विवरण, कृत्य और कर्तव्यों को 120 दिनों के भीतर प्रकाशित करना"
+        },
+        {
+          "key": "2",
+          "text": "प्रकाशित सूचनाओं को प्रत्येक माह अद्यतन करना"
+        },
+        {
+          "key": "3",
+          "text": "अभिलेखों को इस अधिकार के उपयोग के लिए समुचित रूप से सूचीबद्ध करना"
+        },
+        {
+          "key": "4",
+          "text": "अभिलेखों का कम्प्यूटरीकरण सुनिश्चित करना"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Publish particulars, functions and duties within 120 days"
+        },
+        {
+          "key": "2",
+          "text": "Update published information every month"
+        },
+        {
+          "key": "3",
+          "text": "Duly index records to facilitate this right"
+        },
+        {
+          "key": "4",
+          "text": "Ensure records are computerised"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — प्रकाशित सूचनाओं को प्रत्येक माह अद्यतन करना",
+      "explanation_hi": "धारा 4(1)(b) के अनुसार लोक प्राधिकारी को निर्धारित विवरण 120 दिनों के भीतर प्रकाशित करने होते हैं और प्रकाशित जानकारी को समय-समय पर अद्यतन करना होता है, पर हर महीने अद्यतन करना अनिवार्य नहीं है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 8,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 25",
+      "source_reference": "SR-40 original question paper, प्रश्न 25, PDF पृष्ठ 8; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=8",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q026",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "सूचना का अधिकार",
+      "canonical_subtopic": "RTI अधिनियम की धारा 8 की अपवाद सूची",
+      "question_number": 26,
+      "question_text_hi": "सूचना का अधिकार अधिनियम, 2005 की धारा 8(1) में किस सूचना को देने से छूट का उल्लेख नहीं है?",
+      "question_text_en": "Which is not mentioned as an exemption under Section 8(1) of RTI Act 2005?",
+      "original_question_text_en": "Which is not mentioned as an exemption under Section 8(1) of RTI Act 2005?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "ऐसी सूचना जिससे संसद या राज्य विधानमंडल के विशेषाधिकार का उल्लंघन हो"
+        },
+        {
+          "key": "2",
+          "text": "विदेशी सरकार से गोपनीय रूप से प्राप्त सूचना"
+        },
+        {
+          "key": "3",
+          "text": "ऐसी सूचना जिसके प्रकटीकरण से भारत की संप्रभुता और अखंडता प्रभावित हो"
+        },
+        {
+          "key": "4",
+          "text": "ऐसी सूचना जिससे राज्य की विकास प्रक्रिया बाधित हो"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Information causing breach of privilege of Parliament or a State Legislature"
+        },
+        {
+          "key": "2",
+          "text": "Information received in confidence from a foreign Government"
+        },
+        {
+          "key": "3",
+          "text": "Information whose disclosure affects India's sovereignty and integrity"
+        },
+        {
+          "key": "4",
+          "text": "Information that hampers the development process of the State"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — ऐसी सूचना जिससे राज्य की विकास प्रक्रिया बाधित हो",
+      "explanation_hi": "धारा 8(1) में संसद/विधानमंडल के विशेषाधिकार, विदेशी सरकार से गोपनीय सूचना तथा संप्रभुता और अखंडता पर प्रभाव जैसी छूटें हैं। ‘राज्य की विकास प्रक्रिया बाधित होना’ इस सूची में निर्दिष्ट छूट नहीं है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 26",
+      "source_reference": "SR-40 original question paper, प्रश्न 26, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q027",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संविधान के अनुच्छेद",
+      "canonical_subtopic": "अनुच्छेदों एवं प्रावधानों का मिलान",
+      "question_number": 27,
+      "question_text_hi": "निम्नलिखित में से कौनसा युग्म (संविधान का अनुच्छेद — प्रावधान) सही सुमेलित नहीं है?",
+      "question_text_en": "Which pair (Article — provision) is not correctly matched?",
+      "original_question_text_en": "Which pair (Article — provision) is not correctly matched?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अनुच्छेद 248 — अवशिष्ट विधायी शक्तियाँ"
+        },
+        {
+          "key": "2",
+          "text": "अनुच्छेद 250 — आपातकाल के दौरान संसद की राज्य सूची पर कानून बनाने की शक्ति"
+        },
+        {
+          "key": "3",
+          "text": "अनुच्छेद 252 — दो या अधिक राज्यों की सहमति से संसद द्वारा कानून बनाना"
+        },
+        {
+          "key": "4",
+          "text": "अनुच्छेद 253 — कुछ अतिरिक्त न्यायालयों की स्थापना हेतु संसद की शक्ति"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Article 248 — Residuary legislative powers"
+        },
+        {
+          "key": "2",
+          "text": "Article 250 — Parliament's power to legislate on State List during Emergency"
+        },
+        {
+          "key": "3",
+          "text": "Article 252 — Parliament legislating for two or more States by consent"
+        },
+        {
+          "key": "4",
+          "text": "Article 253 — Parliament's power to establish additional courts"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — अनुच्छेद 253 — कुछ अतिरिक्त न्यायालयों की स्थापना हेतु संसद की शक्ति",
+      "explanation_hi": "अनुच्छेद 253 संसद को अंतरराष्ट्रीय संधियों और समझौतों को लागू करने के लिए कानून बनाने की शक्ति देता है। अतिरिक्त न्यायालयों की स्थापना अनुच्छेद 247 से संबंधित है। अतः विकल्प 4 का युग्म गलत है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 27",
+      "source_reference": "SR-40 original question paper, प्रश्न 27, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q028",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भूगोल",
+      "canonical_topic": "विश्व का भौतिक भूगोल",
+      "canonical_subtopic": "ओज़ार्क पठार का स्थान",
+      "question_number": 28,
+      "question_text_hi": "ओज़ार्क पठार कहाँ स्थित है?",
+      "question_text_en": "Where is the Ozark Plateau located?",
+      "original_question_text_en": "Where is the Ozark Plateau located?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "उत्तरी ब्राजील"
+        },
+        {
+          "key": "2",
+          "text": "ग्वाटेमाला"
+        },
+        {
+          "key": "3",
+          "text": "संयुक्त राज्य अमेरिका"
+        },
+        {
+          "key": "4",
+          "text": "मैक्सिको"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "North Brazil"
+        },
+        {
+          "key": "2",
+          "text": "Guatemala"
+        },
+        {
+          "key": "3",
+          "text": "United States of America"
+        },
+        {
+          "key": "4",
+          "text": "Mexico"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — संयुक्त राज्य अमेरिका",
+      "explanation_hi": "ओज़ार्क पठार संयुक्त राज्य अमेरिका के मध्य भाग में स्थित है, जिसका मुख्य विस्तार मिसौरी और अर्कांसस राज्यों में है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 28",
+      "source_reference": "SR-40 original question paper, प्रश्न 28, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q029",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "समसामयिकी",
+      "canonical_topic": "अंतरराष्ट्रीय पर्यावरण सम्मेलन",
+      "canonical_subtopic": "COP-27 का आयोजन",
+      "question_number": 29,
+      "question_text_hi": "नवंबर 2022 में संयुक्त राष्ट्र जलवायु परिवर्तन सम्मेलन COP-27 किस देश में आयोजित हुआ था?",
+      "question_text_en": "In which country was COP27 held in November 2022?",
+      "original_question_text_en": "In which country was COP27 held in November 2022?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सऊदी अरब"
+        },
+        {
+          "key": "2",
+          "text": "मिस्र"
+        },
+        {
+          "key": "3",
+          "text": "ईरान"
+        },
+        {
+          "key": "4",
+          "text": "तुर्कमेनिस्तान"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Saudi Arabia"
+        },
+        {
+          "key": "2",
+          "text": "Egypt"
+        },
+        {
+          "key": "3",
+          "text": "Iran"
+        },
+        {
+          "key": "4",
+          "text": "Turkmenistan"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — मिस्र",
+      "explanation_hi": "COP-27 का आयोजन नवंबर 2022 में मिस्र के शर्म-अल-शेख में हुआ था।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 29",
+      "source_reference": "SR-40 original question paper, प्रश्न 29, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-40-Q030",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भूगोल",
+      "canonical_topic": "विश्व का पर्यावरण एवं पारिस्थितिकी",
+      "canonical_subtopic": "Global-200 का अर्थ",
+      "question_number": 30,
+      "question_text_hi": "‘Global-200’ से क्या अभिप्राय है?",
+      "question_text_en": "What does Global-200 refer to?",
+      "original_question_text_en": "What does Global-200 refer to?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "विश्व के सर्वाधिक समृद्ध, दुर्लभ और विशिष्ट पारिस्थितिक क्षेत्रों से"
+        },
+        {
+          "key": "2",
+          "text": "विश्व के शीर्ष 200 हरित उद्योगों से"
+        },
+        {
+          "key": "3",
+          "text": "विश्व के शीर्ष 200 शैक्षणिक संस्थानों से"
+        },
+        {
+          "key": "4",
+          "text": "विश्व के सर्वाधिक महत्वपूर्ण पर्यटन केन्द्रों से"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "The richest, rarest and most distinctive ecoregions in the world"
+        },
+        {
+          "key": "2",
+          "text": "Top 200 green industries"
+        },
+        {
+          "key": "3",
+          "text": "Top 200 educational institutes"
+        },
+        {
+          "key": "4",
+          "text": "Most important tourist centres"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — विश्व के सर्वाधिक समृद्ध, दुर्लभ और विशिष्ट पारिस्थितिक क्षेत्रों से",
+      "explanation_hi": "Global-200 WWF द्वारा संरक्षण की दृष्टि से प्राथमिकता वाले विश्व के समृद्ध, दुर्लभ और विशिष्ट पारिस्थितिक क्षेत्रों की सूची है।",
+      "answer_review_flag": "",
+      "exam_name": "Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022",
+      "exam_year": 2022,
+      "exam_date": "2023-01-28",
+      "paper_name": "Paper-I General Studies",
+      "paper_code": "II (cover OCR; visual confirmation pending)",
+      "booklet_code": "WEPO-32 (cover OCR; visual confirmation pending)",
+      "language": "Hindi and English",
+      "source_sha256": "5a35d38374b13a86843480cc494d1e437316325bca902d71fcf59c1bc1ee8b7e",
+      "answer_key_label": "RPSC Official Final Answer Key issued 10-01-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-01-10",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-40 | Protection Officer General Studies Paper-I 2022 — प्रश्न 30",
+      "source_reference": "SR-40 original question paper, प्रश्न 30, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR40",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C98E4B08-D43D-4A45-A782-CF4C9F95570C.pdf",
+        "https://topkaro.com/rpsc/protection-officer/previous-year-papers/2022"
+      ]
+    }
+  ]
+}

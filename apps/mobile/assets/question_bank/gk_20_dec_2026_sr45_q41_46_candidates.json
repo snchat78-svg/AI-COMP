@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-45 source-attributed review-only candidates with Hindi answers and explanations; canonical review and original-page visual QA pending.",
+  "candidate_count": 6,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    68,
+    71
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-45",
+    "path": "docs/sources/45.%20gk.pdf",
+    "sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+    "exam_date": "2022-10-20",
+    "paper_name": "General Studies - Coach (Group-D), Paper-I",
+    "paper_code": "OD (cover OCR; visual confirmation pending)",
+    "booklet_code": "Not confirmed",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+    "final_key_published": "RPSC Official Final Answer Key issued 13-02-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "transcription_crosscheck": "PUBLISHED_QUESTION_TRANSCRIPTION_CROSSCHECKED; FINAL_KEY_OPTION_NUMBERS_MATCHED",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q041",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "जनसंख्या भूगोल",
+      "canonical_subtopic": "2001–2011 की सर्वाधिक जनसंख्या वृद्धि",
+      "question_number": 41,
+      "question_text_hi": "2001–2011 के दशक में राजस्थान में सर्वाधिक जनसंख्या वृद्धि दर किस जिले में थी?",
+      "question_text_en": "Which Rajasthan district had the highest population growth rate during 2001–2011?",
+      "original_question_text_en": "Which Rajasthan district had the highest population growth rate during 2001–2011?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बाड़मेर"
+        },
+        {
+          "key": "2",
+          "text": "जयपुर"
+        },
+        {
+          "key": "3",
+          "text": "कोटा"
+        },
+        {
+          "key": "4",
+          "text": "जोधपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Barmer"
+        },
+        {
+          "key": "2",
+          "text": "Jaipur"
+        },
+        {
+          "key": "3",
+          "text": "Kota"
+        },
+        {
+          "key": "4",
+          "text": "Jodhpur"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — बाड़मेर",
+      "explanation_hi": "जनगणना 2011 के दशकिक आँकड़ों के अनुसार राजस्थान में 2001–2011 के बीच सर्वाधिक जनसंख्या वृद्धि दर बाड़मेर जिले में दर्ज की गई थी।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 41",
+      "source_reference": "SR-45 original question paper, प्रश्न 41, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q042",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "वन्यजीव एवं संरक्षित क्षेत्र",
+      "canonical_subtopic": "भारत का 52वाँ टाइगर रिजर्व",
+      "question_number": 42,
+      "question_text_hi": "भारत के 52वें टाइगर रिजर्व के रूप में किस वन्यजीव अभयारण्य को अधिसूचित किया गया था?",
+      "question_text_en": "Which wildlife sanctuary was notified as India's 52nd Tiger Reserve?",
+      "original_question_text_en": "Which wildlife sanctuary was notified as India's 52nd Tiger Reserve?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "रामगढ़ विषधारी, राजस्थान"
+        },
+        {
+          "key": "2",
+          "text": "मुकुंदरा हिल्स, राजस्थान"
+        },
+        {
+          "key": "3",
+          "text": "श्रीविल्लिपुथुर-मेगामलाई, तमिलनाडु"
+        },
+        {
+          "key": "4",
+          "text": "गुरु घासीदास राष्ट्रीय उद्यान, छत्तीसगढ़"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ramgarh Vishdhari, Rajasthan"
+        },
+        {
+          "key": "2",
+          "text": "Mukundra Hills, Rajasthan"
+        },
+        {
+          "key": "3",
+          "text": "Srivilliputhur-Megamalai, Tamil Nadu"
+        },
+        {
+          "key": "4",
+          "text": "Guru Ghasidas National Park, Chhattisgarh"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — रामगढ़ विषधारी, राजस्थान",
+      "explanation_hi": "रामगढ़ विषधारी वन्यजीव अभयारण्य, बूंदी (राजस्थान) को मई 2022 में भारत के 52वें टाइगर रिजर्व के रूप में अधिसूचित किया गया था।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 42",
+      "source_reference": "SR-45 original question paper, प्रश्न 42, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q043",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "सामान्य विज्ञान",
+      "canonical_topic": "रसायन विज्ञान",
+      "canonical_subtopic": "मोल अवधारणा एवं परमाणु द्रव्यमान",
+      "question_number": 43,
+      "question_text_hi": "3.011 × 10²³ नाइट्रोजन परमाणुओं का द्रव्यमान कितना होगा?",
+      "question_text_en": "What is the mass of 3.011 × 10²³ nitrogen atoms?",
+      "original_question_text_en": "What is the mass of 3.011 × 10²³ nitrogen atoms?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "3.011 ग्राम"
+        },
+        {
+          "key": "2",
+          "text": "3.011 × 10²³ ग्राम"
+        },
+        {
+          "key": "3",
+          "text": "7 ग्राम"
+        },
+        {
+          "key": "4",
+          "text": "14 ग्राम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "3.011 g"
+        },
+        {
+          "key": "2",
+          "text": "3.011 × 10²³ g"
+        },
+        {
+          "key": "3",
+          "text": "7 g"
+        },
+        {
+          "key": "4",
+          "text": "14 g"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — 7 ग्राम",
+      "explanation_hi": "3.011 × 10²³ परमाणु एवोगैड्रो संख्या का आधा है, अर्थात 0.5 मोल। नाइट्रोजन परमाणु का मोलर द्रव्यमान 14 ग्राम/मोल है। द्रव्यमान = 0.5 × 14 = 7 ग्राम।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 43",
+      "source_reference": "SR-45 original question paper, प्रश्न 43, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q044",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय सामान्य ज्ञान",
+      "canonical_topic": "समसामयिकी एवं सम्मान",
+      "canonical_subtopic": "फ्रांस का सर्वोच्च नागरिक सम्मान",
+      "question_number": 44,
+      "question_text_hi": "फ्रांस का सर्वोच्च नागरिक सम्मान ‘Chevalier de la Légion d’Honneur’ किसे प्रदान किया गया था?",
+      "question_text_en": "To whom was the French Government's highest civilian award presented?",
+      "original_question_text_en": "To whom was the French Government's highest civilian award presented?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "अदार पूनावाला"
+        },
+        {
+          "key": "2",
+          "text": "नरेन्द्र मोदी"
+        },
+        {
+          "key": "3",
+          "text": "रामनाथ कोविन्द"
+        },
+        {
+          "key": "4",
+          "text": "शशि थरूर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Adar Poonawalla"
+        },
+        {
+          "key": "2",
+          "text": "Narendra Modi"
+        },
+        {
+          "key": "3",
+          "text": "Ram Nath Kovind"
+        },
+        {
+          "key": "4",
+          "text": "Shashi Tharoor"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — शशि थरूर",
+      "explanation_hi": "अगस्त 2022 में फ्रांस का सर्वोच्च नागरिक सम्मान ‘Chevalier de la Légion d’Honneur’ शशि थरूर को प्रदान किया गया था।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 44",
+      "source_reference": "SR-45 original question paper, प्रश्न 44, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q045",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "संविधान की प्रस्तावना",
+      "canonical_subtopic": "निर्वाचित राष्ट्रपति एवं गणराज्य",
+      "question_number": 45,
+      "question_text_hi": "भारतीय संविधान की प्रस्तावना की कौनसी विशेषता ‘निर्वाचित राष्ट्रपति’ द्वारा रेखांकित होती है?",
+      "question_text_en": "Which feature of the Preamble is underlined by an elected President?",
+      "original_question_text_en": "Which feature of the Preamble is underlined by an elected President?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सम्पूर्ण प्रभुत्व सम्पन्न"
+        },
+        {
+          "key": "2",
+          "text": "समाजवादी"
+        },
+        {
+          "key": "3",
+          "text": "पंथनिरपेक्ष"
+        },
+        {
+          "key": "4",
+          "text": "गणराज्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Sovereign"
+        },
+        {
+          "key": "2",
+          "text": "Socialist"
+        },
+        {
+          "key": "3",
+          "text": "Secular"
+        },
+        {
+          "key": "4",
+          "text": "Republic"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — गणराज्य",
+      "explanation_hi": "गणराज्य में राष्ट्राध्यक्ष वंशानुगत नहीं होता, बल्कि निर्वाचित होता है। भारत का राष्ट्रपति निर्वाचित पद है, इसलिए यह विशेषता गणराज्य को दर्शाती है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 45",
+      "source_reference": "SR-45 original question paper, प्रश्न 45, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q046",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "अरावली पर्वतमाला",
+      "canonical_subtopic": "भानगढ़, सिरावास एवं बिलाली",
+      "question_number": 46,
+      "question_text_hi": "भानगढ़, सिरावास और बिलाली किस भौगोलिक क्षेत्र में स्थित हैं?",
+      "question_text_en": "Bhangarh, Sirawas and Bilali are situated in which region?",
+      "original_question_text_en": "Bhangarh, Sirawas and Bilali are situated in which region?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केन्द्रीय अरावली प्रदेश"
+        },
+        {
+          "key": "2",
+          "text": "दक्षिणी अरावली प्रदेश"
+        },
+        {
+          "key": "3",
+          "text": "उत्तरी अरावली प्रदेश"
+        },
+        {
+          "key": "4",
+          "text": "पश्चिमी मरुस्थलीय क्षेत्र की पहाड़ियों में"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Central Aravalli Region"
+        },
+        {
+          "key": "2",
+          "text": "Southern Aravalli Region"
+        },
+        {
+          "key": "3",
+          "text": "Northern Aravalli Region"
+        },
+        {
+          "key": "4",
+          "text": "Hills of western sand dune track"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — उत्तरी अरावली प्रदेश",
+      "explanation_hi": "भानगढ़, सिरावास और बिलाली अलवर क्षेत्र की पहाड़ियाँ/शिखर हैं और इन्हें उत्तरी अरावली प्रदेश में रखा जाता है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options transcribed from repository OCR and cross-checked with published question transcription; answer option reconciled against RPSC official final key. Original scanned-page visual QA and independent reviewer assessment remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 9,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 46",
+      "source_reference": "SR-45 original question paper, प्रश्न 46, PDF पृष्ठ 9; OCR and published transcription cross-check; original page visual QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=9",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    }
+  ]
+}
