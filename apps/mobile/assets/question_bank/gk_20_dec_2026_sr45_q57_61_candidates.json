@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-45 source-backed candidate questions with four options, Hindi answer/explanation and official RPSC key match; NEEDS_REVIEW pending visual and independent review.",
+  "candidate_count": 5,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    68,
+    71
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-45",
+    "path": "docs/sources/45.%20gk.pdf",
+    "sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+    "exam_date": "2022-10-20",
+    "paper_name": "General Studies - Coach (Group-D), Paper-I",
+    "paper_code": "OD (cover OCR; visual confirmation pending)",
+    "booklet_code": "Not confirmed",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+    "final_key_published": "RPSC Official Final Answer Key issued 13-02-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q057",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "नदियाँ एवं अपवाह तंत्र",
+      "canonical_subtopic": "चम्बल नदी की सहायक नदी",
+      "question_number": 57,
+      "question_text_hi": "निम्नलिखित में से कौनसी चम्बल नदी की सहायक नदी है?",
+      "question_text_en": "Which of the following is a tributary of the Chambal River?",
+      "original_question_text_en": "Which of the following is a tributary of the Chambal River?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "जवाई"
+        },
+        {
+          "key": "2",
+          "text": "माही"
+        },
+        {
+          "key": "3",
+          "text": "काली सिंध"
+        },
+        {
+          "key": "4",
+          "text": "जाखम"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Jawai"
+        },
+        {
+          "key": "2",
+          "text": "Mahi"
+        },
+        {
+          "key": "3",
+          "text": "Kali Sindh"
+        },
+        {
+          "key": "4",
+          "text": "Jakham"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — काली सिंध",
+      "explanation_hi": "काली सिंध नदी चम्बल नदी की सहायक नदी है। जवाई लूणी तंत्र से और जाखम माही नदी तंत्र से संबंधित है। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with the RPSC official final key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 11,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 57",
+      "source_reference": "SR-45 original question paper, प्रश्न 57, PDF पृष्ठ 11; OCR and published text cross-check; page image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=11",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q058",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "कृषि भूगोल",
+      "canonical_subtopic": "ज्वार उत्पादक जिले",
+      "question_number": 58,
+      "question_text_hi": "राजस्थान में ज्वार उत्पादक जिलों का सही युग्म कौनसा है?",
+      "question_text_en": "Which pair consists of jowar-producing districts in Rajasthan?",
+      "original_question_text_en": "Which pair consists of jowar-producing districts in Rajasthan?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "गंगानगर–हनुमानगढ़"
+        },
+        {
+          "key": "2",
+          "text": "अजमेर–नागौर"
+        },
+        {
+          "key": "3",
+          "text": "डूंगरपुर–बांसवाड़ा"
+        },
+        {
+          "key": "4",
+          "text": "बाड़मेर–जैसलमेर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ganganagar–Hanumangarh"
+        },
+        {
+          "key": "2",
+          "text": "Ajmer–Nagaur"
+        },
+        {
+          "key": "3",
+          "text": "Dungarpur–Banswara"
+        },
+        {
+          "key": "4",
+          "text": "Barmer–Jaisalmer"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — अजमेर–नागौर",
+      "explanation_hi": "राजस्थान में ज्वार का उत्पादन मुख्यतः अजमेर, नागौर, पाली और टोंक क्षेत्र में होता है। इसलिए दिए गए विकल्पों में अजमेर–नागौर सही युग्म है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with the RPSC official final key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 58",
+      "source_reference": "SR-45 original question paper, प्रश्न 58, PDF पृष्ठ 12; OCR and published text cross-check; page image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q059",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान भूगोल",
+      "canonical_topic": "प्रशासनिक भूगोल",
+      "canonical_subtopic": "क्षेत्रफल की दृष्टि से सबसे बड़ा संभाग",
+      "question_number": 59,
+      "question_text_hi": "राजस्थान का कौनसा संभाग राज्य में सर्वाधिक क्षेत्रफल घेरता है?",
+      "question_text_en": "Which division of Rajasthan covers the largest area in the state?",
+      "original_question_text_en": "Which division of Rajasthan covers the largest area in the state?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बीकानेर"
+        },
+        {
+          "key": "2",
+          "text": "उदयपुर"
+        },
+        {
+          "key": "3",
+          "text": "जोधपुर"
+        },
+        {
+          "key": "4",
+          "text": "भरतपुर"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bikaner"
+        },
+        {
+          "key": "2",
+          "text": "Udaipur"
+        },
+        {
+          "key": "3",
+          "text": "Jodhpur"
+        },
+        {
+          "key": "4",
+          "text": "Bharatpur"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — जोधपुर",
+      "explanation_hi": "क्षेत्रफल की दृष्टि से राजस्थान का सबसे बड़ा संभाग जोधपुर है। इसलिए विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with the RPSC official final key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 59",
+      "source_reference": "SR-45 original question paper, प्रश्न 59, PDF पृष्ठ 12; OCR and published text cross-check; page image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q060",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भौतिक विज्ञान",
+      "canonical_topic": "कार्य, ऊर्जा एवं शक्ति",
+      "canonical_subtopic": "क्षैतिज विस्थापन पर गुरुत्वीय बल द्वारा कार्य",
+      "question_number": 60,
+      "question_text_hi": "10 किलोग्राम का एक पिंड मेज पर बिंदु A पर रखा है। उसे A से 2 मीटर दूर क्षैतिज रेखा पर स्थित बिंदु B तक ले जाया जाता है। गुरुत्वीय बल द्वारा किया गया कार्य कितना होगा?",
+      "question_text_en": "A 10 kg mass is moved 2 m horizontally on a table from A to B. What work is done by gravitational force?",
+      "original_question_text_en": "A 10 kg mass is moved 2 m horizontally on a table from A to B. What work is done by gravitational force?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "20 जूल"
+        },
+        {
+          "key": "2",
+          "text": "10 जूल"
+        },
+        {
+          "key": "3",
+          "text": "5 जूल"
+        },
+        {
+          "key": "4",
+          "text": "शून्य"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "20 J"
+        },
+        {
+          "key": "2",
+          "text": "10 J"
+        },
+        {
+          "key": "3",
+          "text": "5 J"
+        },
+        {
+          "key": "4",
+          "text": "Zero"
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — शून्य",
+      "explanation_hi": "गुरुत्वीय बल नीचे की ओर कार्य करता है, जबकि पिंड का विस्थापन क्षैतिज दिशा में है। बल और विस्थापन के बीच कोण 90° है, इसलिए W = Fs cos 90° = 0। विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with the RPSC official final key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 60",
+      "source_reference": "SR-45 original question paper, प्रश्न 60, PDF पृष्ठ 12; OCR and published text cross-check; page image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q061",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "लोक सेवा आयोग",
+      "canonical_subtopic": "संयुक्त राज्य लोक सेवा आयोग की संवैधानिक व्यवस्था",
+      "question_number": 61,
+      "question_text_hi": "भारत में लोक सेवा आयोगों के संबंध में निम्न कथनों पर विचार कीजिए: (a) संविधान अखिल भारतीय सेवाओं की भर्ती के लिए एक लोक सेवा आयोग का प्रावधान करता है। (b) संविधान अनुरोध करने वाले राज्यों के समूह की आवश्यकताओं के लिए संयुक्त राज्य लोक सेवा आयोग का प्रावधान करता है। (c) संयुक्त आयोग के अध्यक्ष एवं सदस्यों की नियुक्ति संबंधित राज्यों के राज्यपाल करते हैं। (d) संयुक्त राज्य लोक सेवा आयोग के सदस्य छह वर्ष या 65 वर्ष की आयु तक पद धारण करते हैं। सही कूट चुनिए।",
+      "question_text_en": "Consider statements on Public Service Commissions: (a) Constitution provides one PSC for recruiting All India Services; (b) it provides for a Joint State PSC for requesting groups of States; (c) Joint PSC members are appointed by concerned Governors; (d) Joint State PSC members serve six years or until age 65. Select the correct code.",
+      "original_question_text_en": "Consider statements on Public Service Commissions: (a) Constitution provides one PSC for recruiting All India Services; (b) it provides for a Joint State PSC for requesting groups of States; (c) Joint PSC members are appointed by concerned Governors; (d) Joint State PSC members serve six years or until age 65. Select the correct code.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "केवल (a), (b) और (c)"
+        },
+        {
+          "key": "2",
+          "text": "केवल (a) और (b)"
+        },
+        {
+          "key": "3",
+          "text": "केवल (b), (c) और (d)"
+        },
+        {
+          "key": "4",
+          "text": "केवल (a)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "a, b and c only"
+        },
+        {
+          "key": "2",
+          "text": "a and b only"
+        },
+        {
+          "key": "3",
+          "text": "b, c and d only"
+        },
+        {
+          "key": "4",
+          "text": "a only"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — केवल (a) और (b)",
+      "explanation_hi": "कथन (a) और (b) सही हैं। संयुक्त राज्य लोक सेवा आयोग के अध्यक्ष और सदस्य राष्ट्रपति द्वारा नियुक्त किए जाते हैं, न कि संबंधित राज्यपालों द्वारा। संयुक्त आयोग के सदस्यों की आयु-सीमा भी 65 वर्ष नहीं, बल्कि 62 वर्ष है। इसलिए केवल (a) और (b) सही हैं; विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question/options cross-checked against repository OCR and published question text; answer option reconciled with the RPSC official final key. Original page-image QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 12,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 61",
+      "source_reference": "SR-45 original question paper, प्रश्न 61, PDF पृष्ठ 12; OCR and published text cross-check; page image QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=12",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,15 @@
+## 2026-12-31 — SR-40/SR-45 sixth intake tranche
+
+- Added 10 more candidates: SR-40 Q41–Q45 (5; original PDF pages 11–12) and SR-45 Q57–Q61 (5; original PDF pages 11–12). Cumulative local loader candidates are SR-40 44 and SR-45 60, combined 104.
+- Question text/options were cross-checked with repository OCR and published text; answer-option numbers match the respective RPSC final keys (SR-40 dated 2024-01-10; SR-45 dated 2024-02-13). Hindi answers and explanations are included.
+- Registered the two assets with pubspec and loader; added focused tests and updated aggregate counts to 3,885 candidates / 682 pending local concept mappings. Every row remains NEEDS_REVIEW and candidate-only, concept mapping pending, live_database_write=false.
+- Original scanned-page visual QA and independent review are still outstanding. Official deleted items remain excluded (SR-40 Q6/Q85, SR-45 Q68/Q71); SR-45 Q28 remains deferred for the Venn diagram/key conflict. No verified learner-PYQ promotion or production DB write.
+- Exact-head Flutter/pytest/build-candidate workflows must complete and be inspected before this content is considered validated or an APK is claimed.
+
+**NEXT EXACT ACTION:** inspect exact-head CI, then continue SR-40 Q46 onward and SR-45 Q62 onward.
+
+---
+
 ## 2026-12-31 — SR-40/SR-45 fifth intake tranche
 
 - Added another 10 source-attributed MCQ candidates: SR-40 Q36–Q40 (5; original PDF p.11) and SR-45 Q52–Q56 (5; original PDF p.11). Cumulative loader candidates for SR-40: 39; SR-45: 55; combined: 94.

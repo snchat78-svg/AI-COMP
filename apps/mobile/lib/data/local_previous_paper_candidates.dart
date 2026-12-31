@@ -1787,6 +1787,25 @@ class LocalPreviousPaperCandidates {
       expectedQuestionNumbers: srQuestionRange(36, 40),
       answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-10',
     );
+
+    final sr40Q41To45Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr40_q41_45_candidates.json',
+      sourceId: 'SR-40',
+      examName: 'Protection Officer (Women Empowerment Deptt.) Comp. Exam- 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/40%20gk.pdf',
+      expectedCount: 5, expectedMaxQuestionNumber: 150,
+      expectedQuestionNumbers: srQuestionRange(41, 45),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-01-10',
+    );
+    final sr45Q57To61Rows = await _readSeriesGkAsset(
+      'assets/question_bank/gk_20_dec_2026_sr45_q57_61_candidates.json',
+      sourceId: 'SR-45',
+      examName: 'Lecturer (Secondary Education Deptt.) Competitive Exam - 2022',
+      sourcePathPrefix: 'https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf',
+      expectedCount: 5, expectedMaxQuestionNumber: 75,
+      expectedQuestionNumbers: srQuestionRange(57, 61),
+      answerKeyStatus: 'RPSC_OFFICIAL_FINAL_KEY_2024-02-13',
+    );
     final sr45Q52To56Rows = await _readSeriesGkAsset(
       'assets/question_bank/gk_20_dec_2026_sr45_q52_56_candidates.json',
       sourceId: 'SR-45',
@@ -3476,6 +3495,8 @@ class LocalPreviousPaperCandidates {
       ...sr40Q20To30Rows,
       ...sr40Q31To35Rows,
       ...sr40Q36To40Rows,
+      ...sr40Q41To45Rows,
+      ...sr45Q57To61Rows,
       ...sr45Q52To56Rows,
       ...sr45Q47To51Rows,
       ...sr45Q41To46Rows,
