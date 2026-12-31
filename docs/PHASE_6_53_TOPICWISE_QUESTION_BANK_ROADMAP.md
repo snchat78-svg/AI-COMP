@@ -1,3 +1,14 @@
+## 2026-12-31 — SR-40/SR-45 seventh intake tranche
+
+- Added 8 additional questions: SR-40 Q46–Q49 (4; original PDF pp.12–13) and SR-45 Q62–Q65 (4; original PDF p.13). Current local loader total for these source papers: SR-40 48, SR-45 64, combined 112.
+- Question stems/options cross-checked against repository OCR and published question transcriptions; correct-option numbers reconciled to the official RPSC final keys. Hindi answer and explanatory rationale included in each row.
+- Added local assets, pubspec/loader registration and focused Flutter regression tests; aggregate local candidate count assertions updated to 3,893 rows with 690 pending topic mappings.
+- Every row remains NEEDS_REVIEW, candidate-only, canonical topic review pending, and live_database_write=false. Original page-image visual review and independent approval remain outstanding. Officially deleted SR40 Q6/Q85 and SR45 Q68/Q71 remain excluded; SR45 Q28 remains deferred due the diagram/key discrepancy.
+
+**NEXT EXACT ACTION:** verify exact-HEAD Flutter tests, Dart analysis and release APK build/verification/upload; then proceed SR-40 Q50 onward and SR-45 Q66 onward.
+
+---
+
 ## 2026-12-31 — SR-40/SR-45 sixth intake tranche
 
 - Added 10 more candidates: SR-40 Q41–Q45 (5; original PDF pages 11–12) and SR-45 Q57–Q61 (5; original PDF pages 11–12). Cumulative local loader candidates are SR-40 44 and SR-45 60, combined 104.

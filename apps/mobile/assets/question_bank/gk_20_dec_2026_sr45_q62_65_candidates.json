@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-31",
+  "description": "SR-45 source-attributed question candidates with four options, Hindi answer/explanation and RPSC official final-key match; NEEDS_REVIEW pending scan visual QA and independent reviewer approval.",
+  "candidate_count": 4,
+  "source_question_count": 75,
+  "exam_total_question_count": 75,
+  "excluded_question_count": 2,
+  "review_status": "NEEDS_REVIEW",
+  "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+  "live_database_write": false,
+  "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+  "included_question_numbers": [
+    62,
+    63,
+    64,
+    65
+  ],
+  "deferred_question_numbers": [],
+  "excluded_question_numbers": [
+    68,
+    71
+  ],
+  "skipped_question_numbers": [],
+  "source_manifest": {
+    "source_id": "SR-45",
+    "path": "docs/sources/45.%20gk.pdf",
+    "sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+    "pdf_pages": 16,
+    "total_questions": 75,
+    "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+    "exam_date": "2022-10-20",
+    "paper_name": "General Studies - Coach (Group-D), Paper-I",
+    "paper_code": "OD (cover OCR; visual confirmation pending)",
+    "booklet_code": "Not confirmed",
+    "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+    "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+    "final_key_published": "RPSC Official Final Answer Key issued 13-02-2024",
+    "source_page_visual_review": "PENDING_ORIGINAL_PAGE_IMAGE_VISUAL_QA",
+    "live_database_write": false
+  },
+  "items": [
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q062",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "भारतीय राजव्यवस्था",
+      "canonical_topic": "मंत्रिमंडल एवं संसदीय व्यवस्था",
+      "canonical_subtopic": "मंत्रिमंडल के संबंध में गलत कथन",
+      "question_number": 62,
+      "question_text_hi": "मंत्रिमंडल के संबंध में निम्नलिखित में से कौनसा कथन गलत है?",
+      "question_text_en": "Which of the following statements about the Cabinet is incorrect?",
+      "original_question_text_en": "Which of the following statements about the Cabinet is incorrect?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "मंत्रिमंडल के मंत्री अपने अधिकार से मंत्रिमंडल की बैठकों में भाग लेते हैं।"
+        },
+        {
+          "key": "2",
+          "text": "राज्य मंत्री किसी विशेष बैठक में आमंत्रित किए जाने पर ही भाग ले सकते हैं।"
+        },
+        {
+          "key": "3",
+          "text": "उपमंत्री मंत्रिमंडल की विचार-विमर्श प्रक्रिया में भाग नहीं लेते।"
+        },
+        {
+          "key": "4",
+          "text": "किसी भी सदन का सदस्य मंत्री उस सदन का सदस्य न होने पर भी वहाँ मतदान कर सकता है।"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Cabinet Ministers attend meetings of the Cabinet of their own right."
+        },
+        {
+          "key": "2",
+          "text": "Ministers of State can attend Cabinet meetings only when invited to a particular meeting."
+        },
+        {
+          "key": "3",
+          "text": "A Deputy Minister takes no part in Cabinet deliberations."
+        },
+        {
+          "key": "4",
+          "text": "A Minister can vote in either House even if not a member of that House."
+        }
+      ],
+      "model_key_option_number": 4,
+      "answer_in_hindi": "विकल्प 4 — किसी भी सदन का सदस्य मंत्री उस सदन का सदस्य न होने पर भी वहाँ मतदान कर सकता है।",
+      "explanation_hi": "अनुच्छेद 88 के अनुसार मंत्री दोनों सदनों की कार्यवाही में बोल सकता है और भाग ले सकता है, लेकिन मतदान केवल उसी सदन में कर सकता है जिसका वह सदस्य है। इसलिए चौथा कथन गलत है; विकल्प 4 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options cross-checked with repository OCR and the published question transcription; selected option reconciled to RPSC official final key. Original scan visual QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 62",
+      "source_reference": "SR-45 original question paper, प्रश्न 62, PDF पृष्ठ 13; OCR and published text cross-check; scan QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q063",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "राजस्थान सामान्य ज्ञान",
+      "canonical_topic": "सामाजिक सुरक्षा एवं पेंशन योजनाएँ",
+      "canonical_subtopic": "मुख्यमंत्री एकलनारी सम्मान पेंशन योजना का विभाग",
+      "question_number": 63,
+      "question_text_hi": "राजस्थान की मुख्यमंत्री एकलनारी सम्मान पेंशन योजना किस मंत्रालय/विभाग के अंतर्गत आती है?",
+      "question_text_en": "Under which Ministry/Department does Rajasthan's Mukhyamantri Ekalnari Samman Pension Yojana fall?",
+      "original_question_text_en": "Under which Ministry/Department does Rajasthan's Mukhyamantri Ekalnari Samman Pension Yojana fall?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "सामाजिक न्याय एवं अधिकारिता मंत्रालय"
+        },
+        {
+          "key": "2",
+          "text": "महिला एवं बाल विकास मंत्रालय"
+        },
+        {
+          "key": "3",
+          "text": "युवा मामले एवं खेल मंत्रालय"
+        },
+        {
+          "key": "4",
+          "text": "योजना विभाग"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Ministry of Social Justice and Empowerment"
+        },
+        {
+          "key": "2",
+          "text": "Ministry of Women and Child Development"
+        },
+        {
+          "key": "3",
+          "text": "Ministry of Youth Affairs and Sports"
+        },
+        {
+          "key": "4",
+          "text": "Planning Department"
+        }
+      ],
+      "model_key_option_number": 1,
+      "answer_in_hindi": "विकल्प 1 — सामाजिक न्याय एवं अधिकारिता मंत्रालय",
+      "explanation_hi": "मुख्यमंत्री एकलनारी सम्मान पेंशन योजना राजस्थान के सामाजिक न्याय एवं अधिकारिता विभाग द्वारा संचालित की जाती है। इसलिए विकल्प 1 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options cross-checked with repository OCR and the published question transcription; selected option reconciled to RPSC official final key. Original scan visual QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 63",
+      "source_reference": "SR-45 original question paper, प्रश्न 63, PDF पृष्ठ 13; OCR and published text cross-check; scan QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q064",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "सामान्य विज्ञान",
+      "canonical_topic": "जीवविज्ञान — समजात एवं समरूप अंग",
+      "canonical_subtopic": "अनुरूप अंगों की पहचान",
+      "question_number": 64,
+      "question_text_hi": "निम्नलिखित में से अनुरूप (Analogous) अंगों के युग्म चुनिए: (A) चमगादड़ और कबूतर के पंख, (B) मनुष्य के दाँत और हाथी के दाँत, (C) आलू और शकरकंद।",
+      "question_text_en": "Select the pairs of analogous organs: (A) wings of bat and pigeon, (B) human teeth and elephant tusks, (C) potato and sweet potato.",
+      "original_question_text_en": "Select the pairs of analogous organs: (A) wings of bat and pigeon, (B) human teeth and elephant tusks, (C) potato and sweet potato.",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "(A) और (B)"
+        },
+        {
+          "key": "2",
+          "text": "(B) और (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A) और (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) और (C)"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "(A) and (B)"
+        },
+        {
+          "key": "2",
+          "text": "(B) and (C)"
+        },
+        {
+          "key": "3",
+          "text": "(A) and (C)"
+        },
+        {
+          "key": "4",
+          "text": "(A), (B) and (C)"
+        }
+      ],
+      "model_key_option_number": 3,
+      "answer_in_hindi": "विकल्प 3 — (A) और (C)",
+      "explanation_hi": "चमगादड़ और कबूतर के पंख समान कार्य करते हैं, पर विकासीय/संरचनात्मक उत्पत्ति अलग है; इन्हें यहाँ अनुरूप माना गया है। आलू तने का रूपांतरण और शकरकंद जड़ का रूपांतरण है, पर दोनों भोजन संग्रह करते हैं। मनुष्य के दाँत और हाथी के दाँत समजात अंग हैं। इसलिए (A) और (C), विकल्प 3 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options cross-checked with repository OCR and the published question transcription; selected option reconciled to RPSC official final key. Original scan visual QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 64",
+      "source_reference": "SR-45 original question paper, प्रश्न 64, PDF पृष्ठ 13; OCR and published text cross-check; scan QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    },
+    {
+      "candidate_id": "GK20DEC26-SR-45-Q065",
+      "concept_id": "",
+      "related_concept_ids": [],
+      "related_topics": [],
+      "canonical_subject": "सामान्य विज्ञान",
+      "canonical_topic": "जीवविज्ञान — पशु रोग एवं टीके",
+      "canonical_subtopic": "IVRI का कम लागत वाला टीका",
+      "question_number": 65,
+      "question_text_hi": "भारतीय पशु चिकित्सा अनुसंधान संस्थान (IVRI) के वैज्ञानिकों ने हाल ही में किस बीमारी के लिए कम लागत वाला टीका विकसित किया था?",
+      "question_text_en": "For which disease had scientists at the Indian Veterinary Research Institute developed a low-cost vaccine?",
+      "original_question_text_en": "For which disease had scientists at the Indian Veterinary Research Institute developed a low-cost vaccine?",
+      "options_hi": [
+        {
+          "key": "1",
+          "text": "बर्ड फ्लू"
+        },
+        {
+          "key": "2",
+          "text": "स्वाइन फीवर"
+        },
+        {
+          "key": "3",
+          "text": "खुरपका-मुँहपका रोग"
+        },
+        {
+          "key": "4",
+          "text": "मंकीपॉक्स"
+        }
+      ],
+      "options_en": [
+        {
+          "key": "1",
+          "text": "Bird Flu"
+        },
+        {
+          "key": "2",
+          "text": "Swine Fever"
+        },
+        {
+          "key": "3",
+          "text": "Foot and Mouth Disease"
+        },
+        {
+          "key": "4",
+          "text": "Monkeypox"
+        }
+      ],
+      "model_key_option_number": 2,
+      "answer_in_hindi": "विकल्प 2 — स्वाइन फीवर",
+      "explanation_hi": "IVRI के वैज्ञानिकों ने शास्त्रीय स्वाइन फीवर (Classical Swine Fever) के लिए कम लागत वाला टीका विकसित किया था। इसलिए विकल्प 2 सही है।",
+      "answer_review_flag": "",
+      "exam_name": "Lecturer (Secondary Education Deptt.) Competitive Exam - 2022",
+      "exam_year": 2022,
+      "exam_date": "2022-10-20",
+      "paper_name": "General Studies - Coach (Group-D), Paper-I",
+      "paper_code": "OD (cover OCR; visual confirmation pending)",
+      "booklet_code": "Not confirmed",
+      "language": "Hindi and English",
+      "source_sha256": "7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995",
+      "answer_key_label": "RPSC Official Final Answer Key issued 13-02-2024",
+      "answer_key_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+      "answer_key_status": "RPSC_OFFICIAL_FINAL_KEY_2024-02-13",
+      "review_status": "NEEDS_REVIEW",
+      "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
+      "live_database_write": false,
+      "learner_display_status": "REVIEW_PENDING_CANDIDATE_QUALITY_REVIEW",
+      "source_provenance": "Question and options cross-checked with repository OCR and the published question transcription; selected option reconciled to RPSC official final key. Original scan visual QA and independent review remain pending.",
+      "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
+      "transcription_status": "OCR_TRANSCRIPTION_CROSSCHECKED; ORIGINAL_PAGE_IMAGE_VISUAL_QA_PENDING",
+      "answer_review_status": "RPSC_OFFICIAL_FINAL_KEY_OPTION_MATCHED; INDEPENDENT_REVIEW_PENDING",
+      "pdf_page": 13,
+      "source_label": "SR-45 | Lecturer (Secondary Education) General Studies-Coach 2022 — प्रश्न 65",
+      "source_reference": "SR-45 original question paper, प्रश्न 65, PDF पृष्ठ 13; OCR and published text cross-check; scan QA pending.",
+      "source_pdf_url": "https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/45.%20gk.pdf#page=13",
+      "canonical_mapping_status": "SUBTOPIC_REVIEW_PENDING_SR45",
+      "supporting_source_urls": [
+        "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/C5D60608-1879-4385-92CE-E83DE3DDA8C7.pdf",
+        "https://padhaku.net/en/exam/rpsc-school-lecturer/question-paper-2022-1065-edu-general-studies-coach"
+      ]
+    }
+  ]
+}
