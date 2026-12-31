@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_on": "2026-12-25",
-  "description": "RPSC Assistant Statistical Officer Examination 2024 — ASO General Knowledge Q1-Q100; Q52 deleted by official RPSC final key and intentionally excluded. 99 active review-only candidate records.",
+  "description": "RPSC Assistant Statistical Officer Examination 2024 — ASO General Knowledge Q1-Q100; Q52 deleted by official RPSC final key and intentionally excluded. 99 active review-only candidate records. Q61-Q70 answer/explanation fields were separated without changing keyed options; source URLs formerly stored in explanation_hi are retained in explanation_source_urls.",
   "candidate_count": 99,
   "review_status": "NEEDS_REVIEW",
   "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
@@ -4676,7 +4676,7 @@
         }
       ],
       "model_key_option_number": 1,
-      "answer_in_hindi": "विकल्प 1 — GDP = NDP + मूल्यह्रास होता है। NNP = NDP + विदेशों से शुद्ध साधन आय। राष्ट्रीय आय (बाजार कीमतों पर NDP − शुद्ध अप्रत्यक्ष कर) में विदेशों से शुद्ध साधन आय जोड़ने पर प्राप्त होती है। इसलिए सही सुमेलन (i)-(c), (ii)-(b), (iii)-(a), विकल्प 1 है।",
+      "answer_in_hindi": "विकल्प 1 — (i)-(c), (ii)-(b), (iii)-(a)",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -4697,12 +4697,13 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [],
+      "explanation_hi": "GDP = NDP + मूल्यह्रास होता है। NNP = NDP + विदेशों से शुद्ध साधन आय। राष्ट्रीय आय (बाजार कीमतों पर NDP − शुद्ध अप्रत्यक्ष कर) में विदेशों से शुद्ध साधन आय जोड़ने पर प्राप्त होती है। इसलिए सही सुमेलन (i)-(c), (ii)-(b), (iii)-(a), विकल्प 1 है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": []
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q062",
@@ -4752,7 +4753,7 @@
         }
       ],
       "model_key_option_number": 1,
-      "answer_in_hindi": "विकल्प 1 — एकाधिकारी के लिए एक निश्चित कीमत पर कोई स्वतंत्र supply curve नहीं होता, क्योंकि उसकी उत्पादन मात्रा और कीमत दोनों माँग वक्र तथा सीमांत आय/लागत से तय होते हैं। वह लाभ-अधिकतम मात्रा चुनकर माँग वक्र से कीमत निर्धारित करता है। सामान्यतः एकाधिकार उत्पादन सामाजिक रूप से कुशल मात्रा से कम होता है; इसलिए (C) गलत है। विकल्प 1 सही है।",
+      "answer_in_hindi": "विकल्प 1 — केवल (A) और (B) सही हैं",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -4773,12 +4774,13 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [],
+      "explanation_hi": "एकाधिकारी के लिए एक निश्चित कीमत पर कोई स्वतंत्र supply curve नहीं होता, क्योंकि उसकी उत्पादन मात्रा और कीमत दोनों माँग वक्र तथा सीमांत आय/लागत से तय होते हैं। वह लाभ-अधिकतम मात्रा चुनकर माँग वक्र से कीमत निर्धारित करता है। सामान्यतः एकाधिकार उत्पादन सामाजिक रूप से कुशल मात्रा से कम होता है; इसलिए (C) गलत है। विकल्प 1 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": []
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q063",
@@ -4828,7 +4830,7 @@
         }
       ],
       "model_key_option_number": 2,
-      "answer_in_hindi": "विकल्प 2 — दीर्घकाल में यदि उद्योग में असामान्य लाभ मिलता है तो नई फर्में प्रवेश करती हैं और आपूर्ति बढ़ने से लाभ सामान्य स्तर पर आ जाता है। हानि होने पर फर्में बाहर निकलती हैं। इसलिए स्वतंत्र प्रवेश और बहिर्गमन दीर्घकालीन सामान्य लाभ सुनिश्चित करता है; विकल्प 2 सही है।",
+      "answer_in_hindi": "विकल्प 2 — फर्मों का स्वतंत्र प्रवेश और बहिर्गमन",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -4849,12 +4851,13 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [],
+      "explanation_hi": "दीर्घकाल में यदि उद्योग में असामान्य लाभ मिलता है तो नई फर्में प्रवेश करती हैं और आपूर्ति बढ़ने से लाभ सामान्य स्तर पर आ जाता है। हानि होने पर फर्में बाहर निकलती हैं। इसलिए स्वतंत्र प्रवेश और बहिर्गमन दीर्घकालीन सामान्य लाभ सुनिश्चित करता है; विकल्प 2 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": []
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q064",
@@ -4904,7 +4907,7 @@
         }
       ],
       "model_key_option_number": 4,
-      "answer_in_hindi": "विकल्प 4 — भारत में headline retail inflation को उपभोक्ता कीमत सूचकांक (CPI) के आधार पर मापा जाता है। WPI थोक स्तर के मूल्य परिवर्तन को दर्शाता है और CFPI केवल खाद्य वस्तुओं तक सीमित है। इसलिए विकल्प 4 सही है।",
+      "answer_in_hindi": "विकल्प 4 — उपभोक्ता कीमत सूचकांक",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -4925,14 +4928,15 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [
-        "https://www.mospi.gov.in/consumer-price-index-cpi"
-      ],
+      "explanation_hi": "भारत में headline retail inflation को उपभोक्ता कीमत सूचकांक (CPI) के आधार पर मापा जाता है। WPI थोक स्तर के मूल्य परिवर्तन को दर्शाता है और CFPI केवल खाद्य वस्तुओं तक सीमित है। इसलिए विकल्प 4 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": [
+        "https://www.mospi.gov.in/consumer-price-index-cpi"
+      ]
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q065",
@@ -4982,7 +4986,7 @@
         }
       ],
       "model_key_option_number": 2,
-      "answer_in_hindi": "विकल्प 2 — राजस्थान के Raj Udyog Mitra पोर्टल के अनुसार पावती प्रमाणपत्र के प्रभावी रहने की अवधि में पात्र MSME इकाइयों को राज्य कानूनों के अंतर्गत आवश्यक approvals और inspections से पाँच वर्ष की छूट मिलती है। प्रमाणपत्र की अपनी वैधता अवधि अलग हो सकती है; प्रश्न में छूट की अवधि पूछी गई है। विकल्प 2 सही है।",
+      "answer_in_hindi": "विकल्प 2 — इन इकाइयों को राज्य के कानूनों के अंतर्गत अनुमोदन और निरीक्षण से 5 वर्ष की छूट",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -5003,15 +5007,16 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [
-        "https://rajudyogmitra.rajasthan.gov.in/",
-        "https://rising.rajasthan.gov.in/raj-udyog-mitra"
-      ],
+      "explanation_hi": "राजस्थान के Raj Udyog Mitra पोर्टल के अनुसार पावती प्रमाणपत्र के प्रभावी रहने की अवधि में पात्र MSME इकाइयों को राज्य कानूनों के अंतर्गत आवश्यक approvals और inspections से पाँच वर्ष की छूट मिलती है। प्रमाणपत्र की अपनी वैधता अवधि अलग हो सकती है; प्रश्न में छूट की अवधि पूछी गई है। विकल्प 2 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": [
+        "https://rajudyogmitra.rajasthan.gov.in/",
+        "https://rising.rajasthan.gov.in/raj-udyog-mitra"
+      ]
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q066",
@@ -5061,7 +5066,7 @@
         }
       ],
       "model_key_option_number": 4,
-      "answer_in_hindi": "विकल्प 4 — दो माँग वक्रों का एक बिंदु पर प्रतिच्छेद होना उनकी ढाल या लोच को समान नहीं बनाता। क्षैतिज माँग वक्र पूर्णतः लोचदार माँग दर्शाता है, जहाँ कीमत में बहुत छोटे परिवर्तन पर माँगी गई मात्रा अत्यधिक बदलती है; यह संवेदनाशून्यता नहीं है। इसलिए दोनों कथन असत्य हैं, विकल्प 4।",
+      "answer_in_hindi": "विकल्प 4 — दोनों कथन I और II असत्य हैं",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -5082,12 +5087,13 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [],
+      "explanation_hi": "दो माँग वक्रों का एक बिंदु पर प्रतिच्छेद होना उनकी ढाल या लोच को समान नहीं बनाता। क्षैतिज माँग वक्र पूर्णतः लोचदार माँग दर्शाता है, जहाँ कीमत में बहुत छोटे परिवर्तन पर माँगी गई मात्रा अत्यधिक बदलती है; यह संवेदनाशून्यता नहीं है। इसलिए दोनों कथन असत्य हैं, विकल्प 4।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": []
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q067",
@@ -5137,7 +5143,7 @@
         }
       ],
       "model_key_option_number": 3,
-      "answer_in_hindi": "विकल्प 3 — राजस्थान आर्थिक समीक्षा 2024–25 में स्थिर (2011–12) कीमतों पर उद्योग क्षेत्र की वृद्धि 5.77% दी गई है, 6.77% नहीं; इसलिए कथन A गलत है। उसी समीक्षा में 2020–21 का सामान्य IIP 122.34 तथा 2023–24 का 153.46 दिया है; इसलिए कथन B सही है। विकल्प 3 सही है।",
+      "answer_in_hindi": "विकल्प 3 — केवल (B) सही है",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -5158,15 +5164,16 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [
-        "https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/DepartmentMaster/166/2025/Feb/30409/166fc88acc1-df17-45f3-bdfc-a9054819229d.pdf#page=169",
-        "https://iip.rajasthan.gov.in/"
-      ],
+      "explanation_hi": "राजस्थान आर्थिक समीक्षा 2024–25 में स्थिर (2011–12) कीमतों पर उद्योग क्षेत्र की वृद्धि 5.77% दी गई है, 6.77% नहीं; इसलिए कथन A गलत है। उसी समीक्षा में 2020–21 का सामान्य IIP 122.34 तथा 2023–24 का 153.46 दिया है; इसलिए कथन B सही है। विकल्प 3 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": [
+        "https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/DepartmentMaster/166/2025/Feb/30409/166fc88acc1-df17-45f3-bdfc-a9054819229d.pdf#page=169",
+        "https://iip.rajasthan.gov.in/"
+      ]
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q068",
@@ -5216,7 +5223,7 @@
         }
       ],
       "model_key_option_number": 3,
-      "answer_in_hindi": "विकल्प 3 — राजस्थान आर्थिक समीक्षा 2024–25 में PLFS (जुलाई 2023–जून 2024) के आधार पर राज्य की बेरोजगारी दर 4.7% दी गई है। अतः विकल्प 3 सही है।",
+      "answer_in_hindi": "विकल्प 3 — 4.7%",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -5237,14 +5244,15 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [
-        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf#page=34"
-      ],
+      "explanation_hi": "राजस्थान आर्थिक समीक्षा 2024–25 में PLFS (जुलाई 2023–जून 2024) के आधार पर राज्य की बेरोजगारी दर 4.7% दी गई है। अतः विकल्प 3 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": [
+        "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/EconomicReviewE.pdf#page=34"
+      ]
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q069",
@@ -5294,7 +5302,7 @@
         }
       ],
       "model_key_option_number": 3,
-      "answer_in_hindi": "विकल्प 3 — राजस्थान पर्यटन विभाग की 2022–2024 स्रोत-बाजार तालिका के अनुसार 2024 में संयुक्त राज्य अमेरिका से 157,817 पर्यटक आए, जो दिए गए देशों में सबसे अधिक थे। इसके बाद यूनाइटेड किंगडम और फ्रांस थे। अतः विकल्प 3 सही है।",
+      "answer_in_hindi": "विकल्प 3 — संयुक्त राज्य अमेरिका",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -5315,14 +5323,15 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [
-        "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/press-release-pdf/coverage-report-June-2025.pdf#page=139"
-      ],
+      "explanation_hi": "राजस्थान पर्यटन विभाग की 2022–2024 स्रोत-बाजार तालिका के अनुसार 2024 में संयुक्त राज्य अमेरिका से 157,817 पर्यटक आए, जो दिए गए देशों में सबसे अधिक थे। इसके बाद यूनाइटेड किंगडम और फ्रांस थे। अतः विकल्प 3 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": [
+        "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/press-release-pdf/coverage-report-June-2025.pdf#page=139"
+      ]
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q070",
@@ -5372,7 +5381,7 @@
         }
       ],
       "model_key_option_number": 4,
-      "answer_in_hindi": "विकल्प 4 — राजस्थान का IIP तीन व्यापक श्रेणियों पर आधारित है: विनिर्माण (Manufacturing), खनन (Mining) और विद्युत (Electricity)। निर्माण (Construction) व्यापक उद्योग क्षेत्र के GVA में शामिल है, लेकिन IIP की तीन श्रेणियों में नहीं। इसलिए विकल्प 4 सही है।",
+      "answer_in_hindi": "विकल्प 4 — विनिर्माण, खनन और विद्युत",
       "answer_review_flag": "",
       "answer_review_status": "RPSC_FINAL_KEY_MATCHED; FINAL_KEY_RECONCILED; INDEPENDENT_EXPLANATION_REVIEW_PENDING",
       "exam_name": "RPSC Assistant Statistical Officer (Economics and Statistics Department) Examination 2024",
@@ -5393,15 +5402,16 @@
       "previous_year_paper_lane": "CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM",
       "live_database_write": false,
       "source_provenance": "REPOSITORY_UPLOADED_SOURCE_PDF; PDF_PAGE_IMAGE_VISUALLY_MATCHED; RPSC_OFFICIAL_FINAL_ANSWER_KEY_2026-06-29; FACT_REFERENCES_ATTACHED",
-      "explanation_hi": [
-        "https://iip.rajasthan.gov.in/",
-        "https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/DepartmentMaster/166/2025/Feb/30409/166fc88acc1-df17-45f3-bdfc-a9054819229d.pdf#page=169"
-      ],
+      "explanation_hi": "राजस्थान का IIP तीन व्यापक श्रेणियों पर आधारित है: विनिर्माण (Manufacturing), खनन (Mining) और विद्युत (Electricity)। निर्माण (Construction) व्यापक उद्योग क्षेत्र के GVA में शामिल है, लेकिन IIP की तीन श्रेणियों में नहीं। इसलिए विकल्प 4 सही है।",
       "explanation_status": "HINDI_EXPLANATION_DRAFT_NEEDS_INDEPENDENT_REVIEW",
       "transcription_status": "PDF_PAGE_IMAGE_VISUALLY_MATCHED_Q_TEXT_AND_FOUR_SUBSTANTIVE_OPTIONS; FIFTH_NOT_ATTEMPTED_CHOICE_EXCLUDED",
       "source_page_match_score": 1,
       "source_page_locator_flag": "PDF_IMAGE_VISUALLY_MATCHED",
-      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED"
+      "answer_key_option_match": "FINAL_KEY_OPTION_MATCHED",
+      "explanation_source_urls": [
+        "https://iip.rajasthan.gov.in/",
+        "https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/DepartmentMaster/166/2025/Feb/30409/166fc88acc1-df17-45f3-bdfc-a9054819229d.pdf#page=169"
+      ]
     },
     {
       "candidate_id": "GK20DEC26-SR-1-Q071",

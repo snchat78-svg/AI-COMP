@@ -194,6 +194,11 @@ void main() {
     expect(sr1.firstWhere((item) => item.questionNumber == 80).conceptId, 'catalog.rajasthan_economy_planning_and_development_education_and_scholarship_programmes');
     expect(sr1.firstWhere((item) => item.questionNumber == 91).conceptId, 'catalog.indian_science_information_technology_and_digital_productivity');
     expect(sr1.firstWhere((item) => item.questionNumber == 100).conceptId, 'catalog.indian_science_information_technology_and_digital_productivity');
+    for (final questionNumber in List<int>.generate(10, (index) => index + 61)) {
+      final item = sr1.firstWhere((candidate) => candidate.questionNumber == questionNumber);
+      expect(item.answerInHindi, 'विकल्प ${item.modelKeyOptionNumber} — ${item.modelKeyOptionText}');
+      expect(item.explanationHindi, isNotEmpty);
+    }
   });
 
   test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {

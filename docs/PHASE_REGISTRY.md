@@ -1,3 +1,15 @@
+## 2026-12-31 — SR-1 Q61–Q70 answer/explanation field repair
+
+- Start-of-work `main` was revalidated at 4f6fe8e8fafa55d92880ac00b6b465bfa7de1689; no branch or PR was created.
+- Exact-HEAD Flutter run [#52908654365](https://github.com/snchat78-svg/AI-COMP/actions/runs/52908654365) completed with Dart analysis and release-mode APK build/verification/upload successful, but `flutter test` failed (**78 passed, 169 failed**). The first deterministic failure was the SR-1 shared-loader guard: Q61–Q70 had their detailed Hindi rationale stored in `answer_in_hindi` while `explanation_hi` was an empty/non-string value; Q64–Q70 also stored evidence URLs in that wrong field.
+- Corrected only SR-1 Q61–Q70: `answer_in_hindi` now contains the selected official-keyed option text; the existing detailed rationale is moved verbatim into `explanation_hi`; existing evidence URLs are preserved in `explanation_source_urls`. Question stems, options, key option numbers, source pages, source URLs, IDs, topics and official-key status were not changed.
+- Added regression assertions for each Q61–Q70 that answer text matches the selected option and Hindi explanation is non-empty. All 99 SR-1 rows remain `NEEDS_REVIEW` and candidate-only; no DB write/promotion occurred.
+- This is a repair to an existing Phase 6.56 data/loader acceptance blocker, not SR-40/SR-45 intake. SR-40/SR-45 extraction remains pending. Exact-head CI for the repair commit is not yet available.
+
+**NEXT EXACT ACTION:** verify the repaired commit's exact-HEAD Flutter and Backend Actions; only after the loader/test baseline is green, continue SR-40 then SR-45 extraction from the existing raw page transcription with OCR ambiguity held for image verification.
+
+---
+
 ## 2026-12-31 — SR-41 to SR-44 local Previous Paper loader integration
 
 - Main-only implementation; starting HEAD `0596cf075e21f2fd19468ae0bd2e5cad451c83fb`. App integration commit [ccc66d5](https://github.com/snchat78-svg/AI-COMP/commit/ccc66d59c0d32dd693d26003872407539a3d1eb9); tracker status commit [e8a4cdd](https://github.com/snchat78-svg/AI-COMP/commit/e8a4cddafe110da41a335b55d511924ef1ebcfd5). No branch or PR created.
