@@ -1,3 +1,15 @@
+## 2027-01-01 — exact-HEAD CI diagnosis after SR-40/SR-45 seventh tranche
+
+- Revalidated default branch `main` at `47320070f2cd5837d39a4f8cc4ca0bd9483c4ae4` (2026-12-31 11:51:45 UTC; commit “Add SR-40 Q46-49 and SR-45 Q62-65 review candidates”). No branch or PR was created. Existing open PRs #129, #145 and #146 were inspected for awareness only.
+- Exact-HEAD push Actions: backend `tests` [#52959589990](https://github.com/snchat78-svg/AI-COMP/actions/runs/52959589990) SUCCESS, pytest **790 passed, 14 warnings**; topic candidate build [#52959589999](https://github.com/snchat78-svg/AI-COMP/actions/runs/52959589999) SUCCESS; Flutter [#52959590006](https://github.com/snchat78-svg/AI-COMP/actions/runs/52959590006) FAILURE.
+- Flutter exact-HEAD job passed Dart analysis, release-mode APK build, APK verification and artifact upload, but mobile tests failed: **220 passed, 41 failed**. The job log identifies a stale aggregate expectation (test expects 3,893, loader returns 4,350), a separate SR-41–SR-44 assertion where `optionsEnglish` is empty for at least one row, and multiple `pumpAndSettle` timeouts / missing-topic assertions in `question_bank_screen_test.dart`. The SR-40 Q46–Q49 and SR-45 Q62–Q65 focused tests themselves passed. These are test/data-loader acceptance failures; do not mark Flutter validation green.
+- Exact-HEAD APK test artifact [#18326514205](https://github.com/snchat78-svg/AI-COMP/actions/runs/52959590006/artifacts/18326514205), 28,365,471 bytes, digest `sha256:23f5fee1ae449ab28ece55f2a669b6f7b7cc14020caa1f60f1b3ce382ffe36f3`. This is a CI test artifact produced before the mobile-test failure; it is not proof of a Firebase-configured signed distributable or release acceptance.
+- No question content, answer keys, taxonomy, source status, live database, migration, secret, or security policy was changed in this evidence/diagnosis unit. Existing SR-40/SR-45 records remain review-only candidates. Phase states remain 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on official-source operational reachability.
+
+**NEXT EXACT ACTION:** repair the SR-41–SR-44 English-option data/loader mismatch and aggregate candidate-count assertion first, then rerun exact-HEAD Flutter tests before any further SR-40/SR-45 intake.
+
+---
+
 ## 2026-12-31 — SR-40/SR-45 seventh intake tranche
 
 - Added 8 additional questions: SR-40 Q46–Q49 (4; original PDF pp.12–13) and SR-45 Q62–Q65 (4; original PDF p.13). Current local loader total for these source papers: SR-40 48, SR-45 64, combined 112.
