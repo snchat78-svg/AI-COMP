@@ -1,3 +1,18 @@
+## 2027-01-02 — SR-41–SR-44 source-language regression and aggregate count repair
+
+- Reconciled live `main` at `7832db332a2e5996a3678008c2dc5dae2c2b1f9f`; existing open PRs #129, #145 and #146 were inspected for awareness only. No branch or PR was created.
+- Asset audit: SR-41–SR-44 contain 289 distinct candidate rows (74/72/70/73). Exactly 213 rows have four English options; 76 source rows have no English-option transcription (SR-41 Q26–Q30, 23 SR-43 rows and 48 SR-44 rows). The Hindi four-option records are present. The prior test incorrectly required English options for every source row; the correction preserves source language and does not invent translations.
+- The bundled loader returns 4,350 candidate appearances, with 3,815 distinct candidate IDs and 690 local-only concept mappings. The aggregate regression expected the stale value 3,893; corrected it to 4,350 while retaining the distinct-ID and mapping assertions.
+- Updated the SR-41–SR-44 focused regression to assert the exact per-paper English-option counts (69/72/47/25), allow only either zero or four English options per row, and continue checking four Hindi options, answer-key status, source locator and review-only safeguards.
+- Updated the SR-41–SR-44 integration note to describe source-language omissions accurately. No question content, answer key, canonical taxonomy, live DB, migration, secret, or review state was changed; all 289 remain NEEDS_REVIEW candidates.
+- Live Actions at the pre-change HEAD: backend tests [#53087680132](https://github.com/snchat78-svg/AI-COMP/actions/runs/53087680132) SUCCESS; latest Flutter run [#53087674390](https://github.com/snchat78-svg/AI-COMP/actions/runs/53087674390) FAILURE on parent `0c44abdbe78e2ebf1f1004dab19edfbd9fa13c95`. No Flutter run was present for docs-only HEAD `7832db3`; this test-file change will trigger the Flutter workflow. Scheduled official paper processing [#53121078135](https://github.com/snchat78-svg/AI-COMP/actions/runs/53121078135) and answer-key verification [#53130320551](https://github.com/snchat78-svg/AI-COMP/actions/runs/53130320551) succeeded, while official-source discovery [#53111362264](https://github.com/snchat78-svg/AI-COMP/actions/runs/53111362264) failed at discovery. Success of the processing/verification jobs alone does not establish a newly ingested eligible paper.
+- Newest listed APK artifact: [#18380881854](https://github.com/snchat78-svg/AI-COMP/actions/runs/53087668733), digest `sha256:3fb1d15853830ce2a0fbd99b0522da00993570a47fabd73eb72ab673ea772e97`, built from older HEAD `5faaa54d8da96fd702dce2521b9a873947f7fda8`; it is not an artifact for the current HEAD or this repair. Treat it as a CI test artifact, not a Firebase-configured signed distributable.
+- Phase states remain 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; 2.2 BLOCKED on operational official-source reachability. No phase acceptance gate is marked complete.
+
+**NEXT EXACT ACTION:** inspect the new exact-HEAD Flutter Actions for this regression commit and repair the first remaining verified mobile-test failure before resuming any SR-40/SR-45 intake.
+
+---
+
 ## 2027-01-01 — exact-HEAD CI diagnosis after SR-40/SR-45 seventh tranche
 
 - Revalidated default branch `main` at `47320070f2cd5837d39a4f8cc4ca0bd9483c4ae4` (2026-12-31 11:51:45 UTC; commit “Add SR-40 Q46-49 and SR-45 Q62-65 review candidates”). No branch or PR was created. Existing open PRs #129, #145 and #146 were inspected for awareness only.

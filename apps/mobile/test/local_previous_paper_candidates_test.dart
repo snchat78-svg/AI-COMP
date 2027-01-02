@@ -8,10 +8,10 @@ void main() {
   // Bundled candidates are immutable; reuse the parsed cache across tests.
   // Resetting after every test re-parses the full 3,488-record bank repeatedly.
 
-  test('bundled RPSC previous-paper candidates contain 3893 review-only MCQs', () async {
+  test('bundled RPSC previous-paper candidates contain 4350 review-only candidate appearances', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
-    expect(items, hasLength(3893));
+    expect(items, hasLength(4350));
     expect(items.map((item) => item.candidateId).toSet(), hasLength(3815));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
@@ -6522,6 +6522,14 @@ void main() {
       'SR-43': 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
       'SR-44': 'RPSC_OFFICIAL_FINAL_KEY_2024-01-29',
     };
+    // Some original papers provide Hindi-only question/options. Preserve that
+    // source-language state instead of inventing English translations.
+    const englishOptionCounts = <String, int>{
+      'SR-41': 69,
+      'SR-42': 72,
+      'SR-43': 47,
+      'SR-44': 25,
+    };
     const excluded = <String, Set<int>>{
       'SR-41': <int>{75},
       'SR-42': <int>{20, 34, 71},
@@ -6540,6 +6548,7 @@ void main() {
         for (var n = 1; n <= 75; n++) if (!excluded[source]!.contains(n)) n,
       };
       expect(sourceRows, hasLength(counts[source]!));
+      expect(sourceRows.where((item) => item.optionsEnglish.isNotEmpty), hasLength(englishOptionCounts[source]!));
       expect(sourceRows.map((item) => item.questionNumber).toSet(), expected);
       for (final item in sourceRows) {
         expect(item.conceptId, isEmpty);
@@ -6551,7 +6560,11 @@ void main() {
         expect(item.questionTextHindi, isNotEmpty);
         expect(item.optionsHindi, hasLength(4));
         expect(item.optionsHindi.every((o) => o.key.isNotEmpty && o.text.isNotEmpty), isTrue);
-        expect(item.optionsEnglish, hasLength(4));
+        expect(
+          item.optionsEnglish.isEmpty || item.optionsEnglish.length == 4,
+          isTrue,
+        );
+        expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
         expect(item.modelKeyOptionNumber, inInclusiveRange(1, 4));
         expect(item.answerInHindi, isNotEmpty);
         expect(item.explanationHindi, isNotEmpty);

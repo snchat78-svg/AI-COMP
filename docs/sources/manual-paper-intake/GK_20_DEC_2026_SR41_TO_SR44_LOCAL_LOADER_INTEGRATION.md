@@ -8,7 +8,7 @@
 | SR-44 | 75 | 73 | Q35, Q58 |
 | **Total** | **300** | **289** | **11** |
 
-The 11 existing assets are registered in Flutter pubspec and loaded from `LocalPreviousPaperCandidates.loadAll()`. Rows have supplied subject/topic/subtopic labels, Hindi stems, four Hindi and English options, answer, Hindi explanation, source page/URL and RPSC official-final-key status.
+The 11 existing assets are registered in Flutter pubspec and loaded from `LocalPreviousPaperCandidates.loadAll()`. Rows have supplied subject/topic/subtopic labels, Hindi stems and four Hindi options, answer, Hindi explanation, source page/URL and RPSC official-final-key status. English stems/options are retained only where present in the source: an asset audit confirms 213 of the 289 rows have four English options, while 76 have no English-option transcription (SR-41 Q26–Q30, 23 SR-43 rows, and 48 SR-44 rows). These source-language omissions are intentional; no English translations are fabricated.
 
 Permanent `concept_id` remains empty, and each row retains its `SUBTOPIC_REVIEW_PENDING_SRxx` state. The app groups these using the pre-existing `local-review:` key derived from the supplied labels. This is local review grouping, not approved permanent taxonomy mapping. The canonical 5-subject/28-topic/137-concept Rajasthan hierarchy is unchanged.
 
