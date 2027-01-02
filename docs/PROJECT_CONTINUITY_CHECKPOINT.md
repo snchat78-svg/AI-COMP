@@ -1,3 +1,15 @@
+## 2027-01-02 — SR-46–SR-60 page-wise source extraction workflow added
+
+- Revalidated `main` at `ceb71d18a4dd30817cf7a665a12ed8829eaf262a`; the SR-45–SR-60 source inventory audit is already committed. Fifteen source PDFs named SR-46 through SR-60 are present in `docs/sources/`, with exact filenames recorded in the inventory audit.
+- Added `.github/workflows/extract-gk-20-dec-sr-46-to-60.yml` by extending the existing SR-41–SR-45 extraction pattern. It validates all 15 inputs, renders every PDF page, prefers embedded text and falls back to Hindi+English OCR, computes each PDF SHA-256, records the per-page method and rendered-image locator, and marks every page `needs_visual_review=true`.
+- The workflow uploads rendered pages and all OCR/manifests as a bounded-retention Actions artifact, then safely persists page-wise text/index/manifest under `docs/sources/manual-paper-intake/raw-extraction/GK_20_DEC_2026_SR46_TO_SR60/` on `main` using a non-force rebase/push. Missing/encrypted PDFs or rendered-page mismatches fail the extraction job.
+- This is source preparation only. It does not transcribe/approve individual questions, answer keys, Hindi explanations, topics or subtopics; it does not create candidate JSON or loader entries, and does not write the live DB. OCR requires subsequent page-image review; candidates remain subject to answer-key matching, duplicate checks and canonical topic review before app integration.
+- The exact-parent test-only repair commit `ceb71d18a4dd30817cf7a665a12ed8829eaf262a` has Backend run [#53298127580](https://github.com/snchat78-svg/AI-COMP/actions/runs/53298127580) and Flutter run [#53298127625](https://github.com/snchat78-svg/AI-COMP/actions/runs/53298127625) in progress at this checkpoint; no mobile-test pass or new APK is claimed.
+
+**NEXT EXACT ACTION:** inspect the SR-46–SR-60 extraction run created by this workflow commit and the exact-HEAD Backend/Flutter runs; persist OCR evidence, then verify covers and official answer keys before creating Hindi-only question candidates.
+
+---
+
 ## 2027-01-02 — question-bank regression triage: source-range and Hindi test alignment
 
 - Revalidated `main` at `64efe90bbd8a3da38a85e445d12da245f6298023`. Exact-parent Backend [#53247017796](https://github.com/snchat78-svg/AI-COMP/actions/runs/53247017796) succeeded; Flutter [#53247017769](https://github.com/snchat78-svg/AI-COMP/actions/runs/53247017769) reported 221 passed / 40 failed.
