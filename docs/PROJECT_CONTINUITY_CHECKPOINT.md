@@ -1,3 +1,19 @@
+## 2027-01-02 — SR-45–SR-60 source inventory and Hindi-only intake preflight
+
+- Revalidated default branch `main` at `37c9a5dd2cb260260f220900870ea0db8c44e855`; existing PRs #129, #145 and #146 were read for awareness only. No branch or PR was created or changed.
+- Source inventory confirms files named `45. gk.pdf` through `60.pdf` (16 files) in `docs/sources/`. Exact paths, byte sizes and Git blob object IDs are recorded in `docs/sources/manual-paper-intake/GK_20_DEC_2026_SR45_TO_SR60_SOURCE_INVENTORY_AUDIT.md`. Git blob IDs are repository metadata, not computed PDF SHA-256 values.
+- SR-45 durable OCR evidence: PDF SHA-256 `7d84d90f330cf1fd906625c41ee82fd89e40d6db6ec8cad9b973c4d56e95a995`; 16/16 pages rendered/OCR-extracted; 28,991 selected text characters. Every page still has `needs_visual_review=true`; visual approval is not claimed. OCR cover identifies a 75-question General Studies-Coach Paper-I, Code OD, provisionally pending image review.
+- Existing SR-45 local Previous Paper assets cover Q1–Q65 in seven ranges and contain 64 candidates; Q28 is held for diagram/key discrepancy. Prior intake notes list Q68 and Q71 as officially deleted. No SR-45 candidate asset after Q65 is currently present.
+- Repository-tree search found no SR-46–SR-60 raw-extraction folders, question trackers or candidate JSON assets. Thus these source PDFs exist, but their cover identity, printed question counts, question/options, final-key match, page locators and topic mapping have not been established. No SR-46–SR-60 question is claimed extracted or loaded.
+- User requirement: every app-visible stem, all available options, answer and explanation for this intake must be Hindi-only; do not add English translations or expose English question/option fields. Keep every new item `NEEDS_REVIEW`, local candidate-only and `live_database_write=false` until visual, final-key, duplicate and topic-review gates pass.
+- Exact-parent-head Actions for `37c9a5dd2cb260260f220900870ea0db8c44e855`: Backend tests [#53244850968](https://github.com/snchat78-svg/AI-COMP/actions/runs/53244850968) SUCCESS; Flutter [#53244850913](https://github.com/snchat78-svg/AI-COMP/actions/runs/53244850913) remained IN_PROGRESS at inspection. Dart analysis, release-mode CI APK build, APK verification and upload passed; mobile tests were still running. Artifact [#18443274834](https://github.com/snchat78-svg/AI-COMP/actions/runs/53244850913/artifacts/18443274834), digest `sha256:85f5a7a0c144681a0975661d8c5c8ee95de97999a319a81566715d4d658e3e8e`, is a CI test APK only, not a Firebase-configured signed distributable.
+- This audit changes no question asset, loader, pubspec, answer key, taxonomy, coverage CSV, database, migration, secret or reviewer state. Rajasthan one-liner coverage remains separate and unchanged; this work is Previous Paper intake.
+- Phase states remain 6.56 IN_PROGRESS; 6.57 PLANNED/GATED; 6.58 BLOCKED; Phase 2.2 BLOCKED at official-source operational reachability. No acceptance gate is marked complete.
+
+**NEXT EXACT ACTION:** inspect the terminal result of exact-parent Flutter run [#53244850913](https://github.com/snchat78-svg/AI-COMP/actions/runs/53244850913) and repair its first evidenced mobile-test failure before starting SR-45 Q66 onward or SR-46–SR-60 extraction.
+
+---
+
 ## 2027-01-02 — SR-41–SR-44 source-language regression and aggregate count repair
 
 - Reconciled live `main` at `7832db332a2e5996a3678008c2dc5dae2c2b1f9f`; existing open PRs #129, #145 and #146 were inspected for awareness only. No branch or PR was created.
