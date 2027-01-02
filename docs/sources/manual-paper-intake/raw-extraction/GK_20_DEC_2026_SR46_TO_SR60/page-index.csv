@@ -1,0 +1,473 @@
+﻿source_id,source_file,pdf_page,method,text_layer_characters,ocr_characters,selected_characters,rendered_image,needs_visual_review
+SR-46,46. gk.pdf,1,tesseract-hin+eng,0,4477,4477,sr-46/page-images/page-01.jpg,True
+SR-46,46. gk.pdf,2,tesseract-hin+eng,0,1911,1911,sr-46/page-images/page-02.jpg,True
+SR-46,46. gk.pdf,3,tesseract-hin+eng,0,1259,1259,sr-46/page-images/page-03.jpg,True
+SR-46,46. gk.pdf,4,tesseract-hin+eng,0,1855,1855,sr-46/page-images/page-04.jpg,True
+SR-46,46. gk.pdf,5,tesseract-hin+eng,0,1179,1179,sr-46/page-images/page-05.jpg,True
+SR-46,46. gk.pdf,6,tesseract-hin+eng,0,1222,1222,sr-46/page-images/page-06.jpg,True
+SR-46,46. gk.pdf,7,tesseract-hin+eng,0,1505,1505,sr-46/page-images/page-07.jpg,True
+SR-46,46. gk.pdf,8,tesseract-hin+eng,0,1379,1379,sr-46/page-images/page-08.jpg,True
+SR-46,46. gk.pdf,9,tesseract-hin+eng,0,1476,1476,sr-46/page-images/page-09.jpg,True
+SR-46,46. gk.pdf,10,tesseract-hin+eng,0,1436,1436,sr-46/page-images/page-10.jpg,True
+SR-46,46. gk.pdf,11,tesseract-hin+eng,0,1680,1680,sr-46/page-images/page-11.jpg,True
+SR-46,46. gk.pdf,12,tesseract-hin+eng,0,1234,1234,sr-46/page-images/page-12.jpg,True
+SR-46,46. gk.pdf,13,tesseract-hin+eng,0,1515,1515,sr-46/page-images/page-13.jpg,True
+SR-46,46. gk.pdf,14,tesseract-hin+eng,0,1440,1440,sr-46/page-images/page-14.jpg,True
+SR-46,46. gk.pdf,15,tesseract-hin+eng,0,1272,1272,sr-46/page-images/page-15.jpg,True
+SR-46,46. gk.pdf,16,tesseract-hin+eng,0,1410,1410,sr-46/page-images/page-16.jpg,True
+SR-46,46. gk.pdf,17,tesseract-hin+eng,0,1531,1531,sr-46/page-images/page-17.jpg,True
+SR-46,46. gk.pdf,18,tesseract-hin+eng,0,1280,1280,sr-46/page-images/page-18.jpg,True
+SR-46,46. gk.pdf,19,tesseract-hin+eng,0,1265,1265,sr-46/page-images/page-19.jpg,True
+SR-46,46. gk.pdf,20,tesseract-hin+eng,0,1293,1293,sr-46/page-images/page-20.jpg,True
+SR-46,46. gk.pdf,21,tesseract-hin+eng,0,1598,1598,sr-46/page-images/page-21.jpg,True
+SR-46,46. gk.pdf,22,tesseract-hin+eng,0,1268,1268,sr-46/page-images/page-22.jpg,True
+SR-46,46. gk.pdf,23,tesseract-hin+eng,0,1358,1358,sr-46/page-images/page-23.jpg,True
+SR-46,46. gk.pdf,24,tesseract-hin+eng,0,1282,1282,sr-46/page-images/page-24.jpg,True
+SR-46,46. gk.pdf,25,tesseract-hin+eng,0,1267,1267,sr-46/page-images/page-25.jpg,True
+SR-46,46. gk.pdf,26,tesseract-hin+eng,0,1425,1425,sr-46/page-images/page-26.jpg,True
+SR-46,46. gk.pdf,27,tesseract-hin+eng,0,1426,1426,sr-46/page-images/page-27.jpg,True
+SR-46,46. gk.pdf,28,tesseract-hin+eng,0,1623,1623,sr-46/page-images/page-28.jpg,True
+SR-46,46. gk.pdf,29,tesseract-hin+eng,0,1560,1560,sr-46/page-images/page-29.jpg,True
+SR-46,46. gk.pdf,30,tesseract-hin+eng,0,1826,1826,sr-46/page-images/page-30.jpg,True
+SR-46,46. gk.pdf,31,tesseract-hin+eng,0,1367,1367,sr-46/page-images/page-31.jpg,True
+SR-46,46. gk.pdf,32,tesseract-hin+eng,0,57,57,sr-46/page-images/page-32.jpg,True
+SR-47,47. gk.pdf,1,tesseract-hin+eng,0,4486,4486,sr-47/page-images/page-01.jpg,True
+SR-47,47. gk.pdf,2,tesseract-hin+eng,0,1893,1893,sr-47/page-images/page-02.jpg,True
+SR-47,47. gk.pdf,3,tesseract-hin+eng,0,1943,1943,sr-47/page-images/page-03.jpg,True
+SR-47,47. gk.pdf,4,tesseract-hin+eng,0,963,963,sr-47/page-images/page-04.jpg,True
+SR-47,47. gk.pdf,5,tesseract-hin+eng,0,1208,1208,sr-47/page-images/page-05.jpg,True
+SR-47,47. gk.pdf,6,tesseract-hin+eng,0,1367,1367,sr-47/page-images/page-06.jpg,True
+SR-47,47. gk.pdf,7,tesseract-hin+eng,0,1729,1729,sr-47/page-images/page-07.jpg,True
+SR-47,47. gk.pdf,8,tesseract-hin+eng,0,1563,1563,sr-47/page-images/page-08.jpg,True
+SR-47,47. gk.pdf,9,tesseract-hin+eng,0,1158,1158,sr-47/page-images/page-09.jpg,True
+SR-47,47. gk.pdf,10,tesseract-hin+eng,0,1099,1099,sr-47/page-images/page-10.jpg,True
+SR-47,47. gk.pdf,11,tesseract-hin+eng,0,1502,1502,sr-47/page-images/page-11.jpg,True
+SR-47,47. gk.pdf,12,tesseract-hin+eng,0,1630,1630,sr-47/page-images/page-12.jpg,True
+SR-47,47. gk.pdf,13,tesseract-hin+eng,0,1783,1783,sr-47/page-images/page-13.jpg,True
+SR-47,47. gk.pdf,14,tesseract-hin+eng,0,1369,1369,sr-47/page-images/page-14.jpg,True
+SR-47,47. gk.pdf,15,tesseract-hin+eng,0,1493,1493,sr-47/page-images/page-15.jpg,True
+SR-47,47. gk.pdf,16,tesseract-hin+eng,0,1485,1485,sr-47/page-images/page-16.jpg,True
+SR-47,47. gk.pdf,17,tesseract-hin+eng,0,1400,1400,sr-47/page-images/page-17.jpg,True
+SR-47,47. gk.pdf,18,tesseract-hin+eng,0,1474,1474,sr-47/page-images/page-18.jpg,True
+SR-47,47. gk.pdf,19,tesseract-hin+eng,0,1507,1507,sr-47/page-images/page-19.jpg,True
+SR-47,47. gk.pdf,20,tesseract-hin+eng,0,1828,1828,sr-47/page-images/page-20.jpg,True
+SR-47,47. gk.pdf,21,tesseract-hin+eng,0,1476,1476,sr-47/page-images/page-21.jpg,True
+SR-47,47. gk.pdf,22,tesseract-hin+eng,0,1531,1531,sr-47/page-images/page-22.jpg,True
+SR-47,47. gk.pdf,23,tesseract-hin+eng,0,1254,1254,sr-47/page-images/page-23.jpg,True
+SR-47,47. gk.pdf,24,tesseract-hin+eng,0,1341,1341,sr-47/page-images/page-24.jpg,True
+SR-47,47. gk.pdf,25,tesseract-hin+eng,0,1230,1230,sr-47/page-images/page-25.jpg,True
+SR-47,47. gk.pdf,26,tesseract-hin+eng,0,1415,1415,sr-47/page-images/page-26.jpg,True
+SR-47,47. gk.pdf,27,tesseract-hin+eng,0,1280,1280,sr-47/page-images/page-27.jpg,True
+SR-47,47. gk.pdf,28,tesseract-hin+eng,0,2089,2089,sr-47/page-images/page-28.jpg,True
+SR-47,47. gk.pdf,29,tesseract-hin+eng,0,1690,1690,sr-47/page-images/page-29.jpg,True
+SR-47,47. gk.pdf,30,tesseract-hin+eng,0,1969,1969,sr-47/page-images/page-30.jpg,True
+SR-47,47. gk.pdf,31,tesseract-hin+eng,0,673,673,sr-47/page-images/page-31.jpg,True
+SR-47,47. gk.pdf,32,tesseract-hin+eng,0,60,60,sr-47/page-images/page-32.jpg,True
+SR-48,48. gk.pdf,1,tesseract-hin+eng,0,4482,4482,sr-48/page-images/page-01.jpg,True
+SR-48,48. gk.pdf,2,tesseract-hin+eng,0,1179,1179,sr-48/page-images/page-02.jpg,True
+SR-48,48. gk.pdf,3,tesseract-hin+eng,0,1626,1626,sr-48/page-images/page-03.jpg,True
+SR-48,48. gk.pdf,4,tesseract-hin+eng,0,1402,1402,sr-48/page-images/page-04.jpg,True
+SR-48,48. gk.pdf,5,tesseract-hin+eng,0,1603,1603,sr-48/page-images/page-05.jpg,True
+SR-48,48. gk.pdf,6,tesseract-hin+eng,0,1664,1664,sr-48/page-images/page-06.jpg,True
+SR-48,48. gk.pdf,7,tesseract-hin+eng,0,1427,1427,sr-48/page-images/page-07.jpg,True
+SR-48,48. gk.pdf,8,tesseract-hin+eng,0,1387,1387,sr-48/page-images/page-08.jpg,True
+SR-48,48. gk.pdf,9,tesseract-hin+eng,0,1775,1775,sr-48/page-images/page-09.jpg,True
+SR-48,48. gk.pdf,10,tesseract-hin+eng,0,1304,1304,sr-48/page-images/page-10.jpg,True
+SR-48,48. gk.pdf,11,tesseract-hin+eng,0,1623,1623,sr-48/page-images/page-11.jpg,True
+SR-48,48. gk.pdf,12,tesseract-hin+eng,0,1421,1421,sr-48/page-images/page-12.jpg,True
+SR-48,48. gk.pdf,13,tesseract-hin+eng,0,1873,1873,sr-48/page-images/page-13.jpg,True
+SR-48,48. gk.pdf,14,tesseract-hin+eng,0,1529,1529,sr-48/page-images/page-14.jpg,True
+SR-48,48. gk.pdf,15,tesseract-hin+eng,0,1298,1298,sr-48/page-images/page-15.jpg,True
+SR-48,48. gk.pdf,16,tesseract-hin+eng,0,1701,1701,sr-48/page-images/page-16.jpg,True
+SR-48,48. gk.pdf,17,tesseract-hin+eng,0,1510,1510,sr-48/page-images/page-17.jpg,True
+SR-48,48. gk.pdf,18,tesseract-hin+eng,0,1597,1597,sr-48/page-images/page-18.jpg,True
+SR-48,48. gk.pdf,19,tesseract-hin+eng,0,1474,1474,sr-48/page-images/page-19.jpg,True
+SR-48,48. gk.pdf,20,tesseract-hin+eng,0,1458,1458,sr-48/page-images/page-20.jpg,True
+SR-48,48. gk.pdf,21,tesseract-hin+eng,0,2003,2003,sr-48/page-images/page-21.jpg,True
+SR-48,48. gk.pdf,22,tesseract-hin+eng,0,1372,1372,sr-48/page-images/page-22.jpg,True
+SR-48,48. gk.pdf,23,tesseract-hin+eng,0,1663,1663,sr-48/page-images/page-23.jpg,True
+SR-48,48. gk.pdf,24,tesseract-hin+eng,0,1400,1400,sr-48/page-images/page-24.jpg,True
+SR-48,48. gk.pdf,25,tesseract-hin+eng,0,1568,1568,sr-48/page-images/page-25.jpg,True
+SR-48,48. gk.pdf,26,tesseract-hin+eng,0,1451,1451,sr-48/page-images/page-26.jpg,True
+SR-48,48. gk.pdf,27,tesseract-hin+eng,0,1641,1641,sr-48/page-images/page-27.jpg,True
+SR-48,48. gk.pdf,28,tesseract-hin+eng,0,1670,1670,sr-48/page-images/page-28.jpg,True
+SR-48,48. gk.pdf,29,tesseract-hin+eng,0,1756,1756,sr-48/page-images/page-29.jpg,True
+SR-48,48. gk.pdf,30,tesseract-hin+eng,0,1564,1564,sr-48/page-images/page-30.jpg,True
+SR-48,48. gk.pdf,31,tesseract-hin+eng,0,737,737,sr-48/page-images/page-31.jpg,True
+SR-48,48. gk.pdf,32,tesseract-hin+eng,0,72,72,sr-48/page-images/page-32.jpg,True
+SR-49,49. gk.pdf,1,tesseract-hin+eng,0,4451,4451,sr-49/page-images/page-01.jpg,True
+SR-49,49. gk.pdf,2,tesseract-hin+eng,0,1556,1556,sr-49/page-images/page-02.jpg,True
+SR-49,49. gk.pdf,3,tesseract-hin+eng,0,1427,1427,sr-49/page-images/page-03.jpg,True
+SR-49,49. gk.pdf,4,tesseract-hin+eng,0,1189,1189,sr-49/page-images/page-04.jpg,True
+SR-49,49. gk.pdf,5,tesseract-hin+eng,0,1788,1788,sr-49/page-images/page-05.jpg,True
+SR-49,49. gk.pdf,6,tesseract-hin+eng,0,1541,1541,sr-49/page-images/page-06.jpg,True
+SR-49,49. gk.pdf,7,tesseract-hin+eng,0,1846,1846,sr-49/page-images/page-07.jpg,True
+SR-49,49. gk.pdf,8,tesseract-hin+eng,0,1983,1983,sr-49/page-images/page-08.jpg,True
+SR-49,49. gk.pdf,9,tesseract-hin+eng,0,2335,2335,sr-49/page-images/page-09.jpg,True
+SR-49,49. gk.pdf,10,tesseract-hin+eng,0,2062,2062,sr-49/page-images/page-10.jpg,True
+SR-49,49. gk.pdf,11,tesseract-hin+eng,0,1627,1627,sr-49/page-images/page-11.jpg,True
+SR-49,49. gk.pdf,12,tesseract-hin+eng,0,1141,1141,sr-49/page-images/page-12.jpg,True
+SR-49,49. gk.pdf,13,tesseract-hin+eng,0,2153,2153,sr-49/page-images/page-13.jpg,True
+SR-49,49. gk.pdf,14,tesseract-hin+eng,0,1576,1576,sr-49/page-images/page-14.jpg,True
+SR-49,49. gk.pdf,15,tesseract-hin+eng,0,2144,2144,sr-49/page-images/page-15.jpg,True
+SR-49,49. gk.pdf,16,tesseract-hin+eng,0,1509,1509,sr-49/page-images/page-16.jpg,True
+SR-49,49. gk.pdf,17,tesseract-hin+eng,0,1244,1244,sr-49/page-images/page-17.jpg,True
+SR-49,49. gk.pdf,18,tesseract-hin+eng,0,1259,1259,sr-49/page-images/page-18.jpg,True
+SR-49,49. gk.pdf,19,tesseract-hin+eng,0,2091,2091,sr-49/page-images/page-19.jpg,True
+SR-49,49. gk.pdf,20,tesseract-hin+eng,0,2028,2028,sr-49/page-images/page-20.jpg,True
+SR-49,49. gk.pdf,21,tesseract-hin+eng,0,1973,1973,sr-49/page-images/page-21.jpg,True
+SR-49,49. gk.pdf,22,tesseract-hin+eng,0,2286,2286,sr-49/page-images/page-22.jpg,True
+SR-49,49. gk.pdf,23,tesseract-hin+eng,0,1755,1755,sr-49/page-images/page-23.jpg,True
+SR-49,49. gk.pdf,24,tesseract-hin+eng,0,1469,1469,sr-49/page-images/page-24.jpg,True
+SR-49,49. gk.pdf,25,tesseract-hin+eng,0,1648,1648,sr-49/page-images/page-25.jpg,True
+SR-49,49. gk.pdf,26,tesseract-hin+eng,0,2388,2388,sr-49/page-images/page-26.jpg,True
+SR-49,49. gk.pdf,27,tesseract-hin+eng,0,1761,1761,sr-49/page-images/page-27.jpg,True
+SR-49,49. gk.pdf,28,tesseract-hin+eng,0,1875,1875,sr-49/page-images/page-28.jpg,True
+SR-49,49. gk.pdf,29,tesseract-hin+eng,0,1745,1745,sr-49/page-images/page-29.jpg,True
+SR-49,49. gk.pdf,30,tesseract-hin+eng,0,1754,1754,sr-49/page-images/page-30.jpg,True
+SR-49,49. gk.pdf,31,tesseract-hin+eng,0,1824,1824,sr-49/page-images/page-31.jpg,True
+SR-49,49. gk.pdf,32,tesseract-hin+eng,0,61,61,sr-49/page-images/page-32.jpg,True
+SR-50,50. gk.pdf,1,tesseract-hin+eng,0,4450,4450,sr-50/page-images/page-01.jpg,True
+SR-50,50. gk.pdf,2,tesseract-hin+eng,0,1550,1550,sr-50/page-images/page-02.jpg,True
+SR-50,50. gk.pdf,3,tesseract-hin+eng,0,2119,2119,sr-50/page-images/page-03.jpg,True
+SR-50,50. gk.pdf,4,tesseract-hin+eng,0,2146,2146,sr-50/page-images/page-04.jpg,True
+SR-50,50. gk.pdf,5,tesseract-hin+eng,0,1543,1543,sr-50/page-images/page-05.jpg,True
+SR-50,50. gk.pdf,6,tesseract-hin+eng,0,2187,2187,sr-50/page-images/page-06.jpg,True
+SR-50,50. gk.pdf,7,tesseract-hin+eng,0,2269,2269,sr-50/page-images/page-07.jpg,True
+SR-50,50. gk.pdf,8,tesseract-hin+eng,0,2454,2454,sr-50/page-images/page-08.jpg,True
+SR-50,50. gk.pdf,9,tesseract-hin+eng,0,2572,2572,sr-50/page-images/page-09.jpg,True
+SR-50,50. gk.pdf,10,tesseract-hin+eng,0,1744,1744,sr-50/page-images/page-10.jpg,True
+SR-50,50. gk.pdf,11,tesseract-hin+eng,0,1410,1410,sr-50/page-images/page-11.jpg,True
+SR-50,50. gk.pdf,12,tesseract-hin+eng,0,1683,1683,sr-50/page-images/page-12.jpg,True
+SR-50,50. gk.pdf,13,tesseract-hin+eng,0,2043,2043,sr-50/page-images/page-13.jpg,True
+SR-50,50. gk.pdf,14,tesseract-hin+eng,0,2145,2145,sr-50/page-images/page-14.jpg,True
+SR-50,50. gk.pdf,15,tesseract-hin+eng,0,2409,2409,sr-50/page-images/page-15.jpg,True
+SR-50,50. gk.pdf,16,tesseract-hin+eng,0,2389,2389,sr-50/page-images/page-16.jpg,True
+SR-50,50. gk.pdf,17,tesseract-hin+eng,0,2711,2711,sr-50/page-images/page-17.jpg,True
+SR-50,50. gk.pdf,18,tesseract-hin+eng,0,2550,2550,sr-50/page-images/page-18.jpg,True
+SR-50,50. gk.pdf,19,tesseract-hin+eng,0,2276,2276,sr-50/page-images/page-19.jpg,True
+SR-50,50. gk.pdf,20,tesseract-hin+eng,0,1862,1862,sr-50/page-images/page-20.jpg,True
+SR-50,50. gk.pdf,21,tesseract-hin+eng,0,1846,1846,sr-50/page-images/page-21.jpg,True
+SR-50,50. gk.pdf,22,tesseract-hin+eng,0,1926,1926,sr-50/page-images/page-22.jpg,True
+SR-50,50. gk.pdf,23,tesseract-hin+eng,0,2567,2567,sr-50/page-images/page-23.jpg,True
+SR-50,50. gk.pdf,24,tesseract-hin+eng,0,2164,2164,sr-50/page-images/page-24.jpg,True
+SR-50,50. gk.pdf,25,tesseract-hin+eng,0,2475,2475,sr-50/page-images/page-25.jpg,True
+SR-50,50. gk.pdf,26,tesseract-hin+eng,0,1784,1784,sr-50/page-images/page-26.jpg,True
+SR-50,50. gk.pdf,27,tesseract-hin+eng,0,1908,1908,sr-50/page-images/page-27.jpg,True
+SR-50,50. gk.pdf,28,tesseract-hin+eng,0,2522,2522,sr-50/page-images/page-28.jpg,True
+SR-50,50. gk.pdf,29,tesseract-hin+eng,0,2547,2547,sr-50/page-images/page-29.jpg,True
+SR-50,50. gk.pdf,30,tesseract-hin+eng,0,2089,2089,sr-50/page-images/page-30.jpg,True
+SR-50,50. gk.pdf,31,tesseract-hin+eng,0,2480,2480,sr-50/page-images/page-31.jpg,True
+SR-50,50. gk.pdf,32,tesseract-hin+eng,0,56,56,sr-50/page-images/page-32.jpg,True
+SR-51,51. gk.pdf,1,tesseract-hin+eng,0,4433,4433,sr-51/page-images/page-01.jpg,True
+SR-51,51. gk.pdf,2,tesseract-hin+eng,0,1627,1627,sr-51/page-images/page-02.jpg,True
+SR-51,51. gk.pdf,3,tesseract-hin+eng,0,1727,1727,sr-51/page-images/page-03.jpg,True
+SR-51,51. gk.pdf,4,tesseract-hin+eng,0,1874,1874,sr-51/page-images/page-04.jpg,True
+SR-51,51. gk.pdf,5,tesseract-hin+eng,0,1987,1987,sr-51/page-images/page-05.jpg,True
+SR-51,51. gk.pdf,6,tesseract-hin+eng,0,1534,1534,sr-51/page-images/page-06.jpg,True
+SR-51,51. gk.pdf,7,tesseract-hin+eng,0,1350,1350,sr-51/page-images/page-07.jpg,True
+SR-51,51. gk.pdf,8,tesseract-hin+eng,0,1408,1408,sr-51/page-images/page-08.jpg,True
+SR-51,51. gk.pdf,9,tesseract-hin+eng,0,1155,1155,sr-51/page-images/page-09.jpg,True
+SR-51,51. gk.pdf,10,tesseract-hin+eng,0,1064,1064,sr-51/page-images/page-10.jpg,True
+SR-51,51. gk.pdf,11,tesseract-hin+eng,0,1178,1178,sr-51/page-images/page-11.jpg,True
+SR-51,51. gk.pdf,12,tesseract-hin+eng,0,1551,1551,sr-51/page-images/page-12.jpg,True
+SR-51,51. gk.pdf,13,tesseract-hin+eng,0,1026,1026,sr-51/page-images/page-13.jpg,True
+SR-51,51. gk.pdf,14,tesseract-hin+eng,0,1231,1231,sr-51/page-images/page-14.jpg,True
+SR-51,51. gk.pdf,15,tesseract-hin+eng,0,1323,1323,sr-51/page-images/page-15.jpg,True
+SR-51,51. gk.pdf,16,tesseract-hin+eng,0,1508,1508,sr-51/page-images/page-16.jpg,True
+SR-51,51. gk.pdf,17,tesseract-hin+eng,0,1071,1071,sr-51/page-images/page-17.jpg,True
+SR-51,51. gk.pdf,18,tesseract-hin+eng,0,1332,1332,sr-51/page-images/page-18.jpg,True
+SR-51,51. gk.pdf,19,tesseract-hin+eng,0,1140,1140,sr-51/page-images/page-19.jpg,True
+SR-51,51. gk.pdf,20,tesseract-hin+eng,0,1455,1455,sr-51/page-images/page-20.jpg,True
+SR-51,51. gk.pdf,21,tesseract-hin+eng,0,1557,1557,sr-51/page-images/page-21.jpg,True
+SR-51,51. gk.pdf,22,tesseract-hin+eng,0,1414,1414,sr-51/page-images/page-22.jpg,True
+SR-51,51. gk.pdf,23,tesseract-hin+eng,0,1261,1261,sr-51/page-images/page-23.jpg,True
+SR-51,51. gk.pdf,24,tesseract-hin+eng,0,1072,1072,sr-51/page-images/page-24.jpg,True
+SR-51,51. gk.pdf,25,tesseract-hin+eng,0,1289,1289,sr-51/page-images/page-25.jpg,True
+SR-51,51. gk.pdf,26,tesseract-hin+eng,0,1363,1363,sr-51/page-images/page-26.jpg,True
+SR-51,51. gk.pdf,27,tesseract-hin+eng,0,1104,1104,sr-51/page-images/page-27.jpg,True
+SR-51,51. gk.pdf,28,tesseract-hin+eng,0,1505,1505,sr-51/page-images/page-28.jpg,True
+SR-51,51. gk.pdf,29,tesseract-hin+eng,0,1287,1287,sr-51/page-images/page-29.jpg,True
+SR-51,51. gk.pdf,30,tesseract-hin+eng,0,1192,1192,sr-51/page-images/page-30.jpg,True
+SR-51,51. gk.pdf,31,tesseract-hin+eng,0,1321,1321,sr-51/page-images/page-31.jpg,True
+SR-51,51. gk.pdf,32,tesseract-hin+eng,0,66,66,sr-51/page-images/page-32.jpg,True
+SR-52,52. gk.pdf,1,tesseract-hin+eng,0,4451,4451,sr-52/page-images/page-01.jpg,True
+SR-52,52. gk.pdf,2,tesseract-hin+eng,0,1484,1484,sr-52/page-images/page-02.jpg,True
+SR-52,52. gk.pdf,3,tesseract-hin+eng,0,2076,2076,sr-52/page-images/page-03.jpg,True
+SR-52,52. gk.pdf,4,tesseract-hin+eng,0,1488,1488,sr-52/page-images/page-04.jpg,True
+SR-52,52. gk.pdf,5,tesseract-hin+eng,0,1494,1494,sr-52/page-images/page-05.jpg,True
+SR-52,52. gk.pdf,6,tesseract-hin+eng,0,1579,1579,sr-52/page-images/page-06.jpg,True
+SR-52,52. gk.pdf,7,tesseract-hin+eng,0,1418,1418,sr-52/page-images/page-07.jpg,True
+SR-52,52. gk.pdf,8,tesseract-hin+eng,0,1483,1483,sr-52/page-images/page-08.jpg,True
+SR-52,52. gk.pdf,9,tesseract-hin+eng,0,1816,1816,sr-52/page-images/page-09.jpg,True
+SR-52,52. gk.pdf,10,tesseract-hin+eng,0,1472,1472,sr-52/page-images/page-10.jpg,True
+SR-52,52. gk.pdf,11,tesseract-hin+eng,0,1636,1636,sr-52/page-images/page-11.jpg,True
+SR-52,52. gk.pdf,12,tesseract-hin+eng,0,1443,1443,sr-52/page-images/page-12.jpg,True
+SR-52,52. gk.pdf,13,tesseract-hin+eng,0,1809,1809,sr-52/page-images/page-13.jpg,True
+SR-52,52. gk.pdf,14,tesseract-hin+eng,0,1355,1355,sr-52/page-images/page-14.jpg,True
+SR-52,52. gk.pdf,15,tesseract-hin+eng,0,1556,1556,sr-52/page-images/page-15.jpg,True
+SR-52,52. gk.pdf,16,tesseract-hin+eng,0,1458,1458,sr-52/page-images/page-16.jpg,True
+SR-52,52. gk.pdf,17,tesseract-hin+eng,0,1411,1411,sr-52/page-images/page-17.jpg,True
+SR-52,52. gk.pdf,18,tesseract-hin+eng,0,1243,1243,sr-52/page-images/page-18.jpg,True
+SR-52,52. gk.pdf,19,tesseract-hin+eng,0,1214,1214,sr-52/page-images/page-19.jpg,True
+SR-52,52. gk.pdf,20,tesseract-hin+eng,0,1352,1352,sr-52/page-images/page-20.jpg,True
+SR-52,52. gk.pdf,21,tesseract-hin+eng,0,1253,1253,sr-52/page-images/page-21.jpg,True
+SR-52,52. gk.pdf,22,tesseract-hin+eng,0,1576,1576,sr-52/page-images/page-22.jpg,True
+SR-52,52. gk.pdf,23,tesseract-hin+eng,0,1641,1641,sr-52/page-images/page-23.jpg,True
+SR-52,52. gk.pdf,24,tesseract-hin+eng,0,1377,1377,sr-52/page-images/page-24.jpg,True
+SR-52,52. gk.pdf,25,tesseract-hin+eng,0,1517,1517,sr-52/page-images/page-25.jpg,True
+SR-52,52. gk.pdf,26,tesseract-hin+eng,0,1660,1660,sr-52/page-images/page-26.jpg,True
+SR-52,52. gk.pdf,27,tesseract-hin+eng,0,1350,1350,sr-52/page-images/page-27.jpg,True
+SR-52,52. gk.pdf,28,tesseract-hin+eng,0,1561,1561,sr-52/page-images/page-28.jpg,True
+SR-52,52. gk.pdf,29,tesseract-hin+eng,0,1277,1277,sr-52/page-images/page-29.jpg,True
+SR-52,52. gk.pdf,30,tesseract-hin+eng,0,1421,1421,sr-52/page-images/page-30.jpg,True
+SR-52,52. gk.pdf,31,tesseract-hin+eng,0,1447,1447,sr-52/page-images/page-31.jpg,True
+SR-52,52. gk.pdf,32,tesseract-hin+eng,0,62,62,sr-52/page-images/page-32.jpg,True
+SR-53,53. gk.pdf,1,tesseract-hin+eng,0,4442,4442,sr-53/page-images/page-01.jpg,True
+SR-53,53. gk.pdf,2,tesseract-hin+eng,0,1614,1614,sr-53/page-images/page-02.jpg,True
+SR-53,53. gk.pdf,3,tesseract-hin+eng,0,1505,1505,sr-53/page-images/page-03.jpg,True
+SR-53,53. gk.pdf,4,tesseract-hin+eng,0,1573,1573,sr-53/page-images/page-04.jpg,True
+SR-53,53. gk.pdf,5,tesseract-hin+eng,0,1540,1540,sr-53/page-images/page-05.jpg,True
+SR-53,53. gk.pdf,6,tesseract-hin+eng,0,1775,1775,sr-53/page-images/page-06.jpg,True
+SR-53,53. gk.pdf,7,tesseract-hin+eng,0,1410,1410,sr-53/page-images/page-07.jpg,True
+SR-53,53. gk.pdf,8,tesseract-hin+eng,0,1521,1521,sr-53/page-images/page-08.jpg,True
+SR-53,53. gk.pdf,9,tesseract-hin+eng,0,1465,1465,sr-53/page-images/page-09.jpg,True
+SR-53,53. gk.pdf,10,tesseract-hin+eng,0,1202,1202,sr-53/page-images/page-10.jpg,True
+SR-53,53. gk.pdf,11,tesseract-hin+eng,0,1226,1226,sr-53/page-images/page-11.jpg,True
+SR-53,53. gk.pdf,12,tesseract-hin+eng,0,1257,1257,sr-53/page-images/page-12.jpg,True
+SR-53,53. gk.pdf,13,tesseract-hin+eng,0,1174,1174,sr-53/page-images/page-13.jpg,True
+SR-53,53. gk.pdf,14,tesseract-hin+eng,0,1254,1254,sr-53/page-images/page-14.jpg,True
+SR-53,53. gk.pdf,15,tesseract-hin+eng,0,1417,1417,sr-53/page-images/page-15.jpg,True
+SR-53,53. gk.pdf,16,tesseract-hin+eng,0,1627,1627,sr-53/page-images/page-16.jpg,True
+SR-53,53. gk.pdf,17,tesseract-hin+eng,0,1220,1220,sr-53/page-images/page-17.jpg,True
+SR-53,53. gk.pdf,18,tesseract-hin+eng,0,1187,1187,sr-53/page-images/page-18.jpg,True
+SR-53,53. gk.pdf,19,tesseract-hin+eng,0,1541,1541,sr-53/page-images/page-19.jpg,True
+SR-53,53. gk.pdf,20,tesseract-hin+eng,0,1115,1115,sr-53/page-images/page-20.jpg,True
+SR-53,53. gk.pdf,21,tesseract-hin+eng,0,1119,1119,sr-53/page-images/page-21.jpg,True
+SR-53,53. gk.pdf,22,tesseract-hin+eng,0,1294,1294,sr-53/page-images/page-22.jpg,True
+SR-53,53. gk.pdf,23,tesseract-hin+eng,0,1486,1486,sr-53/page-images/page-23.jpg,True
+SR-53,53. gk.pdf,24,tesseract-hin+eng,0,1097,1097,sr-53/page-images/page-24.jpg,True
+SR-53,53. gk.pdf,25,tesseract-hin+eng,0,1281,1281,sr-53/page-images/page-25.jpg,True
+SR-53,53. gk.pdf,26,tesseract-hin+eng,0,1184,1184,sr-53/page-images/page-26.jpg,True
+SR-53,53. gk.pdf,27,tesseract-hin+eng,0,1153,1153,sr-53/page-images/page-27.jpg,True
+SR-53,53. gk.pdf,28,tesseract-hin+eng,0,1402,1402,sr-53/page-images/page-28.jpg,True
+SR-53,53. gk.pdf,29,tesseract-hin+eng,0,1526,1526,sr-53/page-images/page-29.jpg,True
+SR-53,53. gk.pdf,30,tesseract-hin+eng,0,1098,1098,sr-53/page-images/page-30.jpg,True
+SR-53,53. gk.pdf,31,tesseract-hin+eng,0,1441,1441,sr-53/page-images/page-31.jpg,True
+SR-53,53. gk.pdf,32,tesseract-hin+eng,0,53,53,sr-53/page-images/page-32.jpg,True
+SR-54,54. g.pdf,1,tesseract-hin+eng,0,4474,4474,sr-54/page-images/page-01.jpg,True
+SR-54,54. g.pdf,2,tesseract-hin+eng,0,1257,1257,sr-54/page-images/page-02.jpg,True
+SR-54,54. g.pdf,3,tesseract-hin+eng,0,1397,1397,sr-54/page-images/page-03.jpg,True
+SR-54,54. g.pdf,4,tesseract-hin+eng,0,1031,1031,sr-54/page-images/page-04.jpg,True
+SR-54,54. g.pdf,5,tesseract-hin+eng,0,1696,1696,sr-54/page-images/page-05.jpg,True
+SR-54,54. g.pdf,6,tesseract-hin+eng,0,1235,1235,sr-54/page-images/page-06.jpg,True
+SR-54,54. g.pdf,7,tesseract-hin+eng,0,1170,1170,sr-54/page-images/page-07.jpg,True
+SR-54,54. g.pdf,8,tesseract-hin+eng,0,1259,1259,sr-54/page-images/page-08.jpg,True
+SR-54,54. g.pdf,9,tesseract-hin+eng,0,1460,1460,sr-54/page-images/page-09.jpg,True
+SR-54,54. g.pdf,10,tesseract-hin+eng,0,1488,1488,sr-54/page-images/page-10.jpg,True
+SR-54,54. g.pdf,11,tesseract-hin+eng,0,1395,1395,sr-54/page-images/page-11.jpg,True
+SR-54,54. g.pdf,12,tesseract-hin+eng,0,1466,1466,sr-54/page-images/page-12.jpg,True
+SR-54,54. g.pdf,13,tesseract-hin+eng,0,1540,1540,sr-54/page-images/page-13.jpg,True
+SR-54,54. g.pdf,14,tesseract-hin+eng,0,1373,1373,sr-54/page-images/page-14.jpg,True
+SR-54,54. g.pdf,15,tesseract-hin+eng,0,1382,1382,sr-54/page-images/page-15.jpg,True
+SR-54,54. g.pdf,16,tesseract-hin+eng,0,1311,1311,sr-54/page-images/page-16.jpg,True
+SR-54,54. g.pdf,17,tesseract-hin+eng,0,1284,1284,sr-54/page-images/page-17.jpg,True
+SR-54,54. g.pdf,18,tesseract-hin+eng,0,1462,1462,sr-54/page-images/page-18.jpg,True
+SR-54,54. g.pdf,19,tesseract-hin+eng,0,1280,1280,sr-54/page-images/page-19.jpg,True
+SR-54,54. g.pdf,20,tesseract-hin+eng,0,1304,1304,sr-54/page-images/page-20.jpg,True
+SR-54,54. g.pdf,21,tesseract-hin+eng,0,1326,1326,sr-54/page-images/page-21.jpg,True
+SR-54,54. g.pdf,22,tesseract-hin+eng,0,1287,1287,sr-54/page-images/page-22.jpg,True
+SR-54,54. g.pdf,23,tesseract-hin+eng,0,1501,1501,sr-54/page-images/page-23.jpg,True
+SR-54,54. g.pdf,24,tesseract-hin+eng,0,1470,1470,sr-54/page-images/page-24.jpg,True
+SR-54,54. g.pdf,25,tesseract-hin+eng,0,1816,1816,sr-54/page-images/page-25.jpg,True
+SR-54,54. g.pdf,26,tesseract-hin+eng,0,1529,1529,sr-54/page-images/page-26.jpg,True
+SR-54,54. g.pdf,27,tesseract-hin+eng,0,1359,1359,sr-54/page-images/page-27.jpg,True
+SR-54,54. g.pdf,28,tesseract-hin+eng,0,1301,1301,sr-54/page-images/page-28.jpg,True
+SR-54,54. g.pdf,29,tesseract-hin+eng,0,1521,1521,sr-54/page-images/page-29.jpg,True
+SR-54,54. g.pdf,30,tesseract-hin+eng,0,1254,1254,sr-54/page-images/page-30.jpg,True
+SR-54,54. g.pdf,31,tesseract-hin+eng,0,1324,1324,sr-54/page-images/page-31.jpg,True
+SR-54,54. g.pdf,32,tesseract-hin+eng,0,61,61,sr-54/page-images/page-32.jpg,True
+SR-55,55. gk.pdf,1,tesseract-hin+eng,0,4474,4474,sr-55/page-images/page-01.jpg,True
+SR-55,55. gk.pdf,2,tesseract-hin+eng,0,1678,1678,sr-55/page-images/page-02.jpg,True
+SR-55,55. gk.pdf,3,tesseract-hin+eng,0,1603,1603,sr-55/page-images/page-03.jpg,True
+SR-55,55. gk.pdf,4,tesseract-hin+eng,0,1301,1301,sr-55/page-images/page-04.jpg,True
+SR-55,55. gk.pdf,5,tesseract-hin+eng,0,1580,1580,sr-55/page-images/page-05.jpg,True
+SR-55,55. gk.pdf,6,tesseract-hin+eng,0,1663,1663,sr-55/page-images/page-06.jpg,True
+SR-55,55. gk.pdf,7,tesseract-hin+eng,0,1173,1173,sr-55/page-images/page-07.jpg,True
+SR-55,55. gk.pdf,8,tesseract-hin+eng,0,1044,1044,sr-55/page-images/page-08.jpg,True
+SR-55,55. gk.pdf,9,tesseract-hin+eng,0,1364,1364,sr-55/page-images/page-09.jpg,True
+SR-55,55. gk.pdf,10,tesseract-hin+eng,0,1603,1603,sr-55/page-images/page-10.jpg,True
+SR-55,55. gk.pdf,11,tesseract-hin+eng,0,1446,1446,sr-55/page-images/page-11.jpg,True
+SR-55,55. gk.pdf,12,tesseract-hin+eng,0,1275,1275,sr-55/page-images/page-12.jpg,True
+SR-55,55. gk.pdf,13,tesseract-hin+eng,0,1246,1246,sr-55/page-images/page-13.jpg,True
+SR-55,55. gk.pdf,14,tesseract-hin+eng,0,1242,1242,sr-55/page-images/page-14.jpg,True
+SR-55,55. gk.pdf,15,tesseract-hin+eng,0,1308,1308,sr-55/page-images/page-15.jpg,True
+SR-55,55. gk.pdf,16,tesseract-hin+eng,0,1106,1106,sr-55/page-images/page-16.jpg,True
+SR-55,55. gk.pdf,17,tesseract-hin+eng,0,1400,1400,sr-55/page-images/page-17.jpg,True
+SR-55,55. gk.pdf,18,tesseract-hin+eng,0,1037,1037,sr-55/page-images/page-18.jpg,True
+SR-55,55. gk.pdf,19,tesseract-hin+eng,0,1378,1378,sr-55/page-images/page-19.jpg,True
+SR-55,55. gk.pdf,20,tesseract-hin+eng,0,1274,1274,sr-55/page-images/page-20.jpg,True
+SR-55,55. gk.pdf,21,tesseract-hin+eng,0,1416,1416,sr-55/page-images/page-21.jpg,True
+SR-55,55. gk.pdf,22,tesseract-hin+eng,0,1299,1299,sr-55/page-images/page-22.jpg,True
+SR-55,55. gk.pdf,23,tesseract-hin+eng,0,1346,1346,sr-55/page-images/page-23.jpg,True
+SR-55,55. gk.pdf,24,tesseract-hin+eng,0,1283,1283,sr-55/page-images/page-24.jpg,True
+SR-55,55. gk.pdf,25,tesseract-hin+eng,0,1317,1317,sr-55/page-images/page-25.jpg,True
+SR-55,55. gk.pdf,26,tesseract-hin+eng,0,1402,1402,sr-55/page-images/page-26.jpg,True
+SR-55,55. gk.pdf,27,tesseract-hin+eng,0,1311,1311,sr-55/page-images/page-27.jpg,True
+SR-55,55. gk.pdf,28,tesseract-hin+eng,0,1157,1157,sr-55/page-images/page-28.jpg,True
+SR-55,55. gk.pdf,29,tesseract-hin+eng,0,1016,1016,sr-55/page-images/page-29.jpg,True
+SR-55,55. gk.pdf,30,tesseract-hin+eng,0,1047,1047,sr-55/page-images/page-30.jpg,True
+SR-55,55. gk.pdf,31,tesseract-hin+eng,0,888,888,sr-55/page-images/page-31.jpg,True
+SR-55,55. gk.pdf,32,tesseract-hin+eng,0,63,63,sr-55/page-images/page-32.jpg,True
+SR-56,56. gk.pdf,1,tesseract-hin+eng,0,4480,4480,sr-56/page-images/page-01.jpg,True
+SR-56,56. gk.pdf,2,tesseract-hin+eng,0,1334,1334,sr-56/page-images/page-02.jpg,True
+SR-56,56. gk.pdf,3,tesseract-hin+eng,0,1136,1136,sr-56/page-images/page-03.jpg,True
+SR-56,56. gk.pdf,4,tesseract-hin+eng,0,1266,1266,sr-56/page-images/page-04.jpg,True
+SR-56,56. gk.pdf,5,tesseract-hin+eng,0,1605,1605,sr-56/page-images/page-05.jpg,True
+SR-56,56. gk.pdf,6,tesseract-hin+eng,0,1825,1825,sr-56/page-images/page-06.jpg,True
+SR-56,56. gk.pdf,7,tesseract-hin+eng,0,2081,2081,sr-56/page-images/page-07.jpg,True
+SR-56,56. gk.pdf,8,tesseract-hin+eng,0,1708,1708,sr-56/page-images/page-08.jpg,True
+SR-56,56. gk.pdf,9,tesseract-hin+eng,0,1535,1535,sr-56/page-images/page-09.jpg,True
+SR-56,56. gk.pdf,10,tesseract-hin+eng,0,1721,1721,sr-56/page-images/page-10.jpg,True
+SR-56,56. gk.pdf,11,tesseract-hin+eng,0,1738,1738,sr-56/page-images/page-11.jpg,True
+SR-56,56. gk.pdf,12,tesseract-hin+eng,0,1513,1513,sr-56/page-images/page-12.jpg,True
+SR-56,56. gk.pdf,13,tesseract-hin+eng,0,1868,1868,sr-56/page-images/page-13.jpg,True
+SR-56,56. gk.pdf,14,tesseract-hin+eng,0,2103,2103,sr-56/page-images/page-14.jpg,True
+SR-56,56. gk.pdf,15,tesseract-hin+eng,0,1563,1563,sr-56/page-images/page-15.jpg,True
+SR-56,56. gk.pdf,16,tesseract-hin+eng,0,1901,1901,sr-56/page-images/page-16.jpg,True
+SR-56,56. gk.pdf,17,tesseract-hin+eng,0,1781,1781,sr-56/page-images/page-17.jpg,True
+SR-56,56. gk.pdf,18,tesseract-hin+eng,0,2149,2149,sr-56/page-images/page-18.jpg,True
+SR-56,56. gk.pdf,19,tesseract-hin+eng,0,1939,1939,sr-56/page-images/page-19.jpg,True
+SR-56,56. gk.pdf,20,tesseract-hin+eng,0,2016,2016,sr-56/page-images/page-20.jpg,True
+SR-56,56. gk.pdf,21,tesseract-hin+eng,0,1989,1989,sr-56/page-images/page-21.jpg,True
+SR-56,56. gk.pdf,22,tesseract-hin+eng,0,1722,1722,sr-56/page-images/page-22.jpg,True
+SR-56,56. gk.pdf,23,tesseract-hin+eng,0,1635,1635,sr-56/page-images/page-23.jpg,True
+SR-56,56. gk.pdf,24,tesseract-hin+eng,0,1233,1233,sr-56/page-images/page-24.jpg,True
+SR-56,56. gk.pdf,25,tesseract-hin+eng,0,1286,1286,sr-56/page-images/page-25.jpg,True
+SR-56,56. gk.pdf,26,tesseract-hin+eng,0,1708,1708,sr-56/page-images/page-26.jpg,True
+SR-56,56. gk.pdf,27,tesseract-hin+eng,0,1678,1678,sr-56/page-images/page-27.jpg,True
+SR-56,56. gk.pdf,28,tesseract-hin+eng,0,1600,1600,sr-56/page-images/page-28.jpg,True
+SR-56,56. gk.pdf,29,tesseract-hin+eng,0,1871,1871,sr-56/page-images/page-29.jpg,True
+SR-56,56. gk.pdf,30,tesseract-hin+eng,0,1551,1551,sr-56/page-images/page-30.jpg,True
+SR-56,56. gk.pdf,31,tesseract-hin+eng,0,1571,1571,sr-56/page-images/page-31.jpg,True
+SR-56,56. gk.pdf,32,tesseract-hin+eng,0,57,57,sr-56/page-images/page-32.jpg,True
+SR-57,57. gk.pdf,1,tesseract-hin+eng,0,4473,4473,sr-57/page-images/page-01.jpg,True
+SR-57,57. gk.pdf,2,tesseract-hin+eng,0,1536,1536,sr-57/page-images/page-02.jpg,True
+SR-57,57. gk.pdf,3,tesseract-hin+eng,0,1559,1559,sr-57/page-images/page-03.jpg,True
+SR-57,57. gk.pdf,4,tesseract-hin+eng,0,1639,1639,sr-57/page-images/page-04.jpg,True
+SR-57,57. gk.pdf,5,tesseract-hin+eng,0,1298,1298,sr-57/page-images/page-05.jpg,True
+SR-57,57. gk.pdf,6,tesseract-hin+eng,0,1133,1133,sr-57/page-images/page-06.jpg,True
+SR-57,57. gk.pdf,7,tesseract-hin+eng,0,965,965,sr-57/page-images/page-07.jpg,True
+SR-57,57. gk.pdf,8,tesseract-hin+eng,0,1350,1350,sr-57/page-images/page-08.jpg,True
+SR-57,57. gk.pdf,9,tesseract-hin+eng,0,1440,1440,sr-57/page-images/page-09.jpg,True
+SR-57,57. gk.pdf,10,tesseract-hin+eng,0,1573,1573,sr-57/page-images/page-10.jpg,True
+SR-57,57. gk.pdf,11,tesseract-hin+eng,0,1553,1553,sr-57/page-images/page-11.jpg,True
+SR-57,57. gk.pdf,12,tesseract-hin+eng,0,1516,1516,sr-57/page-images/page-12.jpg,True
+SR-57,57. gk.pdf,13,tesseract-hin+eng,0,1227,1227,sr-57/page-images/page-13.jpg,True
+SR-57,57. gk.pdf,14,tesseract-hin+eng,0,1540,1540,sr-57/page-images/page-14.jpg,True
+SR-57,57. gk.pdf,15,tesseract-hin+eng,0,1464,1464,sr-57/page-images/page-15.jpg,True
+SR-57,57. gk.pdf,16,tesseract-hin+eng,0,1671,1671,sr-57/page-images/page-16.jpg,True
+SR-57,57. gk.pdf,17,tesseract-hin+eng,0,1487,1487,sr-57/page-images/page-17.jpg,True
+SR-57,57. gk.pdf,18,tesseract-hin+eng,0,1686,1686,sr-57/page-images/page-18.jpg,True
+SR-57,57. gk.pdf,19,tesseract-hin+eng,0,1568,1568,sr-57/page-images/page-19.jpg,True
+SR-57,57. gk.pdf,20,tesseract-hin+eng,0,1582,1582,sr-57/page-images/page-20.jpg,True
+SR-57,57. gk.pdf,21,tesseract-hin+eng,0,1518,1518,sr-57/page-images/page-21.jpg,True
+SR-57,57. gk.pdf,22,tesseract-hin+eng,0,1324,1324,sr-57/page-images/page-22.jpg,True
+SR-57,57. gk.pdf,23,tesseract-hin+eng,0,1396,1396,sr-57/page-images/page-23.jpg,True
+SR-57,57. gk.pdf,24,tesseract-hin+eng,0,1521,1521,sr-57/page-images/page-24.jpg,True
+SR-57,57. gk.pdf,25,tesseract-hin+eng,0,1546,1546,sr-57/page-images/page-25.jpg,True
+SR-57,57. gk.pdf,26,tesseract-hin+eng,0,1697,1697,sr-57/page-images/page-26.jpg,True
+SR-57,57. gk.pdf,27,tesseract-hin+eng,0,1406,1406,sr-57/page-images/page-27.jpg,True
+SR-57,57. gk.pdf,28,tesseract-hin+eng,0,1720,1720,sr-57/page-images/page-28.jpg,True
+SR-57,57. gk.pdf,29,tesseract-hin+eng,0,1639,1639,sr-57/page-images/page-29.jpg,True
+SR-57,57. gk.pdf,30,tesseract-hin+eng,0,1381,1381,sr-57/page-images/page-30.jpg,True
+SR-57,57. gk.pdf,31,tesseract-hin+eng,0,1253,1253,sr-57/page-images/page-31.jpg,True
+SR-57,57. gk.pdf,32,tesseract-hin+eng,0,64,64,sr-57/page-images/page-32.jpg,True
+SR-58,58. gk.pdf,1,tesseract-hin+eng,0,6919,6919,sr-58/page-images/page-01.jpg,True
+SR-58,58. gk.pdf,2,tesseract-hin+eng,0,2190,2190,sr-58/page-images/page-02.jpg,True
+SR-58,58. gk.pdf,3,tesseract-hin+eng,0,2250,2250,sr-58/page-images/page-03.jpg,True
+SR-58,58. gk.pdf,4,tesseract-hin+eng,0,2169,2169,sr-58/page-images/page-04.jpg,True
+SR-58,58. gk.pdf,5,tesseract-hin+eng,0,2683,2683,sr-58/page-images/page-05.jpg,True
+SR-58,58. gk.pdf,6,tesseract-hin+eng,0,2717,2717,sr-58/page-images/page-06.jpg,True
+SR-58,58. gk.pdf,7,tesseract-hin+eng,0,2843,2843,sr-58/page-images/page-07.jpg,True
+SR-58,58. gk.pdf,8,tesseract-hin+eng,0,2284,2284,sr-58/page-images/page-08.jpg,True
+SR-58,58. gk.pdf,9,tesseract-hin+eng,0,2322,2322,sr-58/page-images/page-09.jpg,True
+SR-58,58. gk.pdf,10,tesseract-hin+eng,0,2074,2074,sr-58/page-images/page-10.jpg,True
+SR-58,58. gk.pdf,11,tesseract-hin+eng,0,2289,2289,sr-58/page-images/page-11.jpg,True
+SR-58,58. gk.pdf,12,tesseract-hin+eng,0,2727,2727,sr-58/page-images/page-12.jpg,True
+SR-58,58. gk.pdf,13,tesseract-hin+eng,0,2674,2674,sr-58/page-images/page-13.jpg,True
+SR-58,58. gk.pdf,14,tesseract-hin+eng,0,2508,2508,sr-58/page-images/page-14.jpg,True
+SR-58,58. gk.pdf,15,tesseract-hin+eng,0,2561,2561,sr-58/page-images/page-15.jpg,True
+SR-58,58. gk.pdf,16,tesseract-hin+eng,0,2773,2773,sr-58/page-images/page-16.jpg,True
+SR-58,58. gk.pdf,17,tesseract-hin+eng,0,2632,2632,sr-58/page-images/page-17.jpg,True
+SR-58,58. gk.pdf,18,tesseract-hin+eng,0,2448,2448,sr-58/page-images/page-18.jpg,True
+SR-58,58. gk.pdf,19,tesseract-hin+eng,0,2287,2287,sr-58/page-images/page-19.jpg,True
+SR-58,58. gk.pdf,20,tesseract-hin+eng,0,2505,2505,sr-58/page-images/page-20.jpg,True
+SR-58,58. gk.pdf,21,tesseract-hin+eng,0,1938,1938,sr-58/page-images/page-21.jpg,True
+SR-58,58. gk.pdf,22,tesseract-hin+eng,0,2603,2603,sr-58/page-images/page-22.jpg,True
+SR-58,58. gk.pdf,23,tesseract-hin+eng,0,2175,2175,sr-58/page-images/page-23.jpg,True
+SR-58,58. gk.pdf,24,tesseract-hin+eng,0,60,60,sr-58/page-images/page-24.jpg,True
+SR-59,59.pdf,1,embedded-text,2001,0,2001,sr-59/page-images/page-01.jpg,True
+SR-59,59.pdf,2,tesseract-hin+eng,68,79,79,sr-59/page-images/page-02.jpg,True
+SR-59,59.pdf,3,embedded-text,638,0,638,sr-59/page-images/page-03.jpg,True
+SR-59,59.pdf,4,embedded-text,676,0,676,sr-59/page-images/page-04.jpg,True
+SR-59,59.pdf,5,embedded-text,1172,0,1172,sr-59/page-images/page-05.jpg,True
+SR-59,59.pdf,6,embedded-text,926,0,926,sr-59/page-images/page-06.jpg,True
+SR-59,59.pdf,7,embedded-text,1375,0,1375,sr-59/page-images/page-07.jpg,True
+SR-59,59.pdf,8,embedded-text,1828,0,1828,sr-59/page-images/page-08.jpg,True
+SR-59,59.pdf,9,embedded-text,1090,0,1090,sr-59/page-images/page-09.jpg,True
+SR-59,59.pdf,10,embedded-text,1135,0,1135,sr-59/page-images/page-10.jpg,True
+SR-59,59.pdf,11,embedded-text,682,0,682,sr-59/page-images/page-11.jpg,True
+SR-59,59.pdf,12,embedded-text,1606,0,1606,sr-59/page-images/page-12.jpg,True
+SR-59,59.pdf,13,embedded-text,975,0,975,sr-59/page-images/page-13.jpg,True
+SR-59,59.pdf,14,embedded-text,1131,0,1131,sr-59/page-images/page-14.jpg,True
+SR-59,59.pdf,15,embedded-text,1304,0,1304,sr-59/page-images/page-15.jpg,True
+SR-59,59.pdf,16,embedded-text,1209,0,1209,sr-59/page-images/page-16.jpg,True
+SR-59,59.pdf,17,embedded-text,1232,0,1232,sr-59/page-images/page-17.jpg,True
+SR-59,59.pdf,18,embedded-text,1147,0,1147,sr-59/page-images/page-18.jpg,True
+SR-59,59.pdf,19,embedded-text,1195,0,1195,sr-59/page-images/page-19.jpg,True
+SR-59,59.pdf,20,embedded-text,1298,0,1298,sr-59/page-images/page-20.jpg,True
+SR-59,59.pdf,21,embedded-text,1053,0,1053,sr-59/page-images/page-21.jpg,True
+SR-59,59.pdf,22,embedded-text,1119,0,1119,sr-59/page-images/page-22.jpg,True
+SR-59,59.pdf,23,embedded-text,1115,0,1115,sr-59/page-images/page-23.jpg,True
+SR-59,59.pdf,24,embedded-text,1117,0,1117,sr-59/page-images/page-24.jpg,True
+SR-59,59.pdf,25,embedded-text,1045,0,1045,sr-59/page-images/page-25.jpg,True
+SR-59,59.pdf,26,embedded-text,1103,0,1103,sr-59/page-images/page-26.jpg,True
+SR-59,59.pdf,27,embedded-text,1133,0,1133,sr-59/page-images/page-27.jpg,True
+SR-59,59.pdf,28,embedded-text,1223,0,1223,sr-59/page-images/page-28.jpg,True
+SR-59,59.pdf,29,embedded-text,921,0,921,sr-59/page-images/page-29.jpg,True
+SR-59,59.pdf,30,embedded-text,1099,0,1099,sr-59/page-images/page-30.jpg,True
+SR-59,59.pdf,31,embedded-text,707,0,707,sr-59/page-images/page-31.jpg,True
+SR-59,59.pdf,32,embedded-text,114,83,114,sr-59/page-images/page-32.jpg,True
+SR-60,60.pdf,1,embedded-text,2038,0,2038,sr-60/page-images/page-01.jpg,True
+SR-60,60.pdf,2,tesseract-hin+eng,63,81,81,sr-60/page-images/page-02.jpg,True
+SR-60,60.pdf,3,embedded-text,786,0,786,sr-60/page-images/page-03.jpg,True
+SR-60,60.pdf,4,embedded-text,510,0,510,sr-60/page-images/page-04.jpg,True
+SR-60,60.pdf,5,embedded-text,479,0,479,sr-60/page-images/page-05.jpg,True
+SR-60,60.pdf,6,embedded-text,775,0,775,sr-60/page-images/page-06.jpg,True
+SR-60,60.pdf,7,embedded-text,1155,0,1155,sr-60/page-images/page-07.jpg,True
+SR-60,60.pdf,8,embedded-text,1200,0,1200,sr-60/page-images/page-08.jpg,True
+SR-60,60.pdf,9,embedded-text,985,0,985,sr-60/page-images/page-09.jpg,True
+SR-60,60.pdf,10,embedded-text,1700,0,1700,sr-60/page-images/page-10.jpg,True
+SR-60,60.pdf,11,embedded-text,931,0,931,sr-60/page-images/page-11.jpg,True
+SR-60,60.pdf,12,embedded-text,1624,0,1624,sr-60/page-images/page-12.jpg,True
+SR-60,60.pdf,13,embedded-text,1825,0,1825,sr-60/page-images/page-13.jpg,True
+SR-60,60.pdf,14,embedded-text,1355,0,1355,sr-60/page-images/page-14.jpg,True
+SR-60,60.pdf,15,embedded-text,1763,0,1763,sr-60/page-images/page-15.jpg,True
+SR-60,60.pdf,16,embedded-text,1297,0,1297,sr-60/page-images/page-16.jpg,True
+SR-60,60.pdf,17,embedded-text,1316,0,1316,sr-60/page-images/page-17.jpg,True
+SR-60,60.pdf,18,embedded-text,1071,0,1071,sr-60/page-images/page-18.jpg,True
+SR-60,60.pdf,19,embedded-text,1213,0,1213,sr-60/page-images/page-19.jpg,True
+SR-60,60.pdf,20,embedded-text,1329,0,1329,sr-60/page-images/page-20.jpg,True
+SR-60,60.pdf,21,embedded-text,1304,0,1304,sr-60/page-images/page-21.jpg,True
+SR-60,60.pdf,22,embedded-text,974,0,974,sr-60/page-images/page-22.jpg,True
+SR-60,60.pdf,23,embedded-text,985,0,985,sr-60/page-images/page-23.jpg,True
+SR-60,60.pdf,24,embedded-text,1192,0,1192,sr-60/page-images/page-24.jpg,True
+SR-60,60.pdf,25,embedded-text,1030,0,1030,sr-60/page-images/page-25.jpg,True
+SR-60,60.pdf,26,embedded-text,1243,0,1243,sr-60/page-images/page-26.jpg,True
+SR-60,60.pdf,27,embedded-text,1363,0,1363,sr-60/page-images/page-27.jpg,True
+SR-60,60.pdf,28,embedded-text,1461,0,1461,sr-60/page-images/page-28.jpg,True
+SR-60,60.pdf,29,embedded-text,1579,0,1579,sr-60/page-images/page-29.jpg,True
+SR-60,60.pdf,30,embedded-text,1421,0,1421,sr-60/page-images/page-30.jpg,True
+SR-60,60.pdf,31,embedded-text,1008,0,1008,sr-60/page-images/page-31.jpg,True
+SR-60,60.pdf,32,tesseract-hin+eng,7,105,105,sr-60/page-images/page-32.jpg,True
