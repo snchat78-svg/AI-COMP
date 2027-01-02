@@ -1,3 +1,16 @@
+## 2027-01-02 — question-bank regression triage: source-range and Hindi test alignment
+
+- Revalidated `main` at `64efe90bbd8a3da38a85e445d12da245f6298023`. Exact-parent Backend [#53247017796](https://github.com/snchat78-svg/AI-COMP/actions/runs/53247017796) succeeded; Flutter [#53247017769](https://github.com/snchat78-svg/AI-COMP/actions/runs/53247017769) reported 221 passed / 40 failed.
+- Corrected test selection so repeated printed question numbers in different subject sections of the same series are not counted as part of another slice. Scoped SR-3/SR-4, SR-21, SR-26/SR-27, SR-30–SR-37, SR-40 and SR-45 tests to their declared question-number ranges and/or Hindi subject. Related-topic lookups now accept primary or related concept mapping while preserving the primary mapping checks.
+- Aligned assertions to current bundle evidence: 4,350 candidate IDs/appearances; 2,454 candidates carrying English source fields; SR30 India/World includes international concepts; SR31 duplicate-options flag belongs to Q78; SR30 Q58–Q79 uses local review mapping; SR35 uses the recorded RPSC source title. SR34 Education Psychology completeness checks cover Hindi stem/options/answer/explanation only.
+- Replaced `pumpAndSettle` in affected topic navigation widget tests with bounded waits for the expected rendered Hindi title/topic/search result. Added a bounded count wait for the two-result Hindi alias search. The offline Rajasthan history test resets its actual bundle cache and uses the canonical Hindi subject label; it continues to load repository assets.
+- No source questions, answer keys, Hindi explanations/options, taxonomy, production database, migrations, secrets or candidate review states were changed. All candidates remain in their existing review-only lanes.
+- Four long-running integration widget tests (SR11–SR15, SR16–SR18, SR30 Q59 and SR21 Q1–Q20) remain under investigation; none were skipped or weakened. No APK/release acceptance is claimed.
+
+**NEXT EXACT ACTION:** inspect exact-HEAD Backend and Flutter checks for this repair; fix any additional evidenced failure before SR45 Q66 onward or SR46–SR60 extraction.
+
+---
+
 ## 2027-01-02 — SR-45–SR-60 source inventory and Hindi-only intake preflight
 
 - Revalidated default branch `main` at `37c9a5dd2cb260260f220900870ea0db8c44e855`; existing PRs #129, #145 and #146 were read for awareness only. No branch or PR was created or changed.

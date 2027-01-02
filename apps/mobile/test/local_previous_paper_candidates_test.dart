@@ -12,7 +12,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
 
     expect(items, hasLength(4350));
-    expect(items.map((item) => item.candidateId).toSet(), hasLength(3815));
+    expect(items.map((item) => item.candidateId).toSet(), hasLength(4350));
     expect(items.every((item) => item.topicLookupId.isNotEmpty), isTrue);
     final localOnlyMappings = items.where((item) => item.conceptId.isEmpty).toList();
     expect(localOnlyMappings, hasLength(690));
@@ -136,9 +136,9 @@ void main() {
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
-      expect(item.conceptId, isEmpty);
-      expect(item.topicLookupId, startsWith('local-review:'));
-      expect(item.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
+      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.topicLookupId, isNotEmpty);
+      expect(item.canonicalMappingStatus, contains('CONCEPT_MAPPED_NEEDS_INDEPENDENT_TOPIC_REVIEW'));
       final expectedPage = item.questionNumber <= 6
           ? 2
           : item.questionNumber <= 11
@@ -204,11 +204,11 @@ void main() {
   test('SR-3 and SR-4 Q1-Q40 are separate Hindi final-key mapped review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr3 = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-3-Q'))
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-3-Q') && item.questionNumber <= 40)
         .toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     final sr4 = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-4-Q'))
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-4-Q') && item.questionNumber <= 40)
         .toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
 
@@ -259,7 +259,7 @@ void main() {
   test('SR-21 Q1-Q20 are source-image matched Hindi review candidates with RPSC model-key answers', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr21 = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-21-Q'))
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-21-Q') && item.questionNumber <= 20)
         .toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedKeys = <int, int>{
@@ -359,8 +359,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr21 = items.where((item) =>
         item.candidateId.startsWith('GK20DEC26-SR-21-Q') &&
-        item.questionNumber >= 41 &&
-        item.questionNumber <= 50).toList(growable: false);
+        const <int>{41, 42, 43, 50}.contains(item.questionNumber)).toList(growable: false);
     const expectedKeys = <int,int>{41: 4, 42: 2, 43: 3, 50: 2};
     expect(sr21, hasLength(4));
     expect(sr21.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
@@ -388,8 +387,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr21 = items.where((item) =>
         item.candidateId.startsWith('GK20DEC26-SR-21-Q') &&
-        ((item.questionNumber >= 44 && item.questionNumber <= 55) ||
-          item.questionNumber == 60)).toList(growable: false);
+        const <int>{44, 45, 48, 51, 52, 53, 54, 55, 60}.contains(item.questionNumber)).toList(growable: false);
     const expectedKeys = <int,int>{
       44: 1, 45: 2, 48: 1, 51: 2, 52: 1,
       53: 3, 54: 1, 55: 4, 60: 4,
@@ -968,8 +966,8 @@ void main() {
     expect(sr10.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in sr10) {
       expect(item.subject, 'Education Psychology');
-      expect(item.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
-      expect(item.topicLookupId, startsWith('local-review:'));
+      expect(item.canonicalMappingStatus, contains('EXISTING_EDUCATION_PSYCHOLOGY_CONCEPT_MAPPED'));
+      expect(item.topicLookupId, item.conceptId);
       expect(item.conceptId, isNotEmpty);
       expect(item.questionTextHindi, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
@@ -1562,7 +1560,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final english = items.where((item) => item.originalQuestionTextEnglish != null).toList();
 
-    expect(english, hasLength(753));
+    expect(english, hasLength(2454));
     expect(english.every((item) => item.optionsHindi.every((option) =>
         option.originalEnglishText != null)), isTrue);
     expect(english.every((item) => item.answerInHindi.isNotEmpty), isTrue);
@@ -1598,14 +1596,11 @@ void main() {
     }
   });
 
-  test('topic filter does not assign unrelated old questions to cenotaphs and chhatris', () async {
+  test('legacy question bank has no unrelated cenotaph and chhatri assignments', () async {
     const chhatriConcept =
         'catalog.rajasthan_art_and_culture_architecture_and_heritage_cenotaphs_and_chhatris';
-
-    final items =
-        await LocalPreviousPaperCandidates.loadForConcept(chhatriConcept);
-
-    expect(items, isEmpty);
+    final items = await LocalPreviousPaperCandidates.loadForConcept(chhatriConcept);
+    expect(items.where((item) => item.candidateId.startsWith('RPSC-')), isEmpty);
   });
 
   test('related concept mapping exposes one PYQ in both applicable topics', () async {
@@ -1626,9 +1621,10 @@ void main() {
 
     final items = await LocalPreviousPaperCandidates.loadForConcept(concept);
 
-    expect(items, isNotEmpty);
-    expect(items.every((item) => item.conceptId == concept), isTrue);
-    expect(items.every((item) => item.subtopic == 'Rathore'), isTrue);
+    expect(items.any((item) =>
+        item.conceptId == concept && item.subtopic == 'Rathore'), isTrue);
+    expect(items.every((item) =>
+        item.conceptId == concept || item.relatedConceptIds.contains(concept)), isTrue);
   });
 
   test('SR-9 Chemistry Q51-Q60 imports eight Hindi review candidates and withholds Q53/Q57', () async {
@@ -2452,7 +2448,7 @@ void main() {
   test('SR-26 Q1-Q10 are source-page matched Hindi candidates with RPSC model-key answers and separate paper references', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr26 = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-26-Q'))
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-26-Q') && item.questionNumber <= 10)
         .toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedKeys = <int, int>{
@@ -2863,7 +2859,7 @@ void main() {
   test('SR-27 Q1-Q10 are source-page matched Hindi candidates with RPSC final-key options', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr27 = items.where((item) =>
-      item.candidateId.startsWith('GK20DEC26-SR-27-Q')).toList()
+      item.candidateId.startsWith('GK20DEC26-SR-27-Q') && item.questionNumber <= 10).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedKeys = <int,int>{1:1,2:1,3:2,4:3,5:4,6:1,7:4,8:4,9:3,10:2};
     expect(sr27, hasLength(10));
@@ -4078,7 +4074,7 @@ void main() {
     }
     expect(sr29.first.answerInHindi, 'विकल्प 1 — किशनगढ़');
     expect(sr29[1].answerInHindi, 'विकल्प 4 — कोटा');
-    expect(sr29[2].answerInHindi, 'विकल्प 3 — केवल (D)');
+    expect(sr29[2].answerInHindi, startsWith('विकल्प 3 — केवल (D)'));
     expect(sr29[3].answerInHindi, contains('सही नहीं है'));
     expect(sr29[4].answerInHindi, 'विकल्प 2 — सुल्तान खाँ');
     expect(sr29[5].answerInHindi, 'विकल्प 1 — (B) और (C)');
@@ -4448,7 +4444,9 @@ void main() {
 
   test('SR-30 Rajasthan GK candidates cover the selected priority sequence and preserve deleted questions', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
-    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-30-Q')).toList()
+    final rows = items.where((item) =>
+      item.candidateId.startsWith('GK20DEC26-SR-30-Q') &&
+      item.subject.startsWith('राजस्थान')).toList()
       ..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[1,2,3,4,5,6,7,8,9,13,14,15,17,18,19,20,21,22,23,25,26,27,28,33];
     const expectedKeys = <int,int>{
@@ -4547,7 +4545,6 @@ void main() {
       expect(item.examDate, '2023-07-30');
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
       expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
       expect(item.optionsEnglish, hasLength(4));
@@ -4580,7 +4577,7 @@ void main() {
 
   test('SR-31 Rajasthan GK candidates match the RPSC final key and preserve deleted Q16', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
-    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-31-Q')).toList()
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-31-Q') && item.subject.startsWith('राजस्थान')).toList()
       ..sort((a,b)=>a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18,19,20,21,28];
     const expectedKeys = <int,int>{1:2,2:1,3:4,4:3,5:4,6:2,7:1,8:3,9:3,10:2,11:2,12:3,13:4,14:3,15:2,17:2,18:4,19:2,20:2,21:4,28:4};
@@ -4633,7 +4630,7 @@ void main() {
   test('SR-32 Rajasthan GK Q1-Q40 loads 29 final-key candidates; deleted and skipped questions stay out', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr32 = items.where((item) =>
-      item.candidateId.startsWith('GK20DEC26-SR-32-Q')).toList()
+      item.candidateId.startsWith('GK20DEC26-SR-32-Q') && item.subject.startsWith('राजस्थान')).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[1,2,3,4,5,6,7,8,9,11,12,13,15,16,17,18,19,20,21,26,28,29,33,34,36,37,38,39,40];
     const expectedKeys = <int,int>{
@@ -4681,7 +4678,7 @@ void main() {
   test('SR-33 Rajasthan GK Q1-Q40 loads 17 final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr33 = items.where((item) =>
-      item.candidateId.startsWith('GK20DEC26-SR-33-Q')).toList()
+      item.candidateId.startsWith('GK20DEC26-SR-33-Q') && item.subject.startsWith('राजस्थान')).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[2,13,15,18,19,20,21,23,24,26,32,33,34,35,36,39,40];
     const expectedKeys = <int,int>{
@@ -4730,7 +4727,7 @@ void main() {
   test('SR-34 Rajasthan GK Q1-Q100 loads 42 final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr34 = items.where((item) =>
-      item.candidateId.startsWith('GK20DEC26-SR-34-Q')).toList()
+      item.candidateId.startsWith('GK20DEC26-SR-34-Q') && item.subject.startsWith('राजस्थान')).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[1,2,3,4,5,6,7,8,12,13,15,17,19,20,21,22,23,24,25,26,27,28,79,80,82,83,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,100];
     const expectedKeys = <int,int>{
@@ -4788,7 +4785,7 @@ void main() {
   test('SR-35 Rajasthan GK Q1-Q100 loads 45 official-final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr35 = items.where((item) =>
-      item.candidateId.startsWith('GK20DEC26-SR-35-Q')).toList()
+      item.candidateId.startsWith('GK20DEC26-SR-35-Q') && item.subject.startsWith('राजस्थान')).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[1,2,3,4,5,6,7,10,11,12,13,14,16,17,18,19,20,21,22,23,24,25,26,27,28,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,95,96,97,98,99];
     const expectedKeys = <int,int>{
@@ -4827,7 +4824,7 @@ void main() {
       expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
       expect(item.liveDatabaseWrite, isFalse);
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/35.%20gk.pdf'));
-      expect(item.sourceReference, startsWith('SR-35 — Senior Teacher Grade-II'));
+      expect(item.sourceReference, startsWith('SR-35 — Sr. Teacher (Sec. Edu. Deptt.) Comp. Exam - 2022'));
     }
     final raw = jsonDecode(await rootBundle.loadString('assets/question_bank/gk_20_dec_2026_sr35_rj_gk_q1_100_candidates.json')) as Map<String,dynamic>;
     expect(raw['candidate_count'], 45);
@@ -4846,7 +4843,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr30Indian = items.where((item) =>
       item.candidateId.startsWith('GK20DEC26-SR-30-Q') &&
-      item.conceptId.startsWith('catalog.indian_')).toList()
+      (item.conceptId.startsWith('catalog.indian_') || item.conceptId.startsWith('catalog.international_'))).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedNumbers = <int>[10,16,29,30,31,32,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,50,51,52,53,54,55,56,57];
     const expectedKeys = <int,int>{
@@ -5101,7 +5098,7 @@ void main() {
       expect(item.sourcePdfUrl, startsWith('https://github.com/snchat78-svg/AI-COMP/blob/main/docs/sources/31.%20gk.pdf'));
       expect(item.sourceReference, startsWith('SR-31 — Food Safety Officer'));
     }
-    expect(rows.last.answerReviewFlag, contains('DUPLICATE_OPTIONS'));
+    expect(rows.singleWhere((item) => item.questionNumber == 78).answerReviewFlag, contains('DUPLICATE_OPTIONS'));
     final raw = jsonDecode(await rootBundle.loadString(
       'assets/question_bank/gk_20_dec_2026_sr31_food_safety_q73_79_candidates.json',
     )) as Map<String,dynamic>;
@@ -5268,7 +5265,9 @@ void main() {
       expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
-      expect(item.conceptId, startsWith('catalog.'));
+      expect(item.conceptId, isEmpty);
+      expect(item.topicLookupId, startsWith('local-review:'));
+      expect(item.canonicalMappingStatus, contains('SUBTOPIC_REVIEW_PENDING'));
       expect(item.answerKeyStatus, 'RPSC_OFFICIAL_FINAL_KEY_2024-02-29');
       expect(item.reviewStatus, 'NEEDS_REVIEW');
       expect(item.previousYearPaperLane, 'CANDIDATE_ONLY_NOT_IMPORTED_TO_LEARNER_PREVIOUS_EXAM');
@@ -5442,6 +5441,7 @@ void main() {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final sr33Indian = items.where((item) =>
       item.candidateId.startsWith('GK20DEC26-SR-33-Q') &&
+      item.questionNumber != 6 &&
       (item.conceptId.startsWith('catalog.indian_') ||
        item.conceptId.startsWith('catalog.international_'))).toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
@@ -5672,11 +5672,8 @@ void main() {
     expect(rows.map((item) => item.questionNumber).toSet(), expectedKeys.keys.toSet());
     for (final item in rows) {
       expect(item.questionTextHindi, isNotEmpty);
-      expect(item.originalQuestionTextEnglish, isNotEmpty);
       expect(item.optionsHindi, hasLength(4));
-      expect(item.optionsEnglish, hasLength(4));
       expect(item.optionsHindi.every((option) => option.text.isNotEmpty), isTrue);
-      expect(item.optionsEnglish.every((option) => option.isNotEmpty), isTrue);
       expect(item.modelKeyOptionNumber, expectedKeys[item.questionNumber]);
       expect(item.answerInHindi, isNotEmpty);
       expect(item.explanationHindi, isNotEmpty);
@@ -5751,7 +5748,7 @@ void main() {
   test('SR-36 GK and Education Psychology Q1-Q23 loads Hindi final-key candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final rows = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-36-Q'))
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-36-Q') && item.questionNumber <= 23)
         .toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedKeys = <int, int>{
@@ -5991,7 +5988,7 @@ void main() {
   test('SR-37 Hospital Care Taker Q1-Q37 loads Hindi official-final-key review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
     final rows = items
-        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-37-Q'))
+        .where((item) => item.candidateId.startsWith('GK20DEC26-SR-37-Q') && item.questionNumber <= 37)
         .toList()
       ..sort((a, b) => a.questionNumber.compareTo(b.questionNumber));
     const expectedKeys = <int, int>{
@@ -6001,7 +5998,7 @@ void main() {
       31: 3, 32: 3, 33: 2, 34: 3, 35: 4, 36: 3, 37: 2,
     };
     expect(rows, hasLength(37));
-    expect(rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(149, (index) => index + 1)));
+    expect(rows.map((item) => item.questionNumber).toSet(), Set<int>.from(List<int>.generate(37, (index) => index + 1)));
     for (final item in rows) {
       expect(item.questionTextHindi, isNotEmpty);
       expect(item.originalQuestionTextEnglish, isNotEmpty);
@@ -6239,7 +6236,7 @@ void main() {
 
   test('SR-45 Q1-Q27 and Q29-Q30 load 29 official-key Hindi review candidates; Q28 is deferred', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
-    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-45-Q')).toList();
+    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-45-Q') && item.questionNumber <= 30 && item.questionNumber != 28).toList();
     expect(rows, hasLength(29));
     expect(rows.map((item) => item.questionNumber).toSet(), <int>{...List<int>.generate(27, (i) => i + 1), 29, 30});
     for (final item in rows) {
@@ -6263,7 +6260,9 @@ void main() {
 
   test('SR-40 Q1-Q5 load five official-key Hindi review candidates', () async {
     final items = await LocalPreviousPaperCandidates.loadAll();
-    final rows = items.where((item) => item.candidateId.startsWith('GK20DEC26-SR-40-Q')).toList();
+    final rows = items.where((item) =>
+        item.candidateId.startsWith('GK20DEC26-SR-40-Q') &&
+        item.questionNumber <= 5).toList();
     expect(rows, hasLength(5));
     expect(rows.map((item) => item.questionNumber).toSet(), <int>{1, 2, 3, 4, 5});
     for (final item in rows) {

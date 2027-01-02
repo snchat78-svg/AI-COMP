@@ -26,6 +26,19 @@ Future<void> pumpUntilFound(
   await tester.pump();
 }
 
+Future<void> pumpUntilCount(
+  WidgetTester tester,
+  Finder finder,
+  int expectedCount, {
+  int maxPumps = 60,
+}) async {
+  for (var attempt = 0; attempt < maxPumps; attempt++) {
+    await tester.pump(const Duration(milliseconds: 100));
+    if (finder.evaluate().length >= expectedCount) return;
+  }
+  await tester.pump();
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -138,12 +151,12 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल', enableContentSync: false),
     ));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('विषय 0'));
 
     expect(topicOffsets, [0, 100]);
 
     await tester.enterText(find.byType(TextField), 'थार');
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('थार मरुस्थल'));
 
     expect(find.text('थार मरुस्थल'), findsOneWidget);
     expect(find.text('विषय 0'), findsNothing);
@@ -203,7 +216,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल', enableContentSync: false),
     ));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('लूणी नदी'));
     await tester.tap(find.text('लूणी नदी'));
     await pumpUntilFound(tester, find.textContaining('सत्यापित प्रश्न लोड नहीं हो सके'));
 
@@ -323,7 +336,7 @@ void main() {
         examId: 'RSSB_CET_GRADUATION_2026',
       ),
     ));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.textContaining('RSSB_CET_GRADUATION_2026'));
 
     expect(
       received.url.queryParameters['exam_id'],
@@ -410,7 +423,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: QuestionBankScreen(api: api, subjectId: 'राजस्थान इतिहास', enableContentSync: false),
     ));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('राजस्थान के प्राचीन सभ्यता स्थल'));
 
     expect(find.text('राजस्थान के प्राचीन सभ्यता स्थल'), findsOneWidget);
     expect(find.text('5 उप-विषय'), findsOneWidget);
@@ -436,7 +449,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: QuestionBankScreen(api: api, subjectId: 'राजस्थान भूगोल', enableContentSync: false),
     ));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('राजस्थान भूगोल — विषय'));
   
     expect(find.text('राजस्थान भूगोल — विषय'), findsOneWidget);
     expect(find.text('विषय और उप-विषय खोजें'), findsOneWidget);
@@ -477,18 +490,19 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: QuestionBankScreen(api: api, subjectId: 'Rajasthan Geography', enableContentSync: false),
     ));
-    await tester.pumpAndSettle();
+    await pumpUntilFound(tester, find.text('राजस्थान भूगोल — विषय'));
 
     expect(find.text('राजस्थान भूगोल — विषय'), findsOneWidget);
     expect(find.text('नदियाँ एवं अपवाह तंत्र'), findsOneWidget);
     await tester.enterText(find.byType(TextField), 'लूणी नदी');
-    await tester.pumpAndSettle();
+    await pumpUntilCount(tester, find.text('लूणी नदी'), 2);
     expect(find.text('लूणी नदी'), findsNWidgets(2));
     expect(requestedSubject, 'Rajasthan Geography');
   });
 
 
   testWidgets('opens bundled one-liner topics when the online topic service is unavailable', (tester) async {
+    LocalQuestionBankDrafts.resetForTests();
     addTearDown(LocalQuestionBankDrafts.resetForTests);
     final mock = MockClient((request) async {
       if (request.url.path.endsWith('/question-bank/topics')) {
@@ -531,7 +545,7 @@ void main() {
     await tester.pumpWidget(MaterialApp(
       home: QuestionBankScreen(
         api: api,
-        subjectId: 'Rajasthan History',
+        subjectId: 'राजस्थान इतिहास',
         enableContentSync: false,
       ),
     ));
